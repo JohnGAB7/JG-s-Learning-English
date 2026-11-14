@@ -35,6 +35,37 @@ document.addEventListener("DOMContentLoaded",()=>{
 /* Speak catalogue and first practice activities. Browser voice is generated,
    not a recorded speaker. Learner notes are saved only on explicit action. */
 document.addEventListener("DOMContentLoaded",()=>{
+
+  const siteSearch=document.querySelector("[data-site-search]");
+  const siteResults=document.querySelector("[data-site-search-results]");
+  if(siteSearch&&siteResults&&Array.isArray(window.SITE_SEARCH_INDEX)){
+    siteSearch.addEventListener("input",()=>{
+      const q=siteSearch.value.trim().toLocaleLowerCase();
+      siteResults.replaceChildren();
+      if(q.length<2)return;
+      const matches=window.SITE_SEARCH_INDEX.filter(item=>
+        (item.title+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(q)
+      ).slice(0,10);
+      if(!matches.length){
+        const empty=document.createElement("p");
+        empty.textContent=document.documentElement.lang==="fr"?"Aucun résultat.":"No results.";
+        siteResults.append(empty);return;
+      }
+      matches.forEach(item=>{
+        const link=document.createElement("a");
+        link.href=item.url;
+        const kind=document.createElement("small");
+        kind.textContent=item.kind;
+        const title=document.createElement("strong");
+        title.textContent=item.title;
+        const desc=document.createElement("span");
+        desc.textContent=item.description;
+        link.append(kind,title,desc);
+        siteResults.append(link);
+      });
+    });
+  }
+
   document.querySelectorAll("[data-speak-text]").forEach(button=>{
     button.addEventListener("click",()=>{
       if(!("speechSynthesis" in window)){button.textContent="Speech is not supported in this browser";return;}
