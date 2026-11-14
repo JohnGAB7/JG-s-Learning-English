@@ -42,13 +42,15 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 ## Plan du site (où va chaque chose)
 | Espace | Adresse | Contenu | Source |
 |---|---|---|---|
-| Accueil | `docs/index.html` | présentation, accès aux espaces | écrit à la main |
-| Parcours | `docs/parcours/` | programme complet A1-C1 par compétence | écrit à la main |
-| Parler | `docs/parler/` | situations de la vie courante, vidéos à imiter, shadowing | écrit à la main (vidéos à ajouter) |
+| Accueil | `docs/index.html` | présentation, accès aux espaces | généré (`tools/build.py`) |
+| Parcours | `docs/parcours/` | programme complet A1-C1 par compétence | `tools/data/espaces.py`, `programme_complet.py` |
+| Parler | `docs/parler/` | situations de la vie courante, vidéos à imiter, shadowing | `tools/data/espaces.py` (vidéos à ajouter) |
 | Leçons | `docs/lecons/<niveau>-<numéro>/` | une page par notion de grammaire / vocabulaire | `tools/data/notions_*.py` |
 | Réviser | `docs/reviser/` | cartes de vocabulaire, liens EF SET, Cambridge, Anki | généré depuis les leçons |
 | Actualités | `docs/actualites/` | monde + filtre pays, chaque fait avec sa source | `tools/data/actualites.json` |
-| À propos | `docs/apropos/` | méthode, engagements | écrit à la main |
+| À propos | `docs/a-propos/` | méthode, engagements | généré (`tools/build.py`) |
+
+Toutes les pages sont générées : ne pas les modifier à la main. Le design reprend celui d'Actu-Basics (`tools/theme/`, copié tel quel) ; les ajouts propres au site sont dans `tools/extra.css` et `tools/extra.js`.
 
 Ajouter une leçon ou une actualité : modifier `tools/data/`, puis `python3 tools/build.py`.
 
