@@ -9,7 +9,6 @@
   --sans:'DM Sans',Arial,sans-serif;--shadow:0 18px 48px rgba(23,58,54,.09);
   --cream:#f7f5ef;--forest:#173a36;--gold:#c9a96e;
 }
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap');
 body{background:var(--cream);color:var(--forest);font-size:15px;line-height:1.7}
 .site-header{background:rgba(247,245,239,.94);border-bottom:1px solid rgba(23,58,54,.1)}
 .nav-wrap{max-width:1320px;min-height:86px;padding-inline:clamp(20px,4vw,58px)}
