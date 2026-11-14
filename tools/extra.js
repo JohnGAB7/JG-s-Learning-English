@@ -35,7 +35,8 @@ document.addEventListener("DOMContentLoaded",()=>{
   const topicSearch=document.querySelector("[data-speaking-search]");
   const topicLevel=document.querySelector("[data-speaking-level]");
   const topicStatus=document.querySelector("[data-speaking-status]");
-  if(topicSearch&&topicLevel&&topicStatus){
+  const topicSkill=document.querySelector("[data-speaking-skill]");
+  if(topicSearch&&topicLevel&&topicStatus&&topicSkill){
     const topics=[...document.querySelectorAll("[data-topic-card]")],empty=document.querySelector("[data-speaking-empty]");
     const apply=()=>{
       let visible=0;
@@ -54,7 +55,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       });
       if(empty)empty.hidden=visible>0;
     };
-    [topicSearch,topicLevel,topicStatus].forEach(x=>x.addEventListener(x===topicSearch?"input":"change",apply));
+    [topicSearch,topicLevel,topicStatus,topicSkill].forEach(x=>x.addEventListener(x===topicSearch?"input":"change",apply));
     apply();
   }
   document.querySelectorAll("[data-save-response]").forEach(button=>{
