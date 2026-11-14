@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     const storageKey="jg-speaking-complete-"+key;
     const refresh=()=>{
       let done=false;try{done=localStorage.getItem(storageKey)==="1";}catch(e){}
-      button.textContent=done?"✓ Completed":"Mark this unit complete";
+      button.textContent=done?button.dataset.completedLabel:button.dataset.completeLabel;
       button.setAttribute("aria-pressed",String(done));
       if(feedback)feedback.textContent=done?"Progress saved on this device.":"";
     };
