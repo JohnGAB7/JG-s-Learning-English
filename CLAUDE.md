@@ -83,4 +83,4 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - The Studios page integrates the "Practice Studios" hub JG added on master (commit 3e6c074), translated to English.
 
 ## Deployment
-- GitHub Pages is set to "Deploy from a branch" (master, /docs): the built-in "pages build and deployment" run publishes the site. The custom `pages.yml` workflow failed on every push (it needs Source = GitHub Actions), so its push trigger was removed; it is manual-only. Do not run it.
+- GitHub Pages is set to "Deploy from a branch" (master, **root folder**), so the site lives at https://johngab7.github.io/JG-s-Learning-English/docs/ and the root `index.html` redirects there. If JG switches the Pages folder to /docs, the URL drops "/docs/" and the root redirect becomes unused. The built-in "pages build and deployment" run publishes the site. The custom `pages.yml` workflow failed on every push (it needs Source = GitHub Actions), so its push trigger was removed; it is manual-only. Do not run it.
