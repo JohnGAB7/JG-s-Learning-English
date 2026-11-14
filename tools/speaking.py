@@ -189,6 +189,7 @@ def validate_catalogue(catalogue):
         assert topic["id"] not in seen, f"Duplicate topic ID: {topic['id']}"
         seen.add(topic["id"])
         assert topic["category_id"] in category_ids
+        assert all(isinstance(i, int) and 1 <= i <= 290 for i in topic.get("related_lesson_ids", []))
         assert set(topic["levels"])==set(LEVELS)
         for level,unit in topic["levels"].items():
             assert unit["status"] in {"planned","draft","needs_review","reviewed","published"}
