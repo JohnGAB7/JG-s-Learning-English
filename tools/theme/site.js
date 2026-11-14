@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded",()=>{
 
 /* ---- JG’s Learning English: light/dark theme ------------------------------
  * Le thème initial est posé AVANT la première peinture par un script inline
- * du <head> qui lit `(localStorage.getItem("jg-learning-theme")||localStorage.getItem("ab-theme"))`. Ici on se contente
+ * du <head> qui lit `jg-learning-theme` (avec reprise de l’ancienne clé à la migration). Ici on se contente
  * de câbler la bascule : clic ↔ data-theme ↔ localStorage.
  */
 document.addEventListener("DOMContentLoaded",()=>{
@@ -74,7 +74,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     html.setAttribute("data-theme",t);
     try{localStorage.setItem("jg-learning-theme",t);}catch(e){}
     const metaTheme=document.querySelector('meta[name="theme-color"]');
-    if(metaTheme)metaTheme.setAttribute("content",t==="dark"?"#0f1619":"#f8f6ef");
+    if(metaTheme)metaTheme.setAttribute("content",t==="dark"?"#0D1C1A":"#F7F5EF");
   };
   btns.forEach(b=>{
     b.addEventListener("click",()=>apply(getCurrent()==="dark"?"light":"dark"));
