@@ -18,6 +18,8 @@ import shutil
 import sys
 from pathlib import Path
 
+import validate_lessons  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT.parent / "docs"
 SITE = "JG's Learning English"
@@ -44,6 +46,9 @@ def load(lang):
         mods[name] = m
     base = {n["n"]: n for n in mods["notions_a1_a2"].NOTIONS + mods["notions_b1_c1"].NOTIONS}
     for f in sorted((d / "lessons").glob("*.json")):  # complete lessons (2026-11-14) replace the short ones
+        k = int(f.stem.split("-")[1])
+        if validate_lessons.check("fr", k) or validate_lessons.check("en", k):
+            continue  # not finished or not valid yet in both languages: keep the short version (if any)
         rich = json.loads(f.read_text(encoding="utf-8"))
         assert f.stem == f"{rich['niveau'].lower()}-{rich['n']:03d}", f
         base[rich["n"]] = rich
@@ -465,18 +470,36 @@ def build_review():
     write("review/index.html", page(f"{t('Review', 'Réviser')} — {SITE}", body, 1, "review/", "review/"))
 
 
+def news_card(it):
+    lang_note = " (in French)" if LANG == "en" and (it.get("lang") == "fr" or it.get("todo_en")) else ""
+    return (f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div>'
+            f'<h3{" lang=fr" if LANG == "en" and it.get("todo_en") else ""}>{e(it["titre"])}</h3>'
+            + (f'<p>{e(it["resume"])}</p>' if it.get("resume") else "")
+            + (f'<p class="muted"><strong>{t("Why it matters", "Pourquoi c’est important")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
+            + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source", "Lire la source")} : {e(it["source"])}{lang_note} ↗</a></article>')
+
+
 def build_news():
     items = sorted(NEWS, key=lambda x: x["date"], reverse=True)
     for it in items:
         assert it["pays"] in PAYS and it["url"].startswith("https://"), it
     tabs = f'<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">{t("All", "Tout")}</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
-    cards = "".join(f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div><h3>{e(it["titre"])}</h3>{f'<p>{e(it["resume"])}</p>' if it.get("resume") else ""}{f'<p class="muted"><strong>{t("Why it matters", "Pourquoi c’est important")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else ""}<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source", "Lire la source")} : {e(it["source"])}{" (in French)" if LANG == "en" and it.get("lang") == "fr" else ""} ↗</a></article>' for it in items)
+    days = sorted({it["date"] for it in items}, reverse=True)
+    def section(sel, depth):
+        return (f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="{t("Choose a region", "Choisir une région")}">{tabs}</div><p class="empty-state" data-news-empty hidden>{t("No news for this country yet: it will come with the next editions.", "Pas encore d’actualité pour ce pays : elles arriveront avec les prochaines éditions.")}</p><div class="grid-2">{"".join(news_card(it) for it in sel)}</div>'
+                + f'<p class="muted" style="margin-top:22px"><small>{t("Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.", "Les titres sont de courts résumés ; détails, chiffres et contexte sont dans l’article source. Tu choisis toi-même la région : aucune géolocalisation.")}</small></p>'
+                + f'<p><strong>{t("By day", "Par jour")} :</strong> ' + " · ".join(f'<a class="text-link" href="{"../" * (depth - 1)}{d}/">{date_en(d)}</a>' for d in days) + "</p></div></section>")
     body = (hero_page([t("News", "Actualités")], t("The world, in context", "Le monde, en contexte"), t("The world, and your country.", "Le monde, et ton pays."),
                       t("Important stories from the newsletter, each dated and linked to its source. Choose a tab: “World” for international news, or your country. Your choice is remembered on this device.",
                         "Les grandes actualités de la newsletter, chacune datée et reliée à sa source. Choisis un onglet : « Monde » pour l’international, ou ton pays. Ton choix est retenu sur cet appareil."), 1)
-            + f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="{t("Choose a region", "Choisir une région")}">{tabs}</div><p class="empty-state" data-news-empty hidden>{t("No news for this country yet: it will come with the next editions.", "Pas encore d’actualité pour ce pays : elles arriveront avec les prochaines éditions.")}</p><div class="grid-2">{cards}</div>'
-            + f'<p class="muted" style="margin-top:22px"><small>{t("Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.", "Les titres sont de courts résumés ; détails, chiffres et contexte sont dans l’article source. Tu choisis toi-même la région : aucune géolocalisation.")}</small></p></div></section>')
+            + section(items, 1))
     write("news/index.html", page(f"{t('World and country news', 'Actualités du monde et par pays')} — {SITE}", body, 1, "news/", "news/"))
+    for d in days:
+        sel = [it for it in items if it["date"] == d]
+        body = (f'<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="../../index.html">{t("Home", "Accueil")}</a> / <a href="../index.html">{t("News", "Actualités")}</a> / {date_en(d)}</div>'
+                f'<span class="eyebrow">{t("News of the day", "Les actualités du jour")}</span><h1>{date_en(d)}</h1><p>{t("The stories of this edition, each linked to its source.", "Les actualités de cette édition, chacune reliée à sa source.")}</p></div></section>'
+                + section(sel, 2))
+        write(f"news/{d}/index.html", page(f"{t('News', 'Actualités')} · {date_en(d)} — {SITE}", body, 2, f"news/{d}/", "news/"))
 
 
 def build_about():
