@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT / "data"))
 from notions_a1_a2 import NOTIONS as N1  # noqa: E402
 from notions_b1_c1 import NOTIONS as N2  # noqa: E402
 from programme import NIVEAUX, PAYS  # noqa: E402
+from programme_complet import PROGRAMME  # noqa: E402
 
 NOTIONS = sorted(N1 + N2, key=lambda x: x["n"])
 NIV = {lvl["code"]: lvl for lvl in NIVEAUX}
@@ -89,13 +90,16 @@ def build_library():
         items = "".join(
             f'<a class="lesson-item" data-card data-countries="{n["niveau"].lower()}" href="{lid(n)}/"><span class="lesson-id">{n["niveau"]} · {n["n"]:02d}</span>'
             f'<span><b>{e(n["titre"])}</b><small>{e(n["intro"])}</small></span><span class="lesson-status">Ouvrir →</span></a>' for n in mine)
+        have = {n["n"] for n in mine}
+        todo = [k for k in range(lo, hi + 1) if k not in have]
         soon = "".join(
-            f'<div class="lesson-item is-soon" data-card data-countries="{lvl["code"].lower()}"><span class="lesson-id">{lvl["code"]} · à venir</span><span><b>{e(t)}</b><small>Prochaine notion prévue</small></span><span class="lesson-status">Bientôt</span></div>'
-            for t in lvl["a_venir"][:3])
-        rows.append(f'<section class="library-level" id="{lvl["code"].lower()}"><div class="library-head"><span class="eyebrow">Notions {lo} à {hi}</span><h2>{lvl["code"]} · {EN[lvl["code"]]}</h2><p>{e(lvl["themes"])}</p></div><div class="lesson-list">{items}{soon}</div></section>')
+            f'<div class="lesson-item is-soon" data-card data-countries="{lvl["code"].lower()}"><span class="lesson-id">{lvl["code"]} · {k:02d}</span><span><b>{e(PROGRAMME[k])}</b><small>Leçon en préparation</small></span><span class="lesson-status">Bientôt</span></div>'
+            for k in todo)
+        soon = f'<details class="soon-list"><summary>Voir les {len(todo)} autres notions du programme {lvl["code"]}</summary><div class="lesson-list">{soon}</div></details>' if todo else ""
+        rows.append(f'<section class="library-level" id="{lvl["code"].lower()}"><div class="library-head"><span class="eyebrow">Notions {lo} à {hi}</span><h2>{lvl["code"]} · {EN[lvl["code"]]}</h2><p>{e(lvl["themes"])}</p></div><div class="lesson-list">{items}</div>{soon}</section>')
     opts = "".join(f'<option value="{l["code"].lower()}">{l["code"]}</option>' for l in NIVEAUX)
     body = (f'<section class="page-hero"><div class="inner"><span class="eyebrow">Lesson library</span><h1>Retrouve une notion.<br><em>Reprends où tu veux.</em></h1>'
-            f'<p>{len(NOTIONS)} notions en ligne, avec la même numérotation que dans la lettre « Grandir chaque jour » : A1 = 1 à 40, A2 = 41 à 90, B1 = 91 à 150, B2 = 151 à 220, C1 = 221 à 290.</p></div></section>'
+            f'<p>Le programme complet compte 290 notions, de A1 à C1 ; {len(NOTIONS)} sont déjà en ligne et les autres arrivent au fil des semaines. Même numérotation que dans la lettre « Grandir chaque jour » : A1 = 1 à 40, A2 = 41 à 90, B1 = 91 à 150, B2 = 151 à 220, C1 = 221 à 290.</p></div></section>'
             f'<div class="content-wrap"><div class="toolbar"><input data-search type="search" placeholder="Rechercher une notion (passif, used to, conditionnel…)" aria-label="Rechercher une notion">'
             f'<select data-country aria-label="Filtrer par niveau"><option value="all">Tous les niveaux</option>{opts}</select></div>{"".join(rows)}'
             f'<p class="empty-state">Ces pages sont rédigées pour le site à partir du programme des e-mails, avec la même numérotation. Une erreur ? Réponds simplement à la lettre.</p></div>')

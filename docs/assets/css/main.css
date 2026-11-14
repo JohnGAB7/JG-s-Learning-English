@@ -89,3 +89,4 @@
 @media(max-width:900px){.lesson-layout{grid-template-columns:1fr}.lesson-aside{position:static;order:-1}}
 @media(max-width:600px){.pager{grid-template-columns:1fr}.pager .next{text-align:left}.fc-front{font-size:1.9rem}.lesson-h2{font-size:1.7rem}}
 @media print{.site-header,.footer,.lesson-aside,.pager,.skip-link{display:none!important}body{background:#fff}.page-hero{padding:0!important;background:none!important;color:var(--ink)!important}.lesson-layout{display:block}.answer summary{display:none}}
+.soon-list{margin-top:14px;background:#fff;border:1px dashed var(--line);border-radius:14px;padding:14px 18px}.soon-list summary{cursor:pointer;font-weight:800;color:var(--teal)}.soon-list .lesson-list{margin-top:12px}

@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded",()=>{const toggle=document.querySel
 document.addEventListener("DOMContentLoaded",()=>{
   // Bibliothèque : masquer un niveau vide après filtrage
   const levels=[...document.querySelectorAll(".library-level")];
-  if(levels.length){const upd=()=>setTimeout(()=>levels.forEach(l=>{l.hidden=![...l.querySelectorAll("[data-card]")].some(c=>!c.hidden);}),0);
+  if(levels.length){const upd=()=>setTimeout(()=>levels.forEach(l=>{const q=document.querySelector("[data-search]")?.value.trim();l.querySelectorAll(".soon-list").forEach(d=>{if(q)d.open=true;});l.hidden=![...l.querySelectorAll("[data-card]")].some(c=>!c.hidden);}),0);
     document.querySelector("[data-search]")?.addEventListener("input",upd);document.querySelector("[data-country]")?.addEventListener("change",upd);}
   // Mémo imprimable
   document.querySelectorAll("[data-print]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("details.answer").forEach(d=>d.open=true);window.print();}));
