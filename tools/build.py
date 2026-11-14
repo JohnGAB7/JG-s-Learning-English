@@ -594,6 +594,9 @@ def build_news():
     items = sorted(NEWS, key=lambda x: x["date"], reverse=True)
     for it in items:
         assert it["pays"] in PAYS and it["url"].startswith("https://"), it
+        learning_keys = ("niveau", "vocabulaire", "questions", "question_discussion")
+        if any(it.get(key) for key in learning_keys):
+            assert all(it.get(key) for key in learning_keys) and it.get("resume"), f"Incomplete news learning card: {it.get('titre', 'untitled')}"
     tabs = f'<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">{t("All", "Tout")}</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
     days = sorted({it["date"] for it in items}, reverse=True)
     def section(sel, depth):
