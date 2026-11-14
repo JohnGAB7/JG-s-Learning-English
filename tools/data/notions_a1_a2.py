@@ -289,6 +289,38 @@ NOTIONS = [
  "corrige": ["am reading", "plays", "want (a state verb)", "is snowing"],
  "piege": "Don't use the continuous for a habit: “I go to the gym every day”, not “I am going to the gym every day”."
 },
+{
+ "n": 10, "niveau": "A1", "titre": "Subject and object pronouns",
+ "intro": "Use the right pronoun: the person who does the action, or the person who receives it.",
+ "regle": [
+  "Subject pronouns come before the verb: I, you, he, she, it, we, they: “She calls me every day.”",
+  "Object pronouns come after the verb or after a preposition: me, you, him, her, it, us, them: “I know him.” “This is for them.”",
+  "“You” and “it” are the same in both positions: “You see it. It sees you.”",
+  "Use “it” for things and animals, “they / them” for plural people and things."
+ ],
+ "formule": "I → me · he → him · she → her · we → us · they → them · you / it (no change)",
+ "exemples": [
+  ["I love my parents. I call them every Sunday.", "they → them"],
+  ["Where is Paul? I can't see him.", "he → him"],
+  ["She helps us with our homework.", "we → us"],
+  ["This message is for you.", "after a preposition"]
+ ],
+ "mots": [
+  ["call", "I call her every day.", "to phone someone"],
+  ["help", "Can you help me?", "to make something easier for someone"],
+  ["know", "Do you know him?", "to have met someone before"],
+  ["with", "Come with us!", "together with"],
+  ["for", "This gift is for you.", "intended to be given to"]
+ ],
+ "exercice": [
+  "Complete: My sister lives in Paris. I visit ___ every year.",
+  "Complete: ___ (we) are students.",
+  "Complete: Tom and Lisa are my friends. I like ___ a lot.",
+  "Correct the mistake: Me and my brother play football."
+ ],
+ "corrige": ["her", "We", "them", "My brother and I play football."],
+ "piege": "After a preposition, use the object form: “between you and me”, not “between you and I”."
+},
 # ---------------------------------------------------------------- A2
 {
  "n": 41, "niveau": "A2", "titre": "The past simple: regular verbs",
@@ -576,5 +608,37 @@ NOTIONS = [
  ],
  "corrige": ["will win", "It won't rain tomorrow.", "Will they arrive on time?", "I'll answer it."],
  "piege": "No “to” after will: “I will go”, not “I will to go”. And no -s: “She will come”, not “She will comes”."
+},
+{
+ "n": 50, "niveau": "A2", "titre": "Present continuous for future arrangements",
+ "intro": "Talk about plans that are already fixed: a meeting, a trip, a dinner with a time and a place.",
+ "regle": [
+  "Form: am / is / are + verb-ing, with a future time: “I'm meeting Sarah tomorrow.”",
+  "Use it for arrangements: you have already organised them, often with other people (a date, a ticket, a booking).",
+  "The time word shows it is the future: tonight, tomorrow, on Friday, next week.",
+  "Questions about plans often use it: “What are you doing this weekend?”"
+ ],
+ "formule": "am / is / are + verb-ing + future time",
+ "exemples": [
+  ["I'm seeing the dentist on Tuesday.", "an appointment"],
+  ["We're flying to Toronto next Monday.", "the tickets are booked"],
+  ["What are you doing tonight?", "asking about plans"],
+  ["She isn't coming to the party on Saturday.", "negative"]
+ ],
+ "mots": [
+  ["appointment", "I have an appointment at 10.", "a fixed time to see someone"],
+  ["weekend", "What are you doing this weekend?", "Saturday and Sunday"],
+  ["fly", "We're flying to Rome.", "to travel by plane"],
+  ["book", "I've booked a table.", "to reserve a place, ticket or table"],
+  ["tonight", "I'm working tonight.", "this evening or night"]
+ ],
+ "exercice": [
+  "Complete: I ___ (have) dinner with my parents tonight.",
+  "Ask a friend about their plans for Saturday.",
+  "Make it negative: They are coming tomorrow.",
+  "Choose: (I'm meeting / I meet) the manager at 3 pm tomorrow."
+ ],
+ "corrige": ["am having", "What are you doing on Saturday?", "They aren't coming tomorrow.", "I'm meeting (a fixed arrangement)"],
+ "piege": "Don't forget the future time word: “I'm working tomorrow” is a plan; “I'm working” alone means now."
 },
 ]

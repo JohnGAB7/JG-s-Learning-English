@@ -227,6 +227,38 @@ NOTIONS = [
  "corrige": ["had known … would have invited", "hadn't lost … wouldn't have got lost", "If I had seen the sign, I would have stopped.", "If I had known, I would have come."],
  "piege": "Never use “would have” in the if-clause: “If I had known”, not “If I would have known”."
 },
+{
+ "n": 98, "niveau": "B1", "titre": "I wish / if only",
+ "intro": "Say that you want a situation to be different, now or in the past.",
+ "regle": [
+  "A wish about the present: wish + past simple: “I wish I had more time” (but I don't).",
+  "With “be”, “were” is common for every person, especially in writing: “I wish I were taller.”",
+  "A regret about the past: wish + past perfect: “I wish I had studied harder” (but I didn't).",
+  "“If only” has the same meaning, but it is stronger and more emotional: “If only I had listened to you!”"
+ ],
+ "formule": "wish / if only + past simple (now) · wish / if only + past perfect (past)",
+ "exemples": [
+  ["I wish I lived closer to my family.", "present situation I don't like"],
+  ["I wish I could speak Spanish.", "could: an ability I don't have"],
+  ["She wishes she hadn't sold her car.", "regret about the past"],
+  ["If only we had more money!", "a strong wish"]
+ ],
+ "mots": [
+  ["wish", "I wish it were Friday.", "to want something that is not true now"],
+  ["regret", "I regret saying that.", "to feel sorry about something you did"],
+  ["closer", "I wish I lived closer.", "at a smaller distance"],
+  ["if only", "If only I knew the answer!", "a stronger way to say I wish"],
+  ["listen", "I wish I had listened.", "to pay attention to what someone says"]
+ ],
+ "exercice": [
+  "Complete: I don't have a car. I wish I ___ a car.",
+  "Complete: I didn't go to the concert. I wish I ___ to the concert.",
+  "Complete: I can't swim. I wish I ___ swim.",
+  "Rewrite with “if only”: I'm sorry I didn't call her."
+ ],
+ "corrige": ["had", "had gone", "could", "If only I had called her!"],
+ "piege": "Don't use the present after wish: “I wish I had more time”, not “I wish I have more time”."
+},
 # ---------------------------------------------------------------- B2
 {
  "n": 151, "niveau": "B2", "titre": "The passive voice",
@@ -485,6 +517,38 @@ NOTIONS = [
  "corrige": ["hadn't missed … would be", "were (was) … wouldn't have broken", "If I had learnt to drive, I could (would be able to) drive now.", "Mixed: past cause (had studied), present result (would be)."],
  "piege": "Check the time of each half separately: the if-clause and the result can belong to different times, so their forms can differ."
 },
+{
+ "n": 159, "niveau": "B2", "titre": "Wish + would / past perfect",
+ "intro": "Complain politely about other people's behaviour, and express regrets about the past with nuance.",
+ "regle": [
+  "Wish + would + base verb: you want someone (or something) to change their behaviour, often with irritation: “I wish you would stop interrupting me.”",
+  "It is used for actions others control, not for yourself: “I wish I would…” is wrong. Say “I wish I could…”.",
+  "Wish + past perfect: a regret about something that happened or didn't happen: “I wish we had left earlier.”",
+  "Compare: “I wish it would stop raining” (I want a change) / “I wish it wasn't raining” (I don't like the present situation)."
+ ],
+ "formule": "wish + someone + would + base (behaviour) · wish + had + past participle (past regret)",
+ "exemples": [
+  ["I wish my neighbours would turn the music down.", "irritation about behaviour"],
+  ["I wish you wouldn't leave your shoes in the hall.", "wouldn't: please stop"],
+  ["He wishes he had accepted the job offer.", "past regret"],
+  ["I wish the bus would come!", "impatience"]
+ ],
+ "mots": [
+  ["interrupt", "Please don't interrupt me.", "to stop someone while they are speaking"],
+  ["turn down", "Turn the music down, please.", "to reduce the volume"],
+  ["neighbour", "Our neighbours are very noisy.", "a person who lives next to you"],
+  ["accept", "She accepted the offer.", "to say yes to something offered"],
+  ["complain", "He always complains about the weather.", "to say you are unhappy about something"]
+ ],
+ "exercice": [
+  "Complete (irritation): My colleague always arrives late. I wish he ___ on time.",
+  "Complete (past regret): I didn't take the photo. I wish I ___ it.",
+  "Choose: I wish I (would / could) understand him.",
+  "Complete: It has rained for days. I wish it ___ stop."
+ ],
+ "corrige": ["would arrive", "had taken", "could (not “would” for yourself)", "would"],
+ "piege": "“Wish + would” can sound like criticism. With a boss or a client, prefer a request: “Could you…?”"
+},
 # ---------------------------------------------------------------- C1
 {
  "n": 221, "niveau": "C1", "titre": "Idioms at work",
@@ -519,7 +583,40 @@ NOTIONS = [
  "piege": "Don't overuse idioms in an interview: one or two in the right place sound natural; a flood of them sounds memorised."
 },
 {
- "n": 222, "niveau": "C1", "titre": "Idioms for negotiation",
+ "n": 222, "niveau": "C1", "titre": "Hedging: the language of caution",
+ "intro": "Soften your claims so that they sound careful, fair and professional, as in reports, academic writing and diplomatic emails.",
+ "regle": [
+  "Hedging means not stating something as 100% certain. It protects you when the evidence is limited and makes your tone more measured.",
+  "Modal verbs: may, might, could: “This may explain the drop in sales.”",
+  "Verbs that soften: appear to, seem to, tend to, suggest: “The results appear to confirm the trend.” “Customers tend to prefer shorter contracts.”",
+  "Adjectives, adverbs and phrases: likely, possibly, arguably, to some extent, in some cases: “It is likely that prices will rise.” “This is arguably the best option.”",
+  "Don't stack too many hedges in one sentence: “It might possibly perhaps suggest…” sounds weak. One or two are enough."
+ ],
+ "formule": "may / might / could · appear to / seem to / tend to · suggest · likely · arguably · to some extent",
+ "exemples": [
+  ["The data suggest that remote work may increase productivity.", "suggest + may"],
+  ["Younger customers tend to switch providers more often.", "tend to: a general pattern"],
+  ["This is arguably the most important reform of the decade.", "arguably: a claim open to debate"],
+  ["The new policy has, to some extent, reduced costs.", "to some extent: partly"]
+ ],
+ "mots": [
+  ["arguably", "It is arguably the best solution.", "it can be argued (but others may disagree)"],
+  ["tend", "Prices tend to rise in winter.", "to usually behave in a certain way"],
+  ["appear", "The figures appear to be correct.", "to seem, based on what you can see"],
+  ["likely", "It is likely to rain.", "probable; expected to happen"],
+  ["extent", "To some extent, I agree.", "the degree to which something is true"]
+ ],
+ "exercice": [
+  "Soften this claim with “may”: This change will reduce costs.",
+  "Rewrite with “tend to”: Small companies usually react faster.",
+  "Rewrite with “appear to”: The results confirm our hypothesis.",
+  "Remove the extra hedges: It might possibly perhaps be a good idea."
+ ],
+ "corrige": ["This change may reduce costs.", "Small companies tend to react faster.", "The results appear to confirm our hypothesis.", "It might be a good idea. (or: It could be a good idea.)"],
+ "piege": "Hedging is not being vague: keep the claim precise and soften only how sure you are. “Sales may fall by about 5%” is hedged and precise."
+},
+{
+ "n": 223, "niveau": "C1", "titre": "Idioms for negotiation",
  "intro": "Understand and use the expressions people rely on when they bargain, compromise and close a deal.",
  "regle": [
   "Negotiation idioms often describe positions and movement: meet halfway, give ground, hold firm, a sticking point.",

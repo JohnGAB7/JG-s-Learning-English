@@ -75,8 +75,8 @@ B2 = [  # 151-220: nuance and argument
  "Connected speech and fast spoken English", "Understanding a podcast", "Understanding a lecture", "Reading a long text", "B2 review and check",
 ]
 C1 = [  # 221-290: precision and flexibility
- "Idioms at work", "Idioms for negotiation", "Everyday idioms", "Formal register in writing",
- "Academic collocations", "The language of research papers", "Advanced hedging", "Discourse markers in speech",
+ "Idioms at work", "Hedging: the language of caution", "Idioms for negotiation", "Everyday idioms",
+ "Formal register in writing", "Academic collocations", "The language of research papers", "Discourse markers in speech",
  "Stylistic inversion", "Advanced cleft sentences", "Fronting", "Advanced ellipsis", "The subjunctive (I suggest he be…)",
  "Tense and aspect: fine nuances", "Modality: fine nuances", "Reporting verbs and their nuance (claim, argue, concede)",
  "Participles and absolute clauses (Weather permitting…)", "Nominalisation in academic writing", "Connotation and word choice",
