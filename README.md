@@ -55,3 +55,9 @@ Ajouter une leçon ou une actualité : modifier `tools/data/`, puis `python3 too
 ## Repository status
 
 Initial scaffold. Content and deployment are to be completed in stages.
+
+## Brand assets
+- docs/assets/brand/mark-dark.svg: circular mark for dark surfaces (footer).
+- docs/assets/brand/mark-light.svg: circular mark for light surfaces (header).
+- docs/assets/brand/favicon.svg: compact browser-tab icon.
+The mark combines an open book, a speech bubble and a rising gold stroke: learning, speaking and steady progress. Palette: deep teal #123B3A, warm ivory #F7F4EA, sage #AFC8B1, muted gold #D8AD62.
