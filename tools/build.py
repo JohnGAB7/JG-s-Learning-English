@@ -65,12 +65,12 @@ def page(title, body, depth, current="", tag="FR / EN", desc=""):
     links = "".join(f'<a href="{up}{h}"{" aria-current=\"page\"" if h == current else ""}>{l}</a>' for h, l in NAV)
     foot = "".join(f'<a href="{up}{h}">{l}</a>' for h, l in NAV)
     return (f'<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<meta name="description" content="{e(desc or "Apprendre l’anglais de A1 à C1 avec JG’s Learning English.")}"><title>{e(title)}</title>'
+            f'<meta name="description" content="{e(desc or "Apprendre l’anglais de A1 à C1 avec JG’s Learning English.")}"><meta name="theme-color" content="#123B3A"><link rel="icon" type="image/svg+xml" href="{up}assets/brand/favicon.svg"><title>{e(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/css/main.css"></head>\n<body><a class="skip-link" href="#main">Aller au contenu</a>'
-            f'<header class="site-header"><div class="nav-wrap"><a class="brand" href="{up}index.html"><span class="brand-mark">J<span>·</span></span><span class="brand-name">JG\'S<br><b>LEARNING ENGLISH</b></span></a>'
+            f'<header class="site-header"><div class="nav-wrap"><a class="brand" href="{up}index.html"><img class="brand-symbol" src="{up}assets/brand/mark-light.svg" alt="" width="44" height="44"><span class="brand-name">JG\'S<br><b>LEARNING ENGLISH</b></span></a>'
             f'<nav class="nav-links">{links}</nav><div class="nav-actions"><span class="language-tag">{e(tag)}</span><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div></div></header>\n'
             f'<main id="main">{body}</main>\n'
-            f'<footer class="footer"><div class="footer-top"><a class="brand brand-footer" href="{up}index.html"><span class="brand-mark">J<span>·</span></span><span class="brand-name">JG\'S<br><b>LEARNING ENGLISH</b></span></a>'
+            f'<footer class="footer"><div class="footer-top"><a class="brand brand-footer" href="{up}index.html"><img class="brand-symbol" src="{up}assets/brand/mark-dark.svg" alt="" width="44" height="44"><span class="brand-name">JG\'S<br><b>LEARNING ENGLISH</b></span></a>'
             f'<p>Learn with purpose.<br>Understand the world.</p><nav>{foot}</nav></div><div class="footer-bottom"><span>© 2026 JG\'s Learning English</span><span>Contenus rédigés avec l’aide de l’IA Claude.</span></div></footer>'
             f'<script src="{up}assets/js/site.js" defer></script></body></html>\n')
 
