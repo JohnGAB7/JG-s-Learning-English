@@ -29,31 +29,37 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 - Lesson data stored separately from page templates.
 - News stored as structured records with publication date, country tags and source URLs.
 - Country selection is a client-side filter, not a geolocation feature.
-- GitHub Pages deployment from the `docs/` directory on `main` (after repository visibility and Pages settings are configured).
+- GitHub Pages serves the `docs/` directory of `master` ("Deploy from a branch"). The custom workflow in `.github/workflows/pages.yml` is manual-only.
 
 ## Content quality
 
-- Learner-facing explanations primarily in French at beginner levels; increase English immersion progressively.
+- The whole site is in English (immersive), explanations included: short, simple sentences at A1–A2, richer language from B1. Decision of JG, 2026-11-14.
 - Every vocabulary item includes a Cambridge Dictionary UK/US pronunciation link where available.
 - Every news item must cite a reliable original source and show its publication date and relevant geography.
 - Clearly label editorial context separately from reported facts.
 - No fake live news, no fabricated links, and no implication that the news feed updates automatically unless a verified data pipeline exists.
 
-## Plan du site (où va chaque chose)
-| Espace | Adresse | Contenu | Source |
+## Site map
+| Area | Path | Content | Source |
 |---|---|---|---|
-| Accueil | `docs/index.html` | présentation, accès aux espaces | généré (`tools/build.py`) |
-| Parcours | `docs/parcours/` | programme complet A1-C1 par compétence | `tools/data/espaces.py`, `programme_complet.py` |
-| Parler | `docs/parler/` | situations de la vie courante, vidéos à imiter, shadowing | `tools/data/espaces.py` (vidéos à ajouter) |
-| Leçons | `docs/lecons/<niveau>-<numéro>/` | une page par notion de grammaire / vocabulaire | `tools/data/notions_*.py` |
-| Réviser | `docs/reviser/` | cartes de vocabulaire, liens EF SET, Cambridge, Anki | généré depuis les leçons |
-| Actualités | `docs/actualites/` | monde + filtre pays, chaque fait avec sa source | `tools/data/actualites.json` |
-| À propos | `docs/a-propos/` | méthode, engagements | généré (`tools/build.py`) |
+| Home | `docs/index.html` | overview, workshops, levels | `tools/build.py` |
+| Path | `docs/path/` | full A1–C1 programme by skill | `tools/data/espaces.py`, `programme_complet.py` |
+| Speak | `docs/speak/` | real-life topics, videos to imitate, shadowing | `tools/data/espaces.py` (videos to add) |
+| Lessons | `docs/lessons/<level>-<number>/` | one page per lesson, e.g. `lessons/b1-096/` | `tools/data/notions_*.py` |
+| Studios | `docs/studios/` | the six practice studios | `tools/data/espaces.py` (`ATELIERS`) |
+| Review | `docs/review/` | flip cards for every lesson word | built from the lessons |
+| News | `docs/news/` | world + country tabs, each item sourced | `tools/data/actualites.json` |
+| About | `docs/about/` | method, commitments | `tools/build.py` |
 
-Toutes les pages sont générées : ne pas les modifier à la main. Le design reprend celui d'Actu-Basics (`tools/theme/`, copié tel quel) ; les ajouts propres au site sont dans `tools/extra.css` et `tools/extra.js`.
+Every page is generated: never edit `docs/` by hand. Add a lesson or a news item in `tools/data/`, then run `python3 tools/build.py`.
 
-Ajouter une leçon ou une actualité : modifier `tools/data/`, puis `python3 tools/build.py`.
+## Visual identity
+- **All colours live in `tools/palette.css`** (`:root` variables): Forest Green `#173A36`, Ivory `#F7F5EF`, Soft Gold `#C9A96E`, Sage Green `#A8B8A2`, Deep Teal `#315C57`, Warm White `#FFFEFA`, Charcoal `#292D2B`, Muted Grey `#777D77`.
+- Workshop colours: Listening Studio `#7896A8`, Pronunciation Lab `#B97858`, Reading Room `#8FA58A`, Writing Workshop `#B98268`, Vocabulary & Expressions `#C9A96E`, Memory & Review `#547F80` (`--ws-*`). Use them through `data-ws="<key>"`, never as raw hex.
+- Forest green + ivory are the base; gold is for accents only; text and buttons must keep WCAG AA contrast.
+- The theme files in `tools/theme/` come from Actu-Basics unchanged; the build rewrites their hard-coded colours to palette variables (`COLOUR_MAP` in `tools/build.py`).
+- Logos: originals in `assets/brand/`; web sizes and favicon (dark logo) in `tools/brand/`. Light logo on light theme, dark logo on dark theme.
 
 ## Repository status
 
-Initial scaffold. Content and deployment are to be completed in stages.
+30 lessons online (A1 1–8, A2 41–48, B1 91–96, B2 151–157, C1 221); 260 lessons listed as coming soon.

@@ -6,7 +6,7 @@
 @page { margin: 18mm 14mm; }
 
 body {
-  background: #fff !important;
+  background:var(--surface) !important;
   color: #000 !important;
   font: 11pt/1.45 "Fraunces", Georgia, "Times New Roman", serif !important;
 }

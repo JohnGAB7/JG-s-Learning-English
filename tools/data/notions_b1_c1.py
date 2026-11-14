@@ -1,456 +1,457 @@
-# Notions B1, B2 et C1.
+# B1, B2 and C1 lessons, written in English (the whole site is English-only).
+# Same fields as notions_a1_a2.py.
 
 NOTIONS = [
 # ---------------------------------------------------------------- B1
 {
- "n": 91, "niveau": "B1", "titre": "Le present perfect",
- "intro": "Relier le passé au présent : une expérience, un résultat visible, une durée qui continue.",
+ "n": 91, "niveau": "B1", "titre": "The present perfect",
+ "intro": "Connect the past to the present: an experience, a result you can see now, a period that is still going on.",
  "regle": [
-  "Forme : have / has + participe passé : I have worked, she has finished.",
-  "Expérience (sans date) : « I've been to Canada twice. »",
-  "Résultat présent : « I've lost my keys » (je ne les ai toujours pas).",
-  "Durée jusqu'à maintenant, avec for (durée) ou since (point de départ) : « I've lived here for three years / since 2023. »",
-  "Avec une date ou un moment passé précis (yesterday, in 2020, last week), on utilise le prétérit, pas le present perfect."
+  "Form: have / has + past participle: I have worked, she has finished.",
+  "Experience (no date): “I've been to Canada twice.”",
+  "Present result: “I've lost my keys” (I still don't have them).",
+  "A period up to now, with for (a length of time) or since (a starting point): “I've lived here for three years / since 2023.”",
+  "With a finished time (yesterday, in 2020, last week), use the past simple, not the present perfect."
  ],
- "formule": "have / has + participe passé · for + durée · since + point de départ",
+ "formule": "have / has + past participle · for + length of time · since + starting point",
  "exemples": [
-  ["I've worked as an actuary since 2024.", "Je travaille comme actuaire depuis 2024."],
-  ["Have you ever been to Toronto?", "Es-tu déjà allé à Toronto ?"],
-  ["She has just sent the report.", "Elle vient d'envoyer le rapport."],
-  ["We haven't finished yet.", "Nous n'avons pas encore fini."]
+  ["I've worked as an actuary since 2024.", "a period that continues now"],
+  ["Have you ever been to Toronto?", "experience: ever"],
+  ["She has just sent the report.", "a very recent action: just"],
+  ["We haven't finished yet.", "not … yet: expected, but not done"]
  ],
  "mots": [
-  ["already", "I've already done it.", "déjà"],
-  ["yet", "Have you finished yet?", "déjà (question) / pas encore (négation)"],
-  ["just", "She's just arrived.", "venir de"],
-  ["ever", "Have you ever been to Canada?", "déjà (au cours de ta vie)"],
-  ["since", "since January", "depuis (point de départ)"]
+  ["already", "I've already done it.", "before now, sooner than expected"],
+  ["yet", "Have you finished yet?", "up to now (in questions and negatives)"],
+  ["just", "She's just arrived.", "a very short time ago"],
+  ["ever", "Have you ever been to Canada?", "at any time in your life"],
+  ["since", "since January", "from a point in the past until now"]
  ],
  "exercice": [
-  "Complète : I ___ (live) in Belgium for five years.",
-  "Choisis : I (have seen / saw) her yesterday.",
-  "Complète avec for ou since : She has worked here ___ 2021.",
-  "Traduis : As-tu déjà mangé du sirop d'érable ?"
+  "Complete: I ___ (live) in Belgium for five years.",
+  "Choose: I (have seen / saw) her yesterday.",
+  "Complete with for or since: She has worked here ___ 2021.",
+  "Ask a friend about their experience of maple syrup (eat)."
  ],
- "corrige": ["have lived", "saw (date précise : yesterday)", "since", "Have you ever eaten maple syrup?"],
- "piege": "« Depuis » se traduit par un present perfect, pas par un présent : « I've been here since Monday », jamais « I am here since Monday »."
+ "corrige": ["have lived", "saw (a finished time: yesterday)", "since", "Have you ever eaten maple syrup?"],
+ "piege": "For a situation that started in the past and continues, use the present perfect, not the present: “I've been here since Monday”, never “I am here since Monday”."
 },
 {
- "n": 92, "niveau": "B1", "titre": "Le present perfect continu",
- "intro": "Insister sur la durée d'une activité qui a commencé dans le passé et dure encore (ou vient de s'arrêter).",
+ "n": 92, "niveau": "B1", "titre": "The present perfect continuous",
+ "intro": "Focus on how long an activity has been going on, when it started in the past and is still happening (or has just stopped).",
  "regle": [
-  "Forme : have / has been + verbe-ing : I've been studying.",
-  "On insiste sur l'activité et sa durée : « I've been learning English for two years. »",
-  "Une activité récente dont on voit les traces : « You look tired. — I've been running. »",
-  "Avec un résultat chiffré ou terminé, on revient au present perfect simple : « I've written three reports » (et non « have been writing three reports »)."
+  "Form: have / has been + verb-ing: I've been studying.",
+  "It stresses the activity and its duration: “I've been learning English for two years.”",
+  "A recent activity with visible effects: “You look tired. — I've been running.”",
+  "For a result with a number, or a finished result, go back to the present perfect simple: “I've written three reports” (not “have been writing three reports”)."
  ],
- "formule": "have / has been + verbe-ing (+ for / since)",
+ "formule": "have / has been + verb-ing (+ for / since)",
  "exemples": [
-  ["I've been working on this model all morning.", "Je travaille sur ce modèle depuis ce matin."],
-  ["How long have you been learning English?", "Depuis combien de temps apprends-tu l'anglais ?"],
-  ["It's been raining since Monday.", "Il pleut depuis lundi."],
-  ["She's been waiting for an answer for weeks.", "Elle attend une réponse depuis des semaines."]
+  ["I've been working on this model all morning.", "duration of an activity"],
+  ["How long have you been learning English?", "question about duration"],
+  ["It's been raining since Monday.", "still happening"],
+  ["She's been waiting for an answer for weeks.", "a long, ongoing wait"]
  ],
  "mots": [
-  ["how long", "How long have you been waiting?", "depuis combien de temps"],
-  ["all day", "I've been working all day.", "toute la journée"],
-  ["lately", "I've been feeling tired lately.", "ces derniers temps"],
-  ["recently", "What have you been doing recently?", "récemment"],
-  ["wait for", "waiting for an answer", "attendre (quelqu'un, quelque chose)"]
+  ["how long", "How long have you been waiting?", "used to ask about duration"],
+  ["all day", "I've been working all day.", "for the whole day"],
+  ["lately", "I've been feeling tired lately.", "in the recent period"],
+  ["recently", "What have you been doing recently?", "not long ago"],
+  ["wait for", "waiting for an answer", "to stay until someone or something comes"]
  ],
  "exercice": [
-  "Complète : She ___ (study) for three hours.",
-  "Choisis : I (have been reading / have read) two books this month.",
-  "Pose la question (durée) : you / wait",
-  "Corrige : I am working here since 2023."
+  "Complete: She ___ (study) for three hours.",
+  "Choose: I (have been reading / have read) two books this month.",
+  "Make a duration question: you / wait",
+  "Correct the mistake: I am working here since 2023."
  ],
- "corrige": ["has been studying", "have read (résultat chiffré)", "How long have you been waiting?", "I have been working here since 2023. (ou I have worked here since 2023.)"],
- "piege": "Les verbes d'état (know, like, own, believe) restent au present perfect simple : « I've known her for years », pas « I've been knowing »."
+ "corrige": ["has been studying", "have read (a result with a number)", "How long have you been waiting?", "I have been working here since 2023. (or: I have worked here since 2023.)"],
+ "piege": "State verbs (know, like, own, believe) stay in the present perfect simple: “I've known her for years”, not “I've been knowing”."
 },
 {
- "n": 93, "niveau": "B1", "titre": "Le past perfect",
- "intro": "Le « passé du passé » : une action antérieure à un autre moment passé.",
+ "n": 93, "niveau": "B1", "titre": "The past perfect",
+ "intro": "The “past before the past”: an action that happened before another moment in the past.",
  "regle": [
-  "Forme : had + participe passé, à toutes les personnes : I had left, she had finished.",
-  "Il montre qu'une action a eu lieu AVANT une autre action passée : « When I arrived, the meeting had started. »",
-  "Mots fréquents : already, before, after, by the time, never … before.",
-  "Si l'ordre est évident (after, before), le prétérit seul est souvent possible."
+  "Form: had + past participle, for every person: I had left, she had finished.",
+  "It shows that one action happened BEFORE another past action: “When I arrived, the meeting had started.”",
+  "Common words: already, before, after, by the time, never … before.",
+  "When the order is obvious (after, before), the past simple alone is often possible."
  ],
- "formule": "had + participe passé (action 1) … prétérit (action 2)",
+ "formule": "had + past participle (action 1) … past simple (action 2)",
  "exemples": [
-  ["When I arrived, the train had already left.", "Quand je suis arrivé, le train était déjà parti."],
-  ["She had never seen snow before she moved to Ottawa.", "Elle n'avait jamais vu de neige avant de s'installer à Ottawa."],
-  ["By the time we finished, everyone had gone home.", "Quand nous avons fini, tout le monde était rentré."]
+  ["When I arrived, the train had already left.", "the train left first"],
+  ["She had never seen snow before she moved to Ottawa.", "experience before a past moment"],
+  ["By the time we finished, everyone had gone home.", "by the time + past simple"]
  ],
  "mots": [
-  ["by the time", "by the time I arrived", "au moment où, d'ici à ce que"],
-  ["already", "It had already started.", "déjà"],
-  ["before", "I had never done it before.", "auparavant, avant"],
-  ["realise", "I realised I had forgotten my passport.", "se rendre compte"],
-  ["forget", "I had forgotten.", "oublier (forgotten)"]
+  ["by the time", "by the time I arrived", "not later than the moment when"],
+  ["already", "It had already started.", "before that moment"],
+  ["before", "I had never done it before.", "at an earlier time"],
+  ["realise", "I realised I had forgotten my passport.", "to suddenly understand or notice"],
+  ["forget", "I had forgotten.", "to not remember; past participle: forgotten"]
  ],
  "exercice": [
-  "Complète : When we got to the cinema, the film ___ (start).",
-  "Complète : She was nervous because she ___ never ___ (fly) before.",
-  "Relie avec « after » : He finished his work. He went home.",
-  "Choisis : I (had lost / lost) my keys, so I couldn't get in."
+  "Complete: When we got to the cinema, the film ___ (start).",
+  "Complete: She was nervous because she ___ never ___ (fly) before.",
+  "Join with “after”: He finished his work. He went home.",
+  "Choose: I (had lost / lost) my keys, so I couldn't get in."
  ],
  "corrige": ["had started", "had … flown", "After he had finished his work, he went home.", "had lost"],
- "piege": "« I'd » peut vouloir dire I had (I'd left) ou I would (I'd leave). La forme du verbe qui suit tranche : participe passé = had, base = would."
+ "piege": "“I'd” can mean I had (I'd left) or I would (I'd leave). The next verb tells you: past participle = had, base verb = would."
 },
 {
- "n": 94, "niveau": "B1", "titre": "« Will » ou « be going to » ?",
- "intro": "Choisir la bonne forme du futur selon que la décision est prise maintenant ou à l'avance.",
+ "n": 94, "niveau": "B1", "titre": "“Will” or “be going to”?",
+ "intro": "Choose the right future form: is the decision made now, or was it made before?",
  "regle": [
-  "Will + base : décision prise au moment où l'on parle (« I'll answer it »), promesse, offre, prédiction d'opinion (« I think it will work »).",
-  "Be going to + base : projet déjà décidé (« I'm going to apply in March ») ou prédiction fondée sur un indice visible.",
-  "Présent continu : rendez-vous fixé (« I'm meeting the recruiter on Monday »).",
-  "Négation : won't (= will not)."
+  "Will + base verb: a decision made at the moment of speaking (“I'll answer it”), a promise, an offer, a prediction based on opinion (“I think it will work”).",
+  "Be going to + base verb: a plan already decided (“I'm going to apply in March”) or a prediction based on visible evidence.",
+  "Present continuous: a fixed arrangement (“I'm meeting the recruiter on Monday”).",
+  "Negative: won't (= will not)."
  ],
- "formule": "décision sur le moment → will · projet décidé → be going to · rendez-vous → présent continu",
+ "formule": "decision now → will · plan already made → be going to · arrangement → present continuous",
  "exemples": [
-  ["The phone's ringing. — I'll get it.", "Le téléphone sonne. — J'y vais."],
-  ["I'm going to take the IELTS next year.", "Je vais passer l'IELTS l'an prochain."],
-  ["Don't worry, I won't tell anyone.", "Ne t'inquiète pas, je ne le dirai à personne."],
-  ["I think prices will rise.", "Je pense que les prix vont augmenter."]
+  ["The phone's ringing. — I'll get it.", "a decision made now"],
+  ["I'm going to take the IELTS next year.", "a plan"],
+  ["Don't worry, I won't tell anyone.", "a promise"],
+  ["I think prices will rise.", "an opinion about the future"]
  ],
  "mots": [
-  ["promise", "I promise I'll call.", "promettre"],
-  ["probably", "It will probably rain.", "probablement"],
-  ["intend", "I intend to apply.", "avoir l'intention de"],
-  ["rise", "Prices will rise.", "augmenter, monter"],
-  ["get", "I'll get it.", "aller chercher, répondre (au téléphone)"]
+  ["promise", "I promise I'll call.", "to say that you will certainly do something"],
+  ["probably", "It will probably rain.", "very likely"],
+  ["intend", "I intend to apply.", "to have a plan to do something"],
+  ["rise", "Prices will rise.", "to go up"],
+  ["get", "I'll get it.", "to answer (the phone or the door)"]
  ],
  "exercice": [
-  "Choisis : — We've run out of milk. — Oh, I (will / am going to) buy some.",
-  "Choisis : I've decided. I (will / am going to) learn Spanish.",
-  "Choisis : Look at that car! It (will / is going to) crash!",
-  "Traduis : Je pense qu'il réussira."
+  "Choose: — We've run out of milk. — Oh, I (will / am going to) buy some.",
+  "Choose: I've decided. I (will / am going to) learn Spanish.",
+  "Choose: Look at that car! It (will / is going to) crash!",
+  "Give your opinion with “think” and “succeed”: about him."
  ],
- "corrige": ["will (décision sur le moment)", "am going to (décision déjà prise)", "is going to (indice visible)", "I think he will succeed. (I think he'll pass, pour un examen)"],
- "piege": "Pas de « will » après when, if, as soon as, until quand on parle du futur : « When I arrive, I'll call you », pas « When I will arrive »."
+ "corrige": ["will (a decision made now)", "am going to (a decision already made)", "is going to (visible evidence)", "I think he will succeed."],
+ "piege": "No “will” after when, if, as soon as, until when you talk about the future: “When I arrive, I'll call you”, not “When I will arrive”."
 },
 {
- "n": 95, "niveau": "B1", "titre": "Le premier conditionnel",
- "intro": "Parler d'une condition réelle ou probable dans le futur et de sa conséquence.",
+ "n": 95, "niveau": "B1", "titre": "The first conditional",
+ "intro": "Talk about a real or likely condition in the future and its result.",
  "regle": [
-  "Forme : If + présent simple, will + base : « If it rains, I'll stay home. »",
-  "Pas de « will » dans la partie en if : « If you call me », jamais « If you will call me ».",
-  "La même règle vaut après when, as soon as, until, unless : « As soon as I arrive, I'll text you. »",
-  "Unless = if … not (à moins que) : « I won't go unless you come » = « I won't go if you don't come »."
+  "Form: If + present simple, will + base verb: “If it rains, I'll stay home.”",
+  "No “will” in the if-clause: “If you call me”, never “If you will call me”.",
+  "The same rule applies after when, as soon as, until, unless: “As soon as I arrive, I'll text you.”",
+  "Unless = if … not: “I won't go unless you come” = “I won't go if you don't come”."
  ],
- "formule": "If + présent simple, will + base · unless = if … not",
+ "formule": "If + present simple, will + base · unless = if … not",
  "exemples": [
-  ["If I pass the exam, I'll apply in Toronto.", "Si je réussis l'examen, je postulerai à Toronto."],
-  ["If you don't hurry, you'll miss the bus.", "Si tu ne te dépêches pas, tu vas rater le bus."],
-  ["I'll call you as soon as I land.", "Je t'appellerai dès que j'atterris."],
-  ["They won't sign unless the price drops.", "Ils ne signeront pas à moins que le prix baisse."]
+  ["If I pass the exam, I'll apply in Toronto.", "a real possibility"],
+  ["If you don't hurry, you'll miss the bus.", "a warning"],
+  ["I'll call you as soon as I land.", "as soon as + present"],
+  ["They won't sign unless the price drops.", "unless = if … not"]
  ],
  "mots": [
-  ["unless", "unless you hurry", "à moins que"],
-  ["as soon as", "as soon as I arrive", "dès que"],
-  ["miss", "You'll miss the train.", "rater, manquer"],
-  ["hurry", "Hurry up!", "se dépêcher"],
-  ["offer", "If they make an offer, I'll accept.", "l'offre, proposer"]
+  ["unless", "unless you hurry", "except if"],
+  ["as soon as", "as soon as I arrive", "immediately when"],
+  ["miss", "You'll miss the train.", "to be too late for something"],
+  ["hurry", "Hurry up!", "to move or act quickly"],
+  ["offer", "If they make an offer, I'll accept.", "a proposal, for example of a job or a price"]
  ],
  "exercice": [
-  "Complète : If it ___ (be) sunny tomorrow, we ___ (go) to the park.",
-  "Corrige : If you will study, you will pass.",
-  "Réécris avec unless : If you don't practise, you won't improve.",
-  "Complète : I'll wait here until you ___ (come) back."
+  "Complete: If it ___ (be) sunny tomorrow, we ___ (go) to the park.",
+  "Correct the mistake: If you will study, you will pass.",
+  "Rewrite with unless: If you don't practise, you won't improve.",
+  "Complete: I'll wait here until you ___ (come) back."
  ],
  "corrige": ["is … will go", "If you study, you will pass.", "Unless you practise, you won't improve.", "come"],
- "piege": "« Quand » + futur en français devient un présent en anglais : « Quand je serai au Canada » = « When I am in Canada »."
+ "piege": "After “when” about the future, English uses the present: “When I am in Canada, I'll visit you”, not “When I will be in Canada”."
 },
 {
- "n": 96, "niveau": "B1", "titre": "Le deuxième conditionnel",
- "intro": "Imaginer une situation irréelle ou peu probable, au présent ou au futur.",
+ "n": 96, "niveau": "B1", "titre": "The second conditional",
+ "intro": "Imagine an unreal or unlikely situation, in the present or the future.",
  "regle": [
-  "Forme : If + prétérit, would + base : « If I had more time, I would learn Spanish. »",
-  "Le prétérit ne parle pas du passé ici : il marque l'irréel (« si j'avais » en français).",
-  "Avec to be, on peut utiliser « were » à toutes les personnes, surtout à l'écrit : « If I were you, I'd accept. »",
-  "Could ou might peuvent remplacer would : « If I knew the answer, I could help you. »"
+  "Form: If + past simple, would + base verb: “If I had more time, I would learn Spanish.”",
+  "Here the past simple doesn't talk about the past: it shows that the situation is imaginary.",
+  "With to be, you can use “were” for every person, especially in writing: “If I were you, I'd accept.”",
+  "Could or might can replace would: “If I knew the answer, I could help you.”"
  ],
- "formule": "If + prétérit, would / could / might + base",
+ "formule": "If + past simple, would / could / might + base verb",
  "exemples": [
-  ["If I lived in Montreal, I would speak French and English every day.", "Si je vivais à Montréal, je parlerais français et anglais tous les jours."],
-  ["If I were you, I would negotiate the salary.", "À ta place, je négocierais le salaire."],
-  ["What would you do if you lost your job?", "Que ferais-tu si tu perdais ton emploi ?"],
-  ["If we had more data, we could price the risk.", "Si nous avions plus de données, nous pourrions tarifer le risque."]
+  ["If I lived in Montreal, I would speak French and English every day.", "an imaginary situation"],
+  ["If I were you, I would negotiate the salary.", "advice: If I were you…"],
+  ["What would you do if you lost your job?", "a hypothetical question"],
+  ["If we had more data, we could price the risk.", "could instead of would"]
  ],
  "mots": [
-  ["imagine", "Imagine you were rich.", "imaginer"],
-  ["negotiate", "I would negotiate.", "négocier"],
-  ["lottery", "if I won the lottery", "la loterie"],
-  ["would", "I would accept.", "(marque du conditionnel)"],
-  ["afford", "If I could afford it, I'd buy it.", "avoir les moyens de"]
+  ["imagine", "Imagine you were rich.", "to form a picture in your mind"],
+  ["negotiate", "I would negotiate.", "to discuss to reach an agreement"],
+  ["lottery", "if I won the lottery", "a game where you can win money by chance"],
+  ["would", "I would accept.", "used for imaginary results"],
+  ["afford", "If I could afford it, I'd buy it.", "to have enough money for something"]
  ],
  "exercice": [
-  "Complète : If I ___ (have) a car, I ___ (drive) to work.",
-  "Complète : If I ___ (be) you, I ___ (not / sign) this contract.",
-  "Premier ou deuxième ? « If I win the lottery… » (je joue chaque semaine, c'est possible) ou « If I won the lottery… » (c'est un rêve).",
-  "Traduis : Que ferais-tu si tu étais ministre ?"
+  "Complete: If I ___ (have) a car, I ___ (drive) to work.",
+  "Complete: If I ___ (be) you, I ___ (not / sign) this contract.",
+  "First or second? “If I win the lottery…” (I play every week) or “If I won the lottery…” (it's a dream).",
+  "Ask a friend what they would do if they were a minister."
  ],
- "corrige": ["had … would drive", "were … wouldn't sign", "Les deux sont corrects : le premier présente la situation comme possible, le second comme imaginaire ou peu probable.", "What would you do if you were a minister?"],
- "piege": "Jamais de « would » dans la partie en if : « If I had », pas « If I would have »."
+ "corrige": ["had … would drive", "were … wouldn't sign", "Both are correct: the first presents the situation as possible, the second as imaginary or unlikely.", "What would you do if you were a minister?"],
+ "piege": "Never use “would” in the if-clause: “If I had”, not “If I would have”."
 },
 # ---------------------------------------------------------------- B2
 {
- "n": 151, "niveau": "B2", "titre": "La voix passive",
- "intro": "Mettre l'accent sur l'action ou sur ce qui la subit, plutôt que sur qui la fait.",
+ "n": 151, "niveau": "B2", "titre": "The passive voice",
+ "intro": "Put the focus on the action, or on what receives it, rather than on who does it.",
  "regle": [
-  "Forme : be (au temps voulu) + participe passé : The report is written, was written, has been written, will be written.",
-  "On l'emploie quand l'auteur est inconnu, évident ou sans importance, très souvent dans les écrits scientifiques et professionnels.",
-  "Pour nommer l'auteur, on utilise « by » : « The paper was reviewed by two experts. »",
-  "Avec les modaux : must / can / should be + participe passé : « The data must be checked. »"
+  "Form: be (in the right tense) + past participle: The report is written, was written, has been written, will be written.",
+  "Use it when the agent is unknown, obvious or unimportant. It is very common in scientific and professional writing.",
+  "To name the agent, use “by”: “The paper was reviewed by two experts.”",
+  "With modals: must / can / should be + past participle: “The data must be checked.”"
  ],
- "formule": "be (conjugué) + participe passé (+ by …)",
+ "formule": "be (conjugated) + past participle (+ by …)",
  "exemples": [
-  ["The samples were analysed in the lab.", "Les échantillons ont été analysés au labo."],
-  ["The results will be published next month.", "Les résultats seront publiés le mois prochain."],
-  ["The policy has been renewed.", "Le contrat a été renouvelé."],
-  ["All claims must be reported within 30 days.", "Tous les sinistres doivent être déclarés sous 30 jours."]
+  ["The samples were analysed in the lab.", "past simple passive"],
+  ["The results will be published next month.", "future passive"],
+  ["The policy has been renewed.", "present perfect passive"],
+  ["All claims must be reported within 30 days.", "modal passive"]
  ],
  "mots": [
-  ["carry out", "The test was carried out.", "réaliser, mener"],
-  ["publish", "The study was published.", "publier"],
-  ["review", "It is being reviewed.", "examiner, relire"],
-  ["approve", "The budget was approved.", "approuver"],
-  ["require", "A visa is required.", "exiger"]
+  ["carry out", "The test was carried out.", "to do or complete a task"],
+  ["publish", "The study was published.", "to make a text available to the public"],
+  ["review", "It is being reviewed.", "to examine something carefully"],
+  ["approve", "The budget was approved.", "to officially accept"],
+  ["require", "A visa is required.", "to need or demand"]
  ],
  "exercice": [
-  "Mets au passif : They build new houses every year.",
-  "Mets au passif : Someone has stolen my bike.",
-  "Mets au passif : The committee will announce the results tomorrow.",
-  "Mets au passif : You must submit the form online."
+  "Make it passive: They build new houses every year.",
+  "Make it passive: Someone has stolen my bike.",
+  "Make it passive: The committee will announce the results tomorrow.",
+  "Make it passive: You must submit the form online."
  ],
  "corrige": ["New houses are built every year.", "My bike has been stolen.", "The results will be announced (by the committee) tomorrow.", "The form must be submitted online."],
- "piege": "Le passif en cours se forme avec « being » : « The road is being repaired » (on est en train de réparer la route)."
+ "piege": "For an action in progress, use “being”: “The road is being repaired” (the work is happening now)."
 },
 {
- "n": 152, "niveau": "B2", "titre": "Le passif des verbes de rapport",
- "intro": "Rapporter une opinion générale sans dire qui la défend : « On dit que… », « Il est estimé que… ».",
+ "n": 152, "niveau": "B2", "titre": "The passive with reporting verbs",
+ "intro": "Report a general opinion without saying who holds it: “It is said that…”, “It is estimated that…”.",
  "regle": [
-  "Verbes concernés : say, believe, think, expect, report, estimate, consider, know.",
-  "Structure 1 : It is + participe + that … : « It is believed that the economy will grow. »",
-  "Structure 2 : Sujet + be + participe + to + base : « The economy is believed to grow. »",
-  "Pour une action passée : to have + participe : « He is said to have left the company. »"
+  "Common verbs: say, believe, think, expect, report, estimate, consider, know.",
+  "Structure 1: It is + past participle + that … : “It is believed that the economy will grow.”",
+  "Structure 2: Subject + be + past participle + to + base verb: “The economy is believed to grow.”",
+  "For a past action: to have + past participle: “He is said to have left the company.”"
  ],
- "formule": "It is said that … · Sujet + is said to + base / to have + participe",
+ "formule": "It is said that … · Subject + is said to + base / to have + past participle",
  "exemples": [
-  ["It is estimated that 2 million people are affected.", "On estime que 2 millions de personnes sont touchées."],
-  ["The company is expected to announce losses.", "On s'attend à ce que l'entreprise annonce des pertes."],
-  ["He is said to be the best actuary in the firm.", "On dit qu'il est le meilleur actuaire du cabinet."],
-  ["The suspect is reported to have fled.", "Le suspect se serait enfui."]
+  ["It is estimated that 2 million people are affected.", "It is + participle + that"],
+  ["The company is expected to announce losses.", "subject + be + participle + to"],
+  ["He is said to be the best actuary in the firm.", "a general opinion"],
+  ["The suspect is reported to have fled.", "to have + past participle: earlier action"]
  ],
  "mots": [
-  ["estimate", "It is estimated that…", "estimer"],
-  ["report", "It was reported that…", "rapporter, signaler"],
-  ["consider", "She is considered to be an expert.", "considérer"],
-  ["allegedly", "He allegedly lied.", "prétendument"],
-  ["widely", "It is widely believed that…", "largement, généralement"]
+  ["estimate", "It is estimated that…", "to guess a number or size carefully"],
+  ["report", "It was reported that…", "to give information about something"],
+  ["consider", "She is considered to be an expert.", "to have an opinion about someone"],
+  ["allegedly", "He allegedly lied.", "according to what people say, without proof"],
+  ["widely", "It is widely believed that…", "by many people"]
  ],
  "exercice": [
-  "Transforme (it) : People say that the bridge is unsafe.",
-  "Transforme (sujet) : People believe that the painting is a fake.",
-  "Transforme (sujet, passé) : People think that he stole the money.",
-  "Traduis : On s'attend à ce que les taux baissent."
+  "Rewrite with “It”: People say that the bridge is unsafe.",
+  "Rewrite with the subject: People believe that the painting is a fake.",
+  "Rewrite with the subject (past action): People think that he stole the money.",
+  "Rewrite with the subject: People expect that rates will fall."
  ],
- "corrige": ["It is said that the bridge is unsafe.", "The painting is believed to be a fake.", "He is thought to have stolen the money.", "Rates are expected to fall. (ou It is expected that rates will fall.)"],
- "piege": "Le conditionnel journalistique français (« il aurait démissionné ») se traduit très bien par cette structure : « He is reported to have resigned »."
+ "corrige": ["It is said that the bridge is unsafe.", "The painting is believed to be a fake.", "He is thought to have stolen the money.", "Rates are expected to fall."],
+ "piege": "News reports use this structure to report unconfirmed facts: “He is reported to have resigned” (we don't know for sure yet)."
 },
 {
- "n": 153, "niveau": "B2", "titre": "Le causatif « have / get something done »",
- "intro": "Dire que l'on fait faire quelque chose par quelqu'un d'autre.",
+ "n": 153, "niveau": "B2", "titre": "The causative: “have / get something done”",
+ "intro": "Say that you arrange for someone else to do something for you.",
  "regle": [
-  "Forme : have + objet + participe passé : « I had my car repaired » (j'ai fait réparer ma voiture).",
-  "Get est plus familier : « I got my hair cut. »",
-  "Have + personne + base (faire faire à quelqu'un) : « I had the technician check the system. »",
-  "Get + personne + to + base (convaincre quelqu'un de faire) : « I got him to sign. »"
+  "Form: have + object + past participle: “I had my car repaired” (a mechanic did it).",
+  "Get is more informal: “I got my hair cut.”",
+  "Have + person + base verb (ask someone to do it): “I had the technician check the system.”",
+  "Get + person + to + base verb (persuade someone to do it): “I got him to sign.”"
  ],
- "formule": "have / get + objet + participe passé · have + personne + base · get + personne + to + base",
+ "formule": "have / get + object + past participle · have + person + base · get + person + to + base",
  "exemples": [
-  ["We're having the office painted.", "Nous faisons repeindre le bureau."],
-  ["I need to get my documents translated.", "Je dois faire traduire mes documents."],
-  ["She had her diploma recognised in Canada.", "Elle a fait reconnaître son diplôme au Canada."],
-  ["I'll have my assistant send you the file.", "Je vais demander à mon assistant de vous envoyer le fichier."]
+  ["We're having the office painted.", "someone else is painting it"],
+  ["I need to get my documents translated.", "informal: get"],
+  ["She had her diploma recognised in Canada.", "an official service"],
+  ["I'll have my assistant send you the file.", "have + person + base verb"]
  ],
  "mots": [
-  ["repair", "I had my phone repaired.", "réparer"],
-  ["translate", "get documents translated", "traduire"],
-  ["certify", "a certified copy", "certifier"],
-  ["haircut", "I got a haircut.", "la coupe de cheveux"],
-  ["install", "We had solar panels installed.", "installer"]
+  ["repair", "I had my phone repaired.", "to fix something broken"],
+  ["translate", "get documents translated", "to change words into another language"],
+  ["certify", "a certified copy", "to officially confirm that something is true"],
+  ["haircut", "I got a haircut.", "the act of cutting someone's hair"],
+  ["install", "We had solar panels installed.", "to put equipment in place, ready to use"]
  ],
  "exercice": [
-  "Transforme : A mechanic repaired my car. → I …",
-  "Transforme : Someone will clean our windows. → We …",
-  "Complète : I got my brother ___ (help) me move.",
-  "Traduis : Il s'est fait voler son portefeuille."
+  "Rewrite: A mechanic repaired my car. → I …",
+  "Rewrite: Someone will clean our windows. → We …",
+  "Complete: I got my brother ___ (help) me move.",
+  "Someone stole his wallet. Rewrite with “have”."
  ],
  "corrige": ["I had my car repaired.", "We will have our windows cleaned.", "to help", "He had his wallet stolen."],
- "piege": "La structure sert aussi pour une chose subie : « She had her bag stolen » (on lui a volé son sac), sans idée de demande."
+ "piege": "The structure also describes something bad that happened to you: “She had her bag stolen”. Here nobody asked for it."
 },
 {
- "n": 154, "niveau": "B2", "titre": "Le discours indirect",
- "intro": "Rapporter les paroles de quelqu'un sans les citer mot pour mot.",
+ "n": 154, "niveau": "B2", "titre": "Reported speech",
+ "intro": "Report what someone said without quoting their exact words.",
  "regle": [
-  "Si le verbe introducteur est au passé (said, told), on recule souvent les temps d'un cran : présent → prétérit, prétérit → past perfect, will → would, can → could.",
-  "Say something / tell someone something : « She said (that) she was tired. » « She told me (that) she was tired. »",
-  "Questions rapportées : ordre sujet + verbe, sans do / did : « He asked where I lived. » Questions oui / non : if ou whether.",
-  "Ordres : tell / ask + personne + to + base : « She told me to wait. »",
-  "Les repères de temps changent aussi : tomorrow → the next day, yesterday → the day before."
+  "When the reporting verb is in the past (said, told), the tenses often move one step back: present → past simple, past simple → past perfect, will → would, can → could.",
+  "Say something / tell someone something: “She said (that) she was tired.” “She told me (that) she was tired.”",
+  "Reported questions use subject + verb order, without do / did: “He asked where I lived.” For yes / no questions: if or whether.",
+  "Orders: tell / ask + person + to + base verb: “She told me to wait.”",
+  "Time words change too: tomorrow → the next day, yesterday → the day before."
  ],
- "formule": "said / told that + temps reculé · asked if / wh- + sujet + verbe · told + personne + to + base",
+ "formule": "said / told that + tense back · asked if / wh- + subject + verb · told + person + to + base",
  "exemples": [
-  ["« I'm busy. » → She said she was busy.", "Elle a dit qu'elle était occupée."],
-  ["« Where do you work? » → He asked me where I worked.", "Il m'a demandé où je travaillais."],
-  ["« Did you send it? » → She asked if I had sent it.", "Elle a demandé si je l'avais envoyé."],
-  ["« Call me tomorrow. » → He told me to call him the next day.", "Il m'a dit de l'appeler le lendemain."]
+  ["“I'm busy.” → She said she was busy.", "am → was"],
+  ["“Where do you work?” → He asked me where I worked.", "statement word order"],
+  ["“Did you send it?” → She asked if I had sent it.", "yes / no question: if"],
+  ["“Call me tomorrow.” → He told me to call him the next day.", "an order"]
  ],
  "mots": [
-  ["whether", "She asked whether I agreed.", "si (alternative)"],
-  ["tell", "He told me the truth.", "dire à quelqu'un"],
-  ["ask", "She asked me to wait.", "demander"],
-  ["explain", "He explained that…", "expliquer"],
-  ["the next day", "I left the next day.", "le lendemain"]
+  ["whether", "She asked whether I agreed.", "if (when there are two possibilities)"],
+  ["tell", "He told me the truth.", "to give information to someone"],
+  ["ask", "She asked me to wait.", "to request; to put a question"],
+  ["explain", "He explained that…", "to make something clear"],
+  ["the next day", "I left the next day.", "the day after that day"]
  ],
  "exercice": [
-  "Rapporte : « I will help you. » (He said…)",
-  "Rapporte : « What time is it? » (She asked…)",
-  "Rapporte : « Don't be late. » (The manager told us…)",
-  "Corrige : He asked me where did I live."
+  "Report: “I will help you.” (He said…)",
+  "Report: “What time is it?” (She asked…)",
+  "Report: “Don't be late.” (The manager told us…)",
+  "Correct the mistake: He asked me where did I live."
  ],
  "corrige": ["He said (that) he would help me.", "She asked what time it was.", "The manager told us not to be late.", "He asked me where I lived."],
- "piege": "On ne dit pas « He said me » : on dit « He told me » ou « He said to me »."
+ "piege": "Don't say “He said me”. Say “He told me” or “He said to me”."
 },
 {
- "n": 155, "niveau": "B2", "titre": "Les verbes introducteurs du discours indirect",
- "intro": "Remplacer « say » et « tell » par des verbes plus précis qui donnent l'intention du locuteur.",
+ "n": 155, "niveau": "B2", "titre": "Reporting verbs",
+ "intro": "Replace “say” and “tell” with more precise verbs that show the speaker's intention.",
  "regle": [
-  "Verbe + to + base : agree, offer, promise, refuse, threaten : « He promised to call. »",
-  "Verbe + personne + to + base : advise, encourage, invite, remind, warn, persuade : « She reminded me to sign. »",
-  "Verbe + -ing : admit, deny, suggest, recommend : « He denied taking the money. »",
-  "Verbe + préposition + -ing : apologise for, insist on, accuse someone of : « She apologised for being late. »"
+  "Verb + to + base: agree, offer, promise, refuse, threaten: “He promised to call.”",
+  "Verb + person + to + base: advise, encourage, invite, remind, warn, persuade: “She reminded me to sign.”",
+  "Verb + -ing: admit, deny, suggest, recommend: “He denied taking the money.”",
+  "Verb + preposition + -ing: apologise for, insist on, accuse someone of: “She apologised for being late.”"
  ],
  "formule": "promise / refuse to · remind / warn sb to · deny / suggest + -ing · apologise for + -ing",
  "exemples": [
-  ["« I'll send it tonight. » → She promised to send it that night.", "Elle a promis de l'envoyer le soir même."],
-  ["« Don't forget your passport. » → He reminded me to take my passport.", "Il m'a rappelé de prendre mon passeport."],
-  ["« Let's take a break. » → She suggested taking a break.", "Elle a proposé de faire une pause."],
-  ["« I didn't do it. » → He denied doing it.", "Il a nié l'avoir fait."]
+  ["“I'll send it tonight.” → She promised to send it that night.", "promise + to"],
+  ["“Don't forget your passport.” → He reminded me to take my passport.", "remind + person + to"],
+  ["“Let's take a break.” → She suggested taking a break.", "suggest + -ing"],
+  ["“I didn't do it.” → He denied doing it.", "deny + -ing"]
  ],
  "mots": [
-  ["remind", "Remind me to call him.", "rappeler (à quelqu'un de)"],
-  ["deny", "She denied it.", "nier"],
-  ["suggest", "I suggest leaving early.", "suggérer"],
-  ["warn", "They warned us not to go.", "avertir"],
-  ["apologise", "He apologised for the delay.", "s'excuser"]
+  ["remind", "Remind me to call him.", "to help someone remember"],
+  ["deny", "She denied it.", "to say that something is not true"],
+  ["suggest", "I suggest leaving early.", "to put forward an idea"],
+  ["warn", "They warned us not to go.", "to tell someone about a danger"],
+  ["apologise", "He apologised for the delay.", "to say sorry"]
  ],
  "exercice": [
-  "Rapporte avec « refuse » : « I won't pay. »",
-  "Rapporte avec « advise » : « You should see a doctor. » (She… me)",
-  "Rapporte avec « admit » : « Yes, I made a mistake. »",
-  "Corrige : He suggested me to apply."
+  "Report with “refuse”: “I won't pay.”",
+  "Report with “advise”: “You should see a doctor.” (She… me)",
+  "Report with “admit”: “Yes, I made a mistake.”",
+  "Correct the mistake: He suggested me to apply."
  ],
- "corrige": ["He refused to pay.", "She advised me to see a doctor.", "He admitted making a mistake. (ou admitted that he had made a mistake)", "He suggested (that) I (should) apply. / He suggested applying."],
- "piege": "« Suggest » n'accepte jamais « personne + to » : pas de « suggest me to »."
+ "corrige": ["He refused to pay.", "She advised me to see a doctor.", "He admitted making a mistake. (or: admitted that he had made a mistake)", "He suggested (that) I (should) apply. / He suggested applying."],
+ "piege": "“Suggest” never takes “person + to”: no “suggest me to”."
 },
 {
- "n": 156, "niveau": "B2", "titre": "Les modaux de déduction au passé",
- "intro": "Faire une déduction sur le passé : il a dû, il n'a pas pu, il a peut-être…",
+ "n": 156, "niveau": "B2", "titre": "Modals of deduction in the past",
+ "intro": "Make a deduction about the past: must have, can't have, might have…",
  "regle": [
-  "Must have + participe : quasi-certitude positive : « She must have missed the train » (elle a dû rater le train).",
-  "Can't / couldn't have + participe : quasi-certitude négative : « He can't have seen us » (il n'a pas pu nous voir).",
-  "Might / may / could have + participe : possibilité : « They might have forgotten » (ils ont peut-être oublié).",
-  "Should have + participe : reproche ou regret (ce qui aurait été bien) : « You should have told me. »"
+  "Must have + past participle: you are almost sure it happened: “She must have missed the train.”",
+  "Can't / couldn't have + past participle: you are almost sure it didn't happen: “He can't have seen us.”",
+  "Might / may / could have + past participle: it is possible: “They might have forgotten.”",
+  "Should have + past participle: criticism or regret (the better thing to do): “You should have told me.”"
  ],
- "formule": "must / can't / might / should + have + participe passé",
+ "formule": "must / can't / might / should + have + past participle",
  "exemples": [
-  ["The lights are off. They must have left.", "Les lumières sont éteintes. Ils ont dû partir."],
-  ["She can't have finished already, it's a 300-page report.", "Elle ne peut pas avoir déjà fini, c'est un rapport de 300 pages."],
-  ["I can't find my keys. I might have left them at work.", "Je ne trouve pas mes clés. Je les ai peut-être laissées au travail."],
-  ["We should have booked earlier.", "Nous aurions dû réserver plus tôt."]
+  ["The lights are off. They must have left.", "almost certain"],
+  ["She can't have finished already, it's a 300-page report.", "almost impossible"],
+  ["I can't find my keys. I might have left them at work.", "possible"],
+  ["We should have booked earlier.", "regret"]
  ],
  "mots": [
-  ["deduce", "What can you deduce?", "déduire"],
-  ["evidence", "There's no evidence.", "les preuves, les indices"],
-  ["book", "We should have booked.", "réserver"],
-  ["leave", "I must have left it at home.", "laisser, partir"],
-  ["mistake", "There must have been a mistake.", "l'erreur"]
+  ["deduce", "What can you deduce?", "to reach a conclusion from the facts"],
+  ["evidence", "There's no evidence.", "facts that show something is true"],
+  ["book", "We should have booked.", "to reserve a place, ticket or table"],
+  ["leave", "I must have left it at home.", "to not take something with you"],
+  ["mistake", "There must have been a mistake.", "something that is wrong"]
  ],
  "exercice": [
-  "Complète (certitude) : The ground is wet. It ___ (rain) last night.",
-  "Complète (impossible) : He ___ (be) at the party, he was in Canada.",
-  "Complète (possible) : I don't know where she is. She ___ (go) home.",
-  "Complète (regret) : I failed. I ___ (study) more."
+  "Complete (certain): The ground is wet. It ___ (rain) last night.",
+  "Complete (impossible): He ___ (be) at the party, he was in Canada.",
+  "Complete (possible): I don't know where she is. She ___ (go) home.",
+  "Complete (regret): I failed. I ___ (study) more."
  ],
  "corrige": ["must have rained", "can't have been", "might have gone", "should have studied"],
- "piege": "Le contraire de « must have » n'est pas « mustn't have » mais « can't have » : « He can't have done it »."
+ "piege": "The opposite of “must have” is not “mustn't have” but “can't have”: “He can't have done it”."
 },
 {
- "n": 157, "niveau": "B2", "titre": "L'inversion après une expression négative",
- "intro": "Un tour soutenu pour insister, fréquent dans les discours, les rapports et les présentations.",
+ "n": 157, "niveau": "B2", "titre": "Inversion after negative expressions",
+ "intro": "A formal structure for emphasis, common in speeches, reports and presentations.",
  "regle": [
-  "Quand une phrase commence par une expression négative ou restrictive, on inverse auxiliaire et sujet, comme dans une question.",
-  "Expressions courantes : never, rarely, seldom, not only, no sooner … than, hardly … when, under no circumstances, only then, at no time.",
-  "« Never have I seen such a mess » = « I have never seen such a mess », avec plus de force.",
-  "S'il n'y a pas d'auxiliaire, on ajoute do / does / did : « Rarely does she complain. »"
+  "When a sentence starts with a negative or restrictive expression, the auxiliary comes before the subject, as in a question.",
+  "Common expressions: never, rarely, seldom, not only, no sooner … than, hardly … when, under no circumstances, only then, at no time.",
+  "“Never have I seen such a mess” = “I have never seen such a mess”, but stronger.",
+  "If there is no auxiliary, add do / does / did: “Rarely does she complain.”"
  ],
- "formule": "Expression négative + auxiliaire + sujet + verbe",
+ "formule": "Negative expression + auxiliary + subject + verb",
  "exemples": [
-  ["Never have I seen such results.", "Jamais je n'ai vu de tels résultats."],
-  ["Not only did they reduce costs, but they also improved quality.", "Non seulement ils ont réduit les coûts, mais ils ont aussi amélioré la qualité."],
-  ["Under no circumstances should you share your password.", "Vous ne devez en aucun cas partager votre mot de passe."],
-  ["No sooner had I arrived than the meeting started.", "À peine étais-je arrivé que la réunion a commencé."]
+  ["Never have I seen such results.", "never + have + I"],
+  ["Not only did they reduce costs, but they also improved quality.", "not only + did"],
+  ["Under no circumstances should you share your password.", "a strong rule"],
+  ["No sooner had I arrived than the meeting started.", "no sooner … than"]
  ],
  "mots": [
-  ["seldom", "Seldom do we see this.", "rarement (soutenu)"],
-  ["circumstance", "under no circumstances", "la circonstance"],
-  ["no sooner", "No sooner had I…", "à peine"],
-  ["hardly", "Hardly had we started when…", "à peine"],
-  ["moreover", "Moreover, the cost fell.", "de plus"]
+  ["seldom", "Seldom do we see this.", "rarely (formal)"],
+  ["circumstance", "under no circumstances", "a condition or fact that affects a situation"],
+  ["no sooner", "No sooner had I…", "immediately after"],
+  ["hardly", "Hardly had we started when…", "almost not; only just"],
+  ["moreover", "Moreover, the cost fell.", "in addition (formal)"]
  ],
  "exercice": [
-  "Réécris : I have never heard such nonsense. (Never…)",
-  "Réécris : She rarely makes mistakes. (Rarely…)",
-  "Réécris : He not only speaks English but also Spanish. (Not only…)",
-  "Réécris : You must not open this door under any circumstances. (Under no circumstances…)"
+  "Rewrite: I have never heard such nonsense. (Never…)",
+  "Rewrite: She rarely makes mistakes. (Rarely…)",
+  "Rewrite: He not only speaks English but also Spanish. (Not only…)",
+  "Rewrite: You must not open this door under any circumstances. (Under no circumstances…)"
  ],
  "corrige": ["Never have I heard such nonsense.", "Rarely does she make mistakes.", "Not only does he speak English, but he also speaks Spanish.", "Under no circumstances must you open this door."],
- "piege": "Ce tour est soutenu : parfait pour une présentation ou un rapport, mais un peu théâtral dans une conversation de tous les jours."
+ "piege": "This structure is formal: perfect for a presentation or a report, but rather theatrical in an everyday conversation."
 },
 # ---------------------------------------------------------------- C1
 {
- "n": 221, "niveau": "C1", "titre": "Les idiomes du monde professionnel",
- "intro": "Comprendre et utiliser les expressions imagées qu'on entend en réunion, en entretien et dans les e-mails.",
+ "n": 221, "niveau": "C1", "titre": "Idioms at work",
+ "intro": "Understand and use the figurative expressions you hear in meetings, interviews and emails.",
  "regle": [
-  "Un idiome ne se comprend pas mot à mot : il faut l'apprendre comme un bloc, avec son contexte.",
-  "Beaucoup viennent du sport ou de la navigation : touch base, ballpark figure, on the same page, learn the ropes.",
-  "À l'écrit formel, on en utilise peu ; en réunion ou dans un e-mail interne, ils rendent l'anglais naturel.",
-  "On vérifie toujours le registre : certains sont familiers (« ASAP », « call it a day »)."
+  "An idiom can't be understood word by word: learn it as a block, with its context.",
+  "Many come from sport or sailing: touch base, ballpark figure, on the same page, learn the ropes.",
+  "Use few of them in formal writing. In meetings or internal emails, they make your English sound natural.",
+  "Always check the register: some are informal (“ASAP”, “call it a day”)."
  ],
- "formule": "Apprendre l'idiome dans une phrase complète, avec son registre",
+ "formule": "Learn each idiom in a full sentence, together with its register",
  "exemples": [
-  ["Let's touch base next week.", "Faisons un point la semaine prochaine."],
-  ["Can you give me a ballpark figure?", "Pouvez-vous me donner un ordre de grandeur ?"],
-  ["We need to get everyone on the same page.", "Il faut que tout le monde soit sur la même longueur d'onde."],
-  ["It's been a long day, let's call it a day.", "La journée a été longue, arrêtons-nous là."]
+  ["Let's touch base next week.", "let's talk again briefly"],
+  ["Can you give me a ballpark figure?", "an approximate number"],
+  ["We need to get everyone on the same page.", "everyone should agree and understand"],
+  ["It's been a long day, let's call it a day.", "let's stop working (informal)"]
  ],
  "mots": [
-  ["touch base", "Let's touch base on Monday.", "faire le point, reprendre contact"],
-  ["ballpark", "a ballpark figure", "une estimation approximative"],
-  ["learn the ropes", "I'm still learning the ropes.", "apprendre les ficelles du métier"],
-  ["think outside the box", "We need to think outside the box.", "sortir des sentiers battus"],
-  ["the bottom line", "The bottom line is that costs are too high.", "l'essentiel, le résultat net"]
+  ["touch base", "Let's touch base on Monday.", "to make brief contact to update each other"],
+  ["ballpark", "a ballpark figure", "an approximate estimate"],
+  ["learn the ropes", "I'm still learning the ropes.", "to learn how a job or system works"],
+  ["think outside the box", "We need to think outside the box.", "to think in a new, creative way"],
+  ["the bottom line", "The bottom line is that costs are too high.", "the most important fact; the final result"]
  ],
  "exercice": [
-  "Quel idiome pour : « donner une estimation approximative » ?",
-  "Complète : I'm new here, I'm still learning the ___.",
-  "Reformule simplement : « The bottom line is we can't afford it. »",
-  "Choisis le registre adapté pour un e-mail à un client : « ASAP » ou « at your earliest convenience » ?"
+  "Which idiom means “give an approximate estimate”?",
+  "Complete: I'm new here, I'm still learning the ___.",
+  "Say it more simply: “The bottom line is we can't afford it.”",
+  "Choose the right register for an email to a client: “ASAP” or “at your earliest convenience”?"
  ],
- "corrige": ["a ballpark figure", "ropes", "The key point is that we can't afford it.", "at your earliest convenience (plus poli et plus formel)"],
- "piege": "Ne pas abuser des idiomes en entretien : un ou deux bien placés font naturel, une avalanche paraît récitée."
+ "corrige": ["a ballpark figure", "ropes", "The key point is that we can't afford it.", "at your earliest convenience (more polite and more formal)"],
+ "piege": "Don't overuse idioms in an interview: one or two in the right place sound natural; a flood of them sounds memorised."
 },
 ]

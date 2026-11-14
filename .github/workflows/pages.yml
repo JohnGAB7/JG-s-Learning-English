@@ -1,10 +1,7 @@
 name: Deploy JG's Learning English
+# Manual only: Pages currently deploys from the master branch (/docs) with GitHub's built-in run.
+# The push trigger was removed because this workflow failed on every push (Pages source is not "GitHub Actions").
 on:
-  push:
-    branches: [master]
-    paths:
-      - 'docs/**'
-      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,514 +1,516 @@
-# Notions A1 et A2. Chaque notion : voir le format décrit dans README.md.
+# A1 and A2 lessons, written in simple English (the whole site is English-only).
+# Fields: n, niveau, titre, intro, regle[list], formule, exemples[list of [sentence, note]],
+# mots[5 x [word, example sentence, simple English meaning]], exercice[list], corrige[list], piege.
 
 NOTIONS = [
 # ---------------------------------------------------------------- A1
 {
- "n": 1, "niveau": "A1", "titre": "Le verbe « to be » (être)",
- "intro": "Le verbe le plus utile de l'anglais : il sert à dire qui l'on est, comment on va, où l'on se trouve.",
+ "n": 1, "niveau": "A1", "titre": "The verb “to be”",
+ "intro": "The most useful verb in English. Use it to say who you are, how you feel and where you are.",
  "regle": [
-  "« To be » change de forme selon la personne : I am, you are, he/she/it is, we are, they are.",
-  "À l'oral et dans les messages, on utilise presque toujours la forme courte : I'm, you're, he's, she's, it's, we're, they're.",
-  "En anglais, on met toujours un sujet : « It is late » (il est tard), jamais « Is late »."
+  "“To be” changes with the person: I am, you are, he/she/it is, we are, they are.",
+  "In speech and in messages, we almost always use the short form: I'm, you're, he's, she's, it's, we're, they're.",
+  "An English sentence always needs a subject: “It is late”, never “Is late”."
  ],
  "formule": "I am · you are · he / she / it is · we are · they are",
  "exemples": [
-  ["I am a student.", "Je suis étudiant(e)."],
-  ["She's an engineer.", "Elle est ingénieure."],
-  ["We are at home.", "Nous sommes à la maison."],
-  ["It's cold today.", "Il fait froid aujourd'hui."]
+  ["I am a student.", "I + am"],
+  ["She's an engineer.", "she + is → she's"],
+  ["We are at home.", "we + are"],
+  ["It's cold today.", "the subject “it” is necessary"]
  ],
  "mots": [
-  ["student", "I am a student.", "un étudiant, une étudiante"],
-  ["ready", "Are you ready?", "prêt(e)"],
-  ["tired", "I'm tired tonight.", "fatigué(e)"],
-  ["busy", "She is very busy.", "occupé(e)"],
-  ["home", "They are at home.", "la maison (chez soi)"]
+  ["student", "I am a student.", "a person who studies at a school or university"],
+  ["ready", "Are you ready?", "prepared to do something"],
+  ["tired", "I'm tired tonight.", "needing rest or sleep"],
+  ["busy", "She is very busy.", "with a lot of things to do"],
+  ["home", "They are at home.", "the place where you live"]
  ],
  "exercice": [
-  "Complète : I ___ happy.",
-  "Complète : They ___ in Brussels.",
-  "Complète : My brother ___ a developer.",
-  "Écris la forme courte : we are → ___"
+  "Complete: I ___ happy.",
+  "Complete: They ___ in Brussels.",
+  "Complete: My brother ___ a developer.",
+  "Write the short form: we are → ___"
  ],
  "corrige": ["am", "are", "is", "we're"],
- "piege": "On dit « I am 25 » (j'ai 25 ans) avec to be, pas avec « have ». Même chose pour la faim et le froid : I'm hungry, I'm cold."
+ "piege": "For age, use “to be”, not “have”: “I am 25”, not “I have 25”. The same for hunger and cold: I'm hungry, I'm cold."
 },
 {
- "n": 2, "niveau": "A1", "titre": "Se présenter",
- "intro": "Dire son nom, son pays, sa ville et son métier en quelques phrases simples.",
+ "n": 2, "niveau": "A1", "titre": "Introducing yourself",
+ "intro": "Say your name, your country, your city and your job in a few simple sentences.",
  "regle": [
-  "Pour le nom : « My name is … » ou « I'm … ».",
-  "Pour l'origine : « I'm from Cameroon / Belgium / Canada. »",
-  "Pour la ville où l'on vit : « I live in Yaoundé. »",
-  "Pour le métier : « I'm a nurse / an engineer » (on met toujours a ou an devant le métier)."
+  "Your name: “My name is …” or “I'm …”.",
+  "Where you come from: “I'm from Cameroon / Belgium / Canada.”",
+  "The city where you live: “I live in Yaoundé.”",
+  "Your job: “I'm a nurse / an engineer”. Always put a or an before a job."
  ],
  "formule": "My name is … · I'm from … · I live in … · I'm a / an …",
  "exemples": [
-  ["Hi, my name is Paul.", "Bonjour, je m'appelle Paul."],
-  ["I'm from Cameroon, but I live in Brussels.", "Je viens du Cameroun, mais je vis à Bruxelles."],
-  ["I'm a teacher.", "Je suis enseignant."],
-  ["Nice to meet you!", "Enchanté(e) !"]
+  ["Hi, my name is Paul.", "your name"],
+  ["I'm from Cameroon, but I live in Brussels.", "origin + city"],
+  ["I'm a teacher.", "a + job"],
+  ["Nice to meet you!", "what you say when you meet someone new"]
  ],
  "mots": [
-  ["name", "What's your name?", "le nom, le prénom"],
-  ["live", "I live in Douala.", "vivre, habiter"],
-  ["job", "What's your job?", "le métier, l'emploi"],
-  ["meet", "Nice to meet you.", "rencontrer"],
-  ["country", "My country is Belgium.", "le pays"]
+  ["name", "What's your name?", "the word people call you"],
+  ["live", "I live in Douala.", "to have your home in a place"],
+  ["job", "What's your job?", "the work you do for money"],
+  ["meet", "Nice to meet you.", "to see and talk to someone for the first time"],
+  ["country", "My country is Belgium.", "a nation, like France or Canada"]
  ],
  "exercice": [
-  "Traduis : Je viens de France.",
-  "Traduis : Je suis ingénieur.",
-  "Complète : Nice to ___ you.",
-  "Pose la question : Quel est ton métier ?"
+  "Say it in English: you come from France.",
+  "Say it in English: your job is engineer.",
+  "Complete: Nice to ___ you.",
+  "Ask a person about their job."
  ],
- "corrige": ["I'm from France.", "I'm an engineer.", "meet", "What's your job? (ou What do you do?)"],
- "piege": "Ne pas oublier l'article : « I'm a doctor », jamais « I'm doctor ». Devant un son voyelle : an engineer, an accountant."
+ "corrige": ["I'm from France.", "I'm an engineer.", "meet", "What's your job? (or: What do you do?)"],
+ "piege": "Don't forget the article: “I'm a doctor”, never “I'm doctor”. Before a vowel sound, use an: an engineer, an accountant."
 },
 {
- "n": 3, "niveau": "A1", "titre": "Les nombres de 0 à 20",
- "intro": "Compter, donner son âge, un numéro de téléphone ou une quantité.",
+ "n": 3, "niveau": "A1", "titre": "Numbers from 0 to 20",
+ "intro": "Count, give your age, a phone number or a quantity.",
  "regle": [
   "0 zero, 1 one, 2 two, 3 three, 4 four, 5 five, 6 six, 7 seven, 8 eight, 9 nine, 10 ten.",
   "11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen, 16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty.",
-  "De 13 à 19, la fin « -teen » est accentuée : thirTEEN. Pour 30, 40… (thirty, forty), l'accent est au début : THIRty.",
-  "Pour un numéro de téléphone, on lit chiffre par chiffre ; 0 se dit souvent « oh »."
+  "From 13 to 19, the stress is on the end: thirTEEN. For 30, 40… (thirty, forty), the stress is at the start: THIRty.",
+  "For a phone number, say each digit separately. People often say 0 as “oh”."
  ],
- "formule": "13-19 : -teen (accent à la fin) · 20, 30… : -ty (accent au début)",
+ "formule": "13–19: -teen (stress at the end) · 20, 30…: -ty (stress at the start)",
  "exemples": [
-  ["I am nineteen years old.", "J'ai dix-neuf ans."],
-  ["There are twelve students in the class.", "Il y a douze étudiants dans la classe."],
-  ["My number is oh-four-seven-five…", "Mon numéro est 0475…"]
+  ["I am nineteen years old.", "age with “to be”"],
+  ["There are twelve students in the class.", "a quantity"],
+  ["My number is oh-four-seven-five…", "one digit at a time"]
  ],
  "mots": [
-  ["number", "What's your phone number?", "le numéro, le nombre"],
-  ["old", "How old are you?", "âgé (pour l'âge)"],
-  ["count", "Can you count to twenty?", "compter"],
-  ["year", "I'm twenty years old.", "l'année, l'an"],
-  ["phone", "My phone is new.", "le téléphone"]
+  ["number", "What's your phone number?", "a figure like 1, 2 or 3"],
+  ["old", "How old are you?", "used to talk about age"],
+  ["count", "Can you count to twenty?", "to say numbers in order"],
+  ["year", "I'm twenty years old.", "a period of twelve months"],
+  ["phone", "My phone is new.", "a device you use to call people"]
  ],
  "exercice": [
-  "Écris en lettres : 14",
-  "Écris en lettres : 18",
-  "Pose la question : Quel âge as-tu ?",
-  "Lequel est accentué à la fin : fifteen ou fifty ?"
+  "Write in words: 14",
+  "Write in words: 18",
+  "Ask a person their age.",
+  "Which one has the stress at the end: fifteen or fifty?"
  ],
- "corrige": ["fourteen", "eighteen", "How old are you?", "fifteen (fifTEEN) ; fifty se dit FIFty"],
- "piege": "Attention à l'orthographe : forty (40) s'écrit sans « u », alors que four (4) en a un. Et twelve (12) ne suit aucune règle."
+ "corrige": ["fourteen", "eighteen", "How old are you?", "fifteen (fifTEEN). We say FIFty."],
+ "piege": "Watch the spelling: forty (40) has no “u”, but four (4) has one. And twelve (12) follows no rule."
 },
 {
- "n": 4, "niveau": "A1", "titre": "« To be » : la négation et les questions",
- "intro": "Dire ce que l'on n'est pas et poser des questions simples avec « to be ».",
+ "n": 4, "niveau": "A1", "titre": "“To be”: negatives and questions",
+ "intro": "Say what you are not, and ask simple questions with “to be”.",
  "regle": [
-  "Négation : on ajoute « not » après le verbe : I'm not, you aren't, he isn't, we aren't, they aren't.",
-  "Question : on inverse le verbe et le sujet : Are you ready? Is she at work?",
-  "Réponses courtes : Yes, I am. / No, I'm not. Yes, it is. / No, it isn't."
+  "Negative: add “not” after the verb: I'm not, you aren't, he isn't, we aren't, they aren't.",
+  "Question: put the verb before the subject: Are you ready? Is she at work?",
+  "Short answers: Yes, I am. / No, I'm not. Yes, it is. / No, it isn't."
  ],
- "formule": "Négation : sujet + be + not · Question : Be + sujet … ?",
+ "formule": "Negative: subject + be + not · Question: Be + subject … ?",
  "exemples": [
-  ["I'm not tired.", "Je ne suis pas fatigué."],
-  ["The code isn't ready.", "Le code n'est pas prêt."],
-  ["Are you a student? — Yes, I am.", "Tu es étudiant ? — Oui."],
-  ["Is it correct? — No, it isn't.", "C'est correct ? — Non."]
+  ["I'm not tired.", "negative"],
+  ["The code isn't ready.", "is not → isn't"],
+  ["Are you a student? — Yes, I am.", "question + short answer"],
+  ["Is it correct? — No, it isn't.", "question + short answer"]
  ],
  "mots": [
-  ["correct", "Is it correct?", "correct, juste"],
-  ["late", "Sorry, I'm late.", "en retard"],
-  ["open", "Is the shop open?", "ouvert"],
-  ["sure", "Are you sure?", "sûr(e)"],
-  ["right", "You're right.", "avoir raison, juste"]
+  ["correct", "Is it correct?", "right, with no mistakes"],
+  ["late", "Sorry, I'm late.", "after the expected time"],
+  ["open", "Is the shop open?", "not closed; you can go in"],
+  ["sure", "Are you sure?", "certain"],
+  ["right", "You're right.", "correct; true"]
  ],
  "exercice": [
-  "Mets à la forme négative : She is at home.",
-  "Pose la question : They are ready.",
-  "Réponds brièvement (non) : Is he your brother?",
-  "Corrige : I amn't hungry."
+  "Make it negative: She is at home.",
+  "Make it a question: They are ready.",
+  "Give a short answer (no): Is he your brother?",
+  "Correct the mistake: I amn't hungry."
  ],
  "corrige": ["She isn't at home. (She's not at home.)", "Are they ready?", "No, he isn't.", "I'm not hungry."],
- "piege": "La réponse courte affirmative ne se contracte jamais : « Yes, I am », pas « Yes, I'm »."
+ "piege": "A positive short answer is never contracted: “Yes, I am”, not “Yes, I'm”."
 },
 {
- "n": 5, "niveau": "A1", "titre": "« Have got » (avoir, posséder)",
- "intro": "Dire ce que l'on a : une famille, un objet, un problème.",
+ "n": 5, "niveau": "A1", "titre": "“Have got” (possession)",
+ "intro": "Say what you have: a family, an object, a problem.",
  "regle": [
-  "Forme : I / you / we / they have got (I've got) ; he / she / it has got (she's got).",
-  "Négation : I haven't got, she hasn't got.",
-  "Question : Have you got a car? — Yes, I have. / No, I haven't.",
-  "C'est surtout britannique. Aux États-Unis et au Canada, on dit plutôt « I have / Do you have…? »."
+  "Form: I / you / we / they have got (I've got); he / she / it has got (she's got).",
+  "Negative: I haven't got, she hasn't got.",
+  "Question: Have you got a car? — Yes, I have. / No, I haven't.",
+  "“Have got” is mostly British. In the US and Canada, people usually say “I have / Do you have…?”."
  ],
  "formule": "have got / has got · haven't got / hasn't got · Have … got … ?",
  "exemples": [
-  ["I've got two brothers.", "J'ai deux frères."],
-  ["She hasn't got a laptop.", "Elle n'a pas d'ordinateur portable."],
-  ["Have you got a minute?", "Tu as une minute ?"],
-  ["Do you have a minute? (américain)", "Tu as une minute ?"]
+  ["I've got two brothers.", "I have got → I've got"],
+  ["She hasn't got a laptop.", "negative"],
+  ["Have you got a minute?", "British question"],
+  ["Do you have a minute?", "the same question in American English"]
  ],
  "mots": [
-  ["brother", "I've got a brother.", "le frère"],
-  ["sister", "She's got two sisters.", "la sœur"],
-  ["laptop", "Have you got a laptop?", "l'ordinateur portable"],
-  ["minute", "Have you got a minute?", "la minute"],
-  ["problem", "We've got a problem.", "le problème"]
+  ["brother", "I've got a brother.", "a boy or man with the same parents as you"],
+  ["sister", "She's got two sisters.", "a girl or woman with the same parents as you"],
+  ["laptop", "Have you got a laptop?", "a small computer you can carry"],
+  ["minute", "Have you got a minute?", "sixty seconds; a short time"],
+  ["problem", "We've got a problem.", "something difficult that needs a solution"]
  ],
  "exercice": [
-  "Complète : He ___ got a new phone.",
-  "Mets à la forme négative : They have got a car.",
-  "Pose la question : You have got a pen.",
-  "Dis-le à l'américaine : Have you got a minute?"
+  "Complete: He ___ got a new phone.",
+  "Make it negative: They have got a car.",
+  "Make it a question: You have got a pen.",
+  "Say it the American way: Have you got a minute?"
  ],
  "corrige": ["has", "They haven't got a car.", "Have you got a pen?", "Do you have a minute?"],
- "piege": "« She's got » = she has got (avoir), alors que « she's tired » = she is tired (être). Le contexte fait la différence."
+ "piege": "“She's got” = she has got (possession), but “she's tired” = she is tired. The context shows the difference."
 },
 {
- "n": 6, "niveau": "A1", "titre": "Le présent simple",
- "intro": "Parler des habitudes, des vérités générales et de la routine.",
+ "n": 6, "niveau": "A1", "titre": "The present simple",
+ "intro": "Talk about habits, general facts and your daily routine.",
  "regle": [
-  "Forme : la base du verbe (I work, they work), avec un -s à la 3e personne du singulier : he works, she lives.",
-  "Négation : don't / doesn't + base : I don't work, she doesn't work.",
-  "Question : Do / Does + sujet + base : Do you work? Does she live here?",
-  "Après doesn't et does, le verbe perd son -s : « Does she work? », pas « Does she works? »."
+  "Form: the base verb (I work, they work), with -s for he, she and it: he works, she lives.",
+  "Negative: don't / doesn't + base verb: I don't work, she doesn't work.",
+  "Question: Do / Does + subject + base verb: Do you work? Does she live here?",
+  "After does and doesn't, the verb loses its -s: “Does she work?”, not “Does she works?”."
  ],
- "formule": "he / she / it + verbe-s · don't / doesn't + base · Do / Does … + base ?",
+ "formule": "he / she / it + verb-s · don't / doesn't + base · Do / Does … + base ?",
  "exemples": [
-  ["I work in a bank.", "Je travaille dans une banque."],
-  ["He studies computer science.", "Il étudie l'informatique."],
-  ["She doesn't drink coffee.", "Elle ne boit pas de café."],
-  ["Do you speak English?", "Tu parles anglais ?"]
+  ["I work in a bank.", "a fact about my life"],
+  ["He studies computer science.", "study → studies"],
+  ["She doesn't drink coffee.", "doesn't + base verb"],
+  ["Do you speak English?", "Do + subject + base verb"]
  ],
  "mots": [
-  ["work", "I work from 8 to 5.", "travailler"],
-  ["study", "She studies at university.", "étudier"],
-  ["speak", "Do you speak English?", "parler (une langue)"],
-  ["every day", "I read every day.", "tous les jours"],
-  ["usually", "We usually eat at 7.", "d'habitude"]
+  ["work", "I work from 8 to 5.", "to do a job"],
+  ["study", "She studies at university.", "to learn about a subject"],
+  ["speak", "Do you speak English?", "to use a language"],
+  ["every day", "I read every day.", "on all days, daily"],
+  ["usually", "We usually eat at 7.", "in most cases, normally"]
  ],
  "exercice": [
-  "Complète : My father ___ (work) in Douala.",
-  "Mets à la forme négative : She likes tea.",
-  "Pose la question : They live in Liège.",
-  "Corrige : Does he speaks French?"
+  "Complete: My father ___ (work) in Douala.",
+  "Make it negative: She likes tea.",
+  "Make it a question: They live in Liège.",
+  "Correct the mistake: Does he speaks French?"
  ],
  "corrige": ["works", "She doesn't like tea.", "Do they live in Liège?", "Does he speak French?"],
- "piege": "Orthographe du -s : study → studies, go → goes, watch → watches, have → has."
+ "piege": "Spelling of the -s: study → studies, go → goes, watch → watches, have → has."
 },
 {
- "n": 7, "niveau": "A1", "titre": "Les adverbes de fréquence",
- "intro": "Dire à quelle fréquence on fait quelque chose : toujours, souvent, jamais…",
+ "n": 7, "niveau": "A1", "titre": "Adverbs of frequency",
+ "intro": "Say how often you do something: always, often, never…",
  "regle": [
-  "Du plus fréquent au plus rare : always (toujours), usually (d'habitude), often (souvent), sometimes (parfois), rarely (rarement), never (jamais).",
-  "Ils se placent AVANT le verbe principal : I often read. She never drinks coffee.",
-  "Mais APRÈS le verbe « to be » : I'm always late. He's never tired.",
-  "Question : How often do you…? (À quelle fréquence…?)"
+  "From most to least frequent: always, usually, often, sometimes, rarely, never.",
+  "They go BEFORE the main verb: I often read. She never drinks coffee.",
+  "But they go AFTER the verb “to be”: I'm always late. He's never tired.",
+  "To ask: How often do you…?"
  ],
- "formule": "sujet + adverbe + verbe · sujet + be + adverbe",
+ "formule": "subject + adverb + verb · subject + be + adverb",
  "exemples": [
-  ["I always get up at 6.", "Je me lève toujours à 6 h."],
-  ["She often works late.", "Elle travaille souvent tard."],
-  ["We are never bored.", "Nous ne nous ennuyons jamais."],
-  ["How often do you play football?", "Tu joues au foot à quelle fréquence ?"]
+  ["I always get up at 6.", "adverb before the verb"],
+  ["She often works late.", "adverb before the verb"],
+  ["We are never bored.", "adverb after “be”"],
+  ["How often do you play football?", "question about frequency"]
  ],
  "mots": [
-  ["always", "I always check my emails.", "toujours"],
-  ["often", "He often travels.", "souvent"],
-  ["sometimes", "Sometimes I walk to work.", "parfois"],
-  ["never", "She never smokes.", "jamais"],
-  ["get up", "I get up early.", "se lever"]
+  ["always", "I always check my emails.", "every time"],
+  ["often", "He often travels.", "many times"],
+  ["sometimes", "Sometimes I walk to work.", "on some occasions, not always"],
+  ["never", "She never smokes.", "not at any time"],
+  ["get up", "I get up early.", "to leave your bed in the morning"]
  ],
  "exercice": [
-  "Place l'adverbe : I drink coffee. (often)",
-  "Place l'adverbe : He is late. (never)",
-  "Traduis : Elle va parfois au cinéma.",
-  "Pose la question : À quelle fréquence étudies-tu ?"
+  "Put the adverb in the right place: I drink coffee. (often)",
+  "Put the adverb in the right place: He is late. (never)",
+  "Complete: She ___ goes to the cinema. (on some occasions)",
+  "Ask a friend how often they study."
  ],
- "corrige": ["I often drink coffee.", "He is never late.", "She sometimes goes to the cinema.", "How often do you study?"],
- "piege": "« Never » est déjà négatif : « I never eat meat », jamais « I don't never eat meat »."
+ "corrige": ["I often drink coffee.", "He is never late.", "sometimes", "How often do you study?"],
+ "piege": "“Never” is already negative: “I never eat meat”, never “I don't never eat meat”."
 },
 {
- "n": 8, "niveau": "A1", "titre": "Le présent continu",
- "intro": "Décrire ce qui se passe maintenant, en ce moment.",
+ "n": 8, "niveau": "A1", "titre": "The present continuous",
+ "intro": "Describe what is happening now, at this moment.",
  "regle": [
-  "Forme : be (am / is / are) + verbe en -ing : I am working, she is reading.",
-  "On l'emploie pour une action en cours (now, right now, at the moment) ou une situation temporaire (this week).",
-  "Négation : I'm not working. Question : Are you working?",
-  "Certains verbes d'état ne se mettent pas en -ing : know, like, want, need, understand."
+  "Form: be (am / is / are) + verb-ing: I am working, she is reading.",
+  "Use it for an action in progress (now, right now, at the moment) or a temporary situation (this week).",
+  "Negative: I'm not working. Question: Are you working?",
+  "Some state verbs are not used with -ing: know, like, want, need, understand."
  ],
- "formule": "am / is / are + verbe-ing",
+ "formule": "am / is / are + verb-ing",
  "exemples": [
-  ["I'm studying English right now.", "J'étudie l'anglais en ce moment."],
-  ["She's talking on the phone.", "Elle est au téléphone."],
-  ["They aren't working this week.", "Ils ne travaillent pas cette semaine."],
-  ["What are you doing?", "Qu'est-ce que tu fais ?"]
+  ["I'm studying English right now.", "an action in progress"],
+  ["She's talking on the phone.", "happening now"],
+  ["They aren't working this week.", "a temporary situation"],
+  ["What are you doing?", "a question about now"]
  ],
  "mots": [
-  ["right now", "I'm busy right now.", "en ce moment même"],
-  ["at the moment", "She's working at the moment.", "pour l'instant"],
-  ["wait", "I'm waiting for the bus.", "attendre"],
-  ["cook", "He's cooking dinner.", "cuisiner"],
-  ["rain", "It's raining.", "pleuvoir"]
+  ["right now", "I'm busy right now.", "at this exact moment"],
+  ["at the moment", "She's working at the moment.", "now, for this period"],
+  ["wait", "I'm waiting for the bus.", "to stay until something happens"],
+  ["cook", "He's cooking dinner.", "to prepare food with heat"],
+  ["rain", "It's raining.", "water falling from the sky"]
  ],
  "exercice": [
-  "Complète : Listen! The baby ___ (cry).",
-  "Mets à la forme négative : We are watching TV.",
-  "Pose la question : He is working now.",
-  "Choisis : I ___ (know / am knowing) the answer."
+  "Complete: Listen! The baby ___ (cry).",
+  "Make it negative: We are watching TV.",
+  "Make it a question: He is working now.",
+  "Choose: I ___ (know / am knowing) the answer."
  ],
- "corrige": ["is crying", "We aren't watching TV.", "Is he working now?", "know (verbe d'état)"],
- "piege": "Orthographe : make → making (on enlève le e), run → running (on double la consonne), lie → lying."
+ "corrige": ["is crying", "We aren't watching TV.", "Is he working now?", "know (a state verb)"],
+ "piege": "Spelling: make → making (drop the e), run → running (double the consonant), lie → lying."
 },
 # ---------------------------------------------------------------- A2
 {
- "n": 41, "niveau": "A2", "titre": "Le prétérit des verbes réguliers",
- "intro": "Raconter une action terminée dans le passé, à un moment précis.",
+ "n": 41, "niveau": "A2", "titre": "The past simple: regular verbs",
+ "intro": "Talk about a finished action at a specific time in the past.",
  "regle": [
-  "On l'emploie pour une action terminée, souvent datée : yesterday, last week, two days ago, in 2024.",
-  "Affirmatif : verbe + -ed, même forme à toutes les personnes : I worked, she worked.",
-  "Négatif : didn't + base : They didn't call. Question : Did + sujet + base : Did you check?",
-  "Prononciation de -ed : [t] après p, k, s, sh, ch, f (stopped, worked) ; [d] après les sons voisés (played) ; [ɪd] seulement après t ou d (tested, added)."
+  "Use it for a finished action, often with a time: yesterday, last week, two days ago, in 2024.",
+  "Positive: verb + -ed, the same form for every person: I worked, she worked.",
+  "Negative: didn't + base verb: They didn't call. Question: Did + subject + base verb: Did you check?",
+  "Pronouncing -ed: /t/ after p, k, s, sh, ch, f (stopped, worked); /d/ after voiced sounds (played); /ɪd/ only after t or d (tested, added)."
  ],
- "formule": "verbe-ed · didn't + base · Did … + base ?",
+ "formule": "verb-ed · didn't + base · Did … + base ?",
  "exemples": [
-  ["I worked late yesterday.", "J'ai travaillé tard hier."],
-  ["She studied in Montreal in 2022.", "Elle a étudié à Montréal en 2022."],
-  ["We didn't expect such a fall.", "Nous ne nous attendions pas à une telle chute."],
-  ["Did you finish the report?", "Tu as fini le rapport ?"]
+  ["I worked late yesterday.", "finished, with a time"],
+  ["She studied in Montreal in 2022.", "study → studied"],
+  ["We didn't expect such a fall.", "didn't + base verb"],
+  ["Did you finish the report?", "Did + subject + base verb"]
  ],
  "mots": [
-  ["finish", "I finished the report.", "finir, terminer"],
-  ["expect", "We didn't expect that.", "s'attendre à"],
-  ["ago", "two days ago", "il y a (temps)"],
-  ["last", "last week", "dernier (le … dernier)"],
-  ["decide", "She decided to stay.", "décider"]
+  ["finish", "I finished the report.", "to complete something"],
+  ["expect", "We didn't expect that.", "to think something will happen"],
+  ["ago", "two days ago", "before now (used after a period of time)"],
+  ["last", "last week", "the one before this one"],
+  ["decide", "She decided to stay.", "to make a choice"]
  ],
  "exercice": [
-  "Mets au prétérit : I play football.",
-  "Mets à la forme négative : They visited Paris.",
-  "Pose la question : She called you.",
-  "Comment se prononce la fin de « wanted » : [t], [d] ou [ɪd] ?"
+  "Put it in the past: I play football.",
+  "Make it negative: They visited Paris.",
+  "Make it a question: She called you.",
+  "How do you pronounce the end of “wanted”: /t/, /d/ or /ɪd/?"
  ],
- "corrige": ["I played football.", "They didn't visit Paris.", "Did she call you?", "[ɪd], car le verbe finit par t"],
- "piege": "Après did / didn't, le verbe reste à la base : « Did you calibrate? », pas « Did you calibrated? ». Orthographe : study → studied, stop → stopped."
+ "corrige": ["I played football.", "They didn't visit Paris.", "Did she call you?", "/ɪd/, because the verb ends in t"],
+ "piege": "After did / didn't, use the base verb: “Did you call?”, not “Did you called?”. Spelling: study → studied, stop → stopped."
 },
 {
- "n": 42, "niveau": "A2", "titre": "Le prétérit des verbes irréguliers",
- "intro": "Les verbes les plus courants ont un prétérit irrégulier qu'il faut apprendre par cœur.",
+ "n": 42, "niveau": "A2", "titre": "The past simple: irregular verbs",
+ "intro": "Many common verbs have an irregular past form that you need to learn by heart.",
  "regle": [
-  "Ces verbes ne prennent pas -ed : go → went, have → had, make → made, take → took, see → saw, get → got, buy → bought, think → thought.",
-  "La forme est la même à toutes les personnes : I went, she went.",
-  "Négation et question : comme les réguliers, avec did + BASE : I didn't go, Did you see…?"
+  "These verbs don't take -ed: go → went, have → had, make → made, take → took, see → saw, get → got, buy → bought, think → thought.",
+  "The form is the same for every person: I went, she went.",
+  "Negatives and questions work like regular verbs, with did + BASE verb: I didn't go, Did you see…?"
  ],
- "formule": "forme irrégulière · didn't + base · Did … + base ?",
+ "formule": "irregular form · didn't + base · Did … + base ?",
  "exemples": [
-  ["I went to the bank yesterday.", "Je suis allé à la banque hier."],
-  ["She took the train to Brussels.", "Elle a pris le train pour Bruxelles."],
-  ["We didn't buy anything.", "Nous n'avons rien acheté."],
-  ["Did you see the news?", "Tu as vu les infos ?"]
+  ["I went to the bank yesterday.", "go → went"],
+  ["She took the train to Brussels.", "take → took"],
+  ["We didn't buy anything.", "didn't + base verb"],
+  ["Did you see the news?", "Did + base verb"]
  ],
  "mots": [
-  ["went", "I went home early.", "suis allé (go)"],
-  ["bought", "She bought a ticket.", "a acheté (buy)"],
-  ["thought", "I thought it was easy.", "ai pensé (think)"],
-  ["took", "It took two hours.", "a pris (take)"],
-  ["met", "We met last year.", "nous sommes rencontrés (meet)"]
+  ["went", "I went home early.", "past of go"],
+  ["bought", "She bought a ticket.", "past of buy"],
+  ["thought", "I thought it was easy.", "past of think"],
+  ["took", "It took two hours.", "past of take"],
+  ["met", "We met last year.", "past of meet"]
  ],
  "exercice": [
-  "Mets au prétérit : I make a mistake.",
-  "Mets au prétérit : They have a meeting.",
-  "Mets à la forme négative : He went to work.",
-  "Corrige : Did you saw the email?"
+  "Put it in the past: I make a mistake.",
+  "Put it in the past: They have a meeting.",
+  "Make it negative: He went to work.",
+  "Correct the mistake: Did you saw the email?"
  ],
  "corrige": ["I made a mistake.", "They had a meeting.", "He didn't go to work.", "Did you see the email?"],
- "piege": "On n'utilise jamais la forme irrégulière après did : « He didn't go », pas « He didn't went »."
+ "piege": "Never use the irregular form after did: “He didn't go”, not “He didn't went”."
 },
 {
- "n": 43, "niveau": "A2", "titre": "Le passé continu",
- "intro": "Décrire une action en cours à un moment du passé, souvent interrompue par une autre.",
+ "n": 43, "niveau": "A2", "titre": "The past continuous",
+ "intro": "Describe an action in progress at a moment in the past, often interrupted by another action.",
  "regle": [
-  "Forme : was / were + verbe-ing : I was working, they were sleeping.",
-  "Il décrit le décor, l'action en cours : « At 8 pm, I was cooking. »",
-  "Avec le prétérit : l'action longue au passé continu, l'action courte qui l'interrompt au prétérit : « I was cooking when the phone rang. »",
-  "« While » introduit souvent l'action longue : « While I was driving, it started to rain. »"
+  "Form: was / were + verb-ing: I was working, they were sleeping.",
+  "It sets the scene, the action in progress: “At 8 pm, I was cooking.”",
+  "With the past simple: the long action in the past continuous, the short action that interrupts it in the past simple: “I was cooking when the phone rang.”",
+  "“While” often introduces the long action: “While I was driving, it started to rain.”"
  ],
- "formule": "was / were + verbe-ing · action longue (continu) + when + action courte (prétérit)",
+ "formule": "was / were + verb-ing · long action (continuous) + when + short action (past simple)",
  "exemples": [
-  ["I was reading when you called.", "Je lisais quand tu as appelé."],
-  ["They were working at midnight.", "Ils travaillaient à minuit."],
-  ["While she was studying, her phone rang.", "Pendant qu'elle étudiait, son téléphone a sonné."]
+  ["I was reading when you called.", "long action + short action"],
+  ["They were working at midnight.", "in progress at a time"],
+  ["While she was studying, her phone rang.", "while + long action"]
  ],
  "mots": [
-  ["while", "while I was driving", "pendant que"],
-  ["ring", "The phone rang.", "sonner (rang au prétérit)"],
-  ["happen", "What happened?", "se passer, arriver"],
-  ["sleep", "I was sleeping.", "dormir"],
-  ["suddenly", "Suddenly, the lights went out.", "soudain"]
+  ["while", "while I was driving", "during the time that"],
+  ["ring", "The phone rang.", "to make a sound (phone, bell); past: rang"],
+  ["happen", "What happened?", "to take place"],
+  ["sleep", "I was sleeping.", "to rest with your eyes closed"],
+  ["suddenly", "Suddenly, the lights went out.", "quickly and unexpectedly"]
  ],
  "exercice": [
-  "Complète : I ___ (watch) TV when he arrived.",
-  "Complète : While we ___ (walk), it started to rain.",
-  "Complète : What ___ you ___ (do) at 9 pm yesterday?",
-  "Choisis : She (cooked / was cooking) when I (arrived / was arriving)."
+  "Complete: I ___ (watch) TV when he arrived.",
+  "Complete: While we ___ (walk), it started to rain.",
+  "Complete: What ___ you ___ (do) at 9 pm yesterday?",
+  "Choose: She (cooked / was cooking) when I (arrived / was arriving)."
  ],
  "corrige": ["was watching", "were walking", "were … doing", "was cooking … arrived"],
- "piege": "Avec I, he, she, it : was ; avec you, we, they : were. « You was » est une faute."
+ "piege": "With I, he, she, it: was. With you, we, they: were. “You was” is a mistake."
 },
 {
- "n": 44, "niveau": "A2", "titre": "« Used to » (avant, autrefois)",
- "intro": "Parler d'une habitude ou d'une situation passée qui n'existe plus.",
+ "n": 44, "niveau": "A2", "titre": "“Used to” (past habits)",
+ "intro": "Talk about a past habit or situation that is no longer true.",
  "regle": [
-  "Forme : used to + base : I used to play football (je jouais au foot, avant).",
-  "Négation : didn't use to + base. Question : Did you use to…?",
-  "Il n'existe qu'au passé. Pour une habitude actuelle, on utilise le présent simple ou « usually »."
+  "Form: used to + base verb: I used to play football (but I don't now).",
+  "Negative: didn't use to + base verb. Question: Did you use to…?",
+  "It only exists in the past. For a present habit, use the present simple or “usually”."
  ],
  "formule": "used to + base · didn't use to · Did … use to … ?",
  "exemples": [
-  ["I used to live in Yaoundé.", "J'habitais à Yaoundé (avant)."],
-  ["She used to smoke, but she stopped.", "Elle fumait, mais elle a arrêté."],
-  ["We didn't use to have internet at home.", "Avant, nous n'avions pas internet à la maison."],
-  ["Did you use to play an instrument?", "Tu jouais d'un instrument, avant ?"]
+  ["I used to live in Yaoundé.", "not any more"],
+  ["She used to smoke, but she stopped.", "a past habit"],
+  ["We didn't use to have internet at home.", "negative"],
+  ["Did you use to play an instrument?", "question"]
  ],
  "mots": [
-  ["anymore", "I don't live there anymore.", "plus (ne… plus)"],
-  ["childhood", "in my childhood", "l'enfance"],
-  ["stop", "She stopped smoking.", "arrêter"],
-  ["village", "We used to live in a village.", "le village"],
-  ["change", "Things have changed.", "changer"]
+  ["anymore", "I don't live there anymore.", "not now, as before"],
+  ["childhood", "in my childhood", "the time when you were a child"],
+  ["stop", "She stopped smoking.", "to not continue"],
+  ["village", "We used to live in a village.", "a very small town in the country"],
+  ["change", "Things have changed.", "to become different"]
  ],
  "exercice": [
-  "Transforme : When I was a child, I played outside every day. (used to)",
-  "Mets à la forme négative : He used to like coffee.",
-  "Pose la question : You used to live in Paris.",
-  "Corrige : I use to go to school by bike when I was ten."
+  "Rewrite with “used to”: When I was a child, I played outside every day.",
+  "Make it negative: He used to like coffee.",
+  "Make it a question: You used to live in Paris.",
+  "Correct the mistake: I use to go to school by bike when I was ten."
  ],
  "corrige": ["When I was a child, I used to play outside every day.", "He didn't use to like coffee.", "Did you use to live in Paris?", "I used to go to school by bike when I was ten."],
- "piege": "Ne pas confondre avec « be used to + -ing » (être habitué à) : « I'm used to working early » = j'ai l'habitude de travailler tôt."
+ "piege": "Don't confuse it with “be used to + -ing” (to be familiar with): “I'm used to working early” means working early is normal for me."
 },
 {
- "n": 45, "niveau": "A2", "titre": "« Be going to » (le futur proche, les projets)",
- "intro": "Parler de ses projets et de ce qui va visiblement arriver.",
+ "n": 45, "niveau": "A2", "titre": "“Be going to” (plans and predictions)",
+ "intro": "Talk about your plans and about things that are clearly going to happen.",
  "regle": [
-  "Forme : am / is / are + going to + base : I'm going to apply.",
-  "Projet décidé à l'avance : « Next year, I'm going to study in Canada. »",
-  "Prédiction fondée sur un indice visible : « Look at the clouds, it's going to rain. »",
-  "Négation : I'm not going to… Question : Are you going to…?"
+  "Form: am / is / are + going to + base verb: I'm going to apply.",
+  "A plan you have already decided: “Next year, I'm going to study in Canada.”",
+  "A prediction based on what you can see: “Look at the clouds, it's going to rain.”",
+  "Negative: I'm not going to… Question: Are you going to…?"
  ],
- "formule": "be + going to + base",
+ "formule": "be + going to + base verb",
  "exemples": [
-  ["I'm going to start a business.", "Je vais créer une entreprise."],
-  ["They're going to move to Montreal.", "Ils vont déménager à Montréal."],
-  ["Is she going to apply for the job?", "Elle va postuler pour ce poste ?"],
-  ["Be careful, you're going to fall!", "Attention, tu vas tomber !"]
+  ["I'm going to start a business.", "a plan"],
+  ["They're going to move to Montreal.", "a decision already made"],
+  ["Is she going to apply for the job?", "question"],
+  ["Be careful, you're going to fall!", "a prediction from what we see"]
  ],
  "mots": [
-  ["plan", "What are your plans?", "le projet, prévoir"],
-  ["apply", "I'm going to apply.", "postuler, candidater"],
-  ["move", "We're going to move.", "déménager"],
-  ["save", "I'm going to save money.", "épargner, économiser"],
-  ["next", "next month", "prochain"]
+  ["plan", "What are your plans?", "something you have decided to do"],
+  ["apply", "I'm going to apply.", "to ask officially for a job or a place"],
+  ["move", "We're going to move.", "to go and live in a new home"],
+  ["save", "I'm going to save money.", "to keep money for later"],
+  ["next", "next month", "the one after this one"]
  ],
  "exercice": [
-  "Complète : I ___ (visit) my parents next week.",
-  "Mets à la forme négative : She is going to buy a car.",
-  "Pose la question : They are going to travel.",
-  "Traduis : Il va pleuvoir."
+  "Complete: I ___ (visit) my parents next week.",
+  "Make it negative: She is going to buy a car.",
+  "Make it a question: They are going to travel.",
+  "Look at the dark clouds. Make a prediction with “rain”."
  ],
  "corrige": ["am going to visit", "She isn't going to buy a car.", "Are they going to travel?", "It's going to rain."],
- "piege": "Ne pas oublier « be » : « I'm going to work », pas « I going to work ». À l'oral, on entend souvent « gonna », mais on ne l'écrit pas dans un e-mail professionnel."
+ "piege": "Don't forget “be”: “I'm going to work”, not “I going to work”. In speech you often hear “gonna”, but don't write it in a professional email."
 },
 {
- "n": 46, "niveau": "A2", "titre": "Les comparatifs",
- "intro": "Comparer deux choses : plus grand, moins cher, aussi bon.",
+ "n": 46, "niveau": "A2", "titre": "Comparatives",
+ "intro": "Compare two things: bigger, cheaper, as good as.",
  "regle": [
-  "Adjectif court (1 syllabe, ou 2 syllabes en -y) : + -er : cheap → cheaper, big → bigger, easy → easier.",
-  "Adjectif long : more + adjectif : more expensive, more interesting.",
-  "On compare avec « than » : « Toronto is bigger than Ottawa. »",
-  "Égalité : as … as (aussi … que) ; infériorité : less … than ou not as … as.",
-  "Pour nuancer : much / far bigger (beaucoup plus), a bit cheaper (un peu moins cher)."
+  "Short adjectives (one syllable, or two syllables ending in -y): add -er: cheap → cheaper, big → bigger, easy → easier.",
+  "Long adjectives: more + adjective: more expensive, more interesting.",
+  "Compare with “than”: “Toronto is bigger than Ottawa.”",
+  "The same level: as … as. A lower level: less … than or not as … as.",
+  "To add nuance: much / far bigger (a big difference), a bit cheaper (a small difference)."
  ],
- "formule": "court + -er + than · more + long + than · as … as · less … than",
+ "formule": "short + -er + than · more + long + than · as … as · less … than",
  "exemples": [
-  ["Rent is cheaper in Ottawa than in Toronto.", "Le loyer est moins cher à Ottawa qu'à Toronto."],
-  ["This course is more interesting than the last one.", "Ce cours est plus intéressant que le précédent."],
-  ["My English is not as good as yours.", "Mon anglais n'est pas aussi bon que le tien."],
-  ["The new model is much faster.", "Le nouveau modèle est beaucoup plus rapide."]
+  ["Rent is cheaper in Ottawa than in Toronto.", "short adjective + -er"],
+  ["This course is more interesting than the last one.", "more + long adjective"],
+  ["My English is not as good as yours.", "not as … as"],
+  ["The new model is much faster.", "much + comparative"]
  ],
  "mots": [
-  ["cheap", "It's cheaper online.", "bon marché"],
-  ["expensive", "more expensive than", "cher"],
-  ["fast", "faster than before", "rapide"],
-  ["than", "taller than me", "que (comparaison)"],
-  ["salary", "a higher salary", "le salaire"]
+  ["cheap", "It's cheaper online.", "not costing a lot of money"],
+  ["expensive", "more expensive than", "costing a lot of money"],
+  ["fast", "faster than before", "quick"],
+  ["than", "taller than me", "used to compare two things"],
+  ["salary", "a higher salary", "the money you earn from your job"]
  ],
  "exercice": [
-  "Complète : My car is ___ (old) than yours.",
-  "Complète : This book is ___ (interesting) than the film.",
-  "Complète : She is as tall ___ her sister.",
-  "Irréguliers : good → ___ ; bad → ___"
+  "Complete: My car is ___ (old) than yours.",
+  "Complete: This book is ___ (interesting) than the film.",
+  "Complete: She is as tall ___ her sister.",
+  "Irregular forms: good → ___ ; bad → ___"
  ],
  "corrige": ["older", "more interesting", "as", "better ; worse"],
- "piege": "On ne cumule pas : « more cheaper » est faux. Et good / bad sont irréguliers : better, worse."
+ "piege": "Don't use both forms: “more cheaper” is wrong. And good / bad are irregular: better, worse."
 },
 {
- "n": 47, "niveau": "A2", "titre": "Les superlatifs",
- "intro": "Dire qu'une chose est la plus (ou la moins) … d'un groupe.",
+ "n": 47, "niveau": "A2", "titre": "Superlatives",
+ "intro": "Say that something is the most (or the least) … in a group.",
  "regle": [
-  "Adjectif court : the + adjectif-est : the cheapest, the biggest, the easiest.",
-  "Adjectif long : the most + adjectif : the most important.",
-  "Irréguliers : good → the best, bad → the worst, far → the furthest.",
-  "« One of the + superlatif + nom au PLURIEL » : one of the biggest problems.",
-  "Lieu ou groupe : in (in the world, in the team) ; souvent avec le present perfect : the best film I've ever seen."
+  "Short adjectives: the + adjective-est: the cheapest, the biggest, the easiest.",
+  "Long adjectives: the most + adjective: the most important.",
+  "Irregular forms: good → the best, bad → the worst, far → the furthest.",
+  "“One of the + superlative + PLURAL noun”: one of the biggest problems.",
+  "For a place or group, use in (in the world, in the team). It often comes with the present perfect: the best film I've ever seen."
  ],
- "formule": "the + court-est · the most + long · one of the + superlatif + pluriel",
+ "formule": "the + short-est · the most + long · one of the + superlative + plural noun",
  "exemples": [
-  ["Canada is the second largest country in the world.", "Le Canada est le deuxième plus grand pays du monde."],
-  ["It's the most important decision of my life.", "C'est la décision la plus importante de ma vie."],
-  ["She's one of the best students in the class.", "C'est l'une des meilleures élèves de la classe."],
-  ["That was the worst meeting ever.", "C'était la pire réunion de tous les temps."]
+  ["Canada is the second largest country in the world.", "the + -est + in"],
+  ["It's the most important decision of my life.", "the most + long adjective"],
+  ["She's one of the best students in the class.", "one of the + plural"],
+  ["That was the worst meeting ever.", "bad → the worst"]
  ],
  "mots": [
-  ["important", "the most important thing", "important"],
-  ["largest", "the largest city", "le plus grand (en taille)"],
-  ["ever", "the best I've ever seen", "jamais (de toute ma vie)"],
-  ["worst", "the worst day", "le pire"],
-  ["world", "in the world", "le monde"]
+  ["important", "the most important thing", "that matters a lot"],
+  ["largest", "the largest city", "the biggest in size"],
+  ["ever", "the best I've ever seen", "at any time in my life"],
+  ["worst", "the worst day", "the most bad"],
+  ["world", "in the world", "the Earth and all its countries"]
  ],
  "exercice": [
-  "Complète : This is the ___ (cheap) hotel in town.",
-  "Complète : She is the ___ (intelligent) person I know.",
-  "Complète : It's one of the ___ (big) ___ (problem) in the country.",
-  "Corrige : He is the most tall in the team."
+  "Complete: This is the ___ (cheap) hotel in town.",
+  "Complete: She is the ___ (intelligent) person I know.",
+  "Complete: It's one of the ___ (big) ___ (problem) in the country.",
+  "Correct the mistake: He is the most tall in the team."
  ],
  "corrige": ["cheapest", "most intelligent", "biggest problems", "He is the tallest in the team."],
- "piege": "Après « one of the », le nom est TOUJOURS au pluriel : one of the best teams (pas « team »)."
+ "piege": "After “one of the”, the noun is ALWAYS plural: one of the best teams (not “team”)."
 },
 {
- "n": 48, "niveau": "A2", "titre": "« Too » et « enough »",
- "intro": "Dire qu'il y a trop, ou assez, de quelque chose.",
+ "n": 48, "niveau": "A2", "titre": "“Too” and “enough”",
+ "intro": "Say that there is too much, or enough, of something.",
  "regle": [
-  "Too + adjectif (trop) : It's too expensive. Avec un nom : too much (indénombrable), too many (dénombrable).",
-  "Adjectif + enough (assez) : He isn't old enough. « Enough » se place APRÈS l'adjectif.",
-  "Enough + nom : We have enough time. « Enough » se place AVANT le nom.",
-  "On peut ajouter « to + verbe » : It's too late to call. She's old enough to drive."
+  "Too + adjective: It's too expensive. With a noun: too much (uncountable), too many (countable).",
+  "Adjective + enough: He isn't old enough. “Enough” goes AFTER the adjective.",
+  "Enough + noun: We have enough time. “Enough” goes BEFORE the noun.",
+  "You can add “to + verb”: It's too late to call. She's old enough to drive."
  ],
- "formule": "too + adj · too much / many + nom · adj + enough · enough + nom",
+ "formule": "too + adj · too much / many + noun · adj + enough · enough + noun",
  "exemples": [
-  ["This flat is too small for us.", "Cet appartement est trop petit pour nous."],
-  ["I have too many emails.", "J'ai trop d'e-mails."],
-  ["Is your English good enough for the interview?", "Ton anglais est-il assez bon pour l'entretien ?"],
-  ["We don't have enough money to travel.", "Nous n'avons pas assez d'argent pour voyager."]
+  ["This flat is too small for us.", "too + adjective"],
+  ["I have too many emails.", "too many + countable noun"],
+  ["Is your English good enough for the interview?", "adjective + enough"],
+  ["We don't have enough money to travel.", "enough + noun"]
  ],
  "mots": [
-  ["enough", "Is it big enough?", "assez, suffisamment"],
-  ["too", "It's too late.", "trop"],
-  ["flat", "a small flat", "l'appartement (britannique)"],
-  ["afford", "I can't afford it.", "avoir les moyens de"],
-  ["crowded", "The bus is too crowded.", "bondé, plein de monde"]
+  ["enough", "Is it big enough?", "as much as you need"],
+  ["too", "It's too late.", "more than is good or possible"],
+  ["flat", "a small flat", "a home on one floor of a building (British)"],
+  ["afford", "I can't afford it.", "to have enough money for something"],
+  ["crowded", "The bus is too crowded.", "full of people"]
  ],
  "exercice": [
-  "Complète : There are ___ people here. (trop)",
-  "Place « enough » : She isn't experienced.",
-  "Place « enough » : We have time.",
-  "Corrige : He is enough tall to play basketball."
+  "Complete: There are ___ people here. (more than is comfortable)",
+  "Add “enough”: She isn't experienced.",
+  "Add “enough”: We have time.",
+  "Correct the mistake: He is enough tall to play basketball."
  ],
  "corrige": ["too many", "She isn't experienced enough.", "We have enough time.", "He is tall enough to play basketball."],
- "piege": "« Too » a une idée négative (c'est un problème) : « It's too hot » ≠ « It's very hot ». Pour dire « très », on utilise very."
+ "piege": "“Too” shows a problem: “It's too hot” is not the same as “It's very hot”. To say “very”, use very."
 },
 ]
