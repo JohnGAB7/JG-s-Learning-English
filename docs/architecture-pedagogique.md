@@ -190,3 +190,18 @@ Un emplacement dans le site ne signifie pas que la leçon, la vidéo ou le conte
 - Modifier les fichiers directement via le dépôt et relire les contenus enregistrés.
 - Le dépôt demeure privé ; vérifier les conditions GitHub Pages sans changer sa visibilité.
 - Claude et ChatGPT interviennent sur le même dépôt. Lire ce document et `CLAUDE.md` avant les changements d'architecture.
+
+## 10. Practice studios — six complementary spaces
+
+The site adds a dedicated **Ateliers** hub, separate from the CEFR curriculum and the real-life speaking lab. These studios develop specific skills through repeated, focused practice:
+
+1. **Listening Studio** — listening for gist and detail, graded audio, transcript comparison, dictation, accents and connected speech.
+2. **Pronunciation Lab** — phoneme contrasts, minimal pairs, word stress, sentence rhythm, weak forms, intonation, shadowing and self-recording.
+3. **Reading Room** — graded reading, authentic articles, vocabulary in context, skimming/scanning, inference, text structure and critical reading.
+4. **Writing Workshop** — sentence building, paragraph structure, practical messages/emails, narratives, opinion texts, professional writing, editing and refinement.
+5. **Vocabulary & Expressions** — topic vocabulary, word families, collocations, chunks, phrasal verbs, idioms in context and active retrieval.
+6. **Memory & Review** — active recall, spaced review, mixed-skill practice, checkpoints and targeted remediation.
+
+Each studio must be tagged by CEFR level, skill, topic and resource type. It can be used independently or linked to a lesson and a speaking theme. Do not imply personal progress tracking, adaptive scheduling or learner accounts until a technical solution exists; the first version can provide static review plans and self-check activities.
+
+The Ateliers hub is implemented at docs/ateliers/index.html. This is a first structured hub with activity descriptions, not a claim that the full audio, reading corpus, writing feedback or interactive revision engine is already populated.
