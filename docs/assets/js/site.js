@@ -25,3 +25,15 @@ document.addEventListener("DOMContentLoaded",()=>{
     lvl.addEventListener("change",show);dir.addEventListener("change",show);show();
   }
 });
+
+/* Favicon: resolve from the stylesheet so nested static pages use the right path. */
+document.addEventListener("DOMContentLoaded",()=>{
+  if(document.querySelector('link[rel="icon"]')) return;
+  const sheet=document.querySelector('link[rel="stylesheet"]');
+  if(!sheet) return;
+  const icon=document.createElement("link");
+  icon.rel="icon";
+  icon.type="image/svg+xml";
+  icon.href=new URL("../brand/favicon.svg",sheet.href).href;
+  document.head.append(icon);
+});
