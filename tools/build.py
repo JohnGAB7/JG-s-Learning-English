@@ -318,6 +318,9 @@ def _speaking_unit(topic, level, unit):
     checks = "".join(f"<li>{e(x)}</li>" for x in unit["self_check"])
     speech = e(" ".join(line for _, line in unit["dialogue"]))
     key = topic["id"] + "-" + level.lower()
+    related = [n for n in NOTIONS if n["n"] in topic.get("related_lesson_ids", [])]
+    related_html = "".join(f'<li><a href="../lessons/{lid(n)}/">{n["n"]} · {e(n["titre"])}</a></li>' for n in related)
+    related_block = f'<h4>{t("Related grammar lessons", "Leçons de grammaire liées")}</h4><ul>{related_html}</ul>' if related else ""
     return (
         f'<details class="speaking-unit" id="{key}"><summary>{level} · {t("Complete practice unit", "Unité de pratique complète")} <span class="badge badge-state">{t("Available", "Disponible")}</span></summary>'
         f'<div class="speaking-unit-body"><p class="eyebrow">{t("Real-life situation", "Situation réelle")}</p><p>{e(unit["scenario"])}</p>'
@@ -326,7 +329,7 @@ def _speaking_unit(topic, level, unit):
         f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
         f'<h4>{t("Natural expressions", "Expressions naturelles")}</h4><ul>{expressions}</ul>'
         f'<h4>{t("Vocabulary in context", "Vocabulaire en contexte")}</h4><div class="table-wrap"><table class="words"><thead><tr><th>{t("Expression", "Expression")}</th><th>{t("Example", "Exemple")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{words}</tbody></table></div>'
-        f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>'
+        f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>{related_block}'
         f'<h4>{t("Pronunciation focus", "Point de prononciation")}</h4><p>{e(unit["pronunciation"])}</p>'
         f'<h4>{t("Guided speaking", "Expression orale guidée")}</h4><ol>{questions}</ol>'
         f'<h4>{t("Role-play", "Jeu de rôle")}</h4><p>{e(unit["roleplay"])}</p>'
