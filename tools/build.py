@@ -438,6 +438,9 @@ def build_news():
     items.sort(key=lambda x: x["date"], reverse=True)
     for it in items:
         assert it["pays"] in PAYS and it["url"].startswith("https://"), it
+        learning_keys = ("summary", "level", "vocabulary", "questions", "discussion_question")
+        if any(it.get(key) for key in learning_keys):
+            assert all(it.get(key) for key in learning_keys), f"Incomplete news learning card: {it.get('titre', 'untitled')}"
     tabs = '<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">All</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
     def news_card(it):
         has_learning = all(it.get(k) for k in ("summary", "level", "vocabulary", "questions", "discussion_question"))
