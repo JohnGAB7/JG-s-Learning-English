@@ -19,7 +19,6 @@ ADDITIONS = {
 0: [
 ("childhood-memories","Real-life conversation","Childhood memories","Describe childhood routines, places, people and memorable moments.","Grow up · Used to · Remind me of"),
 ("immigration-experiences","Real-life conversation","Moving abroad and immigration","Explain why people move, describe settling in and share cross-cultural experiences.","Move abroad · Settle in · Belong · Adapt"),
-("neighbourhood-life","Real-life conversation","Talking about your neighbourhood","Describe local places, services, atmosphere and what makes an area pleasant.","Within walking distance · Local amenities · Lively · Quiet"),
 ],
 1: [
 ("movies-tv","Culture","Movies and TV","Discuss genres, plots, characters, reviews and recommendations.","Plot · Cast · Episode · Worth watching"),
@@ -52,7 +51,6 @@ ADDITIONS = {
 0: [
 ("childhood-memories","Souvenirs","Les souvenirs d’enfance","Décrire les habitudes, les lieux, les personnes et les moments marquants de l’enfance.","Grandir · Avoir l’habitude de · Me rappeler"),
 ("immigration-experiences","Mobilité","Partir vivre à l’étranger et immigrer","Expliquer les raisons d’un départ, raconter son installation et partager une expérience interculturelle.","Partir à l’étranger · S’installer · Trouver sa place · S’adapter"),
-("neighbourhood-life","Vie quotidienne","Parler de son quartier","Décrire les lieux, les services, l’ambiance et les atouts de son quartier.","À distance de marche · Commerces de proximité · Animé · Calme"),
 ],
 1: [
 ("movies-tv","Culture","Films et séries","Parler des genres, des intrigues, des personnages, donner un avis et recommander un film ou une série.","Intrigue · Distribution · Épisode · À voir absolument"),
@@ -154,6 +152,11 @@ def build_catalogue(themes, lang):
             unit_levels = {level:{"status":"planned"} for level in LEVELS}
             if topic_id in pilots:
                 unit_levels["A1" if topic_id=="daily-routine" else "A2"] = {"status":"published", **pilots[topic_id]}
+            if topic_id == "culture-music-film-books":
+                if lang == "en":
+                    title, desc, keywords = "Music and cultural interests", "Talk about music, favourite artists, concerts and cultural activities.", "Artist · Concert · Performance · Recommend"
+                else:
+                    title, desc, keywords = "Musique et découvertes culturelles", "Parler de musique, de ses artistes préférés, de concerts et d’activités culturelles.", "Artiste · Concert · Spectacle · Recommander"
             topics.append({"id":topic_id,"category_id":category_id,"tag":tag,"title":title,"description":desc,
                            "keywords":[x.strip() for x in keywords.split("·")],"levels":unit_levels})
         for topic_id,tag,title,desc,keywords in additions.get(ci,[]):
