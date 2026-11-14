@@ -604,8 +604,8 @@ def news_card(it):
         learning = f'<p class="muted"><small>{t("Learning notes in preparation · headline and source link only", "Fiche pédagogique en préparation · titre et lien source uniquement")}</small></p>'
     return (f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div>'
             f'<h3{" lang=fr" if LANG == "en" and it.get("todo_en") else ""}>{e(it["titre"])}</h3>'
-            + (f'<p>{e(it["resume"])}</p>' if it.get("resume") and not has_learning else "")
-            + (f'<p class="muted"><strong>{t("Why it matters", "Pourquoi c’est important")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
+            + (f'<p><strong>{t("Reported facts", "Faits rapportés")}:</strong> {e(it["resume"])}</p>' if it.get("resume") and not has_learning else "")
+            + (f'<p class="muted"><strong>{t("Learning context", "Contexte pédagogique")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
             + learning
             + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source", "Lire la source")} : {e(it["source"])}{lang_note} ↗</a></article>')
 
