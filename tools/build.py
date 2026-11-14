@@ -310,7 +310,7 @@ def build_path():
 
 
 def _speaking_unit(topic, level, unit):
-    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)}</p>' for a, b in unit["dialogue"])
+    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)} <button class="phrase-audio" type="button" data-speak-text="{e(b)}" aria-label="{t("Listen to this line", "Écouter cette réplique")}">▶</button></p>' for a, b in unit["dialogue"])
     expressions = "".join(f"<li>{e(x)}</li>" for x in unit["expressions"])
     words = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in unit["vocabulary"])
     questions = "".join(f"<li>{e(x)}</li>" for x in unit["questions"])
@@ -323,13 +323,14 @@ def _speaking_unit(topic, level, unit):
         f'<div class="speaking-unit-body"><p class="eyebrow">{t("Real-life situation", "Situation réelle")}</p><p>{e(unit["scenario"])}</p>'
         f'<h4>{t("Your goals", "Tes objectifs")}</h4><ul>{outcomes}</ul>'
         f'<h4>{t("Model dialogue", "Dialogue modèle")}</h4><div class="dialogue-box" lang="en">{dialogue}</div>'
-        f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button>'
+        f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
         f'<h4>{t("Natural expressions", "Expressions naturelles")}</h4><ul>{expressions}</ul>'
         f'<h4>{t("Vocabulary in context", "Vocabulaire en contexte")}</h4><div class="table-wrap"><table class="words"><thead><tr><th>{t("Expression", "Expression")}</th><th>{t("Example", "Exemple")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{words}</tbody></table></div>'
         f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>'
         f'<h4>{t("Pronunciation focus", "Point de prononciation")}</h4><p>{e(unit["pronunciation"])}</p>'
         f'<h4>{t("Guided speaking", "Expression orale guidée")}</h4><ol>{questions}</ol>'
         f'<h4>{t("Role-play", "Jeu de rôle")}</h4><p>{e(unit["roleplay"])}</p>'
+        f'<h4>{t("Free speaking", "Expression orale libre")}</h4><p>{e(unit["free_speaking"])}</p>'
         f'<h4>{t("Make it personal", "Personnalise ta réponse")}</h4><label class="activity-label" for="response-{key}">{t("Write notes for your answer", "Note les idées de ta réponse")}</label>'
         f'<textarea id="response-{key}" class="activity-response" rows="4" placeholder="{t("Use your own details…", "Utilise tes propres informations…")}"></textarea>'
         f'<p><small>{t("Your notes stay in this browser only when you choose Save.", "Tes notes restent dans ce navigateur uniquement si tu choisis de les enregistrer.")}</small></p>'
