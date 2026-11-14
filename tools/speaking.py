@@ -51,7 +51,6 @@ ADDITIONS = {
     4: [
         ("online-shopping", "Online shopping", "Compare products, check delivery details, return an item and request a refund.", "Delivery slot · In stock · Return policy · Refund"),
         ("commuting-transport", "Commuting and transport", "Describe a commute, compare transport options and explain disruptions.", "Commute · Rush hour · Transfer · Service disruption"),
-        ("dining-out", "Dining out", "Choose a restaurant, order politely, explain dietary needs and ask for the bill.", "Could I have…? · Still or sparkling · Side dish · The bill"),
         ("making-plans", "Making plans and organising activities", "Suggest an activity, check availability and agree on a practical plan.", "Are you free…? · How about…? · Works for me · Reschedule"),
     ],
     5: [
@@ -63,7 +62,7 @@ ADDITIONS = {
 # Fully authored pilot units. Other topic/level combinations remain planned
 # until the dialogue, tasks and answer guidance have actually been written.
 PILOT_UNITS = {
-    ("daily-routine", "A1"): {
+    ("my-morning-routine", "A1"): {
         "status": "published",
         "scenario": "You meet a new classmate and explain a normal weekday.",
         "outcomes": ["Say when you get up", "Describe three daily actions", "Ask a simple question about another person's routine"],
@@ -88,7 +87,7 @@ PILOT_UNITS = {
         "writing": "Write four short sentences about your morning.",
         "self_check": ["I can say what time I get up.", "I can describe three actions.", "I can ask about another person's routine."],
     },
-    ("dining-out", "A2"): {
+    ("food-cooking-restaurants", "A2"): {
         "status": "published",
         "scenario": "You are at a restaurant. You order a meal, ask about a dish and request the bill.",
         "outcomes": ["Ask for a table and a menu", "Order food politely", "Ask for information and the bill"],
