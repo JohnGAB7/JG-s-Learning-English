@@ -86,3 +86,6 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - docs/apropos/index.html
 - docs/assets/css/main.css
 - docs/assets/js/site.js
+
+## Additional practice spaces
+The Ateliers hub (docs/ateliers/index.html) complements the CEFR curriculum and Speak English in Real Life with six focused studios: Listening Studio, Pronunciation Lab, Reading Room, Writing Workshop, Vocabulary & Expressions, and Memory & Review. These are skill-training spaces, tagged by level and linked to lessons/topics. Do not claim that audio libraries, recordings, adaptive progress tracking or automated feedback exist until they are actually implemented. The first hub is a structured interface and activity blueprint.
