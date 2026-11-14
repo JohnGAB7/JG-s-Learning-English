@@ -84,6 +84,24 @@ document.addEventListener("DOMContentLoaded",()=>{
     });
   });
 
+
+  document.querySelectorAll("[data-complete-unit]").forEach(button=>{
+    const key=button.dataset.completeUnit;
+    const feedback=document.querySelector('[data-complete-feedback="'+key+'"]');
+    const storageKey="jg-speaking-complete-"+key;
+    const refresh=()=>{
+      let done=false;try{done=localStorage.getItem(storageKey)==="1";}catch(e){}
+      button.textContent=done?"✓ Completed":"Mark this unit complete";
+      button.setAttribute("aria-pressed",String(done));
+      if(feedback)feedback.textContent=done?"Progress saved on this device.":"";
+    };
+    refresh();
+    button.addEventListener("click",()=>{
+      let done=false;try{done=localStorage.getItem(storageKey)==="1";localStorage.setItem(storageKey,done?"0":"1");}catch(e){}
+      refresh();
+    });
+  });
+
   document.querySelectorAll("[data-writing-save]").forEach(button=>{
     const key=button.dataset.writingSave,field=document.getElementById(key);
     const feedback=document.querySelector('[data-writing-feedback="'+key+'"]');
