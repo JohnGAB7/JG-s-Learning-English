@@ -1,6 +1,6 @@
 # Content of the Path and Speak spaces, and the six workshops (English-only site).
 
-# The six workshops. Each colour is defined once, as a CSS variable in tools/extra.css
+# The six workshops. Each colour is defined once, as a CSS variable in tools/palette.css
 # (--ws-listening, --ws-pronunciation…); the key below is the variable suffix.
 ATELIERS = [
  # key, name, description, link for the hub card, link label, icon, practice formats, available now?

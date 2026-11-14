@@ -122,7 +122,7 @@ def page(title, body, depth, current="", desc=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Inter:wght@400;500;600;700;850&display=swap">
 <link rel="stylesheet" href="{up}assets/css/tokens.css"><link rel="stylesheet" href="{up}assets/css/main.css"><link rel="stylesheet" href="{up}assets/css/premium.css"><link rel="stylesheet" href="{up}assets/css/palette.css"><link rel="stylesheet" href="{up}assets/css/jg.css"><link rel="stylesheet" href="{up}assets/css/print.css" media="print">
-<script>(function(){{try{{var t=localStorage.getItem("ab-theme");if(t==="dark"||t==="light"){{document.documentElement.setAttribute("data-theme",t);}}}}catch(e){{}}}})();</script>
+<script>(function(){{try{{var t=localStorage.getItem("jg-learning-theme")||localStorage.getItem("ab-theme");if(t==="dark"||t==="light"){{document.documentElement.setAttribute("data-theme",t);}}}}catch(e){{}}}})();</script>
 </head>
 <body><a class="skip-link" href="#content">Skip to content</a>
 <header class="site-header"><div class="nav-wrap">
