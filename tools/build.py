@@ -566,10 +566,24 @@ def build_review():
 
 def news_card(it):
     lang_note = " (in French)" if LANG == "en" and (it.get("lang") == "fr" or it.get("todo_en")) else ""
+    learning_keys = ("resume", "niveau", "vocabulaire", "questions", "question_discussion")
+    has_learning = all(it.get(k) for k in learning_keys)
+    learning = ""
+    if has_learning:
+        vocab = "".join(f'<li><strong>{e(word)}</strong> — {e(meaning)}</li>' for word, meaning in it["vocabulaire"])
+        questions = "".join(f"<li>{e(q)}</li>" for q in it["questions"])
+        learning = (f'<details class="news-learning"><summary>{t("Open the learning notes", "Ouvrir la fiche pédagogique")} · {e(it["niveau"])}</summary>'
+                    f'<h4>{t("Levelled summary", "Résumé adapté au niveau")}</h4><p>{e(it["resume"])}</p>'
+                    f'<h4>{t("Key vocabulary", "Vocabulaire essentiel")}</h4><ul>{vocab}</ul>'
+                    f'<h4>{t("Comprehension", "Compréhension")}</h4><ol>{questions}</ol>'
+                    f'<h4>{t("Discussion", "Discussion")}</h4><p>{e(it["question_discussion"])}</p></details>')
+    else:
+        learning = f'<p class="muted"><small>{t("Learning notes in preparation · headline and source link only", "Fiche pédagogique en préparation · titre et lien source uniquement")}</small></p>'
     return (f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div>'
             f'<h3{" lang=fr" if LANG == "en" and it.get("todo_en") else ""}>{e(it["titre"])}</h3>'
-            + (f'<p>{e(it["resume"])}</p>' if it.get("resume") else "")
+            + (f'<p>{e(it["resume"])}</p>' if it.get("resume") and not has_learning else "")
             + (f'<p class="muted"><strong>{t("Why it matters", "Pourquoi c’est important")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
+            + learning
             + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source", "Lire la source")} : {e(it["source"])}{lang_note} ↗</a></article>')
 
 
