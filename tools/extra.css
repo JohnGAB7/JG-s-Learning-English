@@ -142,3 +142,27 @@
 .lesson-takeaway ul{margin:8px 0 0}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mistakes .wrong{color:#E59A8C}}
 :root[data-theme=dark] .mistakes .wrong{color:#E59A8C}
+
+
+/* ----- Speak catalogue and first functional practice activities */
+.speaking-topic{display:flex;flex-direction:column;gap:12px}
+.speaking-topic[hidden],section[hidden]{display:none!important}
+.topic-levels{margin-top:8px;border-top:1px solid var(--line);padding-top:14px}
+.topic-levels>.eyebrow{display:block;margin-bottom:8px}
+.speaking-unit{margin:10px 0;border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface);overflow:hidden}
+.speaking-unit>summary{padding:13px 16px;cursor:pointer;font-weight:750;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.speaking-unit[open]>summary{border-bottom:1px solid var(--line);background:var(--surface-2)}
+.speaking-unit-body{padding:18px}
+.speaking-unit-body h4{margin:22px 0 8px;color:var(--ink)}
+.dialogue-box,.reading-passage{padding:16px 18px;background:var(--surface-2);border-left:3px solid var(--teal);border-radius:var(--radius-m);margin:12px 0}
+.dialogue-box p{margin:8px 0}
+.level-status{font-size:.86rem;color:var(--muted);margin:8px 0}
+.activity-response{display:block;width:100%;max-width:760px;min-height:110px;padding:12px;border:1px solid var(--line-2);border-radius:var(--radius-m);background:var(--surface);color:var(--ink);font:inherit}
+.activity-label{display:block;font-weight:700;margin:12px 0 6px}
+.save-feedback{min-height:1.4em;color:var(--teal);font-size:.88rem}
+.pronunciation-line{font-family:var(--font-serif);font-size:1.5rem;color:var(--ink);padding:12px 0}
+.studio-card details{margin:12px 0;padding:10px 12px;background:var(--surface-2);border-radius:var(--radius-s)}
+.studio-card details summary{cursor:pointer;font-weight:700}
+.news-learning{margin:14px 0;padding:12px;background:var(--surface-2);border-radius:var(--radius-m)}
+.news-learning summary{cursor:pointer;font-weight:700}
+@media(max-width:700px){.speaking-unit>summary{align-items:flex-start}.speaking-unit-body{padding:14px}}
