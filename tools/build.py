@@ -466,11 +466,11 @@ def build_about():
             + '<section class="section"><div class="container"><div class="pillars">'
             + '<div class="pillar"><span class="pillar-number">01</span><h2>A guided path</h2><p>The content follows the Common European Framework of Reference (CEFR), from A1 to C1, and keeps the numbers of the lessons already sent.</p></div>'
             + '<div class="pillar"><span class="pillar-number">02</span><h2>Fully in English</h2><p>Explanations, exercises and menus are all in English. Short, clear sentences at A1 and A2; richer language as you progress.</p></div>'
-            + '<div class="pillar"><span class="pillar-number">03</span><h2>Remember for the long term</h2><p>Each lesson comes back 3, 7 and 30 days later; the review cards focus on what you miss.</p></div>'
+            + '<div class="pillar"><span class="pillar-number">03</span><h2>Remember for the long term</h2><p>The review cards use active recall and a local difficulty score; scheduled reminders are not currently implemented.</p></div>'
             + '</div><div class="narrow lesson-content" style="margin-top:56px"><h2>Our commitments</h2><ul>'
             + '<li><strong>Accuracy.</strong> Every word links to the Cambridge Dictionary; every news item links to its original article.</li>'
             + '<li><strong>Transparency.</strong> The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.</li>'
-            + '<li><strong>Privacy.</strong> No cookies, no subscriber data. Only your theme, your news tab and your review progress are saved, in your own browser.</li>'
+            + '<li><strong>Privacy.</strong> No cookies, no subscriber data. Only your theme, news tab, review difficulty and explicitly saved practice notes are stored in your browser.</li>'
             + '<li><strong>Free.</strong> The lessons are free, and so are the recommended tools.</li></ul></div></div></section>')
     write("about/index.html", page(f"About — {SITE}", body, 1, "about/"))
 
