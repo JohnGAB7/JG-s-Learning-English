@@ -33,7 +33,7 @@ def t(en, fr):
 
 def load(lang):
     """Loads one language's content into the module globals."""
-    global LANG, OUT, NOTIONS, NIVEAUX, PAYS, PROGRAMME, ATELIERS, DIMENSIONS, NIVEAUX_DETAIL, METHODE_PARLER, THEMES, PROGRESSION_PARLER, NIV, EN, WS, NAV, NEWS
+    global REFS, LANG, OUT, NOTIONS, NIVEAUX, PAYS, PROGRAMME, ATELIERS, DIMENSIONS, NIVEAUX_DETAIL, METHODE_PARLER, THEMES, PROGRESSION_PARLER, NIV, EN, WS, NAV, NEWS
     LANG, OUT = lang, (DOCS if lang == "fr" else DOCS / "en")
     d = ROOT / "data" / lang
     mods = {}
@@ -42,7 +42,12 @@ def load(lang):
         m = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(m)
         mods[name] = m
-    NOTIONS = sorted(mods["notions_a1_a2"].NOTIONS + mods["notions_b1_c1"].NOTIONS, key=lambda x: x["n"])
+    base = {n["n"]: n for n in mods["notions_a1_a2"].NOTIONS + mods["notions_b1_c1"].NOTIONS}
+    for f in sorted((d / "lessons").glob("*.json")):  # complete lessons (2026-11-14) replace the short ones
+        rich = json.loads(f.read_text(encoding="utf-8"))
+        assert f.stem == f"{rich['niveau'].lower()}-{rich['n']:03d}", f
+        base[rich["n"]] = rich
+    NOTIONS = sorted(base.values(), key=lambda x: x["n"])
     NIVEAUX, PAYS = mods["programme"].NIVEAUX, mods["programme"].PAYS
     PROGRAMME = mods["programme_complet"].PROGRAMME
     es = mods["espaces"]
@@ -51,6 +56,7 @@ def load(lang):
     NIV = {lvl["code"]: lvl for lvl in NIVEAUX}
     EN = {lvl["code"]: lvl["nom"] for lvl in NIVEAUX}
     WS = {a[0]: a[1] for a in ATELIERS}
+    REFS = json.loads((ROOT / "data" / "references.json").read_text(encoding="utf-8"))
     NEWS = json.loads((d / "actualites.json").read_text(encoding="utf-8"))
     NAV = [("path/", t("Path", "Parcours")), ("speak/", t("Speak", "Parler")), ("lessons/", t("Lessons", "Leçons")), ("studios/", "Studios"),
            ("review/", t("Review", "Réviser")), ("news/", t("News", "Actualités")), ("about/", t("About", "À propos"))]
@@ -103,8 +109,14 @@ def check():
         seen.add(n["n"])
         lo, hi = NIV[n["niveau"]]["plage"]
         assert lo <= n["n"] <= hi, f"lesson {n['n']} outside its level range"
-        assert len(n["exercice"]) == len(n["corrige"]), f"lesson {n['n']}: exercise / answer key"
-        assert len(n["mots"]) == 5, f"lesson {n['n']}: 5 words"
+        if "sections" in n:
+            for k in ("intro", "objectifs", "formule", "prononciation", "erreurs", "dialogue", "exercices", "a_retenir", "liens", "refs"):
+                assert n.get(k), f"lesson {n['n']}: missing {k}"
+            assert all(r in REFS for r in n["refs"]), f"lesson {n['n']}: unknown reference"
+            assert sum(len(x["items"]) for x in n["exercices"]) >= 15, f"lesson {n['n']}: at least 15 exercise items"
+        else:
+            assert len(n["exercice"]) == len(n["corrige"]), f"lesson {n['n']}: exercise / answer key"
+        assert len(n["mots"]) >= 5, f"lesson {n['n']}: at least 5 words"
         assert n["titre"] == PROGRAMME[n["n"]], f"lesson {n['n']}: title differs from the programme"
     assert len(PROGRAMME) == 290
 
@@ -313,7 +325,79 @@ def build_library():
     write("lessons/index.html", page(f"{t('Lesson library', 'Bibliothèque des leçons')} — {SITE}", body, 1, "lessons/", "lessons/"))
 
 
+def lesson_nav(i):
+    prev = NOTIONS[i - 1] if i > 0 else None
+    nxt = NOTIONS[i + 1] if i + 1 < len(NOTIONS) else None
+    nav = f'<nav class="module-nav" aria-label="{t("Nearby lessons", "Leçons voisines")}">'
+    nav += f'<a class="module-nav-link module-nav-prev" href="../{lid(prev)}/"><span class="module-nav-label">← {t("Previous lesson", "Leçon précédente")}</span><span class="module-nav-title">{prev["n"]}. {e(prev["titre"])}</span></a>' if prev else "<span></span>"
+    nav += f'<a class="module-nav-link module-nav-next" href="../{lid(nxt)}/"><span class="module-nav-label">{t("Next lesson", "Leçon suivante")} →</span><span class="module-nav-title">{nxt["n"]}. {e(nxt["titre"])}</span></a>' if nxt else "<span></span>"
+    return nav + "</nav>"
+
+
+def level_of(k):
+    return next(l["code"] for l in NIVEAUX if l["plage"][0] <= k <= l["plage"][1])
+
+
+def build_lesson_rich(i, n):
+    c = n["niveau"]
+    online = {x["n"] for x in NOTIONS}
+    def table(tb):
+        head = "".join(f"<th>{e(h)}</th>" for h in tb["entetes"])
+        rows = "".join("<tr>" + "".join(f"<td>{e(x)}</td>" for x in r) + "</tr>" for r in tb["lignes"])
+        return f'<div class="table-wrap"><table class="grammar-table"><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+    secs = ""
+    for s_ in n["sections"]:
+        secs += f'<h2>{e(s_["titre"])}</h2>' + "".join(f"<p>{e(p)}</p>" for p in s_.get("texte", []))
+        if s_.get("tableau"):
+            secs += table(s_["tableau"])
+        if s_.get("exemples"):
+            secs += '<ul class="examples">' + "".join(f'<li><strong lang="en">{e(a)}</strong><br><span class="example-note">{e(b)}</span></li>' for a, b in s_["exemples"]) + "</ul>"
+        if s_.get("note"):
+            secs += f'<div class="notice">{e(s_["note"])}</div>'
+    obj = "".join(f"<li>{e(o)}</li>" for o in n["objectifs"])
+    pron = "".join(f"<li>{e(p)}</li>" for p in n["prononciation"])
+    err = "".join(f'<tr><td class="wrong" lang="en">✗ {e(a)}</td><td class="right" lang="en">✓ {e(b)}</td><td>{e(w)}</td></tr>' for a, b, w in n["erreurs"])
+    dl = n["dialogue"]
+    dia = "".join(f'<div class="dialogue-line"><span class="dialogue-who">{e(who)}</span><p><strong lang="en">{e(line)}</strong><br><span class="example-note">{e(tr)}</span></p></div>' for who, line, tr in dl["lignes"])
+    mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a></td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
+    exos = ""
+    for x in n["exercices"]:
+        qs = "".join(f"<li>{e(q)}</li>" for q, _ in x["items"])
+        ans = "".join(f"<li>{e(a)}</li>" for _, a in x["items"])
+        exos += (f'<div class="exercise" data-ws="writing"><h3>{e(x["titre"])}</h3><p>{e(x["consigne"])}</p><ol>{qs}</ol>'
+                 f'<details class="answer" data-ws="writing"><summary>{t("Show the answers", "Voir le corrigé")}</summary><ol>{ans}</ol></details></div>')
+    keep = "".join(f"<li>{e(k)}</li>" for k in n["a_retenir"])
+    rel = "".join((f'<li><a class="text-link" href="../{level_of(k).lower()}-{k:03d}/">{level_of(k)} · {k} — {e(PROGRAMME[k])}</a></li>' if k in online
+                   else f'<li>{level_of(k)} · {k} — {e(PROGRAMME[k])} <span class="muted">({t("coming soon", "bientôt")})</span></li>') for k in n["liens"])
+    refs = "".join(f'<li><a class="text-link" href="{REFS[r][1]}" target="_blank" rel="noopener">{e(REFS[r][0])} ↗</a></li>' for r in n["refs"])
+    other = t('<p class="lang-note">Prefer explanations in French? <a class="text-link" lang="fr" href="../../../lessons/{id}/">Version française de cette leçon →</a></p>',
+              '<p class="lang-note">Envie d’immersion ? <a class="text-link" lang="en" href="../../en/lessons/{id}/">This lesson in English →</a></p>').replace("{id}", lid(n))
+    body = (f'<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="../../index.html">{t("Home", "Accueil")}</a> / <a href="../index.html">{t("Lessons", "Leçons")}</a> / {c} · {n["n"]:03d}</div>'
+            f'<span class="eyebrow">{c} · {EN[c]} · {t("lesson", "leçon")} {n["n"]}</span><h1>{e(n["titre"])}</h1><p>{e(n["intro"])}</p></div></section>'
+            f'<section class="section"><div class="container lesson-layout"><article class="lesson-content">'
+            f'<div class="lesson-meta"><span>⏱ <strong>30–45 min</strong></span><span>✎ {t("Written by", "Rédigé par")} <strong>JG</strong></span><span>◎ {t("Level", "Niveau")} <strong>{c}</strong></span></div>{other}'
+            f'<div class="objectives"><strong>{t("By the end of this lesson, you will be able to:", "À la fin de cette leçon, tu sauras :")}</strong><ul>{obj}</ul></div>'
+            f'{video_slots()}{secs}'
+            f'<h2>{t("The formula", "La formule")}</h2><div class="formula" lang="en">{e(n["formule"])}</div>'
+            f'<h2>{t("Pronunciation", "Prononciation")}</h2><p class="ws-label" data-ws="pronunciation">{e(WS["pronunciation"])}</p><ul>{pron}</ul>'
+            f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>'
+            f'<h2>{t("In a conversation", "En situation")}</h2><p class="ws-label" data-ws="listening">{e(WS["listening"])}</p><p class="muted">{e(dl["contexte"])}</p><div class="dialogue" data-ws="listening">{dia}</div>'
+            f'<h2>{t("Words to remember", "Les mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Click a word to hear its British and American pronunciation.", "Clique sur un mot pour entendre sa prononciation britannique et américaine.")}</p>'
+            f'<div class="table-wrap"><table class="words" data-ws="vocabulary"><thead><tr><th>{t("Word", "Mot")}</th><th>{t("In context", "En contexte")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{mots}</tbody></table></div>'
+            f'<h2>{t("Exercises", "Exercices")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("From easy to harder. Answer without looking at the lesson, then check each exercise.", "Du plus simple au plus difficile. Réponds sans regarder la leçon, puis vérifie chaque exercice.")}</p>{exos}'
+            f'<aside class="lesson-takeaway" aria-label="{t("Key points", "À retenir")}"><strong>{t("Key points", "À retenir")}</strong><ul>{keep}</ul></aside>'
+            f'<h2>{t("Go further", "Pour aller plus loin")}</h2><p><strong>{t("Related lessons", "Leçons liées")}</strong></p><ul>{rel}</ul><p><strong>{t("Check it in the references", "Vérifier dans les références")}</strong></p><ul>{refs}</ul>'
+            f'{lesson_nav(i)}</article>'
+            f'<aside class="lesson-aside"><span class="tag">{t("Complete lesson", "Leçon complète")}</span><h3>{t("At a glance", "En bref")}</h3><p><strong>{t("Lesson", "Leçon")}</strong><br>{c} · {n["n"]:03d}</p>'
+            f'<nav data-lesson-toc aria-label="{t("In this lesson", "Dans cette leçon")}" class="lesson-toc"><p><strong>{t("In this lesson", "Dans cette leçon")}</strong></p></nav>'
+            f'<p><strong>{t("Method", "Méthode")}</strong><br>{t("Read, listen, do the exercises without looking, check. Come back in 3 days, then in 7.", "Lis, écoute, fais les exercices sans regarder, vérifie. Reviens dans 3 jours, puis dans 7.")}</p>'
+            f'<button class="button button-dark" type="button" data-print>{t("Print the lesson", "Imprimer la leçon")}</button><a class="button button-outline" href="../../review/">{t("Review the words", "Réviser les mots")}</a><a class="button button-outline" href="../index.html#{c.lower()}">{t(f"All {c} lessons", f"Toutes les leçons {c}")}</a></aside></div></section>')
+    write(f"lessons/{lid(n)}/index.html", page(f"{c} · {n['n']} — {n['titre']} — {SITE}", body, 2, f"lessons/{lid(n)}/", "lessons/", n["intro"]))
+
+
 def build_lesson(i, n):
+    if "sections" in n:
+        return build_lesson_rich(i, n)
     regle = "".join(f"<li>{e(r)}</li>" for r in n["regle"])
     ex = "".join(f'<li><strong lang="en">{e(a)}</strong><br><span class="example-note">{e(b)}</span></li>' for a, b in n["exemples"])
     mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a></td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
