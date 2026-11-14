@@ -93,6 +93,7 @@ PILOTS = {
 "pronunciation":"Stress the important time words: I get UP at SEVen. Keep get up connected when you speak naturally.",
 "questions":["What time do you get up?","What do you do before work or school?","How do you travel there?"],
 "roleplay":"Student A asks about a weekday. Student B answers with three true details, then asks the same questions.",
+"free_speaking":"Speak for 30 seconds about your morning. Use three time expressions.",
 "writing":"Write four short sentences about your morning.",
 "self_check":["I can say what time I get up.","I can describe three actions.","I can ask about another person's routine."]
 },
@@ -106,6 +107,7 @@ PILOTS = {
 "pronunciation":"In polite requests, keep the tone friendly and let please fall gently at the end. Link could you and could we smoothly.",
 "questions":["What do you usually order at a restaurant?","Do you prefer eating in or taking food away?","What would you recommend to a visitor?"],
 "roleplay":"Take turns being the server and the guest. Order a main course, ask one question and request the bill.",
+"free_speaking":"Speak for 45–60 seconds about a restaurant you recommend. Explain what makes it good.",
 "writing":"Write a short online review of a restaurant you know.",
 "self_check":["I can order politely.","I can ask about a dish.","I can request the bill."]
 }
@@ -121,6 +123,7 @@ PILOTS = {
 "pronunciation":"Accentue les mots importants : I get UP at SEVen. Relie naturellement get et up.",
 "questions":["What time do you get up? — À quelle heure te lèves-tu ?","What do you do before work or school? — Que fais-tu avant le travail ou les cours ?","How do you travel there? — Comment t’y rends-tu ?"],
 "roleplay":"À deux : une personne interroge l’autre sur sa journée. Réponds avec trois détails vrais, puis inversez les rôles.",
+"free_speaking":"Parle pendant 30 secondes de ta matinée. Utilise trois expressions de temps.",
 "writing":"Écris quatre phrases courtes sur ta matinée.",
 "self_check":["Je peux dire à quelle heure je me lève.","Je peux décrire trois actions.","Je peux poser une question sur la routine de quelqu’un."]
 },
@@ -134,6 +137,7 @@ PILOTS = {
 "pronunciation":"Dans une demande polie, garde une intonation chaleureuse et fais descendre doucement la voix sur please. Relie could you et could we.",
 "questions":["What do you usually order at a restaurant? — Que commandes-tu habituellement au restaurant ?","Do you prefer eating in or taking food away? — Préfères-tu manger sur place ou emporter ?","What would you recommend to a visitor? — Que recommanderais-tu à un visiteur ?"],
 "roleplay":"Jouez à tour de rôle le serveur et le client. Commande un plat, pose une question et demande l’addition.",
+"free_speaking":"Parle pendant 45 à 60 secondes d’un restaurant que tu recommandes. Explique ce qui le rend intéressant.",
 "writing":"Rédige un court avis en ligne sur un restaurant que tu connais.",
 "self_check":["Je peux commander poliment.","Je peux poser une question sur un plat.","Je peux demander l’addition."]
 }
@@ -157,6 +161,11 @@ def build_catalogue(themes, lang):
                     title, desc, keywords = "Music and cultural interests", "Talk about music, favourite artists, concerts and cultural activities.", "Artist · Concert · Performance · Recommend"
                 else:
                     title, desc, keywords = "Musique et découvertes culturelles", "Parler de musique, de ses artistes préférés, de concerts et d’activités culturelles.", "Artiste · Concert · Spectacle · Recommander"
+            if topic_id == "food-dining-out":
+                if lang == "en":
+                    title, desc, keywords = "Dining out, food and restaurants", "Choose a restaurant, order politely, discuss dishes and ask for the bill.", "Menu · Order · Dish · Bill"
+                else:
+                    title, desc, keywords = "Restaurants, repas et sorties", "Choisir un restaurant, commander poliment, parler des plats et demander l’addition.", "Carte · Commander · Plat · Addition"
             topics.append({"id":topic_id,"category_id":category_id,"tag":tag,"title":title,"description":desc,
                            "keywords":[x.strip() for x in keywords.split("·")],"levels":unit_levels})
         for topic_id,tag,title,desc,keywords in additions.get(ci,[]):
@@ -182,7 +191,7 @@ def validate_catalogue(catalogue):
         for level,unit in topic["levels"].items():
             assert unit["status"] in {"planned","draft","needs_review","reviewed","published"}
             if unit["status"]=="published":
-                required={"scenario","outcomes","dialogue","expressions","vocabulary","grammar","pronunciation","questions","roleplay","writing","self_check"}
+                required={"scenario","outcomes","dialogue","expressions","vocabulary","grammar","pronunciation","questions","roleplay","free_speaking","writing","self_check"}
                 assert required.issubset(unit), f"Incomplete unit {topic['id']} {level}"
                 assert unit["dialogue"] and unit["vocabulary"] and unit["questions"]
     return True
