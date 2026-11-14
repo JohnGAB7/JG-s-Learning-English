@@ -92,3 +92,6 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - docs/apropos/index.html
 - docs/assets/css/main.css
 - docs/assets/js/site.js
+
+## Circular brand identity — draft, 14 November 2026
+A proposed circular mark has been added on branch feature/brand-identity (based on claude/integration-contenu). The symbol combines an open book, a speech bubble and a rising muted-gold stroke/star. Assets: docs/assets/brand/mark-light.svg, mark-dark.svg and favicon.svg. The CSS applies the light mark to headers and the dark mark to footers; site.js supplies the favicon on existing pages, and tools/build.py emits the favicon and explicit logo images for newly generated pages. Palette: deep teal #123B3A, warm ivory #F7F4EA, sage #AFC8B1 and muted gold #D8AD62. This remains a proposal pending John's approval.
