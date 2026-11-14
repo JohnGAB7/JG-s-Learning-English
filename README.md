@@ -33,7 +33,7 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 
 ## Content quality
 
-- The whole site is in English (immersive), explanations included: short, simple sentences at A1–A2, richer language from B1. Decision of JG, 2026-11-14.
+- Bilingual: French is the default (explanations in French, examples in English) and /en/ is the full English version, with a FR / EN switch on every page. Content lives in tools/data/fr/ and tools/data/en/. Decision of JG, 2026-11-14.
 - Every vocabulary item includes a Cambridge Dictionary UK/US pronunciation link where available.
 - Every news item must cite a reliable original source and show its publication date and relevant geography.
 - Clearly label editorial context separately from reported facts.
