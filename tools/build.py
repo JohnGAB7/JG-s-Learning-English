@@ -375,16 +375,45 @@ def build_lesson(i, n):
 
 
 def build_studios():
-    cards = ""
-    for i, (k, name, desc, href, where, icon, formats, live) in enumerate(ATELIERS):
-        li = "".join(f"<li>{e(f)}</li>" for f in formats)
-        status = (f'<a class="button button-primary" href="../{href}">Open the available cards →</a>' if live else
-                  f'<span class="badge lesson-upcoming">Catalogue in preparation</span><a class="text-link" href="../{href}">Meanwhile: {e(where)} →</a>')
-        cards += (f'<article class="card ws-card studio-card" id="{k}" data-ws="{k}"><div class="card-top"><span class="icon-tile" aria-hidden="true">{e(icon)}</span><span class="tag">{i + 1:02d} / {k.upper()}</span></div>'
-                  f'<h3>{e(name)}</h3><p>{e(desc)}</p><ul class="studio-list">{li}</ul><div class="studio-status">{status}</div></article>')
-    body = (hero_page(["Studios"], "Six ways to make English yours", "Practice with purpose. <em>Grow with every skill.</em>", "The studios are practice spaces that run across all levels. They complement the A1–C1 path: come here to train one specific skill, with resources matched to your level and your goal.", 1)
-            + f'<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">The practice studios</span><h2>One skill at a time. A stronger English.</h2></div><p>Each studio keeps its own colour everywhere on the site. Resources are added step by step and clearly marked: nothing is shown as available before it is published.</p></div><div class="grid-ws">{cards}</div>'
-            + '<div class="quote-panel" style="margin-top:48px"><div><span class="eyebrow">How to use the studios</span><h2>Choose a skill, then practise at your level.</h2><p>The studios don’t replace the path: they help you strengthen one skill at your own pace.</p></div><a class="button button-primary" href="../path/">See the A1–C1 path →</a></div></div></section>')
+    cards = (
+        '<article class="card ws-card studio-card" id="listening" data-ws="listening"><span class="tag">01 / LISTENING</span><h3>Listening Studio</h3>'
+        '<p>Listen to a short model dialogue, then check what you understood.</p>'
+        '<div class="dialogue-box" lang="en"><p><strong>Sam:</strong> Are you free this Saturday?</p><p><strong>Lee:</strong> I think so. What do you have in mind?</p><p><strong>Sam:</strong> Would you like to try the new café near the station?</p><p><strong>Lee:</strong> That sounds great. What time shall we meet?</p></div>'
+        '<button class="button button-outline" type="button" data-speak-text="Are you free this Saturday? I think so. What do you have in mind? Would you like to try the new café near the station? That sounds great. What time shall we meet?">Listen to the dialogue</button>'
+        '<details><summary>Read the transcript</summary><p>Are you free this Saturday? I think so. What do you have in mind? Would you like to try the new café near the station? That sounds great. What time shall we meet?</p></details>'
+        '<p class="studio-status"><span class="badge badge-state">Interactive activity available</span></p></article>'
+        '<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation"><span class="tag">02 / PRONUNCIATION</span><h3>Pronunciation Lab</h3>'
+        '<p>Listen to a model and repeat the stressed words. Browser speech is used; no human recording is supplied.</p>'
+        '<p class="pronunciation-line" lang="en">I would LIKE to GO, but I’m BUSY.</p>'
+        '<button class="button button-outline" type="button" data-speak-text="I would like to go, but I’m busy.">Hear the sentence</button>'
+        '<p class="muted">Notice the contrast between the stressed content words and the lighter grammar words.</p>'
+        '<p class="studio-status"><span class="badge badge-state">Interactive activity available</span></p></article>'
+        '<article class="card ws-card studio-card" id="reading" data-ws="reading"><span class="tag">03 / READING</span><h3>Reading Room</h3>'
+        '<p>Read a short A2 text and check your understanding.</p><div class="reading-passage" lang="en"><h4>A different way to commute</h4>'
+        '<p>For years, Maya travelled to work by car. Last month, she started taking the train twice a week. The journey takes a little longer, but she can read, avoid traffic and arrive less stressed. She still drives when she needs to carry heavy equipment.</p></div>'
+        '<details><summary>Comprehension questions</summary><ol><li>What did Maya use before?</li><li>Why does she prefer the train on some days?</li><li>When does she still drive?</li></ol><p><strong>Suggested answers:</strong> She drove; she can read and avoid traffic; when she carries heavy equipment.</p></details>'
+        '<p class="studio-status"><span class="badge badge-state">Interactive activity available</span></p></article>'
+        '<article class="card ws-card studio-card" id="writing" data-ws="writing"><span class="tag">04 / WRITING</span><h3>Writing Workshop</h3>'
+        '<p>Write a short message to suggest meeting a friend. Include a day, a place and a question.</p>'
+        '<label class="activity-label" for="studio-writing">Your message</label><textarea id="studio-writing" class="activity-response" rows="6" placeholder="Hi… Are you free…"></textarea>'
+        '<p class="muted">Check: Is your purpose clear? Did you include the key details? Is your tone appropriate?</p>'
+        '<button class="button button-outline" type="button" data-writing-save="studio-writing">Save my draft</button><p data-writing-feedback="studio-writing" aria-live="polite"></p>'
+        '<p class="studio-status"><span class="badge badge-state">Interactive activity available</span></p></article>'
+        '<article class="card ws-card studio-card" id="vocabulary" data-ws="vocabulary"><span class="tag">05 / VOCABULARY</span><h3>Vocabulary & Expressions</h3>'
+        '<p>Recall these useful expressions before revealing their meanings.</p>'
+        '<details><summary>take up</summary><p>Start doing a new activity or hobby. <em>She took up running last year.</em></p></details>'
+        '<details><summary>run into</summary><p>Meet someone unexpectedly or experience a problem. <em>We ran into a delay.</em></p></details>'
+        '<details><summary>look forward to</summary><p>Feel happy about something that will happen. <em>I’m looking forward to the weekend.</em></p></details>'
+        '<a class="text-link" href="../review/">Review lesson vocabulary →</a>'
+        '<p class="studio-status"><span class="badge badge-state">Interactive activity available</span></p></article>'
+        '<article class="card ws-card studio-card" id="memory" data-ws="memory"><span class="tag">06 / MEMORY & REVIEW</span><h3>Memory & Review</h3>'
+        '<p>Review vocabulary from published lessons with active recall and a simple local difficulty score.</p>'
+        '<a class="button button-primary" href="../review/">Open the review cards →</a>'
+        '<p class="studio-status"><span class="badge badge-state">Available</span></p></article>'
+    )
+    body = (hero_page(["Studios"], "Six ways to make English yours", "Practice with purpose. <em>Grow with every skill.</em>", "Each studio now contains a first usable activity. Audio playback uses your browser's speech synthesis; it is not a substitute for recorded native-speaker audio.", 1)
+            + f'<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">The practice studios</span><h2>One skill at a time. A stronger English.</h2></div><p>Start with one short activity, then return to the A1–C1 path to build depth.</p></div><div class="grid-ws">{cards}</div>'
+            + '<div class="quote-panel" style="margin-top:48px"><div><span class="eyebrow">How to use the studios</span><h2>Choose a skill, then practise at your level.</h2><p>These are first activities, not yet a complete graded library for every level.</p></div><a class="button button-primary" href="../path/">See the A1–C1 path →</a></div></div></section>')
     write("studios/index.html", page(f"Practice Studios — {SITE}", body, 1, "studios/"))
 
 
@@ -399,7 +428,7 @@ def build_review():
             + '<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Go further</span><h2>Free and reliable tools.</h2></div><p>To go beyond the lessons without spending money.</p></div><div class="grid-3">'
             + '<article class="card"><div class="card-top"><span class="icon-tile">◎</span><span class="tag">Level</span></div><h3>Test your level</h3><p>The free EF SET test places you from A1 to C2 in about fifty minutes.</p><a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">efset.org ↗</a></article>'
             + '<article class="card" data-ws="pronunciation"><div class="card-top"><span class="icon-tile">🔊</span><span class="tag">Pronunciation</span></div><h3>Hear a word</h3><p>The Cambridge Dictionary gives the British and American audio for every word.</p><a class="text-link" href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">dictionary.cambridge.org ↗</a></article>'
-            + '<article class="card" data-ws="memory"><div class="card-top"><span class="icon-tile">↻</span><span class="tag">Memory</span></div><h3>Anki cards</h3><p>Every Sunday, the newsletter includes the week’s cards, ready to import into Anki or Quizlet.</p><a class="text-link" href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net ↗</a></article></div></div></section>'
+            + '<article class="card" data-ws="memory"><div class="card-top"><span class="icon-tile">↻</span><span class="tag">Memory</span></div><h3>Anki cards</h3><p>Use the review cards on this site. No weekly Anki or Quizlet email is currently distributed.</p><a class="text-link" href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net ↗</a></article></div></div></section>'
             + f'<script>window.REVIEW_CARDS={data};</script>')
     write("review/index.html", page(f"Review — {SITE}", body, 1, "review/"))
 
