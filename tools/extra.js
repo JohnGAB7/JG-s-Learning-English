@@ -30,3 +30,67 @@ document.addEventListener("DOMContentLoaded",()=>{
     select(tabs.some(t=>t.dataset.tab===s)?s:"all");
   }
 });
+
+
+/* Speak catalogue and first practice activities. Browser voice is generated,
+   not a recorded speaker. Learner notes are saved only on explicit action. */
+document.addEventListener("DOMContentLoaded",()=>{
+  document.querySelectorAll("[data-speak-text]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      if(!("speechSynthesis" in window)){button.textContent="Speech is not supported in this browser";return;}
+      window.speechSynthesis.cancel();
+      const utterance=new SpeechSynthesisUtterance(button.dataset.speakText);
+      utterance.lang="en-GB";utterance.rate=.88;
+      window.speechSynthesis.speak(utterance);
+    });
+  });
+
+  const search=document.querySelector("[data-speaking-search]");
+  const level=document.querySelector("[data-speaking-level]");
+  const skill=document.querySelector("[data-speaking-skill]");
+  const status=document.querySelector("[data-speaking-status]");
+  if(search&&level&&skill&&status){
+    const cards=[...document.querySelectorAll("[data-topic-card]")];
+    const empty=document.querySelector("[data-speaking-empty]");
+    const apply=()=>{
+      let visible=0;
+      cards.forEach(card=>{
+        const q=search.value.trim().toLocaleLowerCase();
+        const textMatch=!q||card.dataset.topicSearch.includes(q);
+        const levelMatch=level.value==="all"||card.dataset.topicLevels.split(",").includes(level.value);
+        const skillMatch=skill.value==="all"||card.dataset.topicSkills.split(",").includes(skill.value);
+        const statusMatch=status.value==="all"||card.dataset.topicStatus===status.value;
+        card.hidden=!(textMatch&&levelMatch&&skillMatch&&statusMatch);
+        if(!card.hidden)visible++;
+      });
+      document.querySelectorAll("section[id^='universe-']").forEach(section=>{
+        section.hidden=!section.querySelector("[data-topic-card]:not([hidden])");
+      });
+      if(empty)empty.hidden=visible>0;
+    };
+    search.addEventListener("input",apply);
+    [level,skill,status].forEach(control=>control.addEventListener("change",apply));
+    apply();
+  }
+
+  document.querySelectorAll("[data-save-response]").forEach(button=>{
+    const key=button.dataset.saveResponse;
+    const field=document.getElementById("response-"+key);
+    const feedback=document.querySelector('[data-save-feedback="'+key+'"]');
+    try{if(field)field.value=localStorage.getItem("jg-speaking-"+key)||"";}catch(e){}
+    button.addEventListener("click",()=>{
+      try{localStorage.setItem("jg-speaking-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
+      catch(e){if(feedback)feedback.textContent="Could not save in this browser.";}
+    });
+  });
+
+  document.querySelectorAll("[data-writing-save]").forEach(button=>{
+    const key=button.dataset.writingSave,field=document.getElementById(key);
+    const feedback=document.querySelector('[data-writing-feedback="'+key+'"]');
+    try{if(field)field.value=localStorage.getItem("jg-writing-"+key)||"";}catch(e){}
+    button.addEventListener("click",()=>{
+      try{localStorage.setItem("jg-writing-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
+      catch(e){if(feedback)feedback.textContent="Could not save in this browser.";}
+    });
+  });
+});
