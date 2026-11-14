@@ -274,7 +274,7 @@ def build_speak():
         '<div class="catalog-tools"><input class="search-input" type="search" data-speaking-search placeholder="Search a topic, situation or expression…" aria-label="Search speaking topics">'
         '<select class="filter-select" data-speaking-level aria-label="Filter by CEFR level"><option value="all">All levels</option>'
         + "".join(f'<option value="{lv}">{lv}</option>' for lv in CATALOGUE["levels"])
-        + '</select><select class="filter-select" data-speaking-status aria-label="Filter by availability"><option value="all">All statuses</option><option value="published">Available units</option><option value="planned">Coming later</option></select></div>'
+        + '</select><select class="filter-select" data-speaking-skill aria-label="Filter by skill"><option value="all">All skills</option><option value="speaking">Speaking</option><option value="listening">Listening</option><option value="pronunciation">Pronunciation</option><option value="vocabulary">Vocabulary</option><option value="writing">Writing</option></select><select class="filter-select" data-speaking-status aria-label="Filter by availability"><option value="all">All statuses</option><option value="published">Available units</option><option value="planned">Coming later</option></select></div>'
         '<p class="empty-state" data-speaking-empty hidden>No topic matches these filters.</p></div></section>'
     )
     groups = []
@@ -292,7 +292,7 @@ def build_speak():
             )
             cards.append(
                 f'<article class="card speaking-topic" id="{topic["id"]}" data-topic-card data-topic-search="{e(search_text)}" '
-                f'data-topic-levels="{",".join(published) if published else "none"}" data-topic-status="{"published" if published else "planned"}">'
+                f'data-topic-levels="{",".join(published) if published else "none"}" data-topic-skills="speaking,listening,pronunciation,vocabulary{",writing" if published else ""}" data-topic-status="{"published" if published else "planned"}">'
                 f'<div class="card-top"><span class="tag">{e(topic["tag"])}</span><span class="badge lesson-upcoming">{"Unit available" if published else "In development"}</span></div>'
                 f'<h3>{e(topic["title"])}</h3><p>{e(topic["description"])}</p>'
                 f'<p class="kw">{e(" · ".join(topic["keywords"]))}</p>'
