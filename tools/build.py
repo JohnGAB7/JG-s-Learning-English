@@ -319,7 +319,7 @@ def _speaking_unit(topic, level, unit):
         f'<button class="button button-outline" type="button" data-save-response="{key}">{t("Save my notes", "Enregistrer mes notes")}</button><p class="save-feedback" data-save-feedback="{key}" aria-live="polite"></p>'
         f'<h4>{t("Short writing task", "Courte activité d’écriture")}</h4><p>{e(unit["writing"])}</p>'
         f'<h4>{t("Self-check", "Autoévaluation")}</h4><ul>{checks}</ul>'
-        f'<button class="button button-primary" type="button" data-complete-unit="{key}">{t("Mark this unit complete", "Marquer cette unité comme terminée")}</button>'
+        f'<button class="button button-primary" type="button" data-complete-unit="{key}" data-complete-label="{t("Mark this unit complete", "Marquer cette unité comme terminée")}" data-completed-label="{t("✓ Completed", "✓ Terminée")}">{t("Mark this unit complete", "Marquer cette unité comme terminée")}</button>'
         f'<p class="save-feedback" data-complete-feedback="{key}" aria-live="polite"></p></div></details>'
     )
 
