@@ -257,6 +257,38 @@ NOTIONS = [
  "corrige": ["is crying", "We aren't watching TV.", "Is he working now?", "know (a state verb)"],
  "piege": "Spelling: make → making (drop the e), run → running (double the consonant), lie → lying."
 },
+{
+ "n": 9, "niveau": "A1", "titre": "Present simple or present continuous?",
+ "intro": "Choose the right present: a habit or a fact, or something happening now.",
+ "regle": [
+  "Present simple: habits, routines and facts that are always true: I work in a bank. Water boils at 100 °C.",
+  "Present continuous: an action happening now or around now: I'm working from home this week.",
+  "Time words help: every day, usually, often, never → present simple; now, right now, at the moment, today, this week → present continuous.",
+  "State verbs (know, like, love, want, need, understand, believe) stay in the present simple, even now: I know the answer."
+ ],
+ "formule": "habit / fact → I work · now / temporary → I'm working",
+ "exemples": [
+  ["I usually drink tea, but today I'm drinking coffee.", "habit vs. today"],
+  ["She lives in Brussels.", "a permanent situation"],
+  ["She's living with a friend this month.", "a temporary situation"],
+  ["Do you understand? — Yes, I understand.", "state verb: present simple"]
+ ],
+ "mots": [
+  ["usually", "I usually walk to work.", "in most cases, normally"],
+  ["today", "Today I'm working late.", "on this day"],
+  ["this week", "He's on holiday this week.", "during the present week"],
+  ["understand", "I understand the question.", "to know the meaning of something"],
+  ["wear", "She's wearing a red coat.", "to have clothes on your body"]
+ ],
+ "exercice": [
+  "Choose: I (read / am reading) a book now.",
+  "Choose: He (plays / is playing) football every Saturday.",
+  "Choose: I (want / am wanting) a glass of water.",
+  "Complete: Look! It ___ (snow)."
+ ],
+ "corrige": ["am reading", "plays", "want (a state verb)", "is snowing"],
+ "piege": "Don't use the continuous for a habit: “I go to the gym every day”, not “I am going to the gym every day”."
+},
 # ---------------------------------------------------------------- A2
 {
  "n": 41, "niveau": "A2", "titre": "The past simple: regular verbs",
@@ -512,5 +544,37 @@ NOTIONS = [
  ],
  "corrige": ["too many", "She isn't experienced enough.", "We have enough time.", "He is tall enough to play basketball."],
  "piege": "“Too” shows a problem: “It's too hot” is not the same as “It's very hot”. To say “very”, use very."
+},
+{
+ "n": 49, "niveau": "A2", "titre": "The future with “will”",
+ "intro": "Make predictions, promises, offers and quick decisions about the future.",
+ "regle": [
+  "Form: will + base verb, the same for every person: I will help, she will come. Short form: I'll, she'll, they'll.",
+  "Negative: won't (= will not) + base verb: It won't rain. Question: Will you come?",
+  "Use it for a prediction or an opinion about the future (often with I think, probably, maybe): I think she'll win.",
+  "Use it for a decision made now, a promise or an offer: I'll call you tonight. I'll carry that for you."
+ ],
+ "formule": "will / 'll + base verb · won't + base verb · Will … + base verb ?",
+ "exemples": [
+  ["I think it will be sunny tomorrow.", "an opinion about the future"],
+  ["I'll send you the details tonight.", "a promise"],
+  ["The bag looks heavy. — I'll help you.", "an offer, decided now"],
+  ["Don't worry, I won't forget.", "negative: won't"]
+ ],
+ "mots": [
+  ["probably", "She'll probably be late.", "very likely"],
+  ["maybe", "Maybe I'll come.", "perhaps; it is possible"],
+  ["promise", "I promise I'll write.", "to say that you will certainly do something"],
+  ["forget", "I won't forget your birthday.", "to not remember"],
+  ["help", "I'll help you with your bags.", "to make something easier for someone"]
+ ],
+ "exercice": [
+  "Complete: I think Canada ___ (win) the match.",
+  "Make it negative: It will rain tomorrow.",
+  "Make it a question: They will arrive on time.",
+  "Make an offer: The phone is ringing. (answer)"
+ ],
+ "corrige": ["will win", "It won't rain tomorrow.", "Will they arrive on time?", "I'll answer it."],
+ "piege": "No “to” after will: “I will go”, not “I will to go”. And no -s: “She will come”, not “She will comes”."
 },
 ]

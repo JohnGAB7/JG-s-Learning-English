@@ -195,6 +195,38 @@ NOTIONS = [
  "corrige": ["had … would drive", "were … wouldn't sign", "Both are correct: the first presents the situation as possible, the second as imaginary or unlikely.", "What would you do if you were a minister?"],
  "piege": "Never use “would” in the if-clause: “If I had”, not “If I would have”."
 },
+{
+ "n": 97, "niveau": "B1", "titre": "The third conditional",
+ "intro": "Imagine a different past: talk about results that didn't happen, regrets and missed chances.",
+ "regle": [
+  "Form: If + past perfect, would have + past participle: “If I had left earlier, I would have caught the train.”",
+  "Both parts are about the past, and both are imaginary: I didn't leave earlier, so I didn't catch the train.",
+  "Could have or might have can replace would have: “If you had asked, I could have helped.”",
+  "In speech, the forms contract: If I'd known, I'd have told you. (I'd = I had in the if-clause, I would in the result.)"
+ ],
+ "formule": "If + had + past participle, would / could / might have + past participle",
+ "exemples": [
+  ["If I had studied harder, I would have passed the exam.", "regret about the past"],
+  ["If she hadn't missed the bus, she wouldn't have been late.", "negative in both parts"],
+  ["If we had known about the strike, we could have taken a taxi.", "could have: a missed possibility"],
+  ["What would you have done if you had lost your passport?", "a question about an imaginary past"]
+ ],
+ "mots": [
+  ["regret", "I regret not calling her.", "to feel sorry about something you did or didn't do"],
+  ["miss", "I missed a great opportunity.", "to fail to take or use something"],
+  ["opportunity", "It was a great opportunity.", "a chance to do something good"],
+  ["warn", "If you had warned me, I would have stayed.", "to tell someone about a danger or problem"],
+  ["on time", "We would have arrived on time.", "at the planned time, not late"]
+ ],
+ "exercice": [
+  "Complete: If I ___ (know) you were in town, I ___ (invite) you.",
+  "Complete: If they ___ (not / lose) the map, they ___ (not / get) lost.",
+  "Rewrite as one sentence with if: I didn't see the sign, so I didn't stop.",
+  "Correct the mistake: If I would have known, I would have come."
+ ],
+ "corrige": ["had known … would have invited", "hadn't lost … wouldn't have got lost", "If I had seen the sign, I would have stopped.", "If I had known, I would have come."],
+ "piege": "Never use “would have” in the if-clause: “If I had known”, not “If I would have known”."
+},
 # ---------------------------------------------------------------- B2
 {
  "n": 151, "niveau": "B2", "titre": "The passive voice",
@@ -421,6 +453,38 @@ NOTIONS = [
  "corrige": ["Never have I heard such nonsense.", "Rarely does she make mistakes.", "Not only does he speak English, but he also speaks Spanish.", "Under no circumstances must you open this door."],
  "piege": "This structure is formal: perfect for a presentation or a report, but rather theatrical in an everyday conversation."
 },
+{
+ "n": 158, "niveau": "B2", "titre": "Mixed conditionals",
+ "intro": "Link the past and the present in one imaginary sentence: a past cause with a present result, or a present fact with a past result.",
+ "regle": [
+  "Past cause → present result: If + past perfect, would + base verb: “If I had taken that job, I would live in Toronto now.”",
+  "Present fact → past result: If + past simple, would have + past participle: “If I spoke Spanish, I would have understood the guide.”",
+  "Mixed conditionals are useful for regrets and explanations: they show how one moment changes another.",
+  "Time words make the meaning clear: now, today, these days (present); yesterday, last year, in 2020 (past)."
+ ],
+ "formule": "If + had done, would do (now) · If + did, would have done (then)",
+ "exemples": [
+  ["If I had saved more money last year, I wouldn't be worried now.", "past cause, present result"],
+  ["If she weren't so shy, she would have spoken at the meeting.", "present character, past result"],
+  ["If we had booked earlier, we would be on the beach right now.", "past decision, present situation"],
+  ["If I were more organised, I wouldn't have missed the deadline.", "present fact, past result"]
+ ],
+ "mots": [
+  ["shy", "He's too shy to speak in public.", "nervous and uncomfortable with other people"],
+  ["deadline", "I missed the deadline.", "the latest time by which something must be done"],
+  ["worried", "I'm worried about money.", "anxious because you think something bad may happen"],
+  ["organised", "She is very organised.", "able to plan things well"],
+  ["career", "If I had chosen law, my career would be different.", "the jobs you do during your working life"]
+ ],
+ "exercice": [
+  "Complete (past → present): If I ___ (not / miss) the flight, I ___ (be) in Montreal now.",
+  "Complete (present → past): If he ___ (be) more careful, he ___ (not / break) the glass.",
+  "Rewrite with if: I didn't learn to drive, so I can't drive now.",
+  "Which type? “If I had studied medicine, I would be a doctor now.”"
+ ],
+ "corrige": ["hadn't missed … would be", "were (was) … wouldn't have broken", "If I had learnt to drive, I could (would be able to) drive now.", "Mixed: past cause (had studied), present result (would be)."],
+ "piege": "Check the time of each half separately: the if-clause and the result can belong to different times, so their forms can differ."
+},
 # ---------------------------------------------------------------- C1
 {
  "n": 221, "niveau": "C1", "titre": "Idioms at work",
@@ -453,5 +517,37 @@ NOTIONS = [
  ],
  "corrige": ["a ballpark figure", "ropes", "The key point is that we can't afford it.", "at your earliest convenience (more polite and more formal)"],
  "piege": "Don't overuse idioms in an interview: one or two in the right place sound natural; a flood of them sounds memorised."
+},
+{
+ "n": 222, "niveau": "C1", "titre": "Idioms for negotiation",
+ "intro": "Understand and use the expressions people rely on when they bargain, compromise and close a deal.",
+ "regle": [
+  "Negotiation idioms often describe positions and movement: meet halfway, give ground, hold firm, a sticking point.",
+  "Some soften a message and keep the relationship polite: “That's a bit of a stretch for us” sounds better than “No”.",
+  "Others signal the stage of the discussion: put something on the table (propose), go back to the drawing board (start again), seal the deal (agree).",
+  "Use them in meetings and calls; in a written contract or formal letter, prefer plain, precise language."
+ ],
+ "formule": "Learn each idiom with the stage of the negotiation it belongs to",
+ "exemples": [
+  ["Can we meet halfway on the price?", "proposing a compromise"],
+  ["Delivery times are still the main sticking point.", "naming the problem"],
+  ["Let me put a new offer on the table.", "making a proposal"],
+  ["If we can agree on payment terms, we can seal the deal today.", "closing"]
+ ],
+ "mots": [
+  ["meet halfway", "Let's meet halfway on the fee.", "to accept a compromise in which each side gives something"],
+  ["sticking point", "Price is the sticking point.", "an issue that stops an agreement"],
+  ["bottom line", "What's your bottom line?", "the lowest offer someone will accept"],
+  ["give ground", "Neither side wanted to give ground.", "to accept part of the other side's position"],
+  ["seal the deal", "A small discount sealed the deal.", "to finally reach an agreement"]
+ ],
+ "exercice": [
+  "Which idiom means “the lowest price you will accept”?",
+  "Complete: Both sides moved a little, so we ___ halfway.",
+  "Rephrase politely: “No, that price is too high.”",
+  "Put these stages in order: seal the deal · put an offer on the table · find the sticking point."
+ ],
+ "corrige": ["your bottom line", "met", "For example: That's a bit of a stretch for us. Is there any flexibility on the price?", "put an offer on the table → find the sticking point → seal the deal"],
+ "piege": "“Bottom line” has two uses: in negotiation it is the lowest acceptable offer; in a report it means the key point or the final result. Check the context."
 },
 ]

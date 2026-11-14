@@ -62,4 +62,4 @@ Every page is generated: never edit `docs/` by hand. Add a lesson or a news item
 
 ## Repository status
 
-30 lessons online (A1 1–8, A2 41–48, B1 91–96, B2 151–157, C1 221); 260 lessons listed as coming soon.
+35 lessons online (A1 1–9, A2 41–49, B1 91–97, B2 151–158, C1 221–222); 255 lessons listed as coming soon.
