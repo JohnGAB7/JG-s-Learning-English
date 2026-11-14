@@ -63,3 +63,15 @@ Every page is generated: never edit `docs/` by hand. Add a lesson or a news item
 ## Repository status
 
 40 lessons online (A1 1–10, A2 41–50, B1 91–98, B2 151–159, C1 221–223); 250 lessons listed as coming soon.
+
+
+## Speak catalogue and practice studios
+
+- The original 24 conversation topics are retained and extended into a catalogue of 43 stable topic records across six conversation universes.
+- Topic records have stable slugs, category references, descriptions, contextual expressions and explicit A1–C1 editorial states.
+- **Start from zero** is a separate pre-A1 entry point; it does not replace CEFR A1.
+- Only authored, validated topic-level units are labelled available. The first complete pilots are A1 *My morning routine* and A2 *Food, cooking & restaurants*; all other topic/level combinations remain planned.
+- The first activity in each of the six Practice Studios is usable. Browser speech synthesis is clearly labelled as generated browser voice, not recorded course audio.
+- Speaking filters combine text search, CEFR level, skill and publication status. Practice notes are saved only when the learner chooses to save, in local browser storage.
+- News records remain source-linked headlines until a checked levelled summary, vocabulary list, comprehension questions and discussion prompt are supplied. The renderer supports those fields but does not invent them.
+- Run `python3 tools/build.py` to generate the site from source. Run `python3 tools/validate_speaking.py` to validate the speaking catalogue. Generated `docs/` files must never be edited manually.
