@@ -439,10 +439,25 @@ def build_news():
     for it in items:
         assert it["pays"] in PAYS and it["url"].startswith("https://"), it
     tabs = '<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">All</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
-    cards = "".join(f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div><h3>{e(it["titre"])}</h3><a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">Read the source: {e(it["source"])}{" (in French)" if it.get("lang") == "fr" else ""} ↗</a></article>' for it in items)
-    body = (hero_page(["News"], "The world, in context", "The world, and your country.", "Important stories from the newsletter, each dated and linked to its source. Choose a tab: “World” for international news, or your country. Your choice is remembered on this device.", 1)
+    def news_card(it):
+        has_learning = all(it.get(k) for k in ("summary", "level", "vocabulary", "questions", "discussion_question"))
+        learning = ""
+        if has_learning:
+            vocab = "".join(f'<li><strong>{e(v["term"])}</strong> — {e(v["meaning"])}</li>' for v in it["vocabulary"])
+            questions = "".join(f"<li>{e(q)}</li>" for q in it["questions"])
+            learning = (f'<details class="news-learning"><summary>Open the {e(it["level"])} learning notes</summary>'
+                        f'<h4>Levelled summary</h4><p>{e(it["summary"])}</p><h4>Key vocabulary</h4><ul>{vocab}</ul>'
+                        f'<h4>Comprehension</h4><ol>{questions}</ol><h4>Discuss</h4><p>{e(it["discussion_question"])}</p></details>')
+        else:
+            learning = '<p class="muted"><small>Learning notes in preparation · headline and source link only</small></p>'
+        return (f'<article class="card news-card" data-ws="reading" data-pays="{e(it["pays"])}">'
+                f'<div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div>'
+                f'<h3>{e(it["titre"])}</h3>{learning}'
+                f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">Read the source: {e(it["source"])}{" (in French)" if it.get("lang") == "fr" else ""} ↗</a></article>')
+    cards = "".join(news_card(it) for it in items)
+    body = (hero_page(["News"], "The world, in context", "The world, and your country.", "Dated headlines linked to their original sources. Full learning notes appear only when a levelled summary, vocabulary and questions have been prepared and checked. Choose a region; your choice is remembered on this device.", 1)
             + f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="Choose a region">{tabs}</div><p class="empty-state" data-news-empty hidden>No news for this country yet: it will come with the next editions.</p><div class="grid-2">{cards}</div>'
-            + '<p class="muted" style="margin-top:22px"><small>Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.</small></p></div></section>')
+            + '<p class="muted" style="margin-top:22px"><small>Each headline links to its publisher. A headline alone is not presented as a complete learning summary. You choose the region yourself: there is no geolocation.</small></p></div></section>')
     write("news/index.html", page(f"World and country news — {SITE}", body, 1, "news/"))
 
 
