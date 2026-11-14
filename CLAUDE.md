@@ -19,10 +19,22 @@ Build a polished, accessible English-learning platform from A1 to C1. The websit
 
 ## Main navigation
 1. Home
-2. Parcours A1–C1
-3. Lessons library, searchable/filterable
-4. News: world coverage + country selector (Cameroon, Belgium, France, Canada initially)
-5. About / method
+2. Parcours A1–C1 — full CEFR curriculum
+3. Speak English in Real Life — everyday speaking and video-based shadowing lab
+4. Lessons library, searchable/filterable
+5. News: world coverage + country selector (Cameroon, Belgium, France, Canada initially)
+6. About / method
+
+## Two separate pedagogical spaces
+
+### English Foundations & Mastery
+A complete A1–C1 curriculum. Each level covers grammar/sentence building, vocabulary/collocations, pronunciation, listening, speaking, reading, writing and functional English. The CEFR page describes scope and objectives; it is not a claim that all lesson content is already authored.
+
+### Speak English in Real Life
+A separate cross-level conversation lab organised by real-life themes, not grammar chapters. Initial theme clusters: daily routines and personal life; interests and hobbies; work, studies and ambitions; family, relationships and social life; practical everyday situations; opinions, ideas and storytelling.
+Each theme should support a model video, transcript/subtitles, key expressions, pronunciation notes, listen-and-repeat, shadowing, personal substitutions, guided Q&A, spontaneous response and self-assessment. Same theme can recur from A1 to C1 with increasing complexity. Never show a video as available unless the actual media exists; use a clearly marked coming-soon state.
+
+The full architecture and content model are in `docs/architecture-pedagogique.md`. Speaking lab page: `docs/parler/index.html`.
 
 ## Lesson design standard
 Each notion gets an independent canonical URL and must contain:
@@ -51,6 +63,9 @@ Preserve original numbering. Import full original lesson content from source mes
 - No false live-feed claims. Do not publish a story unless sources are current and verified.
 - Keep content records separated from templates, preferably JSON data files.
 
+## Operational constraint — GitHub Actions
+John reports that the monthly GitHub Actions minutes quota is exhausted and has received workflow error emails. Do not manually run, rerun, dispatch, or test any workflow. The Pages workflow currently has a push trigger on `docs/**`; commits to those paths can automatically trigger it. Before further pushes to the default branch that touch `docs/**`, first arrange to neutralize the automatic push trigger without running a workflow, or work on a branch until the owner can safely merge after quota renewal. Do not claim deployment or successful tests unless verified.
+
 ## Technical next steps
 1. Run link and mobile checks across all pages.
 2. Confirm GitHub Pages availability for this private repository and its Actions permissions.
@@ -62,6 +77,8 @@ Preserve original numbering. Import full original lesson content from source mes
 ## Current scaffold
 - docs/index.html
 - docs/parcours/index.html
+- docs/parler/index.html
+- docs/architecture-pedagogique.md
 - docs/lecons/index.html
 - docs/lecons/a1-001/index.html (sample; requires source verification)
 - docs/lecons/a2-041/index.html (placeholder)
