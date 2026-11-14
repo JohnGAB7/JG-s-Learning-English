@@ -39,6 +39,19 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 - Clearly label editorial context separately from reported facts.
 - No fake live news, no fabricated links, and no implication that the news feed updates automatically unless a verified data pipeline exists.
 
+## Plan du site (où va chaque chose)
+| Espace | Adresse | Contenu | Source |
+|---|---|---|---|
+| Accueil | `docs/index.html` | présentation, accès aux espaces | écrit à la main |
+| Parcours | `docs/parcours/` | programme complet A1-C1 par compétence | écrit à la main |
+| Parler | `docs/parler/` | situations de la vie courante, vidéos à imiter, shadowing | écrit à la main (vidéos à ajouter) |
+| Leçons | `docs/lecons/<niveau>-<numéro>/` | une page par notion de grammaire / vocabulaire | `tools/data/notions_*.py` |
+| Réviser | `docs/reviser/` | cartes de vocabulaire, liens EF SET, Cambridge, Anki | généré depuis les leçons |
+| Actualités | `docs/actualites/` | monde + filtre pays, chaque fait avec sa source | `tools/data/actualites.json` |
+| À propos | `docs/apropos/` | méthode, engagements | écrit à la main |
+
+Ajouter une leçon ou une actualité : modifier `tools/data/`, puis `python3 tools/build.py`.
+
 ## Repository status
 
 Initial scaffold. Content and deployment are to be completed in stages.

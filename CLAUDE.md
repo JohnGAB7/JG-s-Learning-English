@@ -74,6 +74,12 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 5. Add search indexing and a lesson catalogue data model.
 6. Test accessibility, keyboard navigation, broken links and responsive layout.
 
+## Generated content (Claude, 2026-11-14)
+- Content data lives in `tools/data/` (notions_a1_a2.py, notions_b1_c1.py, programme.py, actualites.json). Run `python3 tools/build.py` to regenerate `docs/lecons/**`, `docs/actualites/index.html` and `docs/reviser/index.html`. Do not hand-edit generated pages.
+- The 30 notions (A1 1-8, A2 41-48, B1 91-96, B2 151-157, C1 221) were written for the site from the email programme, keeping the original numbering; they are not verbatim copies of the sent emails (the library page says so).
+- New space « Réviser » (docs/reviser/): flashcards of every lesson word, weighted so missed words come back more often (stored in the browser only).
+- Hand-written pages (home, parcours, parler, apropos) only get the « Réviser » menu link patched in by the build.
+
 ## Current scaffold
 - docs/index.html
 - docs/parcours/index.html
