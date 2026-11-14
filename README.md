@@ -43,12 +43,12 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 | Area | Path | Content | Source |
 |---|---|---|---|
 | Home | `docs/index.html` | overview, workshops, levels | `tools/build.py` |
-| Path | `docs/path/` | full A1–C1 programme by skill | `tools/data/espaces.py`, `programme_complet.py` |
-| Speak | `docs/speak/` | real-life topics, videos to imitate, shadowing | `tools/data/espaces.py` (videos to add) |
+| Path | `docs/path/` | full A1–C1 programme by skill | `tools/data/fr/espaces.py`, `tools/data/en/espaces.py`, `programme_complet.py` |
+| Speak | `docs/speak/` | real-life topics, videos to imitate, shadowing | `tools/speaking.py` + localized universes in `tools/data/{fr,en}/espaces.py` |
 | Lessons | `docs/lessons/<level>-<number>/` | one page per lesson, e.g. `lessons/b1-096/` | `tools/data/notions_*.py` |
-| Studios | `docs/studios/` | the six practice studios | `tools/data/espaces.py` (`ATELIERS`) |
+| Studios | `docs/studios/` | the six practice studios | `tools/data/{fr,en}/espaces.py` (`ATELIERS`) |
 | Review | `docs/review/` | flip cards for every lesson word | built from the lessons |
-| News | `docs/news/` | world + country tabs, each item sourced | `tools/data/actualites.json` |
+| News | `docs/news/` | world + country tabs, each item sourced | `tools/data/{fr,en}/actualites.json` |
 | About | `docs/about/` | method, commitments | `tools/build.py` |
 
 Every page is generated: never edit `docs/` by hand. Add a lesson or a news item in `tools/data/`, then run `python3 tools/build.py`.
@@ -63,3 +63,17 @@ Every page is generated: never edit `docs/` by hand. Add a lesson or a news item
 ## Repository status
 
 40 lessons online (A1 1–10, A2 41–50, B1 91–98, B2 151–159, C1 221–223); 250 lessons listed as coming soon.
+
+
+## Speak and practice platform expansion (2026-11-14)
+
+- The current default branch is bilingual: French is the default and `/en/` is the English edition. New Speak work must preserve both editions.
+- Shared Speak taxonomy and validation live in `tools/speaking.py`; language-specific source universes remain in `tools/data/fr/espaces.py` and `tools/data/en/espaces.py`.
+- The original 24 topic definitions are retained, with 18 additional non-duplicate topics, for 42 topics across six universes. Stable IDs are language-independent.
+- **Start from zero** is a separate pre-A1 entry point. It does not replace A1.
+- The first complete published pilots are A1 Daily routine and A2 Food and dining out. Other topic/level records stay planned until authored.
+- All six Studios now have a first usable activity. Browser speech synthesis is not recorded human audio.
+- Speaking filters combine text, CEFR level, skill and editorial status. Learners can save notes and mark published units complete locally in their browser.
+- News learning cards render only when level, summary, vocabulary, comprehension questions and discussion prompt are all supplied. Current records remain source-linked headlines.
+- Review is active recall with local difficulty weighting, not a scheduled 3/7/30-day reminder system. Do not promise weekly Anki/Quizlet delivery.
+- Validate the catalogue with `python3 tools/validate_speaking.py`; build both editions with `python3 tools/build.py`. Do not run GitHub Actions or deploy.
