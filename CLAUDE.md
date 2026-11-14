@@ -84,3 +84,16 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Deployment
 - GitHub Pages is set to "Deploy from a branch" (master, **root folder**), so the site lives at https://johngab7.github.io/JG-s-Learning-English/docs/ and the root `index.html` redirects there. If JG switches the Pages folder to /docs, the URL drops "/docs/" and the root redirect becomes unused. The built-in "pages build and deployment" run publishes the site. The custom `pages.yml` workflow failed on every push (it needs Source = GitHub Actions), so its push trigger was removed; it is manual-only. Do not run it.
+
+
+## Speak implementation status — 2026-11-14
+
+- Structured catalogue lives in `tools/speaking.py`; the original 24 topics are retained and 19 additional non-duplicate topics are added, for 43 total.
+- Six conversation universes use stable category IDs. Topic slugs are used as canonical anchors.
+- Start from zero is a pre-A1 entry point, not a CEFR level.
+- Only A1 My morning routine and A2 Food, cooking & restaurants are complete published pilots. Other topic/level combinations must remain visibly planned.
+- Each pilot contains a model dialogue, outcomes, expressions, contextual vocabulary, useful grammar, pronunciation guidance, guided questions, role-play, writing prompt and self-check. Browser speech synthesis is an optional generated voice, not recorded audio.
+- Six Studios each have one first activity. These are starter exercises, not a complete graded resource library.
+- News learning notes render only when summary, level, vocabulary, comprehension questions and a discussion question are present. Current records are headlines with source links only.
+- Review is active recall with local weighting, not a scheduled 3/7/30-day spaced-repetition engine.
+- Validate with `python3 tools/validate_speaking.py`, then build locally with `python3 tools/build.py`. Do not run GitHub Actions or deploy.
