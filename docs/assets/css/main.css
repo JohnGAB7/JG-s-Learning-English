@@ -93,3 +93,10 @@
 /* Circular brand identity */
 .brand-symbol{display:block;width:44px;height:44px;flex:0 0 44px;object-fit:contain}
 .brand-footer .brand-symbol{width:44px;height:44px}
+
+/* Circular JG's Learning English identity */
+.brand-mark{font-size:0;color:transparent;background-color:transparent;background-image:url("../brand/mark-light.svg");background-position:center;background-repeat:no-repeat;background-size:contain}
+.brand-mark span{display:none}
+.brand-footer .brand-mark{background-color:transparent;background-image:url("../brand/mark-dark.svg")}
+.brand-symbol{display:block;width:44px;height:44px;flex:0 0 44px;object-fit:contain}
+.brand-footer .brand-symbol{width:44px;height:44px}
