@@ -19,6 +19,7 @@ import sys
 from pathlib import Path
 
 import validate_lessons  # noqa: E402
+from speaking import build_catalogue, validate_catalogue  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT.parent / "docs"
@@ -35,7 +36,7 @@ def t(en, fr):
 
 def load(lang):
     """Loads one language's content into the module globals."""
-    global REFS, LANG, OUT, NOTIONS, NIVEAUX, PAYS, PROGRAMME, ATELIERS, DIMENSIONS, NIVEAUX_DETAIL, METHODE_PARLER, THEMES, PROGRESSION_PARLER, NIV, EN, WS, NAV, NEWS
+    global REFS, LANG, OUT, NOTIONS, NIVEAUX, PAYS, PROGRAMME, ATELIERS, DIMENSIONS, NIVEAUX_DETAIL, METHODE_PARLER, THEMES, PROGRESSION_PARLER, NIV, EN, WS, NAV, NEWS, SPEAKING
     LANG, OUT = lang, (DOCS if lang == "fr" else DOCS / "en")
     d = ROOT / "data" / lang
     mods = {}
@@ -58,6 +59,8 @@ def load(lang):
     es = mods["espaces"]
     ATELIERS, DIMENSIONS, NIVEAUX_DETAIL = es.ATELIERS, es.DIMENSIONS, es.NIVEAUX_DETAIL
     METHODE_PARLER, THEMES, PROGRESSION_PARLER = es.METHODE_PARLER, es.THEMES, es.PROGRESSION_PARLER
+    SPEAKING = build_catalogue(THEMES, lang)
+    validate_catalogue(SPEAKING)
     NIV = {lvl["code"]: lvl for lvl in NIVEAUX}
     EN = {lvl["code"]: lvl["nom"] for lvl in NIVEAUX}
     WS = {a[0]: a[1] for a in ATELIERS}
@@ -242,7 +245,7 @@ def build_home():
         f'<h3>{e(NIVEAUX_DETAIL[l["code"]]["titre"])}</h3><p>{e(l["themes"])}</p><span class="text-link">{t("See the level", "Voir le niveau")} · {plural(counts[l["code"]], "lesson", "leçon")} →</span></a>' for l in NIVEAUX)
     une = next(n for n in NOTIONS if n["n"] == 96)
     themes = "".join(
-        f'<a class="card" href="speak/#theme-{i + 1}"><div class="card-top"><span class="icon-tile">{i + 1:02d}</span><span class="tag">{t("Speak", "Parler")}</span></div><h3>{e(g)}</h3><p>{e(d)}</p><span class="text-link">{len(tp)} {t("topics", "sujets")} →</span></a>'
+        f'<a class="card" href="speak/#universe-{i + 1:02d}"><div class="card-top"><span class="icon-tile">{i + 1:02d}</span><span class="tag">{t("Speak", "Parler")}</span></div><h3>{e(g)}</h3><p>{e(d)}</p><span class="text-link">{sum(1 for topic in SPEAKING["topics"] if topic["category_id"] == f"universe-{i+1:02d}")} {t("topics", "sujets")} →</span></a>'
         for i, (g, d, tp) in enumerate(THEMES[:3]))
     logo = t("../assets/img/logo-dark-512.png", "assets/img/logo-dark-512.png")
     body = f"""<section class="hero"><div class="hero-inner"><div>
@@ -251,7 +254,7 @@ def build_home():
 <p class="lead">{t("Complete lessons to understand each point, exercises with answers to make it stick, and a conversation lab to talk about your real life, at your own pace. Everything here is in English, so you learn by living the language.",
                    "Des leçons complètes, expliquées en français, pour comprendre chaque notion, des exercices corrigés pour la retenir et un laboratoire de conversation pour parler de ta vraie vie, à ton rythme. Envie d’immersion totale ? Le bouton EN, en haut, passe tout le site en anglais.")}</p>
 <div class="hero-actions"><a class="button button-primary" href="path/">{t("Discover the path", "Découvrir le parcours")} <span aria-hidden="true">→</span></a><a class="button button-light" href="lessons/">{t("Explore the lessons", "Explorer les leçons")}</a></div>
-<div class="hero-proof"><span><strong>290</strong> {t("lessons in the programme", "leçons au programme")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>24</strong> {t("speaking topics", "sujets pour parler")}</span></div>
+<div class="hero-proof"><span><strong>290</strong> {t("lessons in the programme", "leçons au programme")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>{len(SPEAKING["topics"])}</strong> {t("speaking topics", "sujets pour parler")}</span></div>
 </div><aside class="hero-note"><img class="hero-logo" src="{logo}" width="280" height="280" alt="{t("JG’s Learning English logo", "Logo JG’s Learning English")}"><strong>{t("One promise: really speak.", "Une promesse : parler vraiment.")}</strong><p>{t("Understand the rule, hear it, repeat it, then use it to talk about yourself. Every lesson links grammar, vocabulary and pronunciation.", "Comprendre la règle, l’entendre, la répéter, puis s’en servir pour parler de soi. Chaque leçon relie grammaire, vocabulaire et prononciation.")}</p></aside></div></section>
 <section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")}</p></div>
 <div class="grid-ws">{workshops("")}</div></div></section>
@@ -286,25 +289,93 @@ def build_path():
     write("path/index.html", page(f"{t('Path from A1 to C1', 'Parcours de A1 à C1')} — {SITE}", body, 1, "path/", "path/"))
 
 
+def _speaking_unit(topic, level, unit):
+    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)}</p>' for a, b in unit["dialogue"])
+    expressions = "".join(f"<li>{e(x)}</li>" for x in unit["expressions"])
+    words = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in unit["vocabulary"])
+    questions = "".join(f"<li>{e(x)}</li>" for x in unit["questions"])
+    outcomes = "".join(f"<li>{e(x)}</li>" for x in unit["outcomes"])
+    checks = "".join(f"<li>{e(x)}</li>" for x in unit["self_check"])
+    speech = e(" ".join(line for _, line in unit["dialogue"]))
+    key = topic["id"] + "-" + level.lower()
+    return (
+        f'<details class="speaking-unit" id="{key}"><summary>{level} · {t("Complete practice unit", "Unité de pratique complète")} <span class="badge badge-state">{t("Available", "Disponible")}</span></summary>'
+        f'<div class="speaking-unit-body"><p class="eyebrow">{t("Real-life situation", "Situation réelle")}</p><p>{e(unit["scenario"])}</p>'
+        f'<h4>{t("Your goals", "Tes objectifs")}</h4><ul>{outcomes}</ul>'
+        f'<h4>{t("Model dialogue", "Dialogue modèle")}</h4><div class="dialogue-box" lang="en">{dialogue}</div>'
+        f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button>'
+        f'<h4>{t("Natural expressions", "Expressions naturelles")}</h4><ul>{expressions}</ul>'
+        f'<h4>{t("Vocabulary in context", "Vocabulaire en contexte")}</h4><div class="table-wrap"><table class="words"><thead><tr><th>{t("Expression", "Expression")}</th><th>{t("Example", "Exemple")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{words}</tbody></table></div>'
+        f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>'
+        f'<h4>{t("Pronunciation focus", "Point de prononciation")}</h4><p>{e(unit["pronunciation"])}</p>'
+        f'<h4>{t("Guided speaking", "Expression orale guidée")}</h4><ol>{questions}</ol>'
+        f'<h4>{t("Role-play", "Jeu de rôle")}</h4><p>{e(unit["roleplay"])}</p>'
+        f'<h4>{t("Make it personal", "Personnalise ta réponse")}</h4><label class="activity-label" for="response-{key}">{t("Write notes for your answer", "Note les idées de ta réponse")}</label>'
+        f'<textarea id="response-{key}" class="activity-response" rows="4" placeholder="{t("Use your own details…", "Utilise tes propres informations…")}"></textarea>'
+        f'<p><small>{t("Your notes stay in this browser only when you choose Save.", "Tes notes restent dans ce navigateur uniquement si tu choisis de les enregistrer.")}</small></p>'
+        f'<button class="button button-outline" type="button" data-save-response="{key}">{t("Save my notes", "Enregistrer mes notes")}</button><p class="save-feedback" data-save-feedback="{key}" aria-live="polite"></p>'
+        f'<h4>{t("Short writing task", "Courte activité d’écriture")}</h4><p>{e(unit["writing"])}</p>'
+        f'<h4>{t("Self-check", "Autoévaluation")}</h4><ul>{checks}</ul></div></details>'
+    )
+
+
 def build_speak():
-    steps = "".join(f'<div class="pillar"{f" data-ws={chr(34)}{w}{chr(34)}" if w else ""}><span class="pillar-number">{i + 1:02d}</span><h2>{e(a)}</h2><p>{e(b)}</p>{ws_chip(w) if w else ""}</div>' for i, (a, b, w) in enumerate(METHODE_PARLER))
+    validate_catalogue(SPEAKING)
+    entry = SPEAKING["entry_point"]
+    zero = (
+        '<section class="section band" id="start-from-zero"><div class="container">'
+        f'<div class="section-head"><div><span class="eyebrow">Pre-A1 · {t("A gentle first step", "Un premier pas en douceur")}</span><h2>{e(entry["title"])}</h2></div><p>{e(entry["description"])} {t("This is an entry point, not a replacement for A1.", "C’est une porte d’entrée, pas un remplacement du niveau A1.")}</p></div>'
+        f'<div class="grid-3"><article class="card"><h3>Hello!</h3><p lang="en">Hello. Hi. Good morning.</p><button class="button button-outline" type="button" data-speak-text="Hello. Hi. Good morning.">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
+        f'<article class="card"><h3>{t("Say your name", "Dire son nom")}</h3><p lang="en">My name is… What is your name?</p><button class="button button-outline" type="button" data-speak-text="My name is… What is your name?">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
+        f'<article class="card"><h3>{t("Be polite", "Être poli")}</h3><p lang="en">Please. Thank you. Yes. No. Sorry.</p><button class="button button-outline" type="button" data-speak-text="Please. Thank you. Yes. No. Sorry.">{t("Listen and repeat", "Écouter et répéter")}</button></article></div>'
+        f'<p class="muted">{t("Audio uses your browser’s speech voice when available. No recorded human audio is supplied here.", "L’audio utilise la voix de synthèse de ton navigateur lorsqu’elle existe. Aucun enregistrement humain n’est fourni ici.")}</p></div></section>'
+    )
+    filters = (
+        '<section class="section" id="catalogue"><div class="container">'
+        f'<div class="section-head"><div><span class="eyebrow">{t("Conversation catalogue", "Catalogue de conversations")}</span><h2>{t("Choose a situation. Build your voice.", "Choisis une situation. Développe ta voix.")}</h2></div><p>{len(SPEAKING["topics"])} {t("topics across six universes. A unit is available only when its content is complete.", "sujets répartis dans six univers. Une unité est disponible uniquement lorsque son contenu est complet.")}</p></div>'
+        f'<div class="catalog-tools"><input class="search-input" type="search" data-speaking-search placeholder="{t("Search a topic or expression…", "Rechercher un sujet ou une expression…")}" aria-label="{t("Search speaking topics", "Rechercher des sujets de conversation")}">'
+        f'<select class="filter-select" data-speaking-level aria-label="{t("Filter by level", "Filtrer par niveau")}"><option value="all">{t("All levels", "Tous les niveaux")}</option>{"".join(f"<option value=\"{lv}\">{lv}</option>" for lv in SPEAKING["levels"])}</select>'
+        f'<select class="filter-select" data-speaking-skill aria-label="{t("Filter by skill", "Filtrer par compétence")}"><option value="all">{t("All skills", "Toutes les compétences")}</option><option value="speaking">{t("Speaking", "Expression orale")}</option><option value="listening">{t("Listening", "Écoute")}</option><option value="pronunciation">{t("Pronunciation", "Prononciation")}</option><option value="vocabulary">{t("Vocabulary", "Vocabulaire")}</option><option value="writing">{t("Writing", "Écriture")}</option></select>'
+        f'<select class="filter-select" data-speaking-status aria-label="{t("Filter by availability", "Filtrer par disponibilité")}"><option value="all">{t("All statuses", "Tous les statuts")}</option><option value="published">{t("Available units", "Unités disponibles")}</option><option value="planned">{t("Coming later", "À venir")}</option></select></div>'
+        f'<p class="empty-state" data-speaking-empty hidden>{t("No topic matches these filters.", "Aucun sujet ne correspond à ces filtres.")}</p></div></section>'
+    )
     groups = []
-    k = 0
-    for gi, (g, d, topics) in enumerate(THEMES):
-        cards = ""
-        for tag, title, desc, kw in topics:
-            k += 1
-            cards += (f'<article class="card"><div class="card-top"><span class="icon-tile">{k:02d}</span><span class="tag">{e(tag)}</span></div><h3 lang="en">{e(title)}</h3><p>{e(desc)}</p>'
-                      f'<p class="kw" lang="en">{e(kw)}</p><div class="card-badges"><span class="badge lesson-upcoming">{t("Video coming soon", "Vidéo bientôt")}</span></div></article>')
-        groups.append(f'<section class="section{" band" if gi % 2 else ""}" id="theme-{gi + 1}"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Area", "Univers")} {gi + 1:02d}</span><h2>{e(g)}</h2></div><p>{e(d)}</p></div><div class="grid-2">{cards}</div></div></section>')
-    prog = "".join(f'<article class="card"><div class="card-top"><span class="icon-tile">{e(a)}</span></div><p>{e(b)}</p></article>' for a, b in PROGRESSION_PARLER)
-    body = (hero_page([t("Speak", "Parler")], "Speak English in Real Life", t("Don’t just learn English. <em>Live it.</em>", "N’apprends pas seulement l’anglais. <em>Vis-le.</em>"),
-                      t("Learn to talk about your real life: your habits, your tastes, your work, your plans, your relationships and your ideas. Listen, watch, imitate, repeat, then answer in your own words.",
-                        "Apprends à parler de ta vraie vie : tes habitudes, tes goûts, ton travail, tes projets, tes relations et tes idées. Écoute, regarde, imite, répète, puis réponds avec tes propres mots."), 1)
-            + f'<section class="section" id="method"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("The method", "La méthode")}</span><h2>{t("Listen. Imitate. Make it yours.", "Écouter. Imiter. Se l’approprier.")}</h2></div><p>{t("Each topic is a short speaking course. The video is a living model: rhythm, pronunciation, natural expressions and possible answers.", "Chaque sujet est un petit cours d’expression orale. La vidéo sert de modèle vivant : rythme, prononciation, expressions naturelles et réponses possibles.")}</p></div><div class="pillars pillars-4">{steps}</div>'
-            + f'<div class="lesson-content" style="margin-top:48px">{video_slots(t("First videos coming soon", "Premières vidéos bientôt"))}</div></div></section>'
-            + "".join(groups)
-            + f'<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Progression", "Progression")}</span><h2>{t("Same topic, richer language.", "Même sujet, langue plus riche.")}</h2></div><p>{t("Each topic comes back at every level, with more ambitious goals.", "Chaque sujet revient à chaque niveau, avec des objectifs plus ambitieux.")}</p></div><div class="grid-4">{prog}</div></div></section>')
+    for category in SPEAKING["categories"]:
+        cards = []
+        for topic in [x for x in SPEAKING["topics"] if x["category_id"] == category["id"]]:
+            published = [lv for lv in SPEAKING["levels"] if topic["levels"][lv]["status"] == "published"]
+            search_text = " ".join([topic["title"], topic["description"], *topic["keywords"]]).lower()
+            level_html = "".join(
+                _speaking_unit(topic, lv, topic["levels"][lv]) if topic["levels"][lv]["status"] == "published"
+                else f'<p class="level-status"><strong>{lv}</strong> · {t("Learning unit planned", "Unité pédagogique prévue")}</p>'
+                for lv in SPEAKING["levels"]
+            )
+            skills = "speaking,listening,pronunciation,vocabulary" + (",writing" if published else "")
+            cards.append(
+                f'<article class="card speaking-topic" id="{topic["id"]}" data-topic-card data-topic-search="{e(search_text)}" data-topic-levels="{",".join(published) if published else "none"}" data-topic-skills="{skills}" data-topic-status="{"published" if published else "planned"}">'
+                f'<div class="card-top"><span class="tag">{e(topic["tag"])}</span><span class="badge lesson-upcoming">{" · ".join(published) if published else t("In development", "En préparation")}</span></div>'
+                f'<h3>{e(topic["title"])}</h3><p>{e(topic["description"])}</p><p class="kw" lang="en">{e(" · ".join(topic["keywords"]))}</p>'
+                f'<div class="topic-levels"><span class="eyebrow">{t("CEFR progression", "Progression CECRL")}</span>{level_html}</div></article>'
+            )
+        groups.append(
+            f'<section class="section" id="{category["id"]}"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Conversation universe", "Univers de conversation")}</span><h2>{e(category["title"])}</h2></div><p>{e(category["description"])}</p></div><div class="grid-2">{"".join(cards)}</div></div></section>'
+        )
+    progression = [
+        ("A1", t("Essential words and model sentences; short guided answers.", "Mots essentiels et phrases modèles ; réponses courtes et guidées.")),
+        ("A2", t("Everyday exchanges, questions and connected simple ideas.", "Échanges quotidiens, questions et idées simples reliées.")),
+        ("B1", t("Descriptions, stories, explanations and opinions.", "Descriptions, récits, explications et opinions.")),
+        ("B2", t("Spontaneous interaction, argument and nuance.", "Interaction spontanée, argumentation et nuances.")),
+        ("C1", t("Precision, subtlety, fluency and register.", "Précision, subtilité, aisance et registre.")),
+    ]
+    prog = "".join(f'<article class="card"><div class="card-top"><span class="icon-tile">{lv}</span></div><p>{desc}</p></article>' for lv, desc in progression)
+    body = (
+        hero_page([t("Speak", "Parler")], "Speak English in Real Life",
+                  t("Don’t just learn English. <em>Live it.</em>", "N’apprends pas seulement l’anglais. <em>Vis-le.</em>"),
+                  t("A practical conversation lab built around real situations. Start from zero, choose a topic, practise with model language and gradually make the conversation your own.",
+                    "Un laboratoire de conversation autour de situations réelles. Commence de zéro, choisis un sujet, appuie-toi sur des modèles puis construis progressivement tes propres réponses."), 1)
+        + zero + filters + "".join(groups)
+        + f'<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Progression", "Progression")}</span><h2>{t("Same situation, richer language.", "Même situation, langue plus riche.")}</h2></div><p>{t("Revisit familiar topics as your ability grows.", "Reviens sur les mêmes sujets à mesure que tu progresses.")}</p></div><div class="grid-4">{prog}</div></div></section>'
+    )
     write("speak/index.html", page(f"{t('Speak', 'Parler')} — Speak English in Real Life — {SITE}", body, 1, "speak/", "speak/"))
 
 
