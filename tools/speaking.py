@@ -5,6 +5,8 @@ Topic IDs are language-independent and never derived from translated titles.
 """
 LEVELS = ("A1", "A2", "B1", "B2", "C1")
 
+RELATED_LESSONS = {"daily-routine": [6, 7, 21, 29], "food-dining-out": [26, 30]}
+
 BASE_IDS = [
     ["daily-routine", "evening-routine", "home-neighbourhood", "personal-introduction"],
     ["hobbies", "culture-music-film-books", "sports-wellbeing", "travel-experiences"],
@@ -167,11 +169,11 @@ def build_catalogue(themes, lang):
                 else:
                     title, desc, keywords = "Restaurants, repas et sorties", "Choisir un restaurant, commander poliment, parler des plats et demander l’addition.", "Carte · Commander · Plat · Addition"
             topics.append({"id":topic_id,"category_id":category_id,"tag":tag,"title":title,"description":desc,
-                           "keywords":[x.strip() for x in keywords.split("·")],"levels":unit_levels})
+                           "keywords":[x.strip() for x in keywords.split("·")],"levels":unit_levels,"related_lesson_ids":RELATED_LESSONS.get(topic_id,[])})
         for topic_id,tag,title,desc,keywords in additions.get(ci,[]):
             topics.append({"id":topic_id,"category_id":category_id,"tag":tag,"title":title,"description":desc,
                            "keywords":[x.strip() for x in keywords.split("·")],
-                           "levels":{level:{"status":"planned"} for level in LEVELS}})
+                           "levels":{level:{"status":"planned"} for level in LEVELS},"related_lesson_ids":[]})
     return {
         "version":1,"levels":list(LEVELS),
         "entry_point":{"id":"start-from-zero","title":"Start from zero" if lang=="en" else "Commencer de zéro",
