@@ -592,7 +592,7 @@ def build_review():
 
 def news_card(it):
     lang_note = " (in French)" if LANG == "en" and (it.get("lang") == "fr" or it.get("todo_en")) else ""
-    learning_keys = ("resume", "niveau", "vocabulaire", "questions", "question_discussion")
+    learning_keys = ("resume", "pourquoi", "niveau", "vocabulaire", "questions", "question_discussion")
     has_learning = all(it.get(k) for k in learning_keys)
     learning = ""
     if has_learning:
@@ -617,9 +617,9 @@ def build_news():
     items = sorted(NEWS, key=lambda x: x["date"], reverse=True)
     for it in items:
         assert it["pays"] in PAYS and it["url"].startswith("https://"), it
-        learning_keys = ("niveau", "vocabulaire", "questions", "question_discussion")
+        learning_keys = ("resume", "pourquoi", "niveau", "vocabulaire", "questions", "question_discussion")
         if any(it.get(key) for key in learning_keys):
-            assert all(it.get(key) for key in learning_keys) and it.get("resume"), f"Incomplete news learning card: {it.get('titre', 'untitled')}"
+            assert all(it.get(key) for key in learning_keys), f"Incomplete news learning card: {it.get('titre', 'untitled')}"
     tabs = f'<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">{t("All", "Tout")}</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
     days = sorted({it["date"] for it in items}, reverse=True)
     def section(sel, depth):
