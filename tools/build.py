@@ -175,6 +175,23 @@ def page(title, body, depth, rel, current="", desc=""):
               f'<a lang="en" hreflang="en"{cur_en} title="Everything in English">EN</a></div>')
     links = "".join(f'<a href="{up}{h}"{" aria-current=\"page\"" if h == current else ""}>{l}</a>' for h, l in NAV)
     foot = "".join(f'<a href="{up}{h}">{l}</a>' for h, l in NAV)
+    search_index = [
+        {"kind": t("Lesson", "Leçon"), "title": n["titre"], "description": n["intro"],
+         "keywords": " ".join(w for w, _, _ in n["mots"]), "url": f"{up}lessons/{lid(n)}/"}
+        for n in NOTIONS
+    ] + [
+        {"kind": t("Conversation", "Conversation"), "title": topic["title"], "description": topic["description"],
+         "keywords": " ".join(topic["keywords"]), "url": f"{up}speak/#{topic['id']}"}
+        for topic in SPEAKING["topics"]
+    ]
+    search_json = json.dumps(search_index, ensure_ascii=False).replace("</", "<\\/")
+    site_search = (
+        f'<details class="site-search"><summary aria-label="{t("Search the whole site", "Rechercher sur tout le site")}"><span aria-hidden="true">⌕</span></summary>'
+        f'<div class="site-search-panel"><label for="site-search-input">{t("Search lessons and conversations", "Rechercher des leçons et des conversations")}</label>'
+        f'<input id="site-search-input" type="search" data-site-search placeholder="{t("Type a topic or keyword…", "Saisis un sujet ou un mot-clé…")}">'
+        f'<div class="site-search-results" data-site-search-results aria-live="polite"></div></div></details>'
+        f'<script>window.SITE_SEARCH_INDEX={search_json};</script>'
+    )
     base = "https://johngab7.github.io/JG-s-Learning-English/docs/"
     default_desc = t("Learn English from A1 to C1, entirely in English: complete lessons, exercises with answers, a speaking lab about real life, review cards and world news.",
                      "Apprendre l’anglais de A1 à C1 : leçons complètes expliquées en français, exercices corrigés, laboratoire pour parler de sa vie, cartes de révision et actualités.")
@@ -193,7 +210,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <header class="site-header"><div class="nav-wrap">
 <a class="brand" href="{up}index.html" aria-label="{e(SITE)}, {t("home", "accueil")}"><img class="brand-logo brand-logo-light" src="{aup}assets/img/logo-light-96.png" width="46" height="46" alt=""><img class="brand-logo brand-logo-dark" src="{aup}assets/img/logo-dark-96.png" width="46" height="46" alt=""><span class="brand-name">JG’s <em>Learning English</em></span></a>
 <nav id="site-navigation" class="nav-links" aria-label="{t("Main navigation", "Navigation principale")}">{links}</nav>
-<div class="nav-actions">{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
+<div class="nav-actions">{site_search}{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
 </div></header>
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
