@@ -42,11 +42,12 @@ document.addEventListener("DOMContentLoaded",()=>{
       let visible=0;
       topics.forEach(card=>{
         const q=topicSearch.value.trim().toLowerCase();
-        const level=topicLevel.value, status=topicStatus.value;
+        const level=topicLevel.value, status=topicStatus.value, skill=topicSkill.value;
         const matchText=!q||card.dataset.topicSearch.includes(q);
         const matchLevel=level==="all"||card.dataset.topicLevels.split(",").includes(level);
+        const matchSkill=skill==="all"||card.dataset.topicSkills.split(",").includes(skill);
         const matchStatus=status==="all"||card.dataset.topicStatus===status;
-        card.hidden=!(matchText&&matchLevel&&matchStatus);
+        card.hidden=!(matchText&&matchLevel&&matchSkill&&matchStatus);
         if(!card.hidden)visible++;
       });
       document.querySelectorAll("[data-topic-card]").forEach(card=>{
