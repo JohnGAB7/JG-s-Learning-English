@@ -232,3 +232,26 @@ h1,h2,h3{font-family:var(--serif);letter-spacing:-.025em}
  .home-closing{display:block}.home-closing .button{margin-top:24px}
 }
 @media(prefers-reduced-motion:reduce){.home-pillar,.button{transition:none}}
+
+/* Practice Studios */
+.studio-intro{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:34px}
+.studio-intro h2{font:500 clamp(2.6rem,4.5vw,4rem)/.98 var(--serif);margin:12px 0 0}
+.studio-intro h2 em{color:#9a7945}
+.studio-intro>p{max-width:450px;color:#687972;margin:0;font-size:.9rem}
+.studio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.studio-card{background:#fff;border:1px solid #e5e3d9;padding:25px;min-height:350px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+.studio-card:hover{transform:translateY(-4px);border-color:#c9b78f;box-shadow:var(--shadow)}
+.studio-index{font-size:.62rem;letter-spacing:.15em;color:#9a7945;font-weight:800}
+.studio-icon{width:48px;height:48px;display:grid;place-items:center;background:#eaece3;color:#28574c;font:500 1.6rem var(--serif);margin:24px 0 15px}
+.studio-card h3{font:600 1.85rem/1 var(--serif);margin:0 0 10px}
+.studio-card p{font-size:.83rem;color:#687972;margin:0 0 14px}
+.studio-card ul{margin:0 0 18px;padding-left:18px;color:#526963;font-size:.77rem}
+.studio-card li{margin:4px 0}
+.studio-status{margin-top:auto;padding-top:13px;border-top:1px solid #e8e6dd;color:#8a7654;font-size:.67rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.studio-link{margin-top:auto;padding-top:13px;color:#28574c;font-size:.77rem;font-weight:800}
+.studio-note{margin-top:38px;padding:28px;background:#eaece3;display:grid;grid-template-columns:.7fr 1.3fr auto;gap:25px;align-items:center}
+.studio-note b{font:600 1.5rem var(--serif)}
+.studio-note p{color:#65756d;font-size:.83rem;margin:0}
+.studio-note .button{white-space:nowrap}
+@media(max-width:900px){.studio-grid{grid-template-columns:repeat(2,1fr)}.studio-note{grid-template-columns:1fr}.studio-note .button{justify-self:start}}
+@media(max-width:620px){.studio-intro{display:block}.studio-intro>p{margin-top:17px}.studio-grid{grid-template-columns:1fr}.studio-card{min-height:300px}}
