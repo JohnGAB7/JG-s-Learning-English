@@ -139,3 +139,4 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Each AI stays independent, but Claude uses ChatGPT's ideas and work to save its own credits (do less, reuse more).
 - From now on, every new ChatGPT suggestion (PR comments, reviews, its own prototypes) is summarised to JG first and applied ONLY after JG approves, until JG says otherwise.
 - Video production standard: tools/videos/STANDARD.md on branch videos/lot-1 (PR #5).
+- Videos (JG, 2026-11-15 15:56): A1-001 v2 (STANDARD.md structure, palette, animations, flowing-ribbon dark screens) is THE model for every video. Claude leads video production; ChatGPT's own cut was not retained. Ask ChatGPT for a review only when Claude wants one, and reuse its work to save credits.
