@@ -207,7 +207,7 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 ### Quality pass — 2026-11-15 (continued)
 
 - Corrected a Python syntax defect in the Studio completion-button renderer: an extra closing parenthesis prevented the generator from parsing.
-- Tightened Vocabulary completion: a sentence of at least four words is no longer sufficient on its own; the learner must also self-check that a lesson expression was used accurately in context. The check is persisted with the other Studio checklists.
+- Tightened Vocabulary completion: a sentence of at least four words is no longer sufficient on its own; the learner must also complete every self-check confirming that a lesson expression was used accurately in context. The checklist is persisted with the other Studio checklists and can grow beyond one criterion.
 - Aligned Listening instructions with the detail-based quiz (rather than asking for gist) and Reading instructions with the explicit-information question. The task prompt, learning outcome and assessed evidence now point to the same skill.
 - Made the JavaScript completion evaluator fail closed: an unknown or unsupported completion rule leaves its button disabled. Extracted evaluator tests pass for unknown rules, manual review, all-check pronunciation, writing save/word-count/checklist requirements and Vocabulary sentence/self-check requirements.
 - Local checks: JavaScript parses successfully with the V8 syntax parser; the corrected Python helper parses in isolation. The full Python build and validators remain unexecuted because no safe local repository runtime is available in this work session. Browser, keyboard, screen-reader, mobile and storage-failure tests also remain pending.
