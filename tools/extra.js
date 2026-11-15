@@ -77,6 +77,67 @@ document.addEventListener("DOMContentLoaded",()=>{
     });
   });
 
+
+  const studioCards=[...document.querySelectorAll('.studio-card[data-activity-id]')];
+  if(studioCards.length){
+    const progressKey='jg-studio-progress-v1',checklistKey='jg-studio-checklists-v1',vocabKey='jg-studio-vocab-drafts-v1';
+    const readStore=key=>{try{const value=JSON.parse(localStorage.getItem(key)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{};}catch(e){return {};}};
+    const progress=readStore(progressKey),checklists=readStore(checklistKey),vocabDrafts=readStore(vocabKey);
+    const saveStore=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch(e){return false;}};
+    const completedCount=()=>studioCards.filter(card=>progress[card.dataset.activityId]?.completed).length;
+    const renderStudioProgress=()=>{
+      studioCards.forEach(card=>{
+        const done=!!progress[card.dataset.activityId]?.completed;
+        card.dataset.activityState=done?'completed':'incomplete';
+        const status=card.querySelector('[data-activity-status]');
+        if(status){status.textContent=done?(document.documentElement.lang==='fr'?'Terminée sur cet appareil':'Completed on this device'):(document.documentElement.lang==='fr'?'Pas encore terminée':'Not completed yet');status.dataset.state=done?'completed':'incomplete';}
+        const button=card.querySelector('[data-complete-activity]');
+        if(button&&done){button.disabled=true;button.textContent=document.documentElement.lang==='fr'?'Activité terminée':'Activity completed';}
+      });
+      const count=completedCount(),label=document.querySelector('[data-studio-progress-count]'),bar=document.querySelector('[data-studio-progress-bar]');
+      if(label)label.textContent=count+' / '+studioCards.length;
+      if(bar)bar.value=count;
+    };
+    const completeStudioActivity=id=>{
+      if(!id||progress[id]?.completed)return;
+      progress[id]={completed:true,completedAt:new Date().toISOString()};
+      saveStore(progressKey,progress);
+      renderStudioProgress();
+    };
+    const evaluateCompletion=card=>{
+      const button=card.querySelector('[data-complete-activity]');
+      if(!button||progress[card.dataset.activityId]?.completed)return;
+      let ready=true;
+      const checklist=card.querySelector('[data-activity-checklist]');
+      if(checklist){const checks=[...checklist.querySelectorAll('input[type="checkbox"]')];ready=checks.length>0&&checks.every(input=>input.checked);}
+      if(button.hasAttribute('data-requires-word-range')){
+        const field=document.getElementById(button.dataset.requiresWordRange),counter=field&&document.querySelector('[data-word-count="'+field.id+'"]');
+        const count=field?(field.value.trim().match(/\S+/g)||[]).length:0,min=counter?Number(counter.dataset.minWords)||0:0,max=counter?Number(counter.dataset.maxWords)||70:70;
+        ready=ready&&!!field&&field.dataset.draftSaved==='true'&&count>=min&&count<=max;
+      }
+      if(button.hasAttribute('data-requires-vocab-sentence')){
+        const field=card.querySelector('[data-vocab-sentence]'),count=field?(field.value.trim().match(/\S+/g)||[]).length:0;
+        ready=ready&&count>=4;
+      }
+      button.disabled=!ready;
+    };
+    studioCards.forEach(card=>{
+      const id=card.dataset.activityId,checklist=card.querySelector('[data-activity-checklist]');
+      if(checklist){
+        const checks=[...checklist.querySelectorAll('input[type="checkbox"]')],saved=Array.isArray(checklists[id])?checklists[id]:[];
+        checks.forEach((input,index)=>{input.checked=saved[index]===true;input.addEventListener('change',()=>{checklists[id]=checks.map(item=>item.checked);saveStore(checklistKey,checklists);evaluateCompletion(card);});});
+      }
+      const vocab=card.querySelector('[data-vocab-sentence]');
+      if(vocab){vocab.value=typeof vocabDrafts[id]==='string'?vocabDrafts[id]:'';vocab.addEventListener('input',()=>{vocabDrafts[id]=vocab.value;saveStore(vocabKey,vocabDrafts);evaluateCompletion(card);});}
+      const draft=card.querySelector('[data-draft-field]');
+      if(draft)draft.addEventListener('input',()=>evaluateCompletion(card));
+      const completeButton=card.querySelector('[data-complete-activity]');
+      if(completeButton)completeButton.addEventListener('click',()=>{evaluateCompletion(card);if(!completeButton.disabled)completeStudioActivity(id);});
+      evaluateCompletion(card);
+    });
+    renderStudioProgress();
+  }
+
   document.querySelectorAll("[data-check-quiz]").forEach(button=>{
     button.addEventListener("click",()=>{
       const key=button.dataset.checkQuiz;
@@ -93,6 +154,7 @@ document.addEventListener("DOMContentLoaded",()=>{
         ?(button.dataset.correctFeedback||(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further."))
         :(button.dataset.retryFeedback||(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning."));
       feedback.dataset.state=correct?"correct":"retry";
+      if(correct){const card=button.closest('.studio-card[data-activity-id]');if(card)completeStudioActivity(card.dataset.activityId);}
     });
   });
 
