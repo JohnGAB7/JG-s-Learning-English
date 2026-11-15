@@ -104,7 +104,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 ## Practice Studios — implementation contract (2026-11-15)
 
 - The six Studios are practice engines over the canonical lesson corpus. Do not create a parallel curriculum or duplicate lesson content unnecessarily.
-- `tools/studios.py` is the canonical contract for pilot activities: stable `activity_id`, studio, CEFR level, source lesson, duration, learning outcome, interaction type, editorial/media status and quiz evidence.
+- `tools/studios.py` is the canonical contract for pilot activities: stable `activity_id`, studio, CEFR level, source lesson, duration, learning outcome, interaction type, explicit `completion_rule`, editorial/media status and quiz evidence.
 - `tools/build.py` validates those contracts before rendering. The same source lesson can power several distinct skill experiences, but each task must have a clear learning outcome and a traceable source.
 - `tools/validate_studios.py` checks all six activities against both language editions, including source existence, level consistency, required source material and quiz evidence. Run it alongside `tools/validate_speaking.py` before a local build when authorised.
 - Current pilots: Listening uses A2-041; Pronunciation and Reading use B1-091; Writing uses A2-041; Vocabulary uses B1-091; Memory & Review reuses the existing review-card engine.
