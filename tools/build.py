@@ -667,6 +667,7 @@ def build_studios():
         f'<label><input type="checkbox"> {t("I repeated without reading the model.", "J’ai répété sans lire le modèle.")}</label></fieldset>'
         f'<a class="text-link" href="{lesson_link(pronunciation_lesson)}">{t("Open the source lesson", "Ouvrir la leçon source")} →</a></div>'
         f'{completion_button(pronunciation_activity, "Mark pronunciation practice complete", "Terminer la pratique de prononciation")}'
+        f'<p class="studio-completion-hint">{t("Complete all three checks to record this practice.", "Coche les trois critères pour valider cette pratique.")}</p>'
         f'<p class="studio-disclosure">{t("This is guided self-assessment. The browser does not score your voice or accent.", "Il s’agit d’une auto-évaluation guidée. Le navigateur ne note pas ta voix ni ton accent.")}</p></article>'
 
         f'<article class="card ws-card studio-card" id="reading" data-ws="reading" data-activity-id="{reading_activity["activity_id"]}">'
@@ -696,6 +697,7 @@ def build_studios():
         f'<label><input type="checkbox"> {t("I used linking words to guide the reader.", "J’ai utilisé des connecteurs pour guider le lecteur.")}</label></fieldset>'
         f'<button class="button button-outline" type="button" data-writing-save="studio-writing">{t("Save draft on this device", "Enregistrer le brouillon sur cet appareil")}</button><p class="studio-feedback" data-writing-feedback="studio-writing" aria-live="polite"></p>'
         f'{completion_button(writing_activity, "Mark writing task complete", "Terminer l’activité d’écriture", "data-requires-word-range=studio-writing")}'
+        f'<p class="studio-completion-hint">{t("Save a 50–70 word draft and complete every self-check to finish.", "Enregistre un brouillon de 50 à 70 mots et coche chaque critère pour terminer.")}</p>'
         f'<a class="text-link" href="{lesson_link(writing_lesson)}">{t("Review the grammar for this task", "Réviser la grammaire utile pour cette tâche")} →</a></div>'
         f'<p class="studio-disclosure">{t("Your draft stays in this browser. It is not sent for automatic correction.", "Ton brouillon reste dans ce navigateur. Il n’est pas envoyé pour une correction automatique.")}</p></article>'
 
@@ -708,6 +710,7 @@ def build_studios():
         f'<div class="studio-task"><p class="eyebrow">{t("Active recall", "Rappel actif")}</p><p>{t("Try to explain each expression before opening it. Read the example aloud and make a new sentence of your own.", "Essaie d’expliquer chaque expression avant de l’ouvrir. Lis l’exemple à voix haute et crée ta propre phrase.")}</p>{vocab_cards}'
         f'<label class="activity-label" for="studio-vocab-sentence">{t("Write one new sentence with a lesson expression", "Écris une nouvelle phrase avec une expression de la leçon")}</label><input id="studio-vocab-sentence" class="activity-response" type="text" maxlength="240" data-vocab-sentence placeholder="{t("I have gained experience...", "I have gained experience...")}">'
         f'{completion_button(vocabulary_activity, "Mark vocabulary practice complete", "Terminer la pratique du vocabulaire", "data-requires-vocab-sentence")}'
+        f'<p class="studio-completion-hint">{t("Write a sentence of at least four words to demonstrate the expression in context.", "Écris une phrase d’au moins quatre mots pour utiliser l’expression en contexte.")}</p>'
         f'<a class="text-link" href="{lesson_link(vocabulary_lesson)}">{t("Study the full lesson", "Étudier la leçon complète")} →</a></div></article>'
 
         f'<article class="card ws-card studio-card" id="memory" data-ws="memory" data-activity-id="{memory_activity["activity_id"]}">'
