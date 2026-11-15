@@ -727,7 +727,7 @@ def main():
         for j, ptxt in enumerate(parts):
             a = np.zeros(int(len(ptxt.split()) / 2.3 * SR), np.float32) if sheet_only else tts(ptxt)
             segs.append((cur, cur + len(a) / SR))
-            subs.append((t + cur, t + cur + len(a) / SR, clean_voice(ptxt)))
+            subs.append((t + cur, t + cur + len(a) / SR, re.sub(r"[⟦⟧]", "/", clean_voice(ptxt))))   # IPA shown as /…/
             chunks.append(a)
             cur += len(a) / SR
             if j < len(parts) - 1:          # question: think time BETWEEN question and answer
