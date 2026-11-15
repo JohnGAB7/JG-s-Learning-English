@@ -18,6 +18,7 @@ import shutil
 import sys
 from pathlib import Path
 
+import site_audio  # noqa: E402
 import validate_lessons  # noqa: E402
 from speaking import build_catalogue, validate_catalogue  # noqa: E402
 from studios import ACTIVITIES, validate_activities  # noqa: E402
@@ -68,7 +69,7 @@ def load(lang):
     REFS = json.loads((ROOT / "data" / "references.json").read_text(encoding="utf-8"))
     NEWS = json.loads((d / "actualites.json").read_text(encoding="utf-8"))
     NAV = [("path/", t("Path", "Parcours")), ("speak/", t("Speak", "Parler")), ("lessons/", t("Lessons", "Leçons")), ("studios/", "Studios"),
-           ("review/", t("Review", "Réviser")), ("news/", t("News", "Actualités")), ("about/", t("About", "À propos"))]
+           ("review/", t("Review", "Réviser")), ("space/", t("My space", "Mon espace")), ("news/", t("News", "Actualités")), ("about/", t("About", "À propos"))]
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -211,12 +212,12 @@ def page(title, body, depth, rel, current="", desc=""):
 <header class="site-header"><div class="nav-wrap">
 <a class="brand" href="{up}index.html" aria-label="{e(SITE)}, {t("home", "accueil")}"><img class="brand-logo brand-logo-light" src="{aup}assets/img/logo-light-96.png" width="46" height="46" alt=""><img class="brand-logo brand-logo-dark" src="{aup}assets/img/logo-dark-96.png" width="46" height="46" alt=""><span class="brand-name">JG’s <em>Learning English</em></span></a>
 <nav id="site-navigation" class="nav-links" aria-label="{t("Main navigation", "Navigation principale")}">{links}</nav>
-<div class="nav-actions">{site_search}<a class="space-link" href="{up}account/#connexion" aria-label="{t("My space", "Mon espace")}" title="{t("My space", "Mon espace")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
+<div class="nav-actions">{site_search}<a class="space-link" href="{up}account/" aria-label="{t("Sign in", "Connexion")}" title="{t("Sign in", "Connexion")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
 </div></header>
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("My space", "Mon espace")}</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a></div></div>
 <div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
@@ -312,7 +313,9 @@ def build_path():
 
 
 def _speaking_unit(topic, level, unit):
-    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)} <button class="phrase-audio" type="button" data-speak-text="{e(b)}" aria-label="{t("Listen to this line", "Écouter cette réplique")}">▶</button></p>' for a, b in unit["dialogue"])
+    voices = site_audio.cast([a for a, _ in unit["dialogue"]], topic["id"] + level)
+    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)} <button class="phrase-audio" type="button" data-speak-text="{e(b)}" data-speak-voice="{voices[a]}" aria-label="{t("Listen to this line", "Écouter cette réplique")}">▶</button></p>' for a, b in unit["dialogue"])
+    turns = e(json.dumps([[voices[a], b] for a, b in unit["dialogue"]], ensure_ascii=False))
     expressions = "".join(f"<li>{e(x)}</li>" for x in unit["expressions"])
     words = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in unit["vocabulary"])
     questions = "".join(f"<li>{e(x)}</li>" for x in unit["questions"])
@@ -328,7 +331,7 @@ def _speaking_unit(topic, level, unit):
         f'<div class="speaking-unit-body"><p class="eyebrow">{t("Real-life situation", "Situation réelle")}</p><p>{e(unit["scenario"])}</p>'
         f'<h4>{t("Your goals", "Tes objectifs")}</h4><ul>{outcomes}</ul>'
         f'<h4>{t("Model dialogue", "Dialogue modèle")}</h4><div class="dialogue-box" lang="en">{dialogue}</div>'
-        f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
+        f'<button class="button button-outline" type="button" data-speak-text="{speech}" data-speak-turns="{turns}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
         f'<h4>{t("Natural expressions", "Expressions naturelles")}</h4><ul>{expressions}</ul>'
         f'<h4>{t("Vocabulary in context", "Vocabulaire en contexte")}</h4><div class="table-wrap"><table class="words"><thead><tr><th>{t("Expression", "Expression")}</th><th>{t("Example", "Exemple")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{words}</tbody></table></div>'
         f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>{related_block}'
@@ -356,7 +359,7 @@ def build_speak():
         f'<div class="grid-3"><article class="card"><h3>Hello!</h3><p lang="en">Hello. Hi. Good morning.</p><button class="button button-outline" type="button" data-speak-text="Hello. Hi. Good morning." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
         f'<article class="card"><h3>{t("Say your name", "Dire son nom")}</h3><p lang="en">My name is… What is your name?</p><button class="button button-outline" type="button" data-speak-text="My name is… What is your name?" data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
         f'<article class="card"><h3>{t("Be polite", "Être poli")}</h3><p lang="en">Please. Thank you. Yes. No. Sorry.</p><button class="button button-outline" type="button" data-speak-text="Please. Thank you. Yes. No. Sorry." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article></div>'
-        f'<p class="muted">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos. It is not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos. Ce n’est pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></div></section>'
+        f'<p class="muted">{t("Press a button again to stop.", "Appuie de nouveau sur un bouton pour arrêter.")}</p></div></section>'
     )
     level_options = "".join('<option value="' + lv + '">' + lv + '</option>' for lv in SPEAKING["levels"])
     filters = (
@@ -448,9 +451,9 @@ def done_block(n):
     return (f'<div class="lesson-done" data-lesson-done="{lid(n)}">'
             f'<p><strong>{t("Finished this lesson?", "Tu as terminé cette leçon ?")}</strong> {t("Mark it to see it in My space and pick up where you left off.", "Marque-la pour la retrouver dans Mon espace et reprendre là où tu t’es arrêté·e.")}</p>'
             f'<button class="button button-primary" type="button" data-lesson-done-btn data-label-done="{t("Lesson finished ✓", "Leçon terminée ✓")}">{t("I’ve finished this lesson", "J’ai terminé cette leçon")}</button> '
-            f'<a class="text-link" href="../../account/">{t("My space →", "Mon espace →")}</a>'
+            f'<a class="text-link" href="../../space/">{t("My space →", "Mon espace →")}</a>'
             f'<p class="lesson-done-note" data-lesson-done-note hidden>⚠ {t("Saved on this device only.", "Enregistré sur cet appareil seulement.")} '
-            f'<a href="../../account/#connexion">{t("Sign in to keep it on all your devices →", "Connecte-toi pour le garder sur tous tes appareils →")}</a></p></div>')
+            f'<a href="../../account/">{t("Sign in to keep it on all your devices →", "Connecte-toi pour le garder sur tous tes appareils →")}</a></p></div>')
 
 
 def build_lesson_rich(i, n):
@@ -606,6 +609,8 @@ def build_studios():
         for line in listening_lines if len(line) >= 2
     )
     listening_text = " ".join(str(line[1]) for line in listening_lines if len(line) >= 2)
+    _lv = site_audio.cast([str(line[0]) for line in listening_lines if len(line) >= 2], "listening")
+    listening_turns = e(json.dumps([[_lv[str(line[0])], str(line[1])] for line in listening_lines if len(line) >= 2], ensure_ascii=False))
     listening_level = (listening_lesson or {}).get("niveau", "A2")
     listening_number = (listening_lesson or {}).get("n", 41)
 
@@ -656,11 +661,11 @@ def build_studios():
         f'{activity_progress(listening_activity)}'
         f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
         f'<p>{t("Listen once without reading. Then answer the detail question below.", "Écoute une première fois sans lire. Réponds ensuite à la question de détail ci-dessous.")}</p>'
-        f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
+        f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-turns="{listening_turns}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
         f'{quiz_html(listening_activity)}'
         f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{listening_html}</div></details>'
         f'<a class="text-link" href="{lesson_link(listening_lesson)}">{t("Study the grammar behind this dialogue", "Étudier la notion grammaticale liée à ce dialogue")} →</a></div>'
-        f'<p class="studio-disclosure">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos, not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos, pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></article>'
+        f'<p class="studio-disclosure">{t("Press the button again to stop.", "Appuie de nouveau sur le bouton pour arrêter.")}</p></article>'
 
         f'<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation" data-activity-id="{pronunciation_activity["activity_id"]}" data-completion-rule="{pronunciation_activity["completion_rule"]}">'
         f'<div class="studio-card-head"><span class="tag">02 / PRONUNCIATION</span><span class="badge badge-level">{pronunciation_level}</span></div>'
@@ -830,15 +835,9 @@ def build_about():
 
 
 def build_account():
-    """My space: a local progress dashboard (no account needed) + optional account sync (Supabase magic link)."""
-    n_studio = len(re.findall(r'data-activity-id="', (OUT / "studios/index.html").read_text(encoding="utf-8")))
-    n_speak = len(re.findall(r'data-complete-unit="', (OUT / "speak/index.html").read_text(encoding="utf-8")))
-    titles = {lid(n): [f"{lid(n)[:2].upper()} · {n['n']:03d}", n["titre"]] for n in NOTIONS}
-    stat = lambda key, label, total=None: (f'<div class="space-stat"><span class="space-num" data-space="{key}">0</span>'
-                                          + (f'<span class="space-total"> / {total}</span>' if total else '') + f'<span class="space-label">{label}</span></div>')
-    body = (hero_page([t("My space", "Mon espace")], t("Your progress", "Ta progression"), t("See how far you’ve come. Choose what’s next.", "Vois tes progrès. Choisis la suite."),
-                      t("What you have done on this device. Sign in to save it and find it on every device.",
-                        "Ce que tu as fait sur cet appareil. Connecte-toi pour le sauvegarder et le retrouver sur tous tes appareils."), 1)
+    """Sign-in page (Supabase magic link). Progress itself is shown in My space (space/)."""
+    body = (hero_page([t("Sign in", "Connexion")], t("Your account", "Ton compte"), t("Keep your progress on every device.", "Garde ta progression sur tous tes appareils."),
+                      t("Free, no password: you receive a sign-in link by email.", "Gratuit, sans mot de passe : tu reçois un lien de connexion par e-mail."), 1)
             + '<section class="section section-tight" id="connexion"><div class="container"><div class="narrow lesson-content account" data-account>'
             + f'<h2>{t("Sign in to keep your progress", "Connecte-toi pour garder ta progression")}</h2>'
             + f'<div class="account-warning" data-account-warning role="note"><strong>⚠ {t("Your progress is only saved on this device.", "Ta progression n’est enregistrée que sur cet appareil.")}</strong> '
@@ -849,6 +848,7 @@ def build_account():
             + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
             + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
             + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
+            + f'<p><a class="button button-primary" href="../space/">{t("See my progress →", "Voir mes progrès →")}</a></p>'
             + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
             + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p></div>'
             + f'<details class="account-more"><summary>{t("What is synced, privacy", "Ce qui est synchronisé, confidentialité")}</summary><h3>{t("What is synced", "Ce qui est synchronisé")}</h3><ul>'
@@ -861,8 +861,30 @@ def build_account():
             + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
             + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
             + f'<li>{t("To delete your account and its data, reply to the newsletter or contact the author; it will be done within 30 days.", "Pour supprimer ton compte et ses données, réponds à la newsletter ou contacte l’auteur ; ce sera fait sous 30 jours.")}</li></ul>'
-            + '</details></div></div></section>'
+            + '</details></div></div></section>')
+    write("account/index.html", page(f"{t('Sign in', 'Connexion')} — {SITE}", body, 1, "account/", "",
+                                     t("Sign in for free, with no password, to keep your learning progress on every device.", "Connecte-toi gratuitement, sans mot de passe, pour garder ta progression sur tous tes appareils.")))
+
+
+def build_space():
+    """My space: progress dashboard read from this browser (synced by account.js when signed in)."""
+    n_studio = len(re.findall(r'data-activity-id="', (OUT / "studios/index.html").read_text(encoding="utf-8")))
+    n_speak = len(re.findall(r'data-complete-unit="', (OUT / "speak/index.html").read_text(encoding="utf-8")))
+    titles = {lid(n): [f"{lid(n)[:2].upper()} · {n['n']:03d}", n["titre"], lid(n)[:2].upper()] for n in NOTIONS}
+    levels = []
+    for code in ("A1", "A2", "B1", "B2", "C1"):
+        total = sum(1 for v in titles.values() if v[2] == code)
+        if total:
+            levels.append(f'<div class="space-level" data-space-level="{code}"><div class="space-level-head"><strong>{code}</strong><span><span data-space-level-done>0</span> / {total}</span></div>'
+                          f'<div class="space-bar" role="progressbar" aria-label="{code}" aria-valuemin="0" aria-valuemax="{total}" aria-valuenow="0"><span data-space-level-bar style="width:0%"></span></div></div>')
+    stat = lambda key, label, total=None: (f'<div class="space-stat"><span class="space-num" data-space="{key}">0</span>'
+                                          + (f'<span class="space-total"> / {total}</span>' if total else '') + f'<span class="space-label">{label}</span></div>')
+    body = (hero_page([t("My space", "Mon espace")], t("Your progress", "Ta progression"), t("See how far you’ve come. Choose what’s next.", "Vois tes progrès. Choisis la suite."),
+                      t("Everything you have finished, level by level, and where to go next.", "Tout ce que tu as terminé, niveau par niveau, et où aller ensuite."), 1)
             + '<section class="section"><div class="container"><div data-space-dashboard>'
+            + f'<p class="space-auth" data-space-auth hidden></p>'
+            + f'<div class="space-continue"><div class="space-resume"><h2>{t("Pick up where you left off", "Reprendre")}</h2><p data-space-resume>{t("You haven’t opened a lesson on this device yet.", "Aucune leçon n’a encore été ouverte sur cet appareil.")}</p></div>'
+            + f'<div class="space-resume"><h2>{t("Next lesson", "Prochaine leçon")}</h2><p data-space-next><a class="button button-outline" href="../lessons/a1-001/">{t("Start with A1 · 001 →", "Commencer par A1 · 001 →")}</a></p></div></div>'
             + f'<h2>{t("Your activity", "Ton activité")}</h2><div class="space-grid">'
             + stat("lessons", t("lessons finished", "leçons terminées"), len(NOTIONS))
             + stat("studios", t("Practice Studio activities", "activités des Ateliers"), n_studio)
@@ -871,16 +893,17 @@ def build_account():
             + stat("review-hard", t("words to review first", "mots à revoir en priorité"))
             + stat("drafts", t("writing drafts saved", "brouillons d’écriture"))
             + '</div>'
-            + f'<div class="space-resume"><h2>{t("Pick up where you left off", "Reprendre")}</h2><p data-space-resume>{t("You haven’t opened a lesson on this device yet.", "Aucune leçon n’a encore été ouverte sur cet appareil.")}</p></div>'
+            + f'<h2>{t("Progress by level", "Progression par niveau")}</h2><div class="space-levels">{"".join(levels)}</div>'
+            + f'<h2>{t("Lessons you have finished", "Leçons terminées")}</h2><ol class="space-done" data-space-done></ol>'
+            + f'<p class="muted" data-space-done-empty>{t("None yet. Press “I’ve finished this lesson” at the end of a lesson.", "Aucune pour l’instant. Clique sur « J’ai terminé cette leçon » à la fin d’une leçon.")}</p>'
             + f'<h2>{t("A useful next step", "Une prochaine étape utile")}</h2><p class="space-next">'
             + f'<a class="button button-outline" href="../path/">{t("Explore the path", "Explorer le parcours")}</a> <a class="button button-outline" href="../studios/">{t("Open the Studios", "Ouvrir les Ateliers")}</a> '
             + f'<a class="button button-outline" href="../speak/">{t("Practise speaking", "Pratiquer l’oral")}</a> <a class="button button-outline" href="../review/">{t("Review words", "Réviser des mots")}</a></p>'
-            + f'<p class="muted">{t("These figures are read from this browser only. Reading a lesson counts once you press “I’ve finished this lesson” at the end of it.", "Ces chiffres sont lus dans ce navigateur uniquement. Une leçon compte quand tu cliques sur « J’ai terminé cette leçon » à la fin de la page.")}</p>'
             + '</div>'
             + f'<script>window.SPACE_LESSONS={json.dumps(titles, ensure_ascii=False)};</script>'
-            + '</div></div></section>')
-    write("account/index.html", page(f"{t('My space', 'Mon espace')} — {SITE}", body, 1, "account/", "",
-                                     t("Your learning progress on this device, and an optional account to keep it on every device.", "Ta progression sur cet appareil, et un compte facultatif pour la retrouver partout.")))
+            + '</div></section>')
+    write("space/index.html", page(f"{t('My space', 'Mon espace')} — {SITE}", body, 1, "space/", "space/",
+                                   t("Your learning progress: lessons finished by level, Studios, Speak units and what to do next.", "Ta progression : leçons terminées par niveau, Ateliers, unités Speak et prochaine étape.")))
 
 
 def build_assets():
@@ -911,6 +934,7 @@ def build_language(lang):
     build_news()
     build_about()
     build_account()
+    build_space()
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
@@ -937,7 +961,7 @@ def build_legacy_redirects():
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "docs") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "docs") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
@@ -945,7 +969,6 @@ def main():
     build_language("fr")
     build_language("en")
     build_legacy_redirects()
-    import site_audio
     print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
     leftovers = [str(p) for p in DOCS.rglob("*") if p.suffix in (".css", ".js", ".html") and re.search(r"actu.?basics", p.read_text(encoding="utf-8"), re.I)]
     assert not leftovers, f"old brand name still in: {leftovers}"

@@ -81,13 +81,16 @@ document.addEventListener("DOMContentLoaded",()=>{
       const score=v=>(GOOD.test(v.name)?4:0)+(/^en[-_]GB/i.test(v.lang)?2:0)+(v.localService?0:1);
       voice=en.sort((x,y)=>score(y)-score(x))[0]||null;};
     if(synth){pickVoice();synth.addEventListener?.("voiceschanged",pickVoice);}
-    let run=0,current=null,audio=null;
+    let run=0,current=null;const player=new Audio();player.preload="auto";
     const label=(btn,txt)=>{const t=btn.querySelector("[data-speak-label]");if(t)t.textContent=txt;else btn.textContent=txt;};
     const restore=btn=>{if(!btn)return;btn.innerHTML=btn.dataset.speakHtml;btn.setAttribute("aria-pressed","false");btn.classList.remove("is-playing");};
-    const stop=()=>{run++;if(audio){audio.pause();audio.src="";audio=null;}if(synth)synth.cancel();restore(current);current=null;};
+    const stop=()=>{run++;player.pause();if(synth)synth.cancel();restore(current);current=null;};
     const wait=ms=>new Promise(r=>setTimeout(r,ms));
-    const playClip=(id,my)=>new Promise(res=>{const a=new Audio(audioBase+id+".mp3");audio=a;const t0=Date.now();
-      a.onended=()=>res(Date.now()-t0);a.onerror=()=>res(-1);a.play().catch(()=>res(-1));if(run!==my)res(0);});
+    /* One audio element reused for every clip: phones only allow sound from an element started by a tap,
+       so creating a new Audio() per sentence went silent after the first clips. */
+    const playClip=(id,my)=>new Promise(res=>{const t0=Date.now();
+      player.onended=()=>res(Date.now()-t0);player.onerror=()=>res(-1);
+      player.src=audioBase+id+".mp3";const pr=player.play();if(pr&&pr.catch)pr.catch(()=>{if(run===my)res(-1);});});
     const speakText=(text,rate)=>new Promise(res=>{if(!synth)return res(-1);const u=new SpeechSynthesisUtterance(text);
       u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=rate;const t0=Date.now();u.onend=()=>res(Date.now()-t0);u.onerror=()=>res(-1);synth.speak(u);});
     const split=text=>text.split(/(?<=[.!?…])\s+/).filter(x=>/[A-Za-z]/.test(x));
@@ -102,12 +105,13 @@ document.addEventListener("DOMContentLoaded",()=>{
         const parts=split(btn.dataset.speakText),clips=(btn.dataset.speakClips||"").split(" ").filter(Boolean);
         const rate=Math.max(.65,Math.min(1.15,Number(btn.dataset.speakRate)||.9));
         if(!clips.length&&!synth){label(btn,FR?"Audio indisponible dans ce navigateur":"Audio not available in this browser");current=null;return;}
-        for(let i=0;i<parts.length&&run===my;i++){
-          let ms=clips.length===parts.length?await playClip(clips[i],my):-1;
-          if(ms<0&&run===my)ms=await speakText(parts[i],rate);
+        const steps=clips.length?clips.length:parts.length;
+        for(let i=0;i<steps&&run===my;i++){
+          let ms=clips.length?await playClip(clips[i],my):-1;
+          if(ms<0&&run===my){ms=await speakText(clips.length&&clips.length!==parts.length?(i===0?parts.join(" "):""):parts[i],rate);if(clips.length&&clips.length!==parts.length&&i===0)break;}
           if(run!==my)return;
           if(repeat){label(btn,FR?"🎙 À toi : répète":"🎙 Your turn: repeat");await wait(Math.max(1500,ms*1.4+600));if(run!==my)return;label(btn,playing);}
-          else if(i<parts.length-1)await wait(250);
+          else if(i<steps-1)await wait(250);
         }
         if(run===my){restore(btn);current=null;}
       });
@@ -326,6 +330,22 @@ document.addEventListener("DOMContentLoaded",()=>{
     const last=read(LAST),info=window.SPACE_LESSONS&&window.SPACE_LESSONS[last.id],p=dash.querySelector("[data-space-resume]");
     if(info&&p){p.textContent="";const a=document.createElement("a");a.className="button button-primary";a.href="../lessons/"+last.id+"/";a.textContent=(FR?"Reprendre : ":"Resume: ")+info[0]+" · "+info[1]+" →";p.append(a);
       if(read(LESSONS)[last.id]){const m=document.createElement("span");m.className="muted";m.textContent=FR?"  (déjà terminée)":"  (already finished)";p.append(m);}}
+    const L=window.SPACE_LESSONS||{},doneMap=read(LESSONS),ids=Object.keys(L),doneIds=ids.filter(k=>doneMap[k]);
+    dash.querySelectorAll("[data-space-level]").forEach(box=>{const code=box.dataset.spaceLevel,all=ids.filter(k=>L[k][2]===code),n=all.filter(k=>doneMap[k]).length;
+      box.querySelector("[data-space-level-done]").textContent=String(n);const bar=box.querySelector("[data-space-level-bar]");bar.style.width=(all.length?Math.round(100*n/all.length):0)+"%";box.querySelector('[role="progressbar"]').setAttribute("aria-valuenow",String(n));});
+    const list=dash.querySelector("[data-space-done]"),empty=dash.querySelector("[data-space-done-empty]");
+    if(list){list.textContent="";doneIds.sort((x,y)=>String(doneMap[y]).localeCompare(String(doneMap[x]))).slice(0,12).forEach(k=>{const li=document.createElement("li"),a=document.createElement("a");a.href="../lessons/"+k+"/";a.textContent=L[k][0]+" · "+L[k][1];li.append(a);list.append(li);});
+      if(empty)empty.hidden=doneIds.length>0;}
+    const nx=dash.querySelector("[data-space-next]");
+    if(nx){const start=Math.max(0,ids.indexOf(last.id));const next=ids.slice(start).concat(ids).find(k=>!doneMap[k]&&k!==(doneMap[last.id]?null:last.id));
+      if(next){nx.textContent="";const a=document.createElement("a");a.className="button button-outline";a.href="../lessons/"+next+"/";a.textContent=L[next][0]+" · "+L[next][1]+" →";nx.append(a);}}
+    const auth=dash.querySelector("[data-space-auth]");
+    if(auth){let signed=false;try{signed=!!ls()?.getItem("sb-fowrmohjqkufxujvucdy-auth-token");}catch(e){}
+      auth.hidden=false;auth.textContent="";auth.dataset.state=signed?"ok":"warn";
+      const a=document.createElement("a");a.href="../account/";
+      if(signed){auth.append(FR?"✓ Connecté·e : ta progression est sauvegardée sur tous tes appareils. ":"✓ Signed in: your progress is saved on all your devices. ");a.textContent=FR?"Mon compte →":"My account →";}
+      else{auth.append(FR?"⚠ Ta progression n’est enregistrée que sur cet appareil. ":"⚠ Your progress is only saved on this device. ");a.textContent=FR?"Se connecter pour la sauvegarder →":"Sign in to save it →";}
+      auth.append(a);}
   };
   render();document.addEventListener("account:synced",render);
 })();
