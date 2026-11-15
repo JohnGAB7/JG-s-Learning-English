@@ -572,7 +572,7 @@ def build_studios():
     pronunciation_level = (pronunciation_lesson or {}).get("niveau", "B1")
     pronunciation_number = (pronunciation_lesson or {}).get("n", 91)
 
-    reading_lesson = source_lesson(221) or source_lesson(151) or pronunciation_lesson
+    reading_lesson = source_lesson(91) or source_lesson(41) or pronunciation_lesson
     reading_lines = dialogue_for(reading_lesson)
     reading_html = "".join(
         f'<p><strong>{e(str(line[0]))}:</strong> {e(str(line[1]))}</p>'
