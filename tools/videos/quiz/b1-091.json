@@ -1,0 +1,43 @@
+{
+ "id": "b1-091",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b1-091.json (formule, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which form is the present perfect?",
+   "choices": [
+    "She called.",
+    "She has called.",
+    "She is calling."
+   ],
+   "answer": "She has called.",
+   "explanation": "Present perfect = have / has + past participle.",
+   "objective": "Recognise have / has + past participle",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Choose the correct sentence.",
+   "choices": [
+    "I live here since 2015.",
+    "I've lived here since 2015."
+   ],
+   "answer": "I've lived here since 2015.",
+   "explanation": "A situation that started in the past and continues: present perfect, not present simple.",
+   "objective": "Present perfect with since",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "\"I ___ him yesterday.\"",
+   "choices": [
+    "'ve seen",
+    "saw"
+   ],
+   "answer": "saw",
+   "explanation": "A specific past time (yesterday, ago, last…) needs the past simple.",
+   "objective": "Present perfect vs past simple",
+   "difficulty": "medium"
+  }
+ ]
+}
