@@ -84,3 +84,10 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Deployment
 - GitHub Pages is set to "Deploy from a branch" (master, **root folder**), so the site lives at https://johngab7.github.io/JG-s-Learning-English/docs/ and the root `index.html` redirects there. If JG switches the Pages folder to /docs, the URL drops "/docs/" and the root redirect becomes unused. The built-in "pages build and deployment" run publishes the site. The custom `pages.yml` workflow failed on every push (it needs Source = GitHub Actions), so its push trigger was removed; it is manual-only. Do not run it.
+
+## Complete lessons and pace (JG, 2026-11-15)
+- Complete lessons live in `tools/data/{fr,en}/lessons/<level>-<NNN>.json` (spec: `tools/data/LESSON_SPEC.md`, check: `python3 tools/validate_lessons.py`). The build only uses a complete lesson when both fr and en pass the validator; otherwise the short version (if any) stays.
+- Online on 2026-11-15: A1 1-40, A2 41-71 and 75-85, B1 91-121 and 131-134, B2 151-170, C1 221-238.
+- Pace: one lesson every 3.5 days (2 per week). Add lessons and 5-10 videos per week progressively, within usage limits; do not try to write everything at once.
+- Review: ChatGPT reviews the lessons in PR #4 (review/lecons → review/base, never merged). Integrate only well-founded corrections into master; JG decides disputed ones. ChatGPT also builds the Studios.
+- News: published twice a day (06:20 and 17:20 UTC, or when the sending thread says "actualités déposées") from /mnt/project-files/grandir-chaque-jour/actualites-site.json via `tools/import_news.py`; one page per day at news/<date>/.
