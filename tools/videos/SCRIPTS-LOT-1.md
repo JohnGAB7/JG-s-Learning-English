@@ -2,7 +2,7 @@
 
 The LONG horizontal lesson videos (16:9, YouTube + embedded on the site) are generated from the lessons by `tools/videos/script_long.py` into `tools/videos/long/<id>.md`. These Shorts go to YouTube Shorts, TikTok and Instagram only (not on the site) and point to the site and the long video.
 
-Status (2026-11-15, 15:30): the **Video Production & Pedagogy Standard** (`tools/videos/STANDARD.md`) now governs every video. Long-video pilot A1-001 v2 rendered under it (12 functions, calmer pace, motion primitives, illustrations, YouTube quiz manifest). A2/B1/B2/C1 long videos: scripts regenerated under the standard, layout checked with `--sheet-only`; rendering after JG validates the pilot. Shorts: scripts written, vertical renderer still to build.
+Status (2026-11-15, 15:30): the **Video Production & Pedagogy Standard** (`tools/videos/STANDARD.md`) now governs every video. Long-video pilot A1-001 v2 rendered under it (12 functions, calmer pace, motion primitives, illustrations, YouTube quiz manifest). A2/B1/B2/C1 long videos: scripts regenerated under the standard, layout checked with `--sheet-only`; rendering after JG validates the pilot. Shorts (2026-11-15, 19:40): vertical renderer `render_short.py` built; the five Shorts are in `shorts/<id>.json`, each part of the voice timed to its on-screen element. Changes from the tables below: only lesson sentences are used (e.g. B2 hook "My car was stolen last night."), the closing points to the full video lesson on the channel (not to the next lesson), and scenes with no source in the lesson (C1 jargon bin) were dropped.
 
 ## Common rules for all five videos
 - **Format:** vertical 1080×1920, 30 fps, 60 s to 2 min 55 max. Not embedded on the site.

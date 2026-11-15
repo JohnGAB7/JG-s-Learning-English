@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -231,9 +232,82 @@ Full lessons, exercises and practice studios (free): {SITE}
 - **Lien :** {SITE}
 - **Stories à la une / collections de Reels :** A1 · A2 · B1 · B2 · C1. (Sur le site : lien seulement, pas d'intégration Instagram.)
 """, encoding="utf-8")
+
+
+def short_pack(key: str, out: Path) -> Path | None:
+    """shorts/<LEVEL>/<ID-slug>/: the vertical video + one ready-to-paste text per platform."""
+    en, fr = lesson("en", key), lesson("fr", key)
+    lvl, num = key.split("-")
+    L = LEVELS[lvl]
+    mp4, srt = HERE / "out" / f"short-{key}.mp4", HERE / "out" / f"short-{key}.srt"
+    if not mp4.exists():
+        return None
+    d = out / "shorts" / f"{L[0]}-{slug(L[1])}" / f"{key.upper()}-{slug(en['titre'])}"
+    d.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(mp4, d / "short.mp4")
+    shutil.copy2(srt, d / "subtitles-en.srt")
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                               capture_output=True, text=True).stdout.strip() or 0)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "8", "-i", str(mp4), "-frames:v", "1", str(d / "cover.png")], check=False)
+    tags = f"#LearnEnglish #English #{L[0]}English #EnglishGrammar #ESL #apprendrelanglais"
+    title = f"{en['titre']} in {int(dur)} seconds | {L[0]} English #Shorts"
+    if len(title) > 100:
+        title = f"{en['titre']} | {L[0]} English #Shorts"
+    yt = f"""{en['intro']}
+
+📘 Full lesson + exercises (free): {SITE}lessons/{key}/
+▶ Full video lesson: on the channel ({L[0]} playlist)
+
+{CHANNEL}. {SLOGAN}
+{CREDITS}
+
+{tags}"""
+    cap = f"""{en['titre']} ({L[0]}) 🇬🇧 Watch, then try the quick check at the end!
+Full lesson + exercises (free): link in bio.
+{tags} #englishteacher #englishlesson"""
+    md = f"""# {key.upper()} — Short : fiches de mise en ligne
+
+**Fichier :** `short.mp4` ({mmss(dur)}, 1080×1920, sous-titres anglais incrustés) · **Couverture :** `cover.png` · **Sous-titres :** `subtitles-en.srt`
+Les textes à copier sont en anglais ; les consignes pour toi sont en français. Aucun lien n'est dans la vidéo : il est seulement ici.
+
+## YouTube Shorts
+**Titre ({len(title)}/100) :** {title}
+**Playlist :** « Shorts — key concepts » · **Public :** pas conçue pour les enfants · **Langue :** anglais
+**Description :**
+```
+{yt}
+```
+Après la mise en ligne : dans « Vidéo associée », choisis la vidéo longue {key.upper()} (le Short renvoie alors directement vers elle).
+
+## TikTok
+**Légende :**
+```
+{cap}
+```
+Lien du site dans la bio : {SITE} · Playlist TikTok {L[0]} dès qu'elle est disponible.
+
+## Instagram Reels
+**Légende :**
+```
+{cap}
+```
+Lien du site dans la bio : {SITE} (pas de lien cliquable dans les légendes Instagram).
+
+🇫🇷 Leçon en français sur le site : {fr['titre']} — {SITE}lessons/{key}/
+"""
+    (d / "post.md").write_text(md, encoding="utf-8")
+    return d
+
+
+def shorts_readme(out: Path):
     sh = out / "shorts"
     sh.mkdir(exist_ok=True)
-    (sh / "README.md").write_text("# Shorts (TikTok · Instagram Reels · YouTube Shorts)\n\nVidéos verticales 9:16, 2 min 55 max, un dossier par Short, même organisation que les vidéos longues. Les scripts sont prêts ; le rendu vertical vient après les vidéos longues.\n", encoding="utf-8")
+    n = sorted(str(p.parent.relative_to(sh)) for p in sh.glob("*/*/short.mp4"))
+    (sh / "README.md").write_text("# Shorts (YouTube Shorts · TikTok · Instagram Reels)\n\n"
+        "Vidéos verticales 9:16 (moins de 2 min 55), une par leçon : les notions clés, puis un mini-quiz. Un dossier par niveau, "
+        "puis un sous-dossier par Short avec `short.mp4`, `cover.png`, `subtitles-en.srt` et `post.md` (titre, description et "
+        "légendes prêts à coller pour chaque plateforme). Les Shorts ne vont pas sur le site ; ils renvoient au site et à la vidéo longue.\n\n"
+        f"## Shorts prêts ({len(n)})\n" + "".join(f"- {x}\n" for x in n), encoding="utf-8")
 
 
 def main(argv):
@@ -241,19 +315,21 @@ def main(argv):
     if "--out" in argv:
         out = Path(argv[argv.index("--out") + 1])
         argv = [a for a in argv if a not in ("--out", str(out))]
-    keys = argv or sorted(p.name[:-4] for p in (HERE / "out").glob("*.mp4") if "-preview" not in p.name)
+    keys = argv or sorted(p.name[:-4] for p in (HERE / "out").glob("*.mp4") if "-preview" not in p.name and not p.name.startswith("short-"))
     out.mkdir(parents=True, exist_ok=True)
     channel_kit(out)
     for k in keys:
         vd = video_pack(k, out)
         print(k, vd or "not rendered yet")
+        print("short", k, short_pack(k, out) or "not rendered yet")
+    shorts_readme(out)
     playlist_files(out)
     (out / "README.md").write_text(f"""# Publication — {CHANNEL}
 
 1. `00-channels/` : créer les chaînes YouTube, TikTok et Instagram (textes, photo de profil, bannière, playlists).
 2. `youtube/<niveau>/` : un dossier par playlist (`PLAYLIST.md` = son titre et sa description), puis un sous-dossier par vidéo avec
    `video.mp4`, `thumbnail.png` (miniature), `subtitles-en.srt`, `youtube.md` (titre, description avec chapitres et lien du site, tags) et `youtube-quiz.md`.
-3. `shorts/` : vidéos verticales (à venir).
+3. `shorts/<niveau>/` : un sous-dossier par Short avec `short.mp4`, `cover.png`, `subtitles-en.srt` et `post.md` (textes YouTube Shorts, TikTok, Instagram).
 
 Le lien du site n'est que dans les descriptions, jamais dans les vidéos : si l'adresse change, Claude régénère ce dossier
 (`python3 tools/videos/publish_pack.py`) et tu recolles les nouvelles descriptions. Rien ici n'est publié automatiquement.

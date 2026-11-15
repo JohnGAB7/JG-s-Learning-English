@@ -43,6 +43,7 @@ BEAT = {"section": 1.2, "formula": 1.0, "example": 0.8, "mistake": 1.4, "exercis
 C = dict(forest="#173A36", ivory="#F7F5EF", gold="#C9A96E", sage="#A8B8A2", teal="#315C57",
          white="#FFFEFA", ink="#292D2B", grey="#777D77", wrong="#B97858", forest_deep="#0F2926",
          hl="#EFE3C8", wrong_bg="#F3E1D8", right_bg="#DCE7E1", listening="#7896A8", pron="#B97858", reading="#8FA58A", writing="#B98268", vocab="#C9A96E", memory="#547F80")
+RING = None           # (cx, cy, r) of the countdown ring; the vertical Shorts renderer moves it
 WS = [C["listening"], C["reading"], C["writing"], C["memory"], C["vocab"], C["pron"]]
 
 
@@ -661,7 +662,7 @@ def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
             if t0 <= t <= t1 + 0.3 and t1 > t0:
                 p = min(1.0, (t - t0) / (t1 - t0))
                 if spec[0] == "ring":
-                    cx, cy, r = W - 260, 540, 90
+                    cx, cy, r = RING or (W - 260, 540, 90)
                     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=C["sage"], width=14)
                     d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * (1 - p), fill=C["gold"], width=14)
                     n = str(max(0, math.ceil((t1 - t))))

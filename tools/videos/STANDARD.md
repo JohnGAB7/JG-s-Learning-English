@@ -117,7 +117,7 @@ Difficulty comes from the content, the density and the autonomy asked of the lea
 | Illustrations | `tools/videos/icons.py` | [implemented] |
 | YouTube quizzes | `tools/videos/quiz/<id>.json` + `tools/videos/quiz.py` | [implemented] / entry [manual] |
 | Kokoro voice | `JGLE_KOKORO_DIR` (models not copied here; see the top of `render.py`) | [implemented] |
-| Shorts 9:16 | `SCRIPTS-LOT-1.md` (scripts) | renderer to build [prepared] |
+| Shorts 9:16 | `tools/videos/shorts/<id>.json` (scenes, from the lesson) + `tools/videos/render_short.py` → `out/short-<id>.mp4` + `.srt`; burned-in subtitles; safe zones (content y 300–1330, subtitles y≈1380) | [implemented] |
 
 ## 7. Process and quality checklist
 1. **Script:**
