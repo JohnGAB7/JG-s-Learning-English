@@ -24,6 +24,7 @@ WPM = 140            # af_heart at speed 0.95, measured on the A1-001 test sente
 ITEMS_PER_EXERCISE = 3
 ANSWER_PAUSE = 4      # seconds of silence for the learner to answer
 REPEAT_PAUSE = 3      # seconds of silence for listen-and-repeat
+OPEN_TASK_PAUSE = 20  # seconds for an open production task, before the model answer
 
 
 def lesson(lang: str, key: str) -> dict:
@@ -51,6 +52,26 @@ class Script:
         return sum(r[3] for r in self.rows)
 
 
+def pairs(en_list, fr_list, what: str, key: str):
+    """Pair EN/FR items, refusing silent truncation when the two editions differ."""
+    if len(en_list) != len(fr_list):
+        raise SystemExit(f"{key}: {what} count differs between EN ({len(en_list)}) and FR ({len(fr_list)})")
+    return list(zip(en_list, fr_list))
+
+
+def spoken_row(headers, row) -> str:
+    """One table row as clean spoken English: 'Subject: I. Full form: I am. …'."""
+    parts = []
+    for h, c in zip(headers, row):
+        c = str(c).strip().rstrip(".")
+        if c:
+            parts.append(f"{h}: {c}." if h else f"{c}.")
+    return " ".join(parts)
+
+
+MODEL_PREFIXES = ("example answer", "model answer", "sample answer")
+
+
 def esc(s: str) -> str:
     return str(s).replace("|", "/").replace("\n", " ")
 
@@ -74,15 +95,16 @@ def build(key: str) -> str:
         s.add("The formula assembles piece by piece in the centre.", en["formule"], "Here is the key pattern. " + re.sub(r"\s*·\s*", ", ", en["formule"]))
 
     # 2. Sections
-    for i, (se, sf) in enumerate(zip(en["sections"], fr["sections"]), 1):
+    for i, (se, sf) in enumerate(pairs(en["sections"], fr["sections"], "sections", key), 1):
         texte = " ".join(se.get("texte") or [])
         s.add(f"Section {i} title card (workshop colour), then the explanation as animated key phrases.",
               f"{se['titre']}  ·  FR: {sf['titre']}", texte)
         if se.get("tableau"):
             t = se["tableau"]
-            rows = " / ".join(" – ".join(map(str, r)) for r in t["lignes"])
-            s.add("Table builds row by row; the row being read is highlighted.", esc(rows),
-                  " ".join(" ".join(map(str, r)) + "." for r in t["lignes"]))
+            heads = t.get("entetes") or [""] * len(t["lignes"][0])
+            for r in t["lignes"]:
+                s.add("Table builds row by row; the row being read is highlighted, column labels stay visible.",
+                      " – ".join(map(str, r)), spoken_row(heads, r))
         for ex in se.get("exemples") or []:
             sent, note = (ex if isinstance(ex, list) else [ex, ""])[:2]
             s.add("Example sentence slides in; the key words glow; the note appears below.", f"{sent}  ·  {note}", sent, REPEAT_PAUSE)
@@ -95,7 +117,7 @@ def build(key: str) -> str:
 
     # 4. Common mistakes
     s.add("Section card: Common mistakes.", "Common mistakes  ·  FR: Erreurs fréquentes", "Now, the most common mistakes.")
-    for (wrong, right, why), (_, _, why_fr) in zip(en["erreurs"], fr["erreurs"]):
+    for (wrong, right, why), (_, _, why_fr) in pairs(en["erreurs"], fr["erreurs"], "erreurs", key):
         s.add("Wrong sentence in red gets struck out, then morphs into the correct one in green.",
               f"✗ {wrong} → ✓ {right}  ·  FR: {why_fr}", f"Not: {wrong} Say: {right} {why}")
 
@@ -110,7 +132,7 @@ def build(key: str) -> str:
 
     # 6. Vocabulary
     s.add("Section card: Words to remember.", "Words to remember  ·  FR: Vocabulaire", "Words to remember.")
-    for (w_en, ex_en, def_en), (_, _, def_fr) in zip(en["mots"], fr["mots"]):
+    for (w_en, ex_en, def_en), (_, _, def_fr) in pairs(en["mots"], fr["mots"], "mots", key):
         s.add("Word card flips: word, definition, example.", f"{w_en} — {def_en}  ·  FR: {def_fr}", f"{w_en}. {def_en}. {ex_en}", 1)
 
     # 7. Practice (with pauses)
@@ -118,6 +140,13 @@ def build(key: str) -> str:
           "Your turn. Pause the video if you need more time.")
     for ex in en["exercices"]:
         s.add("Exercise card.", f"{ex['titre']} — {ex['consigne']}", ex["consigne"])
+        model = [(q, a) for q, a in ex["items"] if q.strip().lower().startswith(MODEL_PREFIXES)]
+        if model:
+            s.add("Open task: the brief stays on screen with a long timer; a notepad icon.", ex["consigne"],
+                  "Take your time. Pause the video and do it now.", OPEN_TASK_PAUSE)
+            for q, a in model:
+                s.add("'Example answer' card fades in, read line by line.", f"{q}: {a}", f"Here is an example answer. {a}")
+            continue
         for q, a in ex["items"][:ITEMS_PER_EXERCISE]:
             s.add("Question with a countdown ring, then the answer drops into the gap.", f"{q} → {a}",
                   f"{q.replace('___', 'blank')} … {a}", ANSWER_PAUSE)
