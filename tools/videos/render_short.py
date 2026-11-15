@@ -144,10 +144,12 @@ def layout(sc, sp, meta):
             y += hgt + 40
     elif k == "dialogue":
         S.add(pill("Listen", C["listening"], C["white"], 30), X0, 330, 0.0)
-        S.add(text_el(sc["context"], "sans_i", 34, C["grey"], CW), X0, 410, 0.2)
-        y = 490
+        ctx = S.add(text_el(sc["context"], "sans_i", 34, C["grey"], CW), X0, 410, 0.2)
+        y = 410 + ctx.height + 30
+        side, prev = 1, None
         for idx, ((who, line), (a, b)) in enumerate(zip(sc["lines"], sp)):
-            side = sc["speakers"].index(who) % 2
+            if who != prev:          # speakers alternate left / right, whatever their number
+                side, prev = 1 - side, who
             el = bubble(who, line, side)
             bx = X0 if side == 0 else X0 + CW - el.width
             S.add(el, bx, y, a, "pop")
