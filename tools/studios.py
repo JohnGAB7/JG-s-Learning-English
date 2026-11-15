@@ -167,6 +167,10 @@ def validate_activities(activities, lessons):
             errors.append(f"{activity_id}: unsupported interaction_type")
         if activity.get("content_status") not in {"planned", "draft", "needs_review", "published", "blocked"}:
             errors.append(f"{activity_id}: invalid content_status")
+        if not activity.get("duration_en") or not activity.get("duration_fr"):
+            errors.append(f"{activity_id}: bilingual duration labels are required")
+        if activity.get("level") not in {"A1", "A2", "B1", "B2", "C1", "ALL"}:
+            errors.append(f"{activity_id}: unsupported CEFR level")
         if activity.get("media_status") not in {"none", "browser_speech_synthesis", "recorded_audio", "licensed_external"}:
             errors.append(f"{activity_id}: invalid media_status")
         requires_quiz = activity.get("interaction_type") in {"listen_quiz_transcript", "dialogue_reading_comprehension"}
@@ -183,13 +187,14 @@ def validate_activities(activities, lessons):
         if not isinstance(activity.get("duration_minutes"), int) or activity["duration_minutes"] < 1:
             errors.append(f"{activity_id}: duration_minutes must be a positive integer")
         if not activity.get("outcome_en") or not activity.get("outcome_fr"):
-            if studio_id != "memory":
-                errors.append(f"{activity_id}: bilingual learning outcomes are required")
+            errors.append(f"{activity_id}: bilingual learning outcomes are required")
 
         source_id = activity.get("source_lesson_id")
         if source_id is None:
-            if studio_id != "memory" or not activity.get("source_collection"):
-                errors.append(f"{activity_id}: a source lesson or source collection is required")
+            if studio_id != "memory" or activity.get("source_collection") != "validated_lesson_vocabulary":
+                errors.append(f"{activity_id}: a supported source lesson or source collection is required")
+            elif not any(item.get("mots") for item in lessons):
+                errors.append(f"{activity_id}: the validated lesson vocabulary collection is empty")
             continue
 
         lesson = lessons_by_id.get(source_id)
