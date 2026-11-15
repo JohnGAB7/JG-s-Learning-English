@@ -127,7 +127,7 @@ document.addEventListener("DOMContentLoaded",()=>{
         const field=card.querySelector('[data-vocab-sentence]'),count=field?(field.value.trim().match(/\S+/g)||[]).length:0;
         const checklist=card.querySelector('[data-activity-checklist]');
         const checks=checklist?[...checklist.querySelectorAll('input[type="checkbox"]')]:[];
-        ready=count>=4&&checks.length===1&&checks[0].checked;
+        ready=count>=4&&checks.length>0&&checks.every(input=>input.checked);
       }
       if(rule==='manual_review_confirmation')ready=true;
       button.disabled=!ready;
