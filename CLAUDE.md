@@ -84,7 +84,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - The Studios page integrates the "Practice Studios" hub JG added on master (commit 3e6c074), translated to English.
 
 ## Deployment
-- GitHub Pages is set to "Deploy from a branch" (master, **root folder**), so the site lives at https://johngab7.github.io/JG-s-Learning-English/docs/ and the root `index.html` redirects there. If JG switches the Pages folder to /docs, the URL drops "/docs/" and the root redirect becomes unused. The built-in "pages build and deployment" run publishes the site. The custom `pages.yml` workflow failed on every push (it needs Source = GitHub Actions), so its push trigger was removed; it is manual-only. Do not run it.
+- Site URL (JG, 2026-11-15 20:54): https://johngab7.github.io/JG-s-Learning-English/ (no /docs). GitHub Pages: "Deploy from a branch", master, folder **/docs**; the built-in "pages build and deployment" run publishes it. Old links containing /docs/ (sent by email before the switch) keep working: build.py writes docs/docs/<page>/index.html redirects to the same page without /docs/. The root index.html redirect is unused. The custom `pages.yml` workflow is manual-only: never run it.
 
 ## Complete lessons and pace (JG, 2026-11-15)
 - Complete lessons live in `tools/data/{fr,en}/lessons/<level>-<NNN>.json` (spec: `tools/data/LESSON_SPEC.md`, check: `python3 tools/validate_lessons.py`). The build only uses a complete lesson when both fr and en pass the validator; otherwise the short version (if any) stays.

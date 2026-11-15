@@ -193,7 +193,7 @@ def page(title, body, depth, rel, current="", desc=""):
         f'<div class="site-search-results" data-site-search-results aria-live="polite"></div></div></details>'
         f'<script>window.SITE_SEARCH_INDEX={search_json};</script>'
     )
-    base = "https://johngab7.github.io/JG-s-Learning-English/docs/"
+    base = "https://johngab7.github.io/JG-s-Learning-English/"   # Pages publishes the docs/ folder (JG, 2026-11-15)
     default_desc = t("Learn English from A1 to C1, entirely in English: complete lessons, exercises with answers, a speaking lab about real life, review cards and world news.",
                      "Apprendre l’anglais de A1 à C1 : leçons complètes expliquées en français, exercices corrigés, laboratoire pour parler de sa vie, cartes de révision et actualités.")
     return f"""<!doctype html>
@@ -848,14 +848,37 @@ def build_language(lang):
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
+def build_legacy_redirects():
+    """Old links (sent by email before 2026-11-15) contain /docs/. Once Pages publishes the docs/ folder,
+    /docs/<page> is served from docs/docs/<page>: a tiny page that forwards to the same page without /docs/."""
+    legacy = DOCS / "docs"
+    shutil.rmtree(legacy, ignore_errors=True)
+    for p in sorted(DOCS.rglob("index.html")):
+        rel = p.parent.relative_to(DOCS)
+        if rel.parts[:1] == ("docs",):
+            continue
+        depth = len(rel.parts) + 1
+        target = "../" * depth + ("/".join(rel.parts) + "/" if rel.parts else "")
+        q = target.replace('"', "")
+        html = (f'<!doctype html><html><head><meta charset="utf-8"><title>JG’s Learning English</title>'
+                f'<meta name="robots" content="noindex"><link rel="canonical" href="{q}">'
+                f'<meta http-equiv="refresh" content="0; url={q}">'
+                f'<script>location.replace("{q}"+location.search+location.hash);</script></head>'
+                f'<body><a href="{q}">JG’s Learning English</a></body></html>')
+        out = legacy / rel / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8")
+
+
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "docs") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
     build_assets()
     build_language("fr")
     build_language("en")
+    build_legacy_redirects()
     leftovers = [str(p) for p in DOCS.rglob("*") if p.suffix in (".css", ".js", ".html") and re.search(r"actu.?basics", p.read_text(encoding="utf-8"), re.I)]
     assert not leftovers, f"old brand name still in: {leftovers}"
 
