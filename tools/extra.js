@@ -100,7 +100,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     const key=field.dataset.draftField;
     const counter=document.querySelector('[data-word-count="'+key+'"]');
     const updateCount=()=>{
-      const count=(field.value.trim().match(/\\S+/g)||[]).length;
+      const count=(field.value.trim().match(/\S+/g)||[]).length;
       if(counter)counter.textContent=counter.dataset.label
         ?counter.dataset.label.replace("{count}",count)
         :(document.documentElement.lang==="fr"?count+" / 70 mots":count+" / 70 words");
