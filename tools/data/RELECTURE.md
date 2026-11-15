@@ -5,7 +5,7 @@ Cette PR sert uniquement à **relire** les leçons. Elle ne sera pas fusionnée 
 ## Où sont les leçons
 - Version française (explications en français) : `tools/data/fr/lessons/<niveau>-<NNN>.json`
 - Version anglaise (tout en anglais) : `tools/data/en/lessons/<niveau>-<NNN>.json`
-- Exemple : `tools/data/fr/lessons/a1-001.json` ↔ page https://johngab7.github.io/JG-s-Learning-English/docs/lessons/a1-001/
+- Exemple : `tools/data/fr/lessons/a1-001.json` ↔ page https://johngab7.github.io/JG-s-Learning-English/lessons/a1-001/
 - Le format attendu est décrit dans `tools/data/LESSON_SPEC.md`. Les sources citées sont dans `tools/data/references.json`.
 
 ## Leçons à relire (complètes, FR + EN)
