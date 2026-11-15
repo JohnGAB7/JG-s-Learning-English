@@ -1,15 +1,17 @@
-# Videos, batch 1: one per level (scripts + storyboards)
+# Shorts, batch 1: key concepts, one per level (vertical 9:16, ≤ 2 min 55)
+
+The LONG horizontal lesson videos (16:9, YouTube + embedded on the site) are generated from the lessons by `tools/videos/script_long.py` into `tools/videos/long/<id>.md`. These Shorts go to YouTube Shorts, TikTok and Instagram only (not on the site) and point to the site and the long video.
 
 Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one concrete solution per point, then Claude produces).
 
 ## Common rules for all five videos
-- **Format:** vertical 1080×1920, 30 fps, 60 to 90 s. Mobile first, and the same file plays on the lesson page.
+- **Format:** vertical 1080×1920, 30 fps, 60 s to 2 min 55 max. Not embedded on the site.
 - **Voice:** Kokoro `af_heart` (English) only. No French voice. French appears only as small on-screen captions (marked **FR** below) for a key rule or a trap.
 - **Independent brand (JG, 2026-11-15):** JG's Learning English has its own channel (YouTube, TikTok, Instagram). Only its own logo and palette (`tools/palette.css`, `assets/brand/`) appear: **no Actu-Basics logo, name or colours anywhere**. Only the technical engine (rendering, animation, narration timing, subtitles, QC) is reused from Actu-Basics.
 - **Animation:** text is built word by word, sentences transform on screen (I am → I'm), and dialogue bubbles pop in timed to the voice. There are no static slides.
 - **Subtitles:** burned-in English subtitles, plus an .srt file.
-- **Opening (scene 0, every video, ≈ 3 s):** logo animation + greeting. Voice: "Hi everyone, and welcome to JG's Learning English!"
-- **Closing (last scene, every video, ≈ 8 s):** (1) the full lesson on the website, (2) the next video in the path, (3) the invitation. Voice: "Find the full lesson and exercises on our website. Next, watch <next>. If you enjoyed this video, like it, leave a comment and subscribe!" On screen: site link, next-video card, like / comment / subscribe icons. The description carries the credit line "Synthetic voice: Kokoro-82M (Apache-2.0)".
+- **Opening (scene 0, every video, ≈ 3 s):** logo animation + greeting. Voice: "Hello there, and welcome back! One lesson at a time, your English is getting stronger." (no channel name spoken). Slogan on screen: "Clear English, for everyone."
+- **Closing (last scene, every video, ≈ 8 s):** (1) the full lesson on the website, (2) the next video in the path, (3) the invitation. Voice: "The full lesson is on our website, and the full video is on YouTube. Next, watch <next>. If you enjoyed this video, like it, leave a comment and subscribe!" On screen: site link, next-video card, like / comment / subscribe icons. The description carries the credit line "Synthetic voice: Kokoro-82M (Apache-2.0)".
 - **Next video in the path:** A1·001 → A1·002 · A2·041 → A2·042 · B1·091 → B1·092 · B2·151 → B2·152 · C1·221 → C1·222 (titles from the programme; the card says "coming soon" until that video exists).
 - **Dialogues:** the dialogue comes from the lesson. One voice reads it, with a short pause between speakers. Each speaker has their own bubble colour and name tag.
 - **Source:** every sentence comes from the lesson JSON (`tools/data/en/lessons/<id>.json`). Nothing new is taught.

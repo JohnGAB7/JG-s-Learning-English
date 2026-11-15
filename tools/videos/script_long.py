@@ -1,0 +1,153 @@
+#!/usr/bin/env python3
+"""Generate the script + storyboard of a LONG horizontal (16:9) lesson video from the lesson JSON.
+
+    python3 tools/videos/script_long.py a1-001 [b1-091 ...]   -> tools/videos/long/<id>.md
+
+Rules (JG, 2026-11-15): English voice only (Kokoro af_heart), French only as on-screen captions,
+own brand (JG's Learning English logo + palette), animated scenes, every sentence from the lesson.
+The opening and the closing are fixed; the body follows the lesson section by section.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "tools" / "data"
+OUT = Path(__file__).resolve().parent / "long"
+
+GREETING = "Hello there, and welcome back! One lesson at a time, your English is getting stronger."
+SLOGAN = "Clear English, for everyone."
+WPM = 140            # af_heart at speed 0.95, measured on the A1-001 test sentence
+ITEMS_PER_EXERCISE = 3
+ANSWER_PAUSE = 4      # seconds of silence for the learner to answer
+REPEAT_PAUSE = 3      # seconds of silence for listen-and-repeat
+
+
+def lesson(lang: str, key: str) -> dict:
+    return json.loads((DATA / lang / "lessons" / f"{key}.json").read_text(encoding="utf-8"))
+
+
+def programme_title(key: str) -> str | None:
+    """Title of a lesson in the programme (used for the next-video card)."""
+    f = DATA / "en" / "lessons" / f"{key}.json"
+    return json.loads(f.read_text(encoding="utf-8"))["titre"] if f.exists() else None
+
+
+def say(text: str) -> float:
+    return len(text.split()) / WPM * 60
+
+
+class Script:
+    def __init__(self):
+        self.rows: list[tuple[str, str, str, float]] = []
+
+    def add(self, visual: str, screen: str, voice: str, pause: float = 0.0):
+        self.rows.append((visual, screen, voice, say(voice) + pause + 0.6))
+
+    def total(self) -> float:
+        return sum(r[3] for r in self.rows)
+
+
+def esc(s: str) -> str:
+    return str(s).replace("|", "/").replace("\n", " ")
+
+
+def build(key: str) -> str:
+    en, fr = lesson("en", key), lesson("fr", key)
+    lvl, n = key.split("-")
+    nxt = f"{lvl}-{int(n) + 1:03d}"
+    nxt_title = programme_title(nxt) or "the next lesson"
+    s = Script()
+
+    # 0. Opening (fixed)
+    s.add("Logo animation (own brand), warm background; slogan types in.", SLOGAN, GREETING)
+    s.add("Level badge + lesson number; title builds word by word.",
+          f"{en['niveau']} · {int(n):03d} — {en['titre']}  ·  FR: {fr['titre']}", f"Today: {en['titre']}. {en['intro']}")
+    s.add("Checklist: each objective ticks in.", " · ".join(en["objectifs"]),
+          "By the end of this video, you will be able to: " + " ".join(en["objectifs"]))
+
+    # 1. Formula
+    if en.get("formule"):
+        s.add("The formula assembles piece by piece in the centre.", en["formule"], "Here is the key pattern. " + re.sub(r"\s*·\s*", ", ", en["formule"]))
+
+    # 2. Sections
+    for i, (se, sf) in enumerate(zip(en["sections"], fr["sections"]), 1):
+        texte = " ".join(se.get("texte") or [])
+        s.add(f"Section {i} title card (workshop colour), then the explanation as animated key phrases.",
+              f"{se['titre']}  ·  FR: {sf['titre']}", texte)
+        if se.get("tableau"):
+            t = se["tableau"]
+            rows = " / ".join(" – ".join(map(str, r)) for r in t["lignes"])
+            s.add("Table builds row by row; the row being read is highlighted.", esc(rows),
+                  " ".join(" ".join(map(str, r)) + "." for r in t["lignes"]))
+        for ex in se.get("exemples") or []:
+            sent, note = (ex if isinstance(ex, list) else [ex, ""])[:2]
+            s.add("Example sentence slides in; the key words glow; the note appears below.", f"{sent}  ·  {note}", sent, REPEAT_PAUSE)
+        if se.get("note"):
+            s.add("Tip card (lightbulb) flips in.", se["note"], se["note"])
+
+    # 3. Pronunciation
+    for p in en.get("prononciation") or []:
+        s.add("Pronunciation card: phonetic symbols animate, mouth icon, sound wave.", p, p, REPEAT_PAUSE)
+
+    # 4. Common mistakes
+    s.add("Section card: Common mistakes.", "Common mistakes  ·  FR: Erreurs fréquentes", "Now, the most common mistakes.")
+    for (wrong, right, why), (_, _, why_fr) in zip(en["erreurs"], fr["erreurs"]):
+        s.add("Wrong sentence in red gets struck out, then morphs into the correct one in green.",
+              f"✗ {wrong} → ✓ {right}  ·  FR: {why_fr}", f"Not: {wrong} Say: {right} {why}")
+
+    # 5. Dialogue: listen, then repeat
+    d = en["dialogue"]
+    s.add("Scene illustration of the dialogue setting; speaker name tags.", d["contexte"], d["contexte"] + " Listen.")
+    for who, line, *_ in d["lignes"]:
+        s.add(f"Chat bubble for {who} pops in, timed to the voice.", f"{who}: {line}", line)
+    s.add("Same dialogue; 'Your turn' badge; a progress bar shows the pause.", "Listen and repeat", "Now listen and repeat each line.")
+    for who, line, *_ in d["lignes"]:
+        s.add(f"{who}'s bubble highlights; then a 'repeat' microphone icon pulses.", f"{who}: {line}", line, REPEAT_PAUSE + 1)
+
+    # 6. Vocabulary
+    s.add("Section card: Words to remember.", "Words to remember  ·  FR: Vocabulaire", "Words to remember.")
+    for (w_en, ex_en, def_en), (_, _, def_fr) in zip(en["mots"], fr["mots"]):
+        s.add("Word card flips: word, definition, example.", f"{w_en} — {def_en}  ·  FR: {def_fr}", f"{w_en}. {def_en}. {ex_en}", 1)
+
+    # 7. Practice (with pauses)
+    s.add("Section card: Practice. Pause icon explains the timer.", "Your turn  ·  FR: À toi !",
+          "Your turn. Pause the video if you need more time.")
+    for ex in en["exercices"]:
+        s.add("Exercise card.", f"{ex['titre']} — {ex['consigne']}", ex["consigne"])
+        for q, a in ex["items"][:ITEMS_PER_EXERCISE]:
+            s.add("Question with a countdown ring, then the answer drops into the gap.", f"{q} → {a}",
+                  f"{q.replace('___', 'blank')} … {a}", ANSWER_PAUSE)
+
+    # 8. Recap
+    s.add("Recap: the key points stack up as cards.", " · ".join(en["a_retenir"]), "Let's recap. " + " ".join(en["a_retenir"]))
+
+    # 9. Closing (fixed)
+    s.add("Site card with the lesson URL, next-video card, like / comment / subscribe icons animate.",
+          f"Full lesson: …/docs/lessons/{key}/  ·  Next: {nxt.upper()} {nxt_title}",
+          f"Find the full lesson and all the exercises on our website. Next, watch: {nxt_title}. "
+          "If you enjoyed this video, like it, leave a comment and subscribe!")
+
+    m, sec = divmod(round(s.total()), 60)
+    head = (f"# Long video {key.upper()} — {en['titre']} (16:9, ≈ {m} min {sec:02d} s)\n\n"
+            f"Generated by `tools/videos/script_long.py` from `tools/data/{{en,fr}}/lessons/{key}.json`. "
+            f"Voice: Kokoro af_heart (English only). FR = on-screen caption only. "
+            f"Exercises: first {ITEMS_PER_EXERCISE} items of each, {ANSWER_PAUSE} s answer pause; all items are on the site.\n\n"
+            "| # | Visual / animation | On screen | Voice-over (EN) | ≈ s |\n|---|---|---|---|---|\n")
+    body = "".join(f"| {i} | {esc(v)} | {esc(t)} | {esc(vo)} | {d:.0f} |\n" for i, (v, t, vo, d) in enumerate(s.rows))
+    return head + body
+
+
+def main(keys: list[str]) -> None:
+    OUT.mkdir(exist_ok=True)
+    for k in keys:
+        text = build(k)
+        (OUT / f"{k}.md").write_text(text, encoding="utf-8")
+        print(k, text.splitlines()[0].split("(")[-1].rstrip(")"))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:] or ["a1-001", "a2-041", "b1-091", "b2-151", "c1-221"])
