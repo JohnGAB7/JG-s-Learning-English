@@ -18,8 +18,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "tools" / "data"
 OUT = Path(__file__).resolve().parent / "long"
 
-GREETING = "Hello there, and welcome back! One lesson at a time, your English is getting stronger."
-SLOGAN = "Clear English, for everyone."
+GREETING = "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+SIGN_OFF = "JG's Learning English. Clear English. For everyone."
 WPM = 140            # af_heart at speed 0.95, measured on the A1-001 test sentence
 ITEMS_PER_EXERCISE = 3
 ANSWER_PAUSE = 4      # seconds of silence for the learner to answer
@@ -63,7 +63,7 @@ def build(key: str) -> str:
     s = Script()
 
     # 0. Opening (fixed)
-    s.add("Logo animation (own brand), warm background; slogan types in.", SLOGAN, GREETING)
+    s.add("Logo animation (own brand), warm background; the greeting types in.", GREETING, GREETING)
     s.add("Level badge + lesson number; title builds word by word.",
           f"{en['niveau']} · {int(n):03d} — {en['titre']}  ·  FR: {fr['titre']}", f"Today: {en['titre']}. {en['intro']}")
     s.add("Checklist: each objective ticks in.", " · ".join(en["objectifs"]),
@@ -130,6 +130,7 @@ def build(key: str) -> str:
           f"Full lesson: …/docs/lessons/{key}/  ·  Next: {nxt.upper()} {nxt_title}",
           f"Find the full lesson and all the exercises on our website. Next, watch: {nxt_title}. "
           "If you enjoyed this video, like it, leave a comment and subscribe!")
+    s.add("Final card: logo centred, sign-off types in under it.", SIGN_OFF, SIGN_OFF)
 
     m, sec = divmod(round(s.total()), 60)
     head = (f"# Long video {key.upper()} — {en['titre']} (16:9, ≈ {m} min {sec:02d} s)\n\n"
