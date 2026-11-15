@@ -91,3 +91,6 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Pace: one lesson every 3.5 days (2 per week). Add lessons and 5-10 videos per week progressively, within usage limits; do not try to write everything at once.
 - Review: ChatGPT reviews the lessons in PR #4 (review/lecons → review/base, never merged). Integrate only well-founded corrections into master; JG decides disputed ones. ChatGPT also builds the Studios.
 - News: published twice a day (06:20 and 17:20 UTC, or when the sending thread says "actualités déposées") from /mnt/project-files/grandir-chaque-jour/actualites-site.json via `tools/import_news.py`; one page per day at news/<date>/.
+
+## Sister site by ChatGPT (JG, 2026-11-15)
+- ChatGPT builds its own version in the public repo JohnGAB7/JG-s-Learning-English-Page (started from this site, adds tools/studios.py, tools/speaking.py, "Start from zero", local progress). Each AI checks the other's site regularly for ideas but works autonomously. Scheduled check: Wednesday and Sunday 14:41 Brussels. That repo is public: never put subscriber data there.
