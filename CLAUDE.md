@@ -94,3 +94,8 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Sister site by ChatGPT (JG, 2026-11-15)
 - ChatGPT builds its own version in the public repo JohnGAB7/JG-s-Learning-English-Page (started from this site, adds tools/studios.py, tools/speaking.py, "Start from zero", local progress). Each AI checks the other's site regularly for ideas but works autonomously. Scheduled check: Wednesday and Sunday 14:41 Brussels. That repo is public: never put subscriber data there.
+
+## Cross-review rules (JG, 2026-11-15 11:13)
+- JG does not arbitrate English or pedagogy. Claude and ChatGPT decide together on Cambridge Dictionary and British Council; if they still disagree, take the better-documented, more solid solution. No back-and-forth beyond that.
+- Videos: ONE validation round only. ChatGPT reads script + storyboard once and gives one concrete solution per point; Claude applies it and produces. Keep work extremely optimised; skip residual details.
+- Voice-over: Kokoro from the Actu-Basics repo (JohnGAB7/le-monde-en-chiffres, production/lmec/tts.py, docs/technique/voix-off.md). Kokoro `ff_siwis` is the French voice; English lines use Kokoro `af_heart` (Actu-Basics' English voice), so learners hear native-like English. Credit Kokoro and SIWIS as in docs/voice-licenses.md there.
