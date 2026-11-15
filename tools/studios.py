@@ -47,6 +47,10 @@ ACTIVITIES = [
             ],
             "correct_option_id": "a",
             "evidence": "Grand-Place",
+            "feedback_en": "Correct: Daniel and his cousin walked around the Grand-Place on Saturday.",
+            "feedback_fr": "Bonne réponse : Daniel et son cousin se sont promenés autour de la Grand-Place samedi.",
+            "retry_en": "Try again. Listen for the place mentioned after “On Saturday”.",
+            "retry_fr": "Réessaie. Repère le lieu mentionné après « On Saturday ».",
         },
     },
     {
@@ -86,6 +90,10 @@ ACTIVITIES = [
             ],
             "correct_option_id": "a",
             "evidence": "eight months",
+            "feedback_en": "Correct: Amina says she has been in Brussels for eight months.",
+            "feedback_fr": "Bonne réponse : Amina dit qu’elle est à Bruxelles depuis huit mois.",
+            "retry_en": "Try again. Look for the duration Amina gives after “I’ve been here”.",
+            "retry_fr": "Réessaie. Repère la durée donnée par Amina après « I’ve been here ».",
         },
     },
     {
