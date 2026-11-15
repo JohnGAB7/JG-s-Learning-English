@@ -191,7 +191,7 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 
 ### Learner progress layer — 2026-11-15
 - Added a six-activity progress overview and a persistent completion state scoped to the current browser/device.
-- Listening and Reading complete only after a correct comprehension answer. Pronunciation requires all three self-checks. Writing requires all four checks, a saved draft and the 50–70-word target. Vocabulary requires a learner-produced sentence of at least four words. Memory uses an explicit learner confirmation after a review session.
+- Listening and Reading complete only after a correct comprehension answer. Pronunciation requires all three self-checks. Writing requires all four checks, a saved draft and the 50–70-word target. Vocabulary requires a learner-produced sentence of at least four words plus an explicit self-check that a lesson expression was used accurately in context. Memory uses an explicit learner confirmation after a review session.
 - Pronunciation/Writing checklists and the Vocabulary sentence persist locally. Writing drafts still require an explicit save action. No learner data is sent to a server.
 - Browser storage availability is checked and failure is disclosed in the progress panel. This is local progress, not an account-backed learning record or synchronised profile.
 - These interactions have been reviewed at source level only; no browser, accessibility, storage-failure or full-build test has yet been run.
