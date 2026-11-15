@@ -250,7 +250,7 @@ def short_pack(key: str, out: Path) -> Path | None:
                                capture_output=True, text=True).stdout.strip() or 0)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "8", "-i", str(mp4), "-frames:v", "1", str(d / "cover.png")], check=False)
     tags = f"#LearnEnglish #English #{L[0]}English #EnglishGrammar #ESL #apprendrelanglais"
-    title = f"{en['titre']} in {int(dur)} seconds | {L[0]} English #Shorts"
+    title = f"{en['titre']} in under {2 if dur < 120 else 3} minutes | {L[0]} English #Shorts"
     if len(title) > 100:
         title = f"{en['titre']} | {L[0]} English #Shorts"
     yt = f"""{en['intro']}
