@@ -270,6 +270,7 @@ def build_home():
     home_speak_intro = t(f"Waking up, hobbies, work, family… {speaking_count} topics to build fluency, with model dialogues and guided practice.", f"Le réveil, les loisirs, le travail, la famille… {speaking_count} sujets pour gagner en aisance, avec des dialogues modèles et des activités guidées.")
     home_speak_link = t(f"See all {speaking_count} topics", f"Voir les {speaking_count} sujets")
     body = f"""<section class="hero"><div class="hero-inner"><div>
+<p class="hero-greeting" lang="en">Hello and welcome to my world!</p>
 <span class="eyebrow">{t("English · from A1 to C1", "Anglais · de A1 à C1")}</span>
 <h1>{t("Learn English. <span>Speak your life.</span>", "Apprends l’anglais. <span>Parle de ta vie.</span>")}</h1>
 <p class="lead">{t("Complete lessons to understand each point, exercises with answers to make it stick, and a conversation lab to talk about your real life, at your own pace. Everything here is in English, so you learn by living the language.",

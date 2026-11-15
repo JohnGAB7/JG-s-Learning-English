@@ -236,3 +236,6 @@
 @media(prefers-reduced-motion:reduce){
   .studio-card *{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* Home greeting (JG, 2026-11-15) */
+.hero-greeting{font-family:var(--font-display,Georgia,serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--ink,inherit);margin:0 0 14px}
