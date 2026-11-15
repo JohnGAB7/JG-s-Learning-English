@@ -2,7 +2,7 @@
 
 Date: 2026-11-15  
 Repository: `JohnGAB7/JG-s-Learning-English`  
-Complementary implementation branch: `feat/learning-platform-expansion-current`  
+Complementary implementation branch: `feat/studios-practice-engine-current`  
 Related review: PR #2 — `feat/platform-polish-for-claude-review`
 
 ## 1. Product boundary
@@ -59,7 +59,7 @@ These are promising content foundations. This was a representative sample, not a
 
 ## 4. Current Studio implementation on the complementary branch
 
-The branch `feat/learning-platform-expansion-current` now develops the first Studio pass using the existing lesson records rather than creating a separate curriculum.
+The complementary implementation is maintained on `feat/studios-practice-engine-current`, based on the current `master`. It develops the first Studio pass using the existing lesson records rather than creating a separate curriculum.
 
 | Studio | First activity on the branch | Source / interaction |
 |---|---|---|
@@ -76,7 +76,7 @@ The implementation is deliberately honest about limitations:
 - writing is not automatically corrected or uploaded;
 - the first activities are pilots, not a complete graded catalogue across A1–C1.
 
-Source files changed on this branch: `tools/build.py`, `tools/extra.js`, `tools/extra.css`. No generated `docs/` files were edited, and no workflow, build, deployment or browser test was run.
+Core source files include `tools/build.py`, `tools/extra.js`, `tools/extra.css`, `tools/studios.py` and `tools/validate_studios.py`, plus the Speak catalogue and theme changes carried forward from the earlier branch. No generated `docs/` files were edited, and no workflow, build, deployment or browser test was run.
 
 ## 5. What “professional-grade” should mean next
 
@@ -171,3 +171,27 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 - Coordinate changes to `tools/build.py` and shared data contracts before parallel edits.
 - Keep all generated pages in `docs/` out of manual edits.
 - No merge, workflow launch or deployment is authorised by this report.
+
+
+## 8. Consolidation update — 2026-11-15
+
+### Branch reconciliation
+- The earlier branch `feat/learning-platform-expansion-current` had diverged from the current `master` (44 commits ahead, 5 behind at the time of review).
+- A clean complementary branch, `feat/studios-practice-engine-current`, was created from the current `master`. The earlier source changes were ported without copying generated `docs/` output.
+- The new branch includes the latest canonical lesson data on `master`; it was verified as ahead of `master` with no commits behind immediately after reconstruction. The old branch remains untouched.
+- The theme token file is byte-for-byte identical to the current PR #2 version. The theme JavaScript has the same behaviour, with only a compatibility-comment wording difference. PR #2 remains separate and unmerged.
+
+### Studio activity contract implemented
+- `tools/studios.py` now defines stable activity IDs, studio, CEFR level, source lesson/source collection, duration, bilingual learning outcome, interaction type, content status, media status and quiz evidence.
+- `tools/build.py` validates the six activity contracts before rendering and derives lesson references, duration labels and comprehension questions from the contract rather than repeating lesson IDs and quiz options in the HTML.
+- The listening and reading quiz answer keys are checked against evidence in their source dialogue. Correct-answer explanations and retry hints are stored with the activity data and surfaced to learners.
+- The five lesson-based Studios expose stable `data-activity-id` values; Memory & Review is linked to the validated lesson-vocabulary collection.
+- The writing activity now makes its 50–70 word target explicit and reports below-range, in-range and above-range states without preventing the learner from saving a draft.
+- The Studio hero copy now describes the lesson library as the shared foundation, rather than incorrectly implying that every activity maps to exactly one lesson.
+
+### Validation and remaining work
+- Added `tools/validate_studios.py` to check both language editions, source existence, CEFR consistency, required source material, stable IDs and quiz evidence.
+- The build itself also validates Studio contracts before rendering.
+- The validation script, full build, mobile/browser checks and accessibility checks have **not yet been executed** in this session. No GitHub Actions workflow or deployment was run.
+- Next work: exercise the new validator and build locally; then expand the interaction layer with persisted activity completion, stronger Reading and Listening progressions, and a broader CEFR-tagged activity catalogue. Do not mark the Studios production-ready until the acceptance criteria in section 6 pass.
+
