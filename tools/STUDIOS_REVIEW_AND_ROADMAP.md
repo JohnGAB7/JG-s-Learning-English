@@ -200,5 +200,5 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 - Added `tools/validate_studios.py` to check both language editions, source existence, CEFR consistency, required source material, stable IDs and quiz evidence.
 - The build itself also validates Studio contracts before rendering.
 - The validation script, full build, mobile/browser checks and accessibility checks have **not yet been executed** in this session. No GitHub Actions workflow or deployment was run.
-- Next work: exercise the new validator and build locally; then expand the interaction layer with persisted activity completion, stronger Reading and Listening progressions, and a broader CEFR-tagged activity catalogue. Do not mark the Studios production-ready until the acceptance criteria in section 6 pass.
+- Next work: execute the new validator and full build locally, then run keyboard, screen-reader, mobile and storage-failure checks. After those checks, expand Listening and Reading into multi-stage progressions and grow the CEFR-tagged activity catalogue. Do not mark the Studios production-ready until the acceptance criteria in section 6 pass.
 
