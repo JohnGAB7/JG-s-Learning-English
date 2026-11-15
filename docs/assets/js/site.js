@@ -445,6 +445,22 @@ document.addEventListener("DOMContentLoaded",()=>{
     const last=read(LAST),info=window.SPACE_LESSONS&&window.SPACE_LESSONS[last.id],p=dash.querySelector("[data-space-resume]");
     if(info&&p){p.textContent="";const a=document.createElement("a");a.className="button button-primary";a.href="../lessons/"+last.id+"/";a.textContent=(FR?"Reprendre : ":"Resume: ")+info[0]+" · "+info[1]+" →";p.append(a);
       if(read(LESSONS)[last.id]){const m=document.createElement("span");m.className="muted";m.textContent=FR?"  (déjà terminée)":"  (already finished)";p.append(m);}}
+    const L=window.SPACE_LESSONS||{},doneMap=read(LESSONS),ids=Object.keys(L),doneIds=ids.filter(k=>doneMap[k]);
+    dash.querySelectorAll("[data-space-level]").forEach(box=>{const code=box.dataset.spaceLevel,all=ids.filter(k=>L[k][2]===code),n=all.filter(k=>doneMap[k]).length;
+      box.querySelector("[data-space-level-done]").textContent=String(n);const bar=box.querySelector("[data-space-level-bar]");bar.style.width=(all.length?Math.round(100*n/all.length):0)+"%";box.querySelector('[role="progressbar"]').setAttribute("aria-valuenow",String(n));});
+    const list=dash.querySelector("[data-space-done]"),empty=dash.querySelector("[data-space-done-empty]");
+    if(list){list.textContent="";doneIds.sort((x,y)=>String(doneMap[y]).localeCompare(String(doneMap[x]))).slice(0,12).forEach(k=>{const li=document.createElement("li"),a=document.createElement("a");a.href="../lessons/"+k+"/";a.textContent=L[k][0]+" · "+L[k][1];li.append(a);list.append(li);});
+      if(empty)empty.hidden=doneIds.length>0;}
+    const nx=dash.querySelector("[data-space-next]");
+    if(nx){const start=Math.max(0,ids.indexOf(last.id));const next=ids.slice(start).concat(ids).find(k=>!doneMap[k]&&k!==(doneMap[last.id]?null:last.id));
+      if(next){nx.textContent="";const a=document.createElement("a");a.className="button button-outline";a.href="../lessons/"+next+"/";a.textContent=L[next][0]+" · "+L[next][1]+" →";nx.append(a);}}
+    const auth=dash.querySelector("[data-space-auth]");
+    if(auth){let signed=false;try{signed=!!ls()?.getItem("sb-fowrmohjqkufxujvucdy-auth-token");}catch(e){}
+      auth.hidden=false;auth.textContent="";auth.dataset.state=signed?"ok":"warn";
+      const a=document.createElement("a");a.href="../account/";
+      if(signed){auth.append(FR?"✓ Connecté·e : ta progression est sauvegardée sur tous tes appareils. ":"✓ Signed in: your progress is saved on all your devices. ");a.textContent=FR?"Mon compte →":"My account →";}
+      else{auth.append(FR?"⚠ Ta progression n’est enregistrée que sur cet appareil. ":"⚠ Your progress is only saved on this device. ");a.textContent=FR?"Se connecter pour la sauvegarder →":"Sign in to save it →";}
+      auth.append(a);}
   };
   render();document.addEventListener("account:synced",render);
 })();

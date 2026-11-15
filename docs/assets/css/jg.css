@@ -272,3 +272,22 @@
 :root[data-theme="dark"] .account-warning,:root[data-theme="dark"] .lesson-done-note{background:#3A3018;border-color:#6B5520;color:#F3E3B5}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .account-warning,:root:not([data-theme=light]) .lesson-done-note{background:#3A3018;border-color:#6B5520;color:#F3E3B5}}
 .is-playing{background:var(--teal,#315C57)!important;color:#fff!important;border-color:var(--teal,#315C57)!important}
+.space-auth{padding:14px 18px;border-radius:14px;margin:0 0 28px;line-height:1.5}
+.space-auth[data-state="warn"]{background:#FBEFD5;border:1px solid #E8C77A;color:#4A3A12}
+.space-auth[data-state="ok"]{background:#DCE7E1;color:#173A36}
+.space-auth a{color:inherit;font-weight:600}
+.space-auth[hidden]{display:none}
+.space-continue{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-bottom:12px}
+.space-levels{display:grid;gap:14px;margin:8px 0 36px;max-width:720px}
+.space-level-head{display:flex;justify-content:space-between;margin-bottom:6px}
+.space-bar{height:10px;border-radius:99px;background:var(--surface-2,#EFEBE1);overflow:hidden}
+.space-bar span{display:block;height:100%;background:var(--teal,#315C57);border-radius:99px;transition:width .4s}
+.space-done{columns:2 280px;margin:8px 0 12px;padding-left:1.2em}.space-done li{margin:0 0 6px;break-inside:avoid}
+[data-space-done-empty][hidden]{display:none}
+:root[data-theme="dark"] .space-auth[data-state="warn"]{background:#3A3018;border-color:#6B5520;color:#F3E3B5}
+:root[data-theme="dark"] .space-auth[data-state="ok"]{background:#1F3A35;color:#DCE7E1}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .space-auth[data-state="warn"]{background:#3A3018;border-color:#6B5520;color:#F3E3B5}:root:not([data-theme=light]) .space-auth[data-state="ok"]{background:#1F3A35;color:#DCE7E1}}
+/* Eight menu entries: keep labels on one line, switch to the menu button earlier */
+.nav-links a{white-space:nowrap}
+@media(min-width:851px){.nav-links{gap:0}.nav-links a{padding-inline:9px}.nav-links a::after{left:9px;right:calc(100% - 9px)}.nav-links a:hover::after,.nav-links a[aria-current=page]::after{right:9px}.nav-wrap{gap:14px}}
+@media(max-width:1180px){.nav-wrap{min-height:72px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;left:0;right:0;top:72px;background:var(--paper);padding:18px 24px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:16px}.nav-links.is-open{display:flex}}
