@@ -83,7 +83,10 @@ document.addEventListener("DOMContentLoaded",()=>{
     const progressKey='jg-studio-progress-v1',checklistKey='jg-studio-checklists-v1',vocabKey='jg-studio-vocab-drafts-v1';
     const readStore=key=>{try{const value=JSON.parse(localStorage.getItem(key)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{};}catch(e){return {};}};
     const progress=readStore(progressKey),checklists=readStore(checklistKey),vocabDrafts=readStore(vocabKey);
-    const saveStore=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch(e){return false;}};
+    const storageNote=document.querySelector('[data-studio-storage-status]');
+    let storageAvailable=true;try{localStorage.setItem('jg-studio-storage-check','1');localStorage.removeItem('jg-studio-storage-check');}catch(e){storageAvailable=false;}
+    if(storageNote&&!storageAvailable)storageNote.textContent=document.documentElement.lang==='fr'?'Le stockage de ce navigateur est indisponible : la progression ne sera pas conservée après fermeture.':'Browser storage is unavailable; progress will not persist after closing this page.';
+    const saveStore=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch(e){if(storageNote)storageNote.textContent=document.documentElement.lang==='fr'?'Impossible d’enregistrer la progression dans ce navigateur.':'Could not save progress in this browser.';return false;}};
     const completedCount=()=>studioCards.filter(card=>progress[card.dataset.activityId]?.completed).length;
     const renderStudioProgress=()=>{
       studioCards.forEach(card=>{
