@@ -56,9 +56,9 @@ document.addEventListener("DOMContentLoaded",()=>{
   apply();
 });
 
-/* ---- Thème clair/sombre JG's Learning English ---------------------------
+/* ---- JG’s Learning English: light/dark theme ------------------------------
  * Le thème initial est posé AVANT la première peinture par un script inline
- * du <head> qui lit `localStorage.getItem("ab-theme")`. Ici on se contente
+ * du <head> qui lit `localStorage.getItem("jg-learning-theme")||localStorage.getItem("ab-theme")`. Ici on se contente
  * de câbler la bascule : clic ↔ data-theme ↔ localStorage.
  */
 document.addEventListener("DOMContentLoaded",()=>{
@@ -72,9 +72,9 @@ document.addEventListener("DOMContentLoaded",()=>{
   };
   const apply=(t)=>{
     html.setAttribute("data-theme",t);
-    try{localStorage.setItem("ab-theme",t);}catch(e){}
+    try{localStorage.setItem("jg-learning-theme",t);}catch(e){}
     const metaTheme=document.querySelector('meta[name="theme-color"]');
-    if(metaTheme)metaTheme.setAttribute("content",t==="dark"?"#0f1619":"#f8f6ef");
+    if(metaTheme)metaTheme.setAttribute("content",t==="dark"?"#0D1C1A":"#F7F5EF");
   };
   btns.forEach(b=>{
     b.addEventListener("click",()=>apply(getCurrent()==="dark"?"light":"dark"));
@@ -147,4 +147,232 @@ document.addEventListener("DOMContentLoaded",()=>{
     let s="all";try{s=localStorage.getItem("jg-pays")||"all";}catch(e){}
     select(tabs.some(t=>t.dataset.tab===s)?s:"all");
   }
+});
+
+
+/* Speak catalogue and first practice activities. Browser voice is generated,
+   not a recorded speaker. Learner notes are saved only on explicit action. */
+document.addEventListener("DOMContentLoaded",()=>{
+
+  const siteSearch=document.querySelector("[data-site-search]");
+  const siteResults=document.querySelector("[data-site-search-results]");
+  if(siteSearch&&siteResults&&Array.isArray(window.SITE_SEARCH_INDEX)){
+    siteSearch.addEventListener("input",()=>{
+      const q=siteSearch.value.trim().toLocaleLowerCase();
+      siteResults.replaceChildren();
+      if(q.length<2)return;
+      const matches=window.SITE_SEARCH_INDEX.filter(item=>
+        (item.title+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(q)
+      ).slice(0,10);
+      if(!matches.length){
+        const empty=document.createElement("p");
+        empty.textContent=document.documentElement.lang==="fr"?"Aucun résultat.":"No results.";
+        siteResults.append(empty);return;
+      }
+      matches.forEach(item=>{
+        const link=document.createElement("a");
+        link.href=item.url;
+        const kind=document.createElement("small");
+        kind.textContent=item.kind;
+        const title=document.createElement("strong");
+        title.textContent=item.title;
+        const desc=document.createElement("span");
+        desc.textContent=item.description;
+        link.append(kind,title,desc);
+        siteResults.append(link);
+      });
+    });
+  }
+
+  document.querySelectorAll("[data-speak-text]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      if(!("speechSynthesis" in window)){button.textContent=document.documentElement.lang==="fr"?"La synthèse vocale n’est pas prise en charge par ce navigateur.":"Speech synthesis is not supported in this browser.";return;}
+      window.speechSynthesis.cancel();
+      const utterance=new SpeechSynthesisUtterance(button.dataset.speakText);
+      utterance.lang="en-GB";
+      utterance.rate=Math.max(.65,Math.min(1.15,Number(button.dataset.speakRate)||.88));
+      window.speechSynthesis.speak(utterance);
+    });
+  });
+
+
+  const studioCards=[...document.querySelectorAll('.studio-card[data-activity-id]')];
+  if(studioCards.length){
+    const progressKey='jg-studio-progress-v1',checklistKey='jg-studio-checklists-v1',vocabKey='jg-studio-vocab-drafts-v1';
+    const readStore=key=>{try{const value=JSON.parse(localStorage.getItem(key)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{};}catch(e){return {};}};
+    const progress=readStore(progressKey),checklists=readStore(checklistKey),vocabDrafts=readStore(vocabKey);
+    const storageNote=document.querySelector('[data-studio-storage-status]');
+    let storageAvailable=true;try{localStorage.setItem('jg-studio-storage-check','1');localStorage.removeItem('jg-studio-storage-check');}catch(e){storageAvailable=false;}
+    if(storageNote&&!storageAvailable)storageNote.textContent=document.documentElement.lang==='fr'?'Le stockage de ce navigateur est indisponible : la progression ne sera pas conservée après fermeture.':'Browser storage is unavailable; progress will not persist after closing this page.';
+    const saveStore=(key,value)=>{try{localStorage.setItem(key,JSON.stringify(value));return true;}catch(e){if(storageNote)storageNote.textContent=document.documentElement.lang==='fr'?'Impossible d’enregistrer la progression dans ce navigateur.':'Could not save progress in this browser.';return false;}};
+    const completedCount=()=>studioCards.filter(card=>progress[card.dataset.activityId]?.completed).length;
+    const renderStudioProgress=()=>{
+      studioCards.forEach(card=>{
+        const done=!!progress[card.dataset.activityId]?.completed;
+        card.dataset.activityState=done?'completed':'incomplete';
+        const status=card.querySelector('[data-activity-status]');
+        if(status){status.textContent=done?(document.documentElement.lang==='fr'?'Terminée sur cet appareil':'Completed on this device'):(document.documentElement.lang==='fr'?'Pas encore terminée':'Not completed yet');status.dataset.state=done?'completed':'incomplete';}
+        const button=card.querySelector('[data-complete-activity]');
+        if(button&&done){button.disabled=true;button.textContent=document.documentElement.lang==='fr'?'Activité terminée':'Activity completed';}
+      });
+      const count=completedCount(),label=document.querySelector('[data-studio-progress-count]'),bar=document.querySelector('[data-studio-progress-bar]');
+      if(label)label.textContent=count+' / '+studioCards.length;
+      if(bar)bar.value=count;
+    };
+    const completeStudioActivity=id=>{
+      if(!id||progress[id]?.completed)return;
+      progress[id]={completed:true,completedAt:new Date().toISOString()};
+      saveStore(progressKey,progress);
+      renderStudioProgress();
+    };
+    document.addEventListener('studio:complete',event=>completeStudioActivity(event.detail?.id));
+    const evaluateCompletion=card=>{
+      const button=card.querySelector('[data-complete-activity]');
+      if(!button||progress[card.dataset.activityId]?.completed)return;
+      let ready=false;
+      const rule=card.dataset.completionRule;
+      if(rule==='self_check_all'||rule==='saved_draft_word_range_and_self_check'){
+        const checklist=card.querySelector('[data-activity-checklist]');
+        const checks=checklist?[...checklist.querySelectorAll('input[type="checkbox"]')]:[];
+        ready=checks.length>0&&checks.every(input=>input.checked);
+      }
+      if(rule==='saved_draft_word_range_and_self_check'){
+        const field=card.querySelector('[data-draft-field]'),counter=field&&document.querySelector('[data-word-count="'+field.id+'"]');
+        const count=field?(field.value.trim().match(/\S+/g)||[]).length:0,min=counter?Number(counter.dataset.minWords)||0:0,max=counter?Number(counter.dataset.maxWords)||70:70;
+        ready=ready&&!!field&&field.dataset.draftSaved==='true'&&count>=min&&count<=max;
+      }
+      if(rule==='learner_example_min_4_words_and_self_check'){
+        const field=card.querySelector('[data-vocab-sentence]'),count=field?(field.value.trim().match(/\S+/g)||[]).length:0;
+        const checklist=card.querySelector('[data-activity-checklist]');
+        const checks=checklist?[...checklist.querySelectorAll('input[type="checkbox"]')]:[];
+        ready=count>=4&&checks.length>0&&checks.every(input=>input.checked);
+      }
+      if(rule==='manual_review_confirmation')ready=true;
+      button.disabled=!ready;
+    };
+    studioCards.forEach(card=>{
+      const id=card.dataset.activityId,checklist=card.querySelector('[data-activity-checklist]');
+      if(checklist){
+        const checks=[...checklist.querySelectorAll('input[type="checkbox"]')],saved=Array.isArray(checklists[id])?checklists[id]:[];
+        checks.forEach((input,index)=>{input.checked=saved[index]===true;input.addEventListener('change',()=>{checklists[id]=checks.map(item=>item.checked);saveStore(checklistKey,checklists);evaluateCompletion(card);});});
+      }
+      const vocab=card.querySelector('[data-vocab-sentence]');
+      if(vocab){vocab.value=typeof vocabDrafts[id]==='string'?vocabDrafts[id]:'';vocab.addEventListener('input',()=>{vocabDrafts[id]=vocab.value;saveStore(vocabKey,vocabDrafts);evaluateCompletion(card);});}
+      const draft=card.querySelector('[data-draft-field]');
+      if(draft){draft.addEventListener('input',()=>{draft.dataset.draftSaved='false';evaluateCompletion(card);});draft.addEventListener('studio:draft-loaded',()=>evaluateCompletion(card));}
+      const completeButton=card.querySelector('[data-complete-activity]');
+      if(completeButton)completeButton.addEventListener('click',()=>{evaluateCompletion(card);if(!completeButton.disabled)completeStudioActivity(id);});
+      evaluateCompletion(card);
+    });
+    renderStudioProgress();
+  }
+
+  document.querySelectorAll("[data-check-quiz]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const key=button.dataset.checkQuiz;
+      const chosen=document.querySelector('input[name="'+key+'"]:checked');
+      const feedback=document.querySelector('[data-quiz-feedback="'+key+'"]');
+      if(!feedback)return;
+      if(!chosen){
+        feedback.textContent=document.documentElement.lang==="fr"?"Choisis une réponse avant de vérifier.":"Choose an answer before checking.";
+        feedback.dataset.state="incomplete";
+        return;
+      }
+      const correct=chosen.value===button.dataset.answer;
+      feedback.textContent=correct
+        ?(button.dataset.correctFeedback||(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further."))
+        :(button.dataset.retryFeedback||(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning."));
+      feedback.dataset.state=correct?"correct":"retry";
+      if(correct){const card=button.closest('.studio-card[data-activity-id]');if(card)document.dispatchEvent(new CustomEvent('studio:complete',{detail:{id:card.dataset.activityId}}));}
+    });
+  });
+
+  document.querySelectorAll("[data-draft-field]").forEach(field=>{
+    const key=field.dataset.draftField;
+    const counter=document.querySelector('[data-word-count="'+key+'"]');
+    const updateCount=()=>{
+      const count=(field.value.trim().match(/\S+/g)||[]).length;
+      if(counter){
+        const min=Number(counter.dataset.minWords)||0;
+        const max=Number(counter.dataset.maxWords)||70;
+        counter.textContent=counter.dataset.label
+          ?counter.dataset.label.replace("{count}",count)
+          :(document.documentElement.lang==="fr"
+            ?count+" / "+max+" mots · objectif : "+min+"–"+max
+            :count+" / "+max+" words · target: "+min+"–"+max);
+        counter.dataset.state=count===0?"empty":count<min?"below":count>max?"above":"in-range";
+      }
+    };
+    try{const saved=localStorage.getItem("jg-writing-"+key);field.value=saved||"";field.dataset.draftSaved=saved!==null?"true":"false";}catch(e){field.dataset.draftSaved="false";}
+    updateCount();
+    field.dispatchEvent(new Event("studio:draft-loaded"));
+    field.addEventListener("input",()=>{field.dataset.draftSaved="false";updateCount();});
+  });
+
+  const search=document.querySelector("[data-speaking-search]");
+  const level=document.querySelector("[data-speaking-level]");
+  const skill=document.querySelector("[data-speaking-skill]");
+  const status=document.querySelector("[data-speaking-status]");
+  if(search&&level&&skill&&status){
+    const cards=[...document.querySelectorAll("[data-topic-card]")];
+    const empty=document.querySelector("[data-speaking-empty]");
+    const apply=()=>{
+      let visible=0;
+      cards.forEach(card=>{
+        const q=search.value.trim().toLocaleLowerCase();
+        const textMatch=!q||card.dataset.topicSearch.includes(q);
+        const levelMatch=level.value==="all"||card.dataset.topicLevels.split(",").includes(level.value);
+        const skillMatch=skill.value==="all"||card.dataset.topicSkills.split(",").includes(skill.value);
+        const statusMatch=status.value==="all"||card.dataset.topicStatus===status.value;
+        card.hidden=!(textMatch&&levelMatch&&skillMatch&&statusMatch);
+        if(!card.hidden)visible++;
+      });
+      document.querySelectorAll("section[id^='universe-']").forEach(section=>{
+        section.hidden=!section.querySelector("[data-topic-card]:not([hidden])");
+      });
+      if(empty)empty.hidden=visible>0;
+    };
+    search.addEventListener("input",apply);
+    [level,skill,status].forEach(control=>control.addEventListener("change",apply));
+    apply();
+  }
+
+  document.querySelectorAll("[data-save-response]").forEach(button=>{
+    const key=button.dataset.saveResponse;
+    const field=document.getElementById("response-"+key);
+    const feedback=document.querySelector('[data-save-feedback="'+key+'"]');
+    try{if(field)field.value=localStorage.getItem("jg-speaking-"+key)||"";}catch(e){}
+    button.addEventListener("click",()=>{
+      try{localStorage.setItem("jg-speaking-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
+      catch(e){if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Impossible d’enregistrer dans ce navigateur.":"Could not save in this browser.";}
+    });
+  });
+
+
+  document.querySelectorAll("[data-complete-unit]").forEach(button=>{
+    const key=button.dataset.completeUnit;
+    const feedback=document.querySelector('[data-complete-feedback="'+key+'"]');
+    const storageKey="jg-speaking-complete-"+key;
+    const refresh=()=>{
+      let done=false;try{done=localStorage.getItem(storageKey)==="1";}catch(e){}
+      button.textContent=done?button.dataset.completedLabel:button.dataset.completeLabel;
+      button.setAttribute("aria-pressed",String(done));
+      if(feedback)feedback.textContent=done?"Progress saved on this device.":"";
+    };
+    refresh();
+    button.addEventListener("click",()=>{
+      let done=false;try{done=localStorage.getItem(storageKey)==="1";localStorage.setItem(storageKey,done?"0":"1");}catch(e){}
+      refresh();
+    });
+  });
+
+  document.querySelectorAll("[data-writing-save]").forEach(button=>{
+    const key=button.dataset.writingSave,field=document.getElementById(key);
+    const feedback=document.querySelector('[data-writing-feedback="'+key+'"]');
+    try{if(field){const saved=localStorage.getItem("jg-writing-"+key);field.value=saved||"";field.dataset.draftSaved=saved!==null?"true":"false";}}catch(e){if(field)field.dataset.draftSaved="false";}
+    button.addEventListener("click",()=>{
+      try{localStorage.setItem("jg-writing-"+key,field?.value||"");if(field){field.dataset.draftSaved="true";field.dispatchEvent(new Event("studio:draft-loaded"));}if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Brouillon enregistré sur cet appareil.":"Draft saved on this device.";}
+      catch(e){if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Impossible d’enregistrer dans ce navigateur.":"Could not save in this browser."; }
+    });
+  });
 });
