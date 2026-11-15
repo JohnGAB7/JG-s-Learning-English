@@ -167,6 +167,19 @@ def validate_activities(activities, lessons):
             errors.append(f"{activity_id}: unsupported interaction_type")
         if activity.get("content_status") not in {"planned", "draft", "needs_review", "published", "blocked"}:
             errors.append(f"{activity_id}: invalid content_status")
+        if activity.get("media_status") not in {"none", "browser_speech_synthesis", "recorded_audio", "licensed_external"}:
+            errors.append(f"{activity_id}: invalid media_status")
+        requires_quiz = activity.get("interaction_type") in {"listen_quiz_transcript", "dialogue_reading_comprehension"}
+        quiz = activity.get("quiz")
+        if requires_quiz and not quiz:
+            errors.append(f"{activity_id}: this interaction type requires a quiz")
+        if quiz:
+            for key in ("prompt_en", "prompt_fr", "feedback_en", "feedback_fr", "retry_en", "retry_fr", "evidence"):
+                if not quiz.get(key):
+                    errors.append(f"{activity_id}: quiz field {key} is required")
+            for option in quiz.get("options") or []:
+                if not option.get("id") or not option.get("en") or not option.get("fr"):
+                    errors.append(f"{activity_id}: every quiz option needs an id and EN/FR labels")
         if not isinstance(activity.get("duration_minutes"), int) or activity["duration_minutes"] < 1:
             errors.append(f"{activity_id}: duration_minutes must be a positive integer")
         if not activity.get("outcome_en") or not activity.get("outcome_fr"):
