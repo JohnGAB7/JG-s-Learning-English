@@ -134,3 +134,8 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - SHORTS: vertical 9:16, max 2 min 55, key concepts of a lesson; YouTube Shorts, TikTok, Instagram only (not on the site); they point to the site and the long video. Instagram: link only on the site, no embed.
 - Wording (JG, 2026-11-15 12:16): site home greeting "Hello and welcome to my world!"; video opening "Hello! Let's make English clearer, more natural, and easier to use in everyday life." (never the channel name at the start); video end, after the site link, next video and like/comment/subscribe invitation: "JG's Learning English. Clear English. For everyone." 
 - Review: PR #5 (single ChatGPT pass). Kokoro models download with le-monde-en-chiffres/production/telecharger_voix.py (tested: af_heart works).
+
+## ChatGPT suggestions need JG's approval (JG, 2026-11-15 15:39)
+- Each AI stays independent, but Claude uses ChatGPT's ideas and work to save its own credits (do less, reuse more).
+- From now on, every new ChatGPT suggestion (PR comments, reviews, its own prototypes) is summarised to JG first and applied ONLY after JG approves, until JG says otherwise.
+- Video production standard: tools/videos/STANDARD.md on branch videos/lot-1 (PR #5).
