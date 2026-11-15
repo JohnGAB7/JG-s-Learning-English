@@ -47,6 +47,8 @@ def check(lang, k):
         for ex in s.get("exemples", []):
             if len(ex) != 2: w("exemples are [english, note]")
     if sum(len(s.get("exemples", [])) for s in n.get("sections", [])) < 8: w("at least 8 examples across sections")
+    for x in n.get("nuances", []):
+        if len(x) != 3: w("nuances are [correct form, often better, difference]")
     for x in n.get("erreurs", []):
         if len(x) != 3: w("erreurs are [wrong, right, why]")
     for x in n.get("mots", []):

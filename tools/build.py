@@ -270,6 +270,7 @@ def build_home():
     home_speak_intro = t(f"Waking up, hobbies, work, family… {speaking_count} topics to build fluency, with model dialogues and guided practice.", f"Le réveil, les loisirs, le travail, la famille… {speaking_count} sujets pour gagner en aisance, avec des dialogues modèles et des activités guidées.")
     home_speak_link = t(f"See all {speaking_count} topics", f"Voir les {speaking_count} sujets")
     body = f"""<section class="hero"><div class="hero-inner"><div>
+<p class="hero-greeting" lang="en">Hello and welcome to my world!</p>
 <span class="eyebrow">{t("English · from A1 to C1", "Anglais · de A1 à C1")}</span>
 <h1>{t("Learn English. <span>Speak your life.</span>", "Apprends l’anglais. <span>Parle de ta vie.</span>")}</h1>
 <p class="lead">{t("Complete lessons to understand each point, exercises with answers to make it stick, and a conversation lab to talk about your real life, at your own pace. Everything here is in English, so you learn by living the language.",
@@ -461,6 +462,8 @@ def build_lesson_rich(i, n):
     obj = "".join(f"<li>{e(o)}</li>" for o in n["objectifs"])
     pron = "".join(f"<li>{e(p)}</li>" for p in n["prononciation"])
     err = "".join(f'<tr><td class="wrong" lang="en">✗ {e(a)}</td><td class="right" lang="en">✓ {e(b)}</td><td>{e(w)}</td></tr>' for a, b, w in n["erreurs"])
+    nua = "".join(f'<tr><td lang="en">{e(a)}</td><td class="right" lang="en">{e(b)}</td><td>{e(w)}</td></tr>' for a, b, w in n.get("nuances") or [])
+    nua_html = (f'<h3>{t("Usage nuances: correct, but different", "Nuances d’usage : correct, mais différent")}</h3><div class="table-wrap"><table class="mistakes nuances"><thead><tr><th>{t("Correct", "Correct")}</th><th>{t("Often better", "Souvent préférable")}</th><th>{t("Difference", "Différence")}</th></tr></thead><tbody>{nua}</tbody></table></div>') if nua else ""
     dl = n["dialogue"]
     dia = "".join(f'<div class="dialogue-line"><span class="dialogue-who">{e(who)}</span><p><strong lang="en">{e(line)}</strong><br><span class="example-note">{e(tr)}</span></p></div>' for who, line, tr in dl["lignes"])
     mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a></td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
@@ -484,7 +487,7 @@ def build_lesson_rich(i, n):
             f'{video_slots()}{secs}'
             f'<h2>{t("The formula", "La formule")}</h2><div class="formula" lang="en">{e(n["formule"])}</div>'
             f'<h2>{t("Pronunciation", "Prononciation")}</h2><p class="ws-label" data-ws="pronunciation">{e(WS["pronunciation"])}</p><ul>{pron}</ul>'
-            f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>'
+            f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>{nua_html}'
             f'<h2>{t("In a conversation", "En situation")}</h2><p class="ws-label" data-ws="listening">{e(WS["listening"])}</p><p class="muted">{e(dl["contexte"])}</p><div class="dialogue" data-ws="listening">{dia}</div>'
             f'<h2>{t("Words to remember", "Les mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Click a word to hear its British and American pronunciation.", "Clique sur un mot pour entendre sa prononciation britannique et américaine.")}</p>'
             f'<div class="table-wrap"><table class="words" data-ws="vocabulary"><thead><tr><th>{t("Word", "Mot")}</th><th>{t("In context", "En contexte")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{mots}</tbody></table></div>'
