@@ -123,9 +123,11 @@ document.addEventListener("DOMContentLoaded",()=>{
         const count=field?(field.value.trim().match(/\S+/g)||[]).length:0,min=counter?Number(counter.dataset.minWords)||0:0,max=counter?Number(counter.dataset.maxWords)||70:70;
         ready=ready&&!!field&&field.dataset.draftSaved==='true'&&count>=min&&count<=max;
       }
-      if(rule==='learner_example_min_4_words'){
+      if(rule==='learner_example_min_4_words_and_self_check'){
         const field=card.querySelector('[data-vocab-sentence]'),count=field?(field.value.trim().match(/\S+/g)||[]).length:0;
-        ready=count>=4;
+        const checklist=card.querySelector('[data-activity-checklist]');
+        const checks=checklist?[...checklist.querySelectorAll('input[type="checkbox"]')]:[];
+        ready=count>=4&&checks.length===1&&checks[0].checked;
       }
       if(rule==='manual_review_confirmation')ready=true;
       button.disabled=!ready;
