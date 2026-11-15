@@ -174,6 +174,8 @@ def validate_activities(activities, lessons):
 
         if studio_id not in STUDIO_IDS:
             errors.append(f"{activity_id}: unsupported studio_id {studio_id!r}")
+        elif not str(activity_id).startswith(f"{studio_id}-"):
+            errors.append(f"{activity_id}: activity_id must use the stable {studio_id}- prefix")
         elif studio_id in seen_studios:
             errors.append(f"{activity_id}: more than one pilot activity for {studio_id}")
         seen_studios.add(studio_id)
