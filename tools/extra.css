@@ -211,6 +211,8 @@
 .studio-vocab-item{margin:8px 0;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s)}
 .studio-vocab-item summary{cursor:pointer;font-weight:750;color:var(--ink)}
 .studio-word-count{font-size:.8rem;color:var(--muted);text-align:right;margin:5px 0 12px}
+.studio-word-count[data-state="below"],.studio-word-count[data-state="above"]{color:var(--gold-text)}
+.studio-word-count[data-state="in-range"]{color:var(--teal)}
 .studio-task .activity-response{background:var(--surface)}
 .studio-card .text-link{display:inline-block;margin-top:12px}
 .studio-card .button{margin:4px 4px 4px 0}
