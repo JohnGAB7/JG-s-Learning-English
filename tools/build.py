@@ -618,11 +618,13 @@ def build_studios():
     vocab_level = (vocabulary_lesson or {}).get("niveau", "B1")
     vocab_number = (vocabulary_lesson or {}).get("n", 91)
     vocab_count = min(len(vocabulary_words), 8)
+    memory_activity = activity_by_studio["memory"]
 
     cards = (
         f'<article class="card ws-card studio-card" id="listening" data-ws="listening" data-activity-id="{listening_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">01 / LISTENING</span><span class="badge badge-level">{listening_level}</span></div>'
         f'<h3>Listening Studio</h3><p>{t("Train gist, detail and listening confidence with a real lesson dialogue.", "Entraîne le sens global, les détails et ta confiance à l’écoute avec un dialogue issu d’une leçon.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(listening_activity["outcome_en"], listening_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {listening_number:03d}</span><span>·</span><span>{t(listening_activity["duration_en"], listening_activity["duration_fr"])}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
         f'<p>{t("Listen once. What is the conversation mainly about?", "Écoute une première fois. De quoi parle principalement la conversation ?")}</p>'
@@ -635,6 +637,7 @@ def build_studios():
         f'<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation" data-activity-id="{pronunciation_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">02 / PRONUNCIATION</span><span class="badge badge-level">{pronunciation_level}</span></div>'
         f'<h3>Pronunciation Lab</h3><p>{t("Move from hearing a model to producing a clearer, more controlled sentence.", "Passe de l’écoute d’un modèle à une production plus claire et mieux maîtrisée.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(pronunciation_activity["outcome_en"], pronunciation_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {pronunciation_number:03d}</span><span>·</span><span>{t(pronunciation_activity["duration_en"], pronunciation_activity["duration_fr"])}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("Listen · mark · repeat", "Écoute · repère · répète")}</p>'
         f'<p class="pronunciation-line" lang="en">{e(pronunciation_line)}</p>'
@@ -651,6 +654,7 @@ def build_studios():
         f'<article class="card ws-card studio-card" id="reading" data-ws="reading" data-activity-id="{reading_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">03 / READING</span><span class="badge badge-level">{reading_level}</span></div>'
         f'<h3>Reading Room</h3><p>{t("Read a lesson dialogue as a text: identify intention, tone and what is implied.", "Lis un dialogue de leçon comme un texte : identifie l’intention, le ton et ce qui est implicite.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(reading_activity["outcome_en"], reading_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {reading_number:03d}</span><span>·</span><span>{t(reading_activity["duration_en"], reading_activity["duration_fr"])}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("Read for meaning", "Lire pour comprendre")}</p><h4>{e(reading_title)}</h4><div class="reading-passage" lang="en">{reading_html}</div>'
         f'{quiz_html(reading_activity)}'
@@ -659,6 +663,7 @@ def build_studios():
         f'<article class="card ws-card studio-card" id="writing" data-ws="writing" data-activity-id="{writing_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">04 / WRITING</span><span class="badge badge-level">{writing_level}</span></div>'
         f'<h3>Writing Workshop</h3><p>{t("Write for a real purpose, then review your draft with a clear rubric.", "Écris avec un objectif réel, puis relis ton texte à l’aide d’une grille claire.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(writing_activity["outcome_en"], writing_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {writing_number:03d}</span><span>·</span><span>{t(writing_activity["duration_en"], writing_activity["duration_fr"])}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("Writing brief", "Consigne d’écriture")}</p><h4>{t("A short account of a recent experience", "Raconter une expérience récente")}</h4>'
         f'<p>{t("Write 50–70 words about something you did recently. Include when it happened, what you did, who was involved and how you felt. Use the past simple accurately.", "Écris 50 à 70 mots sur une expérience récente. Précise quand elle a eu lieu, ce que tu as fait, avec qui et ce que tu as ressenti. Utilise correctement le past simple.")}</p>'
@@ -676,13 +681,16 @@ def build_studios():
         f'<article class="card ws-card studio-card" id="vocabulary" data-ws="vocabulary" data-activity-id="{vocabulary_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">05 / VOCABULARY</span><span class="badge badge-level">{vocab_level}</span></div>'
         f'<h3>Vocabulary &amp; Expressions</h3><p>{t("Build useful vocabulary from the lesson corpus, not from a disconnected word list.", "Développe ton vocabulaire à partir des leçons, pas d’une liste de mots déconnectée.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(vocabulary_activity["outcome_en"], vocabulary_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {vocab_number:03d}</span><span>·</span><span>{t(vocabulary_activity["duration_en"], vocabulary_activity["duration_fr"])} · {vocab_count} {t("items", "éléments")}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("Active recall", "Rappel actif")}</p><p>{t("Try to explain each expression before opening it. Read the example aloud and make a new sentence of your own.", "Essaie d’expliquer chaque expression avant de l’ouvrir. Lis l’exemple à voix haute et crée ta propre phrase.")}</p>{vocab_cards}'
         f'<a class="text-link" href="{lesson_link(vocabulary_lesson)}">{t("Study the full lesson", "Étudier la leçon complète")} →</a></div></article>'
 
-        f'<article class="card ws-card studio-card" id="memory" data-ws="memory">'
+        f'<article class="card ws-card studio-card" id="memory" data-ws="memory" data-activity-id="{memory_activity["activity_id"]}">'
         f'<div class="studio-card-head"><span class="tag">06 / MEMORY &amp; REVIEW</span><span class="badge badge-state">{t("Available", "Disponible")}</span></div>'
         f'<h3>Memory &amp; Review</h3><p>{t("Turn lesson vocabulary into repeated retrieval. Your local review history helps bring difficult words back.", "Transforme le vocabulaire des leçons en rappels réguliers. Ton historique local aide à faire revenir les mots difficiles.")}</p>'
+        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(memory_activity["outcome_en"], memory_activity["outcome_fr"]))}</p>'
+        f'<div class="studio-activity-meta"><span>{t(memory_activity["duration_en"], memory_activity["duration_fr"])}</span></div>'
         f'<div class="studio-task"><p class="eyebrow">{t("Your review system", "Ton système de révision")}</p>'
         f'<ul class="studio-focus-list"><li>{t("Retrieve before revealing the answer.", "Retrouve la réponse avant de la révéler.")}</li><li>{t("Mark difficult words honestly.", "Signale honnêtement les mots difficiles.")}</li><li>{t("Mix levels and revisit related lessons.", "Mélange les niveaux et reviens aux leçons liées.")}</li></ul>'
         f'<a class="button button-primary" href="../review/">{t("Open the review cards", "Ouvrir les cartes de révision")} →</a></div></article>'
