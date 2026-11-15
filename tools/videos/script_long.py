@@ -162,9 +162,9 @@ def build(key: str) -> str:
           kind="list", heading="Let's recap", heading_fr="À retenir", items=en["a_retenir"])
 
     # 9. Closing (fixed)
-    s.add("Site card with the lesson URL, next-video card, like / comment / subscribe icons animate.",
-          f"Full lesson: johngab7.github.io/JG-s-Learning-English/docs/lessons/{key}/  ·  Next: {nxt.upper()} {nxt_title}",
-          f"Find the full lesson and all the exercises on our website. Next, watch: {nxt_title}. "
+    s.add("'Link in the description' card, next-video card, like / comment / subscribe icons animate.",
+          f"Lesson + practice: link in the description (no URL in the video)  ·  Next: {nxt.upper()} {nxt_title}",
+          f"You'll find the lesson and practice materials in the link in the description. Next, watch: {nxt_title}. "
           "If you enjoyed this video, like it, leave a comment and subscribe!",
           kind="closing", key=key, next_key=nxt.upper(), next_title=nxt_title)
     s.add("Final card: logo centred, sign-off types in under it.", SIGN_OFF, SIGN_OFF, kind="signoff", text=SIGN_OFF)

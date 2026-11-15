@@ -31,13 +31,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 VOICES = Path(os.environ.get("JGLE_KOKORO_DIR") or HERE.parents[2] / "le-monde-en-chiffres" / "production" / "voix")
 VOICE_FILES = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
-SITE = "johngab7.github.io/JG-s-Learning-English/docs/"   # public base URL (Pages: master, root folder)
 W, H, FPS, SR = 1920, 1080, 30, 24000
-LEAD, TAIL, SLIDE = 0.35, 0.55, 0.35
+LEAD, TAIL, SLIDE = 0.4, 0.8, 0.45
+SPEED = 0.9            # Kokoro speed (pilot v1 used 0.95; JG asked for a slightly calmer pace)
+# extra breathing room after the voice, at pedagogically important moments (new concept, model, contrast, prompt)
+BEAT = {"section": 1.2, "formula": 1.0, "example": 0.8, "mistake": 1.4, "exercise": 1.2, "word": 0.8, "row": 0.6,
+        "pron": 0.6, "tip": 0.8, "title": 0.6, "list": 0.8, "context": 0.6}
 
 C = dict(forest="#173A36", ivory="#F7F5EF", gold="#C9A96E", sage="#A8B8A2", teal="#315C57",
          white="#FFFEFA", ink="#292D2B", grey="#777D77", wrong="#B97858", forest_deep="#0F2926",
-         listening="#7896A8", pron="#B97858", reading="#8FA58A", writing="#B98268", vocab="#C9A96E", memory="#547F80")
+         hl="#EFE3C8", wrong_bg="#F3E1D8", right_bg="#DCE7E1", listening="#7896A8", pron="#B97858", reading="#8FA58A", writing="#B98268", vocab="#C9A96E", memory="#547F80")
 WS = [C["listening"], C["reading"], C["writing"], C["memory"], C["vocab"], C["pron"]]
 
 
@@ -84,6 +87,38 @@ def wrap(text: str, f, width: int) -> list[str]:
     if cur:
         lines.append(cur)
     return lines
+
+
+def words_el(text, kind, size, color, width, spacing=1.25):
+    """Animation primitive 'assemble': one element per word, with its position inside the wrapped block.
+    Returns (list of (img, dx, dy, word), block height)."""
+    f = font(kind, size)
+    lh = int(size * spacing)
+    out = []
+    for i, line in enumerate(wrap(text, f, width)):
+        x = 0.0
+        for w in line.split():
+            out.append((text_el(w, kind, size, color, 10 ** 5), int(x), i * lh, w))
+            x += f.getlength(w + " ")
+    n_lines = (out[-1][2] // lh + 1) if out else 1
+    return out, n_lines * lh + int(size * 0.3)
+
+
+def assemble(S, words, x, y, t0, t1, mode="slide"):
+    """Reveal words in reading order between t0 and t1 (weighted by word length, like speech)."""
+    lens = [len(w) + 2 for *_, w in words]
+    tot, acc = sum(lens) or 1, 0
+    times = []
+    for (img, dx, dy, w), L in zip(words, lens):
+        ti = t0 + (t1 - t0) * acc / tot
+        S.add(img, x + dx, y + dy, ti, mode)
+        times.append(ti)
+        acc += L
+    return times
+
+
+def norm(w):
+    return re.sub(r"[^a-z']", "", w.lower().replace("’", "'"))
 
 
 def text_el(text, kind, size, color, width, spacing=1.25, align="left"):
@@ -139,9 +174,9 @@ def tts(text: str) -> np.ndarray:
             part = part.strip()
             if part:
                 ph.append(part if i % 2 else _kokoro.tokenizer.phonemize(part, "en-us"))
-        a, sr = _kokoro.create(" ".join(ph), voice="af_heart", speed=0.95, lang="en-us", is_phonemes=True)
+        a, sr = _kokoro.create(" ".join(ph), voice="af_heart", speed=SPEED, lang="en-us", is_phonemes=True)
     else:
-        a, sr = _kokoro.create(t, voice="af_heart", speed=0.95, lang="en-us")
+        a, sr = _kokoro.create(t, voice="af_heart", speed=SPEED, lang="en-us")
     assert sr == SR
     return a.astype(np.float32)
 
@@ -163,7 +198,12 @@ class Scene:
     def __init__(self, dark=False):
         self.dark = dark
         self.els: list[tuple] = []     # (img, x, y, t_in, mode)
-        self.draws: list = []          # callables (draw, t) for per-frame vector animation
+        self.draws: list = []          # per-frame vector animation drawn over the elements
+        self.under: list = []          # highlights drawn under the elements: (x, y, w, h, t_in, t_out, colour)
+
+    def mark(self, x, y, w, h, t_in, t_out=1e9, colour=None):
+        """Animation primitive 'highlight': a soft marker that sweeps in under a word, a cell or a line."""
+        self.under.append((int(x), int(y), int(w), int(h), t_in, t_out, colour or C["hl"]))
 
     def add(self, img, x, y, t_in=0.0, mode="slide"):
         self.els.append((img, int(x), int(y), t_in, mode))
@@ -246,13 +286,16 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
     elif k == "row":
         S.add(text_el(sc["heading"], "sans_b", 30, C["teal"], 1500), tx, 170, 0.0, "fade")
         c = card(1600, 120 + 110 * len(sc["cells"]))
-        S.add(c, tx, 240, 0.0, "fade")
+        S.add(c, tx, 240, 0.0, "bg")
         y = 290
-        times = stagger(len(sc["cells"]), s0, s0 + (s_end - s0) * 0.8)
-        for hd, cell, ti in zip(sc["heads"], sc["cells"], times):
+        lens = [len(f"{h} {c}".split()) for h, c in zip(sc["heads"], sc["cells"])]   # cells follow the voice
+        times = [s0 + (s_end - s0) * sum(lens[:i]) / max(sum(lens), 1) for i in range(len(lens))]
+        ends = times[1:] + [s_end + 0.4]
+        for hd, cell, ti, te in zip(sc["heads"], sc["cells"], times, ends):
             if hd:
                 S.add(text_el(hd, "sans_b", 30, C["grey"], 420), tx + 60, y + 14, ti)
-            S.add(text_el(cell, "serif_b", 54, C["forest"], 1050), tx + 520, y, ti)
+            el = S.add(text_el(cell, "serif_b", 54, C["forest"], 1050), tx + 520, y, ti)
+            S.mark(tx + 520, y - 6, el.width, el.height + 4, ti, te)
             y += 110
     elif k in ("example", "pron", "tip", "context", "model"):
         label = {"example": "Example", "pron": "Pronunciation", "tip": "Tip", "context": "The situation", "model": "Example answer"}[k]
@@ -260,11 +303,16 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         S.add(pill(label, col, C["white"], 30), tx, 200, 0.0)
         main = sc.get("sentence") or sc.get("text")
         big = k == "example"
-        el = text_el(main, "serif_b" if big else "sans", 76 if big else (56 if k == "pron" else 44), C["forest"] if big else C["ink"], 1550, 1.3)
-        S.add(el, tx, 300, 0.15)
-        y = 300 + el.height + 30
+        if big:
+            words, hgt = words_el(main, "serif_b", 76, C["forest"], 1550, 1.3)
+            assemble(S, words, tx, 300, s0, s0 + (s_end - s0) * 0.85)
+            y = 300 + hgt + 30
+        else:
+            el = text_el(main, "sans", 56 if k == "pron" else 44, C["ink"], 1550, 1.3)
+            S.add(el, tx, 300, 0.15)
+            y = 300 + el.height + 30
         if sc.get("note"):
-            S.add(text_el(sc["note"], "sans_i", 36, C["teal"], 1500), tx, y, s0 + 0.4)
+            S.add(text_el(sc["note"], "sans_i", 36, C["teal"], 1500), tx, y, s_end + 0.2 if big else s0 + 0.4)
         if sc.get("pause", 0) >= 2 and k in ("example", "pron"):
             S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
     elif k == "heading":
@@ -276,15 +324,21 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         S.add(pill("Common mistake", C["wrong"], C["white"], 30), tx, 180, 0.0)
         wr = text_el(sc["wrong"], "serif_b", 66, C["wrong"], 1550)
         S.add(wr, tx, 270, 0.1)
+        S.mark(tx, 268, wr.width, wr.height, 0.1, 1e9, C["wrong_bg"])
+        n_all = max(len(sc["voice"].split()), 1)
         n_not = len(("Not: " + sc["wrong"]).split())
-        n_all = len(sc["voice"].split())
-        t_say = s0 + (s_end - s0) * n_not / max(n_all, 1)
-        S.draws.append(("strike", tx, 270, wr, t_say - 0.3))
-        ri = text_el("✓ " + sc["right"], "serif_b", 66, C["teal"], 1550)
-        S.add(ri, tx, 290 + wr.height, t_say)
-        y = 330 + wr.height + ri.height
-        S.add(text_el(sc["why"], "sans", 36, C["ink"], 1500, 1.35), tx, y, t_say + 0.8)
-        S.add(text_el("FR · " + sc["why_fr"], "sans_i", 30, C["teal"], 1500, 1.3), tx, y + 120, t_say + 1.2)
+        n_say = n_not + len(("Say: " + sc["right"]).split())
+        t_say = s0 + (s_end - s0) * n_not / n_all
+        t_why = s0 + (s_end - s0) * n_say / n_all
+        S.draws.append(("strike", tx, 270, wr, t_say - 0.4))
+        words, hgt = words_el("✓ " + sc["right"], "serif_b", 66, C["teal"], 1550)
+        yr = 300 + wr.height
+        assemble(S, words, tx, yr, t_say + 0.15, max(t_say + 0.4, t_why - 0.3))
+        last = max((dx + im.width for im, dx, dy, w in words if dy == 0), default=0)
+        S.mark(tx, yr - 2, last, min(hgt, 96), t_why - 0.2, 1e9, C["right_bg"])
+        y = 340 + wr.height + hgt
+        S.add(text_el(sc["why"], "sans", 36, C["ink"], 1500, 1.35), tx, y, t_why)
+        S.add(text_el("FR · " + sc["why_fr"], "sans_i", 30, C["teal"], 1500, 1.3), tx, y + 120, t_why + 0.6)
     elif k == "bubble":
         speakers = sc.get("speakers") or [sc["who"]]
         side = speakers.index(sc["who"]) % 2 if sc["who"] in speakers else 0
@@ -294,7 +348,9 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
             S.add(el, 160 if sd == 0 else W - 160 - el.width, y, 0.0, "none")
             y += el.height + 18
         el = bubble_img(sc["who"], sc["line"], side, faded=False)
-        S.add(el, 160 if side == 0 else W - 160 - el.width, y, 0.0, "pop")
+        bx = 160 if side == 0 else W - 160 - el.width
+        S.add(el, bx, y, 0.0, "pop")
+        S.draws.append(("speak", bx + el.width + 24 if side == 0 else bx - 60, y + el.height / 2, s0, s_end))
         if sc.get("repeat"):
             S.add(pill("Listen and repeat", C["gold"], C["forest"], 26), W - 460, 130, 0.0, "fade")
             S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
@@ -305,7 +361,13 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         S.add(wd, tx, 260, 0.1)
         y = 270 + wd.height
         S.add(text_el(sc["definition"], "sans", 42, C["ink"], 1500), tx, y, s0 + 0.6)
-        S.add(text_el("“" + sc["example"] + "”", "serif_i", 50, C["teal"], 1500), tx, y + 90, s0 + (s_end - s0) * 0.45)
+        t_ex = s0 + (s_end - s0) * 0.45
+        words, hgt = words_el("“" + sc["example"] + "”", "serif_i", 50, C["teal"], 1500)
+        times = assemble(S, words, tx, y + 90, t_ex, t_ex + (s_end - t_ex) * 0.8, "fade")
+        target = norm(sc["word"].split()[0])
+        for (im, dx, dy, w), ti in zip(words, times):
+            if target and norm(w).startswith(target[: max(3, len(target) - 1)]):
+                S.mark(tx + dx, y + 88 + dy, im.width - 4, 62, s_end - 0.1)
         S.add(text_el("FR · " + sc["fr"], "sans_i", 32, C["grey"], 1500), tx, y + 200, s0 + 0.8)
     elif k in ("exercise", "open"):
         S.add(pill("Your turn", C["writing"], C["white"], 30), tx, 200, 0.0)
@@ -321,15 +383,15 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         S.add(el, tx, 300, 0.1)
         t_ans = sp[-1][0]
         S.draws.append(("ring", sp[0][1] + 0.1, t_ans - 0.1))
-        S.add(text_el("→ " + sc["a"], "serif_b", 70, C["gold"], 1400), tx, 320 + el.height, t_ans)
+        ans = S.add(text_el("→ " + sc["a"], "serif_b", 70, C["teal"], 1400), tx, 320 + el.height, t_ans)
+        S.mark(tx, 316 + el.height, ans.width, min(ans.height, 96), t_ans + 0.3, 1e9, C["right_bg"])
     elif k == "closing":
         S.add(text_el("Keep going", "serif_b", 80, C["forest"], 1500), tx, 160, 0.0)
         c1 = card(760, 330, C["white"])
         d = ImageDraw.Draw(c1)
-        d.text((50, 50), "Full lesson + exercises", font=font("sans_b", 34), fill=C["teal"])
-        host, path = SITE.split("/", 1)
-        for i, l in enumerate([host + "/", path, f"lessons/{sc['key']}/"]):
-            d.text((50, 120 + i * 42), l, font=font("sans", 30), fill=C["ink"])
+        d.text((50, 50), "Lesson + practice", font=font("sans_b", 34), fill=C["teal"])
+        for i, l in enumerate(["Link in the description", "below this video"]):   # no URL in the video (JG, 15/11)
+            d.text((50, 120 + i * 62), l, font=font("serif_b" if i == 0 else "sans", 42 if i == 0 else 32), fill=C["forest"] if i == 0 else C["grey"])
         S.add(c1, tx, 300, s0)
         c2 = card(760, 330, C["forest"])
         d = ImageDraw.Draw(c2)
@@ -383,8 +445,21 @@ def ease(x):
 
 def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
     fr = base.copy()
+    for img, x, y, t_in, mode in S.els:     # background cards first, so highlights sit on them
+        if mode == "bg" and t >= t_in:
+            p = ease((t - t_in) / SLIDE)
+            a = np.array(img)
+            a[..., 3] = (a[..., 3] * p).astype(np.uint8)
+            fr.alpha_composite(Image.fromarray(a), (x, y))
+    if S.under:
+        du = ImageDraw.Draw(fr)
+        for x, y, w, h, t_in, t_out, col in S.under:
+            if t_in <= t <= t_out + 0.3:
+                p = ease((t - t_in) / 0.4) * (1 - ease((t - t_out) / 0.3))
+                if p > 0.02:
+                    du.rounded_rectangle((x - 12, y, x - 12 + (w + 24) * min(1.0, ease((t - t_in) / 0.4)), y + h), radius=12, fill=col)
     for img, x, y, t_in, mode in S.els:
-        if t < t_in:
+        if t < t_in or mode == "bg":
             continue
         p = ease((t - t_in) / SLIDE) if mode != "none" else 1.0
         if p >= 1.0:
@@ -410,6 +485,12 @@ def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
                 first = wrap_first_width(wr)
                 yy = y + 40
                 d.line((x - 6, yy, x - 6 + first * p, yy), fill=C["wrong"], width=7)
+        elif spec[0] == "speak":
+            _, x, y, t0, t1 = spec
+            if t0 <= t <= t1:
+                for i in range(3):   # three small bars that breathe while the line is spoken
+                    hh = 10 + 12 * abs(math.sin(t * 5 + i * 1.1))
+                    d.rounded_rectangle((x + i * 14, y - hh / 2, x + i * 14 + 8, y + hh / 2), radius=4, fill=C["gold"])
         elif spec[0] in ("ring", "repeat", "timer"):
             _, t0, t1 = spec
             if t0 <= t <= t1 + 0.3 and t1 > t0:
@@ -489,8 +570,9 @@ def main():
         if len(parts) == 1 and sc.get("pause"):
             chunks.append(np.zeros(int(sc["pause"] * SR), np.float32))
             cur += sc["pause"]
-        chunks.append(np.zeros(int(TAIL * SR), np.float32))
-        cur += TAIL
+        tail = TAIL + BEAT.get(sc["kind"], 0.0)
+        chunks.append(np.zeros(int(tail * SR), np.float32))
+        cur += tail
         clip = np.concatenate(chunks)
         n_frames = int(round(len(clip) / SR * FPS))
         clip = np.pad(clip, (0, max(0, int(n_frames * SR / FPS) - len(clip))))[: int(n_frames * SR / FPS)]
@@ -533,7 +615,8 @@ def main():
             ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
         if sc["kind"] not in ("greeting", "signoff"):
             chrome(base, meta, S.dark)
-        static_until = max([e[3] + SLIDE for e in S.els] + [0])
+        static_until = max([e[3] + SLIDE for e in S.els] + [u[4] + 0.5 for u in S.under]
+                           + [u[5] + 0.4 for u in S.under if u[5] < 1e8] + [0])
         cache = None
         for fi in range(n):
             tt = fi / FPS
@@ -554,7 +637,7 @@ def main():
     ff.wait()
     save_sheet(thumbs, out / f"{key}{'-preview' if preview else ''}-scenes.png")
     (out / f"{key}-meta.json").write_text(json.dumps({"id": key, "duration_s": round(total / FPS, 1), "scenes": len(timeline),
-                                                       "voice": "Kokoro af_heart 0.95"}, indent=1))
+                                                       "voice": f"Kokoro af_heart {SPEED}"}, indent=1))
     print("OK", mp4, f"{total / FPS:.1f}s")
 
 
