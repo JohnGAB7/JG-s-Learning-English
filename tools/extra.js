@@ -111,7 +111,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     const evaluateCompletion=card=>{
       const button=card.querySelector('[data-complete-activity]');
       if(!button||progress[card.dataset.activityId]?.completed)return;
-      let ready=true;
+      let ready=false;
       const rule=card.dataset.completionRule;
       if(rule==='self_check_all'||rule==='saved_draft_word_range_and_self_check'){
         const checklist=card.querySelector('[data-activity-checklist]');
