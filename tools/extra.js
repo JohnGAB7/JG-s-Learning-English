@@ -103,6 +103,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       progress[id]={completed:true,completedAt:new Date().toISOString()};
       saveStore(progressKey,progress);
       renderStudioProgress();
+    document.addEventListener('studio:complete',event=>completeStudioActivity(event.detail?.id));
     };
     const evaluateCompletion=card=>{
       const button=card.querySelector('[data-complete-activity]');
@@ -130,7 +131,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       const vocab=card.querySelector('[data-vocab-sentence]');
       if(vocab){vocab.value=typeof vocabDrafts[id]==='string'?vocabDrafts[id]:'';vocab.addEventListener('input',()=>{vocabDrafts[id]=vocab.value;saveStore(vocabKey,vocabDrafts);evaluateCompletion(card);});}
       const draft=card.querySelector('[data-draft-field]');
-      if(draft)draft.addEventListener('input',()=>evaluateCompletion(card));
+      if(draft){draft.addEventListener('input',()=>evaluateCompletion(card));draft.addEventListener('studio:draft-loaded',()=>evaluateCompletion(card));}
       const completeButton=card.querySelector('[data-complete-activity]');
       if(completeButton)completeButton.addEventListener('click',()=>{evaluateCompletion(card);if(!completeButton.disabled)completeStudioActivity(id);});
       evaluateCompletion(card);
@@ -154,7 +155,7 @@ document.addEventListener("DOMContentLoaded",()=>{
         ?(button.dataset.correctFeedback||(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further."))
         :(button.dataset.retryFeedback||(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning."));
       feedback.dataset.state=correct?"correct":"retry";
-      if(correct){const card=button.closest('.studio-card[data-activity-id]');if(card)completeStudioActivity(card.dataset.activityId);}
+      if(correct){const card=button.closest('.studio-card[data-activity-id]');if(card)document.dispatchEvent(new CustomEvent('studio:complete',{detail:{id:card.dataset.activityId}}));}
     });
   });
 
@@ -174,9 +175,10 @@ document.addEventListener("DOMContentLoaded",()=>{
         counter.dataset.state=count===0?"empty":count<min?"below":count>max?"above":"in-range";
       }
     };
-    try{field.value=localStorage.getItem("jg-writing-"+key)||"";}catch(e){}
+    try{const saved=localStorage.getItem("jg-writing-"+key);field.value=saved||"";field.dataset.draftSaved=saved!==null?"true":"false";}catch(e){field.dataset.draftSaved="false";}
     updateCount();
-    field.addEventListener("input",updateCount);
+    field.dispatchEvent(new Event("studio:draft-loaded"));
+    field.addEventListener("input",()=>{field.dataset.draftSaved="false";updateCount();});
   });
 
   const search=document.querySelector("[data-speaking-search]");
@@ -214,7 +216,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     try{if(field)field.value=localStorage.getItem("jg-speaking-"+key)||"";}catch(e){}
     button.addEventListener("click",()=>{
       try{localStorage.setItem("jg-speaking-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
-      catch(e){if(feedback)feedback.textContent="Could not save in this browser.";}
+      catch(e){if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Impossible d’enregistrer dans ce navigateur.":"Could not save in this browser.";}
     });
   });
 
@@ -239,9 +241,9 @@ document.addEventListener("DOMContentLoaded",()=>{
   document.querySelectorAll("[data-writing-save]").forEach(button=>{
     const key=button.dataset.writingSave,field=document.getElementById(key);
     const feedback=document.querySelector('[data-writing-feedback="'+key+'"]');
-    try{if(field)field.value=localStorage.getItem("jg-writing-"+key)||"";}catch(e){}
+    try{if(field){const saved=localStorage.getItem("jg-writing-"+key);field.value=saved||"";field.dataset.draftSaved=saved!==null?"true":"false";}}catch(e){if(field)field.dataset.draftSaved="false";}
     button.addEventListener("click",()=>{
-      try{localStorage.setItem("jg-writing-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
+      try{localStorage.setItem("jg-writing-"+key,field?.value||"");if(field){field.dataset.draftSaved="true";field.dispatchEvent(new Event("studio:draft-loaded"));}if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Brouillon enregistré sur cet appareil.":"Draft saved on this device.";}
       catch(e){if(feedback)feedback.textContent="Could not save in this browser.";}
     });
   });
