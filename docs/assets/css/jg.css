@@ -239,3 +239,13 @@
 
 /* Home greeting (JG, 2026-11-15) */
 .hero-greeting{font-family:var(--font-display,Georgia,serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--ink,inherit);margin:0 0 14px}
+
+/* Optional learner account page */
+.account-status{padding:14px 18px;border-radius:14px;background:var(--surface-2,#EFEBE1);margin:0 0 24px}
+.account-status[data-state="ok"]{background:#DCE7E1}
+.account-status[data-state="error"]{background:#F3E1D8}
+.account-form{display:grid;gap:12px;max-width:520px;margin-bottom:32px}
+.account-form input{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid #A8B8A2;background:var(--surface,#fff);color:inherit}
+.account-hint{font-size:.92em;opacity:.8;margin:0}
+.account-signed{margin-bottom:32px}
+[data-account] [hidden]{display:none!important}

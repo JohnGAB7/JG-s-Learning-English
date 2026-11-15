@@ -216,10 +216,10 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}</div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("My account (optional)", "Mon compte (facultatif)")}</a></div></div>
 <div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
-<script src="{aup}assets/js/site.js" defer></script></body></html>
+<script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
 """
 
 
@@ -814,9 +814,36 @@ def build_about():
             + f'</div><div class="narrow lesson-content" style="margin-top:56px"><h2>{t("Our commitments", "Nos engagements")}</h2><ul>'
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
-            + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No cookies, no subscriber data. Only your theme, your news tab and your review progress are saved, in your own browser.", "Aucun cookie, aucune donnée d’abonné. Seuls ton thème, ton onglet d’actualités et ta progression de révision sont enregistrés, dans ton propre navigateur.")}</li>'
+            + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No advertising cookies, no tracking. Your theme, your news tab and your progress are saved in your own browser. An account is optional: it only keeps your email address and the list of activities you have completed, so you can find them on another device (see “My account”).", "Aucun cookie publicitaire, aucun pistage. Ton thème, ton onglet d’actualités et ta progression sont enregistrés dans ton propre navigateur. Le compte est facultatif : il ne garde que ton adresse e-mail et la liste des activités terminées, pour les retrouver sur un autre appareil (voir « Mon compte »).")}</li>'
             + f'<li><strong>{t("Free.", "Gratuit.")}</strong> {t("The lessons are free, and so are the recommended tools.", "Les leçons sont gratuites, tout comme les outils recommandés.")}</li></ul></div></div></section>')
     write("about/index.html", page(f"{t('About', 'À propos')} — {SITE}", body, 1, "about/", "about/"))
+
+
+def build_account():
+    """Optional account (Supabase magic link). The page works without JavaScript as an explanation only."""
+    body = (hero_page([t("My account", "Mon compte")], t("Optional", "Facultatif"), t("Keep your progress on every device.", "Retrouve ta progression sur tous tes appareils."),
+                      t("Everything on the site works without an account: your progress is saved in this browser. Sign in with your email if you want to find it on your phone, your computer or after clearing your browser.",
+                        "Tout le site fonctionne sans compte : ta progression est enregistrée dans ce navigateur. Connecte-toi avec ton e-mail si tu veux la retrouver sur ton téléphone, ton ordinateur ou après avoir vidé ton navigateur."), 1)
+            + '<section class="section"><div class="container narrow lesson-content account" data-account>'
+            + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
+            + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
+            + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
+            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
+            + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
+            + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
+            + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
+            + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p></div>'
+            + f'<h2>{t("What is synced", "Ce qui est synchronisé")}</h2><ul>'
+            + f'<li>{t("Completed Practice Studio activities.", "Les activités terminées des Ateliers.")}</li>'
+            + f'<li>{t("Completed Speak English units.", "Les unités terminées de Speak English.")}</li></ul>'
+            + f'<p>{t("Your notes and writing drafts stay in this browser only: they are never sent to the account.", "Tes notes et tes brouillons d’écriture restent uniquement dans ce navigateur : ils ne sont jamais envoyés sur le compte.")}</p>'
+            + f'<h2>{t("Privacy", "Confidentialité")}</h2><ul>'
+            + f'<li>{t("Stored: your email address (to send the sign-in link) and, for each completed activity, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le lien de connexion) et, pour chaque activité terminée, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
+            + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
+            + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
+            + f'<li>{t("To delete your account and its data, reply to the newsletter or contact the author; it will be done within 30 days.", "Pour supprimer ton compte et ses données, réponds à la newsletter ou contacte l’auteur ; ce sera fait sous 30 jours.")}</li></ul>'
+            + '</div></section>')
+    write("account/index.html", page(f"{t('My account', 'Mon compte')} — {SITE}", body, 1, "account/", ""))
 
 
 def build_assets():
@@ -827,6 +854,7 @@ def build_assets():
     write("assets/css/palette.css", (ROOT / "palette.css").read_text(encoding="utf-8"))
     write("assets/css/jg.css", (ROOT / "extra.css").read_text(encoding="utf-8"))
     write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8"))
+    write("assets/js/account.js", (ROOT / "account.js").read_text(encoding="utf-8"))
     for img in sorted((ROOT / "brand").iterdir()):
         write(f"assets/img/{img.name}", img.read_bytes())
     write(".nojekyll", "")
@@ -845,11 +873,12 @@ def build_language(lang):
     build_review()
     build_news()
     build_about()
+    build_account()
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
