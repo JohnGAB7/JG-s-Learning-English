@@ -192,6 +192,8 @@
 .studio-activity-meta{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.78rem;font-weight:650;margin:0 0 14px}
 .studio-task{padding:16px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius-m);margin:12px 0}
 .studio-task>.eyebrow{display:block;margin:0 0 8px}
+.studio-outcome{font-size:.88rem;color:var(--muted);margin:8px 0 12px}
+.studio-outcome strong{color:var(--ink)}
 .studio-task h4{margin:8px 0;color:var(--ink)}
 .studio-task .dialogue-box,.studio-task .reading-passage{background:var(--surface);margin:12px 0}
 .studio-button-row{display:flex;gap:8px;flex-wrap:wrap}
