@@ -71,9 +71,43 @@ document.addEventListener("DOMContentLoaded",()=>{
       if(!("speechSynthesis" in window)){button.textContent="Speech is not supported in this browser";return;}
       window.speechSynthesis.cancel();
       const utterance=new SpeechSynthesisUtterance(button.dataset.speakText);
-      utterance.lang="en-GB";utterance.rate=.88;
+      utterance.lang="en-GB";
+      utterance.rate=Math.max(.65,Math.min(1.15,Number(button.dataset.speakRate)||.88));
       window.speechSynthesis.speak(utterance);
     });
+  });
+
+  document.querySelectorAll("[data-check-quiz]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      const key=button.dataset.checkQuiz;
+      const chosen=document.querySelector('input[name="'+key+'"]:checked');
+      const feedback=document.querySelector('[data-quiz-feedback="'+key+'"]');
+      if(!feedback)return;
+      if(!chosen){
+        feedback.textContent=document.documentElement.lang==="fr"?"Choisis une réponse avant de vérifier.":"Choose an answer before checking.";
+        feedback.dataset.state="incomplete";
+        return;
+      }
+      const correct=chosen.value===button.dataset.answer;
+      feedback.textContent=correct
+        ?(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further.")
+        :(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning.");
+      feedback.dataset.state=correct?"correct":"retry";
+    });
+  });
+
+  document.querySelectorAll("[data-draft-field]").forEach(field=>{
+    const key=field.dataset.draftField;
+    const counter=document.querySelector('[data-word-count="'+key+'"]');
+    const updateCount=()=>{
+      const count=(field.value.trim().match(/\\S+/g)||[]).length;
+      if(counter)counter.textContent=counter.dataset.label
+        ?counter.dataset.label.replace("{count}",count)
+        :(document.documentElement.lang==="fr"?count+" / 70 mots":count+" / 70 words");
+    };
+    try{field.value=localStorage.getItem("jg-writing-"+key)||"";}catch(e){}
+    updateCount();
+    field.addEventListener("input",updateCount);
   });
 
   const search=document.querySelector("[data-speaking-search]");
