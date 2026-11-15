@@ -99,7 +99,7 @@
     var status = $("[data-account-status]"), form = $("[data-account-form]"), signed = $("[data-account-signed]");
     var say = function (txt, state) { status.textContent = txt; status.dataset.state = state || ""; };
     var show = function (user) {
-      form.hidden = !!user; signed.hidden = !user;
+      form.hidden = !!user; signed.hidden = !user; var warn = $("[data-account-warning]"); if (warn) warn.hidden = !!user;
       if (user) $("[data-account-email]").textContent = user.email || "";
     };
     say(tr("Checking your account…", "Vérification de ton compte…"));
