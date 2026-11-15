@@ -5,10 +5,12 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 ## Common rules for all five videos
 - **Format:** vertical 1080×1920, 30 fps, 60 to 90 s. Mobile first, and the same file plays on the lesson page.
 - **Voice:** Kokoro `af_heart` (English) only. No French voice. French appears only as small on-screen captions (marked **FR** below) for a key rule or a trap.
-- **Engine:** the Actu-Basics production engine (scene rendering, animation, narration timing, subtitles, QC), re-skinned with JG's Learning English palette and logo (light logo on light backgrounds, dark logo on dark).
+- **Independent brand (JG, 2026-11-15):** JG's Learning English has its own channel (YouTube, TikTok, Instagram). Only its own logo and palette (`tools/palette.css`, `assets/brand/`) appear: **no Actu-Basics logo, name or colours anywhere**. Only the technical engine (rendering, animation, narration timing, subtitles, QC) is reused from Actu-Basics.
 - **Animation:** text is built word by word, sentences transform on screen (I am → I'm), and dialogue bubbles pop in timed to the voice. There are no static slides.
 - **Subtitles:** burned-in English subtitles, plus an .srt file.
-- **Last scene:** "Full lesson: jgslearning… / lessons/<id>" + logo. Credit line in the description: "Synthetic voice: Kokoro-82M (Apache-2.0)".
+- **Opening (scene 0, every video, ≈ 3 s):** logo animation + greeting. Voice: "Hi everyone, and welcome to JG's Learning English!"
+- **Closing (last scene, every video, ≈ 8 s):** (1) the full lesson on the website, (2) the next video in the path, (3) the invitation. Voice: "Find the full lesson and exercises on our website. Next, watch <next>. If you enjoyed this video, like it, leave a comment and subscribe!" On screen: site link, next-video card, like / comment / subscribe icons. The description carries the credit line "Synthetic voice: Kokoro-82M (Apache-2.0)".
+- **Next video in the path:** A1·001 → A1·002 · A2·041 → A2·042 · B1·091 → B1·092 · B2·151 → B2·152 · C1·221 → C1·222 (titles from the programme; the card says "coming soon" until that video exists).
 - **Dialogues:** the dialogue comes from the lesson. One voice reads it, with a short pause between speakers. Each speaker has their own bubble colour and name tag.
 - **Source:** every sentence comes from the lesson JSON (`tools/data/en/lessons/<id>.json`). Nothing new is taught.
 
@@ -27,7 +29,7 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 | 7 | Dialogue (Anna / Karim) in chat bubbles, timed to the voice. | lesson dialogue, lines 1-4 | reads lines 1-4 |
 | 8 | Negative: "not" squeezes in, then "isn't" / "aren't". | I'm not · he isn't · they aren't | "To say no, add not: I'm not. He isn't. They aren't." |
 | 9 | Quick check: "___ you a student?" appears, with a 3 s countdown, then "Are". | ___ you a student? → **Are** | "Your turn. Blank, you a student? … Are you a student?" |
-| 10 | End card. | Full lesson + exercises: lessons/a1-001 | "The full lesson and exercises are on the site. See you there!" |
+| 10 | Closing: site link + next video + like/comment/subscribe. | Full lesson + exercises: lessons/a1-001 | standard closing (see common rules) |
 
 ## 2. A2·041 — Past simple, regular verbs (≈ 80 s)
 
@@ -42,7 +44,7 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 | 7 | Dialogue (Sophie / Daniel, Brussels) in bubbles. A Grand-Place illustration appears behind them. | lesson dialogue, lines 1-6 | reads lines 1-6 |
 | 8 | Trap: "I didn't worked" with a red strike on "-ed". | I didn't work yesterday. | "Never two pasts together: I didn't work, not I didn't worked." |
 | 9 | Quick check: "Did he ___ (like) them?", with a countdown. | → **like** | "Your turn… Did he like them?" |
-| 10 | End card. | lessons/a2-041 | "Practise the three -ed sounds in the full lesson." |
+| 10 | Closing: site link + next video + like/comment/subscribe. | lessons/a2-041 | standard closing (see common rules) |
 
 ## 3. B1·091 — The present perfect (≈ 85 s)
 
@@ -57,7 +59,7 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 | 7 | Dialogue (Tom / Amina, Brussels) in bubbles. | lesson dialogue, lines 1-6 | reads lines 1-6 |
 | 8 | Trap: "I live here since 2015" with a red strike, then it morphs. | I've lived here since 2015. · FR: *« depuis » = present perfect.* | "French speakers say I live here since… In English: I've lived here since 2015." |
 | 9 | Quick check: "How long ___ you ___ in Canada?" | → have … been | "Your turn… How long have you been in Canada?" |
-| 10 | End card. | lessons/b1-091 | "All the uses, with exercises, in the full lesson." |
+| 10 | Closing: site link + next video + like/comment/subscribe. | lessons/b1-091 | standard closing (see common rules) |
 
 ## 4. B2·151 — The passive voice (≈ 85 s)
 
@@ -71,7 +73,7 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 | 6 | Dialogue (Sophie / Daniel, Montreal) in bubbles. A police-tape illustration sits in the background. | lesson dialogue, lines 1-6 | reads lines 1-6 |
 | 7 | Traps: three cards flip, each red, then green. | I was born · it happened · is being built · FR: *« born » toujours au passif ; « happen » jamais.* | "Three classics: I was born. It happened, never was happened. It's being built." |
 | 8 | Quick check: "An email ___ (send) this afternoon." | → will be sent | "Your turn… An email will be sent this afternoon." |
-| 9 | End card. | lessons/b2-151 | "More tenses and practice in the full lesson." |
+| 9 | Closing: site link + next video + like/comment/subscribe. | lessons/b2-151 | standard closing (see common rules) |
 
 ## 5. C1·221 — Idioms at work (≈ 90 s)
 
@@ -86,7 +88,7 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 | 7 | Register switch: a meeting idiom becomes the formal equivalent on a client email. | snowed under → very busy · ballpark → approximate estimate · FR: *Idiome en réunion, mot neutre avec un client.* | "With a client, or in formal writing, use the neutral word." |
 | 8 | Jargon bin: "circle back", "synergy" thrown into a bin, with plain words replacing them. | circle back → discuss later | "And avoid empty jargon. Plain English is stronger." |
 | 9 | Quick check: "He doesn't pull his ___." | → weight | "Your turn… He doesn't pull his weight." |
-| 10 | End card. | lessons/c1-221 | "Thirty idioms, with register notes, in the full lesson." |
+| 10 | Closing: site link + next video + like/comment/subscribe. | lessons/c1-221 | standard closing (see common rules) |
 
 ---
 
