@@ -584,7 +584,6 @@ def build_studios():
             f'<button class="button button-outline" type="button" data-complete-activity="{key}" '
             f'disabled>{t(label_en, label_fr)}</button>'
         )
-        )
 
     listening_activity = activity_by_studio["listening"]
     listening_lesson = source_lesson(listening_activity["source_lesson_id"])
