@@ -3,7 +3,7 @@
  * Local-first: the site works without an account and keeps saving progress in the browser.
  * When the learner signs in, completed Studio activities and Speak units are merged with the account
  * (union of completions; "completed" never goes back to "started", the database enforces it too).
- * Only the public project URL and the publishable key are here; RLS limits every row to its owner.
+ * Lessons marked as finished (lesson:<id>) are synced too. Only the public project URL and the publishable key are here; RLS limits every row to its owner.
  * supabase-js is loaded only on the account page, or on other pages when a session already exists.
  */
 (function () {
@@ -14,6 +14,7 @@
   var SESSION_KEY = "sb-fowrmohjqkufxujvucdy-auth-token";
   var STUDIO_KEY = "jg-studio-progress-v1";
   var SPEAK_PREFIX = "jg-speaking-complete-";
+  var LESSONS_KEY = "jg-lessons-done-v1";
   var ITEM_ID = /^(lesson|studio|speak|review):[a-z0-9][a-z0-9._:-]*$/;
   var FR = document.documentElement.lang === "fr";
   var tr = function (en, fr) { return FR ? fr : en; };
@@ -31,6 +32,10 @@
     Object.keys(studio).forEach(function (id) {
       if (studio[id] && studio[id].completed) out.push({ item_id: "studio:" + id, status: "completed", updated_at: studio[id].completedAt || new Date(0).toISOString() });
     });
+    var lessons = readJSON(LESSONS_KEY);
+    Object.keys(lessons).forEach(function (id) {
+      out.push({ item_id: "lesson:" + id, status: "completed", updated_at: lessons[id] || new Date(0).toISOString() });
+    });
     for (var i = 0; i < s.length; i++) {
       var k = s.key(i);
       if (k && k.indexOf(SPEAK_PREFIX) === 0 && s.getItem(k) === "1") out.push({ item_id: "speak:" + k.slice(SPEAK_PREFIX.length), status: "completed", updated_at: new Date(0).toISOString() });
@@ -41,14 +46,16 @@
   /* Write account completions back into the browser; never removes anything local. */
   function applyRemote(rows) {
     var s = store(); if (!s) return 0;
-    var studio = readJSON(STUDIO_KEY), added = 0, studioChanged = false;
+    var studio = readJSON(STUDIO_KEY), lessons = readJSON(LESSONS_KEY), added = 0, studioChanged = false, lessonsChanged = false;
     rows.forEach(function (r) {
       if (r.status !== "completed") return;
-      var m = /^(studio|speak):(.+)$/.exec(r.item_id); if (!m) return;
+      var m = /^(studio|speak|lesson):(.+)$/.exec(r.item_id); if (!m) return;
+      if (m[1] === "lesson" && !lessons[m[2]]) { lessons[m[2]] = r.updated_at; lessonsChanged = true; added++; }
       if (m[1] === "studio" && !(studio[m[2]] && studio[m[2]].completed)) { studio[m[2]] = { completed: true, completedAt: r.updated_at }; studioChanged = true; added++; }
       if (m[1] === "speak" && s.getItem(SPEAK_PREFIX + m[2]) === null) { try { s.setItem(SPEAK_PREFIX + m[2], "1"); added++; } catch (e) {} }
     });
     if (studioChanged) { try { s.setItem(STUDIO_KEY, JSON.stringify(studio)); } catch (e) {} }
+    if (lessonsChanged) { try { s.setItem(LESSONS_KEY, JSON.stringify(lessons)); } catch (e) {} }
     return added;
   }
 
@@ -80,6 +87,7 @@
       if (res.error) throw res.error;
       var pulled = applyRemote(res.data || []);
       try { store().setItem("jg-account-last-sync", new Date().toISOString()); } catch (e) {}
+      try { document.dispatchEvent(new CustomEvent("account:synced")); } catch (e) {}
       return { pushed: push.length, pulled: pulled, total: (res.data || []).length };
     });
   }
@@ -146,6 +154,7 @@
     }).catch(function () {});
   };
   document.addEventListener("studio:complete", function () { setTimeout(send, 300); });
+  document.addEventListener("lesson:complete", function () { setTimeout(send, 300); });
   document.addEventListener("click", function (ev) { if (ev.target.closest && ev.target.closest("[data-complete-unit]")) setTimeout(send, 300); });
   send();
 })();

@@ -249,3 +249,18 @@
 .account-hint{font-size:.92em;opacity:.8;margin:0}
 .account-signed{margin-bottom:32px}
 [data-account] [hidden]{display:none!important}
+/* My space */
+.space-link{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;border:1px solid var(--line,#ddd);color:inherit}
+.space-link svg{width:19px;height:19px}
+.space-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:8px 0 40px}
+.space-stat{padding:22px;border-radius:18px;background:var(--surface,#fff);border:1px solid rgba(16,38,56,.08)}
+.space-num{font-family:"Source Serif 4",serif;font-size:2.4rem;font-weight:600;color:var(--teal,#315C57)}
+.space-total{font-size:1.1rem;opacity:.7}
+.space-label{display:block;margin-top:4px;font-size:.95rem}
+.space-resume{margin-bottom:36px}
+.space-next .button{margin:0 8px 10px 0}
+.lesson-done{margin:40px 0 24px;padding:22px 24px;border-radius:18px;background:#DCE7E1;color:#173A36}
+.lesson-done .text-link{margin-left:10px}
+[data-account]{margin-top:56px}
+@media(max-width:600px){.space-link{width:34px;height:34px}}
+@media (max-width:520px){.space-grid{grid-template-columns:1fr 1fr;gap:10px}.space-stat{padding:16px}.space-num{font-size:1.9rem}}

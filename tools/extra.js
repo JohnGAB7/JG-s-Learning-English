@@ -258,3 +258,35 @@ document.addEventListener("DOMContentLoaded",()=>{
     });
   });
 });
+
+/* ---- My space: lesson finished, resume, local dashboard (browser only; synced by account.js when signed in) ---- */
+(function(){
+  const FR=document.documentElement.lang==="fr",LESSONS="jg-lessons-done-v1",LAST="jg-last-lesson-v1";
+  const ls=()=>{try{return window.localStorage;}catch(e){return null;}};
+  const read=k=>{try{const v=JSON.parse(ls()?.getItem(k)||"{}");return v&&typeof v==="object"&&!Array.isArray(v)?v:{};}catch(e){return {};}};
+  const done=document.querySelector("[data-lesson-done]");
+  if(done){
+    const id=done.dataset.lessonDone,btn=done.querySelector("[data-lesson-done-btn]");
+    try{ls()?.setItem(LAST,JSON.stringify({id,at:new Date().toISOString()}));}catch(e){}
+    const paint=()=>{if(read(LESSONS)[id]){btn.textContent=btn.dataset.labelDone;btn.disabled=true;done.dataset.state="done";}};
+    btn.addEventListener("click",()=>{const d=read(LESSONS);if(!d[id]){d[id]=new Date().toISOString();try{ls()?.setItem(LESSONS,JSON.stringify(d));}catch(e){return;}}paint();document.dispatchEvent(new CustomEvent("lesson:complete",{detail:{id}}));});
+    paint();
+  }
+  const dash=document.querySelector("[data-space-dashboard]");
+  if(!dash)return;
+  const render=()=>{
+    const s=ls(),set=(k,v)=>{const el=dash.querySelector('[data-space="'+k+'"]');if(el)el.textContent=String(v);};
+    const studio=read("jg-studio-progress-v1"),review=read("jg-review"),keys=[];
+    if(s)for(let i=0;i<s.length;i++)keys.push(s.key(i));
+    set("lessons",Object.keys(read(LESSONS)).filter(k=>window.SPACE_LESSONS&&window.SPACE_LESSONS[k]).length);
+    set("studios",Object.values(studio).filter(v=>v&&v.completed).length);
+    set("speak",keys.filter(k=>k.startsWith("jg-speaking-complete-")&&s.getItem(k)==="1").length);
+    set("review",Object.keys(review).length);
+    set("review-hard",Object.values(review).filter(v=>Number(v)>=5).length);
+    set("drafts",keys.filter(k=>k.startsWith("jg-writing-")&&(s.getItem(k)||"").trim()).length);
+    const last=read(LAST),info=window.SPACE_LESSONS&&window.SPACE_LESSONS[last.id],p=dash.querySelector("[data-space-resume]");
+    if(info&&p){p.textContent="";const a=document.createElement("a");a.className="button button-primary";a.href="../lessons/"+last.id+"/";a.textContent=(FR?"Reprendre : ":"Resume: ")+info[0]+" · "+info[1]+" →";p.append(a);
+      if(read(LESSONS)[last.id]){const m=document.createElement("span");m.className="muted";m.textContent=FR?"  (déjà terminée)":"  (already finished)";p.append(m);}}
+  };
+  render();document.addEventListener("account:synced",render);
+})();
