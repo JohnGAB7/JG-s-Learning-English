@@ -198,6 +198,7 @@ def channel_kit(out: Path):
     b.alpha_composite(s2, (507 + 384, 720 - 130 + t.height + 10))
     b.convert("RGB").save(k / "youtube-banner-2560x1440.png")
     pls = "\n".join(f"- **{c} English — {n}**: {th}" for c, n, _, th in LEVELS.values())
+    shutil.copyfile(HERE / "GUIDE-PUBLICATION.md", k / "GUIDE-PUBLICATION.md")
     (k / "CHANNELS.md").write_text(f"""# Créer les chaînes — {CHANNEL}
 
 Même nom, même photo de profil et même identifiant partout. Vérifie la disponibilité dans cet ordre :
@@ -326,7 +327,7 @@ def main(argv):
     playlist_files(out)
     (out / "README.md").write_text(f"""# Publication — {CHANNEL}
 
-1. `00-channels/` : créer les chaînes YouTube, TikTok et Instagram (textes, photo de profil, bannière, playlists).
+1. `00-channels/` : **commence par `GUIDE-PUBLICATION.md`** (création des chaînes pas à pas, mise en ligne, calendrier, commentaires épinglés, conseils pour la viralité), puis `CHANNELS.md` (textes, photo de profil, bannière, playlists).
 2. `youtube/<niveau>/` : un dossier par playlist (`PLAYLIST.md` = son titre et sa description), puis un sous-dossier par vidéo avec
    `video.mp4`, `thumbnail.png` (miniature), `subtitles-en.srt`, `youtube.md` (titre, description avec chapitres et lien du site, tags) et `youtube-quiz.md`.
 3. `shorts/<niveau>/` : un sous-dossier par Short avec `short.mp4`, `cover.png`, `subtitles-en.srt` et `post.md` (textes YouTube Shorts, TikTok, Instagram).
