@@ -189,6 +189,13 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 - The writing activity now makes its 50–70 word target explicit and reports below-range, in-range and above-range states without preventing the learner from saving a draft.
 - The Studio hero copy now describes the lesson library as the shared foundation, rather than incorrectly implying that every activity maps to exactly one lesson.
 
+### Learner progress layer — 2026-11-15
+- Added a six-activity progress overview and a persistent completion state scoped to the current browser/device.
+- Listening and Reading complete only after a correct comprehension answer. Pronunciation requires all three self-checks. Writing requires all four checks, a saved draft and the 50–70-word target. Vocabulary requires a learner-produced sentence of at least four words. Memory uses an explicit learner confirmation after a review session.
+- Pronunciation/Writing checklists and the Vocabulary sentence persist locally. Writing drafts still require an explicit save action. No learner data is sent to a server.
+- Browser storage availability is checked and failure is disclosed in the progress panel. This is local progress, not an account-backed learning record or synchronised profile.
+- These interactions have been reviewed at source level only; no browser, accessibility, storage-failure or full-build test has yet been run.
+
 ### Validation and remaining work
 - Added `tools/validate_studios.py` to check both language editions, source existence, CEFR consistency, required source material, stable IDs and quiz evidence.
 - The build itself also validates Studio contracts before rendering.
