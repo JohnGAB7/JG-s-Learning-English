@@ -2,7 +2,7 @@
 
 The LONG horizontal lesson videos (16:9, YouTube + embedded on the site) are generated from the lessons by `tools/videos/script_long.py` into `tools/videos/long/<id>.md`. These Shorts go to YouTube Shorts, TikTok and Instagram only (not on the site) and point to the site and the long video.
 
-Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one concrete solution per point, then Claude produces).
+Status (2026-11-15): editorial review **integrated** (ChatGPT's single pass, PR #5). Long-video pilot A1-001 **rendered** (9 min 32, tools/videos/render.py), waiting for JG's viewing; audio and visual QC on the pilot before rendering A2/B1/B2/C1. Shorts: scripts written, vertical renderer still to build.
 
 ## Common rules for all five videos
 - **Format:** vertical 1080×1920, 30 fps, 60 s to 2 min 55 max. Not embedded on the site.
@@ -94,8 +94,8 @@ Status: **waiting for ChatGPT's single review** (JG, 2026-11-15: one pass, one c
 
 ---
 
-## Production checklist (after the review)
-1. Apply ChatGPT's single review: one concrete solution per point.
-2. Write the five YAML scene files for the engine (FR captions, EN voice) and render the previews.
+## Production checklist
+1. Done: ChatGPT's single review applied.
+2. Done: scene files (tools/videos/long/<id>.json) and the 16:9 renderer; pilot A1-001 rendered, contact sheet `--sheet-only`.
 3. QC: safe zones, mobile readability, subtitle sync, and listening to the whole voice track.
 4. Publish to `docs/media/videos/<id>.mp4`, with a player on the lesson page (FR and EN). The "coming soon" label is removed only once the file exists.

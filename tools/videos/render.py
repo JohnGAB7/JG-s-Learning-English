@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Render a LONG 16:9 lesson video from tools/videos/long/<id>.json (made by script_long.py).
 
-    python3 tools/videos/render.py a1-001 [--preview N]   -> tools/videos/out/<id>.mp4 (+ .srt)
+    python3 tools/videos/render.py a1-001 [--preview N]   -> tools/videos/out/<id>.mp4 (+ .srt, -scenes.png, -meta.json)
+    python3 tools/videos/render.py a1-001 --sheet-only    -> tools/videos/out/<id>-scenes.png only (no voice, fast layout check)
+
+Kokoro models: set JGLE_KOKORO_DIR to the folder holding kokoro-v1.0.onnx and voices-v1.0.bin (default: the
+Actu-Basics checkout next to this repo, ../le-monde-en-chiffres/production/voix). They are not copied here:
+download them with le-monde-en-chiffres/production/telecharger_voix.py; licences in that repo's docs/voice-licenses.md.
 
 Own brand only (JG's Learning English logo + palette, Source Serif 4 + Inter). English voice only:
 Kokoro `af_heart` (models: le-monde-en-chiffres/production/voix, see CLAUDE.md). French appears only
@@ -12,6 +17,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import re
 import subprocess
 import sys
@@ -23,7 +29,9 @@ from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VOICES = Path("/home/user/le-monde-en-chiffres/production/voix")
+VOICES = Path(os.environ.get("JGLE_KOKORO_DIR") or HERE.parents[2] / "le-monde-en-chiffres" / "production" / "voix")
+VOICE_FILES = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
+SITE = "johngab7.github.io/JG-s-Learning-English/docs/"   # public base URL (Pages: master, root folder)
 W, H, FPS, SR = 1920, 1080, 30, 24000
 LEAD, TAIL, SLIDE = 0.35, 0.55, 0.35
 
@@ -319,7 +327,8 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         c1 = card(760, 330, C["white"])
         d = ImageDraw.Draw(c1)
         d.text((50, 50), "Full lesson + exercises", font=font("sans_b", 34), fill=C["teal"])
-        for i, l in enumerate(["johngab7.github.io/", "JG-s-Learning-English/", f"docs/lessons/{sc['key']}/"]):
+        host, path = SITE.split("/", 1)
+        for i, l in enumerate([host + "/", path, f"lessons/{sc['key']}/"]):
             d.text((50, 120 + i * 42), l, font=font("sans", 30), fill=C["ink"])
         S.add(c1, tx, 300, s0)
         c2 = card(760, 330, C["forest"])
@@ -445,8 +454,13 @@ def main():
     key = sys.argv[1]
     preview = int(sys.argv[sys.argv.index("--preview") + 1]) if "--preview" in sys.argv else None
     scenes = json.loads((HERE / "long" / f"{key}.json").read_text(encoding="utf-8"))
+    sheet_only = "--sheet-only" in sys.argv
     if preview:
         scenes = scenes[:preview] + scenes[-2:]
+    missing = [f for f in VOICE_FILES if not (VOICES / f).is_file()]
+    if missing and not sheet_only:
+        raise SystemExit(f"Kokoro models missing in {VOICES}: {', '.join(missing)}. "
+                         "Set JGLE_KOKORO_DIR or run le-monde-en-chiffres/production/telecharger_voix.py.")
     out = HERE / "out"
     out.mkdir(exist_ok=True)
     en = json.loads((ROOT / "tools/data/en/lessons" / f"{key}.json").read_text(encoding="utf-8"))
@@ -464,7 +478,7 @@ def main():
         segs, cur = [], LEAD
         chunks = [np.zeros(int(LEAD * SR), np.float32)]
         for j, ptxt in enumerate(parts):
-            a = tts(ptxt)
+            a = np.zeros(int(len(ptxt.split()) / 2.3 * SR), np.float32) if sheet_only else tts(ptxt)
             segs.append((cur, cur + len(a) / SR))
             subs.append((t + cur, t + cur + len(a) / SR, clean_voice(ptxt)))
             chunks.append(a)
@@ -492,6 +506,11 @@ def main():
     with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(subs, 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
+    if sheet_only:
+        thumbs = [render_scene(sc, segs, n, meta, [], n - 1, 0.5) for sc, segs, n in timeline]
+        save_sheet(thumbs, out / f"{key}-scenes.png")
+        print("OK", out / f"{key}-scenes.png", f"estimated {total / FPS:.0f}s")
+        return
     # 2. frames -> ffmpeg
     mp4 = out / f"{key}{'-preview' if preview else ''}.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -499,6 +518,7 @@ def main():
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)],
                           stdin=subprocess.PIPE)
     history: list = []
+    thumbs: list = []
     done = 0
     prev_kind = None
     for sc, segs, n in timeline:
@@ -526,11 +546,39 @@ def main():
             else:
                 fr = draw_frame(base, S, tt, g).convert("RGB")
             ff.stdin.write(fr.tobytes())
+            if fi == n - 1:
+                thumbs.append(fr.resize((W // 5, H // 5)))
         done += n
         print(f"frames {done}/{total}", flush=True)
     ff.stdin.close()
     ff.wait()
+    save_sheet(thumbs, out / f"{key}{'-preview' if preview else ''}-scenes.png")
+    (out / f"{key}-meta.json").write_text(json.dumps({"id": key, "duration_s": round(total / FPS, 1), "scenes": len(timeline),
+                                                       "voice": "Kokoro af_heart 0.95"}, indent=1))
     print("OK", mp4, f"{total / FPS:.1f}s")
+
+
+def render_scene(sc, segs, n, meta, history, fi, g):
+    S = layout(sc, segs, meta, history)
+    base = Image.new("RGBA", (W, H), C["forest"] if S.dark else C["ivory"])
+    if S.dark:
+        ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
+    if sc["kind"] not in ("greeting", "signoff"):
+        chrome(base, meta, S.dark)
+    return draw_frame(base, S, fi / FPS, g).convert("RGB").resize((W // 5, H // 5))
+
+
+def save_sheet(thumbs, path, cols=6):
+    """Contact sheet: the last frame of every scene, numbered, to check layout and overflow."""
+    tw, th = W // 5, H // 5
+    rows = math.ceil(len(thumbs) / cols)
+    sheet = Image.new("RGB", (cols * (tw + 8) + 8, rows * (th + 8) + 8), (40, 40, 40))
+    d = ImageDraw.Draw(sheet)
+    for i, im in enumerate(thumbs):
+        x, y = 8 + (i % cols) * (tw + 8), 8 + (i // cols) * (th + 8)
+        sheet.paste(im, (x, y))
+        d.text((x + 4, y + th - 18), str(i), font=font("sans_b", 14), fill=(200, 60, 60))
+    sheet.save(path)
 
 
 if __name__ == "__main__":
