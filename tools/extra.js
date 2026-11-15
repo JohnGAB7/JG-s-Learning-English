@@ -103,8 +103,8 @@ document.addEventListener("DOMContentLoaded",()=>{
       progress[id]={completed:true,completedAt:new Date().toISOString()};
       saveStore(progressKey,progress);
       renderStudioProgress();
-    document.addEventListener('studio:complete',event=>completeStudioActivity(event.detail?.id));
     };
+    document.addEventListener('studio:complete',event=>completeStudioActivity(event.detail?.id));
     const evaluateCompletion=card=>{
       const button=card.querySelector('[data-complete-activity]');
       if(!button||progress[card.dataset.activityId]?.completed)return;
@@ -131,7 +131,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       const vocab=card.querySelector('[data-vocab-sentence]');
       if(vocab){vocab.value=typeof vocabDrafts[id]==='string'?vocabDrafts[id]:'';vocab.addEventListener('input',()=>{vocabDrafts[id]=vocab.value;saveStore(vocabKey,vocabDrafts);evaluateCompletion(card);});}
       const draft=card.querySelector('[data-draft-field]');
-      if(draft){draft.addEventListener('input',()=>evaluateCompletion(card));draft.addEventListener('studio:draft-loaded',()=>evaluateCompletion(card));}
+      if(draft){draft.addEventListener('input',()=>{draft.dataset.draftSaved='false';evaluateCompletion(card);});draft.addEventListener('studio:draft-loaded',()=>evaluateCompletion(card));}
       const completeButton=card.querySelector('[data-complete-activity]');
       if(completeButton)completeButton.addEventListener('click',()=>{evaluateCompletion(card);if(!completeButton.disabled)completeStudioActivity(id);});
       evaluateCompletion(card);
@@ -244,7 +244,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     try{if(field){const saved=localStorage.getItem("jg-writing-"+key);field.value=saved||"";field.dataset.draftSaved=saved!==null?"true":"false";}}catch(e){if(field)field.dataset.draftSaved="false";}
     button.addEventListener("click",()=>{
       try{localStorage.setItem("jg-writing-"+key,field?.value||"");if(field){field.dataset.draftSaved="true";field.dispatchEvent(new Event("studio:draft-loaded"));}if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Brouillon enregistré sur cet appareil.":"Draft saved on this device.";}
-      catch(e){if(feedback)feedback.textContent="Could not save in this browser.";}
+      catch(e){if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Impossible d’enregistrer dans ce navigateur.":"Could not save in this browser."; }
     });
   });
 });
