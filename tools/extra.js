@@ -112,17 +112,22 @@ document.addEventListener("DOMContentLoaded",()=>{
       const button=card.querySelector('[data-complete-activity]');
       if(!button||progress[card.dataset.activityId]?.completed)return;
       let ready=true;
-      const checklist=card.querySelector('[data-activity-checklist]');
-      if(checklist){const checks=[...checklist.querySelectorAll('input[type="checkbox"]')];ready=checks.length>0&&checks.every(input=>input.checked);}
-      if(button.hasAttribute('data-requires-word-range')){
-        const field=document.getElementById(button.dataset.requiresWordRange),counter=field&&document.querySelector('[data-word-count="'+field.id+'"]');
+      const rule=card.dataset.completionRule;
+      if(rule==='self_check_all'||rule==='saved_draft_word_range_and_self_check'){
+        const checklist=card.querySelector('[data-activity-checklist]');
+        const checks=checklist?[...checklist.querySelectorAll('input[type="checkbox"]')]:[];
+        ready=checks.length>0&&checks.every(input=>input.checked);
+      }
+      if(rule==='saved_draft_word_range_and_self_check'){
+        const field=card.querySelector('[data-draft-field]'),counter=field&&document.querySelector('[data-word-count="'+field.id+'"]');
         const count=field?(field.value.trim().match(/\S+/g)||[]).length:0,min=counter?Number(counter.dataset.minWords)||0:0,max=counter?Number(counter.dataset.maxWords)||70:70;
         ready=ready&&!!field&&field.dataset.draftSaved==='true'&&count>=min&&count<=max;
       }
-      if(button.hasAttribute('data-requires-vocab-sentence')){
+      if(rule==='learner_example_min_4_words'){
         const field=card.querySelector('[data-vocab-sentence]'),count=field?(field.value.trim().match(/\S+/g)||[]).length:0;
-        ready=ready&&count>=4;
+        ready=count>=4;
       }
+      if(rule==='manual_review_confirmation')ready=true;
       button.disabled=!ready;
     };
     studioCards.forEach(card=>{
