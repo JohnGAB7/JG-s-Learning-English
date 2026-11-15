@@ -18,6 +18,7 @@ import shutil
 import sys
 from pathlib import Path
 
+import site_audio  # noqa: E402
 import validate_lessons  # noqa: E402
 from speaking import build_catalogue, validate_catalogue  # noqa: E402
 from studios import ACTIVITIES, validate_activities  # noqa: E402
@@ -312,7 +313,9 @@ def build_path():
 
 
 def _speaking_unit(topic, level, unit):
-    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)} <button class="phrase-audio" type="button" data-speak-text="{e(b)}" aria-label="{t("Listen to this line", "Écouter cette réplique")}">▶</button></p>' for a, b in unit["dialogue"])
+    voices = site_audio.cast([a for a, _ in unit["dialogue"]], topic["id"] + level)
+    dialogue = "".join(f'<p><strong>{e(a)}:</strong> {e(b)} <button class="phrase-audio" type="button" data-speak-text="{e(b)}" data-speak-voice="{voices[a]}" aria-label="{t("Listen to this line", "Écouter cette réplique")}">▶</button></p>' for a, b in unit["dialogue"])
+    turns = e(json.dumps([[voices[a], b] for a, b in unit["dialogue"]], ensure_ascii=False))
     expressions = "".join(f"<li>{e(x)}</li>" for x in unit["expressions"])
     words = "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td><td>{e(c)}</td></tr>' for a, b, c in unit["vocabulary"])
     questions = "".join(f"<li>{e(x)}</li>" for x in unit["questions"])
@@ -328,7 +331,7 @@ def _speaking_unit(topic, level, unit):
         f'<div class="speaking-unit-body"><p class="eyebrow">{t("Real-life situation", "Situation réelle")}</p><p>{e(unit["scenario"])}</p>'
         f'<h4>{t("Your goals", "Tes objectifs")}</h4><ul>{outcomes}</ul>'
         f'<h4>{t("Model dialogue", "Dialogue modèle")}</h4><div class="dialogue-box" lang="en">{dialogue}</div>'
-        f'<button class="button button-outline" type="button" data-speak-text="{speech}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
+        f'<button class="button button-outline" type="button" data-speak-text="{speech}" data-speak-turns="{turns}">{t("Listen to the dialogue", "Écouter le dialogue")}</button><p class="muted">{t("Listen to each line, repeat it, then shadow the full dialogue.", "Écoute chaque réplique, répète-la, puis fais du shadowing sur le dialogue complet.")}</p>'
         f'<h4>{t("Natural expressions", "Expressions naturelles")}</h4><ul>{expressions}</ul>'
         f'<h4>{t("Vocabulary in context", "Vocabulaire en contexte")}</h4><div class="table-wrap"><table class="words"><thead><tr><th>{t("Expression", "Expression")}</th><th>{t("Example", "Exemple")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{words}</tbody></table></div>'
         f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>{related_block}'
@@ -356,7 +359,7 @@ def build_speak():
         f'<div class="grid-3"><article class="card"><h3>Hello!</h3><p lang="en">Hello. Hi. Good morning.</p><button class="button button-outline" type="button" data-speak-text="Hello. Hi. Good morning." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
         f'<article class="card"><h3>{t("Say your name", "Dire son nom")}</h3><p lang="en">My name is… What is your name?</p><button class="button button-outline" type="button" data-speak-text="My name is… What is your name?" data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
         f'<article class="card"><h3>{t("Be polite", "Être poli")}</h3><p lang="en">Please. Thank you. Yes. No. Sorry.</p><button class="button button-outline" type="button" data-speak-text="Please. Thank you. Yes. No. Sorry." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article></div>'
-        f'<p class="muted">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos. It is not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos. Ce n’est pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></div></section>'
+        f'<p class="muted">{t("Press a button again to stop.", "Appuie de nouveau sur un bouton pour arrêter.")}</p></div></section>'
     )
     level_options = "".join('<option value="' + lv + '">' + lv + '</option>' for lv in SPEAKING["levels"])
     filters = (
@@ -606,6 +609,8 @@ def build_studios():
         for line in listening_lines if len(line) >= 2
     )
     listening_text = " ".join(str(line[1]) for line in listening_lines if len(line) >= 2)
+    _lv = site_audio.cast([str(line[0]) for line in listening_lines if len(line) >= 2], "listening")
+    listening_turns = e(json.dumps([[_lv[str(line[0])], str(line[1])] for line in listening_lines if len(line) >= 2], ensure_ascii=False))
     listening_level = (listening_lesson or {}).get("niveau", "A2")
     listening_number = (listening_lesson or {}).get("n", 41)
 
@@ -656,11 +661,11 @@ def build_studios():
         f'{activity_progress(listening_activity)}'
         f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
         f'<p>{t("Listen once without reading. Then answer the detail question below.", "Écoute une première fois sans lire. Réponds ensuite à la question de détail ci-dessous.")}</p>'
-        f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
+        f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-turns="{listening_turns}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
         f'{quiz_html(listening_activity)}'
         f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{listening_html}</div></details>'
         f'<a class="text-link" href="{lesson_link(listening_lesson)}">{t("Study the grammar behind this dialogue", "Étudier la notion grammaticale liée à ce dialogue")} →</a></div>'
-        f'<p class="studio-disclosure">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos, not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos, pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></article>'
+        f'<p class="studio-disclosure">{t("Press the button again to stop.", "Appuie de nouveau sur le bouton pour arrêter.")}</p></article>'
 
         f'<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation" data-activity-id="{pronunciation_activity["activity_id"]}" data-completion-rule="{pronunciation_activity["completion_rule"]}">'
         f'<div class="studio-card-head"><span class="tag">02 / PRONUNCIATION</span><span class="badge badge-level">{pronunciation_level}</span></div>'
@@ -945,7 +950,6 @@ def main():
     build_language("fr")
     build_language("en")
     build_legacy_redirects()
-    import site_audio
     print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
     leftovers = [str(p) for p in DOCS.rglob("*") if p.suffix in (".css", ".js", ".html") and re.search(r"actu.?basics", p.read_text(encoding="utf-8"), re.I)]
     assert not leftovers, f"old brand name still in: {leftovers}"

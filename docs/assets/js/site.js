@@ -220,12 +220,13 @@ document.addEventListener("DOMContentLoaded",()=>{
         const parts=split(btn.dataset.speakText),clips=(btn.dataset.speakClips||"").split(" ").filter(Boolean);
         const rate=Math.max(.65,Math.min(1.15,Number(btn.dataset.speakRate)||.9));
         if(!clips.length&&!synth){label(btn,FR?"Audio indisponible dans ce navigateur":"Audio not available in this browser");current=null;return;}
-        for(let i=0;i<parts.length&&run===my;i++){
-          let ms=clips.length===parts.length?await playClip(clips[i],my):-1;
-          if(ms<0&&run===my)ms=await speakText(parts[i],rate);
+        const steps=clips.length?clips.length:parts.length;
+        for(let i=0;i<steps&&run===my;i++){
+          let ms=clips.length?await playClip(clips[i],my):-1;
+          if(ms<0&&run===my){ms=await speakText(clips.length&&clips.length!==parts.length?(i===0?parts.join(" "):""):parts[i],rate);if(clips.length&&clips.length!==parts.length&&i===0)break;}
           if(run!==my)return;
           if(repeat){label(btn,FR?"🎙 À toi : répète":"🎙 Your turn: repeat");await wait(Math.max(1500,ms*1.4+600));if(run!==my)return;label(btn,playing);}
-          else if(i<parts.length-1)await wait(250);
+          else if(i<steps-1)await wait(250);
         }
         if(run===my){restore(btn);current=null;}
       });
