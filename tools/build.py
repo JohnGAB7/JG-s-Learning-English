@@ -637,12 +637,12 @@ def build_studios():
     cards = (
         f'<article class="card ws-card studio-card" id="listening" data-ws="listening" data-activity-id="{listening_activity["activity_id"]}" data-completion-rule="{listening_activity["completion_rule"]}">'
         f'<div class="studio-card-head"><span class="tag">01 / LISTENING</span><span class="badge badge-level">{listening_level}</span></div>'
-        f'<h3>Listening Studio</h3><p>{t("Train gist, detail and listening confidence with a real lesson dialogue.", "Entraîne le sens global, les détails et ta confiance à l’écoute avec un dialogue issu d’une leçon.")}</p>'
+        f'<h3>Listening Studio</h3><p>{t("Train focused listening and confidence with a real lesson dialogue.", "Entraîne ton écoute ciblée et ta confiance avec un dialogue issu d’une leçon.")}</p>'
         f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(listening_activity["outcome_en"], listening_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {listening_number:03d}</span><span>·</span><span>{t(listening_activity["duration_en"], listening_activity["duration_fr"])}</span></div>'
         f'{activity_progress(listening_activity)}'
         f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
-        f'<p>{t("Listen once. What is the conversation mainly about?", "Écoute une première fois. De quoi parle principalement la conversation ?")}</p>'
+        f'<p>{t("Listen once without reading. Then answer the detail question below.", "Écoute une première fois sans lire. Réponds ensuite à la question de détail ci-dessous.")}</p>'
         f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
         f'{quiz_html(listening_activity)}'
         f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{listening_html}</div></details>'
@@ -671,7 +671,7 @@ def build_studios():
 
         f'<article class="card ws-card studio-card" id="reading" data-ws="reading" data-activity-id="{reading_activity["activity_id"]}" data-completion-rule="{reading_activity["completion_rule"]}">'
         f'<div class="studio-card-head"><span class="tag">03 / READING</span><span class="badge badge-level">{reading_level}</span></div>'
-        f'<h3>Reading Room</h3><p>{t("Read a lesson dialogue as a text: identify intention, tone and what is implied.", "Lis un dialogue de leçon comme un texte : identifie l’intention, le ton et ce qui est implicite.")}</p>'
+        f'<h3>Reading Room</h3><p>{t("Read a lesson dialogue carefully and locate a specific detail in context.", "Lis attentivement un dialogue de leçon et retrouve une information précise dans son contexte.")}</p>'
         f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(reading_activity["outcome_en"], reading_activity["outcome_fr"]))}</p>'
         f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {reading_number:03d}</span><span>·</span><span>{t(reading_activity["duration_en"], reading_activity["duration_fr"])}</span></div>'
         f'{activity_progress(reading_activity)}'
