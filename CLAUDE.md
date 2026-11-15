@@ -127,7 +127,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Never claim human recordings, automatic pronunciation scoring, AI writing correction or server-side draft storage unless those capabilities are actually implemented.
 - Writing drafts are local to the learner's browser. Word-count guidance is 50–70 words; the learner may still save a draft outside that range.
 - The six Studio completion states are stored locally: Listening/Reading by correct quiz response; Pronunciation by all self-checks; Writing by saved 50–70-word draft plus checklist; Vocabulary by a learner-written example sentence plus an explicit self-check; Memory by explicit review-session confirmation. Pronunciation, Writing and Vocabulary checklist state, plus the Vocabulary sentence, are local too. This is not account-backed or cross-device progress. The JavaScript completion evaluator fails closed on unknown rules.
-- Generated pages remain under `docs/` and must never be edited by hand. No workflow, CI run, deployment, merge or change to `master` without John's explicit approval.
+- Generated pages remain under `docs/` and must never be edited by hand. Never run a workflow or CI run. Standing approval (JG, 2026-11-15 22:34): once a site fix or improvement JG asked for is done and verified (build, validators, browser test), open the PR, merge it into master and verify it live, without asking again.
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
 ## Videos and channels (JG, 2026-11-15 11:41 and 11:52)
