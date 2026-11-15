@@ -211,15 +211,15 @@ def page(title, body, depth, rel, current="", desc=""):
 <header class="site-header"><div class="nav-wrap">
 <a class="brand" href="{up}index.html" aria-label="{e(SITE)}, {t("home", "accueil")}"><img class="brand-logo brand-logo-light" src="{aup}assets/img/logo-light-96.png" width="46" height="46" alt=""><img class="brand-logo brand-logo-dark" src="{aup}assets/img/logo-dark-96.png" width="46" height="46" alt=""><span class="brand-name">JG’s <em>Learning English</em></span></a>
 <nav id="site-navigation" class="nav-links" aria-label="{t("Main navigation", "Navigation principale")}">{links}</nav>
-<div class="nav-actions">{site_search}{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
+<div class="nav-actions">{site_search}<a class="space-link" href="{up}account/" aria-label="{t("My space", "Mon espace")}" title="{t("My space", "Mon espace")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
 </div></header>
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}</div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("My space", "Mon espace")}</a></div></div>
 <div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
-<script src="{aup}assets/js/site.js" defer></script></body></html>
+<script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
 """
 
 
@@ -443,6 +443,14 @@ def level_of(k):
     return next(l["code"] for l in NIVEAUX if l["plage"][0] <= k <= l["plage"][1])
 
 
+def done_block(n):
+    """'Lesson finished' button (stored in the browser, synced if signed in) + resume marker."""
+    return (f'<div class="lesson-done" data-lesson-done="{lid(n)}">'
+            f'<p><strong>{t("Finished this lesson?", "Tu as terminé cette leçon ?")}</strong> {t("Mark it to see it in My space and pick up where you left off.", "Marque-la pour la retrouver dans Mon espace et reprendre là où tu t’es arrêté·e.")}</p>'
+            f'<button class="button button-primary" type="button" data-lesson-done-btn data-label-done="{t("Lesson finished ✓", "Leçon terminée ✓")}">{t("I’ve finished this lesson", "J’ai terminé cette leçon")}</button> '
+            f'<a class="text-link" href="../../account/">{t("My space →", "Mon espace →")}</a></div>')
+
+
 def build_lesson_rich(i, n):
     c = n["niveau"]
     online = {x["n"] for x in NOTIONS}
@@ -494,7 +502,7 @@ def build_lesson_rich(i, n):
             f'<h2>{t("Exercises", "Exercices")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("From easy to harder. Answer without looking at the lesson, then check each exercise.", "Du plus simple au plus difficile. Réponds sans regarder la leçon, puis vérifie chaque exercice.")}</p>{exos}'
             f'<aside class="lesson-takeaway" aria-label="{t("Key points", "À retenir")}"><strong>{t("Key points", "À retenir")}</strong><ul>{keep}</ul></aside>'
             f'<h2>{t("Go further", "Pour aller plus loin")}</h2><p><strong>{t("Related lessons", "Leçons liées")}</strong></p><ul>{rel}</ul><p><strong>{t("Check it in the references", "Vérifier dans les références")}</strong></p><ul>{refs}</ul>'
-            f'{lesson_nav(i)}</article>'
+            f'{done_block(n)}{lesson_nav(i)}</article>'
             f'<aside class="lesson-aside"><span class="tag">{t("Complete lesson", "Leçon complète")}</span><h3>{t("At a glance", "En bref")}</h3><p><strong>{t("Lesson", "Leçon")}</strong><br>{c} · {n["n"]:03d}</p>'
             f'<nav data-lesson-toc aria-label="{t("In this lesson", "Dans cette leçon")}" class="lesson-toc"><p><strong>{t("In this lesson", "Dans cette leçon")}</strong></p></nav>'
             f'<p><strong>{t("Method", "Méthode")}</strong><br>{t("Read, listen, do the exercises without looking, check. Come back in 3 days, then in 7.", "Lis, écoute, fais les exercices sans regarder, vérifie. Reviens dans 3 jours, puis dans 7.")}</p>'
@@ -530,7 +538,7 @@ def build_lesson(i, n):
             f'<div class="table-wrap"><table class="words" data-ws="vocabulary"><thead><tr><th>{t("Word", "Mot")}</th><th>{t("In context", "En contexte")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{mots}</tbody></table></div>'
             f'<h2>{t("Exercise", "Exercice")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("Answer without looking at the rule, then check.", "Réponds sans regarder la règle, puis vérifie.")}</p><ol>{exo}</ol><details class="answer" data-ws="writing"><summary>{t("Show the answers", "Voir le corrigé")}</summary><ol>{cor}</ol></details>'
             f'<h2>{t("Watch out", "Attention")}</h2><div class="notice">{e(n["piege"])}</div>'
-            f'<aside class="lesson-takeaway" aria-label="{t("Key point", "À retenir")}"><strong>{t("Key point", "À retenir")}</strong><p lang="en">{e(n["formule"])}</p></aside>{nav}</article>'
+            f'<aside class="lesson-takeaway" aria-label="{t("Key point", "À retenir")}"><strong>{t("Key point", "À retenir")}</strong><p lang="en">{e(n["formule"])}</p></aside>{done_block(n)}{nav}</article>'
             f'<aside class="lesson-aside"><span class="tag">{t("Lesson available", "Leçon disponible")}</span><h3>{t("At a glance", "En bref")}</h3><p><strong>{t("Lesson", "Leçon")}</strong><br>{c} · {n["n"]:03d}</p>'
             f'<nav data-lesson-toc aria-label="{t("In this lesson", "Dans cette leçon")}" class="lesson-toc"><p><strong>{t("In this lesson", "Dans cette leçon")}</strong></p></nav>'
             f'<p><strong>{t("Method", "Méthode")}</strong><br>{t("Read, listen, do the exercise without looking, check. Come back in 3 days, then in 7.", "Lis, écoute, fais l’exercice sans regarder, vérifie. Reviens dans 3 jours, puis dans 7.")}</p>'
@@ -814,9 +822,60 @@ def build_about():
             + f'</div><div class="narrow lesson-content" style="margin-top:56px"><h2>{t("Our commitments", "Nos engagements")}</h2><ul>'
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
-            + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No cookies, no subscriber data. Only your theme, your news tab and your review progress are saved, in your own browser.", "Aucun cookie, aucune donnée d’abonné. Seuls ton thème, ton onglet d’actualités et ta progression de révision sont enregistrés, dans ton propre navigateur.")}</li>'
+            + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No advertising cookies, no tracking. Your theme, your news tab and your progress are saved in your own browser. An account is optional: it only keeps your email address and the list of activities you have completed, so you can find them on another device (see “My account”).", "Aucun cookie publicitaire, aucun pistage. Ton thème, ton onglet d’actualités et ta progression sont enregistrés dans ton propre navigateur. Le compte est facultatif : il ne garde que ton adresse e-mail et la liste des activités terminées, pour les retrouver sur un autre appareil (voir « Mon compte »).")}</li>'
             + f'<li><strong>{t("Free.", "Gratuit.")}</strong> {t("The lessons are free, and so are the recommended tools.", "Les leçons sont gratuites, tout comme les outils recommandés.")}</li></ul></div></div></section>')
     write("about/index.html", page(f"{t('About', 'À propos')} — {SITE}", body, 1, "about/", "about/"))
+
+
+def build_account():
+    """My space: a local progress dashboard (no account needed) + optional account sync (Supabase magic link)."""
+    n_studio = len(re.findall(r'data-activity-id="', (OUT / "studios/index.html").read_text(encoding="utf-8")))
+    n_speak = len(re.findall(r'data-complete-unit="', (OUT / "speak/index.html").read_text(encoding="utf-8")))
+    titles = {lid(n): [f"{lid(n)[:2].upper()} · {n['n']:03d}", n["titre"]] for n in NOTIONS}
+    stat = lambda key, label, total=None: (f'<div class="space-stat"><span class="space-num" data-space="{key}">0</span>'
+                                          + (f'<span class="space-total"> / {total}</span>' if total else '') + f'<span class="space-label">{label}</span></div>')
+    body = (hero_page([t("My space", "Mon espace")], t("Your progress", "Ta progression"), t("See how far you’ve come. Choose what’s next.", "Vois tes progrès. Choisis la suite."),
+                      t("A simple overview of what you have done on this device, with no account needed. Sign in only if you want to find it on another device.",
+                        "Un aperçu simple de ce que tu as fait sur cet appareil, sans compte. Connecte-toi seulement si tu veux le retrouver sur un autre appareil."), 1)
+            + '<section class="section"><div class="container"><div data-space-dashboard>'
+            + f'<h2>{t("Your activity", "Ton activité")}</h2><div class="space-grid">'
+            + stat("lessons", t("lessons finished", "leçons terminées"), len(NOTIONS))
+            + stat("studios", t("Practice Studio activities", "activités des Ateliers"), n_studio)
+            + stat("speak", t("Speak English units", "unités Speak English"), n_speak)
+            + stat("review", t("words with a review score", "mots avec un score de révision"))
+            + stat("review-hard", t("words to review first", "mots à revoir en priorité"))
+            + stat("drafts", t("writing drafts saved", "brouillons d’écriture"))
+            + '</div>'
+            + f'<div class="space-resume"><h2>{t("Pick up where you left off", "Reprendre")}</h2><p data-space-resume>{t("You haven’t opened a lesson on this device yet.", "Aucune leçon n’a encore été ouverte sur cet appareil.")}</p></div>'
+            + f'<h2>{t("A useful next step", "Une prochaine étape utile")}</h2><p class="space-next">'
+            + f'<a class="button button-outline" href="../path/">{t("Explore the path", "Explorer le parcours")}</a> <a class="button button-outline" href="../studios/">{t("Open the Studios", "Ouvrir les Ateliers")}</a> '
+            + f'<a class="button button-outline" href="../speak/">{t("Practise speaking", "Pratiquer l’oral")}</a> <a class="button button-outline" href="../review/">{t("Review words", "Réviser des mots")}</a></p>'
+            + f'<p class="muted">{t("These figures are read from this browser only. Reading a lesson counts once you press “I’ve finished this lesson” at the end of it.", "Ces chiffres sont lus dans ce navigateur uniquement. Une leçon compte quand tu cliques sur « J’ai terminé cette leçon » à la fin de la page.")}</p>'
+            + '</div>'
+            + f'<script>window.SPACE_LESSONS={json.dumps(titles, ensure_ascii=False)};</script>'
+            + '<div class="narrow lesson-content account" data-account>'
+            + f'<h2>{t("Keep it on every device (optional)", "La retrouver sur tous tes appareils (facultatif)")}</h2>'
+            + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
+            + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
+            + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
+            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
+            + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
+            + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
+            + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
+            + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p></div>'
+            + f'<h3>{t("What is synced", "Ce qui est synchronisé")}</h3><ul>'
+            + f'<li>{t("Lessons you marked as finished.", "Les leçons marquées comme terminées.")}</li>'
+            + f'<li>{t("Completed Practice Studio activities.", "Les activités terminées des Ateliers.")}</li>'
+            + f'<li>{t("Completed Speak English units.", "Les unités terminées de Speak English.")}</li></ul>'
+            + f'<p>{t("Your notes, writing drafts and review scores stay in this browser only: they are never sent to the account.", "Tes notes, brouillons d’écriture et scores de révision restent uniquement dans ce navigateur : ils ne sont jamais envoyés sur le compte.")}</p>'
+            + f'<h3>{t("Privacy", "Confidentialité")}</h3><ul>'
+            + f'<li>{t("Stored: your email address (to send the sign-in link) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le lien de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
+            + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
+            + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
+            + f'<li>{t("To delete your account and its data, reply to the newsletter or contact the author; it will be done within 30 days.", "Pour supprimer ton compte et ses données, réponds à la newsletter ou contacte l’auteur ; ce sera fait sous 30 jours.")}</li></ul>'
+            + '</div></div></section>')
+    write("account/index.html", page(f"{t('My space', 'Mon espace')} — {SITE}", body, 1, "account/", "",
+                                     t("Your learning progress on this device, and an optional account to keep it on every device.", "Ta progression sur cet appareil, et un compte facultatif pour la retrouver partout.")))
 
 
 def build_assets():
@@ -827,6 +886,7 @@ def build_assets():
     write("assets/css/palette.css", (ROOT / "palette.css").read_text(encoding="utf-8"))
     write("assets/css/jg.css", (ROOT / "extra.css").read_text(encoding="utf-8"))
     write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8"))
+    write("assets/js/account.js", (ROOT / "account.js").read_text(encoding="utf-8"))
     for img in sorted((ROOT / "brand").iterdir()):
         write(f"assets/img/{img.name}", img.read_bytes())
     write(".nojekyll", "")
@@ -845,6 +905,7 @@ def build_language(lang):
     build_review()
     build_news()
     build_about()
+    build_account()
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
@@ -871,7 +932,7 @@ def build_legacy_redirects():
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "docs") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "docs") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
