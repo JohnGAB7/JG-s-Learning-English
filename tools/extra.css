@@ -194,6 +194,15 @@
 .studio-task>.eyebrow{display:block;margin:0 0 8px}
 .studio-outcome{font-size:.88rem;color:var(--muted);margin:8px 0 12px}
 .studio-outcome strong{color:var(--ink)}
+.studio-progress{font-size:.8rem;color:var(--muted);margin:-4px 0 12px}
+.studio-progress[data-state="completed"]{color:var(--teal);font-weight:750}
+.studio-progress-overview{display:grid;grid-template-columns:1fr;gap:9px;padding:16px 18px;margin:0 0 22px;border:1px solid var(--line);border-radius:var(--radius-m);background:var(--surface-2)}
+.studio-progress-overview>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.studio-progress-overview strong{font-size:1.05rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.studio-progress-overview span,.studio-progress-overview small{color:var(--muted);font-size:.82rem}
+.studio-progress-overview progress{display:block;width:100%;height:9px;accent-color:var(--teal)}
+.studio-card [data-complete-activity]:disabled{opacity:.58;cursor:not-allowed}
+.studio-card[data-activity-state="completed"]{border-color:var(--teal)}
 .studio-task h4{margin:8px 0;color:var(--ink)}
 .studio-task .dialogue-box,.studio-task .reading-passage{background:var(--surface);margin:12px 0}
 .studio-button-row{display:flex;gap:8px;flex-wrap:wrap}
