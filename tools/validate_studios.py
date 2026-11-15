@@ -16,7 +16,7 @@ def main():
         print("\n".join(all_errors))
         raise SystemExit(1)
 
-    print("OK: six Studio activities · stable IDs · source lessons · CEFR levels · quiz evidence · FR/EN builds")
+    print("OK: six Studio activities · stable IDs · bilingual outcomes/durations · source lessons · CEFR levels · quiz evidence · FR/EN lesson corpora")
 
 
 if __name__ == "__main__":
