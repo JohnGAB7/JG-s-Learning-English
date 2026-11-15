@@ -199,13 +199,16 @@ document.addEventListener("DOMContentLoaded",()=>{
       const score=v=>(GOOD.test(v.name)?4:0)+(/^en[-_]GB/i.test(v.lang)?2:0)+(v.localService?0:1);
       voice=en.sort((x,y)=>score(y)-score(x))[0]||null;};
     if(synth){pickVoice();synth.addEventListener?.("voiceschanged",pickVoice);}
-    let run=0,current=null,audio=null;
+    let run=0,current=null;const player=new Audio();player.preload="auto";
     const label=(btn,txt)=>{const t=btn.querySelector("[data-speak-label]");if(t)t.textContent=txt;else btn.textContent=txt;};
     const restore=btn=>{if(!btn)return;btn.innerHTML=btn.dataset.speakHtml;btn.setAttribute("aria-pressed","false");btn.classList.remove("is-playing");};
-    const stop=()=>{run++;if(audio){audio.pause();audio.src="";audio=null;}if(synth)synth.cancel();restore(current);current=null;};
+    const stop=()=>{run++;player.pause();if(synth)synth.cancel();restore(current);current=null;};
     const wait=ms=>new Promise(r=>setTimeout(r,ms));
-    const playClip=(id,my)=>new Promise(res=>{const a=new Audio(audioBase+id+".mp3");audio=a;const t0=Date.now();
-      a.onended=()=>res(Date.now()-t0);a.onerror=()=>res(-1);a.play().catch(()=>res(-1));if(run!==my)res(0);});
+    /* One audio element reused for every clip: phones only allow sound from an element started by a tap,
+       so creating a new Audio() per sentence went silent after the first clips. */
+    const playClip=(id,my)=>new Promise(res=>{const t0=Date.now();
+      player.onended=()=>res(Date.now()-t0);player.onerror=()=>res(-1);
+      player.src=audioBase+id+".mp3";const pr=player.play();if(pr&&pr.catch)pr.catch(()=>{if(run===my)res(-1);});});
     const speakText=(text,rate)=>new Promise(res=>{if(!synth)return res(-1);const u=new SpeechSynthesisUtterance(text);
       u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=rate;const t0=Date.now();u.onend=()=>res(Date.now()-t0);u.onerror=()=>res(-1);synth.speak(u);});
     const split=text=>text.split(/(?<=[.!?…])\s+/).filter(x=>/[A-Za-z]/.test(x));
