@@ -110,7 +110,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Current pilots: Listening uses A2-041; Pronunciation and Reading use B1-091; Writing uses A2-041; Vocabulary uses B1-091; Memory & Review reuses the existing review-card engine.
 - Browser speech synthesis must remain labelled synthetic. Do not claim human recordings, automatic pronunciation scoring, AI writing correction or server-side draft storage unless those capabilities are actually implemented.
 - Writing drafts are local to the learner's browser. Word-count guidance is 50–70 words; the learner may still save a draft outside that range.
-- The six Studio completion states are stored locally: Listening/Reading by correct quiz response; Pronunciation by all self-checks; Writing by saved 50–70-word draft plus checklist; Vocabulary by a learner-written example sentence; Memory by explicit review-session confirmation. Checklist and vocabulary draft state are local too. This is not account-backed or cross-device progress.
+- The six Studio completion states are stored locally: Listening/Reading by correct quiz response; Pronunciation by all self-checks; Writing by saved 50–70-word draft plus checklist; Vocabulary by a learner-written example sentence plus an explicit self-check; Memory by explicit review-session confirmation. Checklist and vocabulary draft state are local too. This is not account-backed or cross-device progress.
 - Generated pages remain under `docs/` and must never be edited by hand. No workflow, CI run, deployment, merge or change to `master` without John's explicit approval.
 
 ## Current complementary implementation branch
