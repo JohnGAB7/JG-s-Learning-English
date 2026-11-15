@@ -14,6 +14,15 @@ STUDIO_IDS = (
     "memory",
 )
 
+COMPLETION_RULES = {
+    "listening": "correct_quiz",
+    "pronunciation": "self_check_all",
+    "reading": "correct_quiz",
+    "writing": "saved_draft_word_range_and_self_check",
+    "vocabulary": "learner_example_min_4_words",
+    "memory": "manual_review_confirmation",
+}
+
 SUPPORTED_INTERACTIONS = {
     "listen_quiz_transcript",
     "listen_repeat_self_check",
@@ -27,6 +36,7 @@ ACTIVITIES = [
     {
         "activity_id": "listening-a2-041-weekend-dialogue",
         "studio_id": "listening",
+        "completion_rule": "correct_quiz",
         "level": "A2",
         "source_lesson_id": 41,
         "duration_minutes": 5,
@@ -56,6 +66,7 @@ ACTIVITIES = [
     {
         "activity_id": "pronunciation-b1-091-present-perfect",
         "studio_id": "pronunciation",
+        "completion_rule": "self_check_all",
         "level": "B1",
         "source_lesson_id": 91,
         "duration_minutes": 5,
@@ -70,6 +81,7 @@ ACTIVITIES = [
     {
         "activity_id": "reading-b1-091-present-perfect-dialogue",
         "studio_id": "reading",
+        "completion_rule": "correct_quiz",
         "level": "B1",
         "source_lesson_id": 91,
         "duration_minutes": 6,
@@ -99,6 +111,7 @@ ACTIVITIES = [
     {
         "activity_id": "writing-a2-041-recent-experience",
         "studio_id": "writing",
+        "completion_rule": "saved_draft_word_range_and_self_check",
         "level": "A2",
         "source_lesson_id": 41,
         "duration_minutes": 12,
@@ -113,6 +126,7 @@ ACTIVITIES = [
     {
         "activity_id": "vocabulary-b1-091-present-perfect",
         "studio_id": "vocabulary",
+        "completion_rule": "learner_example_min_4_words",
         "level": "B1",
         "source_lesson_id": 91,
         "duration_minutes": 6,
@@ -127,6 +141,7 @@ ACTIVITIES = [
     {
         "activity_id": "memory-review-validated-lesson-corpus",
         "studio_id": "memory",
+        "completion_rule": "manual_review_confirmation",
         "level": "ALL",
         "source_lesson_id": None,
         "source_collection": "validated_lesson_vocabulary",
@@ -165,6 +180,8 @@ def validate_activities(activities, lessons):
 
         if activity.get("interaction_type") not in SUPPORTED_INTERACTIONS:
             errors.append(f"{activity_id}: unsupported interaction_type")
+        if activity.get("completion_rule") != COMPLETION_RULES.get(studio_id):
+            errors.append(f"{activity_id}: completion_rule does not match its Studio")
         if activity.get("content_status") not in {"planned", "draft", "needs_review", "published", "blocked"}:
             errors.append(f"{activity_id}: invalid content_status")
         if not activity.get("duration_en") or not activity.get("duration_fr"):
