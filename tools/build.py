@@ -639,7 +639,7 @@ def build_studios():
         f'<div class="studio-quiz" data-studio-quiz><fieldset><legend>{t("How long has Amina been in Brussels?", "Depuis combien de temps Amina est-elle à Bruxelles ?")}</legend>'
         f'<label><input type="radio" name="reading-strategy" value="a"> {t("For eight months", "Depuis huit mois")}</label>'
         f'<label><input type="radio" name="reading-strategy" value="b"> {t("For eight weeks", "Depuis huit semaines")}</label>'
-        f'<label><input type="radio" name="reading-strategy" value="c"> {t("Since last March", "Depuis mars dernier")}</label>'
+        f'<label><input type="radio" name="reading-strategy" value="c"> {t("For eight years", "Depuis huit ans")}</label>'
         f'</fieldset><button class="button button-outline" type="button" data-check-quiz="reading-strategy" data-answer="a">{t("Check my answer", "Vérifier ma réponse")}</button><p class="studio-feedback" data-quiz-feedback="reading-strategy" aria-live="polite"></p></div>'
         f'<a class="text-link" href="{lesson_link(reading_lesson)}">{t("Explore the language in its lesson", "Approfondir la langue dans la leçon")} →</a></div></article>'
 
