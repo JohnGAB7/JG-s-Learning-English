@@ -66,16 +66,54 @@ document.addEventListener("DOMContentLoaded",()=>{
     });
   }
 
-  document.querySelectorAll("[data-speak-text]").forEach(button=>{
-    button.addEventListener("click",()=>{
-      if(!("speechSynthesis" in window)){button.textContent=document.documentElement.lang==="fr"?"La synthèse vocale n’est pas prise en charge par ce navigateur.":"Speech synthesis is not supported in this browser.";return;}
-      window.speechSynthesis.cancel();
-      const utterance=new SpeechSynthesisUtterance(button.dataset.speakText);
-      utterance.lang="en-GB";
-      utterance.rate=Math.max(.65,Math.min(1.15,Number(button.dataset.speakRate)||.88));
-      window.speechSynthesis.speak(utterance);
+  /* Listen buttons: recorded Kokoro clips (one per sentence) with browser speech as fallback.
+     A second click stops; "repeat" mode leaves a pause after each sentence for the learner to repeat. */
+  (function(){
+    const buttons=[...document.querySelectorAll("[data-speak-text]")];
+    if(!buttons.length)return;
+    const FR=document.documentElement.lang==="fr";
+    const siteJs=document.querySelector('script[src$="assets/js/site.js"]');
+    const audioBase=siteJs?siteJs.getAttribute("src").replace(/js\/site\.js$/,"audio/"):"assets/audio/";
+    const synth="speechSynthesis" in window?window.speechSynthesis:null;
+    const GOOD=/natural|neural|premium|enhanced|online|google uk english|google us english|sonia|libby|ryan|serena|daniel|kate|arthur|martha|samantha|ava|aria|jenny/i;
+    let voice=null;
+    const pickVoice=()=>{if(!synth)return;const en=synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang));
+      const score=v=>(GOOD.test(v.name)?4:0)+(/^en[-_]GB/i.test(v.lang)?2:0)+(v.localService?0:1);
+      voice=en.sort((x,y)=>score(y)-score(x))[0]||null;};
+    if(synth){pickVoice();synth.addEventListener?.("voiceschanged",pickVoice);}
+    let run=0,current=null,audio=null;
+    const label=(btn,txt)=>{const t=btn.querySelector("[data-speak-label]");if(t)t.textContent=txt;else btn.textContent=txt;};
+    const restore=btn=>{if(!btn)return;btn.innerHTML=btn.dataset.speakHtml;btn.setAttribute("aria-pressed","false");btn.classList.remove("is-playing");};
+    const stop=()=>{run++;if(audio){audio.pause();audio.src="";audio=null;}if(synth)synth.cancel();restore(current);current=null;};
+    const wait=ms=>new Promise(r=>setTimeout(r,ms));
+    const playClip=(id,my)=>new Promise(res=>{const a=new Audio(audioBase+id+".mp3");audio=a;const t0=Date.now();
+      a.onended=()=>res(Date.now()-t0);a.onerror=()=>res(-1);a.play().catch(()=>res(-1));if(run!==my)res(0);});
+    const speakText=(text,rate)=>new Promise(res=>{if(!synth)return res(-1);const u=new SpeechSynthesisUtterance(text);
+      u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=rate;const t0=Date.now();u.onend=()=>res(Date.now()-t0);u.onerror=()=>res(-1);synth.speak(u);});
+    const split=text=>text.split(/(?<=[.!?…])\s+/).filter(x=>/[A-Za-z]/.test(x));
+    buttons.forEach(btn=>{
+      btn.dataset.speakHtml=btn.innerHTML;btn.setAttribute("aria-pressed","false");
+      btn.addEventListener("click",async()=>{
+        if(current===btn){stop();return;}
+        stop();const my=run;current=btn;btn.classList.add("is-playing");btn.setAttribute("aria-pressed","true");
+        const short=btn.classList.contains("phrase-audio");
+        const playing=short?"■":(FR?"■ Arrêter":"■ Stop");label(btn,playing);
+        const repeat=btn.dataset.speakMode==="repeat";
+        const parts=split(btn.dataset.speakText),clips=(btn.dataset.speakClips||"").split(" ").filter(Boolean);
+        const rate=Math.max(.65,Math.min(1.15,Number(btn.dataset.speakRate)||.9));
+        if(!clips.length&&!synth){label(btn,FR?"Audio indisponible dans ce navigateur":"Audio not available in this browser");current=null;return;}
+        for(let i=0;i<parts.length&&run===my;i++){
+          let ms=clips.length===parts.length?await playClip(clips[i],my):-1;
+          if(ms<0&&run===my)ms=await speakText(parts[i],rate);
+          if(run!==my)return;
+          if(repeat){label(btn,FR?"🎙 À toi : répète":"🎙 Your turn: repeat");await wait(Math.max(1500,ms*1.4+600));if(run!==my)return;label(btn,playing);}
+          else if(i<parts.length-1)await wait(250);
+        }
+        if(run===my){restore(btn);current=null;}
+      });
     });
-  });
+    window.addEventListener("pagehide",stop);
+  })();
 
 
   const studioCards=[...document.querySelectorAll('.studio-card[data-activity-id]')];
@@ -268,7 +306,8 @@ document.addEventListener("DOMContentLoaded",()=>{
   if(done){
     const id=done.dataset.lessonDone,btn=done.querySelector("[data-lesson-done-btn]");
     try{ls()?.setItem(LAST,JSON.stringify({id,at:new Date().toISOString()}));}catch(e){}
-    const paint=()=>{if(read(LESSONS)[id]){btn.textContent=btn.dataset.labelDone;btn.disabled=true;done.dataset.state="done";}};
+    const note=done.querySelector("[data-lesson-done-note]"),signedIn=()=>{try{return !!ls()?.getItem("sb-fowrmohjqkufxujvucdy-auth-token");}catch(e){return false;}};
+    const paint=()=>{if(read(LESSONS)[id]){btn.textContent=btn.dataset.labelDone;btn.disabled=true;done.dataset.state="done";if(note)note.hidden=signedIn();}};
     btn.addEventListener("click",()=>{const d=read(LESSONS);if(!d[id]){d[id]=new Date().toISOString();try{ls()?.setItem(LESSONS,JSON.stringify(d));}catch(e){return;}}paint();document.dispatchEvent(new CustomEvent("lesson:complete",{detail:{id}}));});
     paint();
   }

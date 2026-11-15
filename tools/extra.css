@@ -264,3 +264,11 @@
 [data-account]{margin-top:56px}
 @media(max-width:600px){.space-link{width:34px;height:34px}}
 @media (max-width:520px){.space-grid{grid-template-columns:1fr 1fr;gap:10px}.space-stat{padding:16px}.space-num{font-size:1.9rem}}
+.account-warning{padding:16px 18px;border-radius:14px;background:#FBEFD5;border:1px solid #E8C77A;color:#4A3A12;margin:0 0 18px;line-height:1.5}
+.account-warning[hidden],.lesson-done-note[hidden]{display:none!important}
+.account-more{margin-top:18px}.account-more summary{cursor:pointer;font-weight:600}
+.lesson-done-note{margin:12px 0 0;padding:10px 14px;border-radius:12px;background:#FBEFD5;color:#4A3A12;font-size:.95rem}
+.lesson-done-note a{color:inherit;font-weight:600}
+:root[data-theme="dark"] .account-warning,:root[data-theme="dark"] .lesson-done-note{background:#3A3018;border-color:#6B5520;color:#F3E3B5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .account-warning,:root:not([data-theme=light]) .lesson-done-note{background:#3A3018;border-color:#6B5520;color:#F3E3B5}}
+.is-playing{background:var(--teal,#315C57)!important;color:#fff!important;border-color:var(--teal,#315C57)!important}

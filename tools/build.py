@@ -211,7 +211,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <header class="site-header"><div class="nav-wrap">
 <a class="brand" href="{up}index.html" aria-label="{e(SITE)}, {t("home", "accueil")}"><img class="brand-logo brand-logo-light" src="{aup}assets/img/logo-light-96.png" width="46" height="46" alt=""><img class="brand-logo brand-logo-dark" src="{aup}assets/img/logo-dark-96.png" width="46" height="46" alt=""><span class="brand-name">JG’s <em>Learning English</em></span></a>
 <nav id="site-navigation" class="nav-links" aria-label="{t("Main navigation", "Navigation principale")}">{links}</nav>
-<div class="nav-actions">{site_search}<a class="space-link" href="{up}account/" aria-label="{t("My space", "Mon espace")}" title="{t("My space", "Mon espace")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
+<div class="nav-actions">{site_search}<a class="space-link" href="{up}account/#connexion" aria-label="{t("My space", "Mon espace")}" title="{t("My space", "Mon espace")}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>{switch}{theme_btn()}<button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="{t("Open menu", "Ouvrir le menu")}">☰</button></div>
 </div></header>
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
@@ -353,10 +353,10 @@ def build_speak():
     zero = (
         '<section class="section band" id="start-from-zero"><div class="container">'
         f'<div class="section-head"><div><span class="eyebrow">Pre-A1 · {t("A gentle first step", "Un premier pas en douceur")}</span><h2>{e(entry["title"])}</h2></div><p>{e(entry["description"])} {t("This is an entry point, not a replacement for A1.", "C’est une porte d’entrée, pas un remplacement du niveau A1.")}</p></div>'
-        f'<div class="grid-3"><article class="card"><h3>Hello!</h3><p lang="en">Hello. Hi. Good morning.</p><button class="button button-outline" type="button" data-speak-text="Hello. Hi. Good morning.">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
-        f'<article class="card"><h3>{t("Say your name", "Dire son nom")}</h3><p lang="en">My name is… What is your name?</p><button class="button button-outline" type="button" data-speak-text="My name is… What is your name?">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
-        f'<article class="card"><h3>{t("Be polite", "Être poli")}</h3><p lang="en">Please. Thank you. Yes. No. Sorry.</p><button class="button button-outline" type="button" data-speak-text="Please. Thank you. Yes. No. Sorry.">{t("Listen and repeat", "Écouter et répéter")}</button></article></div>'
-        f'<p class="muted">{t("Audio uses your browser’s speech voice when available. No recorded human audio is supplied here.", "L’audio utilise la voix de synthèse de ton navigateur lorsqu’elle existe. Aucun enregistrement humain n’est fourni ici.")}</p></div></section>'
+        f'<div class="grid-3"><article class="card"><h3>Hello!</h3><p lang="en">Hello. Hi. Good morning.</p><button class="button button-outline" type="button" data-speak-text="Hello. Hi. Good morning." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
+        f'<article class="card"><h3>{t("Say your name", "Dire son nom")}</h3><p lang="en">My name is… What is your name?</p><button class="button button-outline" type="button" data-speak-text="My name is… What is your name?" data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article>'
+        f'<article class="card"><h3>{t("Be polite", "Être poli")}</h3><p lang="en">Please. Thank you. Yes. No. Sorry.</p><button class="button button-outline" type="button" data-speak-text="Please. Thank you. Yes. No. Sorry." data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></article></div>'
+        f'<p class="muted">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos. It is not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos. Ce n’est pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></div></section>'
     )
     level_options = "".join('<option value="' + lv + '">' + lv + '</option>' for lv in SPEAKING["levels"])
     filters = (
@@ -448,7 +448,9 @@ def done_block(n):
     return (f'<div class="lesson-done" data-lesson-done="{lid(n)}">'
             f'<p><strong>{t("Finished this lesson?", "Tu as terminé cette leçon ?")}</strong> {t("Mark it to see it in My space and pick up where you left off.", "Marque-la pour la retrouver dans Mon espace et reprendre là où tu t’es arrêté·e.")}</p>'
             f'<button class="button button-primary" type="button" data-lesson-done-btn data-label-done="{t("Lesson finished ✓", "Leçon terminée ✓")}">{t("I’ve finished this lesson", "J’ai terminé cette leçon")}</button> '
-            f'<a class="text-link" href="../../account/">{t("My space →", "Mon espace →")}</a></div>')
+            f'<a class="text-link" href="../../account/">{t("My space →", "Mon espace →")}</a>'
+            f'<p class="lesson-done-note" data-lesson-done-note hidden>⚠ {t("Saved on this device only.", "Enregistré sur cet appareil seulement.")} '
+            f'<a href="../../account/#connexion">{t("Sign in to keep it on all your devices →", "Connecte-toi pour le garder sur tous tes appareils →")}</a></p></div>')
 
 
 def build_lesson_rich(i, n):
@@ -658,7 +660,7 @@ def build_studios():
         f'{quiz_html(listening_activity)}'
         f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{listening_html}</div></details>'
         f'<a class="text-link" href="{lesson_link(listening_lesson)}">{t("Study the grammar behind this dialogue", "Étudier la notion grammaticale liée à ce dialogue")} →</a></div>'
-        f'<p class="studio-disclosure">{t("Audio is generated by your browser’s English voice. It is synthetic practice audio, not a human recording.", "L’audio est généré par la voix anglaise de ton navigateur. Il s’agit d’une voix synthétique, pas d’un enregistrement humain.")}</p></article>'
+        f'<p class="studio-disclosure">{t("Audio: Kokoro synthetic voice (af_heart, Apache-2.0), the same as in our videos, not a human recording. Press again to stop. If a clip is missing, your browser’s voice takes over.", "Audio : voix de synthèse Kokoro (af_heart, licence Apache-2.0), la même que dans nos vidéos, pas un enregistrement humain. Appuie de nouveau pour arrêter. Si un extrait manque, la voix de ton navigateur prend le relais.")}</p></article>'
 
         f'<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation" data-activity-id="{pronunciation_activity["activity_id"]}" data-completion-rule="{pronunciation_activity["completion_rule"]}">'
         f'<div class="studio-card-head"><span class="tag">02 / PRONUNCIATION</span><span class="badge badge-level">{pronunciation_level}</span></div>'
@@ -835,8 +837,31 @@ def build_account():
     stat = lambda key, label, total=None: (f'<div class="space-stat"><span class="space-num" data-space="{key}">0</span>'
                                           + (f'<span class="space-total"> / {total}</span>' if total else '') + f'<span class="space-label">{label}</span></div>')
     body = (hero_page([t("My space", "Mon espace")], t("Your progress", "Ta progression"), t("See how far you’ve come. Choose what’s next.", "Vois tes progrès. Choisis la suite."),
-                      t("A simple overview of what you have done on this device, with no account needed. Sign in only if you want to find it on another device.",
-                        "Un aperçu simple de ce que tu as fait sur cet appareil, sans compte. Connecte-toi seulement si tu veux le retrouver sur un autre appareil."), 1)
+                      t("What you have done on this device. Sign in to save it and find it on every device.",
+                        "Ce que tu as fait sur cet appareil. Connecte-toi pour le sauvegarder et le retrouver sur tous tes appareils."), 1)
+            + '<section class="section section-tight" id="connexion"><div class="container"><div class="narrow lesson-content account" data-account>'
+            + f'<h2>{t("Sign in to keep your progress", "Connecte-toi pour garder ta progression")}</h2>'
+            + f'<div class="account-warning" data-account-warning role="note"><strong>⚠ {t("Your progress is only saved on this device.", "Ta progression n’est enregistrée que sur cet appareil.")}</strong> '
+            + f'{t("If you clear your browser, change phone or use another computer, it is lost. Sign in (free, no password) to save it and find it on all your devices.", "Si tu vides ton navigateur, changes de téléphone ou utilises un autre ordinateur, elle est perdue. Connecte-toi (gratuit, sans mot de passe) pour la sauvegarder et la retrouver sur tous tes appareils.")}</div>'
+            + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
+            + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
+            + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
+            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
+            + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
+            + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
+            + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
+            + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p></div>'
+            + f'<details class="account-more"><summary>{t("What is synced, privacy", "Ce qui est synchronisé, confidentialité")}</summary><h3>{t("What is synced", "Ce qui est synchronisé")}</h3><ul>'
+            + f'<li>{t("Lessons you marked as finished.", "Les leçons marquées comme terminées.")}</li>'
+            + f'<li>{t("Completed Practice Studio activities.", "Les activités terminées des Ateliers.")}</li>'
+            + f'<li>{t("Completed Speak English units.", "Les unités terminées de Speak English.")}</li></ul>'
+            + f'<p>{t("Your notes, writing drafts and review scores stay in this browser only: they are never sent to the account.", "Tes notes, brouillons d’écriture et scores de révision restent uniquement dans ce navigateur : ils ne sont jamais envoyés sur le compte.")}</p>'
+            + f'<h3>{t("Privacy", "Confidentialité")}</h3><ul>'
+            + f'<li>{t("Stored: your email address (to send the sign-in link) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le lien de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
+            + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
+            + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
+            + f'<li>{t("To delete your account and its data, reply to the newsletter or contact the author; it will be done within 30 days.", "Pour supprimer ton compte et ses données, réponds à la newsletter ou contacte l’auteur ; ce sera fait sous 30 jours.")}</li></ul>'
+            + '</details></div></div></section>'
             + '<section class="section"><div class="container"><div data-space-dashboard>'
             + f'<h2>{t("Your activity", "Ton activité")}</h2><div class="space-grid">'
             + stat("lessons", t("lessons finished", "leçons terminées"), len(NOTIONS))
@@ -853,26 +878,6 @@ def build_account():
             + f'<p class="muted">{t("These figures are read from this browser only. Reading a lesson counts once you press “I’ve finished this lesson” at the end of it.", "Ces chiffres sont lus dans ce navigateur uniquement. Une leçon compte quand tu cliques sur « J’ai terminé cette leçon » à la fin de la page.")}</p>'
             + '</div>'
             + f'<script>window.SPACE_LESSONS={json.dumps(titles, ensure_ascii=False)};</script>'
-            + '<div class="narrow lesson-content account" data-account>'
-            + f'<h2>{t("Keep it on every device (optional)", "La retrouver sur tous tes appareils (facultatif)")}</h2>'
-            + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
-            + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
-            + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
-            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
-            + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
-            + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
-            + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
-            + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p></div>'
-            + f'<h3>{t("What is synced", "Ce qui est synchronisé")}</h3><ul>'
-            + f'<li>{t("Lessons you marked as finished.", "Les leçons marquées comme terminées.")}</li>'
-            + f'<li>{t("Completed Practice Studio activities.", "Les activités terminées des Ateliers.")}</li>'
-            + f'<li>{t("Completed Speak English units.", "Les unités terminées de Speak English.")}</li></ul>'
-            + f'<p>{t("Your notes, writing drafts and review scores stay in this browser only: they are never sent to the account.", "Tes notes, brouillons d’écriture et scores de révision restent uniquement dans ce navigateur : ils ne sont jamais envoyés sur le compte.")}</p>'
-            + f'<h3>{t("Privacy", "Confidentialité")}</h3><ul>'
-            + f'<li>{t("Stored: your email address (to send the sign-in link) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le lien de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
-            + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
-            + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
-            + f'<li>{t("To delete your account and its data, reply to the newsletter or contact the author; it will be done within 30 days.", "Pour supprimer ton compte et ses données, réponds à la newsletter ou contacte l’auteur ; ce sera fait sous 30 jours.")}</li></ul>'
             + '</div></div></section>')
     write("account/index.html", page(f"{t('My space', 'Mon espace')} — {SITE}", body, 1, "account/", "",
                                      t("Your learning progress on this device, and an optional account to keep it on every device.", "Ta progression sur cet appareil, et un compte facultatif pour la retrouver partout.")))
@@ -940,6 +945,8 @@ def main():
     build_language("fr")
     build_language("en")
     build_legacy_redirects()
+    import site_audio
+    print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
     leftovers = [str(p) for p in DOCS.rglob("*") if p.suffix in (".css", ".js", ".html") and re.search(r"actu.?basics", p.read_text(encoding="utf-8"), re.I)]
     assert not leftovers, f"old brand name still in: {leftovers}"
 
