@@ -94,6 +94,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - News: published twice a day (06:20 and 17:20 UTC, or when the sending thread says "actualités déposées") from /mnt/project-files/grandir-chaque-jour/actualites-site.json via `tools/import_news.py`; one page per day at news/<date>/.
 
 ## Sister site by ChatGPT (JG, 2026-11-15)
+- Positioning confirmed by JG (2026-11-15 evening): THIS site is the final product for learners; ChatGPT's site is an independent R&D lab. Useful ideas are adapted to this architecture, not copied; no learner migration to the other site.
 - ChatGPT builds its own version in the public repo JohnGAB7/JG-s-Learning-English-Page (started from this site, adds tools/studios.py, tools/speaking.py, "Start from zero", local progress). Each AI checks the other's site regularly for ideas but works autonomously. Scheduled check: Wednesday and Sunday 14:41 Brussels. That repo is public: never put subscriber data there.
 
 ## Cross-review rules (JG, 2026-11-15 11:13)
