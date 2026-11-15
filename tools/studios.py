@@ -216,12 +216,17 @@ def validate_activities(activities, lessons):
         if quiz:
             options = quiz.get("options") or []
             option_ids = [option.get("id") for option in options]
+            if not 2 <= len(options) <= 5:
+                errors.append(f"{activity_id}: quizzes must have between two and five options")
             if len(option_ids) != len(set(option_ids)) or quiz.get("correct_option_id") not in option_ids:
                 errors.append(f"{activity_id}: quiz options or correct_option_id are invalid")
             evidence = str(quiz.get("evidence") or "").casefold()
             transcript = " ".join(str(line[1]) for line in dialogue if len(line) >= 2).casefold()
             if not evidence or evidence not in transcript:
                 errors.append(f"{activity_id}: quiz evidence is not present in the source dialogue")
+            correct_option = next((option for option in options if option.get("id") == quiz.get("correct_option_id")), None)
+            if correct_option and evidence and evidence not in str(correct_option.get("en", "")).casefold():
+                errors.append(f"{activity_id}: the correct option does not contain the declared evidence")
 
     missing = set(STUDIO_IDS) - seen_studios
     errors.extend(f"missing pilot activity for studio {studio_id}" for studio_id in sorted(missing))
