@@ -10,6 +10,7 @@ This repository powers a static website. Learners can open lessons directly with
 
 - **Learning paths** — CEFR levels A1, A2, B1, B2 and C1.
 - **Lessons** — one page per notion, with explanation, examples, vocabulary, audio links, practice, answer key and common mistakes.
+- **Practice Studios** — six skill-specific environments for listening, pronunciation, reading, writing, vocabulary and review.
 - **News** — important world stories plus a country selector for country-focused coverage.
 - **About** — method, editorial standards and how to use the platform.
 
@@ -46,12 +47,22 @@ Do not invent or silently rewrite source lessons. Import the original teaching c
 | Path | `docs/path/` | full A1–C1 programme by skill | `tools/data/fr/espaces.py`, `tools/data/en/espaces.py`, `programme_complet.py` |
 | Speak | `docs/speak/` | real-life topics, videos to imitate, shadowing | `tools/speaking.py` + localized universes in `tools/data/{fr,en}/espaces.py` |
 | Lessons | `docs/lessons/<level>-<number>/` | one page per lesson, e.g. `lessons/b1-096/` | `tools/data/notions_*.py` |
-| Studios | `docs/studios/` | the six practice studios | `tools/data/{fr,en}/espaces.py` (`ATELIERS`) |
+| Studios | `docs/studios/` | six skill-specific practice experiences | `tools/studios.py`, `tools/build.py`, and `tools/data/{fr,en}/espaces.py` |
 | Review | `docs/review/` | flip cards for every lesson word | built from the lessons |
 | News | `docs/news/` | world + country tabs, each item sourced | `tools/data/{fr,en}/actualites.json` |
 | About | `docs/about/` | method, commitments | `tools/build.py` |
 
 Every page is generated: never edit `docs/` by hand. Add a lesson or a news item in `tools/data/`, then run `python3 tools/build.py`.
+
+## Practice Studios — implementation layer (2026-11-15)
+
+- The six Studios are practice engines over the canonical lesson corpus, not a second curriculum.
+- `tools/studios.py` stores stable activity IDs, studio/skill, CEFR level, source lesson, duration, learning outcome, interaction type, editorial/media status and quiz data.
+- `tools/build.py` validates the activity contracts and renders the bilingual Studio experiences. It reuses lesson dialogues, pronunciation notes, vocabulary and exercises rather than copying lesson content into a parallel catalogue.
+- `tools/validate_studios.py` checks all six pilot activities against the English and French lesson corpus, including source existence, CEFR consistency and whether quiz evidence appears in the source dialogue.
+- Current pilots: Listening (A2-041), Pronunciation (B1-091), Reading (B1-091), Writing (A2-041), Vocabulary (B1-091), and Memory & Review (the existing review-card engine).
+- Browser speech synthesis is synthetic practice audio, not a human recording. Pronunciation is self-assessed; no automatic speech score is claimed. Writing drafts stay in the browser and are not automatically corrected or uploaded.
+- Validate with `python3 tools/validate_speaking.py` and `python3 tools/validate_studios.py`; then build locally with `python3 tools/build.py` when local validation is authorised. Do not run GitHub Actions or deploy without the owner's explicit approval.
 
 ## Visual identity
 - **All colours live in `tools/palette.css`** (`:root` variables): Forest Green `#173A36`, Ivory `#F7F5EF`, Soft Gold `#C9A96E`, Sage Green `#A8B8A2`, Deep Teal `#315C57`, Warm White `#FFFEFA`, Charcoal `#292D2B`, Muted Grey `#777D77`.
@@ -62,7 +73,7 @@ Every page is generated: never edit `docs/` by hand. Add a lesson or a news item
 
 ## Repository status
 
-40 lessons online (A1 1–10, A2 41–50, B1 91–98, B2 151–159, C1 221–223); 250 lessons listed as coming soon.
+Online lesson counts are derived from the validated lesson data during the build. Do not maintain a separate manual count here; the generated Lessons and Path pages are the source for current availability.
 
 
 ## Speak and practice platform expansion (2026-11-14)
