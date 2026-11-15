@@ -90,8 +90,8 @@ document.addEventListener("DOMContentLoaded",()=>{
       }
       const correct=chosen.value===button.dataset.answer;
       feedback.textContent=correct
-        ?(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further.")
-        :(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning.");
+        ?(button.dataset.correctFeedback||(document.documentElement.lang==="fr"?"Bonne réponse. Tu peux maintenant révéler la transcription et approfondir.":"Correct. You can now reveal the transcript and explore further."))
+        :(button.dataset.retryFeedback||(document.documentElement.lang==="fr"?"Pas tout à fait. Réessaie en te concentrant sur le sens général.":"Not quite. Try again and focus on the overall meaning."));
       feedback.dataset.state=correct?"correct":"retry";
     });
   });
@@ -101,9 +101,16 @@ document.addEventListener("DOMContentLoaded",()=>{
     const counter=document.querySelector('[data-word-count="'+key+'"]');
     const updateCount=()=>{
       const count=(field.value.trim().match(/\S+/g)||[]).length;
-      if(counter)counter.textContent=counter.dataset.label
-        ?counter.dataset.label.replace("{count}",count)
-        :(document.documentElement.lang==="fr"?count+" / 70 mots":count+" / 70 words");
+      if(counter){
+        const min=Number(counter.dataset.minWords)||0;
+        const max=Number(counter.dataset.maxWords)||70;
+        counter.textContent=counter.dataset.label
+          ?counter.dataset.label.replace("{count}",count)
+          :(document.documentElement.lang==="fr"
+            ?count+" / "+max+" mots · objectif : "+min+"–"+max
+            :count+" / "+max+" words · target: "+min+"–"+max);
+        counter.dataset.state=count===0?"empty":count<min?"below":count>max?"above":"in-range";
+      }
     };
     try{field.value=localStorage.getItem("jg-writing-"+key)||"";}catch(e){}
     updateCount();
