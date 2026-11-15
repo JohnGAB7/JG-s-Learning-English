@@ -192,7 +192,7 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 ### Learner progress layer — 2026-11-15
 - Added a six-activity progress overview and a persistent completion state scoped to the current browser/device.
 - Listening and Reading complete only after a correct comprehension answer. Pronunciation requires all three self-checks. Writing requires all four checks, a saved draft and the 50–70-word target. Vocabulary requires a learner-produced sentence of at least four words plus an explicit self-check that a lesson expression was used accurately in context. Memory uses an explicit learner confirmation after a review session.
-- Pronunciation/Writing checklists and the Vocabulary sentence persist locally. Writing drafts still require an explicit save action. No learner data is sent to a server.
+- Pronunciation, Writing and Vocabulary self-checks, plus the Vocabulary sentence, persist locally. Writing drafts still require an explicit save action. No learner data is sent to a server.
 - Browser storage availability is checked and failure is disclosed in the progress panel. This is local progress, not an account-backed learning record or synchronised profile.
 - These interactions have been reviewed at source level only; no browser, accessibility, storage-failure or full-build test has yet been run.
 
@@ -202,3 +202,11 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 - The validation script, full build, mobile/browser checks and accessibility checks have **not yet been executed** in this session. No GitHub Actions workflow or deployment was run.
 - Next work: execute the new validator and full build locally, then run keyboard, screen-reader, mobile and storage-failure checks. After those checks, expand Listening and Reading into multi-stage progressions and grow the CEFR-tagged activity catalogue. Do not mark the Studios production-ready until the acceptance criteria in section 6 pass.
 
+
+
+### Quality pass — 2026-11-15 (continued)
+
+- Corrected a Python syntax defect in the Studio completion-button renderer: an extra closing parenthesis prevented the generator from parsing.
+- Tightened Vocabulary completion: a sentence of at least four words is no longer sufficient on its own; the learner must also self-check that a lesson expression was used accurately in context. The check is persisted with the other Studio checklists.
+- Aligned Listening instructions with the detail-based quiz (rather than asking for gist) and Reading instructions with the explicit-information question. The task prompt, learning outcome and assessed evidence now point to the same skill.
+- Local checks: JavaScript parses successfully with the V8 syntax parser; the corrected Python helper parses in isolation. The full Python build and validators remain unexecuted because no safe local repository runtime is available in this work session. Browser, keyboard, screen-reader, mobile and storage-failure tests also remain pending.
