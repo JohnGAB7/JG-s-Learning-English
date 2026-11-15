@@ -19,7 +19,7 @@ COMPLETION_RULES = {
     "pronunciation": "self_check_all",
     "reading": "correct_quiz",
     "writing": "saved_draft_word_range_and_self_check",
-    "vocabulary": "learner_example_min_4_words",
+    "vocabulary": "learner_example_min_4_words_and_self_check",
     "memory": "manual_review_confirmation",
 }
 
@@ -126,7 +126,7 @@ ACTIVITIES = [
     {
         "activity_id": "vocabulary-b1-091-present-perfect",
         "studio_id": "vocabulary",
-        "completion_rule": "learner_example_min_4_words",
+        "completion_rule": "learner_example_min_4_words_and_self_check",
         "level": "B1",
         "source_lesson_id": 91,
         "duration_minutes": 6,
