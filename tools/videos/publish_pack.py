@@ -25,7 +25,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import render as R  # noqa: E402
 
-SITE = "https://johngab7.github.io/JG-s-Learning-English/docs/"   # current public site (change here only)
+SITE = "https://johngab7.github.io/JG-s-Learning-English/"   # current public site (change here only)
 CHANNEL = "JG's Learning English"
 SLOGAN = "Clear English. For everyone."
 CREDITS = "Voice: Kokoro-82M synthetic voice (Apache-2.0). Icons: Noto Emoji (SIL OFL 1.1)."
