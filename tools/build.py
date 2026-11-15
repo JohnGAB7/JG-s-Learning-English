@@ -539,7 +539,7 @@ def build_studios():
     """Build six practice experiences from the canonical lesson corpus."""
     contract_errors = validate_activities(ACTIVITIES, NOTIONS)
     if contract_errors:
-        raise ValueError("Invalid Studio activity contract:\\n" + "\\n".join(contract_errors))
+        raise ValueError("Invalid Studio activity contract: " + "; ".join(contract_errors))
     activity_by_studio = {activity["studio_id"]: activity for activity in ACTIVITIES}
 
     def source_lesson(number):
@@ -566,7 +566,8 @@ def build_studios():
             f'<div class="studio-quiz" data-studio-quiz><fieldset>'
             f'<legend>{e(t(quiz["prompt_en"], quiz["prompt_fr"]))}</legend>{options}</fieldset>'
             f'<button class="button button-outline" type="button" data-check-quiz="{e(key)}" '
-            f'data-answer="{e(quiz["correct_option_id"])}">{t("Check my answer", "Vérifier ma réponse")}</button>'
+            f'data-answer="{e(quiz["correct_option_id"])}" data-correct-feedback="{e(t(quiz["feedback_en"], quiz["feedback_fr"]))}" '
+            f'data-retry-feedback="{e(t(quiz["retry_en"], quiz["retry_fr"]))}">{t("Check my answer", "Vérifier ma réponse")}</button>'
             f'<p class="studio-feedback" data-quiz-feedback="{e(key)}" aria-live="polite"></p></div>'
         )
 
@@ -662,7 +663,7 @@ def build_studios():
         f'<div class="studio-task"><p class="eyebrow">{t("Writing brief", "Consigne d’écriture")}</p><h4>{t("A short account of a recent experience", "Raconter une expérience récente")}</h4>'
         f'<p>{t("Write 50–70 words about something you did recently. Include when it happened, what you did, who was involved and how you felt. Use the past simple accurately.", "Écris 50 à 70 mots sur une expérience récente. Précise quand elle a eu lieu, ce que tu as fait, avec qui et ce que tu as ressenti. Utilise correctement le past simple.")}</p>'
         f'<label class="activity-label" for="studio-writing">{t("Your draft", "Ton brouillon")}</label><textarea id="studio-writing" class="activity-response" rows="7" maxlength="1600" placeholder="{t("Last weekend, I…", "Last weekend, I…")}" data-draft-field="studio-writing"></textarea>'
-        f'<p class="studio-word-count" data-word-count="studio-writing">0 / 70 {t("words", "mots")}</p>'
+        f'<p class="studio-word-count" data-word-count="studio-writing" data-min-words="50" data-max-words="70" role="status" aria-live="polite">0 / 70 {t("words", "mots")} · {t("target: 50–70", "objectif : 50–70")}</p>'
         f'<fieldset class="studio-self-check"><legend>{t("Before you finish", "Avant de terminer")}</legend>'
         f'<label><input type="checkbox"> {t("My text has a clear beginning, middle and end.", "Mon texte a un début, un développement et une fin clairs.")}</label>'
         f'<label><input type="checkbox"> {t("I used past forms consistently.", "J’ai utilisé les formes du passé de manière cohérente.")}</label>'
