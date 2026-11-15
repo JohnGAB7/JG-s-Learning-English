@@ -185,7 +185,8 @@ Playlist {code} {nom_fr}. Les textes à copier dans YouTube sont en anglais.
 def channel_kit(out: Path):
     k = out / "00-channels"
     k.mkdir(parents=True, exist_ok=True)
-    Image.open(ROOT / "assets/brand/logo-dark-original.png").convert("RGBA").resize((800, 800), Image.LANCZOS).save(k / "avatar-800.png")
+    for v in ("light", "dark"):   # light = recommended profile picture (JG, 15/11); dark kept as an alternative
+        Image.open(ROOT / f"assets/brand/logo-{v}-original.png").convert("RGBA").resize((800, 800), Image.LANCZOS).save(k / f"avatar-{v}-800.png")
     # YouTube banner 2560x1440; everything important inside the 1546x423 safe area (centre)
     b = R.dark_bg(0.0, "open").resize((2560, 1440), Image.LANCZOS).convert("RGBA")
     logo = Image.open(ROOT / "tools/brand/logo-dark-512.png").convert("RGBA").resize((300, 300))
@@ -201,7 +202,7 @@ def channel_kit(out: Path):
 Même nom, même photo de profil et même identifiant partout. Vérifie la disponibilité dans cet ordre :
 `@JGsLearningEnglish` → `@JGLearningEnglish` → `@JGsEnglish`.
 
-Fichiers : `avatar-800.png` (photo de profil, toutes les plateformes) · `youtube-banner-2560x1440.png` (bannière YouTube, le texte est dans la zone visible sur tous les écrans).
+Fichiers : `avatar-light-800.png` (photo de profil recommandée, toutes les plateformes ; `avatar-dark-800.png` en alternative) · `youtube-banner-2560x1440.png` (bannière YouTube, le texte est dans la zone visible sur tous les écrans).
 Les textes à copier sont en anglais (la chaîne est en immersion anglaise).
 
 ## YouTube
