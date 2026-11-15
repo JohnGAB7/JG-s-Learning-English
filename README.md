@@ -57,7 +57,7 @@ Every page is generated: never edit `docs/` by hand. Add a lesson or a news item
 ## Practice Studios — implementation layer (2026-11-15)
 
 - The six Studios are practice engines over the canonical lesson corpus, not a second curriculum.
-- `tools/studios.py` stores stable activity IDs, studio/skill, CEFR level, source lesson, duration, learning outcome, interaction type, editorial/media status and quiz data.
+- `tools/studios.py` stores stable activity IDs, studio/skill, CEFR level, source lesson, duration, learning outcome, interaction type, explicit completion rule, editorial/media status and quiz data.
 - `tools/build.py` validates the activity contracts and renders the bilingual Studio experiences. It reuses lesson dialogues, pronunciation notes, vocabulary and exercises rather than copying lesson content into a parallel catalogue.
 - `tools/validate_studios.py` checks all six pilot activities against the English and French lesson corpus, including source existence, CEFR consistency and whether quiz evidence appears in the source dialogue.
 - The Studio hub tracks completion across all six activities in browser-local storage. Listening/Reading complete on a correct answer; Pronunciation requires all self-checks; Writing requires a saved 50–70-word draft plus its self-checks; Vocabulary requires a new sentence; Memory is learner-confirmed after a review session.
