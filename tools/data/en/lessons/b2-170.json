@@ -12,11 +12,7 @@
  "sections": [
   {
    "titre": "Why hedge?",
-   "texte": [
-    "For politeness: criticising, refusing or correcting someone without offending them (“I'm not sure that's quite right” rather than “You're wrong”).",
-    "For accuracy: avoiding false generalisations (“Most people…” rather than “Everyone…”) and showing your real level of certainty, as in scientific articles and reports.",
-    "To protect yourself: not committing to what you don't know (“As far as I know, the meeting is still on”). English-speaking cultures, especially British culture, use a lot of softening; a very direct sentence can sound aggressive even when it isn't meant to."
-   ],
+   "texte": ["For politeness: criticising, refusing or correcting someone without offending them (“I'm not sure that's quite right” rather than “You're wrong”).", "For accuracy: avoiding false generalisations (“Most people…” rather than “Everyone…”) and showing your real level of certainty, as in scientific articles and reports.", "To protect yourself: not committing to what you don't know (“As far as I know, the meeting is still on”). English-speaking cultures, especially British culture, use a lot of softening; a very direct sentence can sound aggressive even when it isn't meant to."],
    "tableau": {
     "entetes": ["Direct statement", "Hedged statement"],
     "lignes": [
@@ -30,11 +26,7 @@
   },
   {
    "titre": "Modals and “would”",
-   "texte": [
-    "May, might and could turn a certainty into a possibility: “This may cause delays”, “There could be a problem with the server”.",
-    "“Would” softens an opinion or a suggestion: “I would say that…”, “I'd suggest checking the figures”, “I would argue that…” (in writing).",
-    "Combined with an adverb, they become even more cautious: “This could possibly be the reason.” But don't pile them up: “Maybe it could possibly perhaps…” is too much."
-   ],
+   "texte": ["May, might and could turn a certainty into a possibility: “This may cause delays”, “There could be a problem with the server”.", "“Would” softens an opinion or a suggestion: “I would say that…”, “I'd suggest checking the figures”, “I would argue that…” (in writing).", "Combined with an adverb, they become even more cautious: “This could possibly be the reason.” But don't pile them up: “Maybe it could possibly perhaps…” is too much."],
    "exemples": [
     ["This may take longer than expected.", "A possibility, not a certainty."],
     ["You might want to check the figures again.", "Very polite advice."],
@@ -44,11 +36,7 @@
   },
   {
    "titre": "Seem, appear, tend to",
-   "texte": [
-    "“Seem” and “appear” present a statement as an impression: “The client seems unhappy”, “There appears to be a mistake in the contract”. You can also say “It seems (to me) that…”; don't forget “to”: “It seems to me”, never “It seems me”.",
-    "“Tend to + base form” expresses a general truth with exceptions: “Young people tend to use social media more.” It is the ideal tool to avoid “always” or “all”.",
-    "Verbs like “suggest” and “indicate” present data carefully: “The figures suggest that sales are slowing down.”"
-   ],
+   "texte": ["“Seem” and “appear” present a statement as an impression: “The client seems unhappy”, “There appears to be a mistake in the contract”. You can also say “It seems (to me) that…”; don't forget “to”: “It seems to me”, never “It seems me”.", "“Tend to + base form” expresses a general truth with exceptions: “Young people tend to use social media more.” It is the ideal tool to avoid “always” or “all”.", "Verbs like “suggest” and “indicate” present data carefully: “The figures suggest that sales are slowing down.”"],
    "exemples": [
     ["The project seems to be behind schedule.", "An impression."],
     ["There appears to be a problem with your account.", "Formal and careful."],
@@ -88,11 +76,7 @@
   },
   {
    "titre": "How much, and when",
-   "texte": [
-    "Too much hedging makes a message vague and sounds insecure. One or two softeners per sentence are enough. For a certain fact, stay direct: “The office is closed on Sunday.”",
-    "In professional feedback, a common structure is: start with a positive point, then give the criticism carefully, and end with a suggestion: “The presentation was clear overall. It was perhaps a little long, so you might want to cut a few slides.”",
-    "These techniques are developed further at C1 (lessons 208 and 222)."
-   ],
+   "texte": ["Too much hedging makes a message vague and sounds insecure. One or two softeners per sentence are enough. For a certain fact, stay direct: “The office is closed on Sunday.”", "In professional feedback, a common structure is: start with a positive point, then give the criticism carefully, and end with a suggestion: “The presentation was clear overall. It was perhaps a little long, so you might want to cut a few slides.”", "These techniques are developed further at C1 (lessons 208 and 222)."],
    "exemples": [
     ["The structure is clear. However, the introduction could perhaps be shorter.", "Positive, then careful criticism."],
     ["You might consider adding a summary at the end.", "Polite suggestion."]
@@ -110,11 +94,13 @@
  "erreurs": [
   ["It seems me that the price is too high.", "It seems to me that the price is too high.", "seem to + person."],
   ["He tends being late on Mondays.", "He tends to be late on Mondays.", "tend to + base form."],
-  ["I think it's not a good idea.", "I don't think it's a good idea.", "Not wrong, but putting the negative on think is more natural and softer."],
   ["All French people love cheese.", "Many (Most) French people love cheese.", "Avoid absolute generalisations."],
   ["Your report is bad.", "Your report could be a little clearer.", "Criticism that is too direct."],
   ["The hotel was a bit wonderful.", "The hotel was really wonderful. (or: The hotel was quite nice.)", "“a bit” goes with negative words."],
   ["Maybe the price is maybe too high.", "The price may be a little too high.", "One softener is enough."]
+ ],
+ "nuances": [
+  ["I think it's not a good idea.", "I don't think it's a good idea.", "Putting the negative on think is more natural and softer."]
  ],
  "dialogue": {
   "contexte": "At an NGO in Brussels, Nadia, a project manager, gives Samuel feedback on his first presentation to partners.",
@@ -210,6 +196,12 @@
   "probably, generally, slightly, not entirely; most / many rather than all; I don't think… rather than I think… not.",
   "One or two softeners are enough: too many make the message vague."
  ],
- "liens": [156, 169, 204, 208, 222],
+ "liens": [
+  156,
+  169,
+  204,
+  208,
+  222
+ ],
  "refs": ["bc-probability", "cam-using"]
 }

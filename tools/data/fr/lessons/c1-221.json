@@ -12,11 +12,7 @@
  "sections": [
   {
    "titre": "Comment fonctionne un idiome professionnel",
-   "texte": [
-    "Un idiome est un bloc dont le sens ne se déduit pas des mots : « learn the ropes » ne parle pas de cordes mais d'apprendre les ficelles d'un métier. Beaucoup viennent de la marine (learn the ropes, on board), du sport (ballpark, touch base, the ball is in your court) ou de la comptabilité (the bottom line, in the red).",
-    "La forme est figée : on dit « on the same page » et jamais « in the same page », « pull your weight » et jamais « pull your weights ». Ce qui peut varier, c'est le temps du verbe (we touched base, I'll touch base) et le possessif, qui s'accorde avec le sujet (she pulls her weight, they pull their weight).",
-    "Au niveau C1, l'enjeu n'est pas d'en connaître beaucoup, mais d'en placer peu et juste : un ou deux idiomes bien choisis donnent un ton naturel ; une avalanche paraît récitée, voire ridicule."
-   ],
+   "texte": ["Un idiome est un bloc dont le sens ne se déduit pas des mots : « learn the ropes » ne parle pas de cordes mais d'apprendre les ficelles d'un métier. Beaucoup viennent de la marine (learn the ropes, on board), du sport (ballpark, touch base, the ball is in your court) ou de la comptabilité (the bottom line, in the red).", "La forme est figée : on dit « on the same page » et jamais « in the same page », « pull your weight » et jamais « pull your weights ». Ce qui peut varier, c'est le temps du verbe (we touched base, I'll touch base) et le possessif, qui s'accorde avec le sujet (she pulls her weight, they pull their weight).", "Au niveau C1, l'enjeu n'est pas d'en connaître beaucoup, mais d'en placer peu et juste : un ou deux idiomes bien choisis donnent un ton naturel ; une avalanche paraît récitée, voire ridicule."],
    "exemples": [
     ["I'm still learning the ropes, so bear with me.", "J'apprends encore les ficelles du métier, soyez indulgents."],
     ["She really pulls her weight on this team.", "Elle fait vraiment sa part de travail dans cette équipe (possessif accordé)."],
@@ -93,11 +89,7 @@
   },
   {
    "titre": "Registre : quand utiliser (ou éviter) un idiome",
-   "texte": [
-    "En réunion, en e-mail interne ou dans une conversation avec un collègue, les idiomes sont naturels. Dans une lettre officielle, un rapport, un contrat ou un premier e-mail à un client, on préfère l'équivalent neutre.",
-    "Certains idiomes sont devenus du jargon d'entreprise que beaucoup d'anglophones trouvent creux : « circle back », « move the needle », « leverage synergies », « think outside the box ». Les comprendre est indispensable ; les employer à répétition donne une image de langue de bois.",
-    "Différences britannique / américain : « snowed under » est surtout britannique, « swamped » se dit partout ; « put a pin in it » et « touch base » viennent des États-Unis mais sont désormais courants au Royaume-Uni."
-   ],
+   "texte": ["En réunion, en e-mail interne ou dans une conversation avec un collègue, les idiomes sont naturels. Dans une lettre officielle, un rapport, un contrat ou un premier e-mail à un client, on préfère l'équivalent neutre.", "Certains idiomes sont devenus du jargon d'entreprise que beaucoup d'anglophones trouvent creux : « circle back », « move the needle », « leverage synergies », « think outside the box ». Les comprendre est indispensable ; les employer à répétition donne une image de langue de bois.", "Différences britannique / américain : « snowed under » est surtout britannique, « swamped » se dit partout ; « put a pin in it » et « touch base » viennent des États-Unis mais sont désormais courants au Royaume-Uni."],
    "tableau": {
     "entetes": ["Idiome (oral, interne)", "Équivalent neutre ou formel"],
     "lignes": [
@@ -125,12 +117,14 @@
  "erreurs": [
   ["We are in the same page.", "We're on the same page.", "La préposition fait partie de l'idiome : « on » the same page."],
   ["I'll keep you in the course.", "I'll keep you posted. / I'll keep you in the loop.", "Calque de « au courant » : l'expression anglaise est « keep sb posted / in the loop »."],
-  ["I'm overbooked this week.", "I'm snowed under / swamped this week.", "Overbooked = agenda trop rempli ; snowed under / swamped = trop de travail. Choisis selon le sens."],
   ["He doesn't pull his weights.", "He doesn't pull his weight.", "« Weight » reste au singulier dans l'idiome."],
   ["Let's put it in the back burner.", "Let's put it on the back burner.", "On pose une casserole « on » le feu arrière."],
   ["I'm still learning the strings.", "I'm still learning the ropes.", "« Les ficelles » se disent « the ropes » ; « pull strings » signifie faire jouer ses relations."],
   ["Let's do a brainstorming.", "Let's brainstorm. / Let's have a brainstorming session.", "« Brainstorm » est un verbe ; « a brainstorming » isolé est un gallicisme."],
   ["Dear Mr Lee, please give us a ballpark figure ASAP.", "Dear Mr Lee, could you provide an approximate estimate at your earliest convenience?", "Idiome et ASAP sont trop familiers pour un premier e-mail formel à un client."]
+ ],
+ "nuances": [
+  ["I'm overbooked this week.", "I'm snowed under / swamped this week.", "Overbooked = agenda trop rempli ; snowed under / swamped = trop de travail. Choisis selon le sens."]
  ],
  "dialogue": {
   "contexte": "Réunion d'équipe en visioconférence entre Montréal et Bruxelles, le lundi matin.",
@@ -222,6 +216,12 @@
   "Peu mais juste : un ou deux idiomes par échange suffisent ; le jargon (circle back, synergy) est à comprendre plus qu'à imiter.",
   "Pièges francophones : « au courant » = keep sb posted, « débordé » = snowed under / swamped (overbooked = agenda trop rempli), « les ficelles » = the ropes."
  ],
- "liens": [177, 174, 223, 224, 207],
+ "liens": [
+  177,
+  174,
+  223,
+  224,
+  207
+ ],
  "refs": ["bc-c1", "cam-using"]
 }

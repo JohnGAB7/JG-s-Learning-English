@@ -12,11 +12,7 @@
  "sections": [
   {
    "titre": "Pourquoi nuancer ?",
-   "texte": [
-    "Pour la politesse : critiquer, refuser ou corriger quelqu'un sans le froisser (« I'm not sure that's quite right » plutôt que « You're wrong »).",
-    "Pour l'exactitude : éviter les généralisations fausses (« Most people… » plutôt que « Everyone… ») et montrer le degré réel de certitude, comme dans les articles scientifiques ou les rapports.",
-    "Pour se protéger : ne pas s'engager sur ce qu'on ne sait pas (« As far as I know, the meeting is still on »). La culture anglophone, en particulier britannique, utilise beaucoup ces atténuations ; une phrase trop directe peut paraître agressive, même si ce n'est pas l'intention."
-   ],
+   "texte": ["Pour la politesse : critiquer, refuser ou corriger quelqu'un sans le froisser (« I'm not sure that's quite right » plutôt que « You're wrong »).", "Pour l'exactitude : éviter les généralisations fausses (« Most people… » plutôt que « Everyone… ») et montrer le degré réel de certitude, comme dans les articles scientifiques ou les rapports.", "Pour se protéger : ne pas s'engager sur ce qu'on ne sait pas (« As far as I know, the meeting is still on »). La culture anglophone, en particulier britannique, utilise beaucoup ces atténuations ; une phrase trop directe peut paraître agressive, même si ce n'est pas l'intention."],
    "tableau": {
     "entetes": ["Affirmation directe", "Affirmation nuancée"],
     "lignes": [
@@ -30,11 +26,7 @@
   },
   {
    "titre": "Les modaux et « would »",
-   "texte": [
-    "May, might et could transforment une certitude en possibilité : « This may cause delays », « There could be a problem with the server ».",
-    "« Would » adoucit un avis ou une suggestion : « I would say that… », « I'd suggest checking the figures », « I would argue that… » (à l'écrit).",
-    "Combinés à un adverbe, ils deviennent encore plus prudents : « This could possibly be the reason. » Mais attention à l'empilement : « Maybe it could possibly perhaps… » est excessif."
-   ],
+   "texte": ["May, might et could transforment une certitude en possibilité : « This may cause delays », « There could be a problem with the server ».", "« Would » adoucit un avis ou une suggestion : « I would say that… », « I'd suggest checking the figures », « I would argue that… » (à l'écrit).", "Combinés à un adverbe, ils deviennent encore plus prudents : « This could possibly be the reason. » Mais attention à l'empilement : « Maybe it could possibly perhaps… » est excessif."],
    "exemples": [
     ["This may take longer than expected.", "Possibilité, pas certitude."],
     ["You might want to check the figures again.", "Conseil très poli (= je vous conseille de…)."],
@@ -44,11 +36,7 @@
   },
   {
    "titre": "Seem, appear, tend to",
-   "texte": [
-    "« Seem » et « appear » présentent une affirmation comme une impression : « The client seems unhappy », « There appears to be a mistake in the contract ». On peut aussi dire « It seems (to me) that… » ; attention à « to » : « It seems to me », jamais « It seems me ».",
-    "« Tend to + base verbale » exprime une généralité avec des exceptions : « Young people tend to use social media more » (ont tendance à). C'est l'outil idéal pour éviter « always » ou « all ».",
-    "Au passif, des verbes comme « suggest » et « indicate » servent à présenter des données avec prudence : « The figures suggest that sales are slowing down. »"
-   ],
+   "texte": ["« Seem » et « appear » présentent une affirmation comme une impression : « The client seems unhappy », « There appears to be a mistake in the contract ». On peut aussi dire « It seems (to me) that… » ; attention à « to » : « It seems to me », jamais « It seems me ».", "« Tend to + base verbale » exprime une généralité avec des exceptions : « Young people tend to use social media more » (ont tendance à). C'est l'outil idéal pour éviter « always » ou « all ».", "Au passif, des verbes comme « suggest » et « indicate » servent à présenter des données avec prudence : « The figures suggest that sales are slowing down. »"],
    "exemples": [
     ["The project seems to be behind schedule.", "Il semble que le projet soit en retard."],
     ["There appears to be a problem with your account.", "Il semble y avoir un problème."],
@@ -88,11 +76,7 @@
   },
   {
    "titre": "Dosage et contexte",
-   "texte": [
-    "Trop de nuances rendent un message flou et donnent une impression d'insécurité. Une ou deux marques suffisent par phrase. Pour un fait certain, restez direct : « The office is closed on Sunday. »",
-    "Dans un retour professionnel (feedback), une structure courante consiste à commencer par un point positif, puis à formuler la critique avec prudence, et à finir par une suggestion : « The presentation was clear overall. It was perhaps a little long, so you might want to cut a few slides. »",
-    "Ces techniques sont approfondies au niveau C1 (leçons 208 et 222)."
-   ],
+   "texte": ["Trop de nuances rendent un message flou et donnent une impression d'insécurité. Une ou deux marques suffisent par phrase. Pour un fait certain, restez direct : « The office is closed on Sunday. »", "Dans un retour professionnel (feedback), une structure courante consiste à commencer par un point positif, puis à formuler la critique avec prudence, et à finir par une suggestion : « The presentation was clear overall. It was perhaps a little long, so you might want to cut a few slides. »", "Ces techniques sont approfondies au niveau C1 (leçons 208 et 222)."],
    "exemples": [
     ["The structure is clear. However, the introduction could perhaps be shorter.", "Positif, puis critique nuancée."],
     ["You might consider adding a summary at the end.", "Suggestion polie."]
@@ -110,11 +94,13 @@
  "erreurs": [
   ["It seems me that the price is too high.", "It seems to me that the price is too high.", "seem to + personne."],
   ["He tends being late on Mondays.", "He tends to be late on Mondays.", "tend to + base verbale."],
-  ["I think it's not a good idea.", "I don't think it's a good idea.", "Pas faux, mais la négation sur think est plus naturelle et plus douce."],
   ["All French people love cheese.", "Many (Most) French people love cheese.", "Éviter les généralisations absolues."],
   ["Your report is bad.", "Your report could be a little clearer.", "Critique trop directe."],
   ["The hotel was a bit wonderful.", "The hotel was really wonderful. (ou : The hotel was quite nice.)", "« a bit » s'emploie avec des mots négatifs."],
   ["Maybe the price is maybe too high.", "The price may be a little too high.", "Une seule marque de prudence suffit."]
+ ],
+ "nuances": [
+  ["I think it's not a good idea.", "I don't think it's a good idea.", "La négation sur think est plus naturelle et plus douce."]
  ],
  "dialogue": {
   "contexte": "Dans une ONG à Bruxelles, Nadia, responsable de projet, fait un retour à Samuel sur sa première présentation aux partenaires.",
@@ -210,6 +196,12 @@
   "probably, generally, slightly, not entirely ; most / many plutôt que all ; I don't think… plutôt que I think… not.",
   "Une ou deux marques suffisent : trop de nuances rend le message flou."
  ],
- "liens": [156, 169, 204, 208, 222],
+ "liens": [
+  156,
+  169,
+  204,
+  208,
+  222
+ ],
  "refs": ["bc-probability", "cam-using"]
 }

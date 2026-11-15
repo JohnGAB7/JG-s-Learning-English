@@ -12,10 +12,7 @@
  "sections": [
   {
    "titre": "What makes a text formal?",
-   "texte": [
-    "Formal register is not about complicated words but about a set of consistent choices: precise vocabulary, often of Latin origin; complete sentences without contractions; an impersonal, objective tone; and explicit logical links.",
-    "The goal is still clarity. Modern English, influenced by the Plain English movement in the UK and the US, penalises pomposity: “utilise” instead of “use” or “commence” instead of “start” often sounds pretentious. Formal does not mean obscure."
-   ],
+   "texte": ["Formal register is not about complicated words but about a set of consistent choices: precise vocabulary, often of Latin origin; complete sentences without contractions; an impersonal, objective tone; and explicit logical links.", "The goal is still clarity. Modern English, influenced by the Plain English movement in the UK and the US, penalises pomposity: “utilise” instead of “use” or “commence” instead of “start” often sounds pretentious. Formal does not mean obscure."],
    "tableau": {
     "entetes": ["Feature", "Neutral / informal", "Formal"],
     "lignes": [
@@ -30,10 +27,7 @@
   },
   {
    "titre": "Choosing words",
-   "texte": [
-    "Formal English often prefers a single, Latin-based verb to a phrasal verb or to “get”. Lesson 243 explores these pairs in depth; learn the most frequent ones here.",
-    "Avoid vague words (thing, stuff, nice, big, a lot) and emotional intensifiers (really, totally, awful). Replace them with an exact term: “a major obstacle”, “a substantial increase”, “a serious concern”."
-   ],
+   "texte": ["Formal English often prefers a single, Latin-based verb to a phrasal verb or to “get”. Lesson 243 explores these pairs in depth; learn the most frequent ones here.", "Avoid vague words (thing, stuff, nice, big, a lot) and emotional intensifiers (really, totally, awful). Replace them with an exact term: “a major obstacle”, “a substantial increase”, “a serious concern”."],
    "tableau": {
     "entetes": ["Neutral", "Formal", "Formal example"],
     "lignes": [
@@ -69,11 +63,7 @@
   },
   {
    "titre": "Linkers and sentence construction",
-   "texte": [
-    "Formal linkers connect two complete sentences. “However”, “moreover”, “consequently” and “nevertheless” cannot join two clauses with just a comma: use a full stop or a semicolon before them, and a comma after.",
-    "Avoid starting a sentence with “And”, “But” or “So” in very formal writing; prefer “In addition”, “However”, “Therefore”. Inside a sentence, “but” and “so” are still fine.",
-    "Subordination (although, whereas, provided that, in order to) gives a denser style than a series of short sentences joined with “and”."
-   ],
+   "texte": ["Formal linkers connect two complete sentences. “However”, “moreover”, “consequently” and “nevertheless” cannot join two clauses with just a comma: use a full stop or a semicolon before them, and a comma after.", "Avoid starting a sentence with “And”, “But” or “So” in very formal writing; prefer “In addition”, “However”, “Therefore”. Inside a sentence, “but” and “so” are still fine.", "Subordination (although, whereas, provided that, in order to) gives a denser style than a series of short sentences joined with “and”."],
    "tableau": {
     "entetes": ["Function", "Formal linkers"],
     "lignes": [
@@ -92,11 +82,7 @@
   },
   {
    "titre": "Tone: objective and impersonal",
-   "texte": [
-    "Formal writing avoids generic “you” (“You can see that…”): write “It can be seen that…” or “As Table 2 shows…”. It also avoids rhetorical questions (“So what does this mean?”) and exclamation marks.",
-    "In a report or article, “I” and “we” are not forbidden, especially in science, but they are used sparingly: “We propose…”, “This report argues…”. An inanimate subject can take an action verb: “This report examines…”, “The data show…”.",
-    "Judgements are expressed with restraint: “This approach has significant limitations” rather than “This approach is terrible”."
-   ],
+   "texte": ["Formal writing avoids generic “you” (“You can see that…”): write “It can be seen that…” or “As Table 2 shows…”. It also avoids rhetorical questions (“So what does this mean?”) and exclamation marks.", "In a report or article, “I” and “we” are not forbidden, especially in science, but they are used sparingly: “We propose…”, “This report argues…”. An inanimate subject can take an action verb: “This report examines…”, “The data show…”.", "Judgements are expressed with restraint: “This approach has significant limitations” rather than “This approach is terrible”."],
    "exemples": [
     ["As Figure 3 shows, demand fell sharply in 2024.", "Instead of “You can see in Figure 3 that…”."],
     ["This report examines the impact of the new tax.", "Instead of “In this report, we will see…”."]
@@ -104,10 +90,7 @@
   },
   {
    "titre": "Translated formulas to avoid",
-   "texte": [
-    "Administrative styles in other languages have set phrases that do not translate word for word. English writers are shorter and more direct, even in formal register.",
-    "“Actually” means “in fact”, never “at present” (= currently). “Eventually” means “in the end”. “Sensible” means “reasonable”, not “sensitive”."
-   ],
+   "texte": ["Administrative styles in other languages have set phrases that do not translate word for word. English writers are shorter and more direct, even in formal register.", "“Actually” means “in fact”, never “at present” (= currently). “Eventually” means “in the end”. “Sensible” means “reasonable”, not “sensitive”."],
    "tableau": {
     "entetes": ["Translated phrase to avoid", "Natural English"],
     "lignes": [
@@ -129,13 +112,15 @@
   "“whom” is /huːm/: the w is silent."
  ],
  "erreurs": [
-  ["I remain at your disposal.", "Please do not hesitate to contact me.", "Grammatical, but very formal and dated in modern business English; a calque of the French formula."],
   ["Actually, unemployment is at 7 %.", "Currently / At present, unemployment is at 7 %.", "“Actually” = in fact; for “now”, use currently."],
   ["The results are good, however the costs are high.", "The results are good; however, the costs are high.", "“However” cannot join two sentences with only a comma."],
   ["We can't accept your proposal.", "We cannot accept your proposal.", "No contractions in formal writing."],
   ["You can see that prices have risen.", "It can be seen that prices have risen. / As the data show, prices have risen.", "Generic “you” is too informal."],
   ["We need to look into the thing about the delays.", "The causes of the delays need to be investigated.", "A phrasal verb and a vague word replaced by precise terms."],
   ["In this essay, we will see why…", "This essay examines why…", "A translated structure; make the text the subject of the verb."]
+ ],
+ "nuances": [
+  ["I remain at your disposal.", "Please do not hesitate to contact me.", "Grammatical, but very formal and dated in modern business English; a calque of the French formula."]
  ],
  "dialogue": {
   "contexte": "In Ottawa, a manager checks the email a new colleague wants to send to a government department.",
@@ -227,6 +212,12 @@
   "However / moreover / consequently: full stop or semicolon before, comma after.",
   "Avoid translated formulas: actually ≠ currently; not “I remain at your disposal”; “This report examines…”, not “we will see”."
  ],
- "liens": [207, 203, 226, 238, 243],
+ "liens": [
+  207,
+  203,
+  226,
+  238,
+  243
+ ],
  "refs": ["bc-c1", "cam-using", "cam-confused"]
 }
