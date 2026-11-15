@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded",()=>{
 
   document.querySelectorAll("[data-speak-text]").forEach(button=>{
     button.addEventListener("click",()=>{
-      if(!("speechSynthesis" in window)){button.textContent="Speech is not supported in this browser";return;}
+      if(!("speechSynthesis" in window)){button.textContent=document.documentElement.lang==="fr"?"La synthèse vocale n’est pas prise en charge par ce navigateur.":"Speech synthesis is not supported in this browser.";return;}
       window.speechSynthesis.cancel();
       const utterance=new SpeechSynthesisUtterance(button.dataset.speakText);
       utterance.lang="en-GB";
