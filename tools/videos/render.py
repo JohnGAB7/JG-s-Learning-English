@@ -1,0 +1,537 @@
+#!/usr/bin/env python3
+"""Render a LONG 16:9 lesson video from tools/videos/long/<id>.json (made by script_long.py).
+
+    python3 tools/videos/render.py a1-001 [--preview N]   -> tools/videos/out/<id>.mp4 (+ .srt)
+
+Own brand only (JG's Learning English logo + palette, Source Serif 4 + Inter). English voice only:
+Kokoro `af_heart` (models: le-monde-en-chiffres/production/voix, see CLAUDE.md). French appears only
+as on-screen captions. Every scene is animated: elements slide/fade in timed to the voice, mistakes
+are struck through, questions get a countdown ring, a gold progress bar runs along the bottom.
+"""
+from __future__ import annotations
+
+import json
+import math
+import re
+import subprocess
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+VOICES = Path("/home/user/le-monde-en-chiffres/production/voix")
+W, H, FPS, SR = 1920, 1080, 30, 24000
+LEAD, TAIL, SLIDE = 0.35, 0.55, 0.35
+
+C = dict(forest="#173A36", ivory="#F7F5EF", gold="#C9A96E", sage="#A8B8A2", teal="#315C57",
+         white="#FFFEFA", ink="#292D2B", grey="#777D77", wrong="#B97858", forest_deep="#0F2926",
+         listening="#7896A8", pron="#B97858", reading="#8FA58A", writing="#B98268", vocab="#C9A96E", memory="#547F80")
+WS = [C["listening"], C["reading"], C["writing"], C["memory"], C["vocab"], C["pron"]]
+
+
+def rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+# ---------------------------------------------------------------- fonts
+SERIF = HERE / "fonts" / "SourceSerif4[opsz,wght].ttf"
+SERIF_I = HERE / "fonts" / "SourceSerif4-Italic[opsz,wght].ttf"
+INTER = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
+INTER_SB = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
+INTER_I = "/usr/share/fonts/opentype/inter/Inter-Italic.otf"
+_fc: dict = {}
+
+
+def font(kind: str, size: int):
+    k = (kind, size)
+    if k not in _fc:
+        if kind in ("serif", "serif_b", "serif_i"):
+            f = ImageFont.truetype(str(SERIF_I if kind == "serif_i" else SERIF), size)
+            try:
+                f.set_variation_by_name("Semibold" if kind == "serif_b" else "Regular")
+            except Exception:
+                pass
+        elif kind == "ipa":
+            f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", size)
+        else:
+            f = ImageFont.truetype({"sans": INTER, "sans_b": INTER_SB, "sans_i": INTER_I}[kind], size)
+        _fc[k] = f
+    return _fc[k]
+
+
+def wrap(text: str, f, width: int) -> list[str]:
+    lines, cur = [], ""
+    for word in str(text).split():
+        t = (cur + " " + word).strip()
+        if f.getlength(t) <= width or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = word
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def text_el(text, kind, size, color, width, spacing=1.25, align="left"):
+    """Pre-render wrapped text as an RGBA element."""
+    if re.search(r"[\u0250-\u02af\u02d0]", text):   # IPA: Inter / Source Serif lack some symbols
+        kind = "ipa"
+    f = font(kind, size)
+    lines = wrap(text, f, width)
+    lh = int(size * spacing)
+    w = int(max((f.getlength(l) for l in lines), default=1)) + 4
+    im = Image.new("RGBA", (max(w, 1), max(lh * len(lines), 1) + int(size * 0.3)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for i, l in enumerate(lines):
+        x = (w - f.getlength(l)) / 2 if align == "center" else 0
+        d.text((x, i * lh), l, font=f, fill=color)
+    return im
+
+
+def pill(text, bg, fg, size=30, pad=(22, 10)):
+    f = font("sans_b", size)
+    w = int(f.getlength(text)) + 2 * pad[0]
+    h = size + 2 * pad[1] + 4
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=h // 2, fill=bg)
+    d.text((pad[0], pad[1] - 2), text, font=f, fill=fg)
+    return im
+
+
+def card(w, h, fill=C["white"], radius=28, border=None):
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((6, 10, w - 1, h - 1), radius=radius, fill=(0, 0, 0, 22))  # soft shadow
+    d.rounded_rectangle((0, 0, w - 7, h - 11), radius=radius, fill=fill, outline=border, width=3 if border else 0)
+    return im
+
+
+# ---------------------------------------------------------------- voice
+_kokoro = None
+
+
+def tts(text: str) -> np.ndarray:
+    global _kokoro
+    if _kokoro is None:
+        from kokoro_onnx import Kokoro
+        _kokoro = Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
+    t = clean_voice(text)
+    if not t:
+        return np.zeros(0, dtype=np.float32)
+    if "⟦" in t:   # IPA sounds are spoken as raw phonemes, the rest is phonemized normally
+        ph = []
+        for i, part in enumerate(re.split(r"⟦([^⟧]*)⟧", t)):
+            part = part.strip()
+            if part:
+                ph.append(part if i % 2 else _kokoro.tokenizer.phonemize(part, "en-us"))
+        a, sr = _kokoro.create(" ".join(ph), voice="af_heart", speed=0.95, lang="en-us", is_phonemes=True)
+    else:
+        a, sr = _kokoro.create(t, voice="af_heart", speed=0.95, lang="en-us")
+    assert sr == SR
+    return a.astype(np.float32)
+
+
+def clean_voice(t: str) -> str:
+    def ipa(m):                                    # IPA is voiced as phonemes (see tts)
+        return f"⟦{m.group(1)}⟧"
+    t = re.sub(r"/([^/\s]{1,12})/", ipa, str(t))
+    t = t.replace("___", "blank").replace(" / ", ", or ").replace("/", " or ")
+    t = re.sub(r"[“”«»]", '"', t).replace("’", "'")
+    t = re.sub(r"\s*·\s*", ", ", t)
+    t = t.replace("→", "becomes").replace("≠", "is not").replace("✗", "").replace("✓", "")
+    t = re.sub(r"\.,", ",", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+# ---------------------------------------------------------------- scene layout
+class Scene:
+    def __init__(self, dark=False):
+        self.dark = dark
+        self.els: list[tuple] = []     # (img, x, y, t_in, mode)
+        self.draws: list = []          # callables (draw, t) for per-frame vector animation
+
+    def add(self, img, x, y, t_in=0.0, mode="slide"):
+        self.els.append((img, int(x), int(y), t_in, mode))
+        return img
+
+
+def chrome(base: Image.Image, meta: dict, dark: bool):
+    logo = meta["logo_dark" if dark else "logo_light"]
+    base.alpha_composite(logo, (60, 40))
+    lab = meta["label"]
+    f = font("sans", 26)
+    ImageDraw.Draw(base).text((W - 60 - f.getlength(lab), 62), lab, font=f, fill=C["sage"] if dark else C["grey"])
+
+
+def stagger(n, start, end):
+    if n <= 1:
+        return [start]
+    return [start + (end - start) * i / (n - 1) for i in range(n)]
+
+
+def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
+    """sp = [start, end] times (s) of each speech part inside the scene."""
+    k = sc["kind"]
+    s0, s_end = sp[0][0], sp[-1][1]
+    dark = k in ("greeting", "heading", "signoff", "formula")
+    S = Scene(dark)
+    tx = 160
+    if k == "greeting":
+        logo = meta["logo_big_dark"]
+        S.add(logo, (W - logo.width) / 2, 170, 0.0, "fade")
+        el = text_el(sc["text"], "serif", 58, C["ivory"], 1300, align="center")
+        S.add(el, (W - el.width) / 2, 640, s0 + 0.3)
+    elif k == "title":
+        S.add(pill(f"{sc['level']} · {sc['num']}", C["gold"], C["forest"], 34), tx, 250, 0.0)
+        t = text_el(sc["title"], "serif_b", 96, C["forest"], 1500)
+        S.add(t, tx, 340, 0.15)
+        y = 340 + t.height + 10
+        fr = text_el("FR · " + sc["title_fr"], "sans_i", 36, C["teal"], 1500)
+        S.add(fr, tx, y, 0.4)
+        intro = text_el(sc["intro"], "sans", 40, C["ink"], 1450, 1.4)
+        S.add(intro, tx, y + fr.height + 50, s0 + (s_end - s0) * 0.25)
+    elif k == "list":
+        S.add(text_el(sc["heading"], "serif_b", 72, C["forest"], 1500), tx, 190, 0.0)
+        S.add(text_el("FR · " + sc["heading_fr"], "sans_i", 32, C["teal"], 1500), tx, 290, 0.2)
+        y = 380
+        items = sc["items"]
+        times = stagger(len(items), s0 + 1.2, s0 + (s_end - s0) * 0.8)
+        size = 38 if len(items) <= 4 else 32
+        for it, ti in zip(items, times):
+            el = text_el(it, "sans", size, C["ink"], 1450, 1.35)
+            dot = Image.new("RGBA", (22, 22), (0, 0, 0, 0))
+            ImageDraw.Draw(dot).ellipse((0, 0, 21, 21), fill=C["gold"])
+            S.add(dot, tx, y + size * 0.35, ti)
+            S.add(el, tx + 50, y, ti)
+            y += el.height + 26
+    elif k == "formula":
+        S.add(text_el("The key pattern", "sans_b", 34, C["gold"], 1500), tx, 260, 0.0)
+        parts = [p.strip() for p in re.split(r"\s*·\s*", sc["text"]) if p.strip()]
+        times = stagger(len(parts), s0 + 0.8, s0 + (s_end - s0) * 0.85)
+        y = 340
+        for p, ti in zip(parts, times):
+            el = text_el(p, "serif_b", 64 if len(parts) <= 5 else 52, C["ivory"], 1600)
+            S.add(el, tx, y, ti)
+            y += el.height + 18
+    elif k == "section":
+        col = WS[(sc.get("index", 1) - 1) % len(WS)]
+        bar = Image.new("RGBA", (14, 150), col)
+        S.add(bar, tx - 50, 175, 0.0, "fade")
+        h = text_el(sc["heading"], "serif_b", 68, C["forest"], 1500)
+        S.add(h, tx, 170, 0.0)
+        fr = text_el("FR · " + sc["heading_fr"], "sans_i", 32, C["teal"], 1500)
+        S.add(fr, tx, 180 + h.height, 0.2)
+        y = 220 + h.height + fr.height
+        body = sc["body"]
+        times = stagger(len(body), s0 + 0.6, s0 + (s_end - s0) * 0.6)
+        for b, ti in zip(body, times):
+            el = text_el(b, "sans", 38, C["ink"], 1550, 1.4)
+            S.add(el, tx, y, ti)
+            y += el.height + 30
+    elif k == "row":
+        S.add(text_el(sc["heading"], "sans_b", 30, C["teal"], 1500), tx, 170, 0.0, "fade")
+        c = card(1600, 120 + 110 * len(sc["cells"]))
+        S.add(c, tx, 240, 0.0, "fade")
+        y = 290
+        times = stagger(len(sc["cells"]), s0, s0 + (s_end - s0) * 0.8)
+        for hd, cell, ti in zip(sc["heads"], sc["cells"], times):
+            if hd:
+                S.add(text_el(hd, "sans_b", 30, C["grey"], 420), tx + 60, y + 14, ti)
+            S.add(text_el(cell, "serif_b", 54, C["forest"], 1050), tx + 520, y, ti)
+            y += 110
+    elif k in ("example", "pron", "tip", "context", "model"):
+        label = {"example": "Example", "pron": "Pronunciation", "tip": "Tip", "context": "The situation", "model": "Example answer"}[k]
+        col = {"example": C["teal"], "pron": C["pron"], "tip": C["gold"], "context": C["listening"], "model": C["writing"]}[k]
+        S.add(pill(label, col, C["white"], 30), tx, 200, 0.0)
+        main = sc.get("sentence") or sc.get("text")
+        big = k == "example"
+        el = text_el(main, "serif_b" if big else "sans", 76 if big else (56 if k == "pron" else 44), C["forest"] if big else C["ink"], 1550, 1.3)
+        S.add(el, tx, 300, 0.15)
+        y = 300 + el.height + 30
+        if sc.get("note"):
+            S.add(text_el(sc["note"], "sans_i", 36, C["teal"], 1500), tx, y, s0 + 0.4)
+        if sc.get("pause", 0) >= 2 and k in ("example", "pron"):
+            S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
+    elif k == "heading":
+        el = text_el(sc["text"], "serif_b", 110, C["ivory"], 1600, align="center")
+        S.add(el, (W - el.width) / 2, 380, 0.0)
+        fr = text_el("FR · " + sc["text_fr"], "sans_i", 40, C["gold"], 1600, align="center")
+        S.add(fr, (W - fr.width) / 2, 400 + el.height, 0.3)
+    elif k == "mistake":
+        S.add(pill("Common mistake", C["wrong"], C["white"], 30), tx, 180, 0.0)
+        wr = text_el(sc["wrong"], "serif_b", 66, C["wrong"], 1550)
+        S.add(wr, tx, 270, 0.1)
+        n_not = len(("Not: " + sc["wrong"]).split())
+        n_all = len(sc["voice"].split())
+        t_say = s0 + (s_end - s0) * n_not / max(n_all, 1)
+        S.draws.append(("strike", tx, 270, wr, t_say - 0.3))
+        ri = text_el("✓ " + sc["right"], "serif_b", 66, C["teal"], 1550)
+        S.add(ri, tx, 290 + wr.height, t_say)
+        y = 330 + wr.height + ri.height
+        S.add(text_el(sc["why"], "sans", 36, C["ink"], 1500, 1.35), tx, y, t_say + 0.8)
+        S.add(text_el("FR · " + sc["why_fr"], "sans_i", 30, C["teal"], 1500, 1.3), tx, y + 120, t_say + 1.2)
+    elif k == "bubble":
+        speakers = sc.get("speakers") or [sc["who"]]
+        side = speakers.index(sc["who"]) % 2 if sc["who"] in speakers else 0
+        y = 200
+        for (who, line, sd) in history[-3:]:
+            el = bubble_img(who, line, sd, faded=True)
+            S.add(el, 160 if sd == 0 else W - 160 - el.width, y, 0.0, "none")
+            y += el.height + 18
+        el = bubble_img(sc["who"], sc["line"], side, faded=False)
+        S.add(el, 160 if side == 0 else W - 160 - el.width, y, 0.0, "pop")
+        if sc.get("repeat"):
+            S.add(pill("Listen and repeat", C["gold"], C["forest"], 26), W - 460, 130, 0.0, "fade")
+            S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
+        history.append((sc["who"], sc["line"], side))
+    elif k == "word":
+        S.add(pill("Words to remember", C["vocab"], C["forest"], 28), tx, 190, 0.0)
+        wd = text_el(sc["word"], "serif_b", 110, C["forest"], 1500)
+        S.add(wd, tx, 260, 0.1)
+        y = 270 + wd.height
+        S.add(text_el(sc["definition"], "sans", 42, C["ink"], 1500), tx, y, s0 + 0.6)
+        S.add(text_el("“" + sc["example"] + "”", "serif_i", 50, C["teal"], 1500), tx, y + 90, s0 + (s_end - s0) * 0.45)
+        S.add(text_el("FR · " + sc["fr"], "sans_i", 32, C["grey"], 1500), tx, y + 200, s0 + 0.8)
+    elif k in ("exercise", "open"):
+        S.add(pill("Your turn", C["writing"], C["white"], 30), tx, 200, 0.0)
+        if sc.get("title"):
+            S.add(text_el(sc["title"], "serif_b", 64, C["forest"], 1500), tx, 280, 0.1)
+        S.add(text_el(sc["instruction"], "sans", 44, C["ink"], 1500, 1.35), tx, 400, 0.3)
+        if k == "open":
+            S.draws.append(("timer", s_end + 0.2, s_end + sc["pause"]))
+    elif k == "question":
+        S.add(pill("Quick check", C["teal"], C["white"], 30), tx, 200, 0.0)
+        q = sc["q"].replace("___", "_____")
+        el = text_el(q, "serif_b", 70, C["forest"], 1400, 1.3)
+        S.add(el, tx, 300, 0.1)
+        t_ans = sp[-1][0]
+        S.draws.append(("ring", sp[0][1] + 0.1, t_ans - 0.1))
+        S.add(text_el("→ " + sc["a"], "serif_b", 70, C["gold"], 1400), tx, 320 + el.height, t_ans)
+    elif k == "closing":
+        S.add(text_el("Keep going", "serif_b", 80, C["forest"], 1500), tx, 160, 0.0)
+        c1 = card(760, 330, C["white"])
+        d = ImageDraw.Draw(c1)
+        d.text((50, 50), "Full lesson + exercises", font=font("sans_b", 34), fill=C["teal"])
+        for i, l in enumerate(["johngab7.github.io/", "JG-s-Learning-English/", f"docs/lessons/{sc['key']}/"]):
+            d.text((50, 120 + i * 42), l, font=font("sans", 30), fill=C["ink"])
+        S.add(c1, tx, 300, s0)
+        c2 = card(760, 330, C["forest"])
+        d = ImageDraw.Draw(c2)
+        d.text((50, 50), "Next video", font=font("sans_b", 34), fill=C["gold"])
+        d.text((50, 110), sc["next_key"], font=font("sans_b", 30), fill=C["sage"])
+        for i, l in enumerate(wrap(sc["next_title"], font("serif_b", 48), 660)[:3]):
+            d.text((50, 160 + i * 58), l, font=font("serif_b", 48), fill=C["ivory"])
+        S.add(c2, tx + 820, 300, s0 + (s_end - s0) * 0.35)
+        t_cta = s0 + (s_end - s0) * 0.62
+        px = tx
+        for i, lab in enumerate(["Like", "Comment", "Subscribe"]):
+            pl = pill(lab, C["gold"] if i == 2 else C["teal"], C["forest"] if i == 2 else C["white"], 40, (40, 16))
+            S.add(pl, px, 720, t_cta + i * 0.5, "pop")
+            px += pl.width + 36
+    elif k == "signoff":
+        logo = meta["logo_big_dark"]
+        S.add(logo, (W - logo.width) / 2, 160, 0.0, "fade")
+        el = text_el(sc["text"], "serif", 62, C["ivory"], 1500, align="center")
+        S.add(el, (W - el.width) / 2, 640, s0)
+    else:
+        S.add(text_el(sc.get("screen", ""), "sans", 44, C["ink"], 1500), tx, 300, 0.0)
+    return S
+
+
+def bubble_img(who, line, side, faded):
+    f = font("sans", 40)
+    lines = wrap(line, f, 1050)
+    w = int(max(f.getlength(l) for l in lines)) + 80
+    w = max(w, int(font("sans_b", 28).getlength(who)) + 80)
+    h = 70 + 54 * len(lines) + 20
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    fill = C["teal"] if side == 0 else C["white"]
+    fg = C["white"] if side == 0 else C["forest"]
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=30, fill=fill, outline=None if side == 0 else C["sage"], width=0 if side == 0 else 3)
+    d.text((40, 18), who, font=font("sans_b", 28), fill=C["gold"] if side == 0 else C["teal"])
+    for i, l in enumerate(lines):
+        d.text((40, 66 + i * 54), l, font=f, fill=fg)
+    if faded:
+        a = np.array(im)
+        a[..., 3] = (a[..., 3] * 0.35).astype(np.uint8)
+        im = Image.fromarray(a)
+    return im
+
+
+# ---------------------------------------------------------------- frames
+def ease(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
+    fr = base.copy()
+    for img, x, y, t_in, mode in S.els:
+        if t < t_in:
+            continue
+        p = ease((t - t_in) / SLIDE) if mode != "none" else 1.0
+        if p >= 1.0:
+            fr.alpha_composite(img, (x, y))
+            continue
+        im = img
+        if mode == "pop":
+            sc = 0.85 + 0.15 * p
+            im = img.resize((max(1, int(img.width * sc)), max(1, int(img.height * sc))))
+            x2, y2 = x + (img.width - im.width) // 2, y + (img.height - im.height) // 2
+        else:
+            x2, y2 = x, y + (0 if mode == "fade" else int(24 * (1 - p)))
+        a = np.array(im)
+        a[..., 3] = (a[..., 3] * p).astype(np.uint8)
+        fr.alpha_composite(Image.fromarray(a), (x2, y2))
+    d = ImageDraw.Draw(fr)
+    for spec in S.draws:
+        if spec[0] == "strike":
+            _, x, y, wr, t0 = spec
+            p = ease((t - t0) / 0.5)
+            if p > 0:
+                f = font("serif_b", 66)
+                first = wrap_first_width(wr)
+                yy = y + 40
+                d.line((x - 6, yy, x - 6 + first * p, yy), fill=C["wrong"], width=7)
+        elif spec[0] in ("ring", "repeat", "timer"):
+            _, t0, t1 = spec
+            if t0 <= t <= t1 + 0.3 and t1 > t0:
+                p = min(1.0, (t - t0) / (t1 - t0))
+                if spec[0] == "ring":
+                    cx, cy, r = W - 260, 540, 90
+                    d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=C["sage"], width=14)
+                    d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * (1 - p), fill=C["gold"], width=14)
+                    n = str(max(0, math.ceil((t1 - t))))
+                    f = font("sans_b", 70)
+                    d.text((cx - f.getlength(n) / 2, cy - 44), n, font=f, fill=C["forest"])
+                elif spec[0] == "repeat":
+                    f = font("sans_b", 36)
+                    tw = f.getlength("Your turn: repeat")
+                    g = 6 * (1 + math.sin(t * 6))
+                    cx, cy = W - 200 - tw / 2, H - 220
+                    d.rounded_rectangle((cx - tw / 2 - 40 - g, cy - 38 - g, cx + tw / 2 + 40 + g, cy + 38 + g), radius=46, fill=C["gold"])
+                    d.text((cx - tw / 2, cy - 22), "Your turn: repeat", font=f, fill=C["forest"])
+                else:
+                    x0, y0, x1 = 160, H - 230, W - 160
+                    d.rounded_rectangle((x0, y0, x1, y0 + 18), radius=9, fill=C["sage"])
+                    d.rounded_rectangle((x0, y0, x0 + (x1 - x0) * (1 - p), y0 + 18), radius=9, fill=C["gold"])
+                    d.text((x0, y0 - 56), "Pause the video if you need more time", font=font("sans_i", 32), fill=C["teal"])
+    d.rectangle((0, H - 10, int(W * g), H), fill=C["gold"])
+    return fr
+
+
+def wrap_first_width(img):
+    return img.width - 4
+
+
+# ---------------------------------------------------------------- main
+def srt_time(t):
+    ms = int(round(t * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def main():
+    key = sys.argv[1]
+    preview = int(sys.argv[sys.argv.index("--preview") + 1]) if "--preview" in sys.argv else None
+    scenes = json.loads((HERE / "long" / f"{key}.json").read_text(encoding="utf-8"))
+    if preview:
+        scenes = scenes[:preview] + scenes[-2:]
+    out = HERE / "out"
+    out.mkdir(exist_ok=True)
+    en = json.loads((ROOT / "tools/data/en/lessons" / f"{key}.json").read_text(encoding="utf-8"))
+    lvl, num = key.split("-")
+    meta = {
+        "label": f"{lvl.upper()} · {num} · {en['titre']}",
+        "logo_light": Image.open(ROOT / "tools/brand/logo-light-96.png").convert("RGBA"),
+        "logo_dark": Image.open(ROOT / "tools/brand/logo-dark-96.png").convert("RGBA"),
+        "logo_big_dark": Image.open(ROOT / "tools/brand/logo-dark-512.png").convert("RGBA").resize((400, 400)),
+    }
+    # 1. voice + timing
+    audio, timeline, subs, t = [], [], [], 0.0
+    for i, sc in enumerate(scenes):
+        parts = sc["voice"].split(" … ") if sc["kind"] == "question" else [sc["voice"]]
+        segs, cur = [], LEAD
+        chunks = [np.zeros(int(LEAD * SR), np.float32)]
+        for j, ptxt in enumerate(parts):
+            a = tts(ptxt)
+            segs.append((cur, cur + len(a) / SR))
+            subs.append((t + cur, t + cur + len(a) / SR, clean_voice(ptxt)))
+            chunks.append(a)
+            cur += len(a) / SR
+            if j < len(parts) - 1:          # question: think time BETWEEN question and answer
+                chunks.append(np.zeros(int(sc["pause"] * SR), np.float32))
+                cur += sc["pause"]
+        if len(parts) == 1 and sc.get("pause"):
+            chunks.append(np.zeros(int(sc["pause"] * SR), np.float32))
+            cur += sc["pause"]
+        chunks.append(np.zeros(int(TAIL * SR), np.float32))
+        cur += TAIL
+        clip = np.concatenate(chunks)
+        n_frames = int(round(len(clip) / SR * FPS))
+        clip = np.pad(clip, (0, max(0, int(n_frames * SR / FPS) - len(clip))))[: int(n_frames * SR / FPS)]
+        audio.append(clip)
+        timeline.append((sc, segs, n_frames))
+        t += n_frames / FPS
+        print(f"voice {i + 1}/{len(scenes)} {sc['kind']} {n_frames / FPS:.1f}s", flush=True)
+    total = sum(n for *_, n in timeline)
+    pcm = (np.clip(np.concatenate(audio), -1, 1) * 32767).astype("<i2")
+    wav = out / f"{key}.wav"
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
+        for i, (a, b, txt) in enumerate(subs, 1):
+            f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
+    # 2. frames -> ffmpeg
+    mp4 = out / f"{key}{'-preview' if preview else ''}.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)],
+                          stdin=subprocess.PIPE)
+    history: list = []
+    done = 0
+    prev_kind = None
+    for sc, segs, n in timeline:
+        if sc["kind"] != "bubble":
+            history = []
+        elif prev_kind == "heading":
+            history = []
+        prev_kind = sc["kind"]
+        S = layout(sc, segs, meta, history)
+        base = Image.new("RGBA", (W, H), C["forest"] if S.dark else C["ivory"])
+        if S.dark:
+            ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
+        if sc["kind"] not in ("greeting", "signoff"):
+            chrome(base, meta, S.dark)
+        static_until = max([e[3] + SLIDE for e in S.els] + [0])
+        cache = None
+        for fi in range(n):
+            tt = fi / FPS
+            g = (done + fi) / total
+            if tt > static_until and not S.draws:
+                if cache is None:
+                    cache = draw_frame(base, S, tt, g).convert("RGB")
+                fr = cache.copy()
+                ImageDraw.Draw(fr).rectangle((0, H - 10, int(W * g), H), fill=C["gold"])
+            else:
+                fr = draw_frame(base, S, tt, g).convert("RGB")
+            ff.stdin.write(fr.tobytes())
+        done += n
+        print(f"frames {done}/{total}", flush=True)
+    ff.stdin.close()
+    ff.wait()
+    print("OK", mp4, f"{total / FPS:.1f}s")
+
+
+if __name__ == "__main__":
+    main()
