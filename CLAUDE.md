@@ -128,3 +128,8 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Generated pages remain under `docs/` and must never be edited by hand. No workflow, CI run, deployment, merge or change to `master` without John's explicit approval.
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
+## Videos and channels (JG, 2026-11-15 11:41)
+- JG's Learning English is an independent project with its own channels (YouTube, TikTok, Instagram, created by JG). Videos use only its own logo and palette, never Actu-Basics branding; only the Actu-Basics technical engine is reused.
+- Every video opens with "Hi everyone, and welcome to JG's Learning English!" and closes with the site lesson link, the next video in the path, and an invitation to like, comment and subscribe.
+- Site: embed YouTube/TikTok when channels exist (self-hosted mp4 until then); Instagram gets a link only, no embed.
+- Scripts: tools/videos/SCRIPTS-LOT-1.md (PR #5, single ChatGPT review). Kokoro models download with le-monde-en-chiffres/production/telecharger_voix.py.
