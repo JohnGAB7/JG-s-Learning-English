@@ -475,8 +475,8 @@ def news_card(it):
     return (f'<article class="card news-card" data-ws="reading" data-pays="{it["pays"]}"><div class="card-top"><span class="tag">{e(PAYS[it["pays"]])}</span><span class="muted"><small>{date_en(it["date"])}</small></span></div>'
             f'<h3{" lang=fr" if LANG == "en" and it.get("todo_en") else ""}>{e(it["titre"])}</h3>'
             + (f'<p>{e(it["resume"])}</p>' if it.get("resume") else "")
-            + (f'<p class="muted"><strong>{t("Why it matters", "Pourquoi c’est important")} :</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
-            + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source", "Lire la source")} : {e(it["source"])}{lang_note} ↗</a></article>')
+            + (f'<p class="muted"><strong>{t("Why it matters:", "Pourquoi c’est important :")}</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
+            + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source: ", "Lire la source : ")}{e(it["source"])}{lang_note} ↗</a></article>')
 
 
 def build_news():
@@ -488,7 +488,7 @@ def build_news():
     def section(sel, depth):
         return (f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="{t("Choose a region", "Choisir une région")}">{tabs}</div><p class="empty-state" data-news-empty hidden>{t("No news for this country yet: it will come with the next editions.", "Pas encore d’actualité pour ce pays : elles arriveront avec les prochaines éditions.")}</p><div class="grid-2">{"".join(news_card(it) for it in sel)}</div>'
                 + f'<p class="muted" style="margin-top:22px"><small>{t("Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.", "Les titres sont de courts résumés ; détails, chiffres et contexte sont dans l’article source. Tu choisis toi-même la région : aucune géolocalisation.")}</small></p>'
-                + f'<p><strong>{t("By day", "Par jour")} :</strong> ' + " · ".join(f'<a class="text-link" href="{"../" * (depth - 1)}{d}/">{date_en(d)}</a>' for d in days) + "</p></div></section>")
+                + f'<p><strong>{t("By day:", "Par jour :")}</strong> ' + " · ".join(f'<a class="text-link" href="{"../" * (depth - 1)}{d}/">{date_en(d)}</a>' for d in days) + "</p></div></section>")
     body = (hero_page([t("News", "Actualités")], t("The world, in context", "Le monde, en contexte"), t("The world, and your country.", "Le monde, et ton pays."),
                       t("Important stories from the newsletter, each dated and linked to its source. Choose a tab: “World” for international news, or your country. Your choice is remembered on this device.",
                         "Les grandes actualités de la newsletter, chacune datée et reliée à sa source. Choisis un onglet : « Monde » pour l’international, ou ton pays. Ton choix est retenu sur cet appareil."), 1)
