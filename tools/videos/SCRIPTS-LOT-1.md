@@ -2,7 +2,7 @@
 
 The LONG horizontal lesson videos (16:9, YouTube + embedded on the site) are generated from the lessons by `tools/videos/script_long.py` into `tools/videos/long/<id>.md`. These Shorts go to YouTube Shorts, TikTok and Instagram only (not on the site) and point to the site and the long video.
 
-Status (2026-11-15): editorial review **integrated** (ChatGPT's single pass, PR #5). Long-video pilot A1-001 **rendered** (9 min 32, tools/videos/render.py), waiting for JG's viewing; audio and visual QC on the pilot before rendering A2/B1/B2/C1. Shorts: scripts written, vertical renderer still to build.
+Status (2026-11-15, 15:30): the **Video Production & Pedagogy Standard** (`tools/videos/STANDARD.md`) now governs every video. Long-video pilot A1-001 v2 rendered under it (12 functions, calmer pace, motion primitives, illustrations, YouTube quiz manifest). A2/B1/B2/C1 long videos: scripts regenerated under the standard, layout checked with `--sheet-only`; rendering after JG validates the pilot. Shorts: scripts written, vertical renderer still to build.
 
 ## Common rules for all five videos
 - **Format:** vertical 1080×1920, 30 fps, 60 s to 2 min 55 max. Not embedded on the site.

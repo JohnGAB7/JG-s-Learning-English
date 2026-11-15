@@ -19,6 +19,8 @@ import json
 import math
 import os
 import re
+
+from icons import icon_for
 import subprocess
 import sys
 import wave
@@ -121,6 +123,23 @@ def norm(w):
     return re.sub(r"[^a-z']", "", w.lower().replace("’", "'"))
 
 
+_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"   # Noto Color Emoji, SIL OFL 1.1
+
+
+def icon_img(emoji: str, size: int = 220, disc: str | None = None):
+    """Illustration primitive: a Noto emoji on a soft disc (dual coding: word + picture)."""
+    f = ImageFont.truetype(_EMOJI, 109)
+    im = Image.new("RGBA", (160 * max(1, len(emoji)), 160), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((10, 10), emoji, font=f, embedded_color=True)
+    im = im.crop(im.getbbox())
+    k = size * 0.62 / max(im.width, im.height)
+    im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
+    out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    ImageDraw.Draw(out).ellipse((0, 0, size - 1, size - 1), fill=disc or C["hl"])
+    out.alpha_composite(im, ((size - im.width) // 2, (size - im.height) // 2))
+    return out
+
+
 def text_el(text, kind, size, color, width, spacing=1.25, align="left"):
     """Pre-render wrapped text as an RGBA element."""
     if re.search(r"[\u0250-\u02af\u02d0]", text):   # IPA: Inter / Source Serif lack some symbols
@@ -210,12 +229,31 @@ class Scene:
         return img
 
 
-def chrome(base: Image.Image, meta: dict, dark: bool):
+STAGES = [("goals", "Goals"), ("warmup", "Warm-up"), ("model", "Listen"), ("understand", "Understand"),
+          ("notice", "Notice"), ("mistakes", "Mistakes"), ("practice", "Practice"), ("transfer", "Real life"),
+          ("check", "Quick check"), ("recap", "Recap")]
+
+
+def chrome(base: Image.Image, meta: dict, dark: bool, stage: str | None = None):
     logo = meta["logo_dark" if dark else "logo_light"]
     base.alpha_composite(logo, (60, 40))
     lab = meta["label"]
     f = font("sans", 26)
-    ImageDraw.Draw(base).text((W - 60 - f.getlength(lab), 62), lab, font=f, fill=C["sage"] if dark else C["grey"])
+    d = ImageDraw.Draw(base)
+    d.text((W - 60 - f.getlength(lab), 50), lab, font=f, fill=C["sage"] if dark else C["grey"])
+    keys = [k for k, _ in STAGES]
+    if stage in keys:   # the lesson map: one dot per stage, the current one filled and named
+        i = keys.index(stage)
+        name = dict(STAGES)[stage]
+        fb = font("sans_b", 24)
+        x1 = W - 60
+        d.text((x1 - fb.getlength(name), 92), name, font=fb, fill=C["gold"] if dark else C["teal"])
+        x = x1 - fb.getlength(name) - 30 - 22 * len(keys)
+        for j in range(len(keys)):
+            cx = x + j * 22
+            col = C["gold"] if j == i else (C["sage"] if j < i else (C["forest_deep"] if dark else "#DAD8CF"))
+            r = 7 if j == i else 5
+            d.ellipse((cx - r, 106 - r, cx + r, 106 + r), fill=col)
 
 
 def stagger(n, start, end):
@@ -236,6 +274,22 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         S.add(logo, (W - logo.width) / 2, 170, 0.0, "fade")
         el = text_el(sc["text"], "serif", 58, C["ivory"], 1300, align="center")
         S.add(el, (W - el.width) / 2, 640, s0 + 0.3)
+    elif k == "hook":
+        S.add(pill("Can you say this?", C["gold"], C["forest"], 30), tx, 180, 0.0)
+        y = 290
+        n_all = max(len(sc["voice"].split()), 1)
+        acc = 0
+        for idx, (who, line) in enumerate(sc["lines"]):
+            side = sc["speakers"].index(who) % 2 if who in sc["speakers"] else idx % 2
+            el = bubble_img(who, line, side, faded=False)
+            t_in = s0 + (s_end - s0) * acc / n_all
+            acc += len(line.split())
+            t_out = s0 + (s_end - s0) * acc / n_all
+            bx = 160 if side == 0 else W - 160 - el.width
+            S.add(el, bx, y, t_in, "pop")
+            S.draws.append(("speak", bx + el.width + 24 if side == 0 else bx - 60, y + el.height / 2, t_in, t_out))
+            y += el.height + 30
+        S.draws.append(("qmark", W / 2, y + 150, t_out + 0.2))
     elif k == "title":
         S.add(pill(f"{sc['level']} · {sc['num']}", C["gold"], C["forest"], 34), tx, 250, 0.0)
         t = text_el(sc["title"], "serif_b", 96, C["forest"], 1500)
@@ -264,10 +318,20 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         parts = [p.strip() for p in re.split(r"\s*·\s*", sc["text"]) if p.strip()]
         times = stagger(len(parts), s0 + 0.8, s0 + (s_end - s0) * 0.85)
         y = 340
+        size = 64 if len(parts) <= 5 else 52
+        subj_w = max(font("serif_b", size).getlength(" ".join(p.split()[:-1])) for p in parts) + 40
         for p, ti in zip(parts, times):
-            el = text_el(p, "serif_b", 64 if len(parts) <= 5 else 52, C["ivory"], 1600)
-            S.add(el, tx, y, ti)
-            y += el.height + 18
+            words = p.split()
+            if len(words) >= 2:   # shape primitive 'link': subject  --arrow-->  verb form
+                sj = S.add(text_el(" ".join(words[:-1]), "serif_b", size, C["ivory"], 1000), tx, y, ti)
+                vb = text_el(words[-1], "serif_b", size, C["gold"], 600)
+                ax = tx + subj_w
+                S.draws.append(("arrow", ax, y + size * 0.62, ax + 110, ti + 0.25))
+                S.add(vb, ax + 150, y, ti + 0.55)
+                y += sj.height + 18
+            else:
+                el = S.add(text_el(p, "serif_b", size, C["ivory"], 1600), tx, y, ti)
+                y += el.height + 18
     elif k == "section":
         col = WS[(sc.get("index", 1) - 1) % len(WS)]
         bar = Image.new("RGBA", (14, 150), col)
@@ -304,7 +368,7 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         main = sc.get("sentence") or sc.get("text")
         big = k == "example"
         if big:
-            words, hgt = words_el(main, "serif_b", 76, C["forest"], 1550, 1.3)
+            words, hgt = words_el(main, "serif_b", 76, C["forest"], 1250, 1.3)
             assemble(S, words, tx, 300, s0, s0 + (s_end - s0) * 0.85)
             y = 300 + hgt + 30
         else:
@@ -313,6 +377,10 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
             y = 300 + el.height + 30
         if sc.get("note"):
             S.add(text_el(sc["note"], "sans_i", 36, C["teal"], 1500), tx, y, s_end + 0.2 if big else s0 + 0.4)
+        # incidental words only illustrate concrete A1-A2 sentences; from B1, idioms and abstractions get no picture
+        ic = icon_for(main) if k in ("example", "context") and meta.get("level") in ("a1", "a2") else None
+        if ic:
+            S.add(icon_img(ic, 240), W - 160 - 240, 260, s0 + 0.2, "pop")
         if sc.get("pause", 0) >= 2 and k in ("example", "pron"):
             S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
     elif k == "heading":
@@ -355,10 +423,26 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
             S.add(pill("Listen and repeat", C["gold"], C["forest"], 26), W - 460, 130, 0.0, "fade")
             S.draws.append(("repeat", s_end + 0.2, s_end + sc["pause"]))
         history.append((sc["who"], sc["line"], side))
+    elif k == "nuance":
+        S.add(pill("Both correct: different use", C["memory"], C["white"], 30), tx, 180, 0.0)
+        n_all = max(len(sc["voice"].split()), 1)
+        t_b = s0 + (s_end - s0) * (3 + len(sc["a"].split())) / n_all
+        t_w = s0 + (s_end - s0) * (3 + len(sc["a"].split()) + len(sc["b"].split())) / n_all
+        for j, (txt, ti) in enumerate([(sc["a"], s0 + 0.6), (sc["b"], t_b)]):
+            c = card(760, 260, C["white"])
+            dd = ImageDraw.Draw(c)
+            for li, l in enumerate(wrap("✓ " + txt, font("serif_b", 46), 680)[:3]):
+                dd.text((40, 40 + li * 60), l, font=font("serif_b", 46), fill=C["teal"])
+            S.add(c, tx + j * 840, 270, ti)
+        S.add(text_el(sc["why"], "sans", 38, C["ink"], 1550, 1.35), tx, 590, t_w)
+        S.add(text_el("FR · " + sc["why_fr"], "sans_i", 30, C["teal"], 1500, 1.3), tx, 740, t_w + 0.6)
     elif k == "word":
         S.add(pill("Words to remember", C["vocab"], C["forest"], 28), tx, 190, 0.0)
-        wd = text_el(sc["word"], "serif_b", 110, C["forest"], 1500)
+        wd = text_el(sc["word"], "serif_b", 110, C["forest"], 1300)
         S.add(wd, tx, 260, 0.1)
+        ic = icon_for(sc["word"])          # the head word only: an idiom's example words would mislead
+        if ic:
+            S.add(icon_img(ic, 280), W - 160 - 280, 230, s0 + 0.3, "pop")
         y = 270 + wd.height
         S.add(text_el(sc["definition"], "sans", 42, C["ink"], 1500), tx, y, s0 + 0.6)
         t_ex = s0 + (s_end - s0) * 0.45
@@ -377,14 +461,22 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
         if k == "open":
             S.draws.append(("timer", s_end + 0.2, s_end + sc["pause"]))
     elif k == "question":
-        S.add(pill("Quick check", C["teal"], C["white"], 30), tx, 200, 0.0)
+        S.add(pill(sc.get("label", "Quick check"), C["gold"] if sc.get("label") == "Warm-up" else C["teal"],
+                   C["forest"] if sc.get("label") == "Warm-up" else C["white"], 30), tx, 200, 0.0)
         q = sc["q"].replace("___", "_____")
+        qy = 300
+        if sc.get("instruction"):
+            ins = S.add(text_el(sc["instruction"], "sans", 36, C["teal"], 1400, 1.3), tx, 280, 0.05)
+            qy = 300 + ins.height + 10
         el = text_el(q, "serif_b", 70, C["forest"], 1400, 1.3)
-        S.add(el, tx, 300, 0.1)
+        S.add(el, tx, qy, 0.1)
         t_ans = sp[-1][0]
         S.draws.append(("ring", sp[0][1] + 0.1, t_ans - 0.1))
-        ans = S.add(text_el("→ " + sc["a"], "serif_b", 70, C["teal"], 1400), tx, 320 + el.height, t_ans)
-        S.mark(tx, 316 + el.height, ans.width, min(ans.height, 96), t_ans + 0.3, 1e9, C["right_bg"])
+        if sc.get("reveal", True):
+            ans = S.add(text_el("→ " + sc["a"], "serif_b", 70, C["teal"], 1400), tx, qy + 20 + el.height, t_ans)
+            S.mark(tx, qy + 16 + el.height, ans.width, min(ans.height, 96), t_ans + 0.3, 1e9, C["right_bg"])
+        else:
+            S.add(text_el("Keep your answer in mind. We'll check it later.", "sans_i", 40, C["teal"], 1400), tx, qy + 30 + el.height, t_ans)
     elif k == "closing":
         S.add(text_el("Keep going", "serif_b", 80, C["forest"], 1500), tx, 160, 0.0)
         c1 = card(760, 330, C["white"])
@@ -485,6 +577,23 @@ def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
                 first = wrap_first_width(wr)
                 yy = y + 40
                 d.line((x - 6, yy, x - 6 + first * p, yy), fill=C["wrong"], width=7)
+        elif spec[0] == "arrow":   # shape primitive: an arrow that draws itself from left to right
+            _, x0, y0, x1, t0 = spec
+            p = ease((t - t0) / 0.35)
+            if p > 0:
+                xe = x0 + (x1 - x0) * p
+                d.line((x0, y0, xe, y0), fill=C["gold"], width=6)
+                if p > 0.6:
+                    d.polygon([(xe + 4, y0), (xe - 18, y0 - 13), (xe - 18, y0 + 13)], fill=C["gold"])
+        elif spec[0] == "qmark":   # shape primitive: a question disc that appears, then breathes gently
+            _, cx, cy, t0 = spec
+            if t >= t0:
+                p = ease((t - t0) / 0.4)
+                r = (70 + 4 * math.sin((t - t0) * 3)) * p
+                d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=C["gold"])
+                if p > 0.7:
+                    f = font("serif_b", 96)
+                    d.text((cx - f.getlength("?") / 2, cy - 62), "?", font=f, fill=C["forest"])
         elif spec[0] == "speak":
             _, x, y, t0, t1 = spec
             if t0 <= t <= t1:
@@ -548,6 +657,7 @@ def main():
     lvl, num = key.split("-")
     meta = {
         "label": f"{lvl.upper()} · {num} · {en['titre']}",
+        "level": lvl,
         "logo_light": Image.open(ROOT / "tools/brand/logo-light-96.png").convert("RGBA"),
         "logo_dark": Image.open(ROOT / "tools/brand/logo-dark-96.png").convert("RGBA"),
         "logo_big_dark": Image.open(ROOT / "tools/brand/logo-dark-512.png").convert("RGBA").resize((400, 400)),
@@ -614,7 +724,7 @@ def main():
         if S.dark:
             ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
         if sc["kind"] not in ("greeting", "signoff"):
-            chrome(base, meta, S.dark)
+            chrome(base, meta, S.dark, sc.get("stage"))
         static_until = max([e[3] + SLIDE for e in S.els] + [u[4] + 0.5 for u in S.under]
                            + [u[5] + 0.4 for u in S.under if u[5] < 1e8] + [0])
         cache = None
@@ -636,8 +746,13 @@ def main():
     ff.stdin.close()
     ff.wait()
     save_sheet(thumbs, out / f"{key}{'-preview' if preview else ''}-scenes.png")
-    (out / f"{key}-meta.json").write_text(json.dumps({"id": key, "duration_s": round(total / FPS, 1), "scenes": len(timeline),
-                                                       "voice": f"Kokoro af_heart {SPEED}"}, indent=1))
+    starts, acc = [], 0
+    for sc, segs, n in timeline:
+        starts.append({"i": len(starts), "kind": sc["kind"], "stage": sc.get("stage"), "start_s": round(acc / FPS, 2)})
+        acc += n
+    if not preview:   # real timings: used by tools/videos/quiz.py for YouTube quiz timestamps
+        (out / f"{key}-meta.json").write_text(json.dumps({"id": key, "duration_s": round(total / FPS, 1), "scenes": starts,
+                                                           "voice": f"Kokoro af_heart {SPEED}"}, indent=1))
     print("OK", mp4, f"{total / FPS:.1f}s")
 
 
@@ -647,7 +762,7 @@ def render_scene(sc, segs, n, meta, history, fi, g):
     if S.dark:
         ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
     if sc["kind"] not in ("greeting", "signoff"):
-        chrome(base, meta, S.dark)
+        chrome(base, meta, S.dark, sc.get("stage"))
     return draw_frame(base, S, fi / FPS, g).convert("RGB").resize((W // 5, H // 5))
 
 

@@ -1,13 +1,37 @@
 [
  {
   "kind": "greeting",
+  "stage": "opening",
   "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
   "pause": 0.0,
   "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
   "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
  },
  {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Hi Daniel! Did you enjoy your weekend? Yes, I did, thanks. My cousin visited us from Yaoundé. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Sophie: Hi Daniel! Did you enjoy your weekend? / Daniel: Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "lines": [
+   [
+    "Sophie",
+    "Hi Daniel! Did you enjoy your weekend?"
+   ],
+   [
+    "Daniel",
+    "Yes, I did, thanks. My cousin visited us from Yaoundé."
+   ]
+  ],
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ],
+  "context": "Monday morning at an office in Brussels. Two colleagues talk about their weekend."
+ },
+ {
   "kind": "title",
+  "stage": "goals",
   "voice": "Today: The past simple: regular verbs. We use the past simple to talk about finished actions: yesterday, last week, in 2015. For regular verbs, you just add -ed, with every subject.",
   "pause": 0.0,
   "screen": "A2 · 041 — The past simple: regular verbs  ·  FR: Le prétérit des verbes réguliers",
@@ -19,6 +43,7 @@
  },
  {
   "kind": "list",
+  "stage": "goals",
   "voice": "By the end of this video, you will be able to: Form the past simple of regular verbs with the correct -ed spelling. Pronounce the -ed ending correctly: /t/, /d/ or /ɪd/. Make negatives and questions with did / didn't + base verb. Talk about finished actions with the right time words (yesterday, last week, ago, in 2020).",
   "pause": 0.0,
   "screen": "Form the past simple of regular verbs with the correct -ed spelling. · Pronounce the -ed ending correctly: /t/, /d/ or /ɪd/. · Make negatives and questions with did / didn't + base verb. · Talk about finished actions with the right time words (yesterday, last week, ago, in 2020).",
@@ -32,7 +57,140 @@
   ]
  },
  {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the past simple of each verb. Check the spelling. play … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "play → ?",
+  "q": "play",
+  "a": "played",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the past simple of each verb. Check the spelling."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "Monday morning at an office in Brussels. Two colleagues talk about their weekend. Listen.",
+  "pause": 0.0,
+  "screen": "Monday morning at an office in Brussels. Two colleagues talk about their weekend.",
+  "text": "Monday morning at an office in Brussels. Two colleagues talk about their weekend."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi Daniel! Did you enjoy your weekend?",
+  "pause": 0.0,
+  "screen": "Sophie: Hi Daniel! Did you enjoy your weekend?",
+  "who": "Sophie",
+  "line": "Hi Daniel! Did you enjoy your weekend?",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "pause": 0.0,
+  "screen": "Daniel: Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "who": "Daniel",
+  "line": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Oh, nice! What did you do?",
+  "pause": 0.0,
+  "screen": "Sophie: Oh, nice! What did you do?",
+  "who": "Sophie",
+  "line": "Oh, nice! What did you do?",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "pause": 0.0,
+  "screen": "Daniel: On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "who": "Daniel",
+  "line": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Did he like them?",
+  "pause": 0.0,
+  "screen": "Sophie: Did he like them?",
+  "who": "Sophie",
+  "line": "Did he like them?",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "pause": 0.0,
+  "screen": "Daniel: He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "who": "Daniel",
+  "line": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I didn't do much. I just cleaned my flat and called my parents.",
+  "pause": 0.0,
+  "screen": "Sophie: I didn't do much. I just cleaned my flat and called my parents.",
+  "who": "Sophie",
+  "line": "I didn't do much. I just cleaned my flat and called my parents.",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "That sounds relaxing!",
+  "pause": 0.0,
+  "screen": "Daniel: That sounds relaxing!",
+  "who": "Daniel",
+  "line": "That sounds relaxing!",
+  "repeat": false,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
   "kind": "formula",
+  "stage": "understand",
   "voice": "Here is the key pattern. subject + verb-ed, subject + didn't + base, Did + subject + base …?",
   "pause": 0.0,
   "screen": "subject + verb-ed · subject + didn't + base · Did + subject + base …?",
@@ -40,6 +198,7 @@
  },
  {
   "kind": "section",
+  "stage": "understand",
   "voice": "The past simple is for an action that is finished, at a time in the past that we know or say. It is the main tense for telling stories and talking about your day, your weekend or your life. We often use a time word: yesterday, last night / last week / last year, two days ago, in 2019, on Monday, when I was a child. Be careful: “ago” comes after the length of time (three years ago), not before it.",
   "pause": 0.0,
   "screen": "When do we use the past simple?  ·  FR: Quand utiliser le prétérit ?",
@@ -54,6 +213,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "I worked in Douala last year.",
   "pause": 3,
   "screen": "I worked in Douala last year.  ·  Finished period: last year.",
@@ -62,6 +222,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "She called me yesterday evening.",
   "pause": 3,
   "screen": "She called me yesterday evening.  ·  A finished moment: yesterday evening.",
@@ -70,6 +231,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "We visited Bruges two weeks ago.",
   "pause": 3,
   "screen": "We visited Bruges two weeks ago.  ·  “Ago” comes after the time period.",
@@ -78,6 +240,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "They moved to Montreal in 2021.",
   "pause": 3,
   "screen": "They moved to Montreal in 2021.  ·  A year in the past: in 2021.",
@@ -86,6 +249,7 @@
  },
  {
   "kind": "tip",
+  "stage": "understand",
   "voice": "The past simple has the same form with every subject: I worked, you worked, he worked, we worked, they worked. There is no -s for he / she / it!",
   "pause": 0.0,
   "screen": "The past simple has the same form with every subject: I worked, you worked, he worked, we worked, they worked. There is no -s for he / she / it!",
@@ -93,6 +257,7 @@
  },
  {
   "kind": "section",
+  "stage": "understand",
   "voice": "General rule: base verb + -ed (work → worked, play → played, open → opened). Some spelling rules depend on the end of the verb. The same rules work for other endings (-er, -est), so they are useful later too.",
   "pause": 0.0,
   "screen": "Positive form and -ed spelling  ·  FR: La forme affirmative et l'orthographe de -ed",
@@ -106,6 +271,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: most verbs. Rule: + -ed. Examples: work → worked, watch → watched, clean → cleaned.",
   "pause": 0.0,
   "screen": "most verbs – + -ed – work → worked, watch → watched, clean → cleaned",
@@ -123,6 +289,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: silent -e. Rule: + -d only. Examples: live → lived, like → liked, dance → danced.",
   "pause": 0.0,
   "screen": "silent -e – + -d only – live → lived, like → liked, dance → danced",
@@ -140,6 +307,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: consonant + y. Rule: y → i + -ed. Examples: study → studied, try → tried, carry → carried.",
   "pause": 0.0,
   "screen": "consonant + y – y → i + -ed – study → studied, try → tried, carry → carried",
@@ -157,6 +325,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: vowel + y. Rule: + -ed (keep the y). Examples: play → played, enjoy → enjoyed, stay → stayed.",
   "pause": 0.0,
   "screen": "vowel + y – + -ed (keep the y) – play → played, enjoy → enjoyed, stay → stayed",
@@ -174,6 +343,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: one vowel + one consonant, stressed syllable. Rule: double the consonant. Examples: stop → stopped, plan → planned, prefer → preferred.",
   "pause": 0.0,
   "screen": "one vowel + one consonant, stressed syllable – double the consonant – stop → stopped, plan → planned, prefer → preferred",
@@ -191,6 +361,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: last syllable not stressed. Rule: do not double. Examples: visit → visited, open → opened, listen → listened.",
   "pause": 0.0,
   "screen": "last syllable not stressed – do not double – visit → visited, open → opened, listen → listened",
@@ -208,6 +379,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "End of the verb: final -w, -x, -y. Rule: never doubled. Examples: show → showed, fix → fixed, snow → snowed.",
   "pause": 0.0,
   "screen": "final -w, -x, -y – never doubled – show → showed, fix → fixed, snow → snowed",
@@ -225,6 +397,7 @@
  },
  {
   "kind": "tip",
+  "stage": "understand",
   "voice": "British and American English: travel → travelled (UK) / traveled (US), cancel → cancelled (UK) / canceled (US). In British English, a final -l is doubled even when the syllable is not stressed.",
   "pause": 0.0,
   "screen": "British and American English: travel → travelled (UK) / traveled (US), cancel → cancelled (UK) / canceled (US). In British English, a final -l is doubled even when the syllable is not stressed.",
@@ -232,6 +405,7 @@
  },
  {
   "kind": "section",
+  "stage": "understand",
   "voice": "In the negative, use the helper verb did + not (short form didn't) and then the base verb, without -ed. “Did” already shows the past, so the main verb goes back to its base form. The full form “did not” is for careful writing or for emphasis.",
   "pause": 0.0,
   "screen": "Negative: didn't + base verb  ·  FR: La négation : didn't + base verbale",
@@ -245,6 +419,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "I didn't watch the match.",
   "pause": 3,
   "screen": "I didn't watch the match.  ·  Not “didn't watched”.",
@@ -253,6 +428,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "He didn't answer my email.",
   "pause": 3,
   "screen": "He didn't answer my email.  ·  didn't + base verb.",
@@ -261,6 +437,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "We did not receive the parcel.",
   "pause": 3,
   "screen": "We did not receive the parcel.  ·  Full form: formal writing.",
@@ -269,6 +446,7 @@
  },
  {
   "kind": "section",
+  "stage": "understand",
   "voice": "To ask a question: Did + subject + base verb? Answer with a short answer: “Yes, I did.” or “No, I didn't.” Do not repeat the main verb. With a question word, put it first: What did you cook? Where did they stay? You will practise past questions more in lesson 67.",
   "pause": 0.0,
   "screen": "Questions and short answers  ·  FR: La question et les réponses courtes",
@@ -282,6 +460,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "Form: positive. Pattern: subject + verb-ed. Example: You cooked dinner.",
   "pause": 0.0,
   "screen": "positive – subject + verb-ed – You cooked dinner.",
@@ -299,6 +478,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "Form: negative. Pattern: subject + didn't + base. Example: You didn't cook dinner.",
   "pause": 0.0,
   "screen": "negative – subject + didn't + base – You didn't cook dinner.",
@@ -316,6 +496,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "Form: question. Pattern: Did + subject + base?. Example: Did you cook dinner?.",
   "pause": 0.0,
   "screen": "question – Did + subject + base? – Did you cook dinner?",
@@ -333,6 +514,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "Form: short answer. Pattern: Yes, subject + did. / No, subject + didn't. Example: Yes, I did. / No, I didn't.",
   "pause": 0.0,
   "screen": "short answer – Yes, subject + did. / No, subject + didn't. – Yes, I did. / No, I didn't.",
@@ -350,6 +532,7 @@
  },
  {
   "kind": "row",
+  "stage": "understand",
   "voice": "Form: Wh- question. Pattern: Wh- + did + subject + base?. Example: What did you cook?.",
   "pause": 0.0,
   "screen": "Wh- question – Wh- + did + subject + base? – What did you cook?",
@@ -367,6 +550,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "Did you enjoy the film? — Yes, I did.",
   "pause": 3,
   "screen": "Did you enjoy the film? — Yes, I did.  ·  Short answer with did.",
@@ -375,6 +559,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "Where did you stay in Brussels?",
   "pause": 3,
   "screen": "Where did you stay in Brussels?  ·  Question word + did + subject + base.",
@@ -383,6 +568,7 @@
  },
  {
   "kind": "section",
+  "stage": "understand",
   "voice": "Many learners say “I have worked yesterday”. This is wrong: when we say or know a finished past time (yesterday, in 2020, last week), English needs the past simple. The present perfect (lesson 51) links the past to now, with no finished time. For now, remember: finished past time word = past simple.",
   "pause": 0.0,
   "screen": "Past simple or present perfect? A first guide  ·  FR: Prétérit ou present perfect ? Un premier repère",
@@ -396,6 +582,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "I finished the report yesterday.",
   "pause": 3,
   "screen": "I finished the report yesterday.  ·  Not “I have finished … yesterday”.",
@@ -404,6 +591,7 @@
  },
  {
   "kind": "example",
+  "stage": "understand",
   "voice": "When did you arrive?",
   "pause": 3,
   "screen": "When did you arrive?  ·  A question about the time → past simple.",
@@ -411,343 +599,8 @@
   "note": "A question about the time → past simple."
  },
  {
-  "kind": "pron",
-  "voice": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/.",
-  "pause": 3,
-  "screen": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/.",
-  "text": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/."
- },
- {
-  "kind": "pron",
-  "voice": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/.",
-  "pause": 3,
-  "screen": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/.",
-  "text": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/."
- },
- {
-  "kind": "pron",
-  "voice": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/.",
-  "pause": 3,
-  "screen": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/.",
-  "text": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/."
- },
- {
-  "kind": "pron",
-  "voice": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable.",
-  "pause": 3,
-  "screen": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable.",
-  "text": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable."
- },
- {
-  "kind": "pron",
-  "voice": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know).",
-  "pause": 3,
-  "screen": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know).",
-  "text": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know)."
- },
- {
   "kind": "heading",
-  "voice": "Now, the most common mistakes.",
-  "pause": 0.0,
-  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
-  "text": "Common mistakes",
-  "text_fr": "Erreurs fréquentes"
- },
- {
-  "kind": "mistake",
-  "voice": "Not: I didn't worked yesterday. Say: I didn't work yesterday. After did / didn't, use the base verb: did already shows the past.",
-  "pause": 0.0,
-  "screen": "✗ I didn't worked yesterday. → ✓ I didn't work yesterday.  ·  FR: Après did / didn't, le verbe reste à la base : did porte déjà le passé.",
-  "wrong": "I didn't worked yesterday.",
-  "right": "I didn't work yesterday.",
-  "why": "After did / didn't, use the base verb: did already shows the past.",
-  "why_fr": "Après did / didn't, le verbe reste à la base : did porte déjà le passé."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: Did you visited Paris? Say: Did you visit Paris? Same in questions: Did + base verb.",
-  "pause": 0.0,
-  "screen": "✗ Did you visited Paris? → ✓ Did you visit Paris?  ·  FR: Même règle dans les questions : Did + base verbale.",
-  "wrong": "Did you visited Paris?",
-  "right": "Did you visit Paris?",
-  "why": "Same in questions: Did + base verb.",
-  "why_fr": "Même règle dans les questions : Did + base verbale."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: I have watched the match last night. Say: I watched the match last night. With a finished time (last night), use the past simple.",
-  "pause": 0.0,
-  "screen": "✗ I have watched the match last night. → ✓ I watched the match last night.  ·  FR: Avec un moment passé terminé (last night), on utilise le prétérit.",
-  "wrong": "I have watched the match last night.",
-  "right": "I watched the match last night.",
-  "why": "With a finished time (last night), use the past simple.",
-  "why_fr": "Avec un moment passé terminé (last night), on utilise le prétérit."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: He studyed English. Say: He studied English. Consonant + y → -ied.",
-  "pause": 0.0,
-  "screen": "✗ He studyed English. → ✓ He studied English.  ·  FR: Consonne + y → ied.",
-  "wrong": "He studyed English.",
-  "right": "He studied English.",
-  "why": "Consonant + y → -ied.",
-  "why_fr": "Consonne + y → ied."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: We stoped the car. Say: We stopped the car. Short stressed verb ending in vowel + consonant: double the consonant.",
-  "pause": 0.0,
-  "screen": "✗ We stoped the car. → ✓ We stopped the car.  ·  FR: Verbe court accentué en voyelle + consonne : on double la consonne.",
-  "wrong": "We stoped the car.",
-  "right": "We stopped the car.",
-  "why": "Short stressed verb ending in vowel + consonant: double the consonant.",
-  "why_fr": "Verbe court accentué en voyelle + consonne : on double la consonne."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: Before two years, I lived in Lille. Say: Two years ago, I lived in Lille. Time period + ago, not before + time period.",
-  "pause": 0.0,
-  "screen": "✗ Before two years, I lived in Lille. → ✓ Two years ago, I lived in Lille.  ·  FR: « Il y a » + durée = durée + ago.",
-  "wrong": "Before two years, I lived in Lille.",
-  "right": "Two years ago, I lived in Lille.",
-  "why": "Time period + ago, not before + time period.",
-  "why_fr": "« Il y a » + durée = durée + ago."
- },
- {
-  "kind": "mistake",
-  "voice": "Not: She worked-ed /ˈwɜːkɪd/ late. Say: She worked /wɜːkt/ late. No extra syllable after /k/: -ed = /t/.",
-  "pause": 0.0,
-  "screen": "✗ She worked-ed /ˈwɜːkɪd/ late. → ✓ She worked /wɜːkt/ late.  ·  FR: On ne prononce pas de syllabe en plus après /k/ : -ed = /t/.",
-  "wrong": "She worked-ed /ˈwɜːkɪd/ late.",
-  "right": "She worked /wɜːkt/ late.",
-  "why": "No extra syllable after /k/: -ed = /t/.",
-  "why_fr": "On ne prononce pas de syllabe en plus après /k/ : -ed = /t/."
- },
- {
-  "kind": "context",
-  "voice": "Monday morning at an office in Brussels. Two colleagues talk about their weekend. Listen.",
-  "pause": 0.0,
-  "screen": "Monday morning at an office in Brussels. Two colleagues talk about their weekend.",
-  "text": "Monday morning at an office in Brussels. Two colleagues talk about their weekend."
- },
- {
-  "kind": "bubble",
-  "voice": "Hi Daniel! Did you enjoy your weekend?",
-  "pause": 0.0,
-  "screen": "Sophie: Hi Daniel! Did you enjoy your weekend?",
-  "who": "Sophie",
-  "line": "Hi Daniel! Did you enjoy your weekend?",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "pause": 0.0,
-  "screen": "Daniel: Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "who": "Daniel",
-  "line": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Oh, nice! What did you do?",
-  "pause": 0.0,
-  "screen": "Sophie: Oh, nice! What did you do?",
-  "who": "Sophie",
-  "line": "Oh, nice! What did you do?",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "pause": 0.0,
-  "screen": "Daniel: On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "who": "Daniel",
-  "line": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Did he like them?",
-  "pause": 0.0,
-  "screen": "Sophie: Did he like them?",
-  "who": "Sophie",
-  "line": "Did he like them?",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "pause": 0.0,
-  "screen": "Daniel: He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "who": "Daniel",
-  "line": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "I didn't do much. I just cleaned my flat and called my parents.",
-  "pause": 0.0,
-  "screen": "Sophie: I didn't do much. I just cleaned my flat and called my parents.",
-  "who": "Sophie",
-  "line": "I didn't do much. I just cleaned my flat and called my parents.",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "That sounds relaxing!",
-  "pause": 0.0,
-  "screen": "Daniel: That sounds relaxing!",
-  "who": "Daniel",
-  "line": "That sounds relaxing!",
-  "repeat": false,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "heading",
-  "voice": "Now listen and repeat each line.",
-  "pause": 0.0,
-  "screen": "Listen and repeat",
-  "text": "Listen and repeat",
-  "text_fr": "Écoute et répète"
- },
- {
-  "kind": "bubble",
-  "voice": "Hi Daniel! Did you enjoy your weekend?",
-  "pause": 4,
-  "screen": "Sophie: Hi Daniel! Did you enjoy your weekend?",
-  "who": "Sophie",
-  "line": "Hi Daniel! Did you enjoy your weekend?",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "pause": 4,
-  "screen": "Daniel: Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "who": "Daniel",
-  "line": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Oh, nice! What did you do?",
-  "pause": 4,
-  "screen": "Sophie: Oh, nice! What did you do?",
-  "who": "Sophie",
-  "line": "Oh, nice! What did you do?",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "pause": 4,
-  "screen": "Daniel: On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "who": "Daniel",
-  "line": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "Did he like them?",
-  "pause": 4,
-  "screen": "Sophie: Did he like them?",
-  "who": "Sophie",
-  "line": "Did he like them?",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "pause": 4,
-  "screen": "Daniel: He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "who": "Daniel",
-  "line": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "I didn't do much. I just cleaned my flat and called my parents.",
-  "pause": 4,
-  "screen": "Sophie: I didn't do much. I just cleaned my flat and called my parents.",
-  "who": "Sophie",
-  "line": "I didn't do much. I just cleaned my flat and called my parents.",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "bubble",
-  "voice": "That sounds relaxing!",
-  "pause": 4,
-  "screen": "Daniel: That sounds relaxing!",
-  "who": "Daniel",
-  "line": "That sounds relaxing!",
-  "repeat": true,
-  "speakers": [
-   "Daniel",
-   "Sophie"
-  ]
- },
- {
-  "kind": "heading",
+  "stage": "understand",
   "voice": "Words to remember.",
   "pause": 0.0,
   "screen": "Words to remember  ·  FR: Vocabulaire",
@@ -756,6 +609,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "yesterday. the day before today. I called my sister yesterday.",
   "pause": 1,
   "screen": "yesterday — the day before today  ·  FR: hier",
@@ -766,6 +620,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "ago. before now (it comes after the time period). We moved here three years ago.",
   "pause": 1,
   "screen": "ago — before now (it comes after the time period)  ·  FR: il y a (placé après la durée)",
@@ -776,6 +631,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "last. the one before this one (last week, last year). I travelled a lot last year.",
   "pause": 1,
   "screen": "last — the one before this one (last week, last year)  ·  FR: dernier (last week = la semaine dernière)",
@@ -786,6 +642,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "arrive. to reach a place. The train arrived late.",
   "pause": 1,
   "screen": "arrive — to reach a place  ·  FR: arriver",
@@ -796,6 +653,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "decide. to choose to do something. She decided to learn English.",
   "pause": 1,
   "screen": "decide — to choose to do something  ·  FR: décider",
@@ -806,6 +664,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "move. to go to live in a new place; to change position. They moved to Canada in 2020.",
   "pause": 1,
   "screen": "move — to go to live in a new place; to change position  ·  FR: déménager ; bouger",
@@ -816,6 +675,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "finish. to complete something; to end. I finished work at six.",
   "pause": 1,
   "screen": "finish — to complete something; to end  ·  FR: finir, terminer",
@@ -826,6 +686,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "stay. to remain in a place; to live somewhere for a short time. We stayed in a small hotel.",
   "pause": 1,
   "screen": "stay — to remain in a place; to live somewhere for a short time  ·  FR: rester ; séjourner",
@@ -836,6 +697,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "travel. to go from one place to another, often far. He travelled to Kribi by bus.",
   "pause": 1,
   "screen": "travel — to go from one place to another, often far  ·  FR: voyager",
@@ -846,6 +708,7 @@
  },
  {
   "kind": "word",
+  "stage": "understand",
   "voice": "happen. to take place (an event). What happened last night?",
   "pause": 1,
   "screen": "happen — to take place (an event)  ·  FR: se passer, arriver (un événement)",
@@ -855,7 +718,134 @@
   "fr": "se passer, arriver (un événement)"
  },
  {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/.",
+  "pause": 3,
+  "screen": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/.",
+  "text": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/.",
+  "pause": 3,
+  "screen": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/.",
+  "text": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/.",
+  "pause": 3,
+  "screen": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/.",
+  "text": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable.",
+  "pause": 3,
+  "screen": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable.",
+  "text": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know).",
+  "pause": 3,
+  "screen": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know).",
+  "text": "“didn't” is /ˈdɪdnt/; the final t is very light, sometimes not heard before a consonant (I didn't know)."
+ },
+ {
   "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I didn't worked yesterday. Say: I didn't work yesterday. After did / didn't, use the base verb: did already shows the past.",
+  "pause": 0.0,
+  "screen": "✗ I didn't worked yesterday. → ✓ I didn't work yesterday.  ·  FR: Après did / didn't, le verbe reste à la base : did porte déjà le passé.",
+  "wrong": "I didn't worked yesterday.",
+  "right": "I didn't work yesterday.",
+  "why": "After did / didn't, use the base verb: did already shows the past.",
+  "why_fr": "Après did / didn't, le verbe reste à la base : did porte déjà le passé."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Did you visited Paris? Say: Did you visit Paris? Same in questions: Did + base verb.",
+  "pause": 0.0,
+  "screen": "✗ Did you visited Paris? → ✓ Did you visit Paris?  ·  FR: Même règle dans les questions : Did + base verbale.",
+  "wrong": "Did you visited Paris?",
+  "right": "Did you visit Paris?",
+  "why": "Same in questions: Did + base verb.",
+  "why_fr": "Même règle dans les questions : Did + base verbale."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I have watched the match last night. Say: I watched the match last night. With a finished time (last night), use the past simple.",
+  "pause": 0.0,
+  "screen": "✗ I have watched the match last night. → ✓ I watched the match last night.  ·  FR: Avec un moment passé terminé (last night), on utilise le prétérit.",
+  "wrong": "I have watched the match last night.",
+  "right": "I watched the match last night.",
+  "why": "With a finished time (last night), use the past simple.",
+  "why_fr": "Avec un moment passé terminé (last night), on utilise le prétérit."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He studyed English. Say: He studied English. Consonant + y → -ied.",
+  "pause": 0.0,
+  "screen": "✗ He studyed English. → ✓ He studied English.  ·  FR: Consonne + y → ied.",
+  "wrong": "He studyed English.",
+  "right": "He studied English.",
+  "why": "Consonant + y → -ied.",
+  "why_fr": "Consonne + y → ied."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: We stoped the car. Say: We stopped the car. Short stressed verb ending in vowel + consonant: double the consonant.",
+  "pause": 0.0,
+  "screen": "✗ We stoped the car. → ✓ We stopped the car.  ·  FR: Verbe court accentué en voyelle + consonne : on double la consonne.",
+  "wrong": "We stoped the car.",
+  "right": "We stopped the car.",
+  "why": "Short stressed verb ending in vowel + consonant: double the consonant.",
+  "why_fr": "Verbe court accentué en voyelle + consonne : on double la consonne."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Before two years, I lived in Lille. Say: Two years ago, I lived in Lille. Time period + ago, not before + time period.",
+  "pause": 0.0,
+  "screen": "✗ Before two years, I lived in Lille. → ✓ Two years ago, I lived in Lille.  ·  FR: « Il y a » + durée = durée + ago.",
+  "wrong": "Before two years, I lived in Lille.",
+  "right": "Two years ago, I lived in Lille.",
+  "why": "Time period + ago, not before + time period.",
+  "why_fr": "« Il y a » + durée = durée + ago."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She worked-ed /ˈwɜːkɪd/ late. Say: She worked /wɜːkt/ late. No extra syllable after /k/: -ed = /t/.",
+  "pause": 0.0,
+  "screen": "✗ She worked-ed /ˈwɜːkɪd/ late. → ✓ She worked /wɜːkt/ late.  ·  FR: On ne prononce pas de syllabe en plus après /k/ : -ed = /t/.",
+  "wrong": "She worked-ed /ˈwɜːkɪd/ late.",
+  "right": "She worked /wɜːkt/ late.",
+  "why": "No extra syllable after /k/: -ed = /t/.",
+  "why_fr": "On ne prononce pas de syllabe en plus après /k/ : -ed = /t/."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
   "voice": "Your turn. Pause the video if you need more time.",
   "pause": 0.0,
   "screen": "Your turn  ·  FR: À toi !",
@@ -864,6 +854,7 @@
  },
  {
   "kind": "exercise",
+  "stage": "practice",
   "voice": "Write the past simple of each verb. Check the spelling.",
   "pause": 0.0,
   "screen": "1. Write the -ed form — Write the past simple of each verb. Check the spelling.",
@@ -872,14 +863,7 @@
  },
  {
   "kind": "question",
-  "voice": "play … played",
-  "pause": 4,
-  "screen": "play → played",
-  "q": "play",
-  "a": "played"
- },
- {
-  "kind": "question",
+  "stage": "practice",
   "voice": "study … studied",
   "pause": 4,
   "screen": "study → studied",
@@ -888,6 +872,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "live … lived",
   "pause": 4,
   "screen": "live → lived",
@@ -896,6 +881,7 @@
  },
  {
   "kind": "exercise",
+  "stage": "practice",
   "voice": "Is -ed pronounced /t/, /d/ or /ɪd/?",
   "pause": 0.0,
   "screen": "2. Sort by sound — Is -ed pronounced /t/, /d/ or /ɪd/?",
@@ -904,6 +890,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "watched … /t/",
   "pause": 4,
   "screen": "watched → /t/",
@@ -912,6 +899,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "wanted … /ɪd/",
   "pause": 4,
   "screen": "wanted → /ɪd/",
@@ -920,6 +908,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "cleaned … /d/",
   "pause": 4,
   "screen": "cleaned → /d/",
@@ -928,6 +917,7 @@
  },
  {
   "kind": "exercise",
+  "stage": "practice",
   "voice": "Put the verb in brackets in the past simple (positive, negative or question).",
   "pause": 0.0,
   "screen": "3. Complete in the past simple — Put the verb in brackets in the past simple (positive, negative or question).",
@@ -936,6 +926,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "Last summer we blank (travel) to Senegal. … travelled (US: traveled)",
   "pause": 4,
   "screen": "Last summer we ___ (travel) to Senegal. → travelled (US: traveled)",
@@ -944,6 +935,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "I blank (not / like) the film. It was boring. … didn't like",
   "pause": 4,
   "screen": "I ___ (not / like) the film. It was boring. → didn't like",
@@ -952,6 +944,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "blank you blank (call) the doctor this morning? … Did … call",
   "pause": 4,
   "screen": "___ you ___ (call) the doctor this morning? → Did … call",
@@ -960,6 +953,7 @@
  },
  {
   "kind": "exercise",
+  "stage": "practice",
   "voice": "Each sentence has one mistake. Write it correctly.",
   "pause": 0.0,
   "screen": "4. Correct the mistake — Each sentence has one mistake. Write it correctly.",
@@ -968,6 +962,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "He didn't answered the phone. … He didn't answer the phone.",
   "pause": 4,
   "screen": "He didn't answered the phone. → He didn't answer the phone.",
@@ -976,6 +971,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "Did you watched the news? … Did you watch the news?",
   "pause": 4,
   "screen": "Did you watched the news? → Did you watch the news?",
@@ -984,6 +980,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "I have visited Lyon last month. … I visited Lyon last month.",
   "pause": 4,
   "screen": "I have visited Lyon last month. → I visited Lyon last month.",
@@ -992,6 +989,7 @@
  },
  {
   "kind": "exercise",
+  "stage": "practice",
   "voice": "Follow the instruction in brackets.",
   "pause": 0.0,
   "screen": "5. Transform — Follow the instruction in brackets.",
@@ -1000,6 +998,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "I worked until 8 p.m. yesterday. (question with you) … Did you work until 8 p.m. yesterday?",
   "pause": 4,
   "screen": "I worked until 8 p.m. yesterday. (question with you) → Did you work until 8 p.m. yesterday?",
@@ -1008,6 +1007,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "They watched the match. (negative) … They didn't watch the match.",
   "pause": 4,
   "screen": "They watched the match. (negative) → They didn't watch the match.",
@@ -1016,6 +1016,7 @@
  },
  {
   "kind": "question",
+  "stage": "practice",
   "voice": "You called your mother. (question + short answer “yes”) … Did you call your mother? — Yes, I did.",
   "pause": 4,
   "screen": "You called your mother. (question + short answer “yes”) → Did you call your mother? — Yes, I did.",
@@ -1023,29 +1024,197 @@
   "a": "Did you call your mother? — Yes, I did."
  },
  {
-  "kind": "exercise",
-  "voice": "Write five sentences about last weekend with regular verbs (at least one negative).",
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
   "pause": 0.0,
-  "screen": "6. Your turn — Write five sentences about last weekend with regular verbs (at least one negative).",
-  "title": "6. Your turn",
-  "instruction": "Write five sentences about last weekend with regular verbs (at least one negative)."
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi Daniel! Did you enjoy your weekend?",
+  "pause": 4,
+  "screen": "Sophie: Hi Daniel! Did you enjoy your weekend?",
+  "who": "Sophie",
+  "line": "Hi Daniel! Did you enjoy your weekend?",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "pause": 4,
+  "screen": "Daniel: Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "who": "Daniel",
+  "line": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Oh, nice! What did you do?",
+  "pause": 4,
+  "screen": "Sophie: Oh, nice! What did you do?",
+  "who": "Sophie",
+  "line": "Oh, nice! What did you do?",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "pause": 4,
+  "screen": "Daniel: On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "who": "Daniel",
+  "line": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Did he like them?",
+  "pause": 4,
+  "screen": "Sophie: Did he like them?",
+  "who": "Sophie",
+  "line": "Did he like them?",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "pause": 4,
+  "screen": "Daniel: He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "who": "Daniel",
+  "line": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I didn't do much. I just cleaned my flat and called my parents.",
+  "pause": 4,
+  "screen": "Sophie: I didn't do much. I just cleaned my flat and called my parents.",
+  "who": "Sophie",
+  "line": "I didn't do much. I just cleaned my flat and called my parents.",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "That sounds relaxing!",
+  "pause": 4,
+  "screen": "Daniel: That sounds relaxing!",
+  "who": "Daniel",
+  "line": "That sounds relaxing!",
+  "repeat": true,
+  "speakers": [
+   "Daniel",
+   "Sophie"
+  ]
  },
  {
   "kind": "open",
-  "voice": "Take your time. Pause the video and do it now.",
+  "stage": "transfer",
+  "voice": "Now, about you. Write five sentences about last weekend with regular verbs (at least one negative). Pause the video and do it now.",
   "pause": 20,
   "screen": "Write five sentences about last weekend with regular verbs (at least one negative).",
   "instruction": "Write five sentences about last weekend with regular verbs (at least one negative)."
  },
  {
   "kind": "model",
+  "stage": "transfer",
   "voice": "Here is an example answer. Last Saturday I stayed at home in the morning and cleaned my flat. In the afternoon I visited my friend Aïcha. We walked to the market and cooked a big dinner. On Sunday it rained, so I watched two films. I didn't study at all!",
   "pause": 0.0,
   "screen": "Model answer: Last Saturday I stayed at home in the morning and cleaned my flat. In the afternoon I visited my friend Aïcha. We walked to the market and cooked a big dinner. On Sunday it rained, so I watched two films. I didn't study at all!",
   "text": "Last Saturday I stayed at home in the morning and cleaned my flat. In the afternoon I visited my friend Aïcha. We walked to the market and cooked a big dinner. On Sunday it rained, so I watched two films. I didn't study at all!"
  },
  {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? play … played",
+  "pause": 2,
+  "screen": "play → played",
+  "q": "play",
+  "a": "played",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the past simple of each verb. Check the spelling. stop … stopped",
+  "pause": 4,
+  "screen": "Write the past simple of each verb. Check the spelling. stop → stopped",
+  "q": "stop",
+  "a": "stopped",
+  "label": "Quick check",
+  "instruction": "Write the past simple of each verb. Check the spelling."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Is -ed pronounced /t/, /d/ or /ɪd/? needed … /ɪd/",
+  "pause": 4,
+  "screen": "Is -ed pronounced /t/, /d/ or /ɪd/? needed → /ɪd/",
+  "q": "needed",
+  "a": "/ɪd/",
+  "label": "Quick check",
+  "instruction": "Is -ed pronounced /t/, /d/ or /ɪd/?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in brackets in the past simple (positive, negative or question). She blank (arrive) in Quebec two days ago. … arrived",
+  "pause": 4,
+  "screen": "Put the verb in brackets in the past simple (positive, negative or question). She ___ (arrive) in Quebec two days ago. → arrived",
+  "q": "She ___ (arrive) in Quebec two days ago.",
+  "a": "arrived",
+  "label": "Quick check",
+  "instruction": "Put the verb in brackets in the past simple (positive, negative or question)."
+ },
+ {
   "kind": "list",
+  "stage": "recap",
   "voice": "Let's recap. Regular past simple = base + -ed, the same for every subject (no -s). Spelling: live → lived, study → studied, play → played, stop → stopped. Negatives and questions: didn't / Did + base verb (never didn't worked). -ed sounds: /t/, /d/, and /ɪd/ only after a t or d sound. Finished past time (yesterday, last…, … ago, in 2020) = past simple, not present perfect.",
   "pause": 0.0,
   "screen": "Regular past simple = base + -ed, the same for every subject (no -s). · Spelling: live → lived, study → studied, play → played, stop → stopped. · Negatives and questions: didn't / Did + base verb (never didn't worked). · -ed sounds: /t/, /d/, and /ɪd/ only after a t or d sound. · Finished past time (yesterday, last…, … ago, in 2020) = past simple, not present perfect.",
@@ -1061,6 +1230,7 @@
  },
  {
   "kind": "closing",
+  "stage": "closing",
   "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: The past simple: irregular verbs. If you enjoyed this video, like it, leave a comment and subscribe!",
   "pause": 0.0,
   "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A2-042 The past simple: irregular verbs",
@@ -1070,6 +1240,7 @@
  },
  {
   "kind": "signoff",
+  "stage": "closing",
   "voice": "JG's Learning English. Clear English. For everyone.",
   "pause": 0.0,
   "screen": "JG's Learning English. Clear English. For everyone.",
