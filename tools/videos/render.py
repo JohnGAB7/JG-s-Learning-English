@@ -216,6 +216,7 @@ def clean_voice(t: str) -> str:
 class Scene:
     def __init__(self, dark=False):
         self.dark = dark
+        self.variant = "open"          # dark background composition: open | close | section
         self.els: list[tuple] = []     # (img, x, y, t_in, mode)
         self.draws: list = []          # per-frame vector animation drawn over the elements
         self.under: list = []          # highlights drawn under the elements: (x, y, w, h, t_in, t_out, colour)
@@ -268,6 +269,7 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
     s0, s_end = sp[0][0], sp[-1][1]
     dark = k in ("greeting", "heading", "signoff", "formula")
     S = Scene(dark)
+    S.variant = {"greeting": "open", "signoff": "close"}.get(k, "section")
     tx = 160
     if k == "greeting":
         logo = meta["logo_big_dark"]
@@ -535,8 +537,62 @@ def ease(x):
     return 1 - (1 - x) ** 3
 
 
+_DARK = None
+
+
+def _dark_base():
+    """Deep teal gradient with a soft turquoise halo (computed once)."""
+    global _DARK
+    if _DARK is None:
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        a = np.array(rgb(C["forest_deep"]), np.float32)
+        b = np.array(rgb(C["forest"]), np.float32)
+        tq = np.array(rgb("#2F7F78"), np.float32)
+        k = np.clip((xx / W) * 0.55 + (1 - yy / H) * 0.45, 0, 1)[..., None]
+        img = a + (b - a) * k
+        for cx, cy, r, w in ((W * 0.82, H * 0.18, 700, 0.35), (W * 0.1, H * 0.95, 600, 0.18)):
+            d = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)
+            img += (tq - img) * (w * np.exp(-(d / r) ** 2))[..., None]
+        _DARK = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
+    return _DARK
+
+
+def dark_bg(t: float, variant: str = "open") -> Image.Image:
+    """Opening / closing / section background (direction chosen by JG, 15/11): translucent flowing
+    ribbons in turquoise tones that drift slowly, plus one fine gold arc that draws itself."""
+    fr = _dark_base().copy()
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    flip = variant == "close"
+    xs = np.linspace(-50, W + 50, 120)
+    ribbons = [(0.30, 70, 90, "#3E9A90", 46, 0.0), (0.42, 110, 60, "#5FB3A6", 34, 1.7), (0.55, 60, 120, "#A8D5C8", 22, 3.1)]
+    for base_y, amp, width, col, alpha, ph in ribbons:
+        cy = H * (1 - base_y if flip else base_y) * (0.55 if variant == "section" else 1.0) + (0 if variant != "section" else H * 0.5)
+        k = 2 * math.pi / (W * 1.3)
+        top = cy + amp * np.sin(k * xs + ph + 0.12 * t) + (xs / W) * (-160 if not flip else 160)
+        wid = width * (0.6 + 0.4 * np.sin(k * 1.7 * xs + ph * 2 + 0.08 * t))
+        pts = list(zip(xs, top)) + list(zip(xs[::-1], (top + wid)[::-1]))
+        r_, g_, b_ = rgb(col)
+        d.polygon(pts, fill=(r_, g_, b_, alpha))
+        d.line(list(zip(xs, top)), fill=(r_, g_, b_, min(255, alpha * 3)), width=2)
+    # fine gold arc, traced progressively over the first 1.6 s
+    p = ease(t / 1.6)
+    if p > 0:
+        cx, cy, r = (W * 0.5, H * 0.36, 300) if variant != "section" else (W * 0.5, H * 0.45, 520)
+        if flip:          # closing: the arc traces the other way, framing the logo from above
+            d.arc((cx - r, cy - r, cx + r, cy + r), 340 - 140 * p, 340, fill=rgb(C["gold"]) + (200,), width=3)
+        else:
+            d.arc((cx - r, cy - r, cx + r, cy + r), 200, 200 + 140 * p, fill=rgb(C["gold"]) + (200,), width=3)
+    fr.alpha_composite(lay)
+    return fr
+
+
 def draw_frame(base: Image.Image, S: Scene, t: float, g: float) -> Image.Image:
-    fr = base.copy()
+    if S.dark:
+        fr = dark_bg(t, S.variant)
+        fr.alpha_composite(base)
+    else:
+        fr = base.copy()
     for img, x, y, t_in, mode in S.els:     # background cards first, so highlights sit on them
         if mode == "bg" and t >= t_in:
             p = ease((t - t_in) / SLIDE)
@@ -720,9 +776,7 @@ def main():
             history = []
         prev_kind = sc["kind"]
         S = layout(sc, segs, meta, history)
-        base = Image.new("RGBA", (W, H), C["forest"] if S.dark else C["ivory"])
-        if S.dark:
-            ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
+        base = Image.new("RGBA", (W, H), (0, 0, 0, 0) if S.dark else C["ivory"])   # dark: animated ribbons, see dark_bg
         if sc["kind"] not in ("greeting", "signoff"):
             chrome(base, meta, S.dark, sc.get("stage"))
         static_until = max([e[3] + SLIDE for e in S.els] + [u[4] + 0.5 for u in S.under]
@@ -731,7 +785,7 @@ def main():
         for fi in range(n):
             tt = fi / FPS
             g = (done + fi) / total
-            if tt > static_until and not S.draws:
+            if tt > static_until and not S.draws and not S.dark:
                 if cache is None:
                     cache = draw_frame(base, S, tt, g).convert("RGB")
                 fr = cache.copy()
@@ -758,9 +812,7 @@ def main():
 
 def render_scene(sc, segs, n, meta, history, fi, g):
     S = layout(sc, segs, meta, history)
-    base = Image.new("RGBA", (W, H), C["forest"] if S.dark else C["ivory"])
-    if S.dark:
-        ImageDraw.Draw(base).ellipse((W - 700, -400, W + 500, 700), fill=C["forest_deep"])
+    base = Image.new("RGBA", (W, H), (0, 0, 0, 0) if S.dark else C["ivory"])   # dark: animated ribbons, see dark_bg
     if sc["kind"] not in ("greeting", "signoff"):
         chrome(base, meta, S.dark, sc.get("stage"))
     return draw_frame(base, S, fi / FPS, g).convert("RGB").resize((W // 5, H // 5))
