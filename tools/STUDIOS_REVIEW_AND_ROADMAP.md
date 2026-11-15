@@ -184,7 +184,7 @@ Use reviewed lesson content or separately sourced and verified texts. Never labe
 ### Studio activity contract implemented
 - `tools/studios.py` now defines stable activity IDs, studio, CEFR level, source lesson/source collection, duration, bilingual learning outcome, interaction type, content status, media status and quiz evidence.
 - `tools/build.py` validates the six activity contracts before rendering and derives lesson references, duration labels and comprehension questions from the contract rather than repeating lesson IDs and quiz options in the HTML.
-- The listening and reading quiz answer keys are checked against evidence in their source dialogue. Correct-answer explanations and retry hints are stored with the activity data and surfaced to learners.
+- The listening and reading quiz answer keys are checked against evidence in their source dialogue, and the declared correct option must contain that evidence. Correct-answer explanations and retry hints are stored with the activity data and surfaced to learners.
 - The five lesson-based Studios expose stable `data-activity-id` values; Memory & Review is linked to the validated lesson-vocabulary collection.
 - The writing activity now makes its 50–70 word target explicit and reports below-range, in-range and above-range states without preventing the learner from saving a draft.
 - The Studio hero copy now describes the lesson library as the shared foundation, rather than incorrectly implying that every activity maps to exactly one lesson.
