@@ -22,8 +22,9 @@ Build a polished, accessible English-learning platform from A1 to C1. The websit
 2. Parcours A1–C1 — full CEFR curriculum
 3. Speak English in Real Life — everyday speaking and real-life conversation lab with authored dialogues and guided practice
 4. Lessons library, searchable/filterable
-5. News: world coverage + country selector (Cameroon, Belgium, France, Canada initially)
-6. About / method
+5. Practice Studios — listening, pronunciation, reading, writing, vocabulary and review
+6. News: world coverage + country selector (Cameroon, Belgium, France, Canada initially)
+7. About / method
 
 ## Two separate pedagogical spaces
 
@@ -98,3 +99,23 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - News cards are only full learning sheets when levelled summary, vocabulary, comprehension and discussion fields are complete. Current records remain source-linked headlines.
 - Review uses active recall and local difficulty weighting; no scheduled 3/7/30-day review engine or weekly Anki/Quizlet distribution is implemented.
 - Validate with `python3 tools/validate_speaking.py`; build locally with `python3 tools/build.py`. Never edit generated `docs/` files by hand. Do not run GitHub Actions or deploy.
+
+
+## Practice Studios — implementation contract (2026-11-15)
+
+- The six Studios are practice engines over the canonical lesson corpus. Do not create a parallel curriculum or duplicate lesson content unnecessarily.
+- `tools/studios.py` is the canonical contract for pilot activities: stable `activity_id`, studio, CEFR level, source lesson, duration, learning outcome, interaction type, editorial/media status and quiz evidence.
+- `tools/build.py` validates those contracts before rendering. The same source lesson can power several distinct skill experiences, but each task must have a clear learning outcome and a traceable source.
+- `tools/validate_studios.py` checks all six activities against both language editions, including source existence, level consistency, required source material and quiz evidence. Run it alongside `tools/validate_speaking.py` before a local build when authorised.
+- Current pilots: Listening uses A2-041; Pronunciation and Reading use B1-091; Writing uses A2-041; Vocabulary uses B1-091; Memory & Review reuses the existing review-card engine.
+- Browser speech synthesis must remain labelled synthetic. Do not claim human recordings, automatic pronunciation scoring, AI writing correction or server-side draft storage unless those capabilities are actually implemented.
+- Writing drafts are local to the learner's browser. Word-count guidance is 50–70 words; the learner may still save a draft outside that range.
+- Generated pages remain under `docs/` and must never be edited by hand. No workflow, CI run, deployment, merge or change to `master` without John's explicit approval.
+
+## Current complementary implementation branch
+
+- `feat/studios-practice-engine-current` is based on the current `master` and contains the Studio implementation plus its validation contract.
+- It was reconstructed from the earlier `feat/learning-platform-expansion-current` branch so it includes the latest lesson corpus on `master` without copying generated `docs/` changes.
+- The earlier branch remains intact for comparison. PR #2 remains separate and unmerged; compatible theme changes are already present in this branch.
+- No local build, automated validation, browser test, GitHub Actions workflow or deployment is claimed by this handover.
+
