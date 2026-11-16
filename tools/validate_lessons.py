@@ -2,6 +2,7 @@
 """Checks complete lessons in tools/data/{fr,en}/lessons/. Usage: python3 tools/validate_lessons.py [first last]"""
 import importlib.util
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -60,6 +61,8 @@ def check(lang, k):
         if not x.get("titre") or not x.get("consigne") or any(len(i) != 2 or not i[1] for i in x.get("items", [])): w("exercise needs titre, consigne, items [question, answer]")
         items += len(x.get("items", []))
     if items < 20: w(f"at least 20 exercise items (has {items})")
+    abbr = sorted(set(re.findall(r"\b(sb|sth|sbd|smb|smth|qqn|qqch|qch)\b", json.dumps(n, ensure_ascii=False))))
+    if abbr: w(f"no dictionary abbreviations (JG): write someone / something / quelqu’un / quelque chose, not {abbr}")
     for r in n.get("refs", []):
         if r not in REFS: w(f"unknown ref {r!r} (use keys of references.json)")
     for k2 in n.get("liens", []):
