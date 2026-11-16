@@ -209,12 +209,7 @@ def chrome(base, meta, dark):
 
 
 def sub_chunks(text, a, b, n=7):
-    """Split one voice part into one-line subtitles (JG, 2026-11-16), timed by character weight."""
-    return R.one_line_cues(a, b, text, 30)
-
-
-def _old_sub_chunks(text, a, b, n=7):
-    """Previous 7-word split, kept for reference."""
+    """Split one voice part into short subtitle lines, timed by word weight."""
     words = text.split()
     groups = [words[i:i + n] for i in range(0, len(words), n)]
     if len(groups) > 1 and len(groups[-1]) <= 2:
@@ -245,6 +240,7 @@ def draw_sub(fr, txt):
 def main():
     key = sys.argv[1]
     sheet_only = "--sheet-only" in sys.argv
+    subs_only = "--subs-only" in sys.argv   # real voice timings, writes only the .srt
     spec = json.loads((R.HERE / "shorts" / f"{key}.json").read_text(encoding="utf-8"))
     scenes = spec["scenes"]
     if not sheet_only:
@@ -285,6 +281,9 @@ def main():
     with open(out / f"{stem}.srt", "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(R.pad_cues(subs), 1):
             f.write(f"{i}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{txt}\n\n")
+    if subs_only:
+        print("OK", out / f"{stem}.srt")
+        return
 
     def frame(sc, segs, n, t0, fi, done):
         S = centre_block(layout(sc, segs, meta))

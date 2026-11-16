@@ -696,33 +696,48 @@ def wrap_first_width(img):
 
 
 # ---------------------------------------------------------------- main
-def one_line_cues(a, b, text, maxc=42):
-    """Split one spoken part into subtitle cues of ONE line (at most maxc characters; JG, 2026-11-16),
-    preferring breaks after punctuation, each timed by its share of the characters."""
-    lines, cur = [], []
-    for w in text.split():
-        if cur and len(" ".join(cur + [w])) > maxc:
-            # break after the last punctuation if it leaves a reasonably full line, else at the word
-            cut = max((i for i, x in enumerate(cur[:-1]) if x[-1] in ".?!:;,"), default=-1) + 1
-            if cut and len(" ".join(cur[:cut])) >= maxc * 0.5:
-                lines.append(" ".join(cur[:cut])); cur = cur[cut:]
-            else:
-                lines.append(" ".join(cur)); cur = []
-        cur.append(w)
-        if cur[-1][-1] in ".?!" and len(" ".join(cur)) >= maxc * 0.6:   # a full sentence closes its cue
-            lines.append(" ".join(cur)); cur = []
-    if cur:
-        lines.append(" ".join(cur))
-    if len(lines) > 1 and len(lines[-1]) < 12 and len(lines[-2]) + 1 + len(lines[-1]) <= maxc:
-        last = lines.pop()
-        lines[-1] += " " + last
-    tot = sum(len(l) for l in lines) or 1
+def one_line_cues(a, b, text, maxc=84):
+    """Subtitle cues of at most two lines (maxc characters in all; JG, 2026-11-16): whole sentences stay
+    together while they fit, only long blocks are cut (at punctuation when possible). Each cue is timed
+    by its share of the characters and shown on two balanced lines when longer than one line."""
+    def cut_long(sent):
+        k = -(-len(sent) // maxc)                      # number of pieces, each about the same length
+        words, out, cur = sent.split(), [], []
+        target = len(sent) / k
+        for w in words:
+            cur.append(w)
+            ln = len(" ".join(cur))
+            if len(out) < k - 1 and (ln >= target or (w[-1] in ",;:" and ln >= target * 0.7)):
+                out.append(" ".join(cur)); cur = []
+        if cur:
+            out.append(" ".join(cur))
+        return out
+    pieces = []
+    for sent in re.split(r"(?<=[.?!…])\s+", text.strip()):
+        pieces += [sent] if len(sent) <= maxc else cut_long(sent)
+    groups = []
+    for p in pieces:
+        if groups and len(groups[-1]) + 1 + len(p) <= maxc:
+            groups[-1] += " " + p
+        else:
+            groups.append(p)
+    tot = sum(len(g) for g in groups) or 1
     out, t = [], a
-    for l in lines:
-        d = (b - a) * len(l) / tot
-        out.append((t, t + d, l))
+    for g in groups:
+        d = (b - a) * len(g) / tot
+        out.append((t, t + d, two_lines(g)))
         t += d
     return out
+
+
+def two_lines(txt, width=42):
+    """Break a cue into two balanced lines when it is longer than one line."""
+    if len(txt) <= width:
+        return txt
+    words = txt.split()
+    best = min(range(1, len(words)), key=lambda k: abs(len(" ".join(words[:k])) - len(" ".join(words[k:])))
+                                                   - (4 if words[k - 1][-1] in ",;:.?!" else 0))
+    return " ".join(words[:best]) + "\n" + " ".join(words[best:])
 
 
 def pad_cues(cues, least=1.0):
@@ -747,6 +762,7 @@ def main():
     preview = int(sys.argv[sys.argv.index("--preview") + 1]) if "--preview" in sys.argv else None
     scenes = json.loads((HERE / "long" / f"{key}.json").read_text(encoding="utf-8"))
     sheet_only = "--sheet-only" in sys.argv
+    subs_only = "--subs-only" in sys.argv   # real voice timings, writes only the .srt (no frames, meta unchanged)
     if preview:
         scenes = scenes[:preview] + scenes[-2:]
     missing = [f for f in VOICE_FILES if not (VOICES / f).is_file()]
@@ -800,6 +816,9 @@ def main():
     with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(pad_cues(subs), 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
+    if subs_only:
+        print("OK", out / f"{key}.srt")
+        return
     if sheet_only:
         thumbs = [render_scene(sc, segs, n, meta, [], n - 1, 0.5) for sc, segs, n in timeline]
         save_sheet(thumbs, out / f"{key}-scenes.png")
