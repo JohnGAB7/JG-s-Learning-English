@@ -62,8 +62,11 @@ def pairs(en_list, fr_list, what: str, key: str):
     return list(zip(en_list, fr_list))
 
 
-def spoken_row(headers, row) -> str:
-    """One table row as clean spoken English: 'Subject: I. Full form: I am. …'."""
+def spoken_row(headers, row, where="") -> str:
+    """One table row as clean spoken English: 'Subject: I. Full form: I am. …'.
+    A row whose cell count differs from the headers is an error: zip() would silently drop cells."""
+    if len(headers) != len(row):
+        raise SystemExit(f"{where}: table row has {len(row)} cells but {len(headers)} headers: {row}")
     parts = []
     for h, c in zip(headers, row):
         c = str(c).strip().rstrip(".")
@@ -148,9 +151,9 @@ def build(key: str) -> str:
         if se.get("tableau"):
             t = se["tableau"]
             heads = t.get("entetes") or [""] * len(t["lignes"][0])
-            for r in t["lignes"]:
+            for ri, r in enumerate(t["lignes"], 1):
                 s.add("Table row builds cell by cell in sync with the voice; the cell being read is highlighted.",
-                      " – ".join(map(str, r)), spoken_row(heads, r), kind="row", heads=heads, cells=[str(c) for c in r], heading=se["titre"])
+                      " – ".join(map(str, r)), spoken_row(heads, r, f"{key}, section {i} ({se['titre']}), row {ri}"), kind="row", heads=heads, cells=[str(c) for c in r], heading=se["titre"])
         for ex in se.get("exemples") or []:
             sent, note = (ex if isinstance(ex, list) else [ex, ""])[:2]
             s.add("Example sentence assembles word by word with an illustration; the note appears after.", f"{sent}  ·  {note}", sent, REPEAT_PAUSE, kind="example", sentence=sent, note=note)
