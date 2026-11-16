@@ -10,7 +10,10 @@
   "use strict";
   var SUPABASE_URL = "https://fowrmohjqkufxujvucdy.supabase.co";
   var SUPABASE_KEY = "sb_publishable_ySV0X4QP1PeW4bG1J5I87w_E-7Jzx1p";
-  var LIB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js";
+  /* Exact version + Subresource Integrity: the browser refuses the file if the CDN ever serves different bytes.
+   To update: take the new version's dist/umd/supabase.js from the npm tarball and recompute sha384. */
+  var LIB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js";
+  var LIB_SRI = "sha384-uteMfOloLDGt042uDz+xHGF3ym63/WQ6rFq7murQRG8Ih7QrXGEGNtWd8688sb4O";
   var SESSION_KEY = "sb-fowrmohjqkufxujvucdy-auth-token";
   var STUDIO_KEY = "jg-studio-progress-v1";
   var SPEAK_PREFIX = "jg-speaking-complete-";
@@ -62,7 +65,7 @@
   function loadLib() {
     return new Promise(function (ok, ko) {
       if (window.supabase && window.supabase.createClient) return ok(window.supabase);
-      var sc = document.createElement("script"); sc.src = LIB; sc.async = true;
+      var sc = document.createElement("script"); sc.src = LIB; sc.integrity = LIB_SRI; sc.crossOrigin = "anonymous"; sc.async = true;
       sc.onload = function () { ok(window.supabase); }; sc.onerror = function () { ko(new Error("lib")); };
       document.head.appendChild(sc);
     });
