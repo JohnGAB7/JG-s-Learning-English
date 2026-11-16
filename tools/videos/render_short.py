@@ -209,7 +209,12 @@ def chrome(base, meta, dark):
 
 
 def sub_chunks(text, a, b, n=7):
-    """Split one voice part into short subtitle lines, timed by word weight."""
+    """Split one voice part into one-line subtitles (JG, 2026-11-16), timed by character weight."""
+    return R.one_line_cues(a, b, text, 30)
+
+
+def _old_sub_chunks(text, a, b, n=7):
+    """Previous 7-word split, kept for reference."""
     words = text.split()
     groups = [words[i:i + n] for i in range(0, len(words), n)]
     if len(groups) > 1 and len(groups[-1]) <= 2:
@@ -278,7 +283,7 @@ def main():
     total = sum(n for _, _, n, _ in timeline)
     stem = f"short-{key}"
     with open(out / f"{stem}.srt", "w", encoding="utf-8") as f:
-        for i, (a, b, txt) in enumerate(subs, 1):
+        for i, (a, b, txt) in enumerate(R.pad_cues(subs), 1):
             f.write(f"{i}\n{R.srt_time(a)} --> {R.srt_time(b)}\n{txt}\n\n")
 
     def frame(sc, segs, n, t0, fi, done):

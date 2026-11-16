@@ -696,6 +696,44 @@ def wrap_first_width(img):
 
 
 # ---------------------------------------------------------------- main
+def one_line_cues(a, b, text, maxc=42):
+    """Split one spoken part into subtitle cues of ONE line (at most maxc characters; JG, 2026-11-16),
+    preferring breaks after punctuation, each timed by its share of the characters."""
+    lines, cur = [], []
+    for w in text.split():
+        if cur and len(" ".join(cur + [w])) > maxc:
+            # break after the last punctuation if it leaves a reasonably full line, else at the word
+            cut = max((i for i, x in enumerate(cur[:-1]) if x[-1] in ".?!:;,"), default=-1) + 1
+            if cut and len(" ".join(cur[:cut])) >= maxc * 0.5:
+                lines.append(" ".join(cur[:cut])); cur = cur[cut:]
+            else:
+                lines.append(" ".join(cur)); cur = []
+        cur.append(w)
+        if cur[-1][-1] in ".?!" and len(" ".join(cur)) >= maxc * 0.6:   # a full sentence closes its cue
+            lines.append(" ".join(cur)); cur = []
+    if cur:
+        lines.append(" ".join(cur))
+    if len(lines) > 1 and len(lines[-1]) < 12 and len(lines[-2]) + 1 + len(lines[-1]) <= maxc:
+        last = lines.pop()
+        lines[-1] += " " + last
+    tot = sum(len(l) for l in lines) or 1
+    out, t = [], a
+    for l in lines:
+        d = (b - a) * len(l) / tot
+        out.append((t, t + d, l))
+        t += d
+    return out
+
+
+def pad_cues(cues, least=1.0):
+    """Keep a very short cue on screen up to `least` seconds when the next cue has not started yet."""
+    out = []
+    for i, (a, b, t) in enumerate(cues):
+        nxt = cues[i + 1][0] if i + 1 < len(cues) else b + least
+        out.append((a, max(b, min(a + least, nxt)), t))
+    return out
+
+
 def srt_time(t):
     ms = int(round(t * 1000))
     h, ms = divmod(ms, 3600000)
@@ -735,7 +773,7 @@ def main():
         for j, ptxt in enumerate(parts):
             a = np.zeros(int(len(ptxt.split()) / 2.3 * SR), np.float32) if sheet_only else tts(ptxt)
             segs.append((cur, cur + len(a) / SR))
-            subs.append((t + cur, t + cur + len(a) / SR, re.sub(r"[⟦⟧]", "/", clean_voice(ptxt))))   # IPA shown as /…/
+            subs += one_line_cues(t + cur, t + cur + len(a) / SR, re.sub(r"[⟦⟧]", "/", clean_voice(ptxt)))   # IPA shown as /…/
             chunks.append(a)
             cur += len(a) / SR
             if j < len(parts) - 1:          # question: think time BETWEEN question and answer
@@ -760,7 +798,7 @@ def main():
     with wave.open(str(wav), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
     with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
-        for i, (a, b, txt) in enumerate(subs, 1):
+        for i, (a, b, txt) in enumerate(pad_cues(subs), 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
     if sheet_only:
         thumbs = [render_scene(sc, segs, n, meta, [], n - 1, 0.5) for sc, segs, n in timeline]
