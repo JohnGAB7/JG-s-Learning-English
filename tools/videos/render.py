@@ -352,18 +352,25 @@ def layout(sc: dict, sp: list[float], meta: dict, history: list) -> Scene:
             y += el.height + 30
     elif k == "row":
         S.add(text_el(sc["heading"], "sans_b", 30, C["teal"], 1500), tx, 170, 0.0, "fade")
-        c = card(1600, 120 + 110 * len(sc["cells"]))
+        # a long cell wraps: each row takes the height of its text, so rows never overlap
+        size = 54
+        els = [text_el(cell, "serif_b", size, C["forest"], 1050) for cell in sc["cells"]]
+        if sum(max(110, el.height + 40) for el in els) > 760:      # keep the card on screen
+            size = 44
+            els = [text_el(cell, "serif_b", size, C["forest"], 1050) for cell in sc["cells"]]
+        steps = [max(110, el.height + 40) for el in els]
+        c = card(1600, 70 + sum(steps))
         S.add(c, tx, 240, 0.0, "bg")
         y = 290
         lens = [len(f"{h} {c}".split()) for h, c in zip(sc["heads"], sc["cells"])]   # cells follow the voice
         times = [s0 + (s_end - s0) * sum(lens[:i]) / max(sum(lens), 1) for i in range(len(lens))]
         ends = times[1:] + [s_end + 0.4]
-        for hd, cell, ti, te in zip(sc["heads"], sc["cells"], times, ends):
+        for hd, el, step, ti, te in zip(sc["heads"], els, steps, times, ends):
             if hd:
                 S.add(text_el(hd, "sans_b", 30, C["grey"], 420), tx + 60, y + 14, ti)
-            el = S.add(text_el(cell, "serif_b", 54, C["forest"], 1050), tx + 520, y, ti)
+            S.add(el, tx + 520, y, ti)
             S.mark(tx + 520, y - 6, el.width, el.height + 4, ti, te)
-            y += 110
+            y += step
     elif k in ("example", "pron", "tip", "context", "model"):
         label = {"example": "Example", "pron": "Pronunciation", "tip": "Tip", "context": "The situation", "model": "Example answer"}[k]
         col = {"example": C["teal"], "pron": C["pron"], "tip": C["gold"], "context": C["listening"], "model": C["writing"]}[k]

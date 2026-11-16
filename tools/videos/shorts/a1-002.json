@@ -1,0 +1,151 @@
+{
+ "id": "a1-002",
+ "long_title": "A1 · 002 · Introducing yourself",
+ "scenes": [
+  {
+   "kind": "greeting",
+   "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+   "voice": [
+    "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+   ]
+  },
+  {
+   "kind": "hook",
+   "big": "Hi! I'm Julie. Nice to meet you.",
+   "sub": "Introducing yourself",
+   "fr": "FR · Se présenter",
+   "voice": [
+    "Hi! I'm Julie. Nice to meet you.",
+    "Your first conversation in English starts here."
+   ]
+  },
+  {
+   "kind": "lines",
+   "heading": "Say who you are",
+   "lines": [
+    "I'm Samuel.",
+    "I'm from Cameroon. I'm Cameroonian.",
+    "I'm a software developer.",
+    "I'm 30."
+   ],
+   "voice": [
+    "Four short sentences, all with I'm.",
+    "I'm Samuel.",
+    "I'm from Cameroon. I'm Cameroonian.",
+    "I'm a software developer.",
+    "I'm 30."
+   ],
+   "fr": "FR · Nom, pays, métier, âge : toujours avec « I'm ».",
+   "intro": true
+  },
+  {
+   "kind": "mistake",
+   "wrong": "I call myself Lucas.",
+   "right": "I'm Lucas.",
+   "fr": "FR · Pour son nom : « I'm… » ou « My name is… ».",
+   "voice": [
+    "Not: I call myself Lucas.",
+    "Say: I'm Lucas.",
+    "For your name, say I'm, or my name is."
+   ]
+  },
+  {
+   "kind": "mistake",
+   "wrong": "I'm engineer.",
+   "right": "I'm an engineer.",
+   "fr": "FR · Devant un métier au singulier : a ou an.",
+   "voice": [
+    "Not: I'm engineer.",
+    "Say: I'm an engineer.",
+    "Before a job, use a or an."
+   ]
+  },
+  {
+   "kind": "mistake",
+   "wrong": "Good night! (when you arrive)",
+   "right": "Good evening!",
+   "fr": "FR · « Good night » sert seulement à partir ou à aller se coucher.",
+   "voice": [
+    "Not: Good night! (when you arrive).",
+    "Say: Good evening!",
+    "Good night is only for leaving, or going to bed."
+   ]
+  },
+  {
+   "kind": "lines",
+   "heading": "Ask the other person",
+   "lines": [
+    "What's your name?",
+    "Where are you from?",
+    "What do you do?",
+    "This is my colleague, Tom."
+   ],
+   "voice": [
+    "Now ask the same questions.",
+    "What's your name?",
+    "Where are you from?",
+    "What do you do?",
+    "This is my colleague, Tom."
+   ],
+   "fr": "FR · « This is… » pour présenter quelqu'un.",
+   "intro": true
+  },
+  {
+   "kind": "dialogue",
+   "context": "A conference in Montréal. Coffee break.",
+   "speakers": [
+    "Julie",
+    "Samuel"
+   ],
+   "lines": [
+    [
+     "Julie",
+     "Hi! I'm Julie. Nice to meet you."
+    ],
+    [
+     "Samuel",
+     "Nice to meet you too. Where are you from?"
+    ],
+    [
+     "Julie",
+     "I'm from Belgium, from Liège. And you?"
+    ],
+    [
+     "Samuel",
+     "I'm Cameroonian, but I live in Montréal now."
+    ]
+   ],
+   "voice": [
+    "Hi! I'm Julie. Nice to meet you.",
+    "Nice to meet you too. Where are you from?",
+    "I'm from Belgium, from Liège. And you?",
+    "I'm Cameroonian, but I live in Montréal now."
+   ]
+  },
+  {
+   "kind": "question",
+   "q": "I'm ___ engineer.",
+   "a": "an",
+   "pause": 3.0,
+   "voice": [
+    "Your turn. I'm, blank, engineer.",
+    "I'm an engineer. An, before a vowel sound."
+   ]
+  },
+  {
+   "kind": "closing",
+   "voice": [
+    "You'll find the full lesson and practice materials in the link in the description.",
+    "Watch the full video lesson on the channel.",
+    "If you enjoyed this video, like it, leave a comment and subscribe!"
+   ]
+  },
+  {
+   "kind": "signoff",
+   "text": "JG's Learning English. Clear English. For everyone.",
+   "voice": [
+    "JG's Learning English. Clear English. For everyone."
+   ]
+  }
+ ]
+}

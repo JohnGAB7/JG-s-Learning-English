@@ -80,8 +80,18 @@ Heure conseillée : **18 h, heure de Bruxelles** (Europe francophone et Cameroun
 | J11 | — | B2-151 |
 | J13 | C1-221 Idioms at work | — |
 | J14 | — | C1-221 |
+| J17 | A1-002 Introducing yourself | — |
+| J18 | — | A1-002 |
+| J21 | A2-042 Past simple (irregular verbs) | — |
+| J22 | — | A2-042 |
+| J24 | B1-092 Present perfect continuous | — |
+| J25 | — | B1-092 |
+| J28 | B2-152 Passive with reporting verbs | — |
+| J29 | — | B2-152 |
+| J31 | C1-222 Hedging | — |
+| J32 | — | C1-222 |
 
-Ensuite : **2 vidéos longues par semaine** (le rythme des leçons), et un Short le lendemain de chaque vidéo longue. Je prépare chaque nouveau lot dans ce même dossier.
+Le 2ᵉ lot (J17 → J32) suit déjà ce rythme : **2 vidéos longues par semaine** (le rythme des leçons), et un Short le lendemain de chaque vidéo longue. Je prépare chaque nouveau lot dans ce même dossier.
 
 ## 8. Commentaire épinglé (un par vidéo, à coller juste après la publication)
 
@@ -91,6 +101,11 @@ Une question simple fait commenter, et les commentaires font monter la vidéo.
 - **B1-091 :** `Your turn! 👇 Write one thing you have never done (yet!) — "I've never…"`
 - **B2-151 :** `Your turn! 👇 Turn this into the passive: "Someone stole my bike." Answer in the comments, I'll check!`
 - **C1-221 :** `Your turn! 👇 Which work idiom do you use most? Use it in a sentence about your job.`
+- **A1-002 :** `Your turn! 👇 Introduce yourself in three sentences: I'm… / I'm from… / I'm a…`
+- **A2-042 :** `Your turn! 👇 What did you do yesterday? Use two irregular verbs: I went… / I saw… / I bought…`
+- **B1-092 :** `Your turn! 👇 What have you been doing lately? Start with "I've been…"`
+- **B2-152 :** `Your turn! 👇 Rewrite with "is said to": "People say that this city is very safe."`
+- **C1-222 :** `Your turn! 👇 Make this more careful: "This proves that remote work is better." One hedge only!`
 Sur TikTok et Instagram, la même question en premier commentaire.
 
 ## 9. Ce qui rend une chaîne virale (et ce qu'on fait déjà)
