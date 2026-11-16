@@ -38,3 +38,4 @@ JG's request (2026-11-14): the website must replace email lessons, so every less
 
 ## Check
 Run `python3 tools/validate_lessons.py <first> <last>` from the repo root until it prints "no errors" for your range. Do **not** run tools/build.py, do not edit any other file, do not commit.
+- **Pas d'abréviations** (JG, 2026-11-16) : jamais *sb, sth, qqn, qqch* ; écrire *someone, something, quelqu’un, quelque chose*.

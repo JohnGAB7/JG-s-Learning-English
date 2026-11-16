@@ -398,7 +398,7 @@ NOTIONS = [
   "Verb + -ing: admit, deny, suggest, recommend: “He denied taking the money.”",
   "Verb + preposition + -ing: apologise for, insist on, accuse someone of: “She apologised for being late.”"
  ],
- "formule": "promise / refuse to · remind / warn sb to · deny / suggest + -ing · apologise for + -ing",
+ "formule": "promise / refuse to · remind / warn someone to · deny / suggest + -ing · apologise for + -ing",
  "exemples": [
   ["“I'll send it tonight.” → She promised to send it that night.", "promise + to"],
   ["“Don't forget your passport.” → He reminded me to take my passport.", "remind + person + to"],

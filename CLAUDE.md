@@ -40,6 +40,7 @@ The full architecture and content model are in `docs/architecture-pedagogique.md
 ## Lesson design standard
 Each notion gets an independent canonical URL and must contain:
 - CEFR level, notion number and objective
+- No abbreviations (JG, 2026-11-16): never sb, sth, qqn, qqch… Write someone, something, quelqu’un, quelque chose in full, in lessons, quizzes, flashcards, videos, Shorts, publication sheets and newsletters (validate_lessons.py rejects them).
 - Explanation in French on the default site, and in English on the /en/ version (simple English at A1/A2, richer from B1; JG, 2026-11-14)
 - Clear rule and form/usage notes
 - Affirmative, negative and question forms where relevant
