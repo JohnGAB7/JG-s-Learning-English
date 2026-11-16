@@ -230,8 +230,21 @@ def hero_page(crumbs, eyebrow, h1, lead, depth):
     return f'<section class="page-hero"><div class="container"><div class="breadcrumb">{cr}</div><span class="eyebrow">{eyebrow}</span><h1>{h1}</h1><p>{lead}</p></div></section>'
 
 
-def video_slots(soon_text=None):
+VIDEOS = {k: v for k, v in json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def video_slots(soon_text=None, lesson=None):
     soon_text = soon_text or t("Video coming soon", "Vidéo bientôt disponible")
+    yt = VIDEOS.get(lesson or "")
+    if yt:
+        title = t("Video lesson", "Leçon en vidéo")
+        return (f'<section class="video-section" data-ws="listening" aria-label="{title}"><h2>{title}</h2>'
+                f'<figure class="video-slot video-slot-yt video-slot-main"><div class="video-frame video-frame-16x9">'
+                f'<iframe src="https://www.youtube.com/embed/{yt}?rel=0" title="{title} — YouTube" loading="lazy" '
+                f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+                f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+                f'<figcaption class="video-caption">{t("In English, with English subtitles. French notes appear on screen.", "En anglais, avec sous-titres anglais. Les notes en français apparaissent à l’écran.")} '
+                f'<a href="https://www.youtube.com/watch?v={yt}" target="_blank" rel="noopener">{t("Watch on YouTube ↗", "Voir sur YouTube ↗")}</a></figcaption></figure></section>')
     return (f'<section class="video-section" data-ws="listening" aria-label="{t("Videos", "Vidéos")}"><h2>{t("Videos", "Vidéos")}</h2><div class="video-grid">'
             f'<figure class="video-slot video-slot-yt"><figcaption class="video-caption">YouTube · {t("explanation", "explication")}</figcaption><div class="video-frame video-frame-16x9 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
             f'<figure class="video-slot video-slot-tt"><figcaption class="video-caption">{t("Short format · to imitate", "Format court · à imiter")}</figcaption><div class="video-frame video-frame-9x16 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
@@ -497,7 +510,7 @@ def build_lesson_rich(i, n):
             f'<section class="section"><div class="container lesson-layout"><article class="lesson-content">'
             f'<div class="lesson-meta"><span>⏱ <strong>30–45 min</strong></span><span>✎ {t("Written by", "Rédigé par")} <strong>JG</strong></span><span>◎ {t("Level", "Niveau")} <strong>{c}</strong></span></div>{other}'
             f'<div class="objectives"><strong>{t("By the end of this lesson, you will be able to:", "À la fin de cette leçon, tu sauras :")}</strong><ul>{obj}</ul></div>'
-            f'{video_slots()}{secs}'
+            f'{video_slots(lesson=lid(n))}{secs}'
             f'<h2>{t("The formula", "La formule")}</h2><div class="formula" lang="en">{e(n["formule"])}</div>'
             f'<h2>{t("Pronunciation", "Prononciation")}</h2><p class="ws-label" data-ws="pronunciation">{e(WS["pronunciation"])}</p><ul>{pron}</ul>'
             f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>{nua_html}'
@@ -536,7 +549,7 @@ def build_lesson(i, n):
             f'<span class="eyebrow">{c} · {EN[c]} · {t("lesson", "leçon")} {n["n"]}</span><h1>{e(n["titre"])}</h1><p>{e(n["intro"])}</p></div></section>'
             f'<section class="section"><div class="container lesson-layout"><article class="lesson-content">'
             f'<div class="lesson-meta"><span>⏱ <strong>10 min</strong> {t("of practice", "de pratique")}</span><span>✎ {t("Written by", "Rédigé par")} <strong>JG</strong></span><span>◎ {t("Level", "Niveau")} <strong>{c}</strong></span></div>{other}'
-            f'{video_slots()}'
+            f'{video_slots(lesson=lid(n))}'
             f'<h2>{t("The rule", "La règle")}</h2><ul>{regle}</ul><div class="formula" lang="en">{e(n["formule"])}</div>'
             f'<h2>{t("Examples", "Exemples")}</h2><ul class="examples">{ex}</ul>'
             f'<h2>{t("Five words to remember", "Cinq mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Click a word to hear its British and American pronunciation.", "Clique sur un mot pour entendre sa prononciation britannique et américaine.")}</p>'
