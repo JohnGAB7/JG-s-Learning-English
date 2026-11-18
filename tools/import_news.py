@@ -23,10 +23,10 @@ def main():
     # New = not yet in the French file, which keeps the source titles. Key = url + title:
     # one briefing url can carry several stories. The English file follows the French one.
     fr_items = json.loads((D / "fr" / "actualites.json").read_text(encoding="utf-8"))
-    seen = {(it["url"], it["titre"]) for it in fr_items}
+    seen = {(it["url"], it["titre"].casefold()) for it in fr_items}   # casefold: a fixed capital letter is not a new item
     new = []
     for it in src:
-        key = (it.get("url"), it.get("titre"))
+        key = (it.get("url"), str(it.get("titre", "")).casefold())
         if it.get("pays") not in PAYS or not str(it.get("url", "")).startswith("https://") or not it.get("titre") or key in seen:
             continue
         seen.add(key)
