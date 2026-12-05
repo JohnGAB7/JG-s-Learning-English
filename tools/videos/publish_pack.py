@@ -81,7 +81,10 @@ def thumbnail(en: dict, key: str, path: Path):
     logo = Image.open(ROOT / "tools/brand/logo-dark-512.png").convert("RGBA").resize((330, 330))
     im.alpha_composite(logo, (R.W - 140 - 330, 380))
     im.alpha_composite(R.pill(f"{lvl.upper()} · LESSON {int(num)}", R.C["gold"], R.C["forest"], 54, (36, 16)), (150, 300))
-    t = R.text_el(en["titre"], "serif_b", 170, R.C["ivory"], 1200, 1.1)
+    for size in (170, 150, 130, 115):   # long titles: shrink so title + subtitle stay inside the frame
+        t = R.text_el(en["titre"], "serif_b", size, R.C["ivory"], 1200, 1.1)
+        if t.height <= 440:
+            break
     im.alpha_composite(t, (150, 430))
     sub = R.text_el("Learn English · clear and simple", "sans", 54, R.C["sage"], 1300)
     im.alpha_composite(sub, (150, min(430 + t.height + 30, 960)))
