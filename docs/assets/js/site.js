@@ -156,12 +156,20 @@ document.addEventListener("DOMContentLoaded",()=>{
 
   const siteSearch=document.querySelector("[data-site-search]");
   const siteResults=document.querySelector("[data-site-search-results]");
-  if(siteSearch&&siteResults&&Array.isArray(window.SITE_SEARCH_INDEX)){
-    siteSearch.addEventListener("input",()=>{
+  if(siteSearch&&siteResults){
+    /* The index is a separate JSON file, fetched once, only when the learner opens the search. */
+    const root=siteSearch.dataset.searchRoot||"";
+    let index=null,loading=null;
+    const load=()=>loading||(loading=fetch(root+"search-index.json").then(r=>r.ok?r.json():[]).catch(()=>[]).then(d=>{index=Array.isArray(d)?d:[];return index;}));
+    const details=siteSearch.closest("details");
+    if(details)details.addEventListener("toggle",()=>{if(details.open)load();});
+    siteSearch.addEventListener("focus",load);
+    const render=()=>{
       const q=siteSearch.value.trim().toLocaleLowerCase();
       siteResults.replaceChildren();
       if(q.length<2)return;
-      const matches=window.SITE_SEARCH_INDEX.filter(item=>
+      if(!index){load().then(render);return;}
+      const matches=index.filter(item=>
         (item.title+" "+item.description+" "+item.keywords).toLocaleLowerCase().includes(q)
       ).slice(0,10);
       if(!matches.length){
@@ -171,7 +179,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       }
       matches.forEach(item=>{
         const link=document.createElement("a");
-        link.href=item.url;
+        link.href=root+item.url;
         const kind=document.createElement("small");
         kind.textContent=item.kind;
         const title=document.createElement("strong");
@@ -181,7 +189,8 @@ document.addEventListener("DOMContentLoaded",()=>{
         link.append(kind,title,desc);
         siteResults.append(link);
       });
-    });
+    };
+    siteSearch.addEventListener("input",render);
   }
 
   /* Listen buttons: recorded Kokoro clips (one per sentence) with browser speech as fallback.
