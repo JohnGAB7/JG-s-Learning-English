@@ -64,34 +64,57 @@ Dans `shorts/<niveau>/<short>/` : `short.mp4`, `cover.png`, `post.md`.
 - **Instagram Reels** : importer `short.mp4`, couverture `cover.png` (« Ajouter depuis la pellicule »), légende de `post.md`, coche « Partager aussi dans le fil ».
 - Publie toujours le **fichier d'origine** sur chaque plateforme, jamais une vidéo téléchargée d'une autre plateforme (un filigrane TikTok sur Instagram ou YouTube fait chuter la diffusion).
 
-## 7. Calendrier de lancement (2 semaines, puis rythme régulier)
+## 7. Calendrier de publication
 
-Heure conseillée : **18 h, heure de Bruxelles** (Europe francophone et Cameroun à la même heure ; le Canada à midi). Mieux vaut un rythme régulier qu'un gros lot le premier jour.
+Rythme fixe : **2 vidéos longues par semaine, le mardi et le vendredi à 18 h (heure de Bruxelles)**, et le **Short de la même leçon le lendemain** (mercredi et samedi, 18 h) sur YouTube, TikTok et Instagram. Europe francophone et Cameroun à la même heure ; Canada à midi. Sur YouTube, utilise **Planifier** : tu peux tout mettre en ligne d'avance, la vidéo sort seule à l'heure prévue.
 
-| Jour | YouTube (long) | Short (YouTube + TikTok + Instagram) |
-|---|---|---|
-| J1 | A1-001 The verb “to be” | — |
-| J2 | — | A1-001 |
-| J4 | A2-041 Past simple (regular verbs) | — |
-| J5 | — | A2-041 |
-| J7 | B1-091 Present perfect | — |
-| J8 | — | B1-091 |
-| J10 | B2-151 Passive voice | — |
-| J11 | — | B2-151 |
-| J13 | C1-221 Idioms at work | — |
-| J14 | — | C1-221 |
-| J17 | A1-002 Introducing yourself | — |
-| J18 | — | A1-002 |
-| J21 | A2-042 Past simple (irregular verbs) | — |
-| J22 | — | A2-042 |
-| J24 | B1-092 Present perfect continuous | — |
-| J25 | — | B1-092 |
-| J28 | B2-152 Passive with reporting verbs | — |
-| J29 | — | B2-152 |
-| J31 | C1-222 Hedging | — |
-| J32 | — | C1-222 |
+**Lot 1** : déjà en ligne (A1-001, A2-041, B1-091, B2-151, C1-221).
 
-Le 2ᵉ lot (J17 → J32) suit déjà ce rythme : **2 vidéos longues par semaine** (le rythme des leçons), et un Short le lendemain de chaque vidéo longue. Je prépare chaque nouveau lot dans ce même dossier.
+| Date | YouTube (vidéo longue, 18 h) | Short (YouTube + TikTok + Instagram, 18 h) | Dossier |
+|---|---|---|---|
+| mar. 8 déc. | A1-002 Introducing yourself | — | lot 2 |
+| mer. 9 déc. | — | A1-002 | lot 2 |
+| ven. 11 déc. | A2-042 Past simple (irregular verbs) | — | lot 2 |
+| sam. 12 déc. | — | A2-042 | lot 2 |
+| mar. 15 déc. | B1-092 Present perfect continuous | — | lot 2 |
+| mer. 16 déc. | — | B1-092 | lot 2 |
+| ven. 18 déc. | B2-152 Passive with reporting verbs | — | lot 2 |
+| sam. 19 déc. | — | B2-152 | lot 2 |
+| mar. 22 déc. | C1-222 Hedging | — | lot 2 |
+| mer. 23 déc. | — | C1-222 | lot 2 |
+| ven. 25 déc. | A1-003 Numbers from 0 to 20 | — | lot 3 |
+| sam. 26 déc. | — | A1-003 | lot 3 |
+| mar. 29 déc. | A2-043 The past continuous | — | lot 3 |
+| mer. 30 déc. | — | A2-043 | lot 3 |
+| ven. 1ᵉʳ janv. | B1-093 The past perfect | — | lot 3 |
+| sam. 2 janv. | — | B1-093 | lot 3 |
+| mar. 5 janv. | B2-153 The causative (have / get something done) | — | lot 3 |
+| mer. 6 janv. | — | B2-153 | lot 3 |
+| ven. 8 janv. | C1-223 Idioms for negotiation | — | lot 3 |
+| sam. 9 janv. | — | C1-223 | lot 3 |
+
+Les 25 décembre et 1ᵉʳ janvier restent au calendrier : la planification publie sans toi, et le début janvier est la période la plus forte de l'année pour l'apprentissage des langues (bonnes résolutions). Le lot 4 sera prêt avant le mardi 12 janvier, pour garder le même rythme.
+
+### Fiche pas à pas, à chaque date
+
+**Le jour d'une vidéo longue (ou plusieurs jours avant, en planifiant) — 10 min**
+1. ☐ Ouvre `youtube/<niveau>/<vidéo>/` dans le zip du lot.
+2. ☐ YouTube Studio → **Créer → Importer des vidéos** → `video.mp4`.
+3. ☐ Titre et description : copie-colle depuis `youtube.md` (les chapitres sont dedans).
+4. ☐ Miniature : `thumbnail.png`. Playlist : celle du niveau. « Non, elle n'est pas conçue pour les enfants ».
+5. ☐ Plus d'options : tags (depuis `youtube.md`), langue anglais, catégorie Éducation. Contenu modifié ou synthétique : **Non**.
+6. ☐ Éléments vidéo : sous-titres → Importer `subtitles-en.srt` (avec horodatage) ; écran de fin « 1 vidéo, 1 abonnement ».
+7. ☐ Visibilité : **Planifier** → date et 18 h (Bruxelles) du tableau.
+8. ☐ Le jour J, après la sortie : ajoute les 3 **quiz** de `youtube-quiz.md`, puis colle et **épingle** le commentaire de la section 8.
+9. ☐ Envoie-moi le **lien YouTube** : je l'ajoute à la page de la leçon sur le site.
+
+**Le lendemain, le Short — 15 min pour les 3 plateformes**
+1. ☐ Ouvre `shorts/<niveau>/<short>/` dans le zip Shorts du lot.
+2. ☐ **YouTube Shorts** : `short.mp4`, titre et description de `post.md`, playlist « Shorts — key concepts », **Vidéo associée** = la vidéo longue de la veille.
+3. ☐ **TikTok** : `short.mp4`, légende de `post.md`, couverture `cover.png` si l'option apparaît, sous-titres automatiques **désactivés**.
+4. ☐ **Instagram Reels** : `short.mp4`, couverture `cover.png`, légende de `post.md`, « Partager aussi dans le fil » coché.
+5. ☐ Sur TikTok et Instagram, la question du commentaire épinglé en premier commentaire.
+6. ☐ Pendant la première heure : réponds aux commentaires.
 
 ## 8. Commentaire épinglé (un par vidéo, à coller juste après la publication)
 
@@ -106,6 +129,11 @@ Une question simple fait commenter, et les commentaires font monter la vidéo.
 - **B1-092 :** `Your turn! 👇 What have you been doing lately? Start with "I've been…"`
 - **B2-152 :** `Your turn! 👇 Rewrite with "is said to": "People say that this city is very safe."`
 - **C1-222 :** `Your turn! 👇 Make this more careful: "This proves that remote work is better." One hedge only!`
+- **A1-003 :** `Your turn! 👇 Write your age or your favourite number in words. Careful: thirteen or thirty?`
+- **A2-043 :** `Your turn! 👇 What were you doing at 8 o'clock last night? Start with "I was…"`
+- **B1-093 :** `Your turn! 👇 Finish the sentence: "When I arrived, the film had already…"`
+- **B2-153 :** `Your turn! 👇 What do you have done instead of doing it yourself? "I have my… done."`
+- **C1-223 :** `Your turn! 👇 You are closing a deal. Which negotiation idiom do you use? One sentence!`
 Sur TikTok et Instagram, la même question en premier commentaire.
 
 ## 9. Ce qui rend une chaîne virale (et ce qu'on fait déjà)
