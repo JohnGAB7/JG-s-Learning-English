@@ -1,0 +1,75 @@
+name: Render videos
+# Manual only (JG, 2026-12-05): video renders run here to save Claude credits.
+# Dispatch with inputs ref (branch holding tools/videos sources) and ids (space-separated lesson ids).
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch with the video sources
+        default: videos/lot-1
+        required: true
+      ids:
+        description: Lesson ids, space-separated (e.g. a1-003 a2-043)
+        required: true
+      parts:
+        description: "What to render: all, long or short"
+        default: all
+        required: true
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.m.outputs.ids }}
+    steps:
+      - id: m
+        run: python3 -c "import json,os; print('ids='+json.dumps(os.environ['IDS'].split()))" >> "$GITHUB_OUTPUT"
+        env:
+          IDS: ${{ inputs.ids }}
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      JGLE_KOKORO_DIR: ${{ github.workspace }}/kokoro
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: System packages
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-inter fonts-noto-color-emoji fonts-dejavu-core
+      - name: Python packages
+        run: pip install -q kokoro-onnx==0.5.0 onnxruntime==1.29.0 "numpy<3" "pillow>=11"
+      - name: Kokoro models (cached)
+        uses: actions/cache@v4
+        with:
+          path: kokoro
+          key: kokoro-v1.0
+      - name: Download Kokoro models if missing
+        run: |
+          mkdir -p kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s kokoro/kokoro-v1.0.onnx ] || curl -sSL -o kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -s kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin $base/voices-v1.0.bin
+      - name: Long video
+        if: inputs.parts != 'short'
+        working-directory: tools/videos
+        run: python3 render.py ${{ matrix.id }} && python3 quiz.py ${{ matrix.id }}
+      - name: Short
+        if: inputs.parts != 'long'
+        working-directory: tools/videos
+        run: python3 render_short.py ${{ matrix.id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.id }}
+          path: tools/videos/out/
+          retention-days: 14
+          compression-level: 0
