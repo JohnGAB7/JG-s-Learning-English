@@ -66,7 +66,9 @@ Preserve original numbering. Import full original lesson content from source mes
 - Keep content records separated from templates, preferably JSON data files.
 
 ## Operational constraint — GitHub Actions
-John reports that the monthly GitHub Actions minutes quota is exhausted and has received workflow error emails. Do not manually run, rerun, dispatch, or test any workflow. The Pages workflow currently has a push trigger on `docs/**`; commits to those paths can automatically trigger it. Before further pushes to the default branch that touch `docs/**`, first arrange to neutralize the automatic push trigger without running a workflow, or work on a branch until the owner can safely merge after quota renewal. Do not claim deployment or successful tests unless verified.
+John reports that the monthly GitHub Actions minutes quota is exhausted and has received workflow error emails. Do not manually run, rerun, dispatch, or test any workflow, except the video render workflow below. The Pages workflow currently has a push trigger on `docs/**`; commits to those paths can automatically trigger it. Before further pushes to the default branch that touch `docs/**`, first arrange to neutralize the automatic push trigger without running a workflow, or work on a branch until the owner can safely merge after quota renewal. Do not claim deployment or successful tests unless verified.
+
+**Video renders on GitHub Actions (JG, 2026-12-05):** always render videos with `.github/workflows/render-videos.yml` (manual dispatch: inputs `ref` = branch with the sources, `ids` = space-separated lesson ids, `parts` = all/long/short), never locally, to save Claude credits. One matrix job per lesson (long mp4 + srt + quiz + Short); download the `video-<id>` artifacts with the REST API. This is the only workflow Claude may dispatch; `pages.yml` stays never-run.
 
 ## Technical next steps
 1. Run link and mobile checks across all pages.
