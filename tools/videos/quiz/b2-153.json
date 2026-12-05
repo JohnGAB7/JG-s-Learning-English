@@ -1,0 +1,42 @@
+{
+ "id": "b2-153",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b2-153.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "The hairdresser cut my hair. So…",
+   "choices": [
+    "I cut my hair.",
+    "I had my hair cut."
+   ],
+   "answer": "I had my hair cut.",
+   "explanation": "Someone else did it: use the causative.",
+   "objective": "Use have something done",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Someone stole your wallet. You say:",
+   "choices": [
+    "I had stolen my wallet.",
+    "I had my wallet stolen."
+   ],
+   "answer": "I had my wallet stolen.",
+   "explanation": "“I had stolen my wallet” means you stole it yourself!",
+   "objective": "Describe a bad experience",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Which is correct?",
+   "choices": [
+    "Did you had your passport renewed?",
+    "Did you have your passport renewed?"
+   ],
+   "answer": "Did you have your passport renewed?",
+   "explanation": "After did, use the base form have.",
+   "objective": "Make questions with the causative",
+   "difficulty": "medium"
+  }
+ ]
+}

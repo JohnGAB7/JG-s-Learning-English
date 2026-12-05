@@ -1,0 +1,1157 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "So, how was Geneva? A disaster! When we got to the station, our train had already left. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Malik: So, how was Geneva? / Chloé: A disaster! When we got to the station, our train had already left.",
+  "lines": [
+   [
+    "Malik",
+    "So, how was Geneva?"
+   ],
+   [
+    "Chloé",
+    "A disaster! When we got to the station, our train had already left."
+   ]
+  ],
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ],
+  "context": "Lyon, Monday morning. Chloé tells her colleague Malik about her disappointing weekend in Geneva."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The past perfect. The past perfect (had + past participle) is the “past of the past”: it shows that one past action happened before another past action. You need it to tell stories clearly and to report what people said.",
+  "pause": 0.0,
+  "screen": "B1 · 093 — The past perfect  ·  FR: Le past perfect",
+  "level": "B1",
+  "num": "093",
+  "title": "The past perfect",
+  "title_fr": "Le past perfect",
+  "intro": "The past perfect (had + past participle) is the “past of the past”: it shows that one past action happened before another past action. You need it to tell stories clearly and to report what people said."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Form the past perfect in all its forms and recognise the contraction 'd. Show that one past action happened before another, especially with when, after, before, by the time, already and never. Know when the past perfect is necessary and when the past simple is enough. Meet the past perfect continuous (had been + -ing) for duration up to a past moment.",
+  "pause": 0.0,
+  "screen": "Form the past perfect in all its forms and recognise the contraction 'd. · Show that one past action happened before another, especially with when, after, before, by the time, already and never. · Know when the past perfect is necessary and when the past simple is enough. · Meet the past perfect continuous (had been + -ing) for duration up to a past moment.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Form the past perfect in all its forms and recognise the contraction 'd.",
+   "Show that one past action happened before another, especially with when, after, before, by the time, already and never.",
+   "Know when the past perfect is necessary and when the past simple is enough.",
+   "Meet the past perfect continuous (had been + -ing) for duration up to a past moment."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the action that happened first. When I got home, my sister had cooked dinner. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "When I got home, my sister had cooked dinner. → ?",
+  "q": "When I got home, my sister had cooked dinner.",
+  "a": "My sister cooked dinner.",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the action that happened first."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "Lyon, Monday morning. Chloé tells her colleague Malik about her disappointing weekend in Geneva. Listen.",
+  "pause": 0.0,
+  "screen": "Lyon, Monday morning. Chloé tells her colleague Malik about her disappointing weekend in Geneva.",
+  "text": "Lyon, Monday morning. Chloé tells her colleague Malik about her disappointing weekend in Geneva."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "So, how was Geneva?",
+  "pause": 0.0,
+  "screen": "Malik: So, how was Geneva?",
+  "who": "Malik",
+  "line": "So, how was Geneva?",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "A disaster! When we got to the station, our train had already left.",
+  "pause": 0.0,
+  "screen": "Chloé: A disaster! When we got to the station, our train had already left.",
+  "who": "Chloé",
+  "line": "A disaster! When we got to the station, our train had already left.",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Oh no! Hadn't you checked the time?",
+  "pause": 0.0,
+  "screen": "Malik: Oh no! Hadn't you checked the time?",
+  "who": "Malik",
+  "line": "Oh no! Hadn't you checked the time?",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "We had, but the company had changed the timetable and nobody had told us.",
+  "pause": 0.0,
+  "screen": "Chloé: We had, but the company had changed the timetable and nobody had told us.",
+  "who": "Chloé",
+  "line": "We had, but the company had changed the timetable and nobody had told us.",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "So what did you do?",
+  "pause": 0.0,
+  "screen": "Malik: So what did you do?",
+  "who": "Malik",
+  "line": "So what did you do?",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "We took the next one. By the time we arrived, the museum had closed.",
+  "pause": 0.0,
+  "screen": "Chloé: We took the next one. By the time we arrived, the museum had closed.",
+  "who": "Chloé",
+  "line": "We took the next one. By the time we arrived, the museum had closed.",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "What a shame. Had you been to Geneva before?",
+  "pause": 0.0,
+  "screen": "Malik: What a shame. Had you been to Geneva before?",
+  "who": "Malik",
+  "line": "What a shame. Had you been to Geneva before?",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, never. But the lake was beautiful, so it wasn't all bad.",
+  "pause": 0.0,
+  "screen": "Chloé: No, never. But the lake was beautiful, so it wasn't all bad.",
+  "who": "Chloé",
+  "line": "No, never. But the lake was beautiful, so it wasn't all bad.",
+  "repeat": false,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. had + past participle (When I arrived, the train had left.)",
+  "pause": 0.0,
+  "screen": "had + past participle (When I arrived, the train had left.)",
+  "text": "had + past participle (When I arrived, the train had left.)"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "We make the past perfect with had (the same for every subject) and the past participle: I had finished, she had left, they had gone. In speech, had becomes 'd: I'd, you'd, she'd, we'd, they'd. Careful: 'd can also mean would (I'd like). The next word tells you: 'd + participle = had (I'd seen); 'd + base verb = would (I'd see). Negative: hadn't + participle. Question: Had + subject + participle? Short answer: Yes, she had. / No, she hadn't.",
+  "pause": 0.0,
+  "screen": "Form: had + past participle  ·  FR: La forme : had + participe passé",
+  "heading": "Form: had + past participle",
+  "heading_fr": "La forme : had + participe passé",
+  "body": [
+   "We make the past perfect with had (the same for every subject) and the past participle: I had finished, she had left, they had gone.",
+   "In speech, had becomes 'd: I'd, you'd, she'd, we'd, they'd. Careful: 'd can also mean would (I'd like). The next word tells you: 'd + participle = had (I'd seen); 'd + base verb = would (I'd see).",
+   "Negative: hadn't + participle. Question: Had + subject + participle? Short answer: Yes, she had. / No, she hadn't."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Affirmative. Structure: subject + had + participle. Example: The film had started when we arrived.",
+  "pause": 0.0,
+  "screen": "Affirmative – subject + had + participle – The film had started when we arrived.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Affirmative",
+   "subject + had + participle",
+   "The film had started when we arrived."
+  ],
+  "heading": "Form: had + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Negative. Structure: subject + hadn't + participle. Example: I hadn't eaten all day.",
+  "pause": 0.0,
+  "screen": "Negative – subject + hadn't + participle – I hadn't eaten all day.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Negative",
+   "subject + hadn't + participle",
+   "I hadn't eaten all day."
+  ],
+  "heading": "Form: had + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Question. Structure: Had + subject + participle?. Example: Had you met him before?.",
+  "pause": 0.0,
+  "screen": "Question – Had + subject + participle? – Had you met him before?",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Question",
+   "Had + subject + participle?",
+   "Had you met him before?"
+  ],
+  "heading": "Form: had + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Wh- question. Structure: Wh- + had + subject + participle?. Example: Where had she put the keys?.",
+  "pause": 0.0,
+  "screen": "Wh- question – Wh- + had + subject + participle? – Where had she put the keys?",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Wh- question",
+   "Wh- + had + subject + participle?",
+   "Where had she put the keys?"
+  ],
+  "heading": "Form: had + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Short answer. Structure: Yes, subject + had. / No, subject + hadn't. Example: Had they left? – Yes, they had.",
+  "pause": 0.0,
+  "screen": "Short answer – Yes, subject + had. / No, subject + hadn't. – Had they left? – Yes, they had.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Short answer",
+   "Yes, subject + had. / No, subject + hadn't.",
+   "Had they left? – Yes, they had."
+  ],
+  "heading": "Form: had + past participle"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "When we tell a story in the past simple, we use the past perfect to go back to an even earlier action. Imagine a timeline: action 1 (past perfect) → action 2 (past simple) → now. Compare: “When I arrived, the train left” = the train left at the moment I arrived (or just after). “When I arrived, the train had left” = the train was already gone; I missed it.",
+  "pause": 0.0,
+  "screen": "Main use: the earlier action  ·  FR: Usage principal : l'action la plus ancienne",
+  "heading": "Main use: the earlier action",
+  "heading_fr": "Usage principal : l'action la plus ancienne",
+  "body": [
+   "When we tell a story in the past simple, we use the past perfect to go back to an even earlier action. Imagine a timeline: action 1 (past perfect) → action 2 (past simple) → now.",
+   "Compare: “When I arrived, the train left” = the train left at the moment I arrived (or just after). “When I arrived, the train had left” = the train was already gone; I missed it."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "When we got to the cinema, the film had already started.",
+  "pause": 3,
+  "screen": "When we got to the cinema, the film had already started.  ·  The film started first, then we arrived.",
+  "sentence": "When we got to the cinema, the film had already started.",
+  "note": "The film started first, then we arrived."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She was nervous because she had never flown before.",
+  "pause": 3,
+  "screen": "She was nervous because she had never flown before.  ·  No experience before that moment.",
+  "sentence": "She was nervous because she had never flown before.",
+  "note": "No experience before that moment."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I recognised him because I had seen his photo.",
+  "pause": 3,
+  "screen": "I recognised him because I had seen his photo.  ·  Seeing the photo came first.",
+  "sentence": "I recognised him because I had seen his photo.",
+  "note": "Seeing the photo came first."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They had sold the house by the time we called.",
+  "pause": 3,
+  "screen": "They had sold the house by the time we called.  ·  The sale happened before the call.",
+  "sentence": "They had sold the house by the time we called.",
+  "note": "The sale happened before the call."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Some words often go with the past perfect because they show that something came earlier: already, just, never… before, by the time, by + date, until, after, before, when, because. By the time is very typical: “By the time the police arrived, the thieves had escaped.”",
+  "pause": 0.0,
+  "screen": "Signal words  ·  FR: Les mots signaux",
+  "heading": "Signal words",
+  "heading_fr": "Les mots signaux",
+  "body": [
+   "Some words often go with the past perfect because they show that something came earlier: already, just, never… before, by the time, by + date, until, after, before, when, because.",
+   "By the time is very typical: “By the time the police arrived, the thieves had escaped.”"
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: already. Example: The guests had already left. Meaning: before that moment.",
+  "pause": 0.0,
+  "screen": "already – The guests had already left. – before that moment",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "already",
+   "The guests had already left.",
+   "before that moment"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: just. Example: I had just sat down when the phone rang. Meaning: a very short time before.",
+  "pause": 0.0,
+  "screen": "just – I had just sat down when the phone rang. – a very short time before",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "just",
+   "I had just sat down when the phone rang.",
+   "a very short time before"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: never … before. Example: I had never seen snow before that trip. Meaning: not at any time before.",
+  "pause": 0.0,
+  "screen": "never … before – I had never seen snow before that trip. – not at any time before",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "never … before",
+   "I had never seen snow before that trip.",
+   "not at any time before"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: by the time. Example: By the time I woke up, she had gone. Meaning: when (something had already happened).",
+  "pause": 0.0,
+  "screen": "by the time – By the time I woke up, she had gone. – when (something had already happened)",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "by the time",
+   "By the time I woke up, she had gone.",
+   "when (something had already happened)"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: by + time. Example: By 2010, he had written five novels. Meaning: not later than that time.",
+  "pause": 0.0,
+  "screen": "by + time – By 2010, he had written five novels. – not later than that time",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "by + time",
+   "By 2010, he had written five novels.",
+   "not later than that time"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Word: after. Example: After she had finished, she went out. Meaning: following the end of.",
+  "pause": 0.0,
+  "screen": "after – After she had finished, she went out. – following the end of",
+  "heads": [
+   "Word",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "after",
+   "After she had finished, she went out.",
+   "following the end of"
+  ],
+  "heading": "Signal words"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "If we tell actions in the order they happened, the past simple is enough: “I opened the door, switched on the light and sat down.” With after and before, the order is already clear, so the past perfect is possible but not necessary: “After she finished / had finished, she went out.” The past perfect stresses that the first action was completely finished. A common mistake is to use the past perfect for the “distant past”. Distance in time doesn't matter; the order between two past moments does. “The Romans built this bridge” (not “had built”) if no later past event is mentioned.",
+  "pause": 0.0,
+  "screen": "When the past simple is enough  ·  FR: Quand le prétérit suffit",
+  "heading": "When the past simple is enough",
+  "heading_fr": "Quand le prétérit suffit",
+  "body": [
+   "If we tell actions in the order they happened, the past simple is enough: “I opened the door, switched on the light and sat down.”",
+   "With after and before, the order is already clear, so the past perfect is possible but not necessary: “After she finished / had finished, she went out.” The past perfect stresses that the first action was completely finished.",
+   "A common mistake is to use the past perfect for the “distant past”. Distance in time doesn't matter; the order between two past moments does. “The Romans built this bridge” (not “had built”) if no later past event is mentioned."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I got up, had a shower and left.",
+  "pause": 3,
+  "screen": "I got up, had a shower and left.  ·  Chronological order: past simple only.",
+  "sentence": "I got up, had a shower and left.",
+  "note": "Chronological order: past simple only."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Before I left, I checked the windows.",
+  "pause": 3,
+  "screen": "Before I left, I checked the windows.  ·  Before makes the order clear: past simple is fine.",
+  "sentence": "Before I left, I checked the windows.",
+  "note": "Before makes the order clear: past simple is fine."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "We also use the past perfect when we report words or thoughts in the past: “She said she had lost her phone” (her words: “I've lost / I lost my phone”). Lessons 104 and 105 go further. The past perfect continuous (had been + -ing) shows that an activity continued up to a moment in the past, just as the present perfect continuous does up to now: “We had been waiting for two hours when the bus finally arrived.” It can also explain past signs: “Her eyes were red: she had been crying.”",
+  "pause": 0.0,
+  "screen": "Reported speech and the past perfect continuous  ·  FR: Past perfect et discours indirect, et past perfect continu",
+  "heading": "Reported speech and the past perfect continuous",
+  "heading_fr": "Past perfect et discours indirect, et past perfect continu",
+  "body": [
+   "We also use the past perfect when we report words or thoughts in the past: “She said she had lost her phone” (her words: “I've lost / I lost my phone”). Lessons 104 and 105 go further.",
+   "The past perfect continuous (had been + -ing) shows that an activity continued up to a moment in the past, just as the present perfect continuous does up to now: “We had been waiting for two hours when the bus finally arrived.” It can also explain past signs: “Her eyes were red: she had been crying.”"
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "He told me he had already paid.",
+  "pause": 3,
+  "screen": "He told me he had already paid.  ·  Reported speech: one step back in time.",
+  "sentence": "He told me he had already paid.",
+  "note": "Reported speech: one step back in time."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I had been working there for ten years when the company closed.",
+  "pause": 3,
+  "screen": "I had been working there for ten years when the company closed.  ·  Duration up to a past moment.",
+  "sentence": "I had been working there for ten years when the company closed.",
+  "note": "Duration up to a past moment."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The ground was wet. It had been raining.",
+  "pause": 3,
+  "screen": "The ground was wet. It had been raining.  ·  Past signs of an earlier activity.",
+  "sentence": "The ground was wet. It had been raining.",
+  "note": "Past signs of an earlier activity."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "by the time. when, at the moment that (something had already happened). By the time I arrived, everyone had left.",
+  "pause": 1,
+  "screen": "by the time — when, at the moment that (something had already happened)  ·  FR: le temps que…, au moment où (déjà)",
+  "word": "by the time",
+  "definition": "when, at the moment that (something had already happened)",
+  "example": "By the time I arrived, everyone had left.",
+  "fr": "le temps que…, au moment où (déjà)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "realise. to suddenly understand or notice (US: realize). I realised I had left my passport at home.",
+  "pause": 1,
+  "screen": "realise — to suddenly understand or notice (US: realize)  ·  FR: se rendre compte (US : realize)",
+  "word": "realise",
+  "definition": "to suddenly understand or notice (US: realize)",
+  "example": "I realised I had left my passport at home.",
+  "fr": "se rendre compte (US : realize)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "previously. before the time you are talking about. She had previously worked in Dakar.",
+  "pause": 1,
+  "screen": "previously — before the time you are talking about  ·  FR: auparavant",
+  "word": "previously",
+  "definition": "before the time you are talking about",
+  "example": "She had previously worked in Dakar.",
+  "fr": "auparavant"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "miss. to be too late for a bus, train, etc.. We missed the bus because we had overslept.",
+  "pause": 1,
+  "screen": "miss — to be too late for a bus, train, etc.  ·  FR: rater, manquer",
+  "word": "miss",
+  "definition": "to be too late for a bus, train, etc.",
+  "example": "We missed the bus because we had overslept.",
+  "fr": "rater, manquer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "oversleep. to sleep longer than you planned. I had overslept, so I was late.",
+  "pause": 1,
+  "screen": "oversleep — to sleep longer than you planned  ·  FR: ne pas se réveiller à temps",
+  "word": "oversleep",
+  "definition": "to sleep longer than you planned",
+  "example": "I had overslept, so I was late.",
+  "fr": "ne pas se réveiller à temps"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "timetable. a list of times when buses, trains or classes happen (US: schedule). They had changed the timetable.",
+  "pause": 1,
+  "screen": "timetable — a list of times when buses, trains or classes happen (US: schedule)  ·  FR: les horaires (US : schedule)",
+  "word": "timetable",
+  "definition": "a list of times when buses, trains or classes happen (US: schedule)",
+  "example": "They had changed the timetable.",
+  "fr": "les horaires (US : schedule)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "discover. to find out something you didn't know. The police discovered that he had lied.",
+  "pause": 1,
+  "screen": "discover — to find out something you didn't know  ·  FR: découvrir",
+  "word": "discover",
+  "definition": "to find out something you didn't know",
+  "example": "The police discovered that he had lied.",
+  "fr": "découvrir"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "turn out. to be found to be true in the end. It turned out that she had already paid.",
+  "pause": 1,
+  "screen": "turn out — to be found to be true in the end  ·  FR: s'avérer, se révéler",
+  "word": "turn out",
+  "definition": "to be found to be true in the end",
+  "example": "It turned out that she had already paid.",
+  "fr": "s'avérer, se révéler"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Had is weak in the middle of a sentence: /həd/ or /əd/, and often contracted to 'd /d/: “she'd gone” /ʃiːd ɡɒn/.",
+  "pause": 3,
+  "screen": "Had is weak in the middle of a sentence: /həd/ or /əd/, and often contracted to 'd /d/: “she'd gone” /ʃiːd ɡɒn/.",
+  "text": "Had is weak in the middle of a sentence: /həd/ or /əd/, and often contracted to 'd /d/: “she'd gone” /ʃiːd ɡɒn/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The /d/ links to the next word: “I'd already” /aɪd ɔːlˈredi/.",
+  "pause": 3,
+  "screen": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The /d/ links to the next word: “I'd already” /aɪd ɔːlˈredi/.",
+  "text": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The /d/ links to the next word: “I'd already” /aɪd ɔːlˈredi/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "hadn't /ˈhædnt/ is always stressed: “I HADN'T seen it.”",
+  "pause": 3,
+  "screen": "hadn't /ˈhædnt/ is always stressed: “I HADN'T seen it.”",
+  "text": "hadn't /ˈhædnt/ is always stressed: “I HADN'T seen it.”"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Say by the time as one block /baɪ ðə ˈtaɪm/, with the stress on time.",
+  "pause": 3,
+  "screen": "Say by the time as one block /baɪ ðə ˈtaɪm/, with the stress on time.",
+  "text": "Say by the time as one block /baɪ ðə ˈtaɪm/, with the stress on time."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: When I arrived, the train left already. Say: When I arrived, the train had already left. The earlier action (the train leaving) takes the past perfect.",
+  "pause": 0.0,
+  "screen": "✗ When I arrived, the train left already. → ✓ When I arrived, the train had already left.  ·  FR: L'action plus ancienne (le départ du train) se met au past perfect.",
+  "wrong": "When I arrived, the train left already.",
+  "right": "When I arrived, the train had already left.",
+  "why": "The earlier action (the train leaving) takes the past perfect.",
+  "why_fr": "L'action plus ancienne (le départ du train) se met au past perfect."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I had visited Paris in 2015. Say: I visited Paris in 2015. A single dated fact is past simple; the past perfect needs another past reference point.",
+  "pause": 0.0,
+  "screen": "✗ I had visited Paris in 2015. → ✓ I visited Paris in 2015.  ·  FR: Un fait daté isolé est au prétérit ; le past perfect exige un autre moment passé de référence.",
+  "wrong": "I had visited Paris in 2015.",
+  "right": "I visited Paris in 2015.",
+  "why": "A single dated fact is past simple; the past perfect needs another past reference point.",
+  "why_fr": "Un fait daté isolé est au prétérit ; le past perfect exige un autre moment passé de référence."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She had went home. Say: She had gone home. After had, use the participle (gone), not the past simple.",
+  "pause": 0.0,
+  "screen": "✗ She had went home. → ✓ She had gone home.  ·  FR: Après had, le participe passé (gone), pas le prétérit.",
+  "wrong": "She had went home.",
+  "right": "She had gone home.",
+  "why": "After had, use the participle (gone), not the past simple.",
+  "why_fr": "Après had, le participe passé (gone), pas le prétérit."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I didn't know him because I never met him before. Say: I didn't know him because I had never met him before. Experience before a past moment: had never + participle.",
+  "pause": 0.0,
+  "screen": "✗ I didn't know him because I never met him before. → ✓ I didn't know him because I had never met him before.  ·  FR: Expérience avant un moment passé : had never + participe.",
+  "wrong": "I didn't know him because I never met him before.",
+  "right": "I didn't know him because I had never met him before.",
+  "why": "Experience before a past moment: had never + participle.",
+  "why_fr": "Expérience avant un moment passé : had never + participe."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: By the time we arrived, they finished dinner. Say: By the time we arrived, they had finished dinner. By the time + the earlier action in the past perfect.",
+  "pause": 0.0,
+  "screen": "✗ By the time we arrived, they finished dinner. → ✓ By the time we arrived, they had finished dinner.  ·  FR: By the time + action plus ancienne au past perfect.",
+  "wrong": "By the time we arrived, they finished dinner.",
+  "right": "By the time we arrived, they had finished dinner.",
+  "why": "By the time + the earlier action in the past perfect.",
+  "why_fr": "By the time + action plus ancienne au past perfect."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He said he has lost his job. Say: He said he had lost his job. After a reporting verb in the past, go one step back: has lost → had lost.",
+  "pause": 0.0,
+  "screen": "✗ He said he has lost his job. → ✓ He said he had lost his job.  ·  FR: Après un verbe introducteur au passé, on recule : has lost → had lost.",
+  "wrong": "He said he has lost his job.",
+  "right": "He said he had lost his job.",
+  "why": "After a reporting verb in the past, go one step back: has lost → had lost.",
+  "why_fr": "Après un verbe introducteur au passé, on recule : has lost → had lost."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the action that happened first.",
+  "pause": 0.0,
+  "screen": "1. Which happened first? — Write the action that happened first.",
+  "title": "1. Which happened first?",
+  "instruction": "Write the action that happened first."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "He had left before I called him. … He left.",
+  "pause": 4,
+  "screen": "He had left before I called him. → He left.",
+  "q": "He had left before I called him.",
+  "a": "He left."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The shop had closed when we arrived. … The shop closed.",
+  "pause": 4,
+  "screen": "The shop had closed when we arrived. → The shop closed.",
+  "q": "The shop had closed when we arrived.",
+  "a": "The shop closed."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the verb in brackets in the past perfect.",
+  "pause": 0.0,
+  "screen": "2. Complete — Put the verb in brackets in the past perfect.",
+  "title": "2. Complete",
+  "instruction": "Put the verb in brackets in the past perfect."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "When we arrived, the concert blank (start). … had started",
+  "pause": 4,
+  "screen": "When we arrived, the concert ___ (start). → had started",
+  "q": "When we arrived, the concert ___ (start).",
+  "a": "had started"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I was hungry because I blank (not / eat) all day. … hadn't eaten",
+  "pause": 4,
+  "screen": "I was hungry because I ___ (not / eat) all day. → hadn't eaten",
+  "q": "I was hungry because I ___ (not / eat) all day.",
+  "a": "hadn't eaten"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "blank you blank (meet) her before the party? … Had … met",
+  "pause": 4,
+  "screen": "___ you ___ (meet) her before the party? → Had … met",
+  "q": "___ you ___ (meet) her before the party?",
+  "a": "Had … met"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put one verb in the past simple and the other in the past perfect.",
+  "pause": 0.0,
+  "screen": "3. Past simple or past perfect? — Put one verb in the past simple and the other in the past perfect.",
+  "title": "3. Past simple or past perfect?",
+  "instruction": "Put one verb in the past simple and the other in the past perfect."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "When I (get) to the bank, it (close). … got … had closed",
+  "pause": 4,
+  "screen": "When I (get) to the bank, it (close). → got … had closed",
+  "q": "When I (get) to the bank, it (close).",
+  "a": "got … had closed"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She (be) sad because her cat (disappear). … was … had disappeared",
+  "pause": 4,
+  "screen": "She (be) sad because her cat (disappear). → was … had disappeared",
+  "q": "She (be) sad because her cat (disappear).",
+  "a": "was … had disappeared"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We (not / recognise) him because he (grow) a beard. … didn't recognise … had grown",
+  "pause": 4,
+  "screen": "We (not / recognise) him because he (grow) a beard. → didn't recognise … had grown",
+  "q": "We (not / recognise) him because he (grow) a beard.",
+  "a": "didn't recognise … had grown"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistakes — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistakes",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "When I arrived, the meeting already finished. … When I arrived, the meeting had already finished.",
+  "pause": 4,
+  "screen": "When I arrived, the meeting already finished. → When I arrived, the meeting had already finished.",
+  "q": "When I arrived, the meeting already finished.",
+  "a": "When I arrived, the meeting had already finished."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She had wrote the letter before lunch. … She had written the letter before lunch.",
+  "pause": 4,
+  "screen": "She had wrote the letter before lunch. → She had written the letter before lunch.",
+  "q": "She had wrote the letter before lunch.",
+  "a": "She had written the letter before lunch."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I had bought this car in 2019. … I bought this car in 2019.",
+  "pause": 4,
+  "screen": "I had bought this car in 2019. → I bought this car in 2019.",
+  "q": "I had bought this car in 2019.",
+  "a": "I bought this car in 2019."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Join the two sentences into one, using the word in brackets and the past perfect.",
+  "pause": 0.0,
+  "screen": "5. Join the sentences — Join the two sentences into one, using the word in brackets and the past perfect.",
+  "title": "5. Join the sentences",
+  "instruction": "Join the two sentences into one, using the word in brackets and the past perfect."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The bus left. Then we arrived. (When … already) … When we arrived, the bus had already left.",
+  "pause": 4,
+  "screen": "The bus left. Then we arrived. (When … already) → When we arrived, the bus had already left.",
+  "q": "The bus left. Then we arrived. (When … already)",
+  "a": "When we arrived, the bus had already left."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I ate poutine for the first time on that trip. (never … before) … I had never eaten poutine before that trip.",
+  "pause": 4,
+  "screen": "I ate poutine for the first time on that trip. (never … before) → I had never eaten poutine before that trip.",
+  "q": "I ate poutine for the first time on that trip. (never … before)",
+  "a": "I had never eaten poutine before that trip."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She said: “I've lost my keys.” (She told me…) … She told me (that) she had lost her keys.",
+  "pause": 4,
+  "screen": "She said: “I've lost my keys.” (She told me…) → She told me (that) she had lost her keys.",
+  "q": "She said: “I've lost my keys.” (She told me…)",
+  "a": "She told me (that) she had lost her keys."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "So, how was Geneva?",
+  "pause": 4,
+  "screen": "Malik: So, how was Geneva?",
+  "who": "Malik",
+  "line": "So, how was Geneva?",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "A disaster! When we got to the station, our train had already left.",
+  "pause": 4,
+  "screen": "Chloé: A disaster! When we got to the station, our train had already left.",
+  "who": "Chloé",
+  "line": "A disaster! When we got to the station, our train had already left.",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Oh no! Hadn't you checked the time?",
+  "pause": 4,
+  "screen": "Malik: Oh no! Hadn't you checked the time?",
+  "who": "Malik",
+  "line": "Oh no! Hadn't you checked the time?",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "We had, but the company had changed the timetable and nobody had told us.",
+  "pause": 4,
+  "screen": "Chloé: We had, but the company had changed the timetable and nobody had told us.",
+  "who": "Chloé",
+  "line": "We had, but the company had changed the timetable and nobody had told us.",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "So what did you do?",
+  "pause": 4,
+  "screen": "Malik: So what did you do?",
+  "who": "Malik",
+  "line": "So what did you do?",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "We took the next one. By the time we arrived, the museum had closed.",
+  "pause": 4,
+  "screen": "Chloé: We took the next one. By the time we arrived, the museum had closed.",
+  "who": "Chloé",
+  "line": "We took the next one. By the time we arrived, the museum had closed.",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "What a shame. Had you been to Geneva before?",
+  "pause": 4,
+  "screen": "Malik: What a shame. Had you been to Geneva before?",
+  "who": "Malik",
+  "line": "What a shame. Had you been to Geneva before?",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, never. But the lake was beautiful, so it wasn't all bad.",
+  "pause": 4,
+  "screen": "Chloé: No, never. But the lake was beautiful, so it wasn't all bad.",
+  "who": "Chloé",
+  "line": "No, never. But the lake was beautiful, so it wasn't all bad.",
+  "repeat": true,
+  "speakers": [
+   "Chloé",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. In 4–5 sentences, tell the story of a day when everything went wrong. Use the past perfect at least three times (already, never… before, by the time…). Pause the video and do it now.",
+  "pause": 20,
+  "screen": "In 4–5 sentences, tell the story of a day when everything went wrong. Use the past perfect at least three times (already, never… before, by the time…).",
+  "instruction": "In 4–5 sentences, tell the story of a day when everything went wrong. Use the past perfect at least three times (already, never… before, by the time…)."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. Last Monday was terrible. When I woke up, I realised my alarm hadn't rung. By the time I got to the station, my train had already left. When I finally arrived at work, the meeting had started. I had never felt so embarrassed before.",
+  "pause": 0.0,
+  "screen": "Example answer: Last Monday was terrible. When I woke up, I realised my alarm hadn't rung. By the time I got to the station, my train had already left. When I finally arrived at work, the meeting had started. I had never felt so embarrassed before.",
+  "text": "Last Monday was terrible. When I woke up, I realised my alarm hadn't rung. By the time I got to the station, my train had already left. When I finally arrived at work, the meeting had started. I had never felt so embarrassed before."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? When I got home, my sister had cooked dinner. … My sister cooked dinner.",
+  "pause": 2,
+  "screen": "When I got home, my sister had cooked dinner. → My sister cooked dinner.",
+  "q": "When I got home, my sister had cooked dinner.",
+  "a": "My sister cooked dinner.",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the action that happened first. I realised I had forgotten my bag. … I forgot my bag.",
+  "pause": 4,
+  "screen": "Write the action that happened first. I realised I had forgotten my bag. → I forgot my bag.",
+  "q": "I realised I had forgotten my bag.",
+  "a": "I forgot my bag.",
+  "label": "Quick check",
+  "instruction": "Write the action that happened first."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in brackets in the past perfect. She blank (never / see) the sea before that holiday. … had never seen",
+  "pause": 4,
+  "screen": "Put the verb in brackets in the past perfect. She ___ (never / see) the sea before that holiday. → had never seen",
+  "q": "She ___ (never / see) the sea before that holiday.",
+  "a": "had never seen",
+  "label": "Quick check",
+  "instruction": "Put the verb in brackets in the past perfect."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put one verb in the past simple and the other in the past perfect. By the time the taxi (arrive), we (decide) to walk home. … arrived … had decided",
+  "pause": 4,
+  "screen": "Put one verb in the past simple and the other in the past perfect. By the time the taxi (arrive), we (decide) to walk home. → arrived … had decided",
+  "q": "By the time the taxi (arrive), we (decide) to walk home.",
+  "a": "arrived … had decided",
+  "label": "Quick check",
+  "instruction": "Put one verb in the past simple and the other in the past perfect."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Form: had + past participle, the same for every subject; contraction 'd. Use: the earlier of two past actions (the “past of the past”). Signals: already, just, never… before, by the time, by + time, after, before. No past perfect for a single dated fact or a story told in order: use the past simple. Past perfect continuous (had been + -ing): duration up to a past moment.",
+  "pause": 0.0,
+  "screen": "Form: had + past participle, the same for every subject; contraction 'd. · Use: the earlier of two past actions (the “past of the past”). · Signals: already, just, never… before, by the time, by + time, after, before. · No past perfect for a single dated fact or a story told in order: use the past simple. · Past perfect continuous (had been + -ing): duration up to a past moment.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Form: had + past participle, the same for every subject; contraction 'd.",
+   "Use: the earlier of two past actions (the “past of the past”).",
+   "Signals: already, just, never… before, by the time, by + time, after, before.",
+   "No past perfect for a single dated fact or a story told in order: use the past simple.",
+   "Past perfect continuous (had been + -ing): duration up to a past moment."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: “Will” or “be going to”?. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: B1-094 “Will” or “be going to”?",
+  "key": "b1-093",
+  "next_key": "B1-094",
+  "next_title": "“Will” or “be going to”?"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

@@ -1,0 +1,1228 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Are you ready for Saturday? Have you had your dress made yet? Almost. The tailor is finishing it today, but I need to have the sleeves shortened. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Clarisse: Are you ready for Saturday? Have you had your dress made yet? / Nadège: Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "lines": [
+   [
+    "Clarisse",
+    "Are you ready for Saturday? Have you had your dress made yet?"
+   ],
+   [
+    "Nadège",
+    "Almost. The tailor is finishing it today, but I need to have the sleeves shortened."
+   ]
+  ],
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ],
+  "context": "In Yaoundé, two friends, Nadège and Clarisse, are getting ready for the wedding of Nadège's brother on Saturday."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The causative: “have / get something done”. When someone else does a job for you (a haircut, a car repair, a new kitchen), or when something bad happens to you (a stolen phone), English uses “have / get + object + past participle”. It is an everyday structure that learners often avoid or get wrong.",
+  "pause": 0.0,
+  "screen": "B2 · 153 — The causative: “have / get something done”  ·  FR: Le causatif « have / get something done »",
+  "level": "B2",
+  "num": "153",
+  "title": "The causative: “have / get something done”",
+  "title_fr": "Le causatif « have / get something done »",
+  "intro": "When someone else does a job for you (a haircut, a car repair, a new kitchen), or when something bad happens to you (a stolen phone), English uses “have / get + object + past participle”. It is an everyday structure that learners often avoid or get wrong."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Make “have something done” in all tenses, with questions and negatives. Understand the difference between “I cut my hair” (I did it) and “I had my hair cut” (someone did it for me). Use “get something done”, which is more informal, and understand its idea of effort (“get the job done”). Talk about a bad experience: “I had my phone stolen”.",
+  "pause": 0.0,
+  "screen": "Make “have something done” in all tenses, with questions and negatives. · Understand the difference between “I cut my hair” (I did it) and “I had my hair cut” (someone did it for me). · Use “get something done”, which is more informal, and understand its idea of effort (“get the job done”). · Talk about a bad experience: “I had my phone stolen”.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Make “have something done” in all tenses, with questions and negatives.",
+   "Understand the difference between “I cut my hair” (I did it) and “I had my hair cut” (someone did it for me).",
+   "Use “get something done”, which is more informal, and understand its idea of effort (“get the job done”).",
+   "Talk about a bad experience: “I had my phone stolen”."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Say if the person did the action themselves or if someone else did it for them. I cut my hair last night. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "I cut my hair last night. → ?",
+  "q": "I cut my hair last night.",
+  "a": "Myself.",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Say if the person did the action themselves or if someone else did it for them."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "In Yaoundé, two friends, Nadège and Clarisse, are getting ready for the wedding of Nadège's brother on Saturday. Listen.",
+  "pause": 0.0,
+  "screen": "In Yaoundé, two friends, Nadège and Clarisse, are getting ready for the wedding of Nadège's brother on Saturday.",
+  "text": "In Yaoundé, two friends, Nadège and Clarisse, are getting ready for the wedding of Nadège's brother on Saturday."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Are you ready for Saturday? Have you had your dress made yet?",
+  "pause": 0.0,
+  "screen": "Clarisse: Are you ready for Saturday? Have you had your dress made yet?",
+  "who": "Clarisse",
+  "line": "Are you ready for Saturday? Have you had your dress made yet?",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "pause": 0.0,
+  "screen": "Nadège: Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "who": "Nadège",
+  "line": "Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "And your hair? Are you doing it yourself?",
+  "pause": 0.0,
+  "screen": "Clarisse: And your hair? Are you doing it yourself?",
+  "who": "Clarisse",
+  "line": "And your hair? Are you doing it yourself?",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No way! I'm having it braided on Friday at a salon in Bastos.",
+  "pause": 0.0,
+  "screen": "Nadège: No way! I'm having it braided on Friday at a salon in Bastos.",
+  "who": "Nadège",
+  "line": "No way! I'm having it braided on Friday at a salon in Bastos.",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "pause": 0.0,
+  "screen": "Clarisse: Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "who": "Clarisse",
+  "line": "Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "pause": 0.0,
+  "screen": "Nadège: That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "who": "Nadège",
+  "line": "That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Last time you had your camera stolen, didn't you?",
+  "pause": 0.0,
+  "screen": "Clarisse: Last time you had your camera stolen, didn't you?",
+  "who": "Clarisse",
+  "line": "Last time you had your camera stolen, didn't you?",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Exactly. So this year, I'm just going to dance!",
+  "pause": 0.0,
+  "screen": "Nadège: Exactly. So this year, I'm just going to dance!",
+  "who": "Nadège",
+  "line": "Exactly. So this year, I'm just going to dance!",
+  "repeat": false,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. have / get + object + past participle (+ by + person)",
+  "pause": 0.0,
+  "screen": "have / get + object + past participle (+ by + person)",
+  "text": "have / get + object + past participle (+ by + person)"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The word order is fixed: have + the thing + the past participle. “I had my car repaired.” The object always comes between “have” and the participle. Here “have” is a normal main verb: it changes for every tense, uses “do / does / did” in questions and negatives, and does not contract. You cannot say “I'd my car repaired”. To say who did the work, add “by”: “We had the house painted by a local company.”",
+  "pause": 0.0,
+  "screen": "Form: have + object + past participle  ·  FR: La forme : have + objet + participe passé",
+  "heading": "Form: have + object + past participle",
+  "heading_fr": "La forme : have + objet + participe passé",
+  "body": [
+   "The word order is fixed: have + the thing + the past participle. “I had my car repaired.” The object always comes between “have” and the participle.",
+   "Here “have” is a normal main verb: it changes for every tense, uses “do / does / did” in questions and negatives, and does not contract. You cannot say “I'd my car repaired”.",
+   "To say who did the work, add “by”: “We had the house painted by a local company.”"
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Present simple. Example: I have my hair cut every month. Meaning: a regular service.",
+  "pause": 0.0,
+  "screen": "Present simple – I have my hair cut every month. – a regular service",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Present simple",
+   "I have my hair cut every month.",
+   "a regular service"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Present continuous. Example: We're having the kitchen painted. Meaning: work in progress now.",
+  "pause": 0.0,
+  "screen": "Present continuous – We're having the kitchen painted. – work in progress now",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Present continuous",
+   "We're having the kitchen painted.",
+   "work in progress now"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Past simple. Example: She had her phone repaired. Meaning: finished in the past.",
+  "pause": 0.0,
+  "screen": "Past simple – She had her phone repaired. – finished in the past",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Past simple",
+   "She had her phone repaired.",
+   "finished in the past"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Present perfect. Example: Have you had your eyes tested?. Meaning: at any time up to now.",
+  "pause": 0.0,
+  "screen": "Present perfect – Have you had your eyes tested? – at any time up to now",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Present perfect",
+   "Have you had your eyes tested?",
+   "at any time up to now"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Be going to. Example: I'm going to have my suit cleaned. Meaning: a plan.",
+  "pause": 0.0,
+  "screen": "Be going to – I'm going to have my suit cleaned. – a plan",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Be going to",
+   "I'm going to have my suit cleaned.",
+   "a plan"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Modal. Example: You should have your brakes checked. Meaning: advice.",
+  "pause": 0.0,
+  "screen": "Modal – You should have your brakes checked. – advice",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Modal",
+   "You should have your brakes checked.",
+   "advice"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Tense: Negative. Example: I didn't have the car washed. Meaning: did + not + have.",
+  "pause": 0.0,
+  "screen": "Negative – I didn't have the car washed. – did + not + have",
+  "heads": [
+   "Tense",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "Negative",
+   "I didn't have the car washed.",
+   "did + not + have"
+  ],
+  "heading": "Form: have + object + past participle"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "This is the key difference. “I cut my hair” means I used the scissors myself. “I had my hair cut” means I went to the hairdresser's. Some languages say “make + verb” for this idea (for example French “faire réparer”). In English, “I made repair my car” is impossible. We use this structure all the time for services: hairdressers, mechanics, tailors, dry cleaners, plumbers, doctors, opticians, photographers.",
+  "pause": 0.0,
+  "screen": "Doing it yourself or having it done?  ·  FR: Faire soi-même ou faire faire ?",
+  "heading": "Doing it yourself or having it done?",
+  "heading_fr": "Faire soi-même ou faire faire ?",
+  "body": [
+   "This is the key difference. “I cut my hair” means I used the scissors myself. “I had my hair cut” means I went to the hairdresser's.",
+   "Some languages say “make + verb” for this idea (for example French “faire réparer”). In English, “I made repair my car” is impossible.",
+   "We use this structure all the time for services: hairdressers, mechanics, tailors, dry cleaners, plumbers, doctors, opticians, photographers."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I repaired my bike. / I had my bike repaired.",
+  "pause": 3,
+  "screen": "I repaired my bike. / I had my bike repaired.  ·  I did it myself. / Someone did it for me.",
+  "sentence": "I repaired my bike. / I had my bike repaired.",
+  "note": "I did it myself. / Someone did it for me."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She's having a dress made for the wedding.",
+  "pause": 3,
+  "screen": "She's having a dress made for the wedding.  ·  A tailor is making it.",
+  "sentence": "She's having a dress made for the wedding.",
+  "note": "A tailor is making it."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "We had solar panels installed last year.",
+  "pause": 3,
+  "screen": "We had solar panels installed last year.  ·  Technicians installed them.",
+  "sentence": "We had solar panels installed last year.",
+  "note": "Technicians installed them."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Where do you have your suits dry-cleaned?",
+  "pause": 3,
+  "screen": "Where do you have your suits dry-cleaned?  ·  A question with do + have.",
+  "sentence": "Where do you have your suits dry-cleaned?",
+  "note": "A question with do + have."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "“Get + object + past participle” has the same meaning as “have”, but it is more common in speech and messages: “I need to get my phone fixed.” “Get” often adds an idea of effort, urgency or a result to achieve: “I must get this report finished by Friday.” Here, the speaker may do the work personally. In the imperative, we prefer “get”: “Get your eyes tested!” American English: in the present perfect, Americans say “I've gotten my car fixed”; in British English, “I've got my car fixed” or, more often, “I've had my car fixed”.",
+  "pause": 0.0,
+  "screen": "“Get something done”: more informal  ·  FR: « Get something done » : plus familier",
+  "heading": "“Get something done”: more informal",
+  "heading_fr": "« Get something done » : plus familier",
+  "body": [
+   "“Get + object + past participle” has the same meaning as “have”, but it is more common in speech and messages: “I need to get my phone fixed.”",
+   "“Get” often adds an idea of effort, urgency or a result to achieve: “I must get this report finished by Friday.” Here, the speaker may do the work personally.",
+   "In the imperative, we prefer “get”: “Get your eyes tested!”",
+   "American English: in the present perfect, Americans say “I've gotten my car fixed”; in British English, “I've got my car fixed” or, more often, “I've had my car fixed”."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'll get the tickets printed this afternoon.",
+  "pause": 3,
+  "screen": "I'll get the tickets printed this afternoon.  ·  Someone will print them, or I will make sure it happens.",
+  "sentence": "I'll get the tickets printed this afternoon.",
+  "note": "Someone will print them, or I will make sure it happens."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Let's get this job done and go home.",
+  "pause": 3,
+  "screen": "Let's get this job done and go home.  ·  Effort and result: let's finish it.",
+  "sentence": "Let's get this job done and go home.",
+  "note": "Effort and result: let's finish it."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "You should get that cough checked by a doctor.",
+  "pause": 3,
+  "screen": "You should get that cough checked by a doctor.  ·  Advice.",
+  "sentence": "You should get that cough checked by a doctor.",
+  "note": "Advice."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The same structure can describe something unpleasant that happened to you, which you did not ask for. You can also use a simple passive: “My wallet was stolen.” The “have” structure puts the focus on the person who suffered. With “get”, you also hear “He got his nose broken in a fight” in informal speech.",
+  "pause": 0.0,
+  "screen": "A bad experience: “I had my wallet stolen”  ·  FR: Une mauvaise expérience : « I had my wallet stolen »",
+  "heading": "A bad experience: “I had my wallet stolen”",
+  "heading_fr": "Une mauvaise expérience : « I had my wallet stolen »",
+  "body": [
+   "The same structure can describe something unpleasant that happened to you, which you did not ask for.",
+   "You can also use a simple passive: “My wallet was stolen.” The “have” structure puts the focus on the person who suffered.",
+   "With “get”, you also hear “He got his nose broken in a fight” in informal speech."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I had my wallet stolen at the market.",
+  "pause": 3,
+  "screen": "I had my wallet stolen at the market.  ·  Someone stole it; I was the victim.",
+  "sentence": "I had my wallet stolen at the market.",
+  "note": "Someone stole it; I was the victim."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They had their house broken into while they were on holiday.",
+  "pause": 3,
+  "screen": "They had their house broken into while they were on holiday.  ·  Burglars entered their house.",
+  "sentence": "They had their house broken into while they were on holiday.",
+  "note": "Burglars entered their house."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She had her flight cancelled at the last minute.",
+  "pause": 3,
+  "screen": "She had her flight cancelled at the last minute.  ·  The airline cancelled it.",
+  "sentence": "She had her flight cancelled at the last minute.",
+  "note": "The airline cancelled it."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "When you name the person who does the action, the structure changes: “have + person + base form” or “get + person + to-infinitive”. “I had the mechanic check the brakes.” “I got my brother to help me.” These patterns are studied in lesson 186. Watch the word order: “I had cut my hair” is a past perfect (I had cut it myself). “I had my hair cut” is the causative.",
+  "pause": 0.0,
+  "screen": "Don't confuse it with similar structures  ·  FR: Ne pas confondre avec les structures voisines",
+  "heading": "Don't confuse it with similar structures",
+  "heading_fr": "Ne pas confondre avec les structures voisines",
+  "body": [
+   "When you name the person who does the action, the structure changes: “have + person + base form” or “get + person + to-infinitive”. “I had the mechanic check the brakes.” “I got my brother to help me.” These patterns are studied in lesson 186.",
+   "Watch the word order: “I had cut my hair” is a past perfect (I had cut it myself). “I had my hair cut” is the causative."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Structure: have + thing + past participle. Example: I had my laptop repaired. Meaning: Someone repaired it for me.",
+  "pause": 0.0,
+  "screen": "have + thing + past participle – I had my laptop repaired. – Someone repaired it for me.",
+  "heads": [
+   "Structure",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "have + thing + past participle",
+   "I had my laptop repaired.",
+   "Someone repaired it for me."
+  ],
+  "heading": "Don't confuse it with similar structures"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Structure: get + thing + past participle. Example: I got my laptop repaired. Meaning: Same meaning, more informal.",
+  "pause": 0.0,
+  "screen": "get + thing + past participle – I got my laptop repaired. – Same meaning, more informal.",
+  "heads": [
+   "Structure",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "get + thing + past participle",
+   "I got my laptop repaired.",
+   "Same meaning, more informal."
+  ],
+  "heading": "Don't confuse it with similar structures"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Structure: have + person + base form. Example: I had a technician repair it. Meaning: I arranged for a technician to do it.",
+  "pause": 0.0,
+  "screen": "have + person + base form – I had a technician repair it. – I arranged for a technician to do it.",
+  "heads": [
+   "Structure",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "have + person + base form",
+   "I had a technician repair it.",
+   "I arranged for a technician to do it."
+  ],
+  "heading": "Don't confuse it with similar structures"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Structure: get + person + to-infinitive. Example: I got my cousin to repair it. Meaning: I persuaded my cousin to do it.",
+  "pause": 0.0,
+  "screen": "get + person + to-infinitive – I got my cousin to repair it. – I persuaded my cousin to do it.",
+  "heads": [
+   "Structure",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "get + person + to-infinitive",
+   "I got my cousin to repair it.",
+   "I persuaded my cousin to do it."
+  ],
+  "heading": "Don't confuse it with similar structures"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Structure: had + past participle (past perfect). Example: I had repaired it myself. Meaning: I did it myself, before another past moment.",
+  "pause": 0.0,
+  "screen": "had + past participle (past perfect) – I had repaired it myself. – I did it myself, before another past moment.",
+  "heads": [
+   "Structure",
+   "Example",
+   "Meaning"
+  ],
+  "cells": [
+   "had + past participle (past perfect)",
+   "I had repaired it myself.",
+   "I did it myself, before another past moment."
+  ],
+  "heading": "Don't confuse it with similar structures"
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "hairdresser. a person who cuts and styles hair (the hairdresser's = the shop). I'm going to the hairdresser's on Friday.",
+  "pause": 1,
+  "screen": "hairdresser — a person who cuts and styles hair (the hairdresser's = the shop)  ·  FR: coiffeur, coiffeuse (the hairdresser's = le salon)",
+  "word": "hairdresser",
+  "definition": "a person who cuts and styles hair (the hairdresser's = the shop)",
+  "example": "I'm going to the hairdresser's on Friday.",
+  "fr": "coiffeur, coiffeuse (the hairdresser's = le salon)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "tailor. a person who makes or repairs clothes. He had his suit made by a tailor.",
+  "pause": 1,
+  "screen": "tailor — a person who makes or repairs clothes  ·  FR: tailleur, couturier (sur mesure)",
+  "word": "tailor",
+  "definition": "a person who makes or repairs clothes",
+  "example": "He had his suit made by a tailor.",
+  "fr": "tailleur, couturier (sur mesure)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "dry-clean. to clean clothes with chemicals, not water. This jacket must be dry-cleaned.",
+  "pause": 1,
+  "screen": "dry-clean — to clean clothes with chemicals, not water  ·  FR: nettoyer à sec",
+  "word": "dry-clean",
+  "definition": "to clean clothes with chemicals, not water",
+  "example": "This jacket must be dry-cleaned.",
+  "fr": "nettoyer à sec"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "service. to check and repair a car or machine. I have my car serviced once a year.",
+  "pause": 1,
+  "screen": "service — to check and repair a car or machine  ·  FR: faire la révision (d'une voiture, d'une machine)",
+  "word": "service",
+  "definition": "to check and repair a car or machine",
+  "example": "I have my car serviced once a year.",
+  "fr": "faire la révision (d'une voiture, d'une machine)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "install. to put equipment in place so it works. We had a new boiler installed.",
+  "pause": 1,
+  "screen": "install — to put equipment in place so it works  ·  FR: installer",
+  "word": "install",
+  "definition": "to put equipment in place so it works",
+  "example": "We had a new boiler installed.",
+  "fr": "installer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "renovate. to repair and improve an old building. They're having their flat renovated.",
+  "pause": 1,
+  "screen": "renovate — to repair and improve an old building  ·  FR: rénover",
+  "word": "renovate",
+  "definition": "to repair and improve an old building",
+  "example": "They're having their flat renovated.",
+  "fr": "rénover"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "deliver. to bring goods to a place. We had the sofa delivered on Monday.",
+  "pause": 1,
+  "screen": "deliver — to bring goods to a place  ·  FR: livrer",
+  "word": "deliver",
+  "definition": "to bring goods to a place",
+  "example": "We had the sofa delivered on Monday.",
+  "fr": "livrer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "fix. to repair (informal). I need to get my phone screen fixed.",
+  "pause": 1,
+  "screen": "fix — to repair (informal)  ·  FR: réparer (familier)",
+  "word": "fix",
+  "definition": "to repair (informal)",
+  "example": "I need to get my phone screen fixed.",
+  "fr": "réparer (familier)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "alter. to change clothes so they fit better; to change. I had my trousers altered.",
+  "pause": 1,
+  "screen": "alter — to change clothes so they fit better; to change  ·  FR: retoucher (un vêtement), modifier",
+  "word": "alter",
+  "definition": "to change clothes so they fit better; to change",
+  "example": "I had my trousers altered.",
+  "fr": "retoucher (un vêtement), modifier"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "plumber. a person who repairs water pipes, taps, toilets. We had a plumber repair the leak.",
+  "pause": 1,
+  "screen": "plumber — a person who repairs water pipes, taps, toilets  ·  FR: plombier, plombière",
+  "word": "plumber",
+  "definition": "a person who repairs water pipes, taps, toilets",
+  "example": "We had a plumber repair the leak.",
+  "fr": "plombier, plombière"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Here “have” is a full verb: it is not reduced to 'd or 've. “I had my car washed”: /aɪ hæd maɪ ˈkɑː wɒʃt/.",
+  "pause": 3,
+  "screen": "Here “have” is a full verb: it is not reduced to 'd or 've. “I had my car washed”: /aɪ hæd maɪ ˈkɑː wɒʃt/.",
+  "text": "Here “have” is a full verb: it is not reduced to 'd or 've. “I had my car washed”: /aɪ hæd maɪ ˈkɑː wɒʃt/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "The main stress usually falls on the last word that carries new information: “I had my car SERviced”, “I'm having my HAIR cut” when “cut” is obvious.",
+  "pause": 3,
+  "screen": "The main stress usually falls on the last word that carries new information: “I had my car SERviced”, “I'm having my HAIR cut” when “cut” is obvious.",
+  "text": "The main stress usually falls on the last word that carries new information: “I had my car SERviced”, “I'm having my HAIR cut” when “cut” is obvious."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Past participles in -ed follow the usual rule: washed /wɒʃt/, cleaned /kliːnd/, painted /ˈpeɪntɪd/.",
+  "pause": 3,
+  "screen": "Past participles in -ed follow the usual rule: washed /wɒʃt/, cleaned /kliːnd/, painted /ˈpeɪntɪd/.",
+  "text": "Past participles in -ed follow the usual rule: washed /wɒʃt/, cleaned /kliːnd/, painted /ˈpeɪntɪd/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“cut”, “done” and “made” are irregular: cut /kʌt/ (same as the base form), done /dʌn/, made /meɪd/.",
+  "pause": 3,
+  "screen": "“cut”, “done” and “made” are irregular: cut /kʌt/ (same as the base form), done /dʌn/, made /meɪd/.",
+  "text": "“cut”, “done” and “made” are irregular: cut /kʌt/ (same as the base form), done /dʌn/, made /meɪd/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“hairdresser's” is /ˈheədresəz/: it means the hairdresser's shop.",
+  "pause": 3,
+  "screen": "“hairdresser's” is /ˈheədresəz/: it means the hairdresser's shop.",
+  "text": "“hairdresser's” is /ˈheədresəz/: it means the hairdresser's shop."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I made repair my car. Say: I had (got) my car repaired. English does not use “make + verb” for services.",
+  "pause": 0.0,
+  "screen": "✗ I made repair my car. → ✓ I had (got) my car repaired.  ·  FR: « Faire réparer » ne se traduit pas par « make repair ».",
+  "wrong": "I made repair my car.",
+  "right": "I had (got) my car repaired.",
+  "why": "English does not use “make + verb” for services.",
+  "why_fr": "« Faire réparer » ne se traduit pas par « make repair »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I cut my hair at the hairdresser's. Say: I had my hair cut at the hairdresser's. If someone else does it, use the causative.",
+  "pause": 0.0,
+  "screen": "✗ I cut my hair at the hairdresser's. → ✓ I had my hair cut at the hairdresser's.  ·  FR: Si quelqu'un d'autre le fait, il faut le causatif.",
+  "wrong": "I cut my hair at the hairdresser's.",
+  "right": "I had my hair cut at the hairdresser's.",
+  "why": "If someone else does it, use the causative.",
+  "why_fr": "Si quelqu'un d'autre le fait, il faut le causatif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She had cut her hair yesterday at the salon. Say: She had her hair cut yesterday at the salon. The object goes between “have” and the participle.",
+  "pause": 0.0,
+  "screen": "✗ She had cut her hair yesterday at the salon. → ✓ She had her hair cut yesterday at the salon.  ·  FR: L'objet se place entre « have » et le participe.",
+  "wrong": "She had cut her hair yesterday at the salon.",
+  "right": "She had her hair cut yesterday at the salon.",
+  "why": "The object goes between “have” and the participle.",
+  "why_fr": "L'objet se place entre « have » et le participe."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Did you had your passport renewed? Say: Did you have your passport renewed? After “did”, use the base form “have”.",
+  "pause": 0.0,
+  "screen": "✗ Did you had your passport renewed? → ✓ Did you have your passport renewed?  ·  FR: Après « did », la base verbale « have ».",
+  "wrong": "Did you had your passport renewed?",
+  "right": "Did you have your passport renewed?",
+  "why": "After “did”, use the base form “have”.",
+  "why_fr": "Après « did », la base verbale « have »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'd my nails done this morning. Say: I had my nails done this morning. Causative “have” does not contract.",
+  "pause": 0.0,
+  "screen": "✗ I'd my nails done this morning. → ✓ I had my nails done this morning.  ·  FR: Le « have » causatif ne se contracte pas.",
+  "wrong": "I'd my nails done this morning.",
+  "right": "I had my nails done this morning.",
+  "why": "Causative “have” does not contract.",
+  "why_fr": "Le « have » causatif ne se contracte pas."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I had stolen my wallet. Say: I had my wallet stolen. “I had stolen my wallet” means I stole my own wallet!",
+  "pause": 0.0,
+  "screen": "✗ I had stolen my wallet. → ✓ I had my wallet stolen.  ·  FR: « I had stolen my wallet » voudrait dire que j'avais volé mon propre portefeuille !",
+  "wrong": "I had stolen my wallet.",
+  "right": "I had my wallet stolen.",
+  "why": "“I had stolen my wallet” means I stole my own wallet!",
+  "why_fr": "« I had stolen my wallet » voudrait dire que j'avais volé mon propre portefeuille !"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: We're going to have cleaned the carpets. Say: We're going to have the carpets cleaned. Always: have + object + participle.",
+  "pause": 0.0,
+  "screen": "✗ We're going to have cleaned the carpets. → ✓ We're going to have the carpets cleaned.  ·  FR: Toujours : have + objet + participe.",
+  "wrong": "We're going to have cleaned the carpets.",
+  "right": "We're going to have the carpets cleaned.",
+  "why": "Always: have + object + participle.",
+  "why_fr": "Toujours : have + objet + participe."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Say if the person did the action themselves or if someone else did it for them.",
+  "pause": 0.0,
+  "screen": "1. Who does the action? — Say if the person did the action themselves or if someone else did it for them.",
+  "title": "1. Who does the action?",
+  "instruction": "Say if the person did the action themselves or if someone else did it for them."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I had my hair cut last night. … Someone else (a hairdresser).",
+  "pause": 4,
+  "screen": "I had my hair cut last night. → Someone else (a hairdresser).",
+  "q": "I had my hair cut last night.",
+  "a": "Someone else (a hairdresser)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She's having her kitchen painted. … Someone else (painters).",
+  "pause": 4,
+  "screen": "She's having her kitchen painted. → Someone else (painters).",
+  "q": "She's having her kitchen painted.",
+  "a": "Someone else (painters)."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Complete with “have” in the right tense + object + past participle.",
+  "pause": 0.0,
+  "screen": "2. Complete — Complete with “have” in the right tense + object + past participle.",
+  "title": "2. Complete",
+  "instruction": "Complete with “have” in the right tense + object + past participle."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My car is making a strange noise. I need to blank (it / check). … have it checked (or get it checked)",
+  "pause": 4,
+  "screen": "My car is making a strange noise. I need to ___ (it / check). → have it checked (or get it checked)",
+  "q": "My car is making a strange noise. I need to ___ (it / check).",
+  "a": "have it checked (or get it checked)"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Last week we blank (our house / paint). … had our house painted",
+  "pause": 4,
+  "screen": "Last week we ___ (our house / paint). → had our house painted",
+  "q": "Last week we ___ (our house / paint).",
+  "a": "had our house painted"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She blank (her nails / do) every two weeks. … has her nails done",
+  "pause": 4,
+  "screen": "She ___ (her nails / do) every two weeks. → has her nails done",
+  "q": "She ___ (her nails / do) every two weeks.",
+  "a": "has her nails done"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite with “have something done”, starting with the word given.",
+  "pause": 0.0,
+  "screen": "3. Transform — Rewrite with “have something done”, starting with the word given.",
+  "title": "3. Transform",
+  "instruction": "Rewrite with “have something done”, starting with the word given."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "A mechanic services my car every year. (I…) … I have my car serviced every year.",
+  "pause": 4,
+  "screen": "A mechanic services my car every year. (I…) → I have my car serviced every year.",
+  "q": "A mechanic services my car every year. (I…)",
+  "a": "I have my car serviced every year."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The optician tested my eyes yesterday. (I…) … I had my eyes tested yesterday.",
+  "pause": 4,
+  "screen": "The optician tested my eyes yesterday. (I…) → I had my eyes tested yesterday.",
+  "q": "The optician tested my eyes yesterday. (I…)",
+  "a": "I had my eyes tested yesterday."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Someone stole Paul's phone on the bus. (Paul…) … Paul had his phone stolen on the bus.",
+  "pause": 4,
+  "screen": "Someone stole Paul's phone on the bus. (Paul…) → Paul had his phone stolen on the bus.",
+  "q": "Someone stole Paul's phone on the bus. (Paul…)",
+  "a": "Paul had his phone stolen on the bus."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistakes — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistakes",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I made repair my laptop. … I had (got) my laptop repaired.",
+  "pause": 4,
+  "screen": "I made repair my laptop. → I had (got) my laptop repaired.",
+  "q": "I made repair my laptop.",
+  "a": "I had (got) my laptop repaired."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She had cut her hair yesterday at the salon. … She had her hair cut yesterday at the salon.",
+  "pause": 4,
+  "screen": "She had cut her hair yesterday at the salon. → She had her hair cut yesterday at the salon.",
+  "q": "She had cut her hair yesterday at the salon.",
+  "a": "She had her hair cut yesterday at the salon."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Did you had your passport renewed? … Did you have your passport renewed?",
+  "pause": 4,
+  "screen": "Did you had your passport renewed? → Did you have your passport renewed?",
+  "q": "Did you had your passport renewed?",
+  "a": "Did you have your passport renewed?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Give advice with “You should have / get + it / them + past participle”.",
+  "pause": 0.0,
+  "screen": "5. Give advice — Give advice with “You should have / get + it / them + past participle”.",
+  "title": "5. Give advice",
+  "instruction": "Give advice with “You should have / get + it / them + past participle”."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My jacket is too big. … You should have (get) it altered.",
+  "pause": 4,
+  "screen": "My jacket is too big. → You should have (get) it altered.",
+  "q": "My jacket is too big.",
+  "a": "You should have (get) it altered."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My shower is leaking. … You should have (get) it repaired (fixed).",
+  "pause": 4,
+  "screen": "My shower is leaking. → You should have (get) it repaired (fixed).",
+  "q": "My shower is leaking.",
+  "a": "You should have (get) it repaired (fixed)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I can't read the board in class. … You should have (get) your eyes tested.",
+  "pause": 4,
+  "screen": "I can't read the board in class. → You should have (get) your eyes tested.",
+  "q": "I can't read the board in class.",
+  "a": "You should have (get) your eyes tested."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Are you ready for Saturday? Have you had your dress made yet?",
+  "pause": 4,
+  "screen": "Clarisse: Are you ready for Saturday? Have you had your dress made yet?",
+  "who": "Clarisse",
+  "line": "Are you ready for Saturday? Have you had your dress made yet?",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "pause": 4,
+  "screen": "Nadège: Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "who": "Nadège",
+  "line": "Almost. The tailor is finishing it today, but I need to have the sleeves shortened.",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "And your hair? Are you doing it yourself?",
+  "pause": 4,
+  "screen": "Clarisse: And your hair? Are you doing it yourself?",
+  "who": "Clarisse",
+  "line": "And your hair? Are you doing it yourself?",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No way! I'm having it braided on Friday at a salon in Bastos.",
+  "pause": 4,
+  "screen": "Nadège: No way! I'm having it braided on Friday at a salon in Bastos.",
+  "who": "Nadège",
+  "line": "No way! I'm having it braided on Friday at a salon in Bastos.",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "pause": 4,
+  "screen": "Clarisse: Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "who": "Clarisse",
+  "line": "Good idea. My brother wants to get his car washed and decorated for the couple.",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "pause": 4,
+  "screen": "Nadège: That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "who": "Nadège",
+  "line": "That's kind. Oh, and we're having the photos taken by a professional this time.",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Last time you had your camera stolen, didn't you?",
+  "pause": 4,
+  "screen": "Clarisse: Last time you had your camera stolen, didn't you?",
+  "who": "Clarisse",
+  "line": "Last time you had your camera stolen, didn't you?",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Exactly. So this year, I'm just going to dance!",
+  "pause": 4,
+  "screen": "Nadège: Exactly. So this year, I'm just going to dance!",
+  "who": "Nadège",
+  "line": "Exactly. So this year, I'm just going to dance!",
+  "repeat": true,
+  "speakers": [
+   "Clarisse",
+   "Nadège"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. In 4 sentences, describe a service you pay for regularly, something you had done for you recently, and something you are going to have done soon. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "In 4 sentences, describe a service you pay for regularly, something you had done for you recently, and something you are going to have done soon.",
+  "instruction": "In 4 sentences, describe a service you pay for regularly, something you had done for you recently, and something you are going to have done soon."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. I have my hair cut every three weeks at a small salon near my office. Last month I had my car serviced and the tyres changed. I'm going to have my glasses repaired because one arm is broken. I'd also like to get my flat painted before the summer.",
+  "pause": 0.0,
+  "screen": "Example answer: I have my hair cut every three weeks at a small salon near my office. Last month I had my car serviced and the tyres changed. I'm going to have my glasses repaired because one arm is broken. I'd also like to get my flat painted before the summer.",
+  "text": "I have my hair cut every three weeks at a small salon near my office. Last month I had my car serviced and the tyres changed. I'm going to have my glasses repaired because one arm is broken. I'd also like to get my flat painted before the summer."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? I cut my hair last night. … Myself.",
+  "pause": 2,
+  "screen": "I cut my hair last night. → Myself.",
+  "q": "I cut my hair last night.",
+  "a": "Myself.",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Say if the person did the action themselves or if someone else did it for them. He had repaired his bike before the race. … Himself (past perfect, not a causative).",
+  "pause": 4,
+  "screen": "Say if the person did the action themselves or if someone else did it for them. He had repaired his bike before the race. → Himself (past perfect, not a causative).",
+  "q": "He had repaired his bike before the race.",
+  "a": "Himself (past perfect, not a causative).",
+  "label": "Quick check",
+  "instruction": "Say if the person did the action themselves or if someone else did it for them."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Complete with “have” in the right tense + object + past participle. I'm blank (a suit / make) by a tailor in Douala at the moment. … having a suit made",
+  "pause": 4,
+  "screen": "Complete with “have” in the right tense + object + past participle. I'm ___ (a suit / make) by a tailor in Douala at the moment. → having a suit made",
+  "q": "I'm ___ (a suit / make) by a tailor in Douala at the moment.",
+  "a": "having a suit made",
+  "label": "Quick check",
+  "instruction": "Complete with “have” in the right tense + object + past participle."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Rewrite with “have something done”, starting with the word given. A photographer is going to take our wedding photos. (We…) … We're going to have our wedding photos taken.",
+  "pause": 4,
+  "screen": "Rewrite with “have something done”, starting with the word given. A photographer is going to take our wedding photos. (We…) → We're going to have our wedding photos taken.",
+  "q": "A photographer is going to take our wedding photos. (We…)",
+  "a": "We're going to have our wedding photos taken.",
+  "label": "Quick check",
+  "instruction": "Rewrite with “have something done”, starting with the word given."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. have / get + object + past participle = someone else does the job for you. I cut my hair (myself) is not I had my hair cut (at the hairdresser's). Never “make repair”. “have” changes normally, uses do / did and does not contract. “get” is more informal and can add an idea of effort: get the job done. “I had my phone stolen” = someone stole my phone.",
+  "pause": 0.0,
+  "screen": "have / get + object + past participle = someone else does the job for you. · I cut my hair (myself) is not I had my hair cut (at the hairdresser's). Never “make repair”. · “have” changes normally, uses do / did and does not contract. · “get” is more informal and can add an idea of effort: get the job done. · “I had my phone stolen” = someone stole my phone.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "have / get + object + past participle = someone else does the job for you.",
+   "I cut my hair (myself) is not I had my hair cut (at the hairdresser's). Never “make repair”.",
+   "“have” changes normally, uses do / did and does not contract.",
+   "“get” is more informal and can add an idea of effort: get the job done.",
+   "“I had my phone stolen” = someone stole my phone."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Reported speech. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: B2-154 Reported speech",
+  "key": "b2-153",
+  "next_key": "B2-154",
+  "next_title": "Reported speech"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

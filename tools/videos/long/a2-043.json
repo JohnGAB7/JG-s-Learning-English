@@ -1,0 +1,1234 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Can you tell me what happened? Yes. I was waiting at the bus stop on Rue de Fer. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Officer: Can you tell me what happened? / Léa: Yes. I was waiting at the bus stop on Rue de Fer.",
+  "lines": [
+   [
+    "Officer",
+    "Can you tell me what happened?"
+   ],
+   [
+    "Léa",
+    "Yes. I was waiting at the bus stop on Rue de Fer."
+   ]
+  ],
+  "speakers": [
+   "Léa",
+   "Officer"
+  ],
+  "context": "At a police station in Namur, an officer asks a witness about a small bike accident."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The past continuous. The past continuous describes an action in progress at a moment in the past: “I was having dinner when you called.” We use it to set the scene in a story and to show that one action interrupted another.",
+  "pause": 0.0,
+  "screen": "A2 · 043 — The past continuous  ·  FR: Le passé continu",
+  "level": "A2",
+  "num": "043",
+  "title": "The past continuous",
+  "title_fr": "Le passé continu",
+  "intro": "The past continuous describes an action in progress at a moment in the past: “I was having dinner when you called.” We use it to set the scene in a story and to show that one action interrupted another."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Form the past continuous with was / were + -ing, in all forms. Say what you were doing at a particular time in the past. Combine the past continuous and the past simple with when and while. Know when not to use the past continuous (states and past habits).",
+  "pause": 0.0,
+  "screen": "Form the past continuous with was / were + -ing, in all forms. · Say what you were doing at a particular time in the past. · Combine the past continuous and the past simple with when and while. · Know when not to use the past continuous (states and past habits).",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Form the past continuous with was / were + -ing, in all forms.",
+   "Say what you were doing at a particular time in the past.",
+   "Combine the past continuous and the past simple with when and while.",
+   "Know when not to use the past continuous (states and past habits)."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Complete with was or were. I blank reading a book. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "I ___ reading a book. → ?",
+  "q": "I ___ reading a book.",
+  "a": "was",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Complete with was or were."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "At a police station in Namur, an officer asks a witness about a small bike accident. Listen.",
+  "pause": 0.0,
+  "screen": "At a police station in Namur, an officer asks a witness about a small bike accident.",
+  "text": "At a police station in Namur, an officer asks a witness about a small bike accident."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Can you tell me what happened?",
+  "pause": 0.0,
+  "screen": "Officer: Can you tell me what happened?",
+  "who": "Officer",
+  "line": "Can you tell me what happened?",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes. I was waiting at the bus stop on Rue de Fer.",
+  "pause": 0.0,
+  "screen": "Léa: Yes. I was waiting at the bus stop on Rue de Fer.",
+  "who": "Léa",
+  "line": "Yes. I was waiting at the bus stop on Rue de Fer.",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "What was the weather like?",
+  "pause": 0.0,
+  "screen": "Officer: What was the weather like?",
+  "who": "Officer",
+  "line": "What was the weather like?",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "It was raining a little, and a lot of people were crossing the street.",
+  "pause": 0.0,
+  "screen": "Léa: It was raining a little, and a lot of people were crossing the street.",
+  "who": "Léa",
+  "line": "It was raining a little, and a lot of people were crossing the street.",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "And the cyclist?",
+  "pause": 0.0,
+  "screen": "Officer: And the cyclist?",
+  "who": "Officer",
+  "line": "And the cyclist?",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "He was riding very fast. He was looking at his phone while he was riding.",
+  "pause": 0.0,
+  "screen": "Léa: He was riding very fast. He was looking at his phone while he was riding.",
+  "who": "Léa",
+  "line": "He was riding very fast. He was looking at his phone while he was riding.",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Was he wearing a helmet?",
+  "pause": 0.0,
+  "screen": "Officer: Was he wearing a helmet?",
+  "who": "Officer",
+  "line": "Was he wearing a helmet?",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "pause": 0.0,
+  "screen": "Léa: No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "who": "Léa",
+  "line": "No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Thank you. That's very helpful.",
+  "pause": 0.0,
+  "screen": "Officer: Thank you. That's very helpful.",
+  "who": "Officer",
+  "line": "Thank you. That's very helpful.",
+  "repeat": false,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. was / were + verb-ing, long action (was / were + -ing) + when + short action (past simple)",
+  "pause": 0.0,
+  "screen": "was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)",
+  "text": "was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The past continuous uses the past of “to be” (was / were, lesson 39) + verb-ing. It is the present continuous (lesson 8) moved into the past: I am working → I was working. Negative: wasn't / weren't + -ing. Question: Was / Were + subject + -ing? Short answers: Yes, I was. / No, they weren't.",
+  "pause": 0.0,
+  "screen": "The form  ·  FR: La forme",
+  "heading": "The form",
+  "heading_fr": "La forme",
+  "body": [
+   "The past continuous uses the past of “to be” (was / were, lesson 39) + verb-ing. It is the present continuous (lesson 8) moved into the past: I am working → I was working.",
+   "Negative: wasn't / weren't + -ing. Question: Was / Were + subject + -ing? Short answers: Yes, I was. / No, they weren't."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: I. Positive: I was working. Negative: I wasn't working. Question: Was I working?.",
+  "pause": 0.0,
+  "screen": "I – I was working – I wasn't working – Was I working?",
+  "heads": [
+   "Subject",
+   "Positive",
+   "Negative",
+   "Question"
+  ],
+  "cells": [
+   "I",
+   "I was working",
+   "I wasn't working",
+   "Was I working?"
+  ],
+  "heading": "The form"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: you. Positive: you were working. Negative: you weren't working. Question: Were you working?.",
+  "pause": 0.0,
+  "screen": "you – you were working – you weren't working – Were you working?",
+  "heads": [
+   "Subject",
+   "Positive",
+   "Negative",
+   "Question"
+  ],
+  "cells": [
+   "you",
+   "you were working",
+   "you weren't working",
+   "Were you working?"
+  ],
+  "heading": "The form"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: he / she / it. Positive: she was working. Negative: she wasn't working. Question: Was she working?.",
+  "pause": 0.0,
+  "screen": "he / she / it – she was working – she wasn't working – Was she working?",
+  "heads": [
+   "Subject",
+   "Positive",
+   "Negative",
+   "Question"
+  ],
+  "cells": [
+   "he / she / it",
+   "she was working",
+   "she wasn't working",
+   "Was she working?"
+  ],
+  "heading": "The form"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: we. Positive: we were working. Negative: we weren't working. Question: Were we working?.",
+  "pause": 0.0,
+  "screen": "we – we were working – we weren't working – Were we working?",
+  "heads": [
+   "Subject",
+   "Positive",
+   "Negative",
+   "Question"
+  ],
+  "cells": [
+   "we",
+   "we were working",
+   "we weren't working",
+   "Were we working?"
+  ],
+  "heading": "The form"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: they. Positive: they were working. Negative: they weren't working. Question: Were they working?.",
+  "pause": 0.0,
+  "screen": "they – they were working – they weren't working – Were they working?",
+  "heads": [
+   "Subject",
+   "Positive",
+   "Negative",
+   "Question"
+  ],
+  "cells": [
+   "they",
+   "they were working",
+   "they weren't working",
+   "Were they working?"
+  ],
+  "heading": "The form"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "-ing spelling (the same as the present continuous): make → making, sit → sitting, lie → lying, study → studying.",
+  "pause": 0.0,
+  "screen": "-ing spelling (the same as the present continuous): make → making, sit → sitting, lie → lying, study → studying.",
+  "text": "-ing spelling (the same as the present continuous): make → making, sit → sitting, lie → lying, study → studying."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Use it to say what was happening at a particular time in the past. The action started before that moment and continued after it. Common time phrases: at 8 o'clock yesterday, at this time last week, all day / all evening, at midnight.",
+  "pause": 0.0,
+  "screen": "Use 1: an action in progress at a past time  ·  FR: Usage 1 : une action en cours à un moment précis",
+  "heading": "Use 1: an action in progress at a past time",
+  "heading_fr": "Usage 1 : une action en cours à un moment précis",
+  "body": [
+   "Use it to say what was happening at a particular time in the past. The action started before that moment and continued after it.",
+   "Common time phrases: at 8 o'clock yesterday, at this time last week, all day / all evening, at midnight."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "At 9 p.m. yesterday, I was watching the news.",
+  "pause": 3,
+  "screen": "At 9 p.m. yesterday, I was watching the news.  ·  In progress at 9 p.m.",
+  "sentence": "At 9 p.m. yesterday, I was watching the news.",
+  "note": "In progress at 9 p.m."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "What were you doing at this time last year?",
+  "pause": 3,
+  "screen": "What were you doing at this time last year?  ·  Question: were + you + doing.",
+  "sentence": "What were you doing at this time last year?",
+  "note": "Question: were + you + doing."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It was raining all morning in Liège.",
+  "pause": 3,
+  "screen": "It was raining all morning in Liège.  ·  A long, continuing action.",
+  "sentence": "It was raining all morning in Liège.",
+  "note": "A long, continuing action."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "We use the two tenses together: the past continuous for the long action (the background), the past simple for the short action that happens in the middle of it. “When” usually comes before the short action in the past simple. Use a comma when the when-clause comes first.",
+  "pause": 0.0,
+  "screen": "Use 2: an interrupted action (when + past simple)  ·  FR: Usage 2 : une action interrompue (when + prétérit)",
+  "heading": "Use 2: an interrupted action (when + past simple)",
+  "heading_fr": "Usage 2 : une action interrompue (when + prétérit)",
+  "body": [
+   "We use the two tenses together: the past continuous for the long action (the background), the past simple for the short action that happens in the middle of it.",
+   "“When” usually comes before the short action in the past simple. Use a comma when the when-clause comes first."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Long action (past continuous): I was having a shower. Short action (past simple): when the phone rang.",
+  "pause": 0.0,
+  "screen": "I was having a shower – when the phone rang.",
+  "heads": [
+   "Long action (past continuous)",
+   "Short action (past simple)"
+  ],
+  "cells": [
+   "I was having a shower",
+   "when the phone rang."
+  ],
+  "heading": "Use 2: an interrupted action (when + past simple)"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Long action (past continuous): We were walking home. Short action (past simple): when it started to rain.",
+  "pause": 0.0,
+  "screen": "We were walking home – when it started to rain.",
+  "heads": [
+   "Long action (past continuous)",
+   "Short action (past simple)"
+  ],
+  "cells": [
+   "We were walking home",
+   "when it started to rain."
+  ],
+  "heading": "Use 2: an interrupted action (when + past simple)"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Long action (past continuous): She was driving to Ottawa. Short action (past simple): when she saw the accident.",
+  "pause": 0.0,
+  "screen": "She was driving to Ottawa – when she saw the accident.",
+  "heads": [
+   "Long action (past continuous)",
+   "Short action (past simple)"
+  ],
+  "cells": [
+   "She was driving to Ottawa",
+   "when she saw the accident."
+  ],
+  "heading": "Use 2: an interrupted action (when + past simple)"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "When you called, I was cooking.",
+  "pause": 3,
+  "screen": "When you called, I was cooking.  ·  I started cooking before you called.",
+  "sentence": "When you called, I was cooking.",
+  "note": "I started cooking before you called."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "When you called, I cooked.",
+  "pause": 3,
+  "screen": "When you called, I cooked.  ·  Different meaning: you called, THEN I cooked (one after the other).",
+  "sentence": "When you called, I cooked.",
+  "note": "Different meaning: you called, THEN I cooked (one after the other)."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "“While” links two long actions that happen at the same time: both are in the past continuous. While can also introduce the long action before a past simple. At the start of a story, the past continuous describes the scene: what was happening around, before the main event.",
+  "pause": 0.0,
+  "screen": "Use 3: two actions at the same time (while) and the background  ·  FR: Usage 3 : deux actions simultanées (while) et le décor",
+  "heading": "Use 3: two actions at the same time (while) and the background",
+  "heading_fr": "Usage 3 : deux actions simultanées (while) et le décor",
+  "body": [
+   "“While” links two long actions that happen at the same time: both are in the past continuous. While can also introduce the long action before a past simple.",
+   "At the start of a story, the past continuous describes the scene: what was happening around, before the main event."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "While I was studying, my brother was playing video games.",
+  "pause": 3,
+  "screen": "While I was studying, my brother was playing video games.  ·  Two actions at the same time.",
+  "sentence": "While I was studying, my brother was playing video games.",
+  "note": "Two actions at the same time."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "While we were waiting for the bus, we met an old friend.",
+  "pause": 3,
+  "screen": "While we were waiting for the bus, we met an old friend.  ·  Long action + short action.",
+  "sentence": "While we were waiting for the bus, we met an old friend.",
+  "note": "Long action + short action."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The sun was shining and the birds were singing.",
+  "pause": 3,
+  "screen": "The sun was shining and the birds were singing.  ·  Background of a story.",
+  "sentence": "The sun was shining and the birds were singing.",
+  "note": "Background of a story."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Do not use the past continuous for past habits: use the past simple or “used to” (lesson 44). Do not use it for states (be, have for possession, know, like…): use the past simple. State verbs (know, like, want, need, believe, belong, understand) do not normally take -ing, in the past or in the present.",
+  "pause": 0.0,
+  "screen": "When not to use it  ·  FR: Imparfait français ≠ toujours passé continu",
+  "heading": "When not to use it",
+  "heading_fr": "Imparfait français ≠ toujours passé continu",
+  "body": [
+   "Do not use the past continuous for past habits: use the past simple or “used to” (lesson 44). Do not use it for states (be, have for possession, know, like…): use the past simple.",
+   "State verbs (know, like, want, need, believe, belong, understand) do not normally take -ing, in the past or in the present."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: action in progress, interrupted. Correct English: I was reading when he arrived. Why: past continuous + past simple.",
+  "pause": 0.0,
+  "screen": "action in progress, interrupted – I was reading when he arrived. – past continuous + past simple",
+  "heads": [
+   "Situation",
+   "Correct English",
+   "Why"
+  ],
+  "cells": [
+   "action in progress, interrupted",
+   "I was reading when he arrived.",
+   "past continuous + past simple"
+  ],
+  "heading": "When not to use it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: past habit. Correct English: On Saturdays I played / used to play football. Why: repeated action, not in progress.",
+  "pause": 0.0,
+  "screen": "past habit – On Saturdays I played / used to play football. – repeated action, not in progress",
+  "heads": [
+   "Situation",
+   "Correct English",
+   "Why"
+  ],
+  "cells": [
+   "past habit",
+   "On Saturdays I played / used to play football.",
+   "repeated action, not in progress"
+  ],
+  "heading": "When not to use it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: knowledge. Correct English: I knew the answer. Why: state verb.",
+  "pause": 0.0,
+  "screen": "knowledge – I knew the answer. – state verb",
+  "heads": [
+   "Situation",
+   "Correct English",
+   "Why"
+  ],
+  "cells": [
+   "knowledge",
+   "I knew the answer.",
+   "state verb"
+  ],
+  "heading": "When not to use it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: possession. Correct English: She had two cats. Why: state verb.",
+  "pause": 0.0,
+  "screen": "possession – She had two cats. – state verb",
+  "heads": [
+   "Situation",
+   "Correct English",
+   "Why"
+  ],
+  "cells": [
+   "possession",
+   "She had two cats.",
+   "state verb"
+  ],
+  "heading": "When not to use it"
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "while. during the time that. While I was cooking, he called.",
+  "pause": 1,
+  "screen": "while — during the time that  ·  FR: pendant que",
+  "word": "while",
+  "definition": "during the time that",
+  "example": "While I was cooking, he called.",
+  "fr": "pendant que"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "suddenly. quickly and when you do not expect it. Suddenly, the lights went out.",
+  "pause": 1,
+  "screen": "suddenly — quickly and when you do not expect it  ·  FR: soudain, tout à coup",
+  "word": "suddenly",
+  "definition": "quickly and when you do not expect it",
+  "example": "Suddenly, the lights went out.",
+  "fr": "soudain, tout à coup"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "ring. to make a bell sound (ring – rang). The phone rang at midnight.",
+  "pause": 1,
+  "screen": "ring — to make a bell sound (ring – rang)  ·  FR: sonner (ring – rang)",
+  "word": "ring",
+  "definition": "to make a bell sound (ring – rang)",
+  "example": "The phone rang at midnight.",
+  "fr": "sonner (ring – rang)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "wait. to stay until someone comes or something happens. We were waiting for the train.",
+  "pause": 1,
+  "screen": "wait — to stay until someone comes or something happens  ·  FR: attendre (wait for = attendre quelqu'un / quelque chose)",
+  "word": "wait",
+  "definition": "to stay until someone comes or something happens",
+  "example": "We were waiting for the train.",
+  "fr": "attendre (wait for = attendre quelqu'un / quelque chose)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "shine. to give out bright light. The sun was shining.",
+  "pause": 1,
+  "screen": "shine — to give out bright light  ·  FR: briller",
+  "word": "shine",
+  "definition": "to give out bright light",
+  "example": "The sun was shining.",
+  "fr": "briller"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "cross. to go from one side to the other. She was crossing the road.",
+  "pause": 1,
+  "screen": "cross — to go from one side to the other  ·  FR: traverser",
+  "word": "cross",
+  "definition": "to go from one side to the other",
+  "example": "She was crossing the road.",
+  "fr": "traverser"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "accident. something bad that happens by chance, often with a car. I saw an accident on the way to work.",
+  "pause": 1,
+  "screen": "accident — something bad that happens by chance, often with a car  ·  FR: un accident",
+  "word": "accident",
+  "definition": "something bad that happens by chance, often with a car",
+  "example": "I saw an accident on the way to work.",
+  "fr": "un accident"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "wear. to have clothes on your body. He was wearing a blue jacket.",
+  "pause": 1,
+  "screen": "wear — to have clothes on your body  ·  FR: porter (un vêtement)",
+  "word": "wear",
+  "definition": "to have clothes on your body",
+  "example": "He was wearing a blue jacket.",
+  "fr": "porter (un vêtement)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "noise. a sound, often loud or unpleasant. We heard a strange noise.",
+  "pause": 1,
+  "screen": "noise — a sound, often loud or unpleasant  ·  FR: un bruit",
+  "word": "noise",
+  "definition": "a sound, often loud or unpleasant",
+  "example": "We heard a strange noise.",
+  "fr": "un bruit"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/.",
+  "pause": 3,
+  "screen": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/.",
+  "text": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/.",
+  "pause": 3,
+  "screen": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/.",
+  "text": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/ are never weak.",
+  "pause": 3,
+  "screen": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/ are never weak.",
+  "text": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/ are never weak."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "The -ing ending is /ɪŋ/: do not pronounce a hard g at the end.",
+  "pause": 3,
+  "screen": "The -ing ending is /ɪŋ/: do not pronounce a hard g at the end.",
+  "text": "The -ing ending is /ɪŋ/: do not pronounce a hard g at the end."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “When the phone rang, I was sleeping”, stress the important words: PHONE, RANG, SLEEPing.",
+  "pause": 3,
+  "screen": "In “When the phone rang, I was sleeping”, stress the important words: PHONE, RANG, SLEEPing.",
+  "text": "In “When the phone rang, I was sleeping”, stress the important words: PHONE, RANG, SLEEPing."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I was knowing the answer. Say: I knew the answer. “know” is a state verb: no -ing.",
+  "pause": 0.0,
+  "screen": "✗ I was knowing the answer. → ✓ I knew the answer.  ·  FR: « know » est un verbe d'état : pas de -ing.",
+  "wrong": "I was knowing the answer.",
+  "right": "I knew the answer.",
+  "why": "“know” is a state verb: no -ing.",
+  "why_fr": "« know » est un verbe d'état : pas de -ing."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: When I arrived, she cooking. Say: When I arrived, she was cooking. You need was / were.",
+  "pause": 0.0,
+  "screen": "✗ When I arrived, she cooking. → ✓ When I arrived, she was cooking.  ·  FR: L'auxiliaire was / were est obligatoire.",
+  "wrong": "When I arrived, she cooking.",
+  "right": "When I arrived, she was cooking.",
+  "why": "You need was / were.",
+  "why_fr": "L'auxiliaire was / were est obligatoire."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: They was playing football. Say: They were playing football. they / we / you → were.",
+  "pause": 0.0,
+  "screen": "✗ They was playing football. → ✓ They were playing football.  ·  FR: they / we / you → were.",
+  "wrong": "They was playing football.",
+  "right": "They were playing football.",
+  "why": "they / we / you → were.",
+  "why_fr": "they / we / you → were."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I was watching TV when the lights were going out. Say: I was watching TV when the lights went out. The short, interrupting action is in the past simple.",
+  "pause": 0.0,
+  "screen": "✗ I was watching TV when the lights were going out. → ✓ I was watching TV when the lights went out.  ·  FR: L'action courte qui interrompt est au prétérit.",
+  "wrong": "I was watching TV when the lights were going out.",
+  "right": "I was watching TV when the lights went out.",
+  "why": "The short, interrupting action is in the past simple.",
+  "why_fr": "L'action courte qui interrompt est au prétérit."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: When I was child, I was playing outside every day. Say: When I was a child, I played outside every day. Past habit: past simple (or used to), not past continuous.",
+  "pause": 0.0,
+  "screen": "✗ When I was child, I was playing outside every day. → ✓ When I was a child, I played outside every day.  ·  FR: Habitude passée : prétérit (ou used to), pas passé continu.",
+  "wrong": "When I was child, I was playing outside every day.",
+  "right": "When I was a child, I played outside every day.",
+  "why": "Past habit: past simple (or used to), not past continuous.",
+  "why_fr": "Habitude passée : prétérit (ou used to), pas passé continu."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: While I cooked, the phone was ringing. Say: While I was cooking, the phone rang. Long action: past continuous; short action: past simple.",
+  "pause": 0.0,
+  "screen": "✗ While I cooked, the phone was ringing. → ✓ While I was cooking, the phone rang.  ·  FR: Action longue au passé continu, action courte au prétérit.",
+  "wrong": "While I cooked, the phone was ringing.",
+  "right": "While I was cooking, the phone rang.",
+  "why": "Long action: past continuous; short action: past simple.",
+  "why_fr": "Action longue au passé continu, action courte au prétérit."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Were you sleep at 11? Say: Were you sleeping at 11? Question: Were + subject + verb-ing.",
+  "pause": 0.0,
+  "screen": "✗ Were you sleep at 11? → ✓ Were you sleeping at 11?  ·  FR: Question : Were + sujet + verbe-ing.",
+  "wrong": "Were you sleep at 11?",
+  "right": "Were you sleeping at 11?",
+  "why": "Question: Were + subject + verb-ing.",
+  "why_fr": "Question : Were + sujet + verbe-ing."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Complete with was or were.",
+  "pause": 0.0,
+  "screen": "1. Was or were? — Complete with was or were.",
+  "title": "1. Was or were?",
+  "instruction": "Complete with was or were."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "They blank having lunch. … were",
+  "pause": 4,
+  "screen": "They ___ having lunch. → were",
+  "q": "They ___ having lunch.",
+  "a": "were"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "blank you working at 10? … Were",
+  "pause": 4,
+  "screen": "___ you working at 10? → Were",
+  "q": "___ you working at 10?",
+  "a": "Were"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the verb in the past continuous.",
+  "pause": 0.0,
+  "screen": "2. What were they doing? — Put the verb in the past continuous.",
+  "title": "2. What were they doing?",
+  "instruction": "Put the verb in the past continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "At 7 a.m., my parents blank (have) breakfast. … were having",
+  "pause": 4,
+  "screen": "At 7 a.m., my parents ___ (have) breakfast. → were having",
+  "q": "At 7 a.m., my parents ___ (have) breakfast.",
+  "a": "were having"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "At midnight, I blank (not / sleep). … wasn't sleeping",
+  "pause": 4,
+  "screen": "At midnight, I ___ (not / sleep). → wasn't sleeping",
+  "q": "At midnight, I ___ (not / sleep).",
+  "a": "wasn't sleeping"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "What blank you blank (do) at 6 p.m.? … were … doing",
+  "pause": 4,
+  "screen": "What ___ you ___ (do) at 6 p.m.? → were … doing",
+  "q": "What ___ you ___ (do) at 6 p.m.?",
+  "a": "were … doing"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Choose the correct form of each verb.",
+  "pause": 0.0,
+  "screen": "3. Past continuous or past simple? — Choose the correct form of each verb.",
+  "title": "3. Past continuous or past simple?",
+  "instruction": "Choose the correct form of each verb."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I blank (walk) home when I blank (see) Paul. … was walking … saw",
+  "pause": 4,
+  "screen": "I ___ (walk) home when I ___ (see) Paul. → was walking … saw",
+  "q": "I ___ (walk) home when I ___ (see) Paul.",
+  "a": "was walking … saw"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "When the teacher blank (come) in, the students blank (talk). … came … were talking",
+  "pause": 4,
+  "screen": "When the teacher ___ (come) in, the students ___ (talk). → came … were talking",
+  "q": "When the teacher ___ (come) in, the students ___ (talk).",
+  "a": "came … were talking"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "While she blank (cook), she blank (cut) her finger. … was cooking … cut",
+  "pause": 4,
+  "screen": "While she ___ (cook), she ___ (cut) her finger. → was cooking … cut",
+  "q": "While she ___ (cook), she ___ (cut) her finger.",
+  "a": "was cooking … cut"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "They was waiting outside. … They were waiting outside.",
+  "pause": 4,
+  "screen": "They was waiting outside. → They were waiting outside.",
+  "q": "They was waiting outside.",
+  "a": "They were waiting outside."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I was wanting a coffee. … I wanted a coffee.",
+  "pause": 4,
+  "screen": "I was wanting a coffee. → I wanted a coffee.",
+  "q": "I was wanting a coffee.",
+  "a": "I wanted a coffee."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "When he was calling, I was in the shower. … When he called, I was in the shower.",
+  "pause": 4,
+  "screen": "When he was calling, I was in the shower. → When he called, I was in the shower.",
+  "q": "When he was calling, I was in the shower.",
+  "a": "When he called, I was in the shower."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Make one sentence with the word in brackets. Choose the right tenses.",
+  "pause": 0.0,
+  "screen": "5. Join the sentences — Make one sentence with the word in brackets. Choose the right tenses.",
+  "title": "5. Join the sentences",
+  "instruction": "Make one sentence with the word in brackets. Choose the right tenses."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I slept. You phoned. (when) … I was sleeping when you phoned.",
+  "pause": 4,
+  "screen": "I slept. You phoned. (when) → I was sleeping when you phoned.",
+  "q": "I slept. You phoned. (when)",
+  "a": "I was sleeping when you phoned."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It rained. It was cold. (and – describe the scene) … It was raining and it was cold.",
+  "pause": 4,
+  "screen": "It rained. It was cold. (and – describe the scene) → It was raining and it was cold.",
+  "q": "It rained. It was cold. (and – describe the scene)",
+  "a": "It was raining and it was cold."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She drove home. She heard the news on the radio. (while) … While she was driving home, she heard the news on the radio.",
+  "pause": 4,
+  "screen": "She drove home. She heard the news on the radio. (while) → While she was driving home, she heard the news on the radio.",
+  "q": "She drove home. She heard the news on the radio. (while)",
+  "a": "While she was driving home, she heard the news on the radio."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Can you tell me what happened?",
+  "pause": 4,
+  "screen": "Officer: Can you tell me what happened?",
+  "who": "Officer",
+  "line": "Can you tell me what happened?",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes. I was waiting at the bus stop on Rue de Fer.",
+  "pause": 4,
+  "screen": "Léa: Yes. I was waiting at the bus stop on Rue de Fer.",
+  "who": "Léa",
+  "line": "Yes. I was waiting at the bus stop on Rue de Fer.",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "What was the weather like?",
+  "pause": 4,
+  "screen": "Officer: What was the weather like?",
+  "who": "Officer",
+  "line": "What was the weather like?",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "It was raining a little, and a lot of people were crossing the street.",
+  "pause": 4,
+  "screen": "Léa: It was raining a little, and a lot of people were crossing the street.",
+  "who": "Léa",
+  "line": "It was raining a little, and a lot of people were crossing the street.",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "And the cyclist?",
+  "pause": 4,
+  "screen": "Officer: And the cyclist?",
+  "who": "Officer",
+  "line": "And the cyclist?",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "He was riding very fast. He was looking at his phone while he was riding.",
+  "pause": 4,
+  "screen": "Léa: He was riding very fast. He was looking at his phone while he was riding.",
+  "who": "Léa",
+  "line": "He was riding very fast. He was looking at his phone while he was riding.",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Was he wearing a helmet?",
+  "pause": 4,
+  "screen": "Officer: Was he wearing a helmet?",
+  "who": "Officer",
+  "line": "Was he wearing a helmet?",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "pause": 4,
+  "screen": "Léa: No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "who": "Léa",
+  "line": "No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Thank you. That's very helpful.",
+  "pause": 4,
+  "screen": "Officer: Thank you. That's very helpful.",
+  "who": "Officer",
+  "line": "Thank you. That's very helpful.",
+  "repeat": true,
+  "speakers": [
+   "Léa",
+   "Officer"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Describe a moment when something unexpected happened. First describe the scene (past continuous), then the event (past simple). Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Describe a moment when something unexpected happened. First describe the scene (past continuous), then the event (past simple).",
+  "instruction": "Describe a moment when something unexpected happened. First describe the scene (past continuous), then the event (past simple)."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. Last Friday evening I was sitting on my balcony in Abidjan. The sun was going down and my neighbours were playing music. Suddenly, I heard a loud noise. A big branch fell from the tree onto my neighbour's car! Luckily, nobody was standing near it.",
+  "pause": 0.0,
+  "screen": "Model answer: Last Friday evening I was sitting on my balcony in Abidjan. The sun was going down and my neighbours were playing music. Suddenly, I heard a loud noise. A big branch fell from the tree onto my neighbour's car! Luckily, nobody was standing near it.",
+  "text": "Last Friday evening I was sitting on my balcony in Abidjan. The sun was going down and my neighbours were playing music. Suddenly, I heard a loud noise. A big branch fell from the tree onto my neighbour's car! Luckily, nobody was standing near it."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? I blank reading a book. … was",
+  "pause": 2,
+  "screen": "I ___ reading a book. → was",
+  "q": "I ___ reading a book.",
+  "a": "was",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Complete with was or were. The baby blank sleeping. … was",
+  "pause": 4,
+  "screen": "Complete with was or were. The baby ___ sleeping. → was",
+  "q": "The baby ___ sleeping.",
+  "a": "was",
+  "label": "Quick check",
+  "instruction": "Complete with was or were."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in the past continuous. It blank (snow) when we left Montreal. … was snowing",
+  "pause": 4,
+  "screen": "Put the verb in the past continuous. It ___ (snow) when we left Montreal. → was snowing",
+  "q": "It ___ (snow) when we left Montreal.",
+  "a": "was snowing",
+  "label": "Quick check",
+  "instruction": "Put the verb in the past continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Choose the correct form of each verb. We blank (watch) a film when the electricity blank (go) off. … were watching … went",
+  "pause": 4,
+  "screen": "Choose the correct form of each verb. We ___ (watch) a film when the electricity ___ (go) off. → were watching … went",
+  "q": "We ___ (watch) a film when the electricity ___ (go) off.",
+  "a": "were watching … went",
+  "label": "Quick check",
+  "instruction": "Choose the correct form of each verb."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Past continuous = was / were + verb-ing. It describes an action in progress at a past time, or the background of a story. A long action (past continuous) is interrupted by a short one (past simple): I was cooking when you called. While + two long actions at the same time. No past continuous for state verbs or past habits (use the past simple or used to).",
+  "pause": 0.0,
+  "screen": "Past continuous = was / were + verb-ing. · It describes an action in progress at a past time, or the background of a story. · A long action (past continuous) is interrupted by a short one (past simple): I was cooking when you called. · While + two long actions at the same time. · No past continuous for state verbs or past habits (use the past simple or used to).",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Past continuous = was / were + verb-ing.",
+   "It describes an action in progress at a past time, or the background of a story.",
+   "A long action (past continuous) is interrupted by a short one (past simple): I was cooking when you called.",
+   "While + two long actions at the same time.",
+   "No past continuous for state verbs or past habits (use the past simple or used to)."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: “Used to” (past habits). If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A2-044 “Used to” (past habits)",
+  "key": "a2-043",
+  "next_key": "A2-044",
+  "next_title": "“Used to” (past habits)"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

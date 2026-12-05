@@ -1,0 +1,1494 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Good evening. Can I have your name, please? Yes, it's Grace Owona. I have a reservation for two nights. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Receptionist: Good evening. Can I have your name, please? / Mrs Owona: Yes, it's Grace Owona. I have a reservation for two nights.",
+  "lines": [
+   [
+    "Receptionist",
+    "Good evening. Can I have your name, please?"
+   ],
+   [
+    "Mrs Owona",
+    "Yes, it's Grace Owona. I have a reservation for two nights."
+   ]
+  ],
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ],
+  "context": "At the reception of a hotel in Brussels, a guest arrives and gives her details."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: Numbers from 0 to 20. You use numbers from 0 to 20 every day: to give your age, a phone number, a room number, a quantity or a simple price. They are the base of all other numbers.",
+  "pause": 0.0,
+  "screen": "A1 · 003 — Numbers from 0 to 20  ·  FR: Les nombres de 0 à 20",
+  "level": "A1",
+  "num": "003",
+  "title": "Numbers from 0 to 20",
+  "title_fr": "Les nombres de 0 à 20",
+  "intro": "You use numbers from 0 to 20 every day: to give your age, a phone number, a room number, a quantity or a simple price. They are the base of all other numbers."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Say, write and spell the numbers from 0 to 20 easily. Hear and say the -teen numbers with the right stress. Say a phone number digit by digit, with “oh” and “double”. Use numbers with plural nouns and do small sums out loud.",
+  "pause": 0.0,
+  "screen": "Say, write and spell the numbers from 0 to 20 easily. · Hear and say the -teen numbers with the right stress. · Say a phone number digit by digit, with “oh” and “double”. · Use numbers with plural nouns and do small sums out loud.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Say, write and spell the numbers from 0 to 20 easily.",
+   "Hear and say the -teen numbers with the right stress.",
+   "Say a phone number digit by digit, with “oh” and “double”.",
+   "Use numbers with plural nouns and do small sums out loud."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the number in letters. 8 … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "8 → ?",
+  "q": "8",
+  "a": "eight",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the number in letters."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "At the reception of a hotel in Brussels, a guest arrives and gives her details. Listen.",
+  "pause": 0.0,
+  "screen": "At the reception of a hotel in Brussels, a guest arrives and gives her details.",
+  "text": "At the reception of a hotel in Brussels, a guest arrives and gives her details."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Good evening. Can I have your name, please?",
+  "pause": 0.0,
+  "screen": "Receptionist: Good evening. Can I have your name, please?",
+  "who": "Receptionist",
+  "line": "Good evening. Can I have your name, please?",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, it's Grace Owona. I have a reservation for two nights.",
+  "pause": 0.0,
+  "screen": "Mrs Owona: Yes, it's Grace Owona. I have a reservation for two nights.",
+  "who": "Mrs Owona",
+  "line": "Yes, it's Grace Owona. I have a reservation for two nights.",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Thank you. And what's your phone number?",
+  "pause": 0.0,
+  "screen": "Receptionist: Thank you. And what's your phone number?",
+  "who": "Receptionist",
+  "line": "Thank you. And what's your phone number?",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "It's oh-six, double seven, one-three, one-four, one-nine.",
+  "pause": 0.0,
+  "screen": "Mrs Owona: It's oh-six, double seven, one-three, one-four, one-nine.",
+  "who": "Mrs Owona",
+  "line": "It's oh-six, double seven, one-three, one-four, one-nine.",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Sorry, is that thirteen or thirty?",
+  "pause": 0.0,
+  "screen": "Receptionist: Sorry, is that thirteen or thirty?",
+  "who": "Receptionist",
+  "line": "Sorry, is that thirteen or thirty?",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Thirteen: one-three.",
+  "pause": 0.0,
+  "screen": "Mrs Owona: Thirteen: one-three.",
+  "who": "Mrs Owona",
+  "line": "Thirteen: one-three.",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "pause": 0.0,
+  "screen": "Receptionist: Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "who": "Receptionist",
+  "line": "Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Thank you. And what time is breakfast?",
+  "pause": 0.0,
+  "screen": "Mrs Owona: Thank you. And what time is breakfast?",
+  "who": "Mrs Owona",
+  "line": "Thank you. And what time is breakfast?",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "From seven to ten.",
+  "pause": 0.0,
+  "screen": "Receptionist: From seven to ten.",
+  "who": "Receptionist",
+  "line": "From seven to ten.",
+  "repeat": false,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. 0 zero, 1 one, 2 two … 12 twelve, 13–19: number + -teen (thirteen, fifteen, eighteen), 20 twenty",
+  "pause": 0.0,
+  "screen": "0 zero · 1 one · 2 two … 12 twelve · 13–19: number + -teen (thirteen, fifteen, eighteen) · 20 twenty",
+  "text": "0 zero · 1 one · 2 two … 12 twelve · 13–19: number + -teen (thirteen, fifteen, eighteen) · 20 twenty"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The numbers from 0 to 12 have no rule: each one is a different word. Learn the spelling too, because some are not written the way they sound (eight, two, one). “One” sounds like /wʌn/, the same as “won”, with a w sound at the start. “Two” sounds like /tuː/, the same as “too” and “to”: the w is silent.",
+  "pause": 0.0,
+  "screen": "0 to 12: words to learn by heart  ·  FR: De 0 à 12 : des mots à apprendre par cœur",
+  "heading": "0 to 12: words to learn by heart",
+  "heading_fr": "De 0 à 12 : des mots à apprendre par cœur",
+  "body": [
+   "The numbers from 0 to 12 have no rule: each one is a different word. Learn the spelling too, because some are not written the way they sound (eight, two, one).",
+   "“One” sounds like /wʌn/, the same as “won”, with a w sound at the start. “Two” sounds like /tuː/, the same as “too” and “to”: the w is silent."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 0. Word: zero. Sound: /ˈzɪərəʊ/. Note: also “oh” or “nought” in some situations.",
+  "pause": 0.0,
+  "screen": "0 – zero – /ˈzɪərəʊ/ – also “oh” or “nought” in some situations",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "0",
+   "zero",
+   "/ˈzɪərəʊ/",
+   "also “oh” or “nought” in some situations"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 1. Word: one. Sound: /wʌn/. Note: w sound at the start.",
+  "pause": 0.0,
+  "screen": "1 – one – /wʌn/ – w sound at the start",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "1",
+   "one",
+   "/wʌn/",
+   "w sound at the start"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 2. Word: two. Sound: /tuː/. Note: silent w.",
+  "pause": 0.0,
+  "screen": "2 – two – /tuː/ – silent w",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "2",
+   "two",
+   "/tuː/",
+   "silent w"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 3. Word: three. Sound: /θriː/. Note: tongue between the teeth, breathe out.",
+  "pause": 0.0,
+  "screen": "3 – three – /θriː/ – tongue between the teeth, breathe out",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "3",
+   "three",
+   "/θriː/",
+   "tongue between the teeth, breathe out"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 4. Word: four. Sound: /fɔː/. Note: sounds like “for”.",
+  "pause": 0.0,
+  "screen": "4 – four – /fɔː/ – sounds like “for”",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "4",
+   "four",
+   "/fɔː/",
+   "sounds like “for”"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 5. Word: five. Sound: /faɪv/. Note: clear v at the end.",
+  "pause": 0.0,
+  "screen": "5 – five – /faɪv/ – clear v at the end",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "5",
+   "five",
+   "/faɪv/",
+   "clear v at the end"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 6. Word: six. Sound: /sɪks/. Note: short i.",
+  "pause": 0.0,
+  "screen": "6 – six – /sɪks/ – short i",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "6",
+   "six",
+   "/sɪks/",
+   "short i"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 7. Word: seven. Sound: /ˈsevn/. Note: stress on SE-.",
+  "pause": 0.0,
+  "screen": "7 – seven – /ˈsevn/ – stress on SE-",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "7",
+   "seven",
+   "/ˈsevn/",
+   "stress on SE-"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 8. Word: eight. Sound: /eɪt/. Note: silent gh.",
+  "pause": 0.0,
+  "screen": "8 – eight – /eɪt/ – silent gh",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "8",
+   "eight",
+   "/eɪt/",
+   "silent gh"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 9. Word: nine. Sound: /naɪn/. Note: rhymes with “fine”.",
+  "pause": 0.0,
+  "screen": "9 – nine – /naɪn/ – rhymes with “fine”",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "9",
+   "nine",
+   "/naɪn/",
+   "rhymes with “fine”"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 10. Word: ten. Sound: /ten/.",
+  "pause": 0.0,
+  "screen": "10 – ten – /ten/ – ",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "10",
+   "ten",
+   "/ten/",
+   ""
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 11. Word: eleven. Sound: /ɪˈlevn/. Note: stress on -LE-.",
+  "pause": 0.0,
+  "screen": "11 – eleven – /ɪˈlevn/ – stress on -LE-",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "11",
+   "eleven",
+   "/ɪˈlevn/",
+   "stress on -LE-"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 12. Word: twelve. Sound: /twelv/. Note: the w is pronounced here.",
+  "pause": 0.0,
+  "screen": "12 – twelve – /twelv/ – the w is pronounced here",
+  "heads": [
+   "Digit",
+   "Word",
+   "Sound",
+   "Note"
+  ],
+  "cells": [
+   "12",
+   "twelve",
+   "/twelv/",
+   "the w is pronounced here"
+  ],
+  "heading": "0 to 12: words to learn by heart"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "From 13 to 19, add -teen to the number. Three numbers change: three → thirteen, five → fifteen, eight → eighteen (only one t, not “eightteen”). Four keeps its u: fourteen. When you say the number alone, stress -TEEN: thirTEEN, fourTEEN. This helps people hear the difference from thirty and forty (30, 40), which are stressed at the start (THIRty). You will see them in lesson 20. 20 is “twenty” /ˈtwenti/. The word “teenager” comes from these numbers: a person from 13 to 19 years old.",
+  "pause": 0.0,
+  "screen": "13 to 19: the -teen ending  ·  FR: De 13 à 19 : la terminaison -teen",
+  "heading": "13 to 19: the -teen ending",
+  "heading_fr": "De 13 à 19 : la terminaison -teen",
+  "body": [
+   "From 13 to 19, add -teen to the number. Three numbers change: three → thirteen, five → fifteen, eight → eighteen (only one t, not “eightteen”). Four keeps its u: fourteen.",
+   "When you say the number alone, stress -TEEN: thirTEEN, fourTEEN. This helps people hear the difference from thirty and forty (30, 40), which are stressed at the start (THIRty). You will see them in lesson 20.",
+   "20 is “twenty” /ˈtwenti/. The word “teenager” comes from these numbers: a person from 13 to 19 years old."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 13. Word: thirteen. Trap: thir-, not “threeteen”.",
+  "pause": 0.0,
+  "screen": "13 – thirteen – thir-, not “threeteen”",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "13",
+   "thirteen",
+   "thir-, not “threeteen”"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 14. Word: fourteen. Trap: keeps the u of four.",
+  "pause": 0.0,
+  "screen": "14 – fourteen – keeps the u of four",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "14",
+   "fourteen",
+   "keeps the u of four"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 15. Word: fifteen. Trap: fif-, not “fiveteen”.",
+  "pause": 0.0,
+  "screen": "15 – fifteen – fif-, not “fiveteen”",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "15",
+   "fifteen",
+   "fif-, not “fiveteen”"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 16. Word: sixteen.",
+  "pause": 0.0,
+  "screen": "16 – sixteen – ",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "16",
+   "sixteen",
+   ""
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 17. Word: seventeen.",
+  "pause": 0.0,
+  "screen": "17 – seventeen – ",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "17",
+   "seventeen",
+   ""
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 18. Word: eighteen. Trap: only one t.",
+  "pause": 0.0,
+  "screen": "18 – eighteen – only one t",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "18",
+   "eighteen",
+   "only one t"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 19. Word: nineteen. Trap: keeps the e of nine.",
+  "pause": 0.0,
+  "screen": "19 – nineteen – keeps the e of nine",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "19",
+   "nineteen",
+   "keeps the e of nine"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Digit: 20. Word: twenty. Trap: stress on TWEN-.",
+  "pause": 0.0,
+  "screen": "20 – twenty – stress on TWEN-",
+  "heads": [
+   "Digit",
+   "Word",
+   "Trap"
+  ],
+  "cells": [
+   "20",
+   "twenty",
+   "stress on TWEN-"
+  ],
+  "heading": "13 to 19: the -teen ending"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My son is fifteen.",
+  "pause": 3,
+  "screen": "My son is fifteen.  ·  Age with “to be”.",
+  "sentence": "My son is fifteen.",
+  "note": "Age with “to be”."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Room thirteen is on the first floor.",
+  "pause": 3,
+  "screen": "Room thirteen is on the first floor.  ·  A room number.",
+  "sentence": "Room thirteen is on the first floor.",
+  "note": "A room number."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "There are several ways to say 0. “Zero” is the general word (temperatures, maths, and almost everywhere in American English). In a phone number, a room number or a bus number, British people often say “oh”, like the letter O. In football, British English says “nil”: two-nil (2-0). In tennis, 0 is “love”.",
+  "pause": 0.0,
+  "screen": "Zero: zero, oh or nil?  ·  FR: Zéro : zero, oh ou nil ?",
+  "heading": "Zero: zero, oh or nil?",
+  "heading_fr": "Zéro : zero, oh ou nil ?",
+  "body": [
+   "There are several ways to say 0. “Zero” is the general word (temperatures, maths, and almost everywhere in American English).",
+   "In a phone number, a room number or a bus number, British people often say “oh”, like the letter O. In football, British English says “nil”: two-nil (2-0). In tennis, 0 is “love”."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's zero degrees today.",
+  "pause": 3,
+  "screen": "It's zero degrees today.  ·  Temperature: zero.",
+  "sentence": "It's zero degrees today.",
+  "note": "Temperature: zero."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My room is two-oh-five (205).",
+  "pause": 3,
+  "screen": "My room is two-oh-five (205).  ·  British: digit by digit, 0 = oh.",
+  "sentence": "My room is two-oh-five (205).",
+  "note": "British: digit by digit, 0 = oh."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Cameroon won two-nil.",
+  "pause": 3,
+  "screen": "Cameroon won two-nil.  ·  Football score (British).",
+  "sentence": "Cameroon won two-nil.",
+  "note": "Football score (British)."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "In English, say a phone number digit by digit: 06 12 = “oh six, one two”. Make a small pause between the groups. When two digits are the same, British people often say “double”: 77 = “double seven”. Americans usually say “seven seven”. For three of the same digit, say “triple” or each digit. To ask: “What's your phone number?”. To check: “Can you repeat that, please?”.",
+  "pause": 0.0,
+  "screen": "Phone numbers  ·  FR: Les numéros de téléphone",
+  "heading": "Phone numbers",
+  "heading_fr": "Les numéros de téléphone",
+  "body": [
+   "In English, say a phone number digit by digit: 06 12 = “oh six, one two”. Make a small pause between the groups.",
+   "When two digits are the same, British people often say “double”: 77 = “double seven”. Americans usually say “seven seven”. For three of the same digit, say “triple” or each digit.",
+   "To ask: “What's your phone number?”. To check: “Can you repeat that, please?”."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My number is oh-seven-nine, double four, one-six.",
+  "pause": 3,
+  "screen": "My number is oh-seven-nine, double four, one-six.  ·  079 44 16 (British style).",
+  "sentence": "My number is oh-seven-nine, double four, one-six.",
+  "note": "079 44 16 (British style)."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Call me on 0472 15 88 30.",
+  "pause": 3,
+  "screen": "Call me on 0472 15 88 30.  ·  Say: oh-four-seven-two, one-five, double eight, three-oh.",
+  "sentence": "Call me on 0472 15 88 30.",
+  "note": "Say: oh-four-seven-two, one-five, double eight, three-oh."
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "American English says “call me at…”; British English says “call me on…”.",
+  "pause": 0.0,
+  "screen": "American English says “call me at…”; British English says “call me on…”.",
+  "text": "American English says “call me at…”; British English says “call me on…”."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "After a number bigger than 1, the noun takes -s: one book, two books, twelve students. After “one”, the noun stays singular. The number itself never takes -s: “three apples”, never “threes apples”. “A” and “one” both mean 1, but “one” makes the number important: I have one brother (only one, not two). For sums: + plus, − minus, × times, ÷ divided by, = is / equals. The verb is singular: Two plus two is four.",
+  "pause": 0.0,
+  "screen": "Numbers with nouns and small sums  ·  FR: Les nombres avec un nom et les petits calculs",
+  "heading": "Numbers with nouns and small sums",
+  "heading_fr": "Les nombres avec un nom et les petits calculs",
+  "body": [
+   "After a number bigger than 1, the noun takes -s: one book, two books, twelve students. After “one”, the noun stays singular. The number itself never takes -s: “three apples”, never “threes apples”.",
+   "“A” and “one” both mean 1, but “one” makes the number important: I have one brother (only one, not two).",
+   "For sums: + plus, − minus, × times, ÷ divided by, = is / equals. The verb is singular: Two plus two is four."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Sum: 3 + 4 = 7. In English: Three plus four is seven.",
+  "pause": 0.0,
+  "screen": "3 + 4 = 7 – Three plus four is seven.",
+  "heads": [
+   "Sum",
+   "In English"
+  ],
+  "cells": [
+   "3 + 4 = 7",
+   "Three plus four is seven."
+  ],
+  "heading": "Numbers with nouns and small sums"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Sum: 10 − 6 = 4. In English: Ten minus six is four.",
+  "pause": 0.0,
+  "screen": "10 − 6 = 4 – Ten minus six is four.",
+  "heads": [
+   "Sum",
+   "In English"
+  ],
+  "cells": [
+   "10 − 6 = 4",
+   "Ten minus six is four."
+  ],
+  "heading": "Numbers with nouns and small sums"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Sum: 5 × 3 = 15. In English: Five times three is fifteen.",
+  "pause": 0.0,
+  "screen": "5 × 3 = 15 – Five times three is fifteen.",
+  "heads": [
+   "Sum",
+   "In English"
+  ],
+  "cells": [
+   "5 × 3 = 15",
+   "Five times three is fifteen."
+  ],
+  "heading": "Numbers with nouns and small sums"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Sum: 20 ÷ 2 = 10. In English: Twenty divided by two is ten.",
+  "pause": 0.0,
+  "screen": "20 ÷ 2 = 10 – Twenty divided by two is ten.",
+  "heads": [
+   "Sum",
+   "In English"
+  ],
+  "cells": [
+   "20 ÷ 2 = 10",
+   "Twenty divided by two is ten."
+  ],
+  "heading": "Numbers with nouns and small sums"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I have two sisters and one brother.",
+  "pause": 3,
+  "screen": "I have two sisters and one brother.  ·  Plural noun after two.",
+  "sentence": "I have two sisters and one brother.",
+  "note": "Plural noun after two."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "There are eighteen students in the class.",
+  "pause": 3,
+  "screen": "There are eighteen students in the class.  ·  A quantity.",
+  "sentence": "There are eighteen students in the class.",
+  "note": "A quantity."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "number. a word or sign like 1, 2 or 3. What's your phone number?",
+  "pause": 1,
+  "screen": "number — a word or sign like 1, 2 or 3  ·  FR: le nombre, le numéro",
+  "word": "number",
+  "definition": "a word or sign like 1, 2 or 3",
+  "example": "What's your phone number?",
+  "fr": "le nombre, le numéro"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "zero. the number 0. It's zero degrees outside.",
+  "pause": 1,
+  "screen": "zero — the number 0  ·  FR: zéro",
+  "word": "zero",
+  "definition": "the number 0",
+  "example": "It's zero degrees outside.",
+  "fr": "zéro"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "double. two of the same digit, one after the other. My number has double five in it.",
+  "pause": 1,
+  "screen": "double — two of the same digit, one after the other  ·  FR: deux fois le même chiffre (au téléphone)",
+  "word": "double",
+  "definition": "two of the same digit, one after the other",
+  "example": "My number has double five in it.",
+  "fr": "deux fois le même chiffre (au téléphone)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "plus. and (in a sum, +). Two plus three is five.",
+  "pause": 1,
+  "screen": "plus — and (in a sum, +)  ·  FR: plus (en calcul)",
+  "word": "plus",
+  "definition": "and (in a sum, +)",
+  "example": "Two plus three is five.",
+  "fr": "plus (en calcul)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "minus. take away (in a sum, −). Ten minus four is six.",
+  "pause": 1,
+  "screen": "minus — take away (in a sum, −)  ·  FR: moins (en calcul)",
+  "word": "minus",
+  "definition": "take away (in a sum, −)",
+  "example": "Ten minus four is six.",
+  "fr": "moins (en calcul)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "count. say numbers in order. Can you count to twenty in English?",
+  "pause": 1,
+  "screen": "count — say numbers in order  ·  FR: compter",
+  "word": "count",
+  "definition": "say numbers in order",
+  "example": "Can you count to twenty in English?",
+  "fr": "compter"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "teenager. a person from 13 to 19 years old. My daughter is a teenager.",
+  "pause": 1,
+  "screen": "teenager — a person from 13 to 19 years old  ·  FR: un ou une adolescent(e)",
+  "word": "teenager",
+  "definition": "a person from 13 to 19 years old",
+  "example": "My daughter is a teenager.",
+  "fr": "un ou une adolescent(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "dozen. twelve. I'd like a dozen eggs.",
+  "pause": 1,
+  "screen": "dozen — twelve  ·  FR: une douzaine",
+  "word": "dozen",
+  "definition": "twelve",
+  "example": "I'd like a dozen eggs.",
+  "fr": "une douzaine"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "half. one of two equal parts. Half of ten is five.",
+  "pause": 1,
+  "screen": "half — one of two equal parts  ·  FR: la moitié",
+  "word": "half",
+  "definition": "one of two equal parts",
+  "example": "Half of ten is five.",
+  "fr": "la moitié"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "repeat. say something again. Can you repeat that, please?",
+  "pause": 1,
+  "screen": "repeat — say something again  ·  FR: répéter",
+  "word": "repeat",
+  "definition": "say something again",
+  "example": "Can you repeat that, please?",
+  "fr": "répéter"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Alone, a -teen number is stressed at the end: thirTEEN /θɜːˈtiːn/. Before a noun the stress can move (THIRteen students), but the long /iː/ of -teen is always clear.",
+  "pause": 3,
+  "screen": "Alone, a -teen number is stressed at the end: thirTEEN /θɜːˈtiːn/. Before a noun the stress can move (THIRteen students), but the long /iː/ of -teen is always clear.",
+  "text": "Alone, a -teen number is stressed at the end: thirTEEN /θɜːˈtiːn/. Before a noun the stress can move (THIRteen students), but the long /iː/ of -teen is always clear."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“Three” /θriː/: put your tongue between your teeth and breathe out. Don't say “tree” or “free”.",
+  "pause": 3,
+  "screen": "“Three” /θriː/: put your tongue between your teeth and breathe out. Don't say “tree” or “free”.",
+  "text": "“Three” /θriː/: put your tongue between your teeth and breathe out. Don't say “tree” or “free”."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“Eight” /eɪt/ sounds like “ate”: the gh is silent.",
+  "pause": 3,
+  "screen": "“Eight” /eɪt/ sounds like “ate”: the gh is silent.",
+  "text": "“Eight” /eɪt/ sounds like “ate”: the gh is silent."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“Twelve” /twelv/ and “twenty” /ˈtwenti/: say the w after the t. In American English, “twenty” often sounds like /ˈtweni/.",
+  "pause": 3,
+  "screen": "“Twelve” /twelv/ and “twenty” /ˈtwenti/: say the w after the t. In American English, “twenty” often sounds like /ˈtweni/.",
+  "text": "“Twelve” /twelv/ and “twenty” /ˈtwenti/: say the w after the t. In American English, “twenty” often sounds like /ˈtweni/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In a phone number, your voice goes up a little at the end of each group and down at the end of the number.",
+  "pause": 3,
+  "screen": "In a phone number, your voice goes up a little at the end of each group and down at the end of the number.",
+  "text": "In a phone number, your voice goes up a little at the end of each group and down at the end of the number."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: fiveteen Say: fifteen five changes to fif-.",
+  "pause": 0.0,
+  "screen": "✗ fiveteen → ✓ fifteen  ·  FR: La base change : five → fif-.",
+  "wrong": "fiveteen",
+  "right": "fifteen",
+  "why": "five changes to fif-.",
+  "why_fr": "La base change : five → fif-."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: eightteen Say: eighteen Only one t.",
+  "pause": 0.0,
+  "screen": "✗ eightteen → ✓ eighteen  ·  FR: Un seul t.",
+  "wrong": "eightteen",
+  "right": "eighteen",
+  "why": "Only one t.",
+  "why_fr": "Un seul t."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: threeteen Say: thirteen three changes to thir-.",
+  "pause": 0.0,
+  "screen": "✗ threeteen → ✓ thirteen  ·  FR: La base change : three → thir-.",
+  "wrong": "threeteen",
+  "right": "thirteen",
+  "why": "three changes to thir-.",
+  "why_fr": "La base change : three → thir-."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: two book Say: two books After a number bigger than 1, the noun takes -s.",
+  "pause": 0.0,
+  "screen": "✗ two book → ✓ two books  ·  FR: Après un nombre supérieur à 1, le nom prend un -s.",
+  "wrong": "two book",
+  "right": "two books",
+  "why": "After a number bigger than 1, the noun takes -s.",
+  "why_fr": "Après un nombre supérieur à 1, le nom prend un -s."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: My number is zero six, twelve, thirty-four… Say: My number is oh six, one two, three four… Say phone numbers digit by digit.",
+  "pause": 0.0,
+  "screen": "✗ My number is zero six, twelve, thirty-four… → ✓ My number is oh six, one two, three four…  ·  FR: Au téléphone, on lit chiffre par chiffre.",
+  "wrong": "My number is zero six, twelve, thirty-four…",
+  "right": "My number is oh six, one two, three four…",
+  "why": "Say phone numbers digit by digit.",
+  "why_fr": "Au téléphone, on lit chiffre par chiffre."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Two plus two are four. Say: Two plus two is four. In sums, the verb is singular (is / equals).",
+  "pause": 0.0,
+  "screen": "✗ Two plus two are four. → ✓ Two plus two is four.  ·  FR: En calcul, le verbe est au singulier (is / equals).",
+  "wrong": "Two plus two are four.",
+  "right": "Two plus two is four.",
+  "why": "In sums, the verb is singular (is / equals).",
+  "why_fr": "En calcul, le verbe est au singulier (is / equals)."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the number in letters.",
+  "pause": 0.0,
+  "screen": "1. Write the word — Write the number in letters.",
+  "title": "1. Write the word",
+  "instruction": "Write the number in letters."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "12 … twelve",
+  "pause": 4,
+  "screen": "12 → twelve",
+  "q": "12",
+  "a": "twelve"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "15 … fifteen",
+  "pause": 4,
+  "screen": "15 → fifteen",
+  "q": "15",
+  "a": "fifteen"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each word has a mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "2. Correct the spelling — Each word has a mistake. Write it correctly.",
+  "title": "2. Correct the spelling",
+  "instruction": "Each word has a mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "fiveteen … fifteen",
+  "pause": 4,
+  "screen": "fiveteen → fifteen",
+  "q": "fiveteen",
+  "a": "fifteen"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "threeteen … thirteen",
+  "pause": 4,
+  "screen": "threeteen → thirteen",
+  "q": "threeteen",
+  "a": "thirteen"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "twelf … twelve",
+  "pause": 4,
+  "screen": "twelf → twelve",
+  "q": "twelf",
+  "a": "twelve"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the sum and the answer in English.",
+  "pause": 0.0,
+  "screen": "3. Say the sum — Write the sum and the answer in English.",
+  "title": "3. Say the sum",
+  "instruction": "Write the sum and the answer in English."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "7 + 6 = ? … Seven plus six is thirteen.",
+  "pause": 4,
+  "screen": "7 + 6 = ? → Seven plus six is thirteen.",
+  "q": "7 + 6 = ?",
+  "a": "Seven plus six is thirteen."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "20 − 9 = ? … Twenty minus nine is eleven.",
+  "pause": 4,
+  "screen": "20 − 9 = ? → Twenty minus nine is eleven.",
+  "q": "20 − 9 = ?",
+  "a": "Twenty minus nine is eleven."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "4 × 4 = ? … Four times four is sixteen.",
+  "pause": 4,
+  "screen": "4 × 4 = ? → Four times four is sixteen.",
+  "q": "4 × 4 = ?",
+  "a": "Four times four is sixteen."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write how a British speaker says this number (digit by digit, with “oh” and “double”).",
+  "pause": 0.0,
+  "screen": "4. Read a phone number — Write how a British speaker says this number (digit by digit, with “oh” and “double”).",
+  "title": "4. Read a phone number",
+  "instruction": "Write how a British speaker says this number (digit by digit, with “oh” and “double”)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "0 44 17 … oh, double four, one seven",
+  "pause": 4,
+  "screen": "0 44 17 → oh, double four, one seven",
+  "q": "0 44 17",
+  "a": "oh, double four, one seven"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "06 12 55 09 … oh six, one two, double five, oh nine",
+  "pause": 4,
+  "screen": "06 12 55 09 → oh six, one two, double five, oh nine",
+  "q": "06 12 55 09",
+  "a": "oh six, one two, double five, oh nine"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "07 98 30 11 … oh seven, nine eight, three oh, double one",
+  "pause": 4,
+  "screen": "07 98 30 11 → oh seven, nine eight, three oh, double one",
+  "q": "07 98 30 11",
+  "a": "oh seven, nine eight, three oh, double one"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly (numbers in letters).",
+  "pause": 0.0,
+  "screen": "5. Correct the mistake — Each sentence has one mistake. Write it correctly (numbers in letters).",
+  "title": "5. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Write it correctly (numbers in letters)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I have two brother. … I have two brothers.",
+  "pause": 4,
+  "screen": "I have two brother. → I have two brothers.",
+  "q": "I have two brother.",
+  "a": "I have two brothers."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She has fourteen years. … She's fourteen.",
+  "pause": 4,
+  "screen": "She has fourteen years. → She's fourteen.",
+  "q": "She has fourteen years.",
+  "a": "She's fourteen."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Room seventeens, please. … Room seventeen, please.",
+  "pause": 4,
+  "screen": "Room seventeens, please. → Room seventeen, please.",
+  "q": "Room seventeens, please.",
+  "a": "Room seventeen, please."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Good evening. Can I have your name, please?",
+  "pause": 4,
+  "screen": "Receptionist: Good evening. Can I have your name, please?",
+  "who": "Receptionist",
+  "line": "Good evening. Can I have your name, please?",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, it's Grace Owona. I have a reservation for two nights.",
+  "pause": 4,
+  "screen": "Mrs Owona: Yes, it's Grace Owona. I have a reservation for two nights.",
+  "who": "Mrs Owona",
+  "line": "Yes, it's Grace Owona. I have a reservation for two nights.",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Thank you. And what's your phone number?",
+  "pause": 4,
+  "screen": "Receptionist: Thank you. And what's your phone number?",
+  "who": "Receptionist",
+  "line": "Thank you. And what's your phone number?",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "It's oh-six, double seven, one-three, one-four, one-nine.",
+  "pause": 4,
+  "screen": "Mrs Owona: It's oh-six, double seven, one-three, one-four, one-nine.",
+  "who": "Mrs Owona",
+  "line": "It's oh-six, double seven, one-three, one-four, one-nine.",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Sorry, is that thirteen or thirty?",
+  "pause": 4,
+  "screen": "Receptionist: Sorry, is that thirteen or thirty?",
+  "who": "Receptionist",
+  "line": "Sorry, is that thirteen or thirty?",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Thirteen: one-three.",
+  "pause": 4,
+  "screen": "Mrs Owona: Thirteen: one-three.",
+  "who": "Mrs Owona",
+  "line": "Thirteen: one-three.",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "pause": 4,
+  "screen": "Receptionist: Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "who": "Receptionist",
+  "line": "Perfect. You're in room eleven, on the second floor. Here's your key.",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Thank you. And what time is breakfast?",
+  "pause": 4,
+  "screen": "Mrs Owona: Thank you. And what time is breakfast?",
+  "who": "Mrs Owona",
+  "line": "Thank you. And what time is breakfast?",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "From seven to ten.",
+  "pause": 4,
+  "screen": "Receptionist: From seven to ten.",
+  "who": "Receptionist",
+  "line": "From seven to ten.",
+  "repeat": true,
+  "speakers": [
+   "Mrs Owona",
+   "Receptionist"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write three true sentences with numbers from 0 to 20: your age or a relative's age, the number of people in your family, a number (bus, room, floor…). Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write three true sentences with numbers from 0 to 20: your age or a relative's age, the number of people in your family, a number (bus, room, floor…).",
+  "instruction": "Write three true sentences with numbers from 0 to 20: your age or a relative's age, the number of people in your family, a number (bus, room, floor…)."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. My niece is nine. There are five people in my family. I take bus number twelve to work.",
+  "pause": 0.0,
+  "screen": "Example answer: My niece is nine. There are five people in my family. I take bus number twelve to work.",
+  "text": "My niece is nine. There are five people in my family. I take bus number twelve to work."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? 8 … eight",
+  "pause": 2,
+  "screen": "8 → eight",
+  "q": "8",
+  "a": "eight",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the number in letters. 3 … three",
+  "pause": 4,
+  "screen": "Write the number in letters. 3 → three",
+  "q": "3",
+  "a": "three",
+  "label": "Quick check",
+  "instruction": "Write the number in letters."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Each word has a mistake. Write it correctly. eightteen … eighteen",
+  "pause": 4,
+  "screen": "Each word has a mistake. Write it correctly. eightteen → eighteen",
+  "q": "eightteen",
+  "a": "eighteen",
+  "label": "Quick check",
+  "instruction": "Each word has a mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the sum and the answer in English. 18 ÷ 3 = ? … Eighteen divided by three is six.",
+  "pause": 4,
+  "screen": "Write the sum and the answer in English. 18 ÷ 3 = ? → Eighteen divided by three is six.",
+  "q": "18 ÷ 3 = ?",
+  "a": "Eighteen divided by three is six.",
+  "label": "Quick check",
+  "instruction": "Write the sum and the answer in English."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. 0 to 12: different words to learn (one /wʌn/, two /tuː/, eight /eɪt/, twelve). 13 to 19: number + -teen, with thirteen, fifteen, eighteen (one t). Zero: zero (general), oh (phone, room), nil (British football). Phone numbers: digit by digit, “double” for two of the same digit. Number > 1 + plural noun: two books. Sums use “is”: Two plus two is four.",
+  "pause": 0.0,
+  "screen": "0 to 12: different words to learn (one /wʌn/, two /tuː/, eight /eɪt/, twelve). · 13 to 19: number + -teen, with thirteen, fifteen, eighteen (one t). · Zero: zero (general), oh (phone, room), nil (British football). · Phone numbers: digit by digit, “double” for two of the same digit. · Number > 1 + plural noun: two books. Sums use “is”: Two plus two is four.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "0 to 12: different words to learn (one /wʌn/, two /tuː/, eight /eɪt/, twelve).",
+   "13 to 19: number + -teen, with thirteen, fifteen, eighteen (one t).",
+   "Zero: zero (general), oh (phone, room), nil (British football).",
+   "Phone numbers: digit by digit, “double” for two of the same digit.",
+   "Number > 1 + plural noun: two books. Sums use “is”: Two plus two is four."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: “To be”: negatives and questions. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-004 “To be”: negatives and questions",
+  "key": "a1-003",
+  "next_key": "A1-004",
+  "next_title": "“To be”: negatives and questions"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]
