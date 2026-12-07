@@ -1,0 +1,36 @@
+# Keeps the Supabase project awake: a free project with no activity for 7 days is paused.
+# One call a week, Wednesday morning (JG's decision, 2026-12-07). Only the publishable key is used.
+# The project URL and publishable key are read from tools/account.js, the single place they live.
+name: supabase-wake
+on:
+  schedule:
+    - cron: "0 6 * * 3"   # Wednesday 06:00 UTC (07:00 in Brussels in winter, 08:00 in summer)
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/account.js
+          sparse-checkout-cone-mode: false
+      - name: Call the database
+        run: |
+          url=$(sed -nE 's/.*var SUPABASE_URL = "([^"]+)".*/\1/p' tools/account.js)
+          key=$(sed -nE 's/.*var SUPABASE_KEY = "([^"]+)".*/\1/p' tools/account.js)
+          if [ -z "$url" ] || [ -z "$key" ]; then
+            echo "::warning title=Supabase::No project URL or key in tools/account.js: nothing to wake"
+            exit 0
+          fi
+          case "$key" in sb_publishable_*) ;; *) echo "::error title=Supabase::Only a sb_publishable_ key is allowed"; exit 1;; esac
+          # A REST query reaches the database; RLS keeps the rows closed to the publishable key.
+          code=$(curl -s --max-time 30 -o /dev/null -w '%{http_code}' \
+            "$url/rest/v1/progress?select=item_id&limit=1" -H "apikey: $key") || code=000
+          echo "::notice title=Supabase::HTTP $code"
+          if [ "$code" = "000" ] || [ "${code:0:1}" = "5" ]; then
+            echo "::error title=Supabase::Project unreachable (paused?): restore it in the Supabase dashboard"
+            exit 1
+          fi
