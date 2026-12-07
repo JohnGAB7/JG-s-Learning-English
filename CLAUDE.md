@@ -70,6 +70,8 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 **Video renders on GitHub Actions (JG, 2026-12-05):** always render videos with `.github/workflows/render-videos.yml` (manual dispatch: inputs `ref` = branch with the sources, `ids` = space-separated lesson ids, `parts` = all/long/short), never locally, to save Claude credits. One matrix job per lesson (long mp4 + srt + quiz + Short); download the `video-<id>` artifacts with the REST API. This is the only workflow Claude may dispatch; `pages.yml` stays never-run.
 
+**Supabase weekly wake (JG, 2026-12-07):** `.github/workflows/supabase-wake.yml` runs by itself every Wednesday at 06:00 UTC and calls the `progress` table with the publishable key read from `tools/account.js`, so the free project is never paused after 7 idle days. If it fails, the project is paused: JG restores it in the Supabase dashboard. Claude does not dispatch it.
+
 ## Technical next steps
 1. Run link and mobile checks across all pages.
 2. Confirm GitHub Pages availability for this private repository and its Actions permissions.
