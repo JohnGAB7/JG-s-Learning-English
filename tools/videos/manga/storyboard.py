@@ -105,6 +105,16 @@ def sprite_for(name: str) -> str:
     return "?"
 
 
+def video_names(dlg: dict) -> dict:
+    """Dialogue names used in the video (casting.json, prenoms_video): speakers and the same names in the lines."""
+    m = CASTING.get("prenoms_video", {})
+    if not dlg or not m:
+        return dlg
+    sub = lambda t: re.sub(r"\b(" + "|".join(map(re.escape, m)) + r")\b", lambda x: m[x.group(1)], t)  # noqa: E731
+    return {"contexte": sub(dlg.get("contexte", "")),
+            "lignes": [[m.get(n, n), sub(t), sub(note)] for n, t, note in dlg.get("lignes", [])]}
+
+
 def cast_sprites(names) -> dict:
     """Sprite per speaker; two speakers never share a sprite (the second takes the next free one of the same pool)."""
     out, used = {}, set()
@@ -133,7 +143,7 @@ def examples(en: dict) -> list[list[str]]:
 def build(lid: str) -> dict:
     en, fr = load("en", lid), load("fr", lid)
     level = en["niveau"]
-    dlg = en.get("dialogue", {})
+    dlg = video_names(en.get("dialogue", {}))
     cast = list(dict.fromkeys(who for who, *_ in dlg.get("lignes", [])))
     url = f"{SITE}/en/lessons/{lid}/"
     pages = []
