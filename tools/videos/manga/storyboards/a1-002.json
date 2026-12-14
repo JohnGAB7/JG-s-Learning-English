@@ -404,15 +404,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "name. What's your name?",
+     "dit": "Name. What's your name?",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "name. What's your name?"
     },
     {
      "qui": "marvette",
-     "dit": "name means the word people call you.",
+     "dit": "Name means the word people call you.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "name means the word people call you."
     }
    ],
    "ecran": {
@@ -426,15 +428,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "surname. My surname is Martin.",
+     "dit": "Surname. My surname is Martin.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "surname. My surname is Martin."
     },
     {
      "qui": "marvette",
-     "dit": "surname means your family name (American: last name).",
+     "dit": "Surname means your family name (American: last name).",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "surname means your family name (American: last name)."
     }
    ],
    "ecran": {
@@ -448,15 +452,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "nationality. What's your nationality?",
+     "dit": "Nationality. What's your nationality?",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "nationality. What's your nationality?"
     },
     {
      "qui": "marvette",
-     "dit": "nationality means the country you belong to officially.",
+     "dit": "Nationality means the country you belong to officially.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "nationality means the country you belong to officially."
     }
    ],
    "ecran": {
@@ -470,15 +476,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "country. Canada is a big country.",
+     "dit": "Country. Canada is a big country.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "country. Canada is a big country."
     },
     {
      "qui": "marvette",
-     "dit": "country means an area of land with its own government.",
+     "dit": "Country means an area of land with its own government.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "country means an area of land with its own government."
     }
    ],
    "ecran": {
@@ -492,15 +500,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "job. I like my job.",
+     "dit": "Job. I like my job.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "job. I like my job."
     },
     {
      "qui": "marvette",
-     "dit": "job means the work you do to get money.",
+     "dit": "Job means the work you do to get money.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "job means the work you do to get money."
     }
    ],
    "ecran": {
@@ -732,7 +742,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Good morning.",
+     "dit": "The answer is “Good morning”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -757,7 +767,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Good evening.",
+     "dit": "The answer is “Good evening”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -782,7 +792,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Good night.",
+     "dit": "The answer is “Good night”.",
      "pose": "pouce",
      "duree": 2.1
     }

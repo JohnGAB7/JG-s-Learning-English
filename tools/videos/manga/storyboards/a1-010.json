@@ -356,15 +356,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "help. Can you help me, please?",
+     "dit": "Help. Can you help me, please?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "help. Can you help me, please?"
     },
     {
      "qui": "marvette",
-     "dit": "help means make it easier for someone to do something.",
+     "dit": "Help means make it easier for someone to do something.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "help means make it easier for someone to do something."
     }
    ],
    "ecran": {
@@ -378,15 +380,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "call. Call me tonight.",
+     "dit": "Call. Call me tonight.",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "call. Call me tonight."
     },
     {
      "qui": "marvette",
-     "dit": "call means phone someone.",
+     "dit": "Call means phone someone.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "call means phone someone."
     }
    ],
    "ecran": {
@@ -400,15 +404,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "ask. Ask her. She knows.",
+     "dit": "Ask. Ask her. She knows.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "ask. Ask her. She knows."
     },
     {
      "qui": "marvette",
-     "dit": "ask means say a question to someone.",
+     "dit": "Ask means say a question to someone.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "ask means say a question to someone."
     }
    ],
    "ecran": {
@@ -422,15 +428,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "tell. Tell them the news.",
+     "dit": "Tell. Tell them the news.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "tell. Tell them the news."
     },
     {
      "qui": "marvette",
-     "dit": "tell means give information to someone.",
+     "dit": "Tell means give information to someone.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "tell means give information to someone."
     }
    ],
    "ecran": {
@@ -444,15 +452,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "send. Send it to me by email.",
+     "dit": "Send. Send it to me by email.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "send. Send it to me by email."
     },
     {
      "qui": "marvette",
-     "dit": "send means make something go to someone.",
+     "dit": "Send means make something go to someone.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "send means make something go to someone."
     }
    ],
    "ecran": {
@@ -690,7 +700,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: me.",
+     "dit": "The answer is “me”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -707,14 +717,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "he",
+     "dit": "He",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "he",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: him.",
+     "dit": "The answer is “him”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -731,14 +742,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "she",
+     "dit": "She",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "she",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: her.",
+     "dit": "The answer is “her”.",
      "pose": "pouce",
      "duree": 1.7
     }

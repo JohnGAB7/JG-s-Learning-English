@@ -425,15 +425,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "ready. Are you ready to start?",
+     "dit": "Ready. Are you ready to start?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "ready. Are you ready to start?"
     },
     {
      "qui": "marvette",
-     "dit": "ready means prepared to do something.",
+     "dit": "Ready means prepared to do something.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "ready means prepared to do something."
     }
    ],
    "ecran": {
@@ -447,15 +449,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "sure. Are you sure? — Yes, I am.",
+     "dit": "Sure. Are you sure? — Yes, I am.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "sure. Are you sure? — Yes, I am."
     },
     {
      "qui": "marvette",
-     "dit": "sure means certain.",
+     "dit": "Sure means certain.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "sure means certain."
     }
    ],
    "ecran": {
@@ -469,15 +473,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "open. Is the bank open today?",
+     "dit": "Open. Is the bank open today?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "open. Is the bank open today?"
     },
     {
      "qui": "marvette",
-     "dit": "open means people can go in.",
+     "dit": "Open means people can go in.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "open means people can go in."
     }
    ],
    "ecran": {
@@ -491,15 +497,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "closed. The museum isn't open; it's closed.",
+     "dit": "Closed. The museum isn't open; it's closed.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "closed. The museum isn't open; it's closed."
     },
     {
      "qui": "marvette",
-     "dit": "closed means not open.",
+     "dit": "Closed means not open.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "closed means not open."
     }
    ],
    "ecran": {
@@ -513,15 +521,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "far. Is the station far from here?",
+     "dit": "Far. Is the station far from here?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "far. Is the station far from here?"
     },
     {
      "qui": "marvette",
-     "dit": "far means a long way away.",
+     "dit": "Far means a long way away.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "far means a long way away."
     }
    ],
    "ecran": {
@@ -748,7 +758,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: I'm not hungry.",
+     "dit": "The answer is “I'm not hungry”.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -772,10 +782,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: She isn't at work. or She's not at work.",
+     "dit": "The answer is “She isn't at work. or She's not at work”.",
      "pose": "pouce",
      "duree": 5.1,
-     "ecrit": "The answer is: She isn't at work. / She's not at work."
+     "ecrit": "The answer is “She isn't at work. / She's not at work”."
     }
    ],
    "ecran": {
@@ -797,10 +807,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: They aren't Canadian. or They're not Canadian.",
+     "dit": "The answer is “They aren't Canadian. or They're not Canadian”.",
      "pose": "pouce",
      "duree": 4.3,
-     "ecrit": "The answer is: They aren't Canadian. / They're not Canadian."
+     "ecrit": "The answer is “They aren't Canadian. / They're not Canadian”."
     }
    ],
    "ecran": {
