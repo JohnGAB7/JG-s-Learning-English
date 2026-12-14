@@ -77,9 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "one small bed. one big bed. two separate beds. very common in the UK. meals included in the price.",
+     "dit": "One small bed. one big bed. two separate beds. very common in the UK. meals included in the price.",
      "pose": "montre",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "one small bed. one big bed. two separate beds. very common in the UK. meals included in the price."
     }
    ],
    "ecran": {
@@ -267,7 +268,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "available means free, not booked.",
+     "dit": "Available means free, not booked.",
      "pose": "presente",
      "duree": 2.1,
      "ecrit": "available = free, not booked."
@@ -349,15 +350,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "book. I booked a twin room online.",
+     "dit": "Book. I booked a twin room online.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "book. I booked a twin room online."
     },
     {
      "qui": "marvette",
-     "dit": "book means ask for a room, seat or table for a later time.",
+     "dit": "Book means ask for a room, seat or table for a later time.",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "book means ask for a room, seat or table for a later time."
     }
    ],
    "ecran": {
@@ -371,15 +374,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "check in. You can check in from 2 p.m.",
+     "dit": "Check in. You can check in from 2 p.m.",
      "pose": "explique",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "check in. You can check in from 2 p.m."
     },
     {
      "qui": "marvette",
-     "dit": "check in means arrive and register at a hotel or airport.",
+     "dit": "Check in means arrive and register at a hotel or airport.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "check in means arrive and register at a hotel or airport."
     }
    ],
    "ecran": {
@@ -393,15 +398,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "check out. We have to check out before eleven.",
+     "dit": "Check out. We have to check out before eleven.",
      "pose": "explique",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "check out. We have to check out before eleven."
     },
     {
      "qui": "marvette",
-     "dit": "check out means pay and leave a hotel.",
+     "dit": "Check out means pay and leave a hotel.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "check out means pay and leave a hotel."
     }
    ],
    "ecran": {
@@ -415,15 +422,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "available. Have you got any rooms available?",
+     "dit": "Available. Have you got any rooms available?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "available. Have you got any rooms available?"
     },
     {
      "qui": "marvette",
-     "dit": "available means free, that you can have or use.",
+     "dit": "Available means free, that you can have or use.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "available means free, that you can have or use."
     }
    ],
    "ecran": {
@@ -437,15 +446,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "luggage. Can I leave my luggage at reception?",
+     "dit": "Luggage. Can I leave my luggage at reception?",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "luggage. Can I leave my luggage at reception?"
     },
     {
      "qui": "marvette",
-     "dit": "luggage means the bags you travel with (uncountable).",
+     "dit": "Luggage means the bags you travel with (uncountable).",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "luggage means the bags you travel with (uncountable)."
     }
    ],
    "ecran": {
@@ -687,7 +698,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: a single room.",
+     "dit": "The answer is “a single room”.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -711,7 +722,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: a double room.",
+     "dit": "The answer is “a double room”.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -735,7 +746,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: a twin room.",
+     "dit": "The answer is “a twin room”.",
      "pose": "pouce",
      "duree": 2.6
     }

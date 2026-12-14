@@ -357,15 +357,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "book. I'd like to book a table.",
+     "dit": "Book. I'd like to book a table.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "book. I'd like to book a table."
     },
     {
      "qui": "marvette",
-     "dit": "book means ask for a table or room for a later time.",
+     "dit": "Book means ask for a table or room for a later time.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "book means ask for a table or room for a later time."
     }
    ],
    "ecran": {
@@ -379,15 +381,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "reservation. We have a reservation for eight.",
+     "dit": "Reservation. We have a reservation for eight.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "reservation. We have a reservation for eight."
     },
     {
      "qui": "marvette",
-     "dit": "reservation means a table or room that is kept for you.",
+     "dit": "Reservation means a table or room that is kept for you.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "reservation means a table or room that is kept for you."
     }
    ],
    "ecran": {
@@ -401,15 +405,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "starter. Would you like a starter?",
+     "dit": "Starter. Would you like a starter?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "starter. Would you like a starter?"
     },
     {
      "qui": "marvette",
-     "dit": "starter means a small first dish (US: appetizer).",
+     "dit": "Starter means a small first dish (US: appetizer).",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "starter means a small first dish (US: appetizer)."
     }
    ],
    "ecran": {
@@ -423,15 +429,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "main course. For my main course, I'll have the fish.",
+     "dit": "Main course. For my main course, I'll have the fish.",
      "pose": "explique",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "main course. For my main course, I'll have the fish."
     },
     {
      "qui": "marvette",
-     "dit": "main course means the biggest dish of a meal (US: entrée).",
+     "dit": "Main course means the biggest dish of a meal (US: entrée).",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "main course means the biggest dish of a meal (US: entrée)."
     }
    ],
    "ecran": {
@@ -445,15 +453,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "side dish. Rice comes as a side dish.",
+     "dit": "Side dish. Rice comes as a side dish.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "side dish. Rice comes as a side dish."
     },
     {
      "qui": "marvette",
-     "dit": "side dish means extra food served with the main dish.",
+     "dit": "Side dish means extra food served with the main dish.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "side dish means extra food served with the main dish."
     }
    ],
    "ecran": {
@@ -700,7 +710,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: waiter.",
+     "dit": "The answer is “waiter”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -724,7 +734,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: customer.",
+     "dit": "The answer is “customer”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -748,7 +758,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: waiter.",
+     "dit": "The answer is “waiter”.",
      "pose": "pouce",
      "duree": 1.7
     }

@@ -78,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "neutral. polite. neutral. neutral.",
+     "dit": "Neutral. polite. neutral. neutral.",
      "pose": "montre",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "neutral. polite. neutral. neutral."
     }
    ],
    "ecran": {
@@ -401,15 +402,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "call back. Can you call me back later?",
+     "dit": "Call back. Can you call me back later?",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "call back. Can you call me back later?"
     },
     {
      "qui": "marvette",
-     "dit": "call back means phone someone again.",
+     "dit": "Call back means phone someone again.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "call back means phone someone again."
     }
    ],
    "ecran": {
@@ -423,15 +426,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "hang up. Please don't hang up.",
+     "dit": "Hang up. Please don't hang up.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "hang up. Please don't hang up."
     },
     {
      "qui": "marvette",
-     "dit": "hang up means end a phone call.",
+     "dit": "Hang up means end a phone call.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "hang up means end a phone call."
     }
    ],
    "ecran": {
@@ -445,15 +450,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "hold on. Hold on a second.",
+     "dit": "Hold on. Hold on a second.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "hold on. Hold on a second."
     },
     {
      "qui": "marvette",
-     "dit": "hold on means wait for a short time.",
+     "dit": "Hold on means wait for a short time.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "hold on means wait for a short time."
     }
    ],
    "ecran": {
@@ -467,15 +474,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "voicemail. I left a message on her voicemail.",
+     "dit": "Voicemail. I left a message on her voicemail.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "voicemail. I left a message on her voicemail."
     },
     {
      "qui": "marvette",
-     "dit": "voicemail means a system that records phone messages.",
+     "dit": "Voicemail means a system that records phone messages.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "voicemail means a system that records phone messages."
     }
    ],
    "ecran": {
@@ -489,15 +498,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "message. Can I take a message?",
+     "dit": "Message. Can I take a message?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "message. Can I take a message?"
     },
     {
      "qui": "marvette",
-     "dit": "message means information you leave for someone.",
+     "dit": "Message means information you leave for someone.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "message means information you leave for someone."
     }
    ],
    "ecran": {
@@ -741,10 +752,9 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Who's calling, please?",
+     "dit": "The answer is “Who's calling, please?”.",
      "pose": "pouce",
-     "duree": 2.6,
-     "ecrit": "The answer is: Who's calling, please?."
+     "duree": 2.6
     }
    ],
    "ecran": {
@@ -766,10 +776,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Hold on, please. or Just a moment, please.",
+     "dit": "The answer is “Hold on, please. or Just a moment, please”.",
      "pose": "pouce",
      "duree": 4.7,
-     "ecrit": "The answer is: Hold on, please. / Just a moment, please."
+     "ecrit": "The answer is “Hold on, please. / Just a moment, please”."
     }
    ],
    "ecran": {
@@ -791,10 +801,9 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Can I take a message?",
+     "dit": "The answer is “Can I take a message?”.",
      "pose": "pouce",
-     "duree": 3.4,
-     "ecrit": "The answer is: Can I take a message?."
+     "duree": 3.4
     }
    ],
    "ecran": {

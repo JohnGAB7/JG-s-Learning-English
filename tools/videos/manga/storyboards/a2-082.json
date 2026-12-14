@@ -313,9 +313,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "weather: no “a”.",
+     "dit": "Weather: no “a”.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "weather: no “a”."
     }
    ],
    "ecran": {
@@ -394,15 +395,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "weather. What’s the weather like in Paris?",
+     "dit": "Weather. What’s the weather like in Paris?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "weather. What’s the weather like in Paris?"
     },
     {
      "qui": "marvette",
-     "dit": "weather means the sun, rain, wind, etc. at a time and place (uncountable).",
+     "dit": "Weather means the sun, rain, wind, etc. at a time and place (uncountable).",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "weather means the sun, rain, wind, etc. at a time and place (uncountable)."
     }
    ],
    "ecran": {
@@ -416,15 +419,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "sunny. It’s sunny and warm today.",
+     "dit": "Sunny. It’s sunny and warm today.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "sunny. It’s sunny and warm today."
     },
     {
      "qui": "marvette",
-     "dit": "sunny means with a lot of sun.",
+     "dit": "Sunny means with a lot of sun.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "sunny means with a lot of sun."
     }
    ],
    "ecran": {
@@ -438,15 +443,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "cloudy. It’s cloudy, but it isn’t raining.",
+     "dit": "Cloudy. It’s cloudy, but it isn’t raining.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "cloudy. It’s cloudy, but it isn’t raining."
     },
     {
      "qui": "marvette",
-     "dit": "cloudy means with a lot of clouds.",
+     "dit": "Cloudy means with a lot of clouds.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "cloudy means with a lot of clouds."
     }
    ],
    "ecran": {
@@ -460,15 +467,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "windy. It’s too windy to go sailing.",
+     "dit": "Windy. It’s too windy to go sailing.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "windy. It’s too windy to go sailing."
     },
     {
      "qui": "marvette",
-     "dit": "windy means with a lot of wind.",
+     "dit": "Windy means with a lot of wind.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "windy means with a lot of wind."
     }
    ],
    "ecran": {
@@ -482,15 +491,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "shower. There will be showers this afternoon.",
+     "dit": "Shower. There will be showers this afternoon.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "shower. There will be showers this afternoon."
     },
     {
      "qui": "marvette",
-     "dit": "shower means a short period of rain.",
+     "dit": "Shower means a short period of rain.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "shower means a short period of rain."
     }
    ],
    "ecran": {
@@ -719,14 +730,15 @@
     },
     {
      "qui": "john",
-     "dit": "sun",
+     "dit": "Sun",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "sun",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: sunny.",
+     "dit": "The answer is “sunny”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -743,14 +755,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "cloud",
+     "dit": "Cloud",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "cloud",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: cloudy.",
+     "dit": "The answer is “cloudy”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -767,14 +780,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "wind",
+     "dit": "Wind",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "wind",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: windy.",
+     "dit": "The answer is “windy”.",
      "pose": "pouce",
      "duree": 1.7
     }
