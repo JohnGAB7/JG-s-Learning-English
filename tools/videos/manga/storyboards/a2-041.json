@@ -1,0 +1,882 @@
+{
+ "id": "a2-041",
+ "niveau": "A2",
+ "numero": 41,
+ "titre": "The past simple: regular verbs",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 491.0,
+ "personnages_secondaires": {
+  "Daniel": "?",
+  "Sophie": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Monday morning at an office in Brussels. Two colleagues talk about their weekend.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I didn't worked yesterday.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The past simple: regular verbs.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I didn't work yesterday.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "The past simple: regular verbs",
+    "niveau": "A2",
+    "numero": 41
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The past simple is for an action that is finished, at a time in the past that we know or say. It is the main tense for telling stories and talking about your day, your weekend or your life.",
+     "pose": "presente",
+     "duree": 16.7
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: subject + verb-ed, subject + didn't + base, Did + subject + base …?.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Here is the rule: subject + verb-ed · subject + didn't + base · Did + subject + base …?."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "subject + verb-ed · subject + didn't + base · Did + subject + base …?",
+    "titre": "When do we use the past simple?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "work → worked, watch → watched, clean → cleaned live → lived, like → liked, dance → danced study → studied, try → tried, carry → carried play → played, enjoy → enjoyed, stay → stayed stop → stopped, plan → planned, prefer → preferred",
+     "pose": "montre",
+     "duree": 19.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "End of the verb",
+     "Rule",
+     "Examples"
+    ],
+    "lignes": [
+     [
+      "most verbs",
+      "+ -ed",
+      "work → worked, watch → watched, clean → cleaned"
+     ],
+     [
+      "silent -e",
+      "+ -d only",
+      "live → lived, like → liked, dance → danced"
+     ],
+     [
+      "consonant + y",
+      "y → i + -ed",
+      "study → studied, try → tried, carry → carried"
+     ],
+     [
+      "vowel + y",
+      "+ -ed (keep the y)",
+      "play → played, enjoy → enjoyed, stay → stayed"
+     ],
+     [
+      "one vowel + one consonant, stressed syllable",
+      "double the consonant",
+      "stop → stopped, plan → planned, prefer → preferred"
+     ],
+     [
+      "last syllable not stressed",
+      "do not double",
+      "visit → visited, open → opened, listen → listened"
+     ],
+     [
+      "final -w, -x, -y",
+      "never doubled",
+      "show → showed, fix → fixed, snow → snowed"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "General rule: base verb + -ed (work → worked, play → played, open → opened).",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Some spelling rules depend on the end of the verb. The same rules work for other endings (-er, -est), so they are useful later too.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "British and American English: travel → travelled (UK) or traveled (US), cancel → cancelled (UK) or canceled (US). In British English, a final -l is doubled even when the syllable is not stressed.",
+     "pose": "reflechi",
+     "duree": 14.1,
+     "ecrit": "British and American English: travel → travelled (UK) / traveled (US), cancel → cancelled (UK) / canceled (US). In British English, a final -l is doubled even when the syllable is not stressed."
+    }
+   ],
+   "ecran": {
+    "titre": "Positive form and -ed spelling",
+    "tableau": {
+     "entetes": [
+      "End of the verb",
+      "Rule",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "most verbs",
+       "+ -ed",
+       "work → worked, watch → watched, clean → cleaned"
+      ],
+      [
+       "silent -e",
+       "+ -d only",
+       "live → lived, like → liked, dance → danced"
+      ],
+      [
+       "consonant + y",
+       "y → i + -ed",
+       "study → studied, try → tried, carry → carried"
+      ],
+      [
+       "vowel + y",
+       "+ -ed (keep the y)",
+       "play → played, enjoy → enjoyed, stay → stayed"
+      ],
+      [
+       "one vowel + one consonant, stressed syllable",
+       "double the consonant",
+       "stop → stopped, plan → planned, prefer → preferred"
+      ],
+      [
+       "last syllable not stressed",
+       "do not double",
+       "visit → visited, open → opened, listen → listened"
+      ],
+      [
+       "final -w, -x, -y",
+       "never doubled",
+       "show → showed, fix → fixed, snow → snowed"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the negative, use the helper verb did + not (short form didn't) and then the base verb, without -ed. “Did” already shows the past, so the main verb goes back to its base form.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full form “did not” is for careful writing or for emphasis.",
+     "pose": "explique",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Negative: didn't + base verb",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To ask a question: Did + subject + base verb? Answer with a short answer: “Yes, I did.” or “No, I didn't.” Do not repeat the main verb.",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a question word, put it first: What did you cook? Where did they stay? You will practise past questions more in lesson 67.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Questions and short answers",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Pattern",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "positive",
+       "subject + verb-ed",
+       "You cooked dinner."
+      ],
+      [
+       "negative",
+       "subject + didn't + base",
+       "You didn't cook dinner."
+      ],
+      [
+       "question",
+       "Did + subject + base?",
+       "Did you cook dinner?"
+      ],
+      [
+       "short answer",
+       "Yes, subject + did. / No, subject + didn't.",
+       "Yes, I did. / No, I didn't."
+      ],
+      [
+       "Wh- question",
+       "Wh- + did + subject + base?",
+       "What did you cook?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many learners say “I have worked yesterday”. This is wrong: when we say or know a finished past time (yesterday, in 2020, last week), English needs the past simple.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The present perfect (lesson 51) links the past to now, with no finished time. For now, remember: finished past time word = past simple.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Past simple or present perfect? A first guide",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I worked in Douala last year.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finished period: last year.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I worked in Douala last year.",
+    "note": "Finished period: last year."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She called me yesterday evening.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "A finished moment: yesterday evening.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "She called me yesterday evening.",
+    "note": "A finished moment: yesterday evening."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We visited Bruges two weeks ago.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Ago” comes after the time period.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "We visited Bruges two weeks ago.",
+    "note": "“Ago” comes after the time period."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After voiceless sounds,,,,,, -ed sounds like: worked, stopped, watched.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "After voiceless sounds /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed sounds like /t/: worked /wɜːkt/, stopped /stɒpt/, watched /wɒtʃt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After voiced sounds (vowels,,,,,,,…), -ed sounds like: played, lived, opened.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "After voiced sounds (vowels, /b/, /g/, /v/, /z/, /m/, /n/, /l/…), -ed sounds like /d/: played /pleɪd/, lived /lɪvd/, opened /ˈəʊpənd/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Only after or, -ed adds a syllable: wanted, needed, visited.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Only after /t/ or /d/, -ed adds a syllable /ɪd/: wanted /ˈwɒntɪd/, needed /ˈniːdɪd/, visited /ˈvɪzɪtɪd/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "yesterday. I called my sister yesterday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "yesterday means the day before today.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "yesterday",
+    "exemple": "I called my sister yesterday.",
+    "sens": "the day before today"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "ago. We moved here three years ago.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "ago means before now (it comes after the time period).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "ago",
+    "exemple": "We moved here three years ago.",
+    "sens": "before now (it comes after the time period)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "last. I travelled a lot last year.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "last means the one before this one (last week, last year).",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "last",
+    "exemple": "I travelled a lot last year.",
+    "sens": "the one before this one (last week, last year)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "arrive. The train arrived late.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "arrive means to reach a place.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "arrive",
+    "exemple": "The train arrived late.",
+    "sens": "to reach a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "decide. She decided to learn English.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "decide means to choose to do something.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "decide",
+    "exemple": "She decided to learn English.",
+    "sens": "to choose to do something"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't worked yesterday.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't work yesterday.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After did or didn't, use the base verb: did already shows the past.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "After did / didn't, use the base verb: did already shows the past."
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't worked yesterday.",
+    "juste": "I didn't work yesterday.",
+    "pourquoi": "After did / didn't, use the base verb: did already shows the past."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you visited Paris?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Did you visit Paris?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same in questions: Did + base verb.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Did you visited Paris?",
+    "juste": "Did you visit Paris?",
+    "pourquoi": "Same in questions: Did + base verb."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have watched the match last night.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I watched the match last night.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a finished time (last night), use the past simple.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I have watched the match last night.",
+    "juste": "I watched the match last night.",
+    "pourquoi": "With a finished time (last night), use the past simple."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday morning at an office in Brussels. Two colleagues talk about their weekend.",
+   "personnages": {
+    "Daniel": "?",
+    "Sophie": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "Hi Daniel! Did you enjoy your weekend?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A Did question."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Short answer, then visited /ɪd/."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Oh, nice! What did you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Wh- question: What did you do?"
+    },
+    {
+     "qui": "Daniel",
+     "dit": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "walked /t/, tried: y → ied."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Did he like them?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Did + base verb."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "He loved them! But it rained on Sunday, so we stayed at home and watched a film.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "loved /d/, rained /d/, stayed /d/, watched /t/."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "I didn't do much. I just cleaned my flat and called my parents.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Negative: didn't + do."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "That sounds relaxing!",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "A natural reaction."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Hi Daniel! Did you enjoy your weekend?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, I did, thanks. My cousin visited us from Yaoundé.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Oh, nice! What did you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Daniel",
+     "dit": "On Saturday we walked around the Grand-Place and we tried some Belgian waffles.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple of each verb. Check the spelling.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "play",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: played.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "play",
+    "reponse": "played",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple of each verb. Check the spelling.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "study",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: studied.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "study",
+    "reponse": "studied",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple of each verb. Check the spelling.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "live",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: lived.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "live",
+    "reponse": "lived",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Regular past simple = base + -ed, the same for every subject (no -s).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spelling: live → lived, study → studied, play → played, stop → stopped.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negatives and questions: didn't or Did + base verb (never didn't worked).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Negatives and questions: didn't / Did + base verb (never didn't worked)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "-ed sounds:,, and only after a t or d sound.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "-ed sounds: /t/, /d/, and /ɪd/ only after a t or d sound."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Regular past simple = base + -ed, the same for every subject (no -s).",
+     "Spelling: live → lived, study → studied, play → played, stop → stopped.",
+     "Negatives and questions: didn't / Did + base verb (never didn't worked).",
+     "-ed sounds: /t/, /d/, and /ɪd/ only after a t or d sound."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-041/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-041/"
+}
