@@ -54,6 +54,17 @@ def check(lang, k):
         if len(x) != 3: w("erreurs are [wrong, right, why]")
     for x in n.get("mots", []):
         if len(x) != 3: w("mots are [word, sentence, meaning]")
+    # Optional enrichment blocks (JG, 2026-12-14, from his tutor's lesson format)
+    words = [m[0] for m in n.get("mots", [])]
+    for x in n.get("mots_pieges", []):
+        if len(x) != 2 or x[0] not in words: w("mots_pieges are [word from mots, trap note]")
+    if "echauffement" in n and len(n["echauffement"]) < 3: w("echauffement: at least 3 questions")
+    if "mission" in n:
+        ms = n["mission"]
+        if not ms.get("situation") or len(ms.get("phrases", [])) < 4 or any(len(x) != 2 for x in ms.get("phrases", [])) or len(ms.get("consignes", [])) < 3:
+            w("mission: situation, at least 4 phrases [english, note], at least 3 consignes")
+    if "je_sais" in n and len(n["je_sais"]) < 3: w("je_sais: at least 3 statements")
+    if "devoir" in n and not isinstance(n["devoir"], str): w("devoir is a string")
     dl = n.get("dialogue") or {}
     if not dl.get("contexte") or len(dl.get("lignes", [])) < 6 or any(len(x) != 3 for x in dl.get("lignes", [])): w("dialogue: contexte + at least 6 lines [who, line, note]")
     items = 0

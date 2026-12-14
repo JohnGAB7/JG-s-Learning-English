@@ -500,7 +500,23 @@ def build_lesson_rich(i, n):
     nua_html = (f'<h3>{t("Usage nuances: correct, but different", "Nuances d’usage : correct, mais différent")}</h3><div class="table-wrap"><table class="mistakes nuances"><thead><tr><th>{t("Correct", "Correct")}</th><th>{t("Often better", "Souvent préférable")}</th><th>{t("Difference", "Différence")}</th></tr></thead><tbody>{nua}</tbody></table></div>') if nua else ""
     dl = n["dialogue"]
     dia = "".join(f'<div class="dialogue-line"><span class="dialogue-who">{e(who)}</span><p><strong lang="en">{e(line)}</strong><br><span class="example-note">{e(tr)}</span></p></div>' for who, line, tr in dl["lignes"])
-    mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a></td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
+    traps = dict(n.get("mots_pieges") or [])
+    mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a>'
+                   + (f'<br><span class="word-trap">⚠ {e(traps[w])}</span>' if w in traps else "") + f'</td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
+    warm = "".join(f"<li>{e(q)}</li>" for q in n.get("echauffement") or [])
+    warm_html = (f'<div class="warmup" data-ws="speaking"><h2>{t("Warm-up: talk about you", "Pour commencer : parle de toi")}</h2><p class="muted">{t("Answer out loud in English, in short sentences, before you read the lesson.", "Réponds à voix haute en anglais, en phrases courtes, avant de lire la leçon.")}</p><ol>{warm}</ol></div>') if warm else ""
+    ms = n.get("mission")
+    if ms:
+        mph = "".join(f'<tr><td lang="en"><strong>{e(a)}</strong></td><td>{e(b)}</td></tr>' for a, b in ms["phrases"])
+        mco = "".join(f"<li>{e(x)}</li>" for x in ms["consignes"])
+        mission_html = (f'<h2>{t("Speaking mission", "Mission orale")}</h2><div class="mission" data-ws="speaking"><p><strong>{t("The situation:", "La situation :")}</strong> {e(ms["situation"])}</p>'
+                        f'<p><strong>{t("Key sentences", "Phrases clés")}</strong></p><div class="table-wrap"><table class="words"><tbody>{mph}</tbody></table></div>'
+                        f'<p><strong>{t("Your mission", "Ta mission")}</strong></p><ul>{mco}</ul></div>')
+    else:
+        mission_html = ""
+    cans = "".join(f'<tr><td>{e(x)}</td>' + "".join(f'<td class="can-box"><input type="radio" name="can-{lid(n)}-{j}" aria-label="{e(lab)}"></td>' for lab in (t("Not yet", "Pas encore"), t("Almost", "Presque"), t("Yes", "Oui"))) + "</tr>" for j, x in enumerate(n.get("je_sais") or []))
+    can_html = (f'<h2>{t("Check yourself: what can you do now?", "Je sais faire : où en es-tu ?")}</h2><div class="table-wrap"><table class="self-check"><thead><tr><th>{t("I can…", "Je sais…")}</th><th>{t("Not yet", "Pas encore")}</th><th>{t("Almost", "Presque")}</th><th>{t("Yes", "Oui")}</th></tr></thead><tbody>{cans}</tbody></table></div>') if cans else ""
+    hw_html = (f'<div class="homework"><strong>{t("Homework (10 minutes)", "Petit devoir (10 minutes)")}</strong><p>{e(n["devoir"])}</p></div>') if n.get("devoir") else ""
     exos = ""
     for x in n["exercices"]:
         qs = "".join(f"<li>{e(q)}</li>" for q, _ in x["items"])
@@ -518,15 +534,15 @@ def build_lesson_rich(i, n):
             f'<section class="section"><div class="container lesson-layout"><article class="lesson-content">'
             f'<div class="lesson-meta"><span>⏱ <strong>30–45 min</strong></span><span>✎ {t("Written by", "Rédigé par")} <strong>JG</strong></span><span>◎ {t("Level", "Niveau")} <strong>{c}</strong></span></div>{other}'
             f'<div class="objectives"><strong>{t("By the end of this lesson, you will be able to:", "À la fin de cette leçon, tu sauras :")}</strong><ul>{obj}</ul></div>'
-            f'{video_slots(lesson=lid(n))}{secs}'
+            f'{video_slots(lesson=lid(n))}{warm_html}{secs}'
             f'<h2>{t("The formula", "La formule")}</h2><div class="formula" lang="en">{e(n["formule"])}</div>'
             f'<h2>{t("Pronunciation", "Prononciation")}</h2><p class="ws-label" data-ws="pronunciation">{e(WS["pronunciation"])}</p><ul>{pron}</ul>'
             f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>{nua_html}'
             f'<h2>{t("In a conversation", "En situation")}</h2><p class="ws-label" data-ws="listening">{e(WS["listening"])}</p><p class="muted">{e(dl["contexte"])}</p><div class="dialogue" data-ws="listening">{dia}</div>'
             f'<h2>{t("Words to remember", "Les mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Click a word to hear its British and American pronunciation.", "Clique sur un mot pour entendre sa prononciation britannique et américaine.")}</p>'
             f'<div class="table-wrap"><table class="words" data-ws="vocabulary"><thead><tr><th>{t("Word", "Mot")}</th><th>{t("In context", "En contexte")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{mots}</tbody></table></div>'
-            f'<h2>{t("Exercises", "Exercices")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("From easy to harder. Answer without looking at the lesson, then check each exercise.", "Du plus simple au plus difficile. Réponds sans regarder la leçon, puis vérifie chaque exercice.")}</p>{exos}'
-            f'<aside class="lesson-takeaway" aria-label="{t("Key points", "À retenir")}"><strong>{t("Key points", "À retenir")}</strong><ul>{keep}</ul></aside>'
+            f'<h2>{t("Exercises", "Exercices")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("From easy to harder. Answer without looking at the lesson, then check each exercise.", "Du plus simple au plus difficile. Réponds sans regarder la leçon, puis vérifie chaque exercice.")}</p>{exos}{mission_html}{can_html}'
+            f'<aside class="lesson-takeaway" aria-label="{t("Key points", "À retenir")}"><strong>{t("Key points", "À retenir")}</strong><ul>{keep}</ul></aside>{hw_html}'
             f'<h2>{t("Go further", "Pour aller plus loin")}</h2><p><strong>{t("Related lessons", "Leçons liées")}</strong></p><ul>{rel}</ul><p><strong>{t("Check it in the references", "Vérifier dans les références")}</strong></p><ul>{refs}</ul>'
             f'{done_block(n)}{lesson_nav(i)}</article>'
             f'<aside class="lesson-aside"><span class="tag">{t("Complete lesson", "Leçon complète")}</span><h3>{t("At a glance", "En bref")}</h3><p><strong>{t("Lesson", "Leçon")}</strong><br>{c} · {n["n"]:03d}</p>'
