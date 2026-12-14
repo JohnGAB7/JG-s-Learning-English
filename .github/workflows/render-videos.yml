@@ -91,7 +91,7 @@ jobs:
           [ -s kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin $base/voices-v1.0.bin
       - name: Manga video (JG, 2026-12-14)
         if: inputs.parts == 'manga'
-        run: python3 tools/videos/manga/render_manga.py ${{ matrix.id }}
+        run: python3 tools/videos/manga/render_manga.py ${{ matrix.id }} && python3 tools/videos/manga/render_manga.py ${{ matrix.id }} --short
       - name: Long video
         if: inputs.parts == 'all' || inputs.parts == 'long'
         working-directory: tools/videos

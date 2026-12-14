@@ -39,6 +39,8 @@ Mise en scène (JG, 14/12/2026, 12 h 43 et 12 h 46 : « il faut être très mét
 - Aucun nouveau personnage principal sans demande de JG.
 - Rôles : John professeur, Marvette co-animatrice. Apprenante (femme en gilet jaune) : **Kemi**, prénom choisi par Claude à la demande de JG (« donne le prénom que tu veux », 14/12/2026).
 
+Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, sprites `john-*`) ou sweat bleu avec casque cuivré (sprites `john-bleu-*`, mêmes 12 poses). Une vidéo garde une seule tenue du début à la fin : clé `"tenues": {"john": "bleu"}` du storyboard ; sans cette clé, la tenue verte.
+
 ## 4. Prénoms (JG, 14/12/2026)
 
 - Les personnages secondaires peuvent porter les prénoms des inscrits de la newsletter : **prénom seul**, jamais de nom de famille, de ville, de métier ni aucun détail de leur profil, toujours mêlés à d'autres prénoms. Exception décidée par JG le 14/12/2026 : Marvette peut apparaître en scientifique. La liste des inscrits n'entre jamais dans ce dépôt.
@@ -60,6 +62,8 @@ Mise en scène (JG, 14/12/2026, 12 h 43 et 12 h 46 : « il faut être très mét
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
+
+- Shorts manga (JG, 14/12/2026, 12 h 14) : chaque vidéo a son Short vertical 9:16 de moins de 2 min 55, fait des pages marquées « Short » du storyboard (accroche, règle, une erreur, dialogue), sans aucun logo et sans mention de YouTube ; le nom « JG's Learning English » seulement en petit ; carte de fin « Full lesson, exercises and more: link in bio ». Rendu par `render_manga.py <id> --short`, lancé avec la vidéo longue (`parts=manga`). JG voit chaque vidéo longue et ses Shorts avant tout rangement.
 
 - Animations vectorielles (JG, 14/12/2026 : « mettre de la vectorisation comme les grandes chaînes YouTube si nécessaire ») : quand cela aide à comprendre, les éléments se tracent trait par trait avec une pointe de crayon (cadre de la règle au tableau, filet des tableaux, soulignement des exemples, cercle autour de la correction). Formules, tableaux et figures restent dessinés par le moteur, nets, dans un style propre à JG's Learning English, sans copier l'apparence d'une autre chaîne ; jamais par simple décoration.
 

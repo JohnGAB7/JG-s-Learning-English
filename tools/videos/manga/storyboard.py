@@ -61,6 +61,8 @@ def spoken(text: str) -> str:
             return " " + IPA_SAID[k] if k in IPA_SAID else f" ⟦{m.group(1)}⟧"   # the engine voices ⟦…⟧ as phonemes
         return ""
     t = IPA.sub(ipa, text).replace("≈", "sounds like")
+    t = re.sub(r"\b(?:sounds like|is pronounced|is)\s+⟦[^⟧]*⟧\s*[,:]?\s*(?:like|rhymes with)\s+", "rhymes with ", t)
+    t = re.sub(r"\b(?:sounds like|is pronounced|is)\s+⟦[^⟧]*⟧\s*[,:]\s*the word\s+", "sounds like the word ", t)
     t = t.replace("[", "").replace("]", "")
     t = re.sub(r"\s*→\s*", ", so ", t)
     t = re.sub(r"\s*=\s*", " means ", t)
@@ -74,6 +76,28 @@ def spoken(text: str) -> str:
     t = re.sub(r"\s*…\s*\?", "?", t)
     t = re.sub(r"([.!?]\s+[“\"‘]?)([a-z])", lambda m: m.group(1) + m.group(2).upper(), t)
     return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def model_words(tip: str) -> list[str]:
+    """Words John says again, slowly, before the repeat pause (principal's review, 2026-12-14): the quoted words
+    of the tip, else the short list after the last colon (worked, stopped, watched)."""
+    clean = re.sub(r"/[^/]*/", "", tip)
+    out = [q.strip(" .,") for q in re.findall(r"[“\"]([^”\"]{1,30})[”\"]", clean)]
+    if not out and ":" in clean:
+        tail = clean.rsplit(":", 1)[1]
+        tail = re.sub(r"\([^)]*\)", "", tail).split(".")[0]
+        out = [w.strip() for w in re.split(r",| or | and ", tail) if 0 < len(w.split()) <= 3]
+        if any(re.match(r"(?i)(only|after|before|in|on|at|with|when|if)\b", w) or len(w) < 2 for w in out):
+            out = []
+    seen, res = set(), []
+    for w in out:
+        k = w.lower()
+        if re.search(r"[a-z][A-Z]|[A-Z]{2}[a-z]", w):      # stress in capitals (WORking, caNAdian): plain for the voice
+            w = w.lower()
+        if w and k not in seen and not re.search(r"[ɐ-ʯθðŋəː/|…]", w) and not re.match(r"(?i)(-|a short|a long)", w):
+            seen.add(k)
+            res.append(w[:1].upper() + w[1:])
+    return res[:5]
 
 
 def bare(x: str) -> str:
@@ -197,7 +221,9 @@ def build(lid: str) -> dict:
 
     # 5. Pronunciation: listen, then a pause so the viewer repeats too
     for tip in en.get("prononciation", [])[:4]:
-        pages.append({"type": "prononciation", "lignes": [line("marvette", tip, "ecoute"), line("john", "Your turn. Repeat after me.", "explique", pause=3)],
+        models = model_words(tip)
+        rep = "Your turn. Repeat after me: " + ". ".join(models) + "." if models else "Your turn. Repeat after me."
+        pages.append({"type": "prononciation", "lignes": [line("marvette", tip, "ecoute"), line("john", rep, "explique", pause=4)],
                       "ecran": {"conseil": tip}})
 
     # 5b. Words of the lesson, in context (all of them, up to ten)
