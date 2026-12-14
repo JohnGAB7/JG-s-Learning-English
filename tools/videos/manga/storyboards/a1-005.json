@@ -6,7 +6,7 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 555.0,
  "personnages_secondaires": {
-  "Chloé": "cliente-pied",
+  "Sophie": "voisine-tresses-pied",
   "Didier": "serveur-cafe-pied"
  },
  "pages": [
@@ -652,13 +652,13 @@
    "type": "dialogue",
    "decor": "Two neighbours talk on the stairs of a building in Liège. One of them is new.",
    "personnages": {
-    "Chloé": "cliente-pied",
+    "Sophie": "voisine-tresses-pied",
     "Didier": "serveur-cafe-pied"
    },
    "lignes": [
     {
-     "qui": "Chloé",
-     "dit": "Hi! I'm Chloé, your new neighbour. Have you got a minute?",
+     "qui": "Sophie",
+     "dit": "Hi! I'm Sophie, your new neighbour. Have you got a minute?",
      "pose": "neutre",
      "duree": 4.7,
      "note": "A polite question with have got."
@@ -671,7 +671,7 @@
      "note": "flat = apartment (British)."
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Almost. But I haven't got a drill. Have you got one?",
      "pose": "neutre",
      "duree": 4.7,
@@ -685,7 +685,7 @@
      "note": "Short answer without got."
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Yes, I've got a son. He's six. And he's got a very noisy dog!",
      "pose": "neutre",
      "duree": 6.0,
@@ -699,7 +699,7 @@
      "note": "We've got = we have got."
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Great. Oh, sorry, I've got an appointment at five. See you later!",
      "pose": "neutre",
      "duree": 5.1,
@@ -717,7 +717,7 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Chloé": "cliente-pied",
+    "Sophie": "voisine-tresses-pied",
     "Didier": "serveur-cafe-pied"
    },
    "lignes": [
@@ -728,8 +728,8 @@
      "duree": 3.9
     },
     {
-     "qui": "Chloé",
-     "dit": "Hi! I'm Chloé, your new neighbour. Have you got a minute?",
+     "qui": "Sophie",
+     "dit": "Hi! I'm Sophie, your new neighbour. Have you got a minute?",
      "pose": "neutre",
      "duree": 4.7,
      "pause": 5.7
@@ -742,7 +742,7 @@
      "pause": 4.9
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Almost. But I haven't got a drill. Have you got one?",
      "pose": "neutre",
      "duree": 4.7,

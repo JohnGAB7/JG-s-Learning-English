@@ -6,9 +6,9 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 530.0,
  "personnages_secondaires": {
-  "Julie": "serveuse-pied",
-  "Samuel": "voisin-chemise-jaune-pied",
-  "Tom": "voisin-lunettes-pied"
+  "Mirabelle": "serveuse-pied",
+  "Césaire": "voisin-chemise-jaune-pied",
+  "Franck": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -615,63 +615,63 @@
    "type": "dialogue",
    "decor": "At a conference in Montréal, two people meet during the coffee break.",
    "personnages": {
-    "Julie": "serveuse-pied",
-    "Samuel": "voisin-chemise-jaune-pied",
-    "Tom": "voisin-lunettes-pied"
+    "Mirabelle": "serveuse-pied",
+    "Césaire": "voisin-chemise-jaune-pied",
+    "Franck": "voisin-lunettes-pied"
    },
    "lignes": [
     {
-     "qui": "Julie",
-     "dit": "Hi! I'm Julie. Nice to meet you.",
+     "qui": "Mirabelle",
+     "dit": "Hi! I'm Mirabelle. Nice to meet you.",
      "pose": "neutre",
      "duree": 3.0,
      "note": "A greeting + name + polite phrase."
     },
     {
-     "qui": "Samuel",
-     "dit": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+     "qui": "Césaire",
+     "dit": "Nice to meet you too. I'm Césaire. Where are you from, Mirabelle?",
      "pose": "neutre",
      "duree": 5.1,
      "note": "“too” in the answer."
     },
     {
-     "qui": "Julie",
+     "qui": "Mirabelle",
      "dit": "I'm from Belgium, from Liège. And you?",
      "pose": "neutre",
      "duree": 3.0,
      "note": "Country, then city."
     },
     {
-     "qui": "Samuel",
+     "qui": "Césaire",
      "dit": "I'm Cameroonian, but I live in Montréal now.",
      "pose": "neutre",
      "duree": 3.4,
      "note": "Nationality + where he lives now."
     },
     {
-     "qui": "Julie",
+     "qui": "Mirabelle",
      "dit": "Oh, nice! What do you do?",
      "pose": "neutre",
      "duree": 2.6,
      "note": "The usual question about a job."
     },
     {
-     "qui": "Samuel",
+     "qui": "Césaire",
      "dit": "I'm a software developer. And you?",
      "pose": "neutre",
      "duree": 2.6,
      "note": "a before the job."
     },
     {
-     "qui": "Julie",
-     "dit": "I'm an architect. Oh, this is my colleague, Tom.",
+     "qui": "Mirabelle",
+     "dit": "I'm an architect. Oh, this is my colleague, Franck.",
      "pose": "neutre",
      "duree": 3.9,
      "note": "an before a vowel sound; “This is” to introduce."
     },
     {
-     "qui": "Tom",
-     "dit": "Hello, Samuel. Pleased to meet you.",
+     "qui": "Franck",
+     "dit": "Hello, Césaire. Pleased to meet you.",
      "pose": "neutre",
      "duree": 2.6,
      "note": "A more formal answer."
@@ -681,9 +681,9 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Julie": "serveuse-pied",
-    "Samuel": "voisin-chemise-jaune-pied",
-    "Tom": "voisin-lunettes-pied"
+    "Mirabelle": "serveuse-pied",
+    "Césaire": "voisin-chemise-jaune-pied",
+    "Franck": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -693,28 +693,28 @@
      "duree": 3.9
     },
     {
-     "qui": "Julie",
-     "dit": "Hi! I'm Julie. Nice to meet you.",
+     "qui": "Mirabelle",
+     "dit": "Hi! I'm Mirabelle. Nice to meet you.",
      "pose": "neutre",
      "duree": 3.0,
      "pause": 4.0
     },
     {
-     "qui": "Samuel",
-     "dit": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+     "qui": "Césaire",
+     "dit": "Nice to meet you too. I'm Césaire. Where are you from, Mirabelle?",
      "pose": "neutre",
      "duree": 5.1,
      "pause": 6.1
     },
     {
-     "qui": "Julie",
+     "qui": "Mirabelle",
      "dit": "I'm from Belgium, from Liège. And you?",
      "pose": "neutre",
      "duree": 3.0,
      "pause": 4.0
     },
     {
-     "qui": "Samuel",
+     "qui": "Césaire",
      "dit": "I'm Cameroonian, but I live in Montréal now.",
      "pose": "neutre",
      "duree": 3.4,
