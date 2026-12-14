@@ -1,0 +1,42 @@
+{
+ "id": "a2-043",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a2-043.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Complete: They ___ working at 9 p.m.",
+   "choices": [
+    "was",
+    "were"
+   ],
+   "answer": "were",
+   "explanation": "They / we / you → were.",
+   "objective": "Form the past continuous",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "I was knowing the answer.",
+    "I knew the answer."
+   ],
+   "answer": "I knew the answer.",
+   "explanation": "Know is a state verb: no -ing.",
+   "objective": "Avoid the continuous with state verbs",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Complete: I was watching TV when the lights ___ out.",
+   "choices": [
+    "were going",
+    "went"
+   ],
+   "answer": "went",
+   "explanation": "The short, interrupting action is in the past simple.",
+   "objective": "Combine the past continuous and the past simple",
+   "difficulty": "medium"
+  }
+ ]
+}

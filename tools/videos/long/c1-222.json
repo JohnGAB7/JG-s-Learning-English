@@ -1,0 +1,1283 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Your draft says “The new pricing caused the drop in sales.” Can we really say that? Probably not. We only have three months of data. Maybe “appears to have contributed to”? By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Martin: Your draft says “The new pricing caused the drop in sales.” Can we really say that? / Priya: Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "lines": [
+   [
+    "Martin",
+    "Your draft says “The new pricing caused the drop in sales.” Can we really say that?"
+   ],
+   [
+    "Priya",
+    "Probably not. We only have three months of data. Maybe “appears to have contributed to”?"
+   ]
+  ],
+  "speakers": [
+   "Martin",
+   "Priya"
+  ],
+  "context": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: Hedging: the language of caution. Measuring exactly how certain you are is what makes a report, an article or a professional email credible, rather than one that claims too much or dares to say nothing. This lesson goes beyond the “may / might” of B2.",
+  "pause": 0.0,
+  "screen": "C1 · 222 — Hedging: the language of caution  ·  FR: Hedging : le langage de la prudence",
+  "level": "C1",
+  "num": "222",
+  "title": "Hedging: the language of caution",
+  "title_fr": "Hedging : le langage de la prudence",
+  "intro": "Measuring exactly how certain you are is what makes a report, an article or a professional email credible, rather than one that claims too much or dares to say nothing. This lesson goes beyond the “may / might” of B2."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Use the six families of hedges: modals, verbs, adjectives and adverbs, quantifiers, approximators and impersonal structures. Place a claim precisely on a scale of certainty (will, is likely to, may, could conceivably…). Combine caution and confidence: hedge what is uncertain and state clearly what is established. Avoid over-hedging (“It might possibly perhaps suggest…”) and common false friends (eventually, according to me).",
+  "pause": 0.0,
+  "screen": "Use the six families of hedges: modals, verbs, adjectives and adverbs, quantifiers, approximators and impersonal structures. · Place a claim precisely on a scale of certainty (will, is likely to, may, could conceivably…). · Combine caution and confidence: hedge what is uncertain and state clearly what is established. · Avoid over-hedging (“It might possibly perhaps suggest…”) and common false friends (eventually, according to me).",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Use the six families of hedges: modals, verbs, adjectives and adverbs, quantifiers, approximators and impersonal structures.",
+   "Place a claim precisely on a scale of certainty (will, is likely to, may, could conceivably…).",
+   "Combine caution and confidence: hedge what is uncertain and state clearly what is established.",
+   "Avoid over-hedging (“It might possibly perhaps suggest…”) and common false friends (eventually, according to me)."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Say how certain the sentence is: almost certain, probable, possible or improbable. The scheme is bound to fail without funding. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "The scheme is bound to fail without funding. → ?",
+  "q": "The scheme is bound to fail without funding.",
+  "a": "almost certain",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Say how certain the sentence is: almost certain, probable, possible or improbable."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board. Listen.",
+  "pause": 0.0,
+  "screen": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board.",
+  "text": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "pause": 0.0,
+  "screen": "Martin: Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "who": "Martin",
+  "line": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "pause": 0.0,
+  "screen": "Priya: Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "who": "Priya",
+  "line": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Much better. And the figure of 15 %? That's from the regional teams.",
+  "pause": 0.0,
+  "screen": "Martin: Much better. And the figure of 15 %? That's from the regional teams.",
+  "who": "Martin",
+  "line": "Much better. And the figure of 15 %? That's from the regional teams.",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Then I'll write “roughly 15 %, according to regional estimates”.",
+  "pause": 0.0,
+  "screen": "Priya: Then I'll write “roughly 15 %, according to regional estimates”.",
+  "who": "Priya",
+  "line": "Then I'll write “roughly 15 %, according to regional estimates”.",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "pause": 0.0,
+  "screen": "Martin: Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "who": "Martin",
+  "line": "Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "pause": 0.0,
+  "screen": "Priya: True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "who": "Priya",
+  "line": "True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Perfect. And for the forecast?",
+  "pause": 0.0,
+  "screen": "Martin: Perfect. And for the forecast?",
+  "who": "Martin",
+  "line": "Perfect. And for the forecast?",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "“Sales are likely to recover in the spring, at least in the eastern region.”",
+  "pause": 0.0,
+  "screen": "Priya: “Sales are likely to recover in the spring, at least in the eastern region.”",
+  "who": "Priya",
+  "line": "“Sales are likely to recover in the spring, at least in the eastern region.”",
+  "repeat": false,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. Claim = proposition + suitable hedge (modal / verb / adverb / quantifier / approximator / impersonal structure), one or two markers at most",
+  "pause": 0.0,
+  "screen": "Claim = proposition + suitable hedge (modal / verb / adverb / quantifier / approximator / impersonal structure), one or two markers at most",
+  "text": "Claim = proposition + suitable hedge (modal / verb / adverb / quantifier / approximator / impersonal structure), one or two markers at most"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "In professional and academic English, an overconfident claim (“This proves that…”) sounds naive or arrogant if the evidence is limited. Hedging is not a lack of courage: it is a way of being exact about your level of certainty, and of leaving room for the reader to disagree. The principle: a statement = a proposition + a level of confidence. Choose the hedge that matches the evidence, no more and no less. What is established is stated (“The survey was conducted in 2025”); what is interpreted is hedged (“The results suggest that…”).",
+  "pause": 0.0,
+  "screen": "Why hedge: precision, not weakness  ·  FR: Pourquoi nuancer : précision, pas faiblesse",
+  "heading": "Why hedge: precision, not weakness",
+  "heading_fr": "Pourquoi nuancer : précision, pas faiblesse",
+  "body": [
+   "In professional and academic English, an overconfident claim (“This proves that…”) sounds naive or arrogant if the evidence is limited. Hedging is not a lack of courage: it is a way of being exact about your level of certainty, and of leaving room for the reader to disagree.",
+   "The principle: a statement = a proposition + a level of confidence. Choose the hedge that matches the evidence, no more and no less. What is established is stated (“The survey was conducted in 2025”); what is interpreted is hedged (“The results suggest that…”)."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The data prove that remote work increases productivity.",
+  "pause": 3,
+  "screen": "The data prove that remote work increases productivity.  ·  Too categorical: one study almost never “proves” a general relationship.",
+  "sentence": "The data prove that remote work increases productivity.",
+  "note": "Too categorical: one study almost never “proves” a general relationship."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The data suggest that remote work may increase productivity in some sectors.",
+  "pause": 3,
+  "screen": "The data suggest that remote work may increase productivity in some sectors.  ·  Hedged: cautious verb + modal + limited scope.",
+  "sentence": "The data suggest that remote work may increase productivity in some sectors.",
+  "note": "Hedged: cautious verb + modal + limited scope."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "You have several tools, and you should vary them to avoid repetition. In one paragraph, alternate a verb, an adjective and a quantifier rather than writing “may” three times.",
+  "pause": 0.0,
+  "screen": "The six families of hedges  ·  FR: Les six familles de hedges",
+  "heading": "The six families of hedges",
+  "heading_fr": "Les six familles de hedges",
+  "body": [
+   "You have several tools, and you should vary them to avoid repetition. In one paragraph, alternate a verb, an adjective and a quantifier rather than writing “may” three times."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Modals. Examples: may, might, could, would. Model sentence: This could explain the delay.",
+  "pause": 0.0,
+  "screen": "Modals – may, might, could, would – This could explain the delay.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Modals",
+   "may, might, could, would",
+   "This could explain the delay."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Lexical verbs. Examples: suggest, indicate, appear to, seem to, tend to. Model sentence: Older clients tend to prefer phone contact.",
+  "pause": 0.0,
+  "screen": "Lexical verbs – suggest, indicate, appear to, seem to, tend to – Older clients tend to prefer phone contact.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Lexical verbs",
+   "suggest, indicate, appear to, seem to, tend to",
+   "Older clients tend to prefer phone contact."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Adjectives and adverbs. Examples: likely, possible, probably, arguably, presumably, apparently. Model sentence: This is arguably the most important factor.",
+  "pause": 0.0,
+  "screen": "Adjectives and adverbs – likely, possible, probably, arguably, presumably, apparently – This is arguably the most important factor.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Adjectives and adverbs",
+   "likely, possible, probably, arguably, presumably, apparently",
+   "This is arguably the most important factor."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Quantifiers and frequency. Examples: some, many, most, often, in some cases, generally. Model sentence: In most cases, the treatment is effective.",
+  "pause": 0.0,
+  "screen": "Quantifiers and frequency – some, many, most, often, in some cases, generally – In most cases, the treatment is effective.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Quantifiers and frequency",
+   "some, many, most, often, in some cases, generally",
+   "In most cases, the treatment is effective."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Approximators. Examples: approximately, roughly, around, to some extent, somewhat. Model sentence: Costs rose by roughly 8 %.",
+  "pause": 0.0,
+  "screen": "Approximators – approximately, roughly, around, to some extent, somewhat – Costs rose by roughly 8 %.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Approximators",
+   "approximately, roughly, around, to some extent, somewhat",
+   "Costs rose by roughly 8 %."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Family: Impersonal structures. Examples: It is possible that…, There is some evidence that…, It has been suggested that…. Model sentence: There is some evidence that the policy reduced waiting times.",
+  "pause": 0.0,
+  "screen": "Impersonal structures – It is possible that…, There is some evidence that…, It has been suggested that… – There is some evidence that the policy reduced waiting times.",
+  "heads": [
+   "Family",
+   "Examples",
+   "Model sentence"
+  ],
+  "cells": [
+   "Impersonal structures",
+   "It is possible that…, There is some evidence that…, It has been suggested that…",
+   "There is some evidence that the policy reduced waiting times."
+  ],
+  "heading": "The six families of hedges"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Rising interest rates appear to have slowed demand.",
+  "pause": 3,
+  "screen": "Rising interest rates appear to have slowed demand.  ·  “appear to” + perfect infinitive (have slowed): caution about a past fact.",
+  "sentence": "Rising interest rates appear to have slowed demand.",
+  "note": "“appear to” + perfect infinitive (have slowed): caution about a past fact."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "To some extent, the problem is cultural rather than technical.",
+  "pause": 3,
+  "screen": "To some extent, the problem is cultural rather than technical.  ·  “To some extent” = partly, but not completely.",
+  "sentence": "To some extent, the problem is cultural rather than technical.",
+  "note": "“To some extent” = partly, but not completely."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Hedges are not interchangeable: each one corresponds to a degree of probability. Risk reports and analyses use this scale almost as if it were numerical. Watch the structure: “likely” is an adjective. Say “Prices are likely to rise” or “It is likely that prices will rise”. “Prices will likely rise”, with likely used as an adverb, is very common in American English; in careful British English, “will probably” or “are likely to” is preferred.",
+  "pause": 0.0,
+  "screen": "The scale of certainty  ·  FR: L'échelle de certitude",
+  "heading": "The scale of certainty",
+  "heading_fr": "L'échelle de certitude",
+  "body": [
+   "Hedges are not interchangeable: each one corresponds to a degree of probability. Risk reports and analyses use this scale almost as if it were numerical.",
+   "Watch the structure: “likely” is an adjective. Say “Prices are likely to rise” or “It is likely that prices will rise”. “Prices will likely rise”, with likely used as an adverb, is very common in American English; in careful British English, “will probably” or “are likely to” is preferred."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: almost certain. Wording: will almost certainly, is bound to. Example: The merger will almost certainly be approved.",
+  "pause": 0.0,
+  "screen": "almost certain – will almost certainly, is bound to – The merger will almost certainly be approved.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "almost certain",
+   "will almost certainly, is bound to",
+   "The merger will almost certainly be approved."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: very probable. Wording: is highly likely to, in all likelihood. Example: In all likelihood, rates will stay high.",
+  "pause": 0.0,
+  "screen": "very probable – is highly likely to, in all likelihood – In all likelihood, rates will stay high.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "very probable",
+   "is highly likely to, in all likelihood",
+   "In all likelihood, rates will stay high."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: probable. Wording: is likely to, should, probably. Example: The new system should reduce errors.",
+  "pause": 0.0,
+  "screen": "probable – is likely to, should, probably – The new system should reduce errors.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "probable",
+   "is likely to, should, probably",
+   "The new system should reduce errors."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: possible. Wording: may, might, could, it is possible that. Example: Sales may recover in spring.",
+  "pause": 0.0,
+  "screen": "possible – may, might, could, it is possible that – Sales may recover in spring.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "possible",
+   "may, might, could, it is possible that",
+   "Sales may recover in spring."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: improbable. Wording: is unlikely to, there is little chance that. Example: The bill is unlikely to pass this year.",
+  "pause": 0.0,
+  "screen": "improbable – is unlikely to, there is little chance that – The bill is unlikely to pass this year.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "improbable",
+   "is unlikely to, there is little chance that",
+   "The bill is unlikely to pass this year."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Degree: very improbable. Wording: could conceivably, it is highly unlikely that. Example: It is highly unlikely that the error was deliberate.",
+  "pause": 0.0,
+  "screen": "very improbable – could conceivably, it is highly unlikely that – It is highly unlikely that the error was deliberate.",
+  "heads": [
+   "Degree",
+   "Wording",
+   "Example"
+  ],
+  "cells": [
+   "very improbable",
+   "could conceivably, it is highly unlikely that",
+   "It is highly unlikely that the error was deliberate."
+  ],
+  "heading": "The scale of certainty"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "Here “should” expresses a reasonable expectation, not an obligation: “The parcel should arrive tomorrow.”",
+  "pause": 0.0,
+  "screen": "Here “should” expresses a reasonable expectation, not an obligation: “The parcel should arrive tomorrow.”",
+  "text": "Here “should” expresses a reasonable expectation, not an obligation: “The parcel should arrive tomorrow.”"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "A second kind of hedging says where a claim comes from or how far it applies. You attribute (“According to the 2024 census…”, “As far as we know…”) or you limit (“Within the limits of this sample…”, “at least in the short term”). In speech and emails, you also soften an opinion or a disagreement: “I'd have thought…”, “I'm not entirely sure that's the case”, “It seems to me that…”. Conditional “would” adds politeness: “I would argue that…”, “I would suggest that…”.",
+  "pause": 0.0,
+  "screen": "Distancing and limiting the scope  ·  FR: Prendre de la distance et limiter la portée",
+  "heading": "Distancing and limiting the scope",
+  "heading_fr": "Prendre de la distance et limiter la portée",
+  "body": [
+   "A second kind of hedging says where a claim comes from or how far it applies. You attribute (“According to the 2024 census…”, “As far as we know…”) or you limit (“Within the limits of this sample…”, “at least in the short term”).",
+   "In speech and emails, you also soften an opinion or a disagreement: “I'd have thought…”, “I'm not entirely sure that's the case”, “It seems to me that…”. Conditional “would” adds politeness: “I would argue that…”, “I would suggest that…”."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "As far as we can tell, no customer data was lost.",
+  "pause": 3,
+  "screen": "As far as we can tell, no customer data was lost.  ·  An honest, cautious statement in a press release.",
+  "sentence": "As far as we can tell, no customer data was lost.",
+  "note": "An honest, cautious statement in a press release."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "These findings apply, at least in the short term, to urban areas only.",
+  "pause": 3,
+  "screen": "These findings apply, at least in the short term, to urban areas only.  ·  The scope is limited in time and place.",
+  "sentence": "These findings apply, at least in the short term, to urban areas only.",
+  "note": "The scope is limited in time and place."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'd have thought the deadline was a bit tight.",
+  "pause": 3,
+  "screen": "I'd have thought the deadline was a bit tight.  ·  A softened disagreement.",
+  "sentence": "I'd have thought the deadline was a bit tight.",
+  "note": "A softened disagreement."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I would argue that the second option is more sustainable.",
+  "pause": 3,
+  "screen": "I would argue that the second option is more sustainable.  ·  A firm opinion, presented politely.",
+  "sentence": "I would argue that the second option is more sustainable.",
+  "note": "A firm opinion, presented politely."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Over-hedging weakens a text and can even sound evasive: “It might possibly be suggested that this could perhaps indicate…”. One or two markers per claim are enough; double hedges such as “may possibly” or “could perhaps” are best avoided in writing. On the other hand, you boost what is firmly established: clearly, undoubtedly, it is evident that, the evidence strongly indicates. A good text alternates both: it states the fact, then hedges the interpretation.",
+  "pause": 0.0,
+  "screen": "Too much or too little: finding the balance  ·  FR: Trop ou trop peu : trouver l'équilibre",
+  "heading": "Too much or too little: finding the balance",
+  "heading_fr": "Trop ou trop peu : trouver l'équilibre",
+  "body": [
+   "Over-hedging weakens a text and can even sound evasive: “It might possibly be suggested that this could perhaps indicate…”. One or two markers per claim are enough; double hedges such as “may possibly” or “could perhaps” are best avoided in writing.",
+   "On the other hand, you boost what is firmly established: clearly, undoubtedly, it is evident that, the evidence strongly indicates. A good text alternates both: it states the fact, then hedges the interpretation."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Over-hedged (avoid): It may possibly be the case that sales might fall. Balanced: Sales may fall.",
+  "pause": 0.0,
+  "screen": "It may possibly be the case that sales might fall. – Sales may fall.",
+  "heads": [
+   "Over-hedged (avoid)",
+   "Balanced"
+  ],
+  "cells": [
+   "It may possibly be the case that sales might fall.",
+   "Sales may fall."
+  ],
+  "heading": "Too much or too little: finding the balance"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Over-hedged (avoid): This could perhaps seem to suggest a link. Balanced: This suggests a possible link.",
+  "pause": 0.0,
+  "screen": "This could perhaps seem to suggest a link. – This suggests a possible link.",
+  "heads": [
+   "Over-hedged (avoid)",
+   "Balanced"
+  ],
+  "cells": [
+   "This could perhaps seem to suggest a link.",
+   "This suggests a possible link."
+  ],
+  "heading": "Too much or too little: finding the balance"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Over-hedged (avoid): I think that maybe it's probably too expensive. Balanced: I think it's probably too expensive.",
+  "pause": 0.0,
+  "screen": "I think that maybe it's probably too expensive. – I think it's probably too expensive.",
+  "heads": [
+   "Over-hedged (avoid)",
+   "Balanced"
+  ],
+  "cells": [
+   "I think that maybe it's probably too expensive.",
+   "I think it's probably too expensive."
+  ],
+  "heading": "Too much or too little: finding the balance"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Unemployment clearly fell in 2025; the reasons, however, are less certain.",
+  "pause": 3,
+  "screen": "Unemployment clearly fell in 2025; the reasons, however, are less certain.  ·  A booster for the fact, a hedge for the interpretation.",
+  "sentence": "Unemployment clearly fell in 2025; the reasons, however, are less certain.",
+  "note": "A booster for the fact, a hedge for the interpretation."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "“Eventually” means “in the end, after a long time”, never “possibly”. For the idea of “possibly, if needed”, use possibly, potentially or if necessary. “According to me” is not idiomatic: say “In my view”, “In my opinion” or “As I see it”. “According to” introduces an outside source (according to the report). “Arguably” does not mean “in a doubtful way”: it means “one could reasonably argue that”, and it usually supports the claim (“This is arguably her best novel” = there are good reasons to call it her best).",
+  "pause": 0.0,
+  "screen": "False friends and traps  ·  FR: Faux amis et pièges pour francophones",
+  "heading": "False friends and traps",
+  "heading_fr": "Faux amis et pièges pour francophones",
+  "body": [
+   "“Eventually” means “in the end, after a long time”, never “possibly”. For the idea of “possibly, if needed”, use possibly, potentially or if necessary.",
+   "“According to me” is not idiomatic: say “In my view”, “In my opinion” or “As I see it”. “According to” introduces an outside source (according to the report).",
+   "“Arguably” does not mean “in a doubtful way”: it means “one could reasonably argue that”, and it usually supports the claim (“This is arguably her best novel” = there are good reasons to call it her best)."
+  ],
+  "index": 6
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "arguably. it could reasonably be argued that. This is arguably the best option we have.",
+  "pause": 1,
+  "screen": "arguably — it could reasonably be argued that  ·  FR: on peut soutenir que",
+  "word": "arguably",
+  "definition": "it could reasonably be argued that",
+  "example": "This is arguably the best option we have.",
+  "fr": "on peut soutenir que"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "presumably. probably, as you would expect. Presumably, the delay was caused by the strike.",
+  "pause": 1,
+  "screen": "presumably — probably, as you would expect  ·  FR: vraisemblablement, sans doute",
+  "word": "presumably",
+  "definition": "probably, as you would expect",
+  "example": "Presumably, the delay was caused by the strike.",
+  "fr": "vraisemblablement, sans doute"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "likely. probable; expected to happen. Prices are likely to rise.",
+  "pause": 1,
+  "screen": "likely — probable; expected to happen  ·  FR: probable",
+  "word": "likely",
+  "definition": "probable; expected to happen",
+  "example": "Prices are likely to rise.",
+  "fr": "probable"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "tend. usually behave in a particular way. Younger users tend to buy online.",
+  "pause": 1,
+  "screen": "tend — usually behave in a particular way  ·  FR: avoir tendance (à)",
+  "word": "tend",
+  "definition": "usually behave in a particular way",
+  "example": "Younger users tend to buy online.",
+  "fr": "avoir tendance (à)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "indicate. show or suggest. The figures indicate a slight improvement.",
+  "pause": 1,
+  "screen": "indicate — show or suggest  ·  FR: indiquer, laisser penser",
+  "word": "indicate",
+  "definition": "show or suggest",
+  "example": "The figures indicate a slight improvement.",
+  "fr": "indiquer, laisser penser"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "to some extent. partly, but not completely. To some extent, the crisis was predictable.",
+  "pause": 1,
+  "screen": "to some extent — partly, but not completely  ·  FR: dans une certaine mesure",
+  "word": "to some extent",
+  "definition": "partly, but not completely",
+  "example": "To some extent, the crisis was predictable.",
+  "fr": "dans une certaine mesure"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "approximately. close to an exact number; roughly. Approximately 40 % of staff responded.",
+  "pause": 1,
+  "screen": "approximately — close to an exact number; roughly  ·  FR: environ, approximativement",
+  "word": "approximately",
+  "definition": "close to an exact number; roughly",
+  "example": "Approximately 40 % of staff responded.",
+  "fr": "environ, approximativement"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "evidence. facts that show something is true (uncountable). There is little evidence that the policy works.",
+  "pause": 1,
+  "screen": "evidence — facts that show something is true (uncountable)  ·  FR: les preuves, les éléments (indénombrable)",
+  "word": "evidence",
+  "definition": "facts that show something is true (uncountable)",
+  "example": "There is little evidence that the policy works.",
+  "fr": "les preuves, les éléments (indénombrable)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "tentative. not certain or final. These are only tentative conclusions.",
+  "pause": 1,
+  "screen": "tentative — not certain or final  ·  FR: provisoire, avancé avec prudence",
+  "word": "tentative",
+  "definition": "not certain or final",
+  "example": "These are only tentative conclusions.",
+  "fr": "provisoire, avancé avec prudence"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "conceivably. possibly, though it is not very likely. The project could conceivably be finished by June.",
+  "pause": 1,
+  "screen": "conceivably — possibly, though it is not very likely  ·  FR: à la rigueur, dans l'absolu (c'est envisageable)",
+  "word": "conceivably",
+  "definition": "possibly, though it is not very likely",
+  "example": "The project could conceivably be finished by June.",
+  "fr": "à la rigueur, dans l'absolu (c'est envisageable)"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "A hedge at the start of a sentence forms its own group, followed by a short pause and a rising or level tone: “Arguably, | this is the key factor.”",
+  "pause": 3,
+  "screen": "A hedge at the start of a sentence forms its own group, followed by a short pause and a rising or level tone: “Arguably, | this is the key factor.”",
+  "text": "A hedge at the start of a sentence forms its own group, followed by a short pause and a rising or level tone: “Arguably, | this is the key factor.”"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“arguably” is /ˈɑːɡjuəbli/, stressed on the first syllable; “presumably” is /prɪˈzjuːməbli/, stressed on the second.",
+  "pause": 3,
+  "screen": "“arguably” is /ˈɑːɡjuəbli/, stressed on the first syllable; “presumably” is /prɪˈzjuːməbli/, stressed on the second.",
+  "text": "“arguably” is /ˈɑːɡjuəbli/, stressed on the first syllable; “presumably” is /prɪˈzjuːməbli/, stressed on the second."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“likely” is /ˈlaɪkli/, with the /aɪ/ of “like”.",
+  "pause": 3,
+  "screen": "“likely” is /ˈlaɪkli/, with the /aɪ/ of “like”.",
+  "text": "“likely” is /ˈlaɪkli/, with the /aɪ/ of “like”."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” (= but I'm not sure).",
+  "pause": 3,
+  "screen": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” (= but I'm not sure).",
+  "text": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” (= but I'm not sure)."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“I'd have thought” reduces to /aɪd əv ˈθɔːt/: “have” becomes /əv/.",
+  "pause": 3,
+  "screen": "“I'd have thought” reduces to /aɪd əv ˈθɔːt/: “have” becomes /əv/.",
+  "text": "“I'd have thought” reduces to /aɪd əv ˈθɔːt/: “have” becomes /əv/."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: We could eventually meet on Monday. Say: We could possibly meet on Monday. “Eventually” = in the end; for “possibly, if needed” use possibly / potentially.",
+  "pause": 0.0,
+  "screen": "✗ We could eventually meet on Monday. → ✓ We could possibly meet on Monday.  ·  FR: « Eventually » = finalement, à la longue ; « éventuellement » = possibly / potentially.",
+  "wrong": "We could eventually meet on Monday.",
+  "right": "We could possibly meet on Monday.",
+  "why": "“Eventually” = in the end; for “possibly, if needed” use possibly / potentially.",
+  "why_fr": "« Eventually » = finalement, à la longue ; « éventuellement » = possibly / potentially."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: According to me, the plan is too risky. Say: In my view, the plan is too risky. “According to” refers to an outside source, not to yourself.",
+  "pause": 0.0,
+  "screen": "✗ According to me, the plan is too risky. → ✓ In my view, the plan is too risky.  ·  FR: « According to » renvoie à une source extérieure, pas à soi.",
+  "wrong": "According to me, the plan is too risky.",
+  "right": "In my view, the plan is too risky.",
+  "why": "“According to” refers to an outside source, not to yourself.",
+  "why_fr": "« According to » renvoie à une source extérieure, pas à soi."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: The results may possibly indicate a trend. Say: The results may indicate a trend. A double hedge: one is enough.",
+  "pause": 0.0,
+  "screen": "✗ The results may possibly indicate a trend. → ✓ The results may indicate a trend.  ·  FR: Double hedge : un seul suffit.",
+  "wrong": "The results may possibly indicate a trend.",
+  "right": "The results may indicate a trend.",
+  "why": "A double hedge: one is enough.",
+  "why_fr": "Double hedge : un seul suffit."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Prices are likely rise next year. Say: Prices are likely to rise next year. “Be likely” is followed by “to” + infinitive.",
+  "pause": 0.0,
+  "screen": "✗ Prices are likely rise next year. → ✓ Prices are likely to rise next year.  ·  FR: « Be likely » se construit avec « to » + infinitif.",
+  "wrong": "Prices are likely rise next year.",
+  "right": "Prices are likely to rise next year.",
+  "why": "“Be likely” is followed by “to” + infinitive.",
+  "why_fr": "« Be likely » se construit avec « to » + infinitif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: It seems that sales to have dropped. Say: Sales seem to have dropped. / It seems that sales have dropped. Two different structures that must not be mixed.",
+  "pause": 0.0,
+  "screen": "✗ It seems that sales to have dropped. → ✓ Sales seem to have dropped. / It seems that sales have dropped.  ·  FR: Deux structures distinctes à ne pas mélanger.",
+  "wrong": "It seems that sales to have dropped.",
+  "right": "Sales seem to have dropped. / It seems that sales have dropped.",
+  "why": "Two different structures that must not be mixed.",
+  "why_fr": "Deux structures distinctes à ne pas mélanger."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: This study proves that the drug works for everyone. Say: This study suggests that the drug is effective for most patients. Too general and too certain for a single study.",
+  "pause": 0.0,
+  "screen": "✗ This study proves that the drug works for everyone. → ✓ This study suggests that the drug is effective for most patients.  ·  FR: Affirmation trop générale et trop certaine pour une seule étude.",
+  "wrong": "This study proves that the drug works for everyone.",
+  "right": "This study suggests that the drug is effective for most patients.",
+  "why": "Too general and too certain for a single study.",
+  "why_fr": "Affirmation trop générale et trop certaine pour une seule étude."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: It is not excluded that prices rise. Say: Prices may well rise. / It cannot be ruled out that prices will rise. A translation from French; English says “cannot be ruled out” or “may well”.",
+  "pause": 0.0,
+  "screen": "✗ It is not excluded that prices rise. → ✓ Prices may well rise. / It cannot be ruled out that prices will rise.  ·  FR: Calque de « il n'est pas exclu que » : l'anglais dit « cannot be ruled out » ou « may well ».",
+  "wrong": "It is not excluded that prices rise.",
+  "right": "Prices may well rise. / It cannot be ruled out that prices will rise.",
+  "why": "A translation from French; English says “cannot be ruled out” or “may well”.",
+  "why_fr": "Calque de « il n'est pas exclu que » : l'anglais dit « cannot be ruled out » ou « may well »."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Say how certain the sentence is: almost certain, probable, possible or improbable.",
+  "pause": 0.0,
+  "screen": "1. Rank by certainty — Say how certain the sentence is: almost certain, probable, possible or improbable.",
+  "title": "1. Rank by certainty",
+  "instruction": "Say how certain the sentence is: almost certain, probable, possible or improbable."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Inflation is likely to remain above 3 %. … probable",
+  "pause": 4,
+  "screen": "Inflation is likely to remain above 3 %. → probable",
+  "q": "Inflation is likely to remain above 3 %.",
+  "a": "probable"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The change might affect older users. … possible",
+  "pause": 4,
+  "screen": "The change might affect older users. → possible",
+  "q": "The change might affect older users.",
+  "a": "possible"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite the sentence with the hedge in brackets.",
+  "pause": 0.0,
+  "screen": "2. Hedge the claim — Rewrite the sentence with the hedge in brackets.",
+  "title": "2. Hedge the claim",
+  "instruction": "Rewrite the sentence with the hedge in brackets."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The new policy reduced absences. (appear to) … The new policy appears to have reduced absences.",
+  "pause": 4,
+  "screen": "The new policy reduced absences. (appear to) → The new policy appears to have reduced absences.",
+  "q": "The new policy reduced absences. (appear to)",
+  "a": "The new policy appears to have reduced absences."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Small firms prefer short contracts. (tend to) … Small firms tend to prefer short contracts.",
+  "pause": 4,
+  "screen": "Small firms prefer short contracts. (tend to) → Small firms tend to prefer short contracts.",
+  "q": "Small firms prefer short contracts. (tend to)",
+  "a": "Small firms tend to prefer short contracts."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Demand will fall. (likely) … Demand is likely to fall. / It is likely that demand will fall.",
+  "pause": 4,
+  "screen": "Demand will fall. (likely) → Demand is likely to fall. / It is likely that demand will fall.",
+  "q": "Demand will fall. (likely)",
+  "a": "Demand is likely to fall. / It is likely that demand will fall."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite the sentence with only one marker of caution.",
+  "pause": 0.0,
+  "screen": "3. Remove the over-hedging — Rewrite the sentence with only one marker of caution.",
+  "title": "3. Remove the over-hedging",
+  "instruction": "Rewrite the sentence with only one marker of caution."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It may possibly be the case that the market might slow down. … The market may slow down.",
+  "pause": 4,
+  "screen": "It may possibly be the case that the market might slow down. → The market may slow down.",
+  "q": "It may possibly be the case that the market might slow down.",
+  "a": "The market may slow down."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "This could perhaps seem to suggest a link between the two. … This suggests a possible link between the two.",
+  "pause": 4,
+  "screen": "This could perhaps seem to suggest a link between the two. → This suggests a possible link between the two.",
+  "q": "This could perhaps seem to suggest a link between the two.",
+  "a": "This suggests a possible link between the two."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I think that maybe the price is probably too high. … I think the price is probably too high.",
+  "pause": 4,
+  "screen": "I think that maybe the price is probably too high. → I think the price is probably too high.",
+  "q": "I think that maybe the price is probably too high.",
+  "a": "I think the price is probably too high."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one typical mistake. Correct it.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one typical mistake. Correct it.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one typical mistake. Correct it."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "According to me, we should wait. … In my view, we should wait.",
+  "pause": 4,
+  "screen": "According to me, we should wait. → In my view, we should wait.",
+  "q": "According to me, we should wait.",
+  "a": "In my view, we should wait."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We could eventually postpone the meeting if necessary. … We could possibly postpone the meeting if necessary.",
+  "pause": 4,
+  "screen": "We could eventually postpone the meeting if necessary. → We could possibly postpone the meeting if necessary.",
+  "q": "We could eventually postpone the meeting if necessary.",
+  "a": "We could possibly postpone the meeting if necessary."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Sales are likely increase in May. … Sales are likely to increase in May.",
+  "pause": 4,
+  "screen": "Sales are likely increase in May. → Sales are likely to increase in May.",
+  "q": "Sales are likely increase in May.",
+  "a": "Sales are likely to increase in May."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite each sentence using the words in brackets, keeping the meaning.",
+  "pause": 0.0,
+  "screen": "5. Rewrite with the structure given — Rewrite each sentence using the words in brackets, keeping the meaning.",
+  "title": "5. Rewrite with the structure given",
+  "instruction": "Rewrite each sentence using the words in brackets, keeping the meaning."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It seems that the results confirm our hypothesis. (appear) … The results appear to confirm our hypothesis.",
+  "pause": 4,
+  "screen": "It seems that the results confirm our hypothesis. (appear) → The results appear to confirm our hypothesis.",
+  "q": "It seems that the results confirm our hypothesis. (appear)",
+  "a": "The results appear to confirm our hypothesis."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is unlikely that the project will be finished before June. (unlikely to) … The project is unlikely to be finished before June.",
+  "pause": 4,
+  "screen": "It is unlikely that the project will be finished before June. (unlikely to) → The project is unlikely to be finished before June.",
+  "q": "It is unlikely that the project will be finished before June. (unlikely to)",
+  "a": "The project is unlikely to be finished before June."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The crisis was partly predictable. (extent) … To some extent, the crisis was predictable.",
+  "pause": 4,
+  "screen": "The crisis was partly predictable. (extent) → To some extent, the crisis was predictable.",
+  "q": "The crisis was partly predictable. (extent)",
+  "a": "To some extent, the crisis was predictable."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "pause": 4,
+  "screen": "Martin: Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "who": "Martin",
+  "line": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "pause": 4,
+  "screen": "Priya: Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "who": "Priya",
+  "line": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Much better. And the figure of 15 %? That's from the regional teams.",
+  "pause": 4,
+  "screen": "Martin: Much better. And the figure of 15 %? That's from the regional teams.",
+  "who": "Martin",
+  "line": "Much better. And the figure of 15 %? That's from the regional teams.",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Then I'll write “roughly 15 %, according to regional estimates”.",
+  "pause": 4,
+  "screen": "Priya: Then I'll write “roughly 15 %, according to regional estimates”.",
+  "who": "Priya",
+  "line": "Then I'll write “roughly 15 %, according to regional estimates”.",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "pause": 4,
+  "screen": "Martin: Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "who": "Martin",
+  "line": "Good. But don't hedge everything. The drop itself is clear in our own figures.",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "pause": 4,
+  "screen": "Priya: True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "who": "Priya",
+  "line": "True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Perfect. And for the forecast?",
+  "pause": 4,
+  "screen": "Martin: Perfect. And for the forecast?",
+  "who": "Martin",
+  "line": "Perfect. And for the forecast?",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "“Sales are likely to recover in the spring, at least in the eastern region.”",
+  "pause": 4,
+  "screen": "Priya: “Sales are likely to recover in the spring, at least in the eastern region.”",
+  "who": "Priya",
+  "line": "“Sales are likely to recover in the spring, at least in the eastern region.”",
+  "repeat": true,
+  "speakers": [
+   "Martin",
+   "Priya"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write a short paragraph (4–5 sentences) commenting on a figure from your field. State the fact clearly, then hedge the interpretation and the forecast. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write a short paragraph (4–5 sentences) commenting on a figure from your field. State the fact clearly, then hedge the interpretation and the forecast.",
+  "instruction": "Write a short paragraph (4–5 sentences) commenting on a figure from your field. State the fact clearly, then hedge the interpretation and the forecast."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. Our customer complaints clearly fell by around 20 % last year. This appears to be linked to the new online help centre, although the change in staff training may also have played a role. Complaints are likely to stabilise this year, at least in the French-speaking market. However, these conclusions remain tentative, as the data cover only twelve months.",
+  "pause": 0.0,
+  "screen": "Example answer: Our customer complaints clearly fell by around 20 % last year. This appears to be linked to the new online help centre, although the change in staff training may also have played a role. Complaints are likely to stabilise this year, at least in the French-speaking market. However, these conclusions remain tentative, as the data cover only twelve months.",
+  "text": "Our customer complaints clearly fell by around 20 % last year. This appears to be linked to the new online help centre, although the change in staff training may also have played a role. Complaints are likely to stabilise this year, at least in the French-speaking market. However, these conclusions remain tentative, as the data cover only twelve months."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? The scheme is bound to fail without funding. … almost certain",
+  "pause": 2,
+  "screen": "The scheme is bound to fail without funding. → almost certain",
+  "q": "The scheme is bound to fail without funding.",
+  "a": "almost certain",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Say how certain the sentence is: almost certain, probable, possible or improbable. The board is unlikely to approve the plan. … improbable",
+  "pause": 4,
+  "screen": "Say how certain the sentence is: almost certain, probable, possible or improbable. The board is unlikely to approve the plan. → improbable",
+  "q": "The board is unlikely to approve the plan.",
+  "a": "improbable",
+  "label": "Quick check",
+  "instruction": "Say how certain the sentence is: almost certain, probable, possible or improbable."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Rewrite the sentence with the hedge in brackets. The problem is technical. (to some extent) … To some extent, the problem is technical.",
+  "pause": 4,
+  "screen": "Rewrite the sentence with the hedge in brackets. The problem is technical. (to some extent) → To some extent, the problem is technical.",
+  "q": "The problem is technical. (to some extent)",
+  "a": "To some extent, the problem is technical.",
+  "label": "Quick check",
+  "instruction": "Rewrite the sentence with the hedge in brackets."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Each sentence has one typical mistake. Correct it. The survey proves that all customers are satisfied. … The survey suggests that most customers are satisfied.",
+  "pause": 4,
+  "screen": "Each sentence has one typical mistake. Correct it. The survey proves that all customers are satisfied. → The survey suggests that most customers are satisfied.",
+  "q": "The survey proves that all customers are satisfied.",
+  "a": "The survey suggests that most customers are satisfied.",
+  "label": "Quick check",
+  "instruction": "Each sentence has one typical mistake. Correct it."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Hedging means being precise about certainty: state facts, hedge interpretations and forecasts. Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…). One or two markers per claim; no double hedges (may possibly). Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”.",
+  "pause": 0.0,
+  "screen": "Hedging means being precise about certainty: state facts, hedge interpretations and forecasts. · Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…). · One or two markers per claim; no double hedges (may possibly). · Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Hedging means being precise about certainty: state facts, hedge interpretations and forecasts.",
+   "Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…).",
+   "One or two markers per claim; no double hedges (may possibly).",
+   "Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Idioms for negotiation. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: C1-223 Idioms for negotiation",
+  "key": "c1-222",
+  "next_key": "C1-223",
+  "next_title": "Idioms for negotiation"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

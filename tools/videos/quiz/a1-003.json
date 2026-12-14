@@ -1,0 +1,42 @@
+{
+ "id": "a1-003",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-003.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "How do you write 15?",
+   "choices": [
+    "fiveteen",
+    "fifteen"
+   ],
+   "answer": "fifteen",
+   "explanation": "Five changes to fif-: fifteen.",
+   "objective": "Spell the -teen numbers",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "Two plus two are four.",
+    "Two plus two is four."
+   ],
+   "answer": "Two plus two is four.",
+   "explanation": "In sums, the verb is singular.",
+   "objective": "Say a simple sum",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "How do you say 077 on the phone (British style)?",
+   "choices": [
+    "zero seventy-seven",
+    "oh, double seven"
+   ],
+   "answer": "oh, double seven",
+   "explanation": "Digit by digit: 0 = oh, two of the same digit = double.",
+   "objective": "Say a phone number",
+   "difficulty": "medium"
+  }
+ ]
+}

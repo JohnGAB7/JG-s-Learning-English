@@ -1,0 +1,42 @@
+{
+ "id": "b1-093",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b1-093.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Complete: She had ___ home.",
+   "choices": [
+    "went",
+    "gone"
+   ],
+   "answer": "gone",
+   "explanation": "After had, use the past participle.",
+   "objective": "Form the past perfect",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "When I arrived, the train left already.",
+    "When I arrived, the train had already left."
+   ],
+   "answer": "When I arrived, the train had already left.",
+   "explanation": "The earlier action takes the past perfect.",
+   "objective": "Show the earlier action",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Report it: “I have lost my job.” → He said he ___ his job.",
+   "choices": [
+    "has lost",
+    "had lost"
+   ],
+   "answer": "had lost",
+   "explanation": "After a reporting verb in the past, go one step back.",
+   "objective": "Use the past perfect in reported speech",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "a1-002",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-002.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Complete: I'm ___ engineer.",
+   "choices": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "an",
+   "explanation": "Use a / an before a job; “an” before a vowel sound: an engineer.",
+   "objective": "Use a / an before a job",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "You arrive at a party at 8 pm. What do you say?",
+   "choices": [
+    "Good night!",
+    "Good evening!"
+   ],
+   "answer": "Good evening!",
+   "explanation": "“Good night” is only for leaving or going to bed.",
+   "objective": "Choose the right greeting",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "How do you introduce your colleague Tom?",
+   "choices": [
+    "He is my colleague Tom.",
+    "This is my colleague, Tom."
+   ],
+   "answer": "This is my colleague, Tom.",
+   "explanation": "To introduce someone, say “This is…”.",
+   "objective": "Introduce another person",
+   "difficulty": "medium"
+  }
+ ]
+}

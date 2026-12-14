@@ -1,0 +1,42 @@
+{
+ "id": "a1-008",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-008.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "She ___ a letter now.",
+   "choices": [
+    "is writeing",
+    "is writing"
+   ],
+   "answer": "is writing",
+   "explanation": "Remove the silent e before -ing.",
+   "objective": "Spell the -ing form",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which question is correct?",
+   "choices": [
+    "Do you working today?",
+    "Are you working today?"
+   ],
+   "answer": "Are you working today?",
+   "explanation": "Questions use be, not do.",
+   "objective": "Ask a question",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Look! It ___.",
+   "choices": [
+    "rains",
+    "is raining"
+   ],
+   "answer": "is raining",
+   "explanation": "An action happening now: present continuous.",
+   "objective": "Choose the right present",
+   "difficulty": "medium"
+  }
+ ]
+}

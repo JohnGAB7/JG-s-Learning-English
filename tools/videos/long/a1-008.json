@@ -1,0 +1,1245 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Hi, Inès! What are you doing? Hi! I'm sitting in a café with Zoé. We're having a hot chocolate. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Malik: Hi, Inès! What are you doing? / Inès: Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "lines": [
+   [
+    "Malik",
+    "Hi, Inès! What are you doing?"
+   ],
+   [
+    "Inès",
+    "Hi! I'm sitting in a café with Zoé. We're having a hot chocolate."
+   ]
+  ],
+  "speakers": [
+   "Inès",
+   "Malik"
+  ],
+  "context": "On a Saturday afternoon, Malik, in Brussels, calls his sister Inès in Toulouse."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The present continuous. The present continuous (be + verb-ing) describes what is happening now, or around now for a short time. Many languages use one present tense for this; English uses a different form, and this lesson shows you when.",
+  "pause": 0.0,
+  "screen": "A1 · 008 — The present continuous  ·  FR: Le présent continu",
+  "level": "A1",
+  "num": "008",
+  "title": "The present continuous",
+  "title_fr": "Le présent continu",
+  "intro": "The present continuous (be + verb-ing) describes what is happening now, or around now for a short time. Many languages use one present tense for this; English uses a different form, and this lesson shows you when."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Make the present continuous: am / is / are + verb-ing, in all forms. Use the spelling rules for -ing (making, running, lying). Use the present continuous for actions happening now, temporary situations and changes. Know the signal words: now, at the moment, today, this week, Look!, Listen!",
+  "pause": 0.0,
+  "screen": "Make the present continuous: am / is / are + verb-ing, in all forms. · Use the spelling rules for -ing (making, running, lying). · Use the present continuous for actions happening now, temporary situations and changes. · Know the signal words: now, at the moment, today, this week, Look!, Listen!",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Make the present continuous: am / is / are + verb-ing, in all forms.",
+   "Use the spelling rules for -ing (making, running, lying).",
+   "Use the present continuous for actions happening now, temporary situations and changes.",
+   "Know the signal words: now, at the moment, today, this week, Look!, Listen!"
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the -ing form. make … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "make → ?",
+  "q": "make",
+  "a": "making",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the -ing form."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "On a Saturday afternoon, Malik, in Brussels, calls his sister Inès in Toulouse. Listen.",
+  "pause": 0.0,
+  "screen": "On a Saturday afternoon, Malik, in Brussels, calls his sister Inès in Toulouse.",
+  "text": "On a Saturday afternoon, Malik, in Brussels, calls his sister Inès in Toulouse."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi, Inès! What are you doing?",
+  "pause": 0.0,
+  "screen": "Malik: Hi, Inès! What are you doing?",
+  "who": "Malik",
+  "line": "Hi, Inès! What are you doing?",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "pause": 0.0,
+  "screen": "Inès: Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "who": "Inès",
+  "line": "Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Nice! It's raining here. Is it raining in Toulouse?",
+  "pause": 0.0,
+  "screen": "Malik: Nice! It's raining here. Is it raining in Toulouse?",
+  "who": "Malik",
+  "line": "Nice! It's raining here. Is it raining in Toulouse?",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, it isn't. The sun is shining. Are you working today?",
+  "pause": 0.0,
+  "screen": "Inès: No, it isn't. The sun is shining. Are you working today?",
+  "who": "Inès",
+  "line": "No, it isn't. The sun is shining. Are you working today?",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, I'm not. I'm painting my new flat this weekend.",
+  "pause": 0.0,
+  "screen": "Malik: No, I'm not. I'm painting my new flat this weekend.",
+  "who": "Malik",
+  "line": "No, I'm not. I'm painting my new flat this weekend.",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Wow! Is Sami helping you?",
+  "pause": 0.0,
+  "screen": "Inès: Wow! Is Sami helping you?",
+  "who": "Inès",
+  "line": "Wow! Is Sami helping you?",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, he is, but he's sleeping on the sofa right now!",
+  "pause": 0.0,
+  "screen": "Malik: Yes, he is, but he's sleeping on the sofa right now!",
+  "who": "Malik",
+  "line": "Yes, he is, but he's sleeping on the sofa right now!",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Ha ha! Typical Sami. Send me a photo!",
+  "pause": 0.0,
+  "screen": "Inès: Ha ha! Typical Sami. Send me a photo!",
+  "who": "Inès",
+  "line": "Ha ha! Typical Sami. Send me a photo!",
+  "repeat": false,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. subject + am / is / are (+ not) + verb-ing, Am / Is / Are + subject + verb-ing?",
+  "pause": 0.0,
+  "screen": "subject + am / is / are (+ not) + verb-ing · Am / Is / Are + subject + verb-ing?",
+  "text": "subject + am / is / are (+ not) + verb-ing · Am / Is / Are + subject + verb-ing?"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Make the present continuous with “to be” in the present (am, is, are) + the verb with -ing. All the rules of “to be” from lessons 1 and 4 work here: short forms, negatives with not, questions with a change of order, short answers with be. The -ing verb never changes with the subject: only “be” changes.",
+  "pause": 0.0,
+  "screen": "The form: be + verb-ing  ·  FR: La forme : be + verbe-ing",
+  "heading": "The form: be + verb-ing",
+  "heading_fr": "La forme : be + verbe-ing",
+  "body": [
+   "Make the present continuous with “to be” in the present (am, is, are) + the verb with -ing. All the rules of “to be” from lessons 1 and 4 work here: short forms, negatives with not, questions with a change of order, short answers with be.",
+   "The -ing verb never changes with the subject: only “be” changes."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Positive. Example: I'm working. / She's working. / They're working. Note: be + -ing.",
+  "pause": 0.0,
+  "screen": "Positive – I'm working. / She's working. / They're working. – be + -ing",
+  "heads": [
+   "",
+   "Example",
+   "Note"
+  ],
+  "cells": [
+   "Positive",
+   "I'm working. / She's working. / They're working.",
+   "be + -ing"
+  ],
+  "heading": "The form: be + verb-ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Negative. Example: I'm not working. / He isn't working. / We aren't working. Note: be + not + -ing.",
+  "pause": 0.0,
+  "screen": "Negative – I'm not working. / He isn't working. / We aren't working. – be + not + -ing",
+  "heads": [
+   "",
+   "Example",
+   "Note"
+  ],
+  "cells": [
+   "Negative",
+   "I'm not working. / He isn't working. / We aren't working.",
+   "be + not + -ing"
+  ],
+  "heading": "The form: be + verb-ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question. Example: Are you working? / Is she working?. Note: be before the subject.",
+  "pause": 0.0,
+  "screen": "Question – Are you working? / Is she working? – be before the subject",
+  "heads": [
+   "",
+   "Example",
+   "Note"
+  ],
+  "cells": [
+   "Question",
+   "Are you working? / Is she working?",
+   "be before the subject"
+  ],
+  "heading": "The form: be + verb-ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Short answer. Example: Yes, I am. / No, she isn't. Note: be only.",
+  "pause": 0.0,
+  "screen": "Short answer – Yes, I am. / No, she isn't. – be only",
+  "heads": [
+   "",
+   "Example",
+   "Note"
+  ],
+  "cells": [
+   "Short answer",
+   "Yes, I am. / No, she isn't.",
+   "be only"
+  ],
+  "heading": "The form: be + verb-ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Wh- question. Example: What are you doing? / Where is he going?. Note: Wh- + be + subject + -ing.",
+  "pause": 0.0,
+  "screen": "Wh- question – What are you doing? / Where is he going? – Wh- + be + subject + -ing",
+  "heads": [
+   "",
+   "Example",
+   "Note"
+  ],
+  "cells": [
+   "Wh- question",
+   "What are you doing? / Where is he going?",
+   "Wh- + be + subject + -ing"
+  ],
+  "heading": "The form: be + verb-ing"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm cooking dinner.",
+  "pause": 3,
+  "screen": "I'm cooking dinner.  ·  An action now.",
+  "sentence": "I'm cooking dinner.",
+  "note": "An action now."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They aren't listening.",
+  "pause": 3,
+  "screen": "They aren't listening.  ·  Negative.",
+  "sentence": "They aren't listening.",
+  "note": "Negative."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "What are you reading? — A novel.",
+  "pause": 3,
+  "screen": "What are you reading? — A novel.  ·  Wh- question.",
+  "sentence": "What are you reading? — A novel.",
+  "note": "Wh- question."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Most verbs just add -ing. Three rules change the spelling. Double the last letter in one-syllable verbs that end in consonant + vowel + consonant (run, sit, stop), and in two-syllable verbs stressed on the last syllable (beGIN → beginning). Don't double w, x or y: snow → snowing, fix → fixing, play → playing.",
+  "pause": 0.0,
+  "screen": "Spelling of -ing  ·  FR: L'orthographe du -ing",
+  "heading": "Spelling of -ing",
+  "heading_fr": "L'orthographe du -ing",
+  "body": [
+   "Most verbs just add -ing. Three rules change the spelling.",
+   "Double the last letter in one-syllable verbs that end in consonant + vowel + consonant (run, sit, stop), and in two-syllable verbs stressed on the last syllable (beGIN → beginning). Don't double w, x or y: snow → snowing, fix → fixing, play → playing."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Rule: most verbs: + ing. Examples: work → working, eat → eating, play → playing, study → studying.",
+  "pause": 0.0,
+  "screen": "most verbs: + ing – work → working, eat → eating, play → playing, study → studying",
+  "heads": [
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "most verbs: + ing",
+   "work → working, eat → eating, play → playing, study → studying"
+  ],
+  "heading": "Spelling of -ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Rule: silent e at the end: remove it. Examples: make → making, write → writing, come → coming, dance → dancing.",
+  "pause": 0.0,
+  "screen": "silent e at the end: remove it – make → making, write → writing, come → coming, dance → dancing",
+  "heads": [
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "silent e at the end: remove it",
+   "make → making, write → writing, come → coming, dance → dancing"
+  ],
+  "heading": "Spelling of -ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Rule: consonant + vowel + consonant: double. Examples: run → running, sit → sitting, swim → swimming, stop → stopping, begin → beginning.",
+  "pause": 0.0,
+  "screen": "consonant + vowel + consonant: double – run → running, sit → sitting, swim → swimming, stop → stopping, begin → beginning",
+  "heads": [
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "consonant + vowel + consonant: double",
+   "run → running, sit → sitting, swim → swimming, stop → stopping, begin → beginning"
+  ],
+  "heading": "Spelling of -ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Rule: -ie → -ying. Examples: lie → lying, die → dying, tie → tying.",
+  "pause": 0.0,
+  "screen": "-ie → -ying – lie → lying, die → dying, tie → tying",
+  "heads": [
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "-ie → -ying",
+   "lie → lying, die → dying, tie → tying"
+  ],
+  "heading": "Spelling of -ing"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Rule: -ee: keep everything. Examples: see → seeing, agree → agreeing.",
+  "pause": 0.0,
+  "screen": "-ee: keep everything – see → seeing, agree → agreeing",
+  "heads": [
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "-ee: keep everything",
+   "see → seeing, agree → agreeing"
+  ],
+  "heading": "Spelling of -ing"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "British / American: travel → travelling (UK) / traveling (US). British English doubles a final l even when the stress is not on the last syllable.",
+  "pause": 0.0,
+  "screen": "British / American: travel → travelling (UK) / traveling (US). British English doubles a final l even when the stress is not on the last syllable.",
+  "text": "British / American: travel → travelling (UK) / traveling (US). British English doubles a final l even when the stress is not on the last syllable."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The first use is an action happening at the moment of speaking. Here the present continuous is necessary: “I eat” is wrong for this moment. Signal words: now, right now, at the moment, at present. “Look!” and “Listen!” show an action that is happening.",
+  "pause": 0.0,
+  "screen": "Use 1: what is happening now  ·  FR: Usage 1 : ce qui se passe maintenant",
+  "heading": "Use 1: what is happening now",
+  "heading_fr": "Usage 1 : ce qui se passe maintenant",
+  "body": [
+   "The first use is an action happening at the moment of speaking. Here the present continuous is necessary: “I eat” is wrong for this moment.",
+   "Signal words: now, right now, at the moment, at present. “Look!” and “Listen!” show an action that is happening."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Sorry, I can't talk. I'm driving.",
+  "pause": 3,
+  "screen": "Sorry, I can't talk. I'm driving.  ·  Happening now.",
+  "sentence": "Sorry, I can't talk. I'm driving.",
+  "note": "Happening now."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Look! It's raining.",
+  "pause": 3,
+  "screen": "Look! It's raining.  ·  Look! + action now.",
+  "sentence": "Look! It's raining.",
+  "note": "Look! + action now."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Listen! Someone is knocking at the door.",
+  "pause": 3,
+  "screen": "Listen! Someone is knocking at the door.  ·  Listen! + action now.",
+  "sentence": "Listen! Someone is knocking at the door.",
+  "note": "Listen! + action now."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The children are sleeping right now.",
+  "pause": 3,
+  "screen": "The children are sleeping right now.  ·  right now.",
+  "sentence": "The children are sleeping right now.",
+  "note": "right now."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The present continuous also describes an activity that continues for some time around now, even if you are not doing it at this second. The idea is “in this period of my life, for a limited time”. Signal words: today, this week, this month, this year, these days, currently. Compare: “I live in Lyon” (present simple: my permanent situation) / “I'm living in Lyon this year” (present continuous: temporary).",
+  "pause": 0.0,
+  "screen": "Use 2: a temporary situation around now  ·  FR: Usage 2 : une situation temporaire, autour de maintenant",
+  "heading": "Use 2: a temporary situation around now",
+  "heading_fr": "Usage 2 : une situation temporaire, autour de maintenant",
+  "body": [
+   "The present continuous also describes an activity that continues for some time around now, even if you are not doing it at this second. The idea is “in this period of my life, for a limited time”.",
+   "Signal words: today, this week, this month, this year, these days, currently.",
+   "Compare: “I live in Lyon” (present simple: my permanent situation) / “I'm living in Lyon this year” (present continuous: temporary)."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm reading a very good book this week.",
+  "pause": 3,
+  "screen": "I'm reading a very good book this week.  ·  Not necessarily at this moment.",
+  "sentence": "I'm reading a very good book this week.",
+  "note": "Not necessarily at this moment."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She's working from home today.",
+  "pause": 3,
+  "screen": "She's working from home today.  ·  Usually she doesn't.",
+  "sentence": "She's working from home today.",
+  "note": "Usually she doesn't."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "We're learning Spanish this year.",
+  "pause": 3,
+  "screen": "We're learning Spanish this year.  ·  A temporary project.",
+  "sentence": "We're learning Spanish this year.",
+  "note": "A temporary project."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Use the present continuous for a situation that is slowly changing, often with verbs like get (become), become, change, grow, increase, improve. This tense can also talk about future plans that are already arranged (I'm meeting Paul tomorrow). You will study this use in lesson 50. For now, just know that it exists.",
+  "pause": 0.0,
+  "screen": "Use 3: a change in progress  ·  FR: Usage 3 : un changement en cours",
+  "heading": "Use 3: a change in progress",
+  "heading_fr": "Usage 3 : un changement en cours",
+  "body": [
+   "Use the present continuous for a situation that is slowly changing, often with verbs like get (become), become, change, grow, increase, improve.",
+   "This tense can also talk about future plans that are already arranged (I'm meeting Paul tomorrow). You will study this use in lesson 50. For now, just know that it exists."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's getting cold.",
+  "pause": 3,
+  "screen": "It's getting cold.  ·  The temperature is going down.",
+  "sentence": "It's getting cold.",
+  "note": "The temperature is going down."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Your English is improving!",
+  "pause": 3,
+  "screen": "Your English is improving!  ·  It is getting better.",
+  "sentence": "Your English is improving!",
+  "note": "It is getting better."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Prices are going up.",
+  "pause": 3,
+  "screen": "Prices are going up.  ·  A change.",
+  "sentence": "Prices are going up.",
+  "note": "A change."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Some verbs describe a state, not an action: like, love, hate, want, need, know, understand, believe, remember, own, belong. Use them in the present simple, even for now: I want a coffee now (not “I'm wanting”). Lesson 9 explains this and compares the two present tenses. “Have” for possession follows the same rule (I have a car), but “have” for an action can take -ing: I'm having lunch.",
+  "pause": 0.0,
+  "screen": "Verbs that don't take -ing  ·  FR: Les verbes qui refusent le -ing",
+  "heading": "Verbs that don't take -ing",
+  "heading_fr": "Les verbes qui refusent le -ing",
+  "body": [
+   "Some verbs describe a state, not an action: like, love, hate, want, need, know, understand, believe, remember, own, belong. Use them in the present simple, even for now: I want a coffee now (not “I'm wanting”). Lesson 9 explains this and compares the two present tenses.",
+   "“Have” for possession follows the same rule (I have a car), but “have” for an action can take -ing: I'm having lunch."
+  ],
+  "index": 6
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I don't understand. ✓ / I'm not understanding. ✗",
+  "pause": 3,
+  "screen": "I don't understand. ✓ / I'm not understanding. ✗  ·  State verb: present simple.",
+  "sentence": "I don't understand. ✓ / I'm not understanding. ✗",
+  "note": "State verb: present simple."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She's having a shower. ✓",
+  "pause": 3,
+  "screen": "She's having a shower. ✓  ·  “have” = an action: -ing is possible.",
+  "sentence": "She's having a shower. ✓",
+  "note": "“have” = an action: -ing is possible."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "now. at this time. I'm busy now.",
+  "pause": 1,
+  "screen": "now — at this time  ·  FR: maintenant",
+  "word": "now",
+  "definition": "at this time",
+  "example": "I'm busy now.",
+  "fr": "maintenant"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "at the moment. now. She's working at the moment.",
+  "pause": 1,
+  "screen": "at the moment — now  ·  FR: en ce moment",
+  "word": "at the moment",
+  "definition": "now",
+  "example": "She's working at the moment.",
+  "fr": "en ce moment"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "wait. stay until someone or something comes. I'm waiting for the bus.",
+  "pause": 1,
+  "screen": "wait — stay until someone or something comes  ·  FR: attendre",
+  "word": "wait",
+  "definition": "stay until someone or something comes",
+  "example": "I'm waiting for the bus.",
+  "fr": "attendre"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "rain. when water falls from the sky. It's raining again.",
+  "pause": 1,
+  "screen": "rain — when water falls from the sky  ·  FR: pleuvoir",
+  "word": "rain",
+  "definition": "when water falls from the sky",
+  "example": "It's raining again.",
+  "fr": "pleuvoir"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "wear. have clothes on your body. He's wearing a blue shirt.",
+  "pause": 1,
+  "screen": "wear — have clothes on your body  ·  FR: porter (un vêtement)",
+  "word": "wear",
+  "definition": "have clothes on your body",
+  "example": "He's wearing a blue shirt.",
+  "fr": "porter (un vêtement)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "look. turn your eyes to see something. Look! The baby is smiling.",
+  "pause": 1,
+  "screen": "look — turn your eyes to see something  ·  FR: regarder",
+  "word": "look",
+  "definition": "turn your eyes to see something",
+  "example": "Look! The baby is smiling.",
+  "fr": "regarder"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "listen. pay attention to a sound. Listen! The birds are singing.",
+  "pause": 1,
+  "screen": "listen — pay attention to a sound  ·  FR: écouter",
+  "word": "listen",
+  "definition": "pay attention to a sound",
+  "example": "Listen! The birds are singing.",
+  "fr": "écouter"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "sit. rest on a chair or on the ground. We're sitting in the garden.",
+  "pause": 1,
+  "screen": "sit — rest on a chair or on the ground  ·  FR: être assis, s'asseoir",
+  "word": "sit",
+  "definition": "rest on a chair or on the ground",
+  "example": "We're sitting in the garden.",
+  "fr": "être assis, s'asseoir"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "cook. make food hot and ready to eat. Dad is cooking dinner.",
+  "pause": 1,
+  "screen": "cook — make food hot and ready to eat  ·  FR: cuisiner, faire la cuisine",
+  "word": "cook",
+  "definition": "make food hot and ready to eat",
+  "example": "Dad is cooking dinner.",
+  "fr": "cuisiner, faire la cuisine"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "improve. get better. Your English is improving.",
+  "pause": 1,
+  "screen": "improve — get better  ·  FR: s'améliorer",
+  "word": "improve",
+  "definition": "get better",
+  "example": "Your English is improving.",
+  "fr": "s'améliorer"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "-ing is /ɪŋ/: a short i and a nasal sound at the back of the mouth, with no hard g at the end.",
+  "pause": 3,
+  "screen": "-ing is /ɪŋ/: a short i and a nasal sound at the back of the mouth, with no hard g at the end.",
+  "text": "-ing is /ɪŋ/: a short i and a nasal sound at the back of the mouth, with no hard g at the end."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In informal speech you often hear /ɪn/ (“workin'”): understand it, but don't write it.",
+  "pause": 3,
+  "screen": "In informal speech you often hear /ɪn/ (“workin'”): understand it, but don't write it.",
+  "text": "In informal speech you often hear /ɪn/ (“workin'”): understand it, but don't write it."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Short forms join the subject: I'm /aɪm/, she's /ʃiːz/, they're /ðeə/. In the sentence, stress the -ing verb: I'm WORking.",
+  "pause": 3,
+  "screen": "Short forms join the subject: I'm /aɪm/, she's /ʃiːz/, they're /ðeə/. In the sentence, stress the -ing verb: I'm WORking.",
+  "text": "Short forms join the subject: I'm /aɪm/, she's /ʃiːz/, they're /ðeə/. In the sentence, stress the -ing verb: I'm WORking."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “What are you doing?”, “are” is weak: /wɒt ə jə ˈduːɪŋ/. Informally it can sound like “Whatcha doing?”.",
+  "pause": 3,
+  "screen": "In “What are you doing?”, “are” is weak: /wɒt ə jə ˈduːɪŋ/. Informally it can sound like “Whatcha doing?”.",
+  "text": "In “What are you doing?”, “are” is weak: /wɒt ə jə ˈduːɪŋ/. Informally it can sound like “Whatcha doing?”."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Doubled verbs keep a short sound: running /ˈrʌnɪŋ/ (short u). Compare writing /ˈraɪtɪŋ/ (long i).",
+  "pause": 3,
+  "screen": "Doubled verbs keep a short sound: running /ˈrʌnɪŋ/ (short u). Compare writing /ˈraɪtɪŋ/ (long i).",
+  "text": "Doubled verbs keep a short sound: running /ˈrʌnɪŋ/ (short u). Compare writing /ˈraɪtɪŋ/ (long i)."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I working now. Say: I'm working now. The present continuous needs “be”.",
+  "pause": 0.0,
+  "screen": "✗ I working now. → ✓ I'm working now.  ·  FR: Le présent continu a besoin de « be ».",
+  "wrong": "I working now.",
+  "right": "I'm working now.",
+  "why": "The present continuous needs “be”.",
+  "why_fr": "Le présent continu a besoin de « be »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Look! It rains. Say: Look! It's raining. Action happening now → present continuous.",
+  "pause": 0.0,
+  "screen": "✗ Look! It rains. → ✓ Look! It's raining.  ·  FR: Action en cours maintenant → présent continu.",
+  "wrong": "Look! It rains.",
+  "right": "Look! It's raining.",
+  "why": "Action happening now → present continuous.",
+  "why_fr": "Action en cours maintenant → présent continu."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She is writeing a letter. Say: She is writing a letter. Remove the silent e before -ing.",
+  "pause": 0.0,
+  "screen": "✗ She is writeing a letter. → ✓ She is writing a letter.  ·  FR: On supprime le e muet avant -ing.",
+  "wrong": "She is writeing a letter.",
+  "right": "She is writing a letter.",
+  "why": "Remove the silent e before -ing.",
+  "why_fr": "On supprime le e muet avant -ing."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: They are runing. Say: They are running. Consonant + vowel + consonant: double the consonant.",
+  "pause": 0.0,
+  "screen": "✗ They are runing. → ✓ They are running.  ·  FR: Consonne + voyelle + consonne : on double la consonne.",
+  "wrong": "They are runing.",
+  "right": "They are running.",
+  "why": "Consonant + vowel + consonant: double the consonant.",
+  "why_fr": "Consonne + voyelle + consonne : on double la consonne."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Do you working today? Say: Are you working today? Questions use be, not do.",
+  "pause": 0.0,
+  "screen": "✗ Do you working today? → ✓ Are you working today?  ·  FR: La question se fait avec be, pas avec do.",
+  "wrong": "Do you working today?",
+  "right": "Are you working today?",
+  "why": "Questions use be, not do.",
+  "why_fr": "La question se fait avec be, pas avec do."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'm wanting a coffee. Say: I want a coffee. “Want” is a state verb: present simple.",
+  "pause": 0.0,
+  "screen": "✗ I'm wanting a coffee. → ✓ I want a coffee.  ·  FR: « Want » est un verbe d'état : présent simple.",
+  "wrong": "I'm wanting a coffee.",
+  "right": "I want a coffee.",
+  "why": "“Want” is a state verb: present simple.",
+  "why_fr": "« Want » est un verbe d'état : présent simple."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He is lieing. Say: He is lying. -ie becomes -ying.",
+  "pause": 0.0,
+  "screen": "✗ He is lieing. → ✓ He is lying.  ·  FR: -ie devient -ying.",
+  "wrong": "He is lieing.",
+  "right": "He is lying.",
+  "why": "-ie becomes -ying.",
+  "why_fr": "-ie devient -ying."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the -ing form.",
+  "pause": 0.0,
+  "screen": "1. Spelling of -ing — Write the -ing form.",
+  "title": "1. Spelling of -ing",
+  "instruction": "Write the -ing form."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "swim … swimming",
+  "pause": 4,
+  "screen": "swim → swimming",
+  "q": "swim",
+  "a": "swimming"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "play … playing",
+  "pause": 4,
+  "screen": "play → playing",
+  "q": "play",
+  "a": "playing"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the verb in the present continuous.",
+  "pause": 0.0,
+  "screen": "2. Complete — Put the verb in the present continuous.",
+  "title": "2. Complete",
+  "instruction": "Put the verb in the present continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Be quiet! The baby blank (sleep). … is sleeping",
+  "pause": 4,
+  "screen": "Be quiet! The baby ___ (sleep). → is sleeping",
+  "q": "Be quiet! The baby ___ (sleep).",
+  "a": "is sleeping"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We blank (not / watch) TV. You can turn it off. … aren't watching",
+  "pause": 4,
+  "screen": "We ___ (not / watch) TV. You can turn it off. → aren't watching",
+  "q": "We ___ (not / watch) TV. You can turn it off.",
+  "a": "aren't watching"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "blank you blank (wait) for the bus? … Are … waiting",
+  "pause": 4,
+  "screen": "___ you ___ (wait) for the bus? → Are … waiting",
+  "q": "___ you ___ (wait) for the bus?",
+  "a": "Are … waiting"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the question in the present continuous, then the short answer shown.",
+  "pause": 0.0,
+  "screen": "3. Questions and short answers — Write the question in the present continuous, then the short answer shown.",
+  "title": "3. Questions and short answers",
+  "instruction": "Write the question in the present continuous, then the short answer shown."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "you / work / today? (no) … Are you working today? — No, I'm not.",
+  "pause": 4,
+  "screen": "you / work / today? (no) → Are you working today? — No, I'm not.",
+  "q": "you / work / today? (no)",
+  "a": "Are you working today? — No, I'm not."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "it / rain / in Brussels? (yes) … Is it raining in Brussels? — Yes, it is.",
+  "pause": 4,
+  "screen": "it / rain / in Brussels? (yes) → Is it raining in Brussels? — Yes, it is.",
+  "q": "it / rain / in Brussels? (yes)",
+  "a": "Is it raining in Brussels? — Yes, it is."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "your parents / travel / this month? (yes) … Are your parents travelling this month? — Yes, they are.",
+  "pause": 4,
+  "screen": "your parents / travel / this month? (yes) → Are your parents travelling this month? — Yes, they are.",
+  "q": "your parents / travel / this month? (yes)",
+  "a": "Are your parents travelling this month? — Yes, they are."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Correct it.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one mistake. Correct it.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Correct it."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She cooking dinner now. … She's cooking dinner now. / She is cooking dinner now.",
+  "pause": 4,
+  "screen": "She cooking dinner now. → She's cooking dinner now. / She is cooking dinner now.",
+  "q": "She cooking dinner now.",
+  "a": "She's cooking dinner now. / She is cooking dinner now."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Listen! Someone sings. … Listen! Someone is singing.",
+  "pause": 4,
+  "screen": "Listen! Someone sings. → Listen! Someone is singing.",
+  "q": "Listen! Someone sings.",
+  "a": "Listen! Someone is singing."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Do you waiting for me? … Are you waiting for me?",
+  "pause": 4,
+  "screen": "Do you waiting for me? → Are you waiting for me?",
+  "q": "Do you waiting for me?",
+  "a": "Are you waiting for me?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write one sentence in the present continuous for each situation.",
+  "pause": 0.0,
+  "screen": "5. Describe the situation — Write one sentence in the present continuous for each situation.",
+  "title": "5. Describe the situation",
+  "instruction": "Write one sentence in the present continuous for each situation."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You look out of the window. You see snow falling. (Look!) … Look! It's snowing.",
+  "pause": 4,
+  "screen": "You look out of the window. You see snow falling. (Look!) → Look! It's snowing.",
+  "q": "You look out of the window. You see snow falling. (Look!)",
+  "a": "Look! It's snowing."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Your friend asks about your activity now. You have a book in your hands. … What are you doing? — I'm reading.",
+  "pause": 4,
+  "screen": "Your friend asks about your activity now. You have a book in your hands. → What are you doing? — I'm reading.",
+  "q": "Your friend asks about your activity now. You have a book in your hands.",
+  "a": "What are you doing? — I'm reading."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "This week your sister doesn't go to the office. (from home) … She's working from home this week.",
+  "pause": 4,
+  "screen": "This week your sister doesn't go to the office. (from home) → She's working from home this week.",
+  "q": "This week your sister doesn't go to the office. (from home)",
+  "a": "She's working from home this week."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi, Inès! What are you doing?",
+  "pause": 4,
+  "screen": "Malik: Hi, Inès! What are you doing?",
+  "who": "Malik",
+  "line": "Hi, Inès! What are you doing?",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "pause": 4,
+  "screen": "Inès: Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "who": "Inès",
+  "line": "Hi! I'm sitting in a café with Zoé. We're having a hot chocolate.",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Nice! It's raining here. Is it raining in Toulouse?",
+  "pause": 4,
+  "screen": "Malik: Nice! It's raining here. Is it raining in Toulouse?",
+  "who": "Malik",
+  "line": "Nice! It's raining here. Is it raining in Toulouse?",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, it isn't. The sun is shining. Are you working today?",
+  "pause": 4,
+  "screen": "Inès: No, it isn't. The sun is shining. Are you working today?",
+  "who": "Inès",
+  "line": "No, it isn't. The sun is shining. Are you working today?",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, I'm not. I'm painting my new flat this weekend.",
+  "pause": 4,
+  "screen": "Malik: No, I'm not. I'm painting my new flat this weekend.",
+  "who": "Malik",
+  "line": "No, I'm not. I'm painting my new flat this weekend.",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Wow! Is Sami helping you?",
+  "pause": 4,
+  "screen": "Inès: Wow! Is Sami helping you?",
+  "who": "Inès",
+  "line": "Wow! Is Sami helping you?",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, he is, but he's sleeping on the sofa right now!",
+  "pause": 4,
+  "screen": "Malik: Yes, he is, but he's sleeping on the sofa right now!",
+  "who": "Malik",
+  "line": "Yes, he is, but he's sleeping on the sofa right now!",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Ha ha! Typical Sami. Send me a photo!",
+  "pause": 4,
+  "screen": "Inès: Ha ha! Typical Sami. Send me a photo!",
+  "who": "Inès",
+  "line": "Ha ha! Typical Sami. Send me a photo!",
+  "repeat": true,
+  "speakers": [
+   "Inès",
+   "Malik"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write four sentences in the present continuous: what you are doing now, what a person near you is doing, a temporary project this week or month, and a change in progress. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write four sentences in the present continuous: what you are doing now, what a person near you is doing, a temporary project this week or month, and a change in progress.",
+  "instruction": "Write four sentences in the present continuous: what you are doing now, what a person near you is doing, a temporary project this week or month, and a change in progress."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. I'm sitting at my desk and I'm doing this exercise. My son is playing in the garden. This month I'm learning to drive. It's getting dark outside.",
+  "pause": 0.0,
+  "screen": "Example answer: I'm sitting at my desk and I'm doing this exercise. My son is playing in the garden. This month I'm learning to drive. It's getting dark outside.",
+  "text": "I'm sitting at my desk and I'm doing this exercise. My son is playing in the garden. This month I'm learning to drive. It's getting dark outside."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? make … making",
+  "pause": 2,
+  "screen": "make → making",
+  "q": "make",
+  "a": "making",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the -ing form. lie … lying",
+  "pause": 4,
+  "screen": "Write the -ing form. lie → lying",
+  "q": "lie",
+  "a": "lying",
+  "label": "Quick check",
+  "instruction": "Write the -ing form."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in the present continuous. Look! Those men blank (run) to the station. … are running",
+  "pause": 4,
+  "screen": "Put the verb in the present continuous. Look! Those men ___ (run) to the station. → are running",
+  "q": "Look! Those men ___ (run) to the station.",
+  "a": "are running",
+  "label": "Quick check",
+  "instruction": "Put the verb in the present continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the question in the present continuous, then the short answer shown. Léo / listen? (no) … Is Léo listening? — No, he isn't.",
+  "pause": 4,
+  "screen": "Write the question in the present continuous, then the short answer shown. Léo / listen? (no) → Is Léo listening? — No, he isn't.",
+  "q": "Léo / listen? (no)",
+  "a": "Is Léo listening? — No, he isn't.",
+  "label": "Quick check",
+  "instruction": "Write the question in the present continuous, then the short answer shown."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. am / is / are + verb-ing. Negative with not; question with be first (never do). Spelling: making (no e), running (double consonant), lying (-ie → -y). Uses: action now (now, Look!), temporary situation (this week), change (It's getting cold). State verbs (want, know, like, understand): present simple, no -ing. “I eat” = habit; “I'm eating” = now. You must choose.",
+  "pause": 0.0,
+  "screen": "am / is / are + verb-ing. Negative with not; question with be first (never do). · Spelling: making (no e), running (double consonant), lying (-ie → -y). · Uses: action now (now, Look!), temporary situation (this week), change (It's getting cold). · State verbs (want, know, like, understand): present simple, no -ing. · “I eat” = habit; “I'm eating” = now. You must choose.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "am / is / are + verb-ing. Negative with not; question with be first (never do).",
+   "Spelling: making (no e), running (double consonant), lying (-ie → -y).",
+   "Uses: action now (now, Look!), temporary situation (this week), change (It's getting cold).",
+   "State verbs (want, know, like, understand): present simple, no -ing.",
+   "“I eat” = habit; “I'm eating” = now. You must choose."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Present simple or present continuous?. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-009 Present simple or present continuous?",
+  "key": "a1-008",
+  "next_key": "A1-009",
+  "next_title": "Present simple or present continuous?"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

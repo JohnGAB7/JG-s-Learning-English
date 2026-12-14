@@ -1,0 +1,1159 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Eric! What have you been doing? There's paint everywhere! I've been painting the living room. It's a surprise for Mum. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Ngono: Eric! What have you been doing? There's paint everywhere! / Eric: I've been painting the living room. It's a surprise for Mum.",
+  "lines": [
+   [
+    "Ngono",
+    "Eric! What have you been doing? There's paint everywhere!"
+   ],
+   [
+    "Eric",
+    "I've been painting the living room. It's a surprise for Mum."
+   ]
+  ],
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ],
+  "context": "A Saturday in Douala. Ngono comes home and finds her brother Eric in a very messy living room."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The present perfect continuous. The present perfect continuous (I have been working) focuses on an activity that started in the past and is still going on, or has just stopped and left visible signs. It is the natural way to say how long you have been doing something.",
+  "pause": 0.0,
+  "screen": "B1 · 092 — The present perfect continuous  ·  FR: Le present perfect continu",
+  "level": "B1",
+  "num": "092",
+  "title": "The present perfect continuous",
+  "title_fr": "Le present perfect continu",
+  "intro": "The present perfect continuous (I have been working) focuses on an activity that started in the past and is still going on, or has just stopped and left visible signs. It is the natural way to say how long you have been doing something."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Form the present perfect continuous in the affirmative, negative and question forms. Talk about an activity continuing up to now with for, since and How long…? Explain a visible result with a recent activity (“You're red: have you been running?”). Choose between the present perfect simple (result, quantity) and continuous (duration, activity), and know which verbs don't take the continuous form.",
+  "pause": 0.0,
+  "screen": "Form the present perfect continuous in the affirmative, negative and question forms. · Talk about an activity continuing up to now with for, since and How long…? · Explain a visible result with a recent activity (“You're red: have you been running?”). · Choose between the present perfect simple (result, quantity) and continuous (duration, activity), and know which verbs don't take the continuous form.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Form the present perfect continuous in the affirmative, negative and question forms.",
+   "Talk about an activity continuing up to now with for, since and How long…?",
+   "Explain a visible result with a recent activity (“You're red: have you been running?”).",
+   "Choose between the present perfect simple (result, quantity) and continuous (duration, activity), and know which verbs don't take the continuous form."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B). I've been living in Namur since 2021. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "I've been living in Namur since 2021. → ?",
+  "q": "I've been living in Namur since 2021.",
+  "a": "A",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B)."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "A Saturday in Douala. Ngono comes home and finds her brother Eric in a very messy living room. Listen.",
+  "pause": 0.0,
+  "screen": "A Saturday in Douala. Ngono comes home and finds her brother Eric in a very messy living room.",
+  "text": "A Saturday in Douala. Ngono comes home and finds her brother Eric in a very messy living room."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Eric! What have you been doing? There's paint everywhere!",
+  "pause": 0.0,
+  "screen": "Ngono: Eric! What have you been doing? There's paint everywhere!",
+  "who": "Ngono",
+  "line": "Eric! What have you been doing? There's paint everywhere!",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I've been painting the living room. It's a surprise for Mum.",
+  "pause": 0.0,
+  "screen": "Eric: I've been painting the living room. It's a surprise for Mum.",
+  "who": "Eric",
+  "line": "I've been painting the living room. It's a surprise for Mum.",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "How long have you been working on it?",
+  "pause": 0.0,
+  "screen": "Ngono: How long have you been working on it?",
+  "who": "Ngono",
+  "line": "How long have you been working on it?",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Since seven this morning. I've done two walls so far.",
+  "pause": 0.0,
+  "screen": "Eric: Since seven this morning. I've done two walls so far.",
+  "who": "Eric",
+  "line": "Since seven this morning. I've done two walls so far.",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No wonder you look tired. Have you eaten anything?",
+  "pause": 0.0,
+  "screen": "Ngono: No wonder you look tired. Have you eaten anything?",
+  "who": "Ngono",
+  "line": "No wonder you look tired. Have you eaten anything?",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Not really. I've been drinking coffee all day.",
+  "pause": 0.0,
+  "screen": "Eric: Not really. I've been drinking coffee all day.",
+  "who": "Eric",
+  "line": "Not really. I've been drinking coffee all day.",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "OK, I'll help you. I've wanted to change this colour for years!",
+  "pause": 0.0,
+  "screen": "Ngono: OK, I'll help you. I've wanted to change this colour for years!",
+  "who": "Ngono",
+  "line": "OK, I'll help you. I've wanted to change this colour for years!",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Great. Grab a brush!",
+  "pause": 0.0,
+  "screen": "Eric: Great. Grab a brush!",
+  "who": "Eric",
+  "line": "Great. Grab a brush!",
+  "repeat": false,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. have / has been + verb-ing (I've been waiting for an hour, How long have you been working here?)",
+  "pause": 0.0,
+  "screen": "have / has been + verb-ing (I've been waiting for an hour · How long have you been working here?)",
+  "text": "have / has been + verb-ing (I've been waiting for an hour · How long have you been working here?)"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "We combine the present perfect of be (have been / has been) with the -ing form of the verb. Been never changes: I have been waiting, she has been waiting. In speech: I've been, she's been, they've been. Negative: haven't been / hasn't been + -ing. Question: Have you been + -ing? Short answer: Yes, I have. / No, I haven't (we don't repeat been).",
+  "pause": 0.0,
+  "screen": "Form: have / has been + -ing verb  ·  FR: La forme : have / has been + verbe en -ing",
+  "heading": "Form: have / has been + -ing verb",
+  "heading_fr": "La forme : have / has been + verbe en -ing",
+  "body": [
+   "We combine the present perfect of be (have been / has been) with the -ing form of the verb. Been never changes: I have been waiting, she has been waiting.",
+   "In speech: I've been, she's been, they've been. Negative: haven't been / hasn't been + -ing. Question: Have you been + -ing? Short answer: Yes, I have. / No, I haven't (we don't repeat been)."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Affirmative. Structure: subject + have / has been + -ing. Example: I've been learning English for two years.",
+  "pause": 0.0,
+  "screen": "Affirmative – subject + have / has been + -ing – I've been learning English for two years.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Affirmative",
+   "subject + have / has been + -ing",
+   "I've been learning English for two years."
+  ],
+  "heading": "Form: have / has been + -ing verb"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Negative. Structure: subject + haven't / hasn't been + -ing. Example: She hasn't been sleeping well.",
+  "pause": 0.0,
+  "screen": "Negative – subject + haven't / hasn't been + -ing – She hasn't been sleeping well.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Negative",
+   "subject + haven't / hasn't been + -ing",
+   "She hasn't been sleeping well."
+  ],
+  "heading": "Form: have / has been + -ing verb"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Question. Structure: Have / Has + subject + been + -ing?. Example: Have you been waiting long?.",
+  "pause": 0.0,
+  "screen": "Question – Have / Has + subject + been + -ing? – Have you been waiting long?",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Question",
+   "Have / Has + subject + been + -ing?",
+   "Have you been waiting long?"
+  ],
+  "heading": "Form: have / has been + -ing verb"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: How long question. Structure: How long + have / has + subject + been + -ing?. Example: How long has it been raining?.",
+  "pause": 0.0,
+  "screen": "How long question – How long + have / has + subject + been + -ing? – How long has it been raining?",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "How long question",
+   "How long + have / has + subject + been + -ing?",
+   "How long has it been raining?"
+  ],
+  "heading": "Form: have / has been + -ing verb"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Form: Short answer. Structure: Yes, I have. / No, he hasn't. Example: Have they been arguing? – Yes, they have.",
+  "pause": 0.0,
+  "screen": "Short answer – Yes, I have. / No, he hasn't. – Have they been arguing? – Yes, they have.",
+  "heads": [
+   "Form",
+   "Structure",
+   "Example"
+  ],
+  "cells": [
+   "Short answer",
+   "Yes, I have. / No, he hasn't.",
+   "Have they been arguing? – Yes, they have."
+  ],
+  "heading": "Form: have / has been + -ing verb"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "-ing spelling: drop a silent final e (make → making), double the final consonant after a short stressed vowel (run → running, stop → stopping), change -ie to -y (lie → lying).",
+  "pause": 0.0,
+  "screen": "-ing spelling: drop a silent final e (make → making), double the final consonant after a short stressed vowel (run → running, stop → stopping), change -ie to -y (lie → lying).",
+  "text": "-ing spelling: drop a silent final e (make → making), double the final consonant after a short stressed vowel (run → running, stop → stopping), change -ie to -y (lie → lying)."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "This is the main use. The activity started in the past and is still happening when we speak (or has only just stopped). Many languages use a present tense here; English uses the present perfect continuous. For gives the length of time, since gives the starting point, exactly as with the present perfect simple. We can also use it without for or since to talk about a recent period: “I've been working hard lately.”",
+  "pause": 0.0,
+  "screen": "Use 1: an activity continuing up to now  ·  FR: Usage 1 : une activité qui dure jusqu'à maintenant",
+  "heading": "Use 1: an activity continuing up to now",
+  "heading_fr": "Usage 1 : une activité qui dure jusqu'à maintenant",
+  "body": [
+   "This is the main use. The activity started in the past and is still happening when we speak (or has only just stopped). Many languages use a present tense here; English uses the present perfect continuous.",
+   "For gives the length of time, since gives the starting point, exactly as with the present perfect simple. We can also use it without for or since to talk about a recent period: “I've been working hard lately.”"
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I've been waiting for you for forty minutes!",
+  "pause": 3,
+  "screen": "I've been waiting for you for forty minutes!  ·  Started 40 minutes ago, still waiting.",
+  "sentence": "I've been waiting for you for forty minutes!",
+  "note": "Started 40 minutes ago, still waiting."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They've been building that bridge since 2023.",
+  "pause": 3,
+  "screen": "They've been building that bridge since 2023.  ·  Since + starting point.",
+  "sentence": "They've been building that bridge since 2023.",
+  "note": "Since + starting point."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "How long have you been learning the guitar?",
+  "pause": 3,
+  "screen": "How long have you been learning the guitar?  ·  The usual question about duration.",
+  "sentence": "How long have you been learning the guitar?",
+  "note": "The usual question about duration."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's been raining all day in Brussels.",
+  "pause": 3,
+  "screen": "It's been raining all day in Brussels.  ·  All day = from the morning until now.",
+  "sentence": "It's been raining all day in Brussels.",
+  "note": "All day = from the morning until now."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The activity has just finished, but we can see its effects: someone is out of breath, has dirty hands or red eyes. The present perfect continuous explains what we see. What matters is the activity that caused the signs, not a finished result. This use often carries curiosity or criticism: “What have you been doing?”",
+  "pause": 0.0,
+  "screen": "Use 2: explaining visible signs  ·  FR: Usage 2 : expliquer une trace ou un résultat visible",
+  "heading": "Use 2: explaining visible signs",
+  "heading_fr": "Usage 2 : expliquer une trace ou un résultat visible",
+  "body": [
+   "The activity has just finished, but we can see its effects: someone is out of breath, has dirty hands or red eyes. The present perfect continuous explains what we see.",
+   "What matters is the activity that caused the signs, not a finished result. This use often carries curiosity or criticism: “What have you been doing?”"
+  ],
+  "index": 3
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "You're out of breath. Have you been running?",
+  "pause": 3,
+  "screen": "You're out of breath. Have you been running?  ·  We see the effect and guess the activity.",
+  "sentence": "You're out of breath. Have you been running?",
+  "note": "We see the effect and guess the activity."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Her eyes are red. She's been crying.",
+  "pause": 3,
+  "screen": "Her eyes are red. She's been crying.  ·  Visible sign of a recent activity.",
+  "sentence": "Her eyes are red. She's been crying.",
+  "note": "Visible sign of a recent activity."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Sorry about my hands. I've been repairing the car.",
+  "pause": 3,
+  "screen": "Sorry about my hands. I've been repairing the car.  ·  Explaining why the hands are dirty.",
+  "sentence": "Sorry about my hands. I've been repairing the car.",
+  "note": "Explaining why the hands are dirty."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Present perfect simple = we look at the result, what is finished, how much or how many (how many times). Present perfect continuous = we look at the activity itself and its duration (how long), even if it is not finished. If you give a number or a quantity, use the simple form: “I've written three emails” (not “I've been writing three emails”). If you stress the time spent, use the continuous: “I've been writing emails all morning.” With live, work, teach and study, both forms are possible with almost the same meaning. The continuous can suggest a more temporary situation: “I've been living with my cousin since May” (until I find a flat).",
+  "pause": 0.0,
+  "screen": "Simple or continuous?  ·  FR: Simple ou continu ?",
+  "heading": "Simple or continuous?",
+  "heading_fr": "Simple ou continu ?",
+  "body": [
+   "Present perfect simple = we look at the result, what is finished, how much or how many (how many times). Present perfect continuous = we look at the activity itself and its duration (how long), even if it is not finished.",
+   "If you give a number or a quantity, use the simple form: “I've written three emails” (not “I've been writing three emails”). If you stress the time spent, use the continuous: “I've been writing emails all morning.”",
+   "With live, work, teach and study, both forms are possible with almost the same meaning. The continuous can suggest a more temporary situation: “I've been living with my cousin since May” (until I find a flat)."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Present perfect simple (result): I've painted the kitchen. (it's finished). Present perfect continuous (activity, duration): I've been painting the kitchen. (maybe not finished; I have paint on my hands).",
+  "pause": 0.0,
+  "screen": "I've painted the kitchen. (it's finished) – I've been painting the kitchen. (maybe not finished; I have paint on my hands)",
+  "heads": [
+   "Present perfect simple (result)",
+   "Present perfect continuous (activity, duration)"
+  ],
+  "cells": [
+   "I've painted the kitchen. (it's finished)",
+   "I've been painting the kitchen. (maybe not finished; I have paint on my hands)"
+  ],
+  "heading": "Simple or continuous?"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Present perfect simple (result): She has read 200 pages. Present perfect continuous (activity, duration): She has been reading since lunch.",
+  "pause": 0.0,
+  "screen": "She has read 200 pages. – She has been reading since lunch.",
+  "heads": [
+   "Present perfect simple (result)",
+   "Present perfect continuous (activity, duration)"
+  ],
+  "cells": [
+   "She has read 200 pages.",
+   "She has been reading since lunch."
+  ],
+  "heading": "Simple or continuous?"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Present perfect simple (result): How many cups of coffee have you drunk?. Present perfect continuous (activity, duration): How long have you been drinking coffee?.",
+  "pause": 0.0,
+  "screen": "How many cups of coffee have you drunk? – How long have you been drinking coffee?",
+  "heads": [
+   "Present perfect simple (result)",
+   "Present perfect continuous (activity, duration)"
+  ],
+  "cells": [
+   "How many cups of coffee have you drunk?",
+   "How long have you been drinking coffee?"
+  ],
+  "heading": "Simple or continuous?"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Present perfect simple (result): I've lost my keys. Present perfect continuous (activity, duration): I've been looking for my keys for an hour.",
+  "pause": 0.0,
+  "screen": "I've lost my keys. – I've been looking for my keys for an hour.",
+  "heads": [
+   "Present perfect simple (result)",
+   "Present perfect continuous (activity, duration)"
+  ],
+  "cells": [
+   "I've lost my keys.",
+   "I've been looking for my keys for an hour."
+  ],
+  "heading": "Simple or continuous?"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Verbs that describe a state, not an action (know, like, love, hate, want, believe, understand, belong, own, mean, seem, prefer), use the present perfect simple, even for duration. Have meaning “possess” follows the same rule: “I've had this car for ten years.” But have as an action (have a shower, have lunch, have a good time) can be continuous: “We've been having problems with the internet.”",
+  "pause": 0.0,
+  "screen": "State verbs don't like the continuous  ·  FR: Les verbes d'état n'aiment pas la forme continue",
+  "heading": "State verbs don't like the continuous",
+  "heading_fr": "Les verbes d'état n'aiment pas la forme continue",
+  "body": [
+   "Verbs that describe a state, not an action (know, like, love, hate, want, believe, understand, belong, own, mean, seem, prefer), use the present perfect simple, even for duration.",
+   "Have meaning “possess” follows the same rule: “I've had this car for ten years.” But have as an action (have a shower, have lunch, have a good time) can be continuous: “We've been having problems with the internet.”"
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I've known Moussa since primary school.",
+  "pause": 3,
+  "screen": "I've known Moussa since primary school.  ·  Not “I've been knowing”.",
+  "sentence": "I've known Moussa since primary school.",
+  "note": "Not “I've been knowing”."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She has wanted to visit Quebec for years.",
+  "pause": 3,
+  "screen": "She has wanted to visit Quebec for years.  ·  Want = state: simple form.",
+  "sentence": "She has wanted to visit Quebec for years.",
+  "note": "Want = state: simple form."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "We've been having a lot of meetings this week.",
+  "pause": 3,
+  "screen": "We've been having a lot of meetings this week.  ·  Have = action: continuous is possible.",
+  "sentence": "We've been having a lot of meetings this week.",
+  "note": "Have = action: continuous is possible."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "out of breath. breathing fast after physical effort. I'm out of breath because I've been running.",
+  "pause": 1,
+  "screen": "out of breath — breathing fast after physical effort  ·  FR: essoufflé(e)",
+  "word": "out of breath",
+  "definition": "breathing fast after physical effort",
+  "example": "I'm out of breath because I've been running.",
+  "fr": "essoufflé(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "exhausted. extremely tired. She's exhausted: she's been working nights.",
+  "pause": 1,
+  "screen": "exhausted — extremely tired  ·  FR: épuisé(e)",
+  "word": "exhausted",
+  "definition": "extremely tired",
+  "example": "She's exhausted: she's been working nights.",
+  "fr": "épuisé(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "queue. a line of people waiting (US: line). We've been standing in this queue for an hour.",
+  "pause": 1,
+  "screen": "queue — a line of people waiting (US: line)  ·  FR: la file d'attente (US : line)",
+  "word": "queue",
+  "definition": "a line of people waiting (US: line)",
+  "example": "We've been standing in this queue for an hour.",
+  "fr": "la file d'attente (US : line)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "practise. to do something regularly to get better (US: practice). He's been practising the piano every day.",
+  "pause": 1,
+  "screen": "practise — to do something regularly to get better (US: practice)  ·  FR: s'entraîner, pratiquer (US : practice)",
+  "word": "practise",
+  "definition": "to do something regularly to get better (US: practice)",
+  "example": "He's been practising the piano every day.",
+  "fr": "s'entraîner, pratiquer (US : practice)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "lately. recently. I've been feeling much better lately.",
+  "pause": 1,
+  "screen": "lately — recently  ·  FR: ces derniers temps",
+  "word": "lately",
+  "definition": "recently",
+  "example": "I've been feeling much better lately.",
+  "fr": "ces derniers temps"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "all day. during the whole day. It's been raining all day.",
+  "pause": 1,
+  "screen": "all day — during the whole day  ·  FR: toute la journée",
+  "word": "all day",
+  "definition": "during the whole day",
+  "example": "It's been raining all day.",
+  "fr": "toute la journée"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "renovate. to repair and improve a building. They've been renovating their flat since spring.",
+  "pause": 1,
+  "screen": "renovate — to repair and improve a building  ·  FR: rénover",
+  "word": "renovate",
+  "definition": "to repair and improve a building",
+  "example": "They've been renovating their flat since spring.",
+  "fr": "rénover"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "revise. to study again before an exam (US: review). I've been revising for my exam all week.",
+  "pause": 1,
+  "screen": "revise — to study again before an exam (US: review)  ·  FR: réviser (un examen) (US : review)",
+  "word": "revise",
+  "definition": "to study again before an exam (US: review)",
+  "example": "I've been revising for my exam all week.",
+  "fr": "réviser (un examen) (US : review)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "no wonder. it is not surprising. No wonder you're tired: you've been working since six!",
+  "pause": 1,
+  "screen": "no wonder — it is not surprising  ·  FR: pas étonnant que…",
+  "word": "no wonder",
+  "definition": "it is not surprising",
+  "example": "No wonder you're tired: you've been working since six!",
+  "fr": "pas étonnant que…"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Been is weak in the sentence: /bɪn/, very short. “I've been waiting” sounds like /aɪv bɪn ˈweɪtɪŋ/.",
+  "pause": 3,
+  "screen": "Been is weak in the sentence: /bɪn/, very short. “I've been waiting” sounds like /aɪv bɪn ˈweɪtɪŋ/.",
+  "text": "Been is weak in the sentence: /bɪn/, very short. “I've been waiting” sounds like /aɪv bɪn ˈweɪtɪŋ/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "-ing is /ɪŋ/: one nasal sound at the back of the mouth, with no separate “g”. In casual speech you may hear /ɪn/ (“waitin'”).",
+  "pause": 3,
+  "screen": "-ing is /ɪŋ/: one nasal sound at the back of the mouth, with no separate “g”. In casual speech you may hear /ɪn/ (“waitin'”).",
+  "text": "-ing is /ɪŋ/: one nasal sound at the back of the mouth, with no separate “g”. In casual speech you may hear /ɪn/ (“waitin'”)."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “How long have you been…?”, have is weak /əv/ and links to long: /haʊ ˈlɒŋ əv jə bɪn/.",
+  "pause": 3,
+  "screen": "In “How long have you been…?”, have is weak /əv/ and links to long: /haʊ ˈlɒŋ əv jə bɪn/.",
+  "text": "In “How long have you been…?”, have is weak /əv/ and links to long: /haʊ ˈlɒŋ əv jə bɪn/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "The main stress goes on the -ing verb and the time: “I've been WAITING for AGES!”",
+  "pause": 3,
+  "screen": "The main stress goes on the -ing verb and the time: “I've been WAITING for AGES!”",
+  "text": "The main stress goes on the -ing verb and the time: “I've been WAITING for AGES!”"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "For criticism (“What have you been DOING?”), the voice falls clearly on doing.",
+  "pause": 3,
+  "screen": "For criticism (“What have you been DOING?”), the voice falls clearly on doing.",
+  "text": "For criticism (“What have you been DOING?”), the voice falls clearly on doing."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'm waiting for you since 8 o'clock. Say: I've been waiting for you since 8 o'clock. An activity continuing from a starting point: present perfect continuous, not present continuous.",
+  "pause": 0.0,
+  "screen": "✗ I'm waiting for you since 8 o'clock. → ✓ I've been waiting for you since 8 o'clock.  ·  FR: Activité qui dure depuis un point de départ : present perfect continu, pas présent continu.",
+  "wrong": "I'm waiting for you since 8 o'clock.",
+  "right": "I've been waiting for you since 8 o'clock.",
+  "why": "An activity continuing from a starting point: present perfect continuous, not present continuous.",
+  "why_fr": "Activité qui dure depuis un point de départ : present perfect continu, pas présent continu."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I've been knowing her for years. Say: I've known her for years. Know is a state verb: no continuous form.",
+  "pause": 0.0,
+  "screen": "✗ I've been knowing her for years. → ✓ I've known her for years.  ·  FR: Know est un verbe d'état : pas de forme continue.",
+  "wrong": "I've been knowing her for years.",
+  "right": "I've known her for years.",
+  "why": "Know is a state verb: no continuous form.",
+  "why_fr": "Know est un verbe d'état : pas de forme continue."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I've been writing five emails this morning. Say: I've written five emails this morning. A number or quantity: present perfect simple.",
+  "pause": 0.0,
+  "screen": "✗ I've been writing five emails this morning. → ✓ I've written five emails this morning.  ·  FR: Une quantité ou un nombre : present perfect simple.",
+  "wrong": "I've been writing five emails this morning.",
+  "right": "I've written five emails this morning.",
+  "why": "A number or quantity: present perfect simple.",
+  "why_fr": "Une quantité ou un nombre : present perfect simple."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She has being working all day. Say: She has been working all day. After have / has, use been (participle of be), not being.",
+  "pause": 0.0,
+  "screen": "✗ She has being working all day. → ✓ She has been working all day.  ·  FR: Après have / has, c'est been (participe de be), pas being.",
+  "wrong": "She has being working all day.",
+  "right": "She has been working all day.",
+  "why": "After have / has, use been (participle of be), not being.",
+  "why_fr": "Après have / has, c'est been (participe de be), pas being."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: How long are you learning English? Say: How long have you been learning English? How long + duration up to now: present perfect (continuous).",
+  "pause": 0.0,
+  "screen": "✗ How long are you learning English? → ✓ How long have you been learning English?  ·  FR: How long + durée jusqu'à maintenant : present perfect (continu).",
+  "wrong": "How long are you learning English?",
+  "right": "How long have you been learning English?",
+  "why": "How long + duration up to now: present perfect (continuous).",
+  "why_fr": "How long + durée jusqu'à maintenant : present perfect (continu)."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: It has been rain all day. Say: It has been raining all day. After been, the verb takes -ing.",
+  "pause": 0.0,
+  "screen": "✗ It has been rain all day. → ✓ It has been raining all day.  ·  FR: Après been, le verbe prend -ing.",
+  "wrong": "It has been rain all day.",
+  "right": "It has been raining all day.",
+  "why": "After been, the verb takes -ing.",
+  "why_fr": "Après been, le verbe prend -ing."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I've been working here since three years. Say: I've been working here for three years. A period = for; since is for a starting point.",
+  "pause": 0.0,
+  "screen": "✗ I've been working here since three years. → ✓ I've been working here for three years.  ·  FR: Durée = for ; since s'emploie avec un point de départ.",
+  "wrong": "I've been working here since three years.",
+  "right": "I've been working here for three years.",
+  "why": "A period = for; since is for a starting point.",
+  "why_fr": "Durée = for ; since s'emploie avec un point de départ."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B).",
+  "pause": 0.0,
+  "screen": "1. Recognise the use — Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B).",
+  "title": "1. Recognise the use",
+  "instruction": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Your shoes are muddy. Have you been playing football? … B",
+  "pause": 4,
+  "screen": "Your shoes are muddy. Have you been playing football? → B",
+  "q": "Your shoes are muddy. Have you been playing football?",
+  "a": "B"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We've been waiting for the bus for twenty minutes. … A",
+  "pause": 4,
+  "screen": "We've been waiting for the bus for twenty minutes. → A",
+  "q": "We've been waiting for the bus for twenty minutes.",
+  "a": "A"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the verb in the present perfect continuous.",
+  "pause": 0.0,
+  "screen": "2. Complete — Put the verb in the present perfect continuous.",
+  "title": "2. Complete",
+  "instruction": "Put the verb in the present perfect continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She blank (study) medicine for three years. … has been studying",
+  "pause": 4,
+  "screen": "She ___ (study) medicine for three years. → has been studying",
+  "q": "She ___ (study) medicine for three years.",
+  "a": "has been studying"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "How long blank you blank (wait)? … have … been waiting",
+  "pause": 4,
+  "screen": "How long ___ you ___ (wait)? → have … been waiting",
+  "q": "How long ___ you ___ (wait)?",
+  "a": "have … been waiting"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It blank (snow) since this morning in Quebec. … has been snowing",
+  "pause": 4,
+  "screen": "It ___ (snow) since this morning in Quebec. → has been snowing",
+  "q": "It ___ (snow) since this morning in Quebec.",
+  "a": "has been snowing"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Choose the correct form.",
+  "pause": 0.0,
+  "screen": "3. Simple or continuous? — Choose the correct form.",
+  "title": "3. Simple or continuous?",
+  "instruction": "Choose the correct form."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I (have read / have been reading) three books this month. … have read",
+  "pause": 4,
+  "screen": "I (have read / have been reading) three books this month. → have read",
+  "q": "I (have read / have been reading) three books this month.",
+  "a": "have read"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She (has known / has been knowing) him since 2010. … has known",
+  "pause": 4,
+  "screen": "She (has known / has been knowing) him since 2010. → has known",
+  "q": "She (has known / has been knowing) him since 2010.",
+  "a": "has known"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You look hot. (Have you run / Have you been running)? … Have you been running",
+  "pause": 4,
+  "screen": "You look hot. (Have you run / Have you been running)? → Have you been running",
+  "q": "You look hot. (Have you run / Have you been running)?",
+  "a": "Have you been running"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistakes — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistakes",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I'm learning English since 2019. … I've been learning English since 2019.",
+  "pause": 4,
+  "screen": "I'm learning English since 2019. → I've been learning English since 2019.",
+  "q": "I'm learning English since 2019.",
+  "a": "I've been learning English since 2019."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "He has been owning this shop for ten years. … He has owned this shop for ten years.",
+  "pause": 4,
+  "screen": "He has been owning this shop for ten years. → He has owned this shop for ten years.",
+  "q": "He has been owning this shop for ten years.",
+  "a": "He has owned this shop for ten years."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "They've been work here for a long time. … They've been working here for a long time.",
+  "pause": 4,
+  "screen": "They've been work here for a long time. → They've been working here for a long time.",
+  "q": "They've been work here for a long time.",
+  "a": "They've been working here for a long time."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write one sentence in the present perfect continuous from the information given.",
+  "pause": 0.0,
+  "screen": "5. Make sentences — Write one sentence in the present perfect continuous from the information given.",
+  "title": "5. Make sentences",
+  "instruction": "Write one sentence in the present perfect continuous from the information given."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I started waiting for you an hour ago. I'm still waiting. … I've been waiting for you for an hour.",
+  "pause": 4,
+  "screen": "I started waiting for you an hour ago. I'm still waiting. → I've been waiting for you for an hour.",
+  "q": "I started waiting for you an hour ago. I'm still waiting.",
+  "a": "I've been waiting for you for an hour."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You moved to Lille in 2022 and you still live there. Ask a friend the same question. … How long have you been living in Lille? / How long have you lived in Lille?",
+  "pause": 4,
+  "screen": "You moved to Lille in 2022 and you still live there. Ask a friend the same question. → How long have you been living in Lille? / How long have you lived in Lille?",
+  "q": "You moved to Lille in 2022 and you still live there. Ask a friend the same question.",
+  "a": "How long have you been living in Lille? / How long have you lived in Lille?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It started raining on Monday. It's still raining. … It has been raining since Monday.",
+  "pause": 4,
+  "screen": "It started raining on Monday. It's still raining. → It has been raining since Monday.",
+  "q": "It started raining on Monday. It's still raining.",
+  "a": "It has been raining since Monday."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Eric! What have you been doing? There's paint everywhere!",
+  "pause": 4,
+  "screen": "Ngono: Eric! What have you been doing? There's paint everywhere!",
+  "who": "Ngono",
+  "line": "Eric! What have you been doing? There's paint everywhere!",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I've been painting the living room. It's a surprise for Mum.",
+  "pause": 4,
+  "screen": "Eric: I've been painting the living room. It's a surprise for Mum.",
+  "who": "Eric",
+  "line": "I've been painting the living room. It's a surprise for Mum.",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "How long have you been working on it?",
+  "pause": 4,
+  "screen": "Ngono: How long have you been working on it?",
+  "who": "Ngono",
+  "line": "How long have you been working on it?",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Since seven this morning. I've done two walls so far.",
+  "pause": 4,
+  "screen": "Eric: Since seven this morning. I've done two walls so far.",
+  "who": "Eric",
+  "line": "Since seven this morning. I've done two walls so far.",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No wonder you look tired. Have you eaten anything?",
+  "pause": 4,
+  "screen": "Ngono: No wonder you look tired. Have you eaten anything?",
+  "who": "Ngono",
+  "line": "No wonder you look tired. Have you eaten anything?",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Not really. I've been drinking coffee all day.",
+  "pause": 4,
+  "screen": "Eric: Not really. I've been drinking coffee all day.",
+  "who": "Eric",
+  "line": "Not really. I've been drinking coffee all day.",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "OK, I'll help you. I've wanted to change this colour for years!",
+  "pause": 4,
+  "screen": "Ngono: OK, I'll help you. I've wanted to change this colour for years!",
+  "who": "Ngono",
+  "line": "OK, I'll help you. I've wanted to change this colour for years!",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Great. Grab a brush!",
+  "pause": 4,
+  "screen": "Eric: Great. Grab a brush!",
+  "who": "Eric",
+  "line": "Great. Grab a brush!",
+  "repeat": true,
+  "speakers": [
+   "Eric",
+   "Ngono"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write 4 sentences about activities you have been doing for some time (studies, sport, work, a hobby) with for, since or How long, and one sentence with a quantity in the present perfect simple. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write 4 sentences about activities you have been doing for some time (studies, sport, work, a hobby) with for, since or How long, and one sentence with a quantity in the present perfect simple.",
+  "instruction": "Write 4 sentences about activities you have been doing for some time (studies, sport, work, a hobby) with for, since or How long, and one sentence with a quantity in the present perfect simple."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. I've been learning English for two years. I've been going to the gym since January. My sister has been working in Montreal since last summer. I've been reading a lot lately: I've read four novels this month.",
+  "pause": 0.0,
+  "screen": "Example answer: I've been learning English for two years. I've been going to the gym since January. My sister has been working in Montreal since last summer. I've been reading a lot lately: I've read four novels this month.",
+  "text": "I've been learning English for two years. I've been going to the gym since January. My sister has been working in Montreal since last summer. I've been reading a lot lately: I've read four novels this month."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? I've been living in Namur since 2021. … A",
+  "pause": 2,
+  "screen": "I've been living in Namur since 2021. → A",
+  "q": "I've been living in Namur since 2021.",
+  "a": "A",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B). The kitchen smells great. Have you been cooking? … B",
+  "pause": 4,
+  "screen": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B). The kitchen smells great. Have you been cooking? → B",
+  "q": "The kitchen smells great. Have you been cooking?",
+  "a": "B",
+  "label": "Quick check",
+  "instruction": "Say if the sentence describes an activity continuing up to now (A) or visible signs of a recent activity (B)."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in the present perfect continuous. I blank (not / sleep) well lately. … haven't been sleeping",
+  "pause": 4,
+  "screen": "Put the verb in the present perfect continuous. I ___ (not / sleep) well lately. → haven't been sleeping",
+  "q": "I ___ (not / sleep) well lately.",
+  "a": "haven't been sleeping",
+  "label": "Quick check",
+  "instruction": "Put the verb in the present perfect continuous."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Choose the correct form. We (have painted / have been painting) the house all weekend, and it isn't finished. … have been painting",
+  "pause": 4,
+  "screen": "Choose the correct form. We (have painted / have been painting) the house all weekend, and it isn't finished. → have been painting",
+  "q": "We (have painted / have been painting) the house all weekend, and it isn't finished.",
+  "a": "have been painting",
+  "label": "Quick check",
+  "instruction": "Choose the correct form."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Form: have / has been + -ing; been never changes. An activity continuing up to now: I've been working here for two years. Visible signs of a recent activity: You're wet. Have you been swimming? Quantity, number, finished result → present perfect simple; duration, activity → continuous. State verbs (know, like, want, own, believe…): present perfect simple only.",
+  "pause": 0.0,
+  "screen": "Form: have / has been + -ing; been never changes. · An activity continuing up to now: I've been working here for two years. · Visible signs of a recent activity: You're wet. Have you been swimming? · Quantity, number, finished result → present perfect simple; duration, activity → continuous. · State verbs (know, like, want, own, believe…): present perfect simple only.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Form: have / has been + -ing; been never changes.",
+   "An activity continuing up to now: I've been working here for two years.",
+   "Visible signs of a recent activity: You're wet. Have you been swimming?",
+   "Quantity, number, finished result → present perfect simple; duration, activity → continuous.",
+   "State verbs (know, like, want, own, believe…): present perfect simple only."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: The past perfect. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: B1-093 The past perfect",
+  "key": "b1-092",
+  "next_key": "B1-093",
+  "next_title": "The past perfect"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

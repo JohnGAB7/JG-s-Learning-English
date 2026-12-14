@@ -1,0 +1,1087 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Hi! I'm Anna. Are you new here? Yes, I am. I'm Karim. I'm from Douala. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Anna: Hi! I'm Anna. Are you new here? / Karim: Yes, I am. I'm Karim. I'm from Douala.",
+  "lines": [
+   [
+    "Anna",
+    "Hi! I'm Anna. Are you new here?"
+   ],
+   [
+    "Karim",
+    "Yes, I am. I'm Karim. I'm from Douala."
+   ]
+  ],
+  "speakers": [
+   "Anna",
+   "Karim"
+  ],
+  "context": "First day on a course. Two people meet."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The verb “to be”. The most useful verb in English. Use it to say who you are, how you feel, where you are, how old you are and what the weather is like.",
+  "pause": 0.0,
+  "screen": "A1 · 001 — The verb “to be”  ·  FR: Le verbe « to be » (être)",
+  "level": "A1",
+  "num": "001",
+  "title": "The verb “to be”",
+  "title_fr": "Le verbe « to be » (être)",
+  "intro": "The most useful verb in English. Use it to say who you are, how you feel, where you are, how old you are and what the weather is like."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Use “to be” in the present with every subject, in the full form and the short form. Know when English uses “to be” where other languages use “have” (age, hunger, cold, fear). Make simple sentences about yourself: name, job, feelings, place.",
+  "pause": 0.0,
+  "screen": "Use “to be” in the present with every subject, in the full form and the short form. · Know when English uses “to be” where other languages use “have” (age, hunger, cold, fear). · Make simple sentences about yourself: name, job, feelings, place.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Use “to be” in the present with every subject, in the full form and the short form.",
+   "Know when English uses “to be” where other languages use “have” (age, hunger, cold, fear).",
+   "Make simple sentences about yourself: name, job, feelings, place."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Complete with am, is or are. I blank happy. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "I ___ happy. → ?",
+  "q": "I ___ happy.",
+  "a": "am",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Complete with am, is or are."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "First day on a course. Two people meet. Listen.",
+  "pause": 0.0,
+  "screen": "First day on a course. Two people meet.",
+  "text": "First day on a course. Two people meet."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi! I'm Anna. Are you new here?",
+  "pause": 0.0,
+  "screen": "Anna: Hi! I'm Anna. Are you new here?",
+  "who": "Anna",
+  "line": "Hi! I'm Anna. Are you new here?",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, I am. I'm Karim. I'm from Douala.",
+  "pause": 0.0,
+  "screen": "Karim: Yes, I am. I'm Karim. I'm from Douala.",
+  "who": "Karim",
+  "line": "Yes, I am. I'm Karim. I'm from Douala.",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Nice to meet you, Karim. Are you a student?",
+  "pause": 0.0,
+  "screen": "Anna: Nice to meet you, Karim. Are you a student?",
+  "who": "Anna",
+  "line": "Nice to meet you, Karim. Are you a student?",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, I'm not. I'm a nurse. And you?",
+  "pause": 0.0,
+  "screen": "Karim: No, I'm not. I'm a nurse. And you?",
+  "who": "Karim",
+  "line": "No, I'm not. I'm a nurse. And you?",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "pause": 0.0,
+  "screen": "Anna: I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "who": "Anna",
+  "line": "I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Oh no! Let's go. I'm ready.",
+  "pause": 0.0,
+  "screen": "Karim: Oh no! Let's go. I'm ready.",
+  "who": "Karim",
+  "line": "Oh no! Let's go. I'm ready.",
+  "repeat": false,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. I am, you are, he / she / it is, we are, they are",
+  "pause": 0.0,
+  "screen": "I am · you are · he / she / it is · we are · they are",
+  "text": "I am · you are · he / she / it is · we are · they are"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "“To be” is irregular. It has three forms in the present: am, is and are. Learn them by heart: you need them in almost every sentence. We use the short form (contraction) when we speak and in messages. We use the full form in careful writing or to make something stronger.",
+  "pause": 0.0,
+  "screen": "The present forms  ·  FR: Les formes du présent",
+  "heading": "The present forms",
+  "heading_fr": "Les formes du présent",
+  "body": [
+   "“To be” is irregular. It has three forms in the present: am, is and are. Learn them by heart: you need them in almost every sentence.",
+   "We use the short form (contraction) when we speak and in messages. We use the full form in careful writing or to make something stronger."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: I. Full form: I am. Short form: I'm. Example: I'm Sara.",
+  "pause": 0.0,
+  "screen": "I – I am – I'm – I'm Sara.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "I",
+   "I am",
+   "I'm",
+   "I'm Sara."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: you. Full form: you are. Short form: you're. Example: You're late.",
+  "pause": 0.0,
+  "screen": "you – you are – you're – You're late.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "you",
+   "you are",
+   "you're",
+   "You're late."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: he. Full form: he is. Short form: he's. Example: He's my brother.",
+  "pause": 0.0,
+  "screen": "he – he is – he's – He's my brother.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "he",
+   "he is",
+   "he's",
+   "He's my brother."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: she. Full form: she is. Short form: she's. Example: She's a doctor.",
+  "pause": 0.0,
+  "screen": "she – she is – she's – She's a doctor.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "she",
+   "she is",
+   "she's",
+   "She's a doctor."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: it. Full form: it is. Short form: it's. Example: It's cold.",
+  "pause": 0.0,
+  "screen": "it – it is – it's – It's cold.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "it",
+   "it is",
+   "it's",
+   "It's cold."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: we. Full form: we are. Short form: we're. Example: We're friends.",
+  "pause": 0.0,
+  "screen": "we – we are – we're – We're friends.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "we",
+   "we are",
+   "we're",
+   "We're friends."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: they. Full form: they are. Short form: they're. Example: They're at work.",
+  "pause": 0.0,
+  "screen": "they – they are – they're – They're at work.",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form",
+   "Example"
+  ],
+  "cells": [
+   "they",
+   "they are",
+   "they're",
+   "They're at work."
+  ],
+  "heading": "The present forms"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "“You” is for one person and for many people. The verb is always “are”: you are.",
+  "pause": 0.0,
+  "screen": "“You” is for one person and for many people. The verb is always “are”: you are.",
+  "text": "“You” is for one person and for many people. The verb is always “are”: you are."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "We use it to say who we are (name, nationality, job), how we feel, where we are, and to describe people and things.",
+  "pause": 0.0,
+  "screen": "What we use “to be” for  ·  FR: Les usages de « to be »",
+  "heading": "What we use “to be” for",
+  "heading_fr": "Les usages de « to be »",
+  "body": [
+   "We use it to say who we are (name, nationality, job), how we feel, where we are, and to describe people and things."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm Marie. I'm French.",
+  "pause": 3,
+  "screen": "I'm Marie. I'm French.  ·  Name and nationality.",
+  "sentence": "I'm Marie. I'm French.",
+  "note": "Name and nationality."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "He's a nurse.",
+  "pause": 3,
+  "screen": "He's a nurse.  ·  Job: use a / an before a job.",
+  "sentence": "He's a nurse.",
+  "note": "Job: use a / an before a job."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "We're tired but happy.",
+  "pause": 3,
+  "screen": "We're tired but happy.  ·  Feelings.",
+  "sentence": "We're tired but happy.",
+  "note": "Feelings."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They're in Yaoundé.",
+  "pause": 3,
+  "screen": "They're in Yaoundé.  ·  Place.",
+  "sentence": "They're in Yaoundé.",
+  "note": "Place."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The room is small.",
+  "pause": 3,
+  "screen": "The room is small.  ·  Description.",
+  "sentence": "The room is small.",
+  "note": "Description."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” + an adjective or a number. This is the most common mistake for beginners.",
+  "pause": 0.0,
+  "screen": "“To be”, not “have”  ·  FR: Quand le français dit « avoir » ou « faire »",
+  "heading": "“To be”, not “have”",
+  "heading_fr": "Quand le français dit « avoir » ou « faire »",
+  "body": [
+   "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” + an adjective or a number. This is the most common mistake for beginners."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Age. Correct English: I'm 30. / I'm 30 years old.",
+  "pause": 0.0,
+  "screen": "Age – I'm 30. / I'm 30 years old.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Age",
+   "I'm 30. / I'm 30 years old."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Hunger and thirst. Correct English: I'm hungry. I'm thirsty.",
+  "pause": 0.0,
+  "screen": "Hunger and thirst – I'm hungry. I'm thirsty.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Hunger and thirst",
+   "I'm hungry. I'm thirsty."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Cold and heat. Correct English: I'm cold. I'm hot.",
+  "pause": 0.0,
+  "screen": "Cold and heat – I'm cold. I'm hot.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Cold and heat",
+   "I'm cold. I'm hot."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Fear. Correct English: I'm afraid. / I'm scared.",
+  "pause": 0.0,
+  "screen": "Fear – I'm afraid. / I'm scared.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Fear",
+   "I'm afraid. / I'm scared."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Right and wrong. Correct English: I'm right. You're wrong.",
+  "pause": 0.0,
+  "screen": "Right and wrong – I'm right. You're wrong.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Right and wrong",
+   "I'm right. You're wrong."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Weather. Correct English: It's sunny. It's cold.",
+  "pause": 0.0,
+  "screen": "Weather – It's sunny. It's cold.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Weather",
+   "It's sunny. It's cold."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Topic: Time. Correct English: I'm late. I'm early.",
+  "pause": 0.0,
+  "screen": "Time – I'm late. I'm early.",
+  "heads": [
+   "Topic",
+   "Correct English"
+  ],
+  "cells": [
+   "Time",
+   "I'm late. I'm early."
+  ],
+  "heading": "“To be”, not “have”"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Most English sentences need a subject; the imperative is the exception (Open the door!). When there is no person, use “it”: for time, weather, distance and situations. Never say “Is late” or “Is raining”. Say “It's late”, “It's raining”.",
+  "pause": 0.0,
+  "screen": "Use a subject (except in the imperative)  ·  FR: Le sujet est obligatoire (sauf à l’impératif)",
+  "heading": "Use a subject (except in the imperative)",
+  "heading_fr": "Le sujet est obligatoire (sauf à l’impératif)",
+  "body": [
+   "Most English sentences need a subject; the imperative is the exception (Open the door!). When there is no person, use “it”: for time, weather, distance and situations.",
+   "Never say “Is late” or “Is raining”. Say “It's late”, “It's raining”."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's nine o'clock.",
+  "pause": 3,
+  "screen": "It's nine o'clock.  ·  Time.",
+  "sentence": "It's nine o'clock.",
+  "note": "Time."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's far from here.",
+  "pause": 3,
+  "screen": "It's far from here.  ·  Distance.",
+  "sentence": "It's far from here.",
+  "note": "Distance."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's important.",
+  "pause": 3,
+  "screen": "It's important.  ·  A situation.",
+  "sentence": "It's important.",
+  "note": "A situation."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "student. a person who studies at a school or university. I am a student.",
+  "pause": 1,
+  "screen": "student — a person who studies at a school or university  ·  FR: un étudiant, une étudiante",
+  "word": "student",
+  "definition": "a person who studies at a school or university",
+  "example": "I am a student.",
+  "fr": "un étudiant, une étudiante"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "ready. prepared to do something. Are you ready?",
+  "pause": 1,
+  "screen": "ready — prepared to do something  ·  FR: prêt(e)",
+  "word": "ready",
+  "definition": "prepared to do something",
+  "example": "Are you ready?",
+  "fr": "prêt(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "tired. needing rest or sleep. I'm tired tonight.",
+  "pause": 1,
+  "screen": "tired — needing rest or sleep  ·  FR: fatigué(e)",
+  "word": "tired",
+  "definition": "needing rest or sleep",
+  "example": "I'm tired tonight.",
+  "fr": "fatigué(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "busy. with a lot of things to do. She is very busy.",
+  "pause": 1,
+  "screen": "busy — with a lot of things to do  ·  FR: occupé(e)",
+  "word": "busy",
+  "definition": "with a lot of things to do",
+  "example": "She is very busy.",
+  "fr": "occupé(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "hungry. wanting food. We're hungry. Let's eat!",
+  "pause": 1,
+  "screen": "hungry — wanting food  ·  FR: affamé(e), qui a faim",
+  "word": "hungry",
+  "definition": "wanting food",
+  "example": "We're hungry. Let's eat!",
+  "fr": "affamé(e), qui a faim"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "late. after the right time. Sorry, I'm late.",
+  "pause": 1,
+  "screen": "late — after the right time  ·  FR: en retard",
+  "word": "late",
+  "definition": "after the right time",
+  "example": "Sorry, I'm late.",
+  "fr": "en retard"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "home. the place where you live. They are at home.",
+  "pause": 1,
+  "screen": "home — the place where you live  ·  FR: la maison (chez soi)",
+  "word": "home",
+  "definition": "the place where you live",
+  "example": "They are at home.",
+  "fr": "la maison (chez soi)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "happy. feeling good. My parents are happy.",
+  "pause": 1,
+  "screen": "happy — feeling good  ·  FR: heureux, heureuse, content(e)",
+  "word": "happy",
+  "definition": "feeling good",
+  "example": "My parents are happy.",
+  "fr": "heureux, heureuse, content(e)"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“I'm” sounds like /aɪm/: the word “time” without the t.",
+  "pause": 3,
+  "screen": "“I'm” sounds like /aɪm/: the word “time” without the t.",
+  "text": "“I'm” sounds like /aɪm/: the word “time” without the t."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/.",
+  "pause": 3,
+  "screen": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/.",
+  "text": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/.",
+  "pause": 3,
+  "screen": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/.",
+  "text": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "For “th” in “they”, put your tongue between your teeth and use your voice: /ð/. It is not a z or a d.",
+  "pause": 3,
+  "screen": "For “th” in “they”, put your tongue between your teeth and use your voice: /ð/. It is not a z or a d.",
+  "text": "For “th” in “they”, put your tongue between your teeth and use your voice: /ð/. It is not a z or a d."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I have 25 years. Say: I'm 25. Age uses “to be”, never “have”.",
+  "pause": 0.0,
+  "screen": "✗ I have 25 years. → ✓ I'm 25.  ·  FR: L'âge se dit avec « to be », jamais avec « have ».",
+  "wrong": "I have 25 years.",
+  "right": "I'm 25.",
+  "why": "Age uses “to be”, never “have”.",
+  "why_fr": "L'âge se dit avec « to be », jamais avec « have »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I have hungry. Say: I'm hungry. Hunger, thirst, cold, fear: “to be” + adjective.",
+  "pause": 0.0,
+  "screen": "✗ I have hungry. → ✓ I'm hungry.  ·  FR: La faim, la soif, le froid, la peur : « to be » + adjectif.",
+  "wrong": "I have hungry.",
+  "right": "I'm hungry.",
+  "why": "Hunger, thirst, cold, fear: “to be” + adjective.",
+  "why_fr": "La faim, la soif, le froid, la peur : « to be » + adjectif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Is cold today. Say: It's cold today. The subject “it” is necessary.",
+  "pause": 0.0,
+  "screen": "✗ Is cold today. → ✓ It's cold today.  ·  FR: Le sujet « it » est obligatoire.",
+  "wrong": "Is cold today.",
+  "right": "It's cold today.",
+  "why": "The subject “it” is necessary.",
+  "why_fr": "Le sujet « it » est obligatoire."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She is teacher. Say: She's a teacher. Use a / an before a job in the singular.",
+  "pause": 0.0,
+  "screen": "✗ She is teacher. → ✓ She's a teacher.  ·  FR: Devant un métier au singulier, on met toujours a ou an.",
+  "wrong": "She is teacher.",
+  "right": "She's a teacher.",
+  "why": "Use a / an before a job in the singular.",
+  "why_fr": "Devant un métier au singulier, on met toujours a ou an."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: They is happy. Say: They're happy. With they, we and you: always “are”.",
+  "pause": 0.0,
+  "screen": "✗ They is happy. → ✓ They're happy.  ·  FR: Avec they, we et you : toujours « are ».",
+  "wrong": "They is happy.",
+  "right": "They're happy.",
+  "why": "With they, we and you: always “are”.",
+  "why_fr": "Avec they, we et you : toujours « are »."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Complete with am, is or are.",
+  "pause": 0.0,
+  "screen": "1. Choose the right form — Complete with am, is or are.",
+  "title": "1. Choose the right form",
+  "instruction": "Complete with am, is or are."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "They blank in Brussels. … are",
+  "pause": 4,
+  "screen": "They ___ in Brussels. → are",
+  "q": "They ___ in Brussels.",
+  "a": "are"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My brother blank a developer. … is",
+  "pause": 4,
+  "screen": "My brother ___ a developer. → is",
+  "q": "My brother ___ a developer.",
+  "a": "is"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the short form.",
+  "pause": 0.0,
+  "screen": "2. Short forms — Write the short form.",
+  "title": "2. Short forms",
+  "instruction": "Write the short form."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "we are … we're",
+  "pause": 4,
+  "screen": "we are → we're",
+  "q": "we are",
+  "a": "we're"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "she is … she's",
+  "pause": 4,
+  "screen": "she is → she's",
+  "q": "she is",
+  "a": "she's"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I am … I'm",
+  "pause": 4,
+  "screen": "I am → I'm",
+  "q": "I am",
+  "a": "I'm"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "3. Correct the mistake — Each sentence has one mistake. Write it correctly.",
+  "title": "3. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I have 28 years. … I'm 28.",
+  "pause": 4,
+  "screen": "I have 28 years. → I'm 28.",
+  "q": "I have 28 years.",
+  "a": "I'm 28."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We have cold. … We're cold.",
+  "pause": 4,
+  "screen": "We have cold. → We're cold.",
+  "q": "We have cold.",
+  "a": "We're cold."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Is hot today. … It's hot today.",
+  "pause": 4,
+  "screen": "Is hot today. → It's hot today.",
+  "q": "Is hot today.",
+  "a": "It's hot today."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the words in the right order to make a sentence.",
+  "pause": 0.0,
+  "screen": "4. Put the words in order — Put the words in the right order to make a sentence.",
+  "title": "4. Put the words in order",
+  "instruction": "Put the words in the right order to make a sentence."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "a / is / she / nurse … She is a nurse.",
+  "pause": 4,
+  "screen": "a / is / she / nurse → She is a nurse.",
+  "q": "a / is / she / nurse",
+  "a": "She is a nurse."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "at / we / home / are … We are at home.",
+  "pause": 4,
+  "screen": "at / we / home / are → We are at home.",
+  "q": "at / we / home / are",
+  "a": "We are at home."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "is / it / o'clock / ten … It is ten o'clock.",
+  "pause": 4,
+  "screen": "is / it / o'clock / ten → It is ten o'clock.",
+  "q": "is / it / o'clock / ten",
+  "a": "It is ten o'clock."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi! I'm Anna. Are you new here?",
+  "pause": 4,
+  "screen": "Anna: Hi! I'm Anna. Are you new here?",
+  "who": "Anna",
+  "line": "Hi! I'm Anna. Are you new here?",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, I am. I'm Karim. I'm from Douala.",
+  "pause": 4,
+  "screen": "Karim: Yes, I am. I'm Karim. I'm from Douala.",
+  "who": "Karim",
+  "line": "Yes, I am. I'm Karim. I'm from Douala.",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Nice to meet you, Karim. Are you a student?",
+  "pause": 4,
+  "screen": "Anna: Nice to meet you, Karim. Are you a student?",
+  "who": "Anna",
+  "line": "Nice to meet you, Karim. Are you a student?",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, I'm not. I'm a nurse. And you?",
+  "pause": 4,
+  "screen": "Karim: No, I'm not. I'm a nurse. And you?",
+  "who": "Karim",
+  "line": "No, I'm not. I'm a nurse. And you?",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "pause": 4,
+  "screen": "Anna: I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "who": "Anna",
+  "line": "I'm a teacher. Oh, it's nine o'clock. We're late!",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Oh no! Let's go. I'm ready.",
+  "pause": 4,
+  "screen": "Karim: Oh no! Let's go. I'm ready.",
+  "who": "Karim",
+  "line": "Oh no! Let's go. I'm ready.",
+  "repeat": true,
+  "speakers": [
+   "Anna",
+   "Karim"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write four true sentences about you with “to be”: your name, your age, your job or studies, how you feel today. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write four true sentences about you with “to be”: your name, your age, your job or studies, how you feel today.",
+  "instruction": "Write four true sentences about you with “to be”: your name, your age, your job or studies, how you feel today."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. I'm John. I'm 34. I'm an accountant. Today I'm a bit tired but happy.",
+  "pause": 0.0,
+  "screen": "Example answer: I'm John. I'm 34. I'm an accountant. Today I'm a bit tired but happy.",
+  "text": "I'm John. I'm 34. I'm an accountant. Today I'm a bit tired but happy."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? I blank happy. … am",
+  "pause": 2,
+  "screen": "I ___ happy. → am",
+  "q": "I ___ happy.",
+  "a": "am",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Complete with am, is or are. You blank very kind. … are",
+  "pause": 4,
+  "screen": "Complete with am, is or are. You ___ very kind. → are",
+  "q": "You ___ very kind.",
+  "a": "are",
+  "label": "Quick check",
+  "instruction": "Complete with am, is or are."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the short form. they are … they're",
+  "pause": 4,
+  "screen": "Write the short form. they are → they're",
+  "q": "they are",
+  "a": "they're",
+  "label": "Quick check",
+  "instruction": "Write the short form."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Each sentence has one mistake. Write it correctly. She is doctor. … She's a doctor.",
+  "pause": 4,
+  "screen": "Each sentence has one mistake. Write it correctly. She is doctor. → She's a doctor.",
+  "q": "She is doctor.",
+  "a": "She's a doctor.",
+  "label": "Quick check",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. I am · you are · he / she / it is · we are · they are. When you speak: I'm, you're, he's, she's, it's, we're, they're. Age, hunger, thirst, cold, heat, fear, right, wrong: use “to be”. A subject in every statement (not in the imperative): “It's late”, “It's raining”. Before a job: a / an (She's a nurse. He's an engineer.).",
+  "pause": 0.0,
+  "screen": "I am · you are · he / she / it is · we are · they are. When you speak: I'm, you're, he's, she's, it's, we're, they're. · Age, hunger, thirst, cold, heat, fear, right, wrong: use “to be”. · A subject in every statement (not in the imperative): “It's late”, “It's raining”. · Before a job: a / an (She's a nurse. He's an engineer.).",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "I am · you are · he / she / it is · we are · they are. When you speak: I'm, you're, he's, she's, it's, we're, they're.",
+   "Age, hunger, thirst, cold, heat, fear, right, wrong: use “to be”.",
+   "A subject in every statement (not in the imperative): “It's late”, “It's raining”.",
+   "Before a job: a / an (She's a nurse. He's an engineer.)."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Introducing yourself. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-002 Introducing yourself",
+  "key": "a1-001",
+  "next_key": "A1-002",
+  "next_title": "Introducing yourself"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

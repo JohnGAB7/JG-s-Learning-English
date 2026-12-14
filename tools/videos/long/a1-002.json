@@ -1,0 +1,1267 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Hi! I'm Julie. Nice to meet you. Nice to meet you too. I'm Samuel. Where are you from, Julie? By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Julie: Hi! I'm Julie. Nice to meet you. / Samuel: Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "lines": [
+   [
+    "Julie",
+    "Hi! I'm Julie. Nice to meet you."
+   ],
+   [
+    "Samuel",
+    "Nice to meet you too. I'm Samuel. Where are you from, Julie?"
+   ]
+  ],
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ],
+  "context": "At a conference in Montréal, two people meet during the coffee break."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: Introducing yourself. Say hello, give your name, country, city, job and age, then ask the other person the same questions. This is your first conversation in English, at work and when you travel.",
+  "pause": 0.0,
+  "screen": "A1 · 002 — Introducing yourself  ·  FR: Se présenter",
+  "level": "A1",
+  "num": "002",
+  "title": "Introducing yourself",
+  "title_fr": "Se présenter",
+  "intro": "Say hello, give your name, country, city, job and age, then ask the other person the same questions. This is your first conversation in English, at work and when you travel."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Greet someone and answer a greeting, in a formal or relaxed way. Give your name, nationality, country, city, job and age in simple sentences. Ask the basic questions: What's your name? Where are you from? What do you do? Answer politely when you meet someone (Nice to meet you) and introduce another person (This is…).",
+  "pause": 0.0,
+  "screen": "Greet someone and answer a greeting, in a formal or relaxed way. · Give your name, nationality, country, city, job and age in simple sentences. · Ask the basic questions: What's your name? Where are you from? What do you do? · Answer politely when you meet someone (Nice to meet you) and introduce another person (This is…).",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Greet someone and answer a greeting, in a formal or relaxed way.",
+   "Give your name, nationality, country, city, job and age in simple sentences.",
+   "Ask the basic questions: What's your name? Where are you from? What do you do?",
+   "Answer politely when you meet someone (Nice to meet you) and introduce another person (This is…)."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Choose the best phrase. You arrive at the office at 9 am: Good morning / Good night? … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "You arrive at the office at 9 am: Good morning / Good night? → ?",
+  "q": "You arrive at the office at 9 am: Good morning / Good night?",
+  "a": "Good morning",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Choose the best phrase."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "At a conference in Montréal, two people meet during the coffee break. Listen.",
+  "pause": 0.0,
+  "screen": "At a conference in Montréal, two people meet during the coffee break.",
+  "text": "At a conference in Montréal, two people meet during the coffee break."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi! I'm Julie. Nice to meet you.",
+  "pause": 0.0,
+  "screen": "Julie: Hi! I'm Julie. Nice to meet you.",
+  "who": "Julie",
+  "line": "Hi! I'm Julie. Nice to meet you.",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "pause": 0.0,
+  "screen": "Samuel: Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "who": "Samuel",
+  "line": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I'm from Belgium, from Liège. And you?",
+  "pause": 0.0,
+  "screen": "Julie: I'm from Belgium, from Liège. And you?",
+  "who": "Julie",
+  "line": "I'm from Belgium, from Liège. And you?",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I'm Cameroonian, but I live in Montréal now.",
+  "pause": 0.0,
+  "screen": "Samuel: I'm Cameroonian, but I live in Montréal now.",
+  "who": "Samuel",
+  "line": "I'm Cameroonian, but I live in Montréal now.",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Oh, nice! What do you do?",
+  "pause": 0.0,
+  "screen": "Julie: Oh, nice! What do you do?",
+  "who": "Julie",
+  "line": "Oh, nice! What do you do?",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I'm a software developer. And you?",
+  "pause": 0.0,
+  "screen": "Samuel: I'm a software developer. And you?",
+  "who": "Samuel",
+  "line": "I'm a software developer. And you?",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I'm an architect. Oh, this is my colleague, Tom.",
+  "pause": 0.0,
+  "screen": "Julie: I'm an architect. Oh, this is my colleague, Tom.",
+  "who": "Julie",
+  "line": "I'm an architect. Oh, this is my colleague, Tom.",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hello, Samuel. Pleased to meet you.",
+  "pause": 0.0,
+  "screen": "Tom: Hello, Samuel. Pleased to meet you.",
+  "who": "Tom",
+  "line": "Hello, Samuel. Pleased to meet you.",
+  "repeat": false,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you.",
+  "pause": 0.0,
+  "screen": "Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you.",
+  "text": "Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Your greeting depends on the time of day and on the situation. “Hello” is fine everywhere. “Hi” and “Hey” are relaxed: for friends, close colleagues and messages. Say “Good morning” until about 12 o'clock, “Good afternoon” until about 5 or 6 pm, and “Good evening” after that. Be careful: “Good night” is never a greeting when you arrive. Say it only when you leave in the evening or before you go to bed. To leave, say “Goodbye” (neutral), “Bye” or “See you” (relaxed), or “See you tomorrow”.",
+  "pause": 0.0,
+  "screen": "Saying hello and goodbye  ·  FR: Saluer et prendre congé",
+  "heading": "Saying hello and goodbye",
+  "heading_fr": "Saluer et prendre congé",
+  "body": [
+   "Your greeting depends on the time of day and on the situation. “Hello” is fine everywhere. “Hi” and “Hey” are relaxed: for friends, close colleagues and messages. Say “Good morning” until about 12 o'clock, “Good afternoon” until about 5 or 6 pm, and “Good evening” after that.",
+   "Be careful: “Good night” is never a greeting when you arrive. Say it only when you leave in the evening or before you go to bed. To leave, say “Goodbye” (neutral), “Bye” or “See you” (relaxed), or “See you tomorrow”."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: Arriving (morning). Formal: Good morning. Relaxed: Morning! / Hi!. Note: Until about 12 pm.",
+  "pause": 0.0,
+  "screen": "Arriving (morning) – Good morning. – Morning! / Hi! – Until about 12 pm.",
+  "heads": [
+   "Situation",
+   "Formal",
+   "Relaxed",
+   "Note"
+  ],
+  "cells": [
+   "Arriving (morning)",
+   "Good morning.",
+   "Morning! / Hi!",
+   "Until about 12 pm."
+  ],
+  "heading": "Saying hello and goodbye"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: Arriving (afternoon). Formal: Good afternoon. Relaxed: Hi! / Hello!. Note: From 12 pm to about 6 pm.",
+  "pause": 0.0,
+  "screen": "Arriving (afternoon) – Good afternoon. – Hi! / Hello! – From 12 pm to about 6 pm.",
+  "heads": [
+   "Situation",
+   "Formal",
+   "Relaxed",
+   "Note"
+  ],
+  "cells": [
+   "Arriving (afternoon)",
+   "Good afternoon.",
+   "Hi! / Hello!",
+   "From 12 pm to about 6 pm."
+  ],
+  "heading": "Saying hello and goodbye"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: Arriving (evening). Formal: Good evening. Relaxed: Hi! / Hey!. Note: After about 6 pm.",
+  "pause": 0.0,
+  "screen": "Arriving (evening) – Good evening. – Hi! / Hey! – After about 6 pm.",
+  "heads": [
+   "Situation",
+   "Formal",
+   "Relaxed",
+   "Note"
+  ],
+  "cells": [
+   "Arriving (evening)",
+   "Good evening.",
+   "Hi! / Hey!",
+   "After about 6 pm."
+  ],
+  "heading": "Saying hello and goodbye"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: Leaving. Formal: Goodbye. Relaxed: Bye! / See you!. Note: Any time of day.",
+  "pause": 0.0,
+  "screen": "Leaving – Goodbye. – Bye! / See you! – Any time of day.",
+  "heads": [
+   "Situation",
+   "Formal",
+   "Relaxed",
+   "Note"
+  ],
+  "cells": [
+   "Leaving",
+   "Goodbye.",
+   "Bye! / See you!",
+   "Any time of day."
+  ],
+  "heading": "Saying hello and goodbye"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Situation: Leaving at night, going to bed. Formal: Good night. Relaxed: Night!. Note: Only to leave, never to arrive.",
+  "pause": 0.0,
+  "screen": "Leaving at night, going to bed – Good night. – Night! – Only to leave, never to arrive.",
+  "heads": [
+   "Situation",
+   "Formal",
+   "Relaxed",
+   "Note"
+  ],
+  "cells": [
+   "Leaving at night, going to bed",
+   "Good night.",
+   "Night!",
+   "Only to leave, never to arrive."
+  ],
+  "heading": "Saying hello and goodbye"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "“How are you?” is mostly a polite phrase. Give a short answer: “Fine, thanks. And you?” or “I'm good, thanks.” Don't tell all your problems.",
+  "pause": 0.0,
+  "screen": "“How are you?” is mostly a polite phrase. Give a short answer: “Fine, thanks. And you?” or “I'm good, thanks.” Don't tell all your problems.",
+  "text": "“How are you?” is mostly a polite phrase. Give a short answer: “Fine, thanks. And you?” or “I'm good, thanks.” Don't tell all your problems."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "To give your name, say “I'm…” (the most natural) or “My name is…” (a little more formal). Your “first name” is your personal name. Your “surname” (British) or “last name” (American) is your family name. To ask someone's name, say “What's your name?”. In official places (a hotel, an office), you also hear “Can I have your name, please?” or “What's your surname?”.",
+  "pause": 0.0,
+  "screen": "Giving your name  ·  FR: Donner son nom",
+  "heading": "Giving your name",
+  "heading_fr": "Donner son nom",
+  "body": [
+   "To give your name, say “I'm…” (the most natural) or “My name is…” (a little more formal). Your “first name” is your personal name. Your “surname” (British) or “last name” (American) is your family name.",
+   "To ask someone's name, say “What's your name?”. In official places (a hotel, an office), you also hear “Can I have your name, please?” or “What's your surname?”."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Hi, I'm Lucas.",
+  "pause": 3,
+  "screen": "Hi, I'm Lucas.  ·  The most common way when you speak.",
+  "sentence": "Hi, I'm Lucas.",
+  "note": "The most common way when you speak."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My name is Aïcha Mbarga.",
+  "pause": 3,
+  "screen": "My name is Aïcha Mbarga.  ·  A little more formal.",
+  "sentence": "My name is Aïcha Mbarga.",
+  "note": "A little more formal."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My first name is Tom and my surname is Dupont.",
+  "pause": 3,
+  "screen": "My first name is Tom and my surname is Dupont.  ·  First name + surname.",
+  "sentence": "My first name is Tom and my surname is Dupont.",
+  "note": "First name + surname."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Please call me Kate.",
+  "pause": 3,
+  "screen": "Please call me Kate.  ·  To give a short name that you prefer.",
+  "sentence": "Please call me Kate.",
+  "note": "To give a short name that you prefer."
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "Don't say “I call myself Lucas”. Say “I'm Lucas” or “My name is Lucas”.",
+  "pause": 0.0,
+  "screen": "Don't say “I call myself Lucas”. Say “I'm Lucas” or “My name is Lucas”.",
+  "text": "Don't say “I call myself Lucas”. Say “I'm Lucas” or “My name is Lucas”."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "For where you come from, say “I'm from + country or city”. For your nationality, say “I'm + nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian. For the place where you live now, say “I live in + city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase.",
+  "pause": 0.0,
+  "screen": "Country, nationality and city  ·  FR: Le pays, la nationalité et la ville",
+  "heading": "Country, nationality and city",
+  "heading_fr": "Le pays, la nationalité et la ville",
+  "body": [
+   "For where you come from, say “I'm from + country or city”. For your nationality, say “I'm + nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian.",
+   "For the place where you live now, say “I live in + city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: France. Nationality: French. Sentence: I'm from France. I'm French.",
+  "pause": 0.0,
+  "screen": "France – French – I'm from France. I'm French.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "France",
+   "French",
+   "I'm from France. I'm French."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: Belgium. Nationality: Belgian. Sentence: She's from Belgium. She's Belgian.",
+  "pause": 0.0,
+  "screen": "Belgium – Belgian – She's from Belgium. She's Belgian.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "Belgium",
+   "Belgian",
+   "She's from Belgium. She's Belgian."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: Canada. Nationality: Canadian. Sentence: We're from Canada. We're Canadian.",
+  "pause": 0.0,
+  "screen": "Canada – Canadian – We're from Canada. We're Canadian.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "Canada",
+   "Canadian",
+   "We're from Canada. We're Canadian."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: Cameroon. Nationality: Cameroonian. Sentence: He's from Cameroon. He's Cameroonian.",
+  "pause": 0.0,
+  "screen": "Cameroon – Cameroonian – He's from Cameroon. He's Cameroonian.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "Cameroon",
+   "Cameroonian",
+   "He's from Cameroon. He's Cameroonian."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: Switzerland. Nationality: Swiss. Sentence: I'm from Switzerland. I'm Swiss.",
+  "pause": 0.0,
+  "screen": "Switzerland – Swiss – I'm from Switzerland. I'm Swiss.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "Switzerland",
+   "Swiss",
+   "I'm from Switzerland. I'm Swiss."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: the United Kingdom (the UK). Nationality: British. Sentence: They're from the UK. They're British.",
+  "pause": 0.0,
+  "screen": "the United Kingdom (the UK) – British – They're from the UK. They're British.",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "the United Kingdom (the UK)",
+   "British",
+   "They're from the UK. They're British."
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Country: the United States (the USA). Nationality: American. Sentence: Are you from the USA? Are you American?.",
+  "pause": 0.0,
+  "screen": "the United States (the USA) – American – Are you from the USA? Are you American?",
+  "heads": [
+   "Country",
+   "Nationality",
+   "Sentence"
+  ],
+  "cells": [
+   "the United States (the USA)",
+   "American",
+   "Are you from the USA? Are you American?"
+  ],
+  "heading": "Country, nationality and city"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm from Lyon, but I live in Brussels.",
+  "pause": 3,
+  "screen": "I'm from Lyon, but I live in Brussels.  ·  Where you come from + where you live now.",
+  "sentence": "I'm from Lyon, but I live in Brussels.",
+  "note": "Where you come from + where you live now."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Where are you from? — I'm from Montréal.",
+  "pause": 3,
+  "screen": "Where are you from? — I'm from Montréal.  ·  Question and answer about origin.",
+  "sentence": "Where are you from? — I'm from Montréal.",
+  "note": "Question and answer about origin."
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "A few countries take “the”: the UK, the USA, the Netherlands, the Philippines. The others don't: say “I'm from France”, never “from the France”.",
+  "pause": 0.0,
+  "screen": "A few countries take “the”: the UK, the USA, the Netherlands, the Philippines. The others don't: say “I'm from France”, never “from the France”.",
+  "text": "A few countries take “the”: the UK, the USA, the Netherlands, the Philippines. The others don't: say “I'm from France”, never “from the France”."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "For your job, say “I'm a / an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”. The natural question about someone's job is “What do you do?”. The answer is your job, not what you are doing today. For age, say “I'm 25” or “I'm 25 years old”, never with “have”. The question is “How old are you?”. Between adults who don't know each other, this question can seem too personal.",
+  "pause": 0.0,
+  "screen": "Job and age  ·  FR: Le métier et l'âge",
+  "heading": "Job and age",
+  "heading_fr": "Le métier et l'âge",
+  "body": [
+   "For your job, say “I'm a / an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”.",
+   "The natural question about someone's job is “What do you do?”. The answer is your job, not what you are doing today.",
+   "For age, say “I'm 25” or “I'm 25 years old”, never with “have”. The question is “How old are you?”. Between adults who don't know each other, this question can seem too personal."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm an engineer.",
+  "pause": 3,
+  "screen": "I'm an engineer.  ·  an before the vowel sound of “engineer”.",
+  "sentence": "I'm an engineer.",
+  "note": "an before the vowel sound of “engineer”."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm a nurse. I work in a hospital.",
+  "pause": 3,
+  "screen": "I'm a nurse. I work in a hospital.  ·  Job + place of work.",
+  "sentence": "I'm a nurse. I work in a hospital.",
+  "note": "Job + place of work."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "What do you do? — I'm an accountant.",
+  "pause": 3,
+  "screen": "What do you do? — I'm an accountant.  ·  The usual question about a job.",
+  "sentence": "What do you do? — I'm an accountant.",
+  "note": "The usual question about a job."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "How old are you? — I'm nineteen.",
+  "pause": 3,
+  "screen": "How old are you? — I'm nineteen.  ·  Age with “to be”.",
+  "sentence": "How old are you? — I'm nineteen.",
+  "note": "Age with “to be”."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "When you meet a new person, say “Nice to meet you”. The other person answers “Nice to meet you too” or “You too”. In very formal situations, you hear “Pleased to meet you” and, rarely, “How do you do?”. The answer to “How do you do?” is also “How do you do?”. To introduce another person, say “This is + name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”.",
+  "pause": 0.0,
+  "screen": "Answering and introducing someone  ·  FR: Réagir et présenter quelqu'un",
+  "heading": "Answering and introducing someone",
+  "heading_fr": "Réagir et présenter quelqu'un",
+  "body": [
+   "When you meet a new person, say “Nice to meet you”. The other person answers “Nice to meet you too” or “You too”. In very formal situations, you hear “Pleased to meet you” and, rarely, “How do you do?”. The answer to “How do you do?” is also “How do you do?”.",
+   "To introduce another person, say “This is + name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Sophie, this is Marc. Marc, this is Sophie.",
+  "pause": 3,
+  "screen": "Sophie, this is Marc. Marc, this is Sophie.  ·  Introducing two people.",
+  "sentence": "Sophie, this is Marc. Marc, this is Sophie.",
+  "note": "Introducing two people."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Nice to meet you. — Nice to meet you too.",
+  "pause": 3,
+  "screen": "Nice to meet you. — Nice to meet you too.  ·  The usual answer.",
+  "sentence": "Nice to meet you. — Nice to meet you too.",
+  "note": "The usual answer."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Let me introduce myself: I'm Dr Nkemba.",
+  "pause": 3,
+  "screen": "Let me introduce myself: I'm Dr Nkemba.  ·  Formal way to start.",
+  "sentence": "Let me introduce myself: I'm Dr Nkemba.",
+  "note": "Formal way to start."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "name. the word people call you. What's your name?",
+  "pause": 1,
+  "screen": "name — the word people call you  ·  FR: le nom (le prénom ou le nom complet)",
+  "word": "name",
+  "definition": "the word people call you",
+  "example": "What's your name?",
+  "fr": "le nom (le prénom ou le nom complet)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "surname. your family name (American: last name). My surname is Martin.",
+  "pause": 1,
+  "screen": "surname — your family name (American: last name)  ·  FR: le nom de famille (« last name » en américain)",
+  "word": "surname",
+  "definition": "your family name (American: last name)",
+  "example": "My surname is Martin.",
+  "fr": "le nom de famille (« last name » en américain)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "nationality. the country you belong to officially. What's your nationality?",
+  "pause": 1,
+  "screen": "nationality — the country you belong to officially  ·  FR: la nationalité",
+  "word": "nationality",
+  "definition": "the country you belong to officially",
+  "example": "What's your nationality?",
+  "fr": "la nationalité"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "country. an area of land with its own government. Canada is a big country.",
+  "pause": 1,
+  "screen": "country — an area of land with its own government  ·  FR: le pays",
+  "word": "country",
+  "definition": "an area of land with its own government",
+  "example": "Canada is a big country.",
+  "fr": "le pays"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "job. the work you do to get money. I like my job.",
+  "pause": 1,
+  "screen": "job — the work you do to get money  ·  FR: le travail, le métier",
+  "word": "job",
+  "definition": "the work you do to get money",
+  "example": "I like my job.",
+  "fr": "le travail, le métier"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "colleague. a person you work with. This is my colleague, Ana.",
+  "pause": 1,
+  "screen": "colleague — a person you work with  ·  FR: un ou une collègue",
+  "word": "colleague",
+  "definition": "a person you work with",
+  "example": "This is my colleague, Ana.",
+  "fr": "un ou une collègue"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "meet. see and talk to someone for the first time. Nice to meet you.",
+  "pause": 1,
+  "screen": "meet — see and talk to someone for the first time  ·  FR: rencontrer, faire la connaissance de",
+  "word": "meet",
+  "definition": "see and talk to someone for the first time",
+  "example": "Nice to meet you.",
+  "fr": "rencontrer, faire la connaissance de"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "live. have your home in a place. I live in Douala.",
+  "pause": 1,
+  "screen": "live — have your home in a place  ·  FR: habiter, vivre",
+  "word": "live",
+  "definition": "have your home in a place",
+  "example": "I live in Douala.",
+  "fr": "habiter, vivre"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "introduce. tell people each other's names when they first meet. Let me introduce my friend Paul.",
+  "pause": 1,
+  "screen": "introduce — tell people each other's names when they first meet  ·  FR: présenter (une personne)",
+  "word": "introduce",
+  "definition": "tell people each other's names when they first meet",
+  "example": "Let me introduce my friend Paul.",
+  "fr": "présenter (une personne)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "welcome. a word to greet a new person happily. Welcome to the team!",
+  "pause": 1,
+  "screen": "welcome — a word to greet a new person happily  ·  FR: bienvenue",
+  "word": "welcome",
+  "definition": "a word to greet a new person happily",
+  "example": "Welcome to the team!",
+  "fr": "bienvenue"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/.",
+  "pause": 3,
+  "screen": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/.",
+  "text": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes / no question): the voice goes up.",
+  "pause": 3,
+  "screen": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes / no question): the voice goes up.",
+  "text": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes / no question): the voice goes up."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Nationalities have fixed stress: CaNAdian /kəˈneɪdiən/, BELgian /ˈbeldʒən/, JapaNESE /ˌdʒæpəˈniːz/, CameROOnian /ˌkæməˈruːniən/.",
+  "pause": 3,
+  "screen": "Nationalities have fixed stress: CaNAdian /kəˈneɪdiən/, BELgian /ˈbeldʒən/, JapaNESE /ˌdʒæpəˈniːz/, CameROOnian /ˌkæməˈruːniən/.",
+  "text": "Nationalities have fixed stress: CaNAdian /kəˈneɪdiən/, BELgian /ˈbeldʒən/, JapaNESE /ˌdʒæpəˈniːz/, CameROOnian /ˌkæməˈruːniən/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“Hello” is /həˈləʊ/: breathe out the h, like when you breathe on a window. Don't drop it.",
+  "pause": 3,
+  "screen": "“Hello” is /həˈləʊ/: breathe out the h, like when you breathe on a window. Don't drop it.",
+  "text": "“Hello” is /həˈləʊ/: breathe out the h, like when you breathe on a window. Don't drop it."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “I'm from France”, “from” is weak: /frəm/, not /frɒm/.",
+  "pause": 3,
+  "screen": "In “I'm from France”, “from” is weak: /frəm/, not /frɒm/.",
+  "text": "In “I'm from France”, “from” is weak: /frəm/, not /frɒm/."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I call myself Lucas. Say: I'm Lucas. / My name is Lucas. English uses “to be” or “my name is” for names.",
+  "pause": 0.0,
+  "screen": "✗ I call myself Lucas. → ✓ I'm Lucas. / My name is Lucas.  ·  FR: Traduction mot à mot de « je m'appelle » : l'anglais utilise « to be » ou « my name is ».",
+  "wrong": "I call myself Lucas.",
+  "right": "I'm Lucas. / My name is Lucas.",
+  "why": "English uses “to be” or “my name is” for names.",
+  "why_fr": "Traduction mot à mot de « je m'appelle » : l'anglais utilise « to be » ou « my name is »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'm french. Say: I'm French. Nationalities start with a capital letter.",
+  "pause": 0.0,
+  "screen": "✗ I'm french. → ✓ I'm French.  ·  FR: Les nationalités prennent une majuscule en anglais.",
+  "wrong": "I'm french.",
+  "right": "I'm French.",
+  "why": "Nationalities start with a capital letter.",
+  "why_fr": "Les nationalités prennent une majuscule en anglais."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'm engineer. Say: I'm an engineer. Use a / an before a job in the singular.",
+  "pause": 0.0,
+  "screen": "✗ I'm engineer. → ✓ I'm an engineer.  ·  FR: Devant un métier au singulier, l'article a / an est obligatoire.",
+  "wrong": "I'm engineer.",
+  "right": "I'm an engineer.",
+  "why": "Use a / an before a job in the singular.",
+  "why_fr": "Devant un métier au singulier, l'article a / an est obligatoire."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I have 30 years. Say: I'm 30. Age uses “to be”.",
+  "pause": 0.0,
+  "screen": "✗ I have 30 years. → ✓ I'm 30.  ·  FR: L'âge se dit avec « to be ».",
+  "wrong": "I have 30 years.",
+  "right": "I'm 30.",
+  "why": "Age uses “to be”.",
+  "why_fr": "L'âge se dit avec « to be »."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Good night! (when you arrive in the evening) Say: Good evening! “Good night” is only for leaving or going to bed.",
+  "pause": 0.0,
+  "screen": "✗ Good night! (when you arrive in the evening) → ✓ Good evening!  ·  FR: « Good night » sert seulement à prendre congé ou avant de dormir.",
+  "wrong": "Good night! (when you arrive in the evening)",
+  "right": "Good evening!",
+  "why": "“Good night” is only for leaving or going to bed.",
+  "why_fr": "« Good night » sert seulement à prendre congé ou avant de dormir."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I'm from the France. Say: I'm from France. Most country names have no article.",
+  "pause": 0.0,
+  "screen": "✗ I'm from the France. → ✓ I'm from France.  ·  FR: Pas d'article devant la plupart des noms de pays.",
+  "wrong": "I'm from the France.",
+  "right": "I'm from France.",
+  "why": "Most country names have no article.",
+  "why_fr": "Pas d'article devant la plupart des noms de pays."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He is my friend Paul. (to introduce him) Say: This is my friend Paul. To introduce someone, say “This is…”.",
+  "pause": 0.0,
+  "screen": "✗ He is my friend Paul. (to introduce him) → ✓ This is my friend Paul.  ·  FR: Pour présenter quelqu'un, on dit « This is… ».",
+  "wrong": "He is my friend Paul. (to introduce him)",
+  "right": "This is my friend Paul.",
+  "why": "To introduce someone, say “This is…”.",
+  "why_fr": "Pour présenter quelqu'un, on dit « This is… »."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Choose the best phrase.",
+  "pause": 0.0,
+  "screen": "1. Choose the right greeting — Choose the best phrase.",
+  "title": "1. Choose the right greeting",
+  "instruction": "Choose the best phrase."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You arrive at a dinner at 8 pm: Good evening / Good night? … Good evening",
+  "pause": 4,
+  "screen": "You arrive at a dinner at 8 pm: Good evening / Good night? → Good evening",
+  "q": "You arrive at a dinner at 8 pm: Good evening / Good night?",
+  "a": "Good evening"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You leave your friends at 11 pm to go to bed: Good evening / Good night? … Good night",
+  "pause": 4,
+  "screen": "You leave your friends at 11 pm to go to bed: Good evening / Good night? → Good night",
+  "q": "You leave your friends at 11 pm to go to bed: Good evening / Good night?",
+  "a": "Good night"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Complete with: I'm, from, a, an, live, name.",
+  "pause": 0.0,
+  "screen": "2. Complete the introduction — Complete with: I'm, from, a, an, live, name.",
+  "title": "2. Complete the introduction",
+  "instruction": "Complete with: I'm, from, a, an, live, name."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My blank is Inès. … name",
+  "pause": 4,
+  "screen": "My ___ is Inès. → name",
+  "q": "My ___ is Inès.",
+  "a": "name"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "blank 22 years old. … I'm",
+  "pause": 4,
+  "screen": "___ 22 years old. → I'm",
+  "q": "___ 22 years old.",
+  "a": "I'm"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I'm blank Belgium. … from",
+  "pause": 4,
+  "screen": "I'm ___ Belgium. → from",
+  "q": "I'm ___ Belgium.",
+  "a": "from"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the question for each answer.",
+  "pause": 0.0,
+  "screen": "3. Find the question — Write the question for each answer.",
+  "title": "3. Find the question",
+  "instruction": "Write the question for each answer."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I'm Karim. … What's your name?",
+  "pause": 4,
+  "screen": "I'm Karim. → What's your name?",
+  "q": "I'm Karim.",
+  "a": "What's your name?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I'm from Canada. … Where are you from?",
+  "pause": 4,
+  "screen": "I'm from Canada. → Where are you from?",
+  "q": "I'm from Canada.",
+  "a": "Where are you from?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I'm a teacher. … What do you do?",
+  "pause": 4,
+  "screen": "I'm a teacher. → What do you do?",
+  "q": "I'm a teacher.",
+  "a": "What do you do?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "I call myself Paul and I'm french. … My name is Paul and I'm French. / I'm Paul and I'm French.",
+  "pause": 4,
+  "screen": "I call myself Paul and I'm french. → My name is Paul and I'm French. / I'm Paul and I'm French.",
+  "q": "I call myself Paul and I'm french.",
+  "a": "My name is Paul and I'm French. / I'm Paul and I'm French."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She's cameroonian; she lives in Yaoundé. … She's Cameroonian; she lives in Yaoundé.",
+  "pause": 4,
+  "screen": "She's cameroonian; she lives in Yaoundé. → She's Cameroonian; she lives in Yaoundé.",
+  "q": "She's cameroonian; she lives in Yaoundé.",
+  "a": "She's Cameroonian; she lives in Yaoundé."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "He's engineer. … He's an engineer.",
+  "pause": 4,
+  "screen": "He's engineer. → He's an engineer.",
+  "q": "He's engineer.",
+  "a": "He's an engineer."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi! I'm Julie. Nice to meet you.",
+  "pause": 4,
+  "screen": "Julie: Hi! I'm Julie. Nice to meet you.",
+  "who": "Julie",
+  "line": "Hi! I'm Julie. Nice to meet you.",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "pause": 4,
+  "screen": "Samuel: Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "who": "Samuel",
+  "line": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I'm from Belgium, from Liège. And you?",
+  "pause": 4,
+  "screen": "Julie: I'm from Belgium, from Liège. And you?",
+  "who": "Julie",
+  "line": "I'm from Belgium, from Liège. And you?",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I'm Cameroonian, but I live in Montréal now.",
+  "pause": 4,
+  "screen": "Samuel: I'm Cameroonian, but I live in Montréal now.",
+  "who": "Samuel",
+  "line": "I'm Cameroonian, but I live in Montréal now.",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Oh, nice! What do you do?",
+  "pause": 4,
+  "screen": "Julie: Oh, nice! What do you do?",
+  "who": "Julie",
+  "line": "Oh, nice! What do you do?",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I'm a software developer. And you?",
+  "pause": 4,
+  "screen": "Samuel: I'm a software developer. And you?",
+  "who": "Samuel",
+  "line": "I'm a software developer. And you?",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I'm an architect. Oh, this is my colleague, Tom.",
+  "pause": 4,
+  "screen": "Julie: I'm an architect. Oh, this is my colleague, Tom.",
+  "who": "Julie",
+  "line": "I'm an architect. Oh, this is my colleague, Tom.",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hello, Samuel. Pleased to meet you.",
+  "pause": 4,
+  "screen": "Tom: Hello, Samuel. Pleased to meet you.",
+  "who": "Tom",
+  "line": "Hello, Samuel. Pleased to meet you.",
+  "repeat": true,
+  "speakers": [
+   "Julie",
+   "Samuel",
+   "Tom"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Introduce yourself in five sentences: a greeting, your name, your country or city, your job or studies, your age (if you want), and a polite phrase. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Introduce yourself in five sentences: a greeting, your name, your country or city, your job or studies, your age (if you want), and a polite phrase.",
+  "instruction": "Introduce yourself in five sentences: a greeting, your name, your country or city, your job or studies, your age (if you want), and a polite phrase."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. Hello! My name is Fatou Diallo. I'm from Senegal, but I live in Brussels. I'm a nurse. I'm 29. Nice to meet you!",
+  "pause": 0.0,
+  "screen": "Example answer: Hello! My name is Fatou Diallo. I'm from Senegal, but I live in Brussels. I'm a nurse. I'm 29. Nice to meet you!",
+  "text": "Hello! My name is Fatou Diallo. I'm from Senegal, but I live in Brussels. I'm a nurse. I'm 29. Nice to meet you!"
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? You arrive at the office at 9 am: Good morning / Good night? … Good morning",
+  "pause": 2,
+  "screen": "You arrive at the office at 9 am: Good morning / Good night? → Good morning",
+  "q": "You arrive at the office at 9 am: Good morning / Good night?",
+  "a": "Good morning",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Choose the best phrase. You meet someone for the first time: Nice to meet you / See you? … Nice to meet you",
+  "pause": 4,
+  "screen": "Choose the best phrase. You meet someone for the first time: Nice to meet you / See you? → Nice to meet you",
+  "q": "You meet someone for the first time: Nice to meet you / See you?",
+  "a": "Nice to meet you",
+  "label": "Quick check",
+  "instruction": "Choose the best phrase."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Complete with: I'm, from, a, an, live, name. I blank in Namur. … live",
+  "pause": 4,
+  "screen": "Complete with: I'm, from, a, an, live, name. I ___ in Namur. → live",
+  "q": "I ___ in Namur.",
+  "a": "live",
+  "label": "Quick check",
+  "instruction": "Complete with: I'm, from, a, an, live, name."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the question for each answer. I'm 31. … How old are you?",
+  "pause": 4,
+  "screen": "Write the question for each answer. I'm 31. → How old are you?",
+  "q": "I'm 31.",
+  "a": "How old are you?",
+  "label": "Quick check",
+  "instruction": "Write the question for each answer."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Introduce yourself: I'm Lucas / My name is Lucas, never “I call myself”. Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian. Job: I'm a / an + job. Question: What do you do? Age: I'm 25. Question: How old are you? Nice to meet you → Nice to meet you too. To introduce someone: This is… Good evening when you arrive in the evening; Good night only when you leave.",
+  "pause": 0.0,
+  "screen": "Introduce yourself: I'm Lucas / My name is Lucas, never “I call myself”. · Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian. · Job: I'm a / an + job. Question: What do you do? · Age: I'm 25. Question: How old are you? · Nice to meet you → Nice to meet you too. To introduce someone: This is… · Good evening when you arrive in the evening; Good night only when you leave.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Introduce yourself: I'm Lucas / My name is Lucas, never “I call myself”.",
+   "Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian.",
+   "Job: I'm a / an + job. Question: What do you do?",
+   "Age: I'm 25. Question: How old are you?",
+   "Nice to meet you → Nice to meet you too. To introduce someone: This is…",
+   "Good evening when you arrive in the evening; Good night only when you leave."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Numbers from 0 to 20. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-003 Numbers from 0 to 20",
+  "key": "a1-002",
+  "next_key": "A1-003",
+  "next_title": "Numbers from 0 to 20"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

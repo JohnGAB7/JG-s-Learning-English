@@ -1,0 +1,42 @@
+{
+ "id": "c1-222",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/c1-222.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which sentence is correctly hedged?",
+   "choices": [
+    "Prices are likely rise next year.",
+    "Prices are likely to rise next year."
+   ],
+   "answer": "Prices are likely to rise next year.",
+   "explanation": "“Be likely” is followed by to + infinitive.",
+   "objective": "Use be likely to",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which means “possibly, if needed”?",
+   "choices": [
+    "eventually",
+    "possibly"
+   ],
+   "answer": "possibly",
+   "explanation": "“Eventually” means in the end.",
+   "objective": "Avoid the false friend eventually",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Which is the best version?",
+   "choices": [
+    "The results may possibly indicate a trend.",
+    "The results may indicate a trend."
+   ],
+   "answer": "The results may indicate a trend.",
+   "explanation": "A double hedge: one marker is enough.",
+   "objective": "Avoid double hedging",
+   "difficulty": "hard"
+  }
+ ]
+}

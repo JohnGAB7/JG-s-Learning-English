@@ -1,0 +1,43 @@
+{
+ "id": "a2-041",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a2-041.json (formule, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which is the negative past simple?",
+   "choices": [
+    "I didn't worked.",
+    "I didn't work.",
+    "I not worked."
+   ],
+   "answer": "I didn't work.",
+   "explanation": "After did / didn't, use the base verb: did already shows the past.",
+   "objective": "Form the negative with didn't + base verb",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Choose the correct question.",
+   "choices": [
+    "Did you visited Paris?",
+    "Did you visit Paris?"
+   ],
+   "answer": "Did you visit Paris?",
+   "explanation": "Same in questions: Did + base verb.",
+   "objective": "Form questions with Did + base verb",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "\"I ___ the match last night.\"",
+   "choices": [
+    "have watched",
+    "watched"
+   ],
+   "answer": "watched",
+   "explanation": "With a finished time (last night), use the past simple.",
+   "objective": "Past simple with a finished time",
+   "difficulty": "medium"
+  }
+ ]
+}

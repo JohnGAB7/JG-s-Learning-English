@@ -1,0 +1,44 @@
+{
+ "id": "b1-092",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b1-092.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Complete: I've ___ waiting for an hour.",
+   "choices": [
+    "be",
+    "being",
+    "been"
+   ],
+   "answer": "been",
+   "explanation": "have / has + been + -ing.",
+   "objective": "Form the present perfect continuous",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which sentence is correct?",
+   "choices": [
+    "I've been knowing her for years.",
+    "I've known her for years."
+   ],
+   "answer": "I've known her for years.",
+   "explanation": "Know is a state verb: no continuous form.",
+   "objective": "Avoid the continuous with state verbs",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Complete: I've been working here ___ three years.",
+   "choices": [
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": "for",
+   "explanation": "A period = for; since is for a starting point.",
+   "objective": "Choose for or since",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,1272 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Your headline says the coach has resigned. Is that confirmed? Not officially. But he's widely believed to have handed in his letter yesterday. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Pieter: Your headline says the coach has resigned. Is that confirmed? / Lucie: Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "lines": [
+   [
+    "Pieter",
+    "Your headline says the coach has resigned. Is that confirmed?"
+   ],
+   [
+    "Lucie",
+    "Not officially. But he's widely believed to have handed in his letter yesterday."
+   ]
+  ],
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ],
+  "context": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The passive with reporting verbs. “It is said that…”, “He is believed to have…”: English reports opinions, rumours and unconfirmed news with verbs like say, believe and expect in the passive. This is the language of newspapers, reports and careful conversation.",
+  "pause": 0.0,
+  "screen": "B2 · 152 — The passive with reporting verbs  ·  FR: Le passif des verbes de rapport",
+  "level": "B2",
+  "num": "152",
+  "title": "The passive with reporting verbs",
+  "title_fr": "Le passif des verbes de rapport",
+  "intro": "“It is said that…”, “He is believed to have…”: English reports opinions, rumours and unconfirmed news with verbs like say, believe and expect in the passive. This is the language of newspapers, reports and careful conversation."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Use both patterns: “It is said that…” and “He is said to…”. Choose the right infinitive (to do, to be doing, to have done, to have been done) for the time of the action. Use “There is said to be…” and report past opinions (“It was thought that…”). Choose between the passive pattern and adverbs like reportedly, allegedly and apparently.",
+  "pause": 0.0,
+  "screen": "Use both patterns: “It is said that…” and “He is said to…”. · Choose the right infinitive (to do, to be doing, to have done, to have been done) for the time of the action. · Use “There is said to be…” and report past opinions (“It was thought that…”). · Choose between the passive pattern and adverbs like reportedly, allegedly and apparently.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Use both patterns: “It is said that…” and “He is said to…”.",
+   "Choose the right infinitive (to do, to be doing, to have done, to have been done) for the time of the action.",
+   "Use “There is said to be…” and report past opinions (“It was thought that…”).",
+   "Choose between the passive pattern and adverbs like reportedly, allegedly and apparently."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Choose the correct option. The director is said (to be / being) very demanding. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "The director is said (to be / being) very demanding. → ?",
+  "q": "The director is said (to be / being) very demanding.",
+  "a": "to be",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Choose the correct option."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter. Listen.",
+  "pause": 0.0,
+  "screen": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter.",
+  "text": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Your headline says the coach has resigned. Is that confirmed?",
+  "pause": 0.0,
+  "screen": "Pieter: Your headline says the coach has resigned. Is that confirmed?",
+  "who": "Pieter",
+  "line": "Your headline says the coach has resigned. Is that confirmed?",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "pause": 0.0,
+  "screen": "Lucie: Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "who": "Lucie",
+  "line": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Then we can't write it as a fact. Say he is reported to have resigned.",
+  "pause": 0.0,
+  "screen": "Pieter: Then we can't write it as a fact. Say he is reported to have resigned.",
+  "who": "Pieter",
+  "line": "Then we can't write it as a fact. Say he is reported to have resigned.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Fine. And the club is expected to make a statement this afternoon.",
+  "pause": 0.0,
+  "screen": "Lucie: Fine. And the club is expected to make a statement this afternoon.",
+  "who": "Lucie",
+  "line": "Fine. And the club is expected to make a statement this afternoon.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Good. What about the players? Do we know how they feel?",
+  "pause": 0.0,
+  "screen": "Pieter: Good. What about the players? Do we know how they feel?",
+  "who": "Pieter",
+  "line": "Good. What about the players? Do we know how they feel?",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "pause": 0.0,
+  "screen": "Lucie: Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "who": "Lucie",
+  "line": "Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Rumoured by whom? Be careful with that one.",
+  "pause": 0.0,
+  "screen": "Pieter: Rumoured by whom? Be careful with that one.",
+  "who": "Pieter",
+  "line": "Rumoured by whom? Be careful with that one.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Two sources. But I'll write that it is alleged, not that it is known.",
+  "pause": 0.0,
+  "screen": "Lucie: Two sources. But I'll write that it is alleged, not that it is known.",
+  "who": "Lucie",
+  "line": "Two sources. But I'll write that it is alleged, not that it is known.",
+  "repeat": false,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. It is said that + clause  ↔  Subject + is said + to do / to be doing / to have done",
+  "pause": 0.0,
+  "screen": "It is said that + clause  ↔  Subject + is said + to do / to be doing / to have done",
+  "text": "It is said that + clause  ↔  Subject + is said + to do / to be doing / to have done"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Reporting verbs tell us what people say or think: say, think, believe, expect, report, consider, know, understand, estimate, claim, allege, suppose, rumour. In the passive, they let you present information without saying exactly who gave it, and without saying that you yourself are sure. Journalists, researchers and careful colleagues use them to show that the information comes from somewhere else or is not confirmed. “Rumour” is almost only used in the passive: “It is rumoured that…”, “She is rumoured to be leaving.” “Allege” (to say something is true without proof) is typical of legal and crime news.",
+  "pause": 0.0,
+  "screen": "The verbs and what they do  ·  FR: Les verbes concernés et leur rôle",
+  "heading": "The verbs and what they do",
+  "heading_fr": "Les verbes concernés et leur rôle",
+  "body": [
+   "Reporting verbs tell us what people say or think: say, think, believe, expect, report, consider, know, understand, estimate, claim, allege, suppose, rumour.",
+   "In the passive, they let you present information without saying exactly who gave it, and without saying that you yourself are sure. Journalists, researchers and careful colleagues use them to show that the information comes from somewhere else or is not confirmed.",
+   "“Rumour” is almost only used in the passive: “It is rumoured that…”, “She is rumoured to be leaving.” “Allege” (to say something is true without proof) is typical of legal and crime news."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: know. Meaning: be sure of a fact. How certain the information is: an established fact.",
+  "pause": 0.0,
+  "screen": "know – be sure of a fact – an established fact",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "know",
+   "be sure of a fact",
+   "an established fact"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: report. Meaning: give news. How certain the information is: media information, not always checked.",
+  "pause": 0.0,
+  "screen": "report – give news – media information, not always checked",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "report",
+   "give news",
+   "media information, not always checked"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: believe / think. Meaning: have an opinion. How certain the information is: a general opinion.",
+  "pause": 0.0,
+  "screen": "believe / think – have an opinion – a general opinion",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "believe / think",
+   "have an opinion",
+   "a general opinion"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: expect. Meaning: think something will happen. How certain the information is: a prediction (future).",
+  "pause": 0.0,
+  "screen": "expect – think something will happen – a prediction (future)",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "expect",
+   "think something will happen",
+   "a prediction (future)"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: estimate. Meaning: calculate roughly. How certain the information is: an approximate number.",
+  "pause": 0.0,
+  "screen": "estimate – calculate roughly – an approximate number",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "estimate",
+   "calculate roughly",
+   "an approximate number"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: claim / allege. Meaning: say without proof. How certain the information is: a disputed or unproven statement.",
+  "pause": 0.0,
+  "screen": "claim / allege – say without proof – a disputed or unproven statement",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "claim / allege",
+   "say without proof",
+   "a disputed or unproven statement"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb: rumour. Meaning: people are saying. How certain the information is: just a rumour.",
+  "pause": 0.0,
+  "screen": "rumour – people are saying – just a rumour",
+  "heads": [
+   "Verb",
+   "Meaning",
+   "How certain the information is"
+  ],
+  "cells": [
+   "rumour",
+   "people are saying",
+   "just a rumour"
+  ],
+  "heading": "The verbs and what they do"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "The simplest pattern is: It + be + past participle + that + a full clause. “It” is an empty subject. The verb in the “that” clause keeps its normal tense: “It is believed that the fire started in the kitchen.” This pattern is a little heavier and more formal. It is useful when the subject of the clause is long, or when you want to avoid a complicated infinitive.",
+  "pause": 0.0,
+  "screen": "Pattern 1: It is said that + clause  ·  FR: Structure 1 : It is said that + proposition",
+  "heading": "Pattern 1: It is said that + clause",
+  "heading_fr": "Structure 1 : It is said that + proposition",
+  "body": [
+   "The simplest pattern is: It + be + past participle + that + a full clause. “It” is an empty subject.",
+   "The verb in the “that” clause keeps its normal tense: “It is believed that the fire started in the kitchen.”",
+   "This pattern is a little heavier and more formal. It is useful when the subject of the clause is long, or when you want to avoid a complicated infinitive."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It is said that the castle is haunted.",
+  "pause": 3,
+  "screen": "It is said that the castle is haunted.  ·  A general belief.",
+  "sentence": "It is said that the castle is haunted.",
+  "note": "A general belief."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It is believed that the thieves escaped through the roof.",
+  "pause": 3,
+  "screen": "It is believed that the thieves escaped through the roof.  ·  The clause keeps the past simple.",
+  "sentence": "It is believed that the thieves escaped through the roof.",
+  "note": "The clause keeps the past simple."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It is expected that interest rates will rise.",
+  "pause": 3,
+  "screen": "It is expected that interest rates will rise.  ·  A prediction.",
+  "sentence": "It is expected that interest rates will rise.",
+  "note": "A prediction."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It has been reported that several flights were delayed.",
+  "pause": 3,
+  "screen": "It has been reported that several flights were delayed.  ·  The reporting verb can be in other tenses.",
+  "sentence": "It has been reported that several flights were delayed.",
+  "note": "The reporting verb can be in other tenses."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "You can also make the person or thing you are talking about the subject: subject + be + past participle + to-infinitive. This is the more elegant pattern and the most common one in the press. The form of the infinitive shows the time relation between the reporting (“people say…”) and the action that is reported. Note: with “say”, this pattern exists only in the passive. “They say him to be rich” is impossible; say “He is said to be rich”.",
+  "pause": 0.0,
+  "screen": "Pattern 2: subject + be said + to-infinitive  ·  FR: Structure 2 : sujet + be said + to + infinitif",
+  "heading": "Pattern 2: subject + be said + to-infinitive",
+  "heading_fr": "Structure 2 : sujet + be said + to + infinitif",
+  "body": [
+   "You can also make the person or thing you are talking about the subject: subject + be + past participle + to-infinitive. This is the more elegant pattern and the most common one in the press.",
+   "The form of the infinitive shows the time relation between the reporting (“people say…”) and the action that is reported.",
+   "Note: with “say”, this pattern exists only in the passive. “They say him to be rich” is impossible; say “He is said to be rich”."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: same time (state, habit). Infinitive: to + base form. Example: He is said to live in Lagos.",
+  "pause": 0.0,
+  "screen": "same time (state, habit) – to + base form – He is said to live in Lagos.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "same time (state, habit)",
+   "to + base form",
+   "He is said to live in Lagos."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: in progress now. Infinitive: to be + -ing. Example: The two leaders are reported to be meeting right now.",
+  "pause": 0.0,
+  "screen": "in progress now – to be + -ing – The two leaders are reported to be meeting right now.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "in progress now",
+   "to be + -ing",
+   "The two leaders are reported to be meeting right now."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: earlier (finished action). Infinitive: to have + past participle. Example: The suspect is believed to have left the country.",
+  "pause": 0.0,
+  "screen": "earlier (finished action) – to have + past participle – The suspect is believed to have left the country.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "earlier (finished action)",
+   "to have + past participle",
+   "The suspect is believed to have left the country."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: earlier, with duration. Infinitive: to have been + -ing. Example: She is thought to have been working there for years.",
+  "pause": 0.0,
+  "screen": "earlier, with duration – to have been + -ing – She is thought to have been working there for years.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "earlier, with duration",
+   "to have been + -ing",
+   "She is thought to have been working there for years."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: future (mainly with expect). Infinitive: to + base form. Example: The minister is expected to resign.",
+  "pause": 0.0,
+  "screen": "future (mainly with expect) – to + base form – The minister is expected to resign.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "future (mainly with expect)",
+   "to + base form",
+   "The minister is expected to resign."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: passive, same time. Infinitive: to be + past participle. Example: The painting is thought to be kept in a private collection.",
+  "pause": 0.0,
+  "screen": "passive, same time – to be + past participle – The painting is thought to be kept in a private collection.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "passive, same time",
+   "to be + past participle",
+   "The painting is thought to be kept in a private collection."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Time of the reported action: passive, earlier. Infinitive: to have been + past participle. Example: Two people are known to have been injured.",
+  "pause": 0.0,
+  "screen": "passive, earlier – to have been + past participle – Two people are known to have been injured.",
+  "heads": [
+   "Time of the reported action",
+   "Infinitive",
+   "Example"
+  ],
+  "cells": [
+   "passive, earlier",
+   "to have been + past participle",
+   "Two people are known to have been injured."
+  ],
+  "heading": "Pattern 2: subject + be said + to-infinitive"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "If the opinion itself is in the past, the reporting verb is in the past simple: “It was thought that the Earth was flat” → “The Earth was thought to be flat.” The infinitive follows the same logic: an earlier action needs to have + past participle. With “there is / there are”, keep “there” as the subject: “There are thought to be about 300 species of birds in the park.” “There is said to be a hidden room in the house.” Transform like this: It is said that there is… → There is said to be…; It is believed that there were… → There are believed to have been…",
+  "pause": 0.0,
+  "screen": "Past reports and “There is said to be”  ·  FR: Rapporter au passé, et « There is said to be »",
+  "heading": "Past reports and “There is said to be”",
+  "heading_fr": "Rapporter au passé, et « There is said to be »",
+  "body": [
+   "If the opinion itself is in the past, the reporting verb is in the past simple: “It was thought that the Earth was flat” → “The Earth was thought to be flat.” The infinitive follows the same logic: an earlier action needs to have + past participle.",
+   "With “there is / there are”, keep “there” as the subject: “There are thought to be about 300 species of birds in the park.” “There is said to be a hidden room in the house.”",
+   "Transform like this: It is said that there is… → There is said to be…; It is believed that there were… → There are believed to have been…"
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The ship was believed to have sunk near the coast.",
+  "pause": 3,
+  "screen": "The ship was believed to have sunk near the coast.  ·  A past opinion about an even earlier event.",
+  "sentence": "The ship was believed to have sunk near the coast.",
+  "note": "A past opinion about an even earlier event."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "At the time, the drug was considered to be safe.",
+  "pause": 3,
+  "screen": "At the time, the drug was considered to be safe.  ·  People considered it safe then.",
+  "sentence": "At the time, the drug was considered to be safe.",
+  "note": "People considered it safe then."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "There are estimated to be 2,000 people in the stadium.",
+  "pause": 3,
+  "screen": "There are estimated to be 2,000 people in the stadium.  ·  An approximate number.",
+  "sentence": "There are estimated to be 2,000 people in the stadium.",
+  "note": "An approximate number."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "There is rumoured to be a new album on the way.",
+  "pause": 3,
+  "screen": "There is rumoured to be a new album on the way.  ·  Just a rumour.",
+  "sentence": "There is rumoured to be a new album on the way.",
+  "note": "Just a rumour."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Some languages use a conditional form for unconfirmed news. English does not use “would” for this. Use the passive with a reporting verb, or an adverb. The adverbs reportedly (according to the media), allegedly (according to an accusation), apparently (from what I have heard) and supposedly (people say so, but I doubt it) do the same job with a normal verb. In everyday speech, people also say “They say (that)…”, “People think…” or “Apparently…”. The passive with reporting verbs is mainly written or formal. Trap: “be supposed to” can also mean an obligation or an expectation: “You're supposed to wear a helmet” (it's the rule). The context tells you which meaning is intended.",
+  "pause": 0.0,
+  "screen": "Other ways to report: adverbs and informal phrases  ·  FR: Le conditionnel journalistique et les autres équivalents",
+  "heading": "Other ways to report: adverbs and informal phrases",
+  "heading_fr": "Le conditionnel journalistique et les autres équivalents",
+  "body": [
+   "Some languages use a conditional form for unconfirmed news. English does not use “would” for this. Use the passive with a reporting verb, or an adverb.",
+   "The adverbs reportedly (according to the media), allegedly (according to an accusation), apparently (from what I have heard) and supposedly (people say so, but I doubt it) do the same job with a normal verb.",
+   "In everyday speech, people also say “They say (that)…”, “People think…” or “Apparently…”. The passive with reporting verbs is mainly written or formal.",
+   "Trap: “be supposed to” can also mean an obligation or an expectation: “You're supposed to wear a helmet” (it's the rule). The context tells you which meaning is intended."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The president is said to be ill. / The president is reportedly ill.",
+  "pause": 3,
+  "screen": "The president is said to be ill. / The president is reportedly ill.  ·  Two ways to give unconfirmed news.",
+  "sentence": "The president is said to be ill. / The president is reportedly ill.",
+  "note": "Two ways to give unconfirmed news."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The suspect is believed to have left the country.",
+  "pause": 3,
+  "screen": "The suspect is believed to have left the country.  ·  The police think so, but it is not certain.",
+  "sentence": "The suspect is believed to have left the country.",
+  "note": "The police think so, but it is not certain."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The CEO allegedly hid the losses from investors.",
+  "pause": 3,
+  "screen": "The CEO allegedly hid the losses from investors.  ·  An accusation, not a proven fact.",
+  "sentence": "The CEO allegedly hid the losses from investors.",
+  "note": "An accusation, not a proven fact."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Apparently, the restaurant is closing next month.",
+  "pause": 3,
+  "screen": "Apparently, the restaurant is closing next month.  ·  Informal: I have heard this.",
+  "sentence": "Apparently, the restaurant is closing next month.",
+  "note": "Informal: I have heard this."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "reportedly. according to what people or the media say. The singer has reportedly cancelled her tour.",
+  "pause": 1,
+  "screen": "reportedly — according to what people or the media say  ·  FR: d'après les médias, selon certaines informations",
+  "word": "reportedly",
+  "definition": "according to what people or the media say",
+  "example": "The singer has reportedly cancelled her tour.",
+  "fr": "d'après les médias, selon certaines informations"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "allegedly. according to an accusation that is not proven. He allegedly accepted money from the company.",
+  "pause": 1,
+  "screen": "allegedly — according to an accusation that is not proven  ·  FR: prétendument, selon les accusations",
+  "word": "allegedly",
+  "definition": "according to an accusation that is not proven",
+  "example": "He allegedly accepted money from the company.",
+  "fr": "prétendument, selon les accusations"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "apparently. based on what you have heard. Apparently, the shop is closing.",
+  "pause": 1,
+  "screen": "apparently — based on what you have heard  ·  FR: apparemment (d'après ce qu'on dit)",
+  "word": "apparently",
+  "definition": "based on what you have heard",
+  "example": "Apparently, the shop is closing.",
+  "fr": "apparemment (d'après ce qu'on dit)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "rumour. a story that may not be true (US: rumor). There's a rumour that she's leaving.",
+  "pause": 1,
+  "screen": "rumour — a story that may not be true (US: rumor)  ·  FR: une rumeur (américain : rumor)",
+  "word": "rumour",
+  "definition": "a story that may not be true (US: rumor)",
+  "example": "There's a rumour that she's leaving.",
+  "fr": "une rumeur (américain : rumor)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "allege. to say someone did something wrong, without proof. It is alleged that the documents were false.",
+  "pause": 1,
+  "screen": "allege — to say someone did something wrong, without proof  ·  FR: affirmer, prétendre (sans preuve)",
+  "word": "allege",
+  "definition": "to say someone did something wrong, without proof",
+  "example": "It is alleged that the documents were false.",
+  "fr": "affirmer, prétendre (sans preuve)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "estimate. to guess a number or amount roughly. The damage is estimated at two million euros.",
+  "pause": 1,
+  "screen": "estimate — to guess a number or amount roughly  ·  FR: estimer, évaluer",
+  "word": "estimate",
+  "definition": "to guess a number or amount roughly",
+  "example": "The damage is estimated at two million euros.",
+  "fr": "estimer, évaluer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "source. a person or document that gives information. According to a reliable source, the deal is done.",
+  "pause": 1,
+  "screen": "source — a person or document that gives information  ·  FR: une source (d'information)",
+  "word": "source",
+  "definition": "a person or document that gives information",
+  "example": "According to a reliable source, the deal is done.",
+  "fr": "une source (d'information)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "widely. by many people. She is widely considered the best player.",
+  "pause": 1,
+  "screen": "widely — by many people  ·  FR: largement, par beaucoup de gens",
+  "word": "widely",
+  "definition": "by many people",
+  "example": "She is widely considered the best player.",
+  "fr": "largement, par beaucoup de gens"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "confirm. to say that something is definitely true. The news has not been confirmed.",
+  "pause": 1,
+  "screen": "confirm — to say that something is definitely true  ·  FR: confirmer",
+  "word": "confirm",
+  "definition": "to say that something is definitely true",
+  "example": "The news has not been confirmed.",
+  "fr": "confirmer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "deny. to say that something is not true. The company denies the claims.",
+  "pause": 1,
+  "screen": "deny — to say that something is not true  ·  FR: nier, démentir",
+  "word": "deny",
+  "definition": "to say that something is not true",
+  "example": "The company denies the claims.",
+  "fr": "nier, démentir"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“said” is /sed/, never /seɪd/ like “say”.",
+  "pause": 3,
+  "screen": "“said” is /sed/, never /seɪd/ like “say”.",
+  "text": "“said” is /sed/, never /seɪd/ like “say”."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“thought” is /θɔːt/: voiceless “th” with the tongue between the teeth, then a long vowel.",
+  "pause": 3,
+  "screen": "“thought” is /θɔːt/: voiceless “th” with the tongue between the teeth, then a long vowel.",
+  "text": "“thought” is /θɔːt/: voiceless “th” with the tongue between the teeth, then a long vowel."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“to have” is reduced in “to have left”: /tə həv ˈleft/, or /təv ˈleft/ in fast speech. The stress is on the past participle.",
+  "pause": 3,
+  "screen": "“to have” is reduced in “to have left”: /tə həv ˈleft/, or /təv ˈleft/ in fast speech. The stress is on the past participle.",
+  "text": "“to have” is reduced in “to have left”: /tə həv ˈleft/, or /təv ˈleft/ in fast speech. The stress is on the past participle."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“alleged” is /əˈledʒd/ (two syllables) but “allegedly” is /əˈledʒɪdli/ (four syllables): the -edly ending is pronounced /ɪd/. The same goes for “reportedly” /rɪˈpɔːtɪdli/ and “supposedly” /səˈpəʊzɪdli/.",
+  "pause": 3,
+  "screen": "“alleged” is /əˈledʒd/ (two syllables) but “allegedly” is /əˈledʒɪdli/ (four syllables): the -edly ending is pronounced /ɪd/. The same goes for “reportedly” /rɪˈpɔːtɪdli/ and “supposedly” /səˈpəʊzɪdli/.",
+  "text": "“alleged” is /əˈledʒd/ (two syllables) but “allegedly” is /əˈledʒɪdli/ (four syllables): the -edly ending is pronounced /ɪd/. The same goes for “reportedly” /rɪˈpɔːtɪdli/ and “supposedly” /səˈpəʊzɪdli/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In “It is believed that…”, “that” is weak: /ðət/.",
+  "pause": 3,
+  "screen": "In “It is believed that…”, “that” is weak: /ðət/.",
+  "text": "In “It is believed that…”, “that” is weak: /ðət/."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He is said that he is very rich. Say: He is said to be very rich. / It is said that he is very rich. Don't mix the two patterns.",
+  "pause": 0.0,
+  "screen": "✗ He is said that he is very rich. → ✓ He is said to be very rich. / It is said that he is very rich.  ·  FR: On ne mélange pas les deux structures.",
+  "wrong": "He is said that he is very rich.",
+  "right": "He is said to be very rich. / It is said that he is very rich.",
+  "why": "Don't mix the two patterns.",
+  "why_fr": "On ne mélange pas les deux structures."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: It is said him to be very rich. Say: He is said to be very rich. With the infinitive, the person becomes the subject.",
+  "pause": 0.0,
+  "screen": "✗ It is said him to be very rich. → ✓ He is said to be very rich.  ·  FR: Avec l'infinitif, la personne devient le sujet.",
+  "wrong": "It is said him to be very rich.",
+  "right": "He is said to be very rich.",
+  "why": "With the infinitive, the person becomes the subject.",
+  "why_fr": "Avec l'infinitif, la personne devient le sujet."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: The suspect is believed to leave the country last week. Say: The suspect is believed to have left the country last week. An earlier action needs to have + past participle.",
+  "pause": 0.0,
+  "screen": "✗ The suspect is believed to leave the country last week. → ✓ The suspect is believed to have left the country last week.  ·  FR: Action antérieure : to have + participe.",
+  "wrong": "The suspect is believed to leave the country last week.",
+  "right": "The suspect is believed to have left the country last week.",
+  "why": "An earlier action needs to have + past participle.",
+  "why_fr": "Action antérieure : to have + participe."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: The minister is expected resigning today. Say: The minister is expected to resign today. Reporting verbs in the passive are followed by a to-infinitive.",
+  "pause": 0.0,
+  "screen": "✗ The minister is expected resigning today. → ✓ The minister is expected to resign today.  ·  FR: Le verbe de rapport est suivi de to + infinitif.",
+  "wrong": "The minister is expected resigning today.",
+  "right": "The minister is expected to resign today.",
+  "why": "Reporting verbs in the passive are followed by a to-infinitive.",
+  "why_fr": "Le verbe de rapport est suivi de to + infinitif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: It says that the mayor is corrupt. Say: It is said that the mayor is corrupt. “It says” refers to a text (the article says…); for a general report, use the passive.",
+  "pause": 0.0,
+  "screen": "✗ It says that the mayor is corrupt. → ✓ It is said that the mayor is corrupt.  ·  FR: « It says » renvoie à un texte (l'article dit…) ; pour « on dit », il faut le passif.",
+  "wrong": "It says that the mayor is corrupt.",
+  "right": "It is said that the mayor is corrupt.",
+  "why": "“It says” refers to a text (the article says…); for a general report, use the passive.",
+  "why_fr": "« It says » renvoie à un texte (l'article dit…) ; pour « on dit », il faut le passif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: The president would be ill. Say: The president is said (reported) to be ill. English does not use “would” for unconfirmed news.",
+  "pause": 0.0,
+  "screen": "✗ The president would be ill. → ✓ The president is said (reported) to be ill.  ·  FR: Le conditionnel journalistique ne se traduit pas par « would ».",
+  "wrong": "The president would be ill.",
+  "right": "The president is said (reported) to be ill.",
+  "why": "English does not use “would” for unconfirmed news.",
+  "why_fr": "Le conditionnel journalistique ne se traduit pas par « would »."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Choose the correct option.",
+  "pause": 0.0,
+  "screen": "1. Choose the right form — Choose the correct option.",
+  "title": "1. Choose the right form",
+  "instruction": "Choose the correct option."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is believed (that / to) the plane landed safely. … that",
+  "pause": 4,
+  "screen": "It is believed (that / to) the plane landed safely. → that",
+  "q": "It is believed (that / to) the plane landed safely.",
+  "a": "that"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The thief is thought (to enter / to have entered) through a window last night. … to have entered",
+  "pause": 4,
+  "screen": "The thief is thought (to enter / to have entered) through a window last night. → to have entered",
+  "q": "The thief is thought (to enter / to have entered) through a window last night.",
+  "a": "to have entered"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Complete with the right form of the infinitive of the verb in brackets.",
+  "pause": 0.0,
+  "screen": "2. Complete with the infinitive — Complete with the right form of the infinitive of the verb in brackets.",
+  "title": "2. Complete with the infinitive",
+  "instruction": "Complete with the right form of the infinitive of the verb in brackets."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The singer is thought blank (live) in Lagos now. … to live",
+  "pause": 4,
+  "screen": "The singer is thought ___ (live) in Lagos now. → to live",
+  "q": "The singer is thought ___ (live) in Lagos now.",
+  "a": "to live"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The fire is believed blank (start) in the kitchen. … to have started",
+  "pause": 4,
+  "screen": "The fire is believed ___ (start) in the kitchen. → to have started",
+  "q": "The fire is believed ___ (start) in the kitchen.",
+  "a": "to have started"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The two leaders are reported blank (discuss) the crisis at this moment. … to be discussing",
+  "pause": 4,
+  "screen": "The two leaders are reported ___ (discuss) the crisis at this moment. → to be discussing",
+  "q": "The two leaders are reported ___ (discuss) the crisis at this moment.",
+  "a": "to be discussing"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite each sentence starting with the subject in square brackets.",
+  "pause": 0.0,
+  "screen": "3. Transform — Rewrite each sentence starting with the subject in square brackets.",
+  "title": "3. Transform",
+  "instruction": "Rewrite each sentence starting with the subject in square brackets."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is said that [the president] is ill. … The president is said to be ill.",
+  "pause": 4,
+  "screen": "It is said that [the president] is ill. → The president is said to be ill.",
+  "q": "It is said that [the president] is ill.",
+  "a": "The president is said to be ill."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is believed that [the thieves] escaped through the roof. … The thieves are believed to have escaped through the roof.",
+  "pause": 4,
+  "screen": "It is believed that [the thieves] escaped through the roof. → The thieves are believed to have escaped through the roof.",
+  "q": "It is believed that [the thieves] escaped through the roof.",
+  "a": "The thieves are believed to have escaped through the roof."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is expected that [the company] will announce job cuts. … The company is expected to announce job cuts.",
+  "pause": 4,
+  "screen": "It is expected that [the company] will announce job cuts. → The company is expected to announce job cuts.",
+  "q": "It is expected that [the company] will announce job cuts.",
+  "a": "The company is expected to announce job cuts."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Write it correctly.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistakes — Each sentence has one mistake. Write it correctly.",
+  "title": "4. Correct the mistakes",
+  "instruction": "Each sentence has one mistake. Write it correctly."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "He is said that he speaks seven languages. … He is said to speak seven languages. (or: It is said that he speaks seven languages.)",
+  "pause": 4,
+  "screen": "He is said that he speaks seven languages. → He is said to speak seven languages. (or: It is said that he speaks seven languages.)",
+  "q": "He is said that he speaks seven languages.",
+  "a": "He is said to speak seven languages. (or: It is said that he speaks seven languages.)"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The suspect is believed to leave the country yesterday. … The suspect is believed to have left the country yesterday.",
+  "pause": 4,
+  "screen": "The suspect is believed to leave the country yesterday. → The suspect is believed to have left the country yesterday.",
+  "q": "The suspect is believed to leave the country yesterday.",
+  "a": "The suspect is believed to have left the country yesterday."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "It is said him to be very generous. … He is said to be very generous.",
+  "pause": 4,
+  "screen": "It is said him to be very generous. → He is said to be very generous.",
+  "q": "It is said him to be very generous.",
+  "a": "He is said to be very generous."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Rewrite these informal sentences with a reporting verb in the passive (pattern 2 if possible).",
+  "pause": 0.0,
+  "screen": "5. From conversation to news report — Rewrite these informal sentences with a reporting verb in the passive (pattern 2 if possible).",
+  "title": "5. From conversation to news report",
+  "instruction": "Rewrite these informal sentences with a reporting verb in the passive (pattern 2 if possible)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "People say she's the best lawyer in Douala. … She is said to be the best lawyer in Douala.",
+  "pause": 4,
+  "screen": "People say she's the best lawyer in Douala. → She is said to be the best lawyer in Douala.",
+  "q": "People say she's the best lawyer in Douala.",
+  "a": "She is said to be the best lawyer in Douala."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Everyone thinks the fire started in the kitchen. … The fire is thought (believed) to have started in the kitchen.",
+  "pause": 4,
+  "screen": "Everyone thinks the fire started in the kitchen. → The fire is thought (believed) to have started in the kitchen.",
+  "q": "Everyone thinks the fire started in the kitchen.",
+  "a": "The fire is thought (believed) to have started in the kitchen."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We expect the price of petrol to rise. … The price of petrol is expected to rise.",
+  "pause": 4,
+  "screen": "We expect the price of petrol to rise. → The price of petrol is expected to rise.",
+  "q": "We expect the price of petrol to rise.",
+  "a": "The price of petrol is expected to rise."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Your headline says the coach has resigned. Is that confirmed?",
+  "pause": 4,
+  "screen": "Pieter: Your headline says the coach has resigned. Is that confirmed?",
+  "who": "Pieter",
+  "line": "Your headline says the coach has resigned. Is that confirmed?",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "pause": 4,
+  "screen": "Lucie: Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "who": "Lucie",
+  "line": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Then we can't write it as a fact. Say he is reported to have resigned.",
+  "pause": 4,
+  "screen": "Pieter: Then we can't write it as a fact. Say he is reported to have resigned.",
+  "who": "Pieter",
+  "line": "Then we can't write it as a fact. Say he is reported to have resigned.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Fine. And the club is expected to make a statement this afternoon.",
+  "pause": 4,
+  "screen": "Lucie: Fine. And the club is expected to make a statement this afternoon.",
+  "who": "Lucie",
+  "line": "Fine. And the club is expected to make a statement this afternoon.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Good. What about the players? Do we know how they feel?",
+  "pause": 4,
+  "screen": "Pieter: Good. What about the players? Do we know how they feel?",
+  "who": "Pieter",
+  "line": "Good. What about the players? Do we know how they feel?",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "pause": 4,
+  "screen": "Lucie: Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "who": "Lucie",
+  "line": "Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Rumoured by whom? Be careful with that one.",
+  "pause": 4,
+  "screen": "Pieter: Rumoured by whom? Be careful with that one.",
+  "who": "Pieter",
+  "line": "Rumoured by whom? Be careful with that one.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Two sources. But I'll write that it is alleged, not that it is known.",
+  "pause": 4,
+  "screen": "Lucie: Two sources. But I'll write that it is alleged, not that it is known.",
+  "who": "Lucie",
+  "line": "Two sources. But I'll write that it is alleged, not that it is known.",
+  "repeat": true,
+  "speakers": [
+   "Lucie",
+   "Pieter"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write a short news item (4 sentences) about unconfirmed information (sport, politics, a celebrity, a company). Use at least three reporting verbs in the passive with different infinitives. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write a short news item (4 sentences) about unconfirmed information (sport, politics, a celebrity, a company). Use at least three reporting verbs in the passive with different infinitives.",
+  "instruction": "Write a short news item (4 sentences) about unconfirmed information (sport, politics, a celebrity, a company). Use at least three reporting verbs in the passive with different infinitives."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. A famous Canadian tech company is reported to be planning a move to Brussels. Its founder is said to have visited several offices in the city last month. The move is expected to create about 500 jobs. However, the company is believed to be negotiating with other European cities as well.",
+  "pause": 0.0,
+  "screen": "Example answer: A famous Canadian tech company is reported to be planning a move to Brussels. Its founder is said to have visited several offices in the city last month. The move is expected to create about 500 jobs. However, the company is believed to be negotiating with other European cities as well.",
+  "text": "A famous Canadian tech company is reported to be planning a move to Brussels. Its founder is said to have visited several offices in the city last month. The move is expected to create about 500 jobs. However, the company is believed to be negotiating with other European cities as well."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? The director is said (to be / being) very demanding. … to be",
+  "pause": 2,
+  "screen": "The director is said (to be / being) very demanding. → to be",
+  "q": "The director is said (to be / being) very demanding.",
+  "a": "to be",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Choose the correct option. There (is said / are said) to be thousands of species in the forest. … are said",
+  "pause": 4,
+  "screen": "Choose the correct option. There (is said / are said) to be thousands of species in the forest. → are said",
+  "q": "There (is said / are said) to be thousands of species in the forest.",
+  "a": "are said",
+  "label": "Quick check",
+  "instruction": "Choose the correct option."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Complete with the right form of the infinitive of the verb in brackets. Over 3,000 people are estimated blank (attend) last night's concert. … to have attended",
+  "pause": 4,
+  "screen": "Complete with the right form of the infinitive of the verb in brackets. Over 3,000 people are estimated ___ (attend) last night's concert. → to have attended",
+  "q": "Over 3,000 people are estimated ___ (attend) last night's concert.",
+  "a": "to have attended",
+  "label": "Quick check",
+  "instruction": "Complete with the right form of the infinitive of the verb in brackets."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Rewrite each sentence starting with the subject in square brackets. It is reported that [the minister] is negotiating with the unions. … The minister is reported to be negotiating with the unions.",
+  "pause": 4,
+  "screen": "Rewrite each sentence starting with the subject in square brackets. It is reported that [the minister] is negotiating with the unions. → The minister is reported to be negotiating with the unions.",
+  "q": "It is reported that [the minister] is negotiating with the unions.",
+  "a": "The minister is reported to be negotiating with the unions.",
+  "label": "Quick check",
+  "instruction": "Rewrite each sentence starting with the subject in square brackets."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Two patterns: It is said that + clause / Subject + is said + to-infinitive. The infinitive shows the time: to do (same time or future), to be doing (in progress), to have done (earlier), to have been done (passive, earlier). There is / are said to be…; past opinion: was thought to… For unconfirmed news, use this passive or reportedly / allegedly, never “would”. “They say him to be” is impossible: with say, the infinitive pattern exists only in the passive.",
+  "pause": 0.0,
+  "screen": "Two patterns: It is said that + clause / Subject + is said + to-infinitive. · The infinitive shows the time: to do (same time or future), to be doing (in progress), to have done (earlier), to have been done (passive, earlier). · There is / are said to be…; past opinion: was thought to… · For unconfirmed news, use this passive or reportedly / allegedly, never “would”. · “They say him to be” is impossible: with say, the infinitive pattern exists only in the passive.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Two patterns: It is said that + clause / Subject + is said + to-infinitive.",
+   "The infinitive shows the time: to do (same time or future), to be doing (in progress), to have done (earlier), to have been done (passive, earlier).",
+   "There is / are said to be…; past opinion: was thought to…",
+   "For unconfirmed news, use this passive or reportedly / allegedly, never “would”.",
+   "“They say him to be” is impossible: with say, the infinitive pattern exists only in the passive."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: The causative: “have / get something done”. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: B2-153 The causative: “have / get something done”",
+  "key": "b2-152",
+  "next_key": "B2-153",
+  "next_title": "The causative: “have / get something done”"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

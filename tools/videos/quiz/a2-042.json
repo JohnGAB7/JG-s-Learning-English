@@ -1,0 +1,44 @@
+{
+ "id": "a2-042",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a2-042.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "What is the past of “buy”?",
+   "choices": [
+    "buyed",
+    "bought",
+    "brought"
+   ],
+   "answer": "bought",
+   "explanation": "buy → bought /bɔːt/; bring → brought.",
+   "objective": "Use irregular past forms",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which sentence is correct?",
+   "choices": [
+    "Did you went to school?",
+    "Did you go to school?"
+   ],
+   "answer": "Did you go to school?",
+   "explanation": "After did, always use the base verb.",
+   "objective": "Questions with did + base",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Complete: She didn't ___ me. (see)",
+   "choices": [
+    "saw",
+    "see",
+    "seen"
+   ],
+   "answer": "see",
+   "explanation": "didn't + base, even with an irregular verb.",
+   "objective": "Negatives with didn't + base",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "b2-152",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b2-152.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Complete: He is said ___ very rich.",
+   "choices": [
+    "to be",
+    "being",
+    "that he is"
+   ],
+   "answer": "to be",
+   "explanation": "subject + is said + to-infinitive.",
+   "objective": "Use the personal passive pattern",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which sentence is correct?",
+   "choices": [
+    "He is believed to leave the country last week.",
+    "He is believed to have left the country last week."
+   ],
+   "answer": "He is believed to have left the country last week.",
+   "explanation": "An earlier action needs to have + past participle.",
+   "objective": "Show an earlier action with to have + past participle",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Complete: The minister is expected ___ today.",
+   "choices": [
+    "resigning",
+    "to resign",
+    "resign"
+   ],
+   "answer": "to resign",
+   "explanation": "Reporting verbs in the passive are followed by a to-infinitive.",
+   "objective": "Use expect for the future",
+   "difficulty": "medium"
+  }
+ ]
+}

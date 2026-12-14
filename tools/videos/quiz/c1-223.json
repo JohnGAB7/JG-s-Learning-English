@@ -1,0 +1,42 @@
+{
+ "id": "c1-223",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/c1-223.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which idiom means “an absolute limit”?",
+   "choices": [
+    "a red line",
+    "a bargaining chip"
+   ],
+   "answer": "a red line",
+   "explanation": "A bargaining chip is something you can trade.",
+   "objective": "Recognise opening idioms",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "We found a common ground.",
+    "We found common ground."
+   ],
+   "answer": "We found common ground.",
+   "explanation": "No article in this idiom.",
+   "objective": "Use fixed collocations",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Neutral written equivalent of “Take it or leave it”:",
+   "choices": [
+    "This is our final offer.",
+    "Let's agree to disagree."
+   ],
+   "answer": "This is our final offer.",
+   "explanation": "In formal writing, use neutral equivalents.",
+   "objective": "Adapt the register",
+   "difficulty": "hard"
+  }
+ ]
+}

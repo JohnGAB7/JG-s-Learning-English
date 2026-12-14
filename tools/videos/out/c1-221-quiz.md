@@ -21,7 +21,7 @@ Objective: Fixed prepositions in idioms · difficulty: easy
 - I'll keep you in the course.
 - **I'll keep you posted.** (correct)
 
-**Explanation:** "Au courant" is "keep sb posted / in the loop" in English.
+**Explanation:** "Au courant" is "keep someone posted / in the loop" in English.
 
 Objective: Avoid translating French idioms · difficulty: medium
 

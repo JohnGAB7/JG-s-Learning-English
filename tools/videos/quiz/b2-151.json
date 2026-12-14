@@ -1,0 +1,43 @@
+{
+ "id": "b2-151",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/b2-151.json (formule, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which sentence is passive?",
+   "choices": [
+    "They built the bridge in 1990.",
+    "The bridge was built in 1990."
+   ],
+   "answer": "The bridge was built in 1990.",
+   "explanation": "Passive = be (in the right tense) + past participle.",
+   "objective": "Recognise the passive form",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Choose the correct sentence.",
+   "choices": [
+    "The accident was happened at night.",
+    "The accident happened at night."
+   ],
+   "answer": "The accident happened at night.",
+   "explanation": "\"happen\" has no object, so it is never passive.",
+   "objective": "Verbs with no object are not passive",
+   "difficulty": "medium"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "\"The new hospital ___.\" (work in progress)",
+   "choices": [
+    "is building",
+    "is being built",
+    "is built"
+   ],
+   "answer": "is being built",
+   "explanation": "Action in progress in the passive: is being + past participle.",
+   "objective": "Present continuous passive",
+   "difficulty": "hard"
+  }
+ ]
+}
