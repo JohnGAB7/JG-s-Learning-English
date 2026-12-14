@@ -14,8 +14,8 @@
       "voix": "af_heart"
     },
     "apprenante": {
-      "nom": "",
-      "role": "learner (first name to be chosen by JG)",
+      "nom": "Kemi",
+      "role": "learner (name chosen by Claude at JG's request, 2026-12-14)",
       "sprites": "polyvalente-",
       "voix": "af_heart"
     }
@@ -31,7 +31,8 @@
       "Marco",
       "Mr Ndiaye",
       "Pieter",
-      "Tom"
+      "Tom",
+      "Franck"
     ],
     "voisine-tresses-pied": [
       "Ama",
@@ -62,7 +63,8 @@
       "Lucas",
       "Mr Peeters",
       "Patrick",
-      "Samuel"
+      "Samuel",
+      "Césaire"
     ],
     "infirmiere-pied": [
       "Aminata",
@@ -74,7 +76,8 @@
       "Mia",
       "Ngono",
       "Rose",
-      "Zoé"
+      "Zoé",
+      "Vanele"
     ],
     "serveur-cafe-pied": [
       "Didier",
@@ -85,7 +88,8 @@
       "Paul",
       "Seller",
       "Thomas",
-      "Waiter"
+      "Waiter",
+      "Sagnol"
     ],
     "responsable-pied": [
       "Agent",
@@ -107,7 +111,8 @@
       "Joël",
       "Luc",
       "Omar",
-      "Sami"
+      "Sami",
+      "Jérémy"
     ],
     "chauffeur-taxi-pied": [
       "Emmanuel",
@@ -130,7 +135,9 @@
       "Moana",
       "Receptionist",
       "Samira",
-      "Élodie"
+      "Élodie",
+      "Mirabelle",
+      "Laurelle"
     ],
     "voisin-cles-pied": [
       "Ben",
@@ -141,7 +148,8 @@
       "Local",
       "Olivier",
       "Ryan",
-      "Yanis"
+      "Yanis",
+      "Daniel"
     ],
     "cliente-pied": [
       "Amina",
@@ -155,7 +163,8 @@
       "Maya",
       "Nadia",
       "Nora",
-      "Yasmine"
+      "Yasmine",
+      "Sophie"
     ]
   },
   "pools": {
@@ -175,5 +184,17 @@
       "serveur-cafe-pied",
       "chauffeur-taxi-pied"
     ]
-  }
+  },
+  "prenoms_video": {
+    "Hugo": "Jérémy",
+    "Tom": "Franck",
+    "Samuel": "Césaire",
+    "Thomas": "Sagnol",
+    "Julie": "Mirabelle",
+    "Léa": "Laurelle",
+    "Claire": "Vanele",
+    "Chloé": "Sophie",
+    "Ben": "Daniel"
+  },
+  "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names."
 }
