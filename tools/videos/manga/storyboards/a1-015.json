@@ -22,9 +22,10 @@
     },
     {
      "qui": "apprenante",
-     "dit": "the car of Paul",
+     "dit": "The car of Paul",
      "pose": "inquiete",
      "duree": 1.7,
+     "ecrit": "the car of Paul",
      "bulle": "erreur"
     },
     {
@@ -405,15 +406,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "whose. Whose phone is this?",
+     "dit": "Whose. Whose phone is this?",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "whose. Whose phone is this?"
     },
     {
      "qui": "marvette",
-     "dit": "whose means used to ask who something belongs to.",
+     "dit": "Whose means used to ask who something belongs to.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "whose means used to ask who something belongs to."
     }
    ],
    "ecran": {
@@ -427,15 +430,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "neighbour. My neighbour's dog is very noisy.",
+     "dit": "Neighbour. My neighbour's dog is very noisy.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "neighbour. My neighbour's dog is very noisy."
     },
     {
      "qui": "marvette",
-     "dit": "neighbour means a person who lives near you (US: neighbor).",
+     "dit": "Neighbour means a person who lives near you (US: neighbor).",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "neighbour means a person who lives near you (US: neighbor)."
     }
    ],
    "ecran": {
@@ -449,15 +454,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "aunt. We're at my aunt's.",
+     "dit": "Aunt. We're at my aunt's.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "aunt. We're at my aunt's."
     },
     {
      "qui": "marvette",
-     "dit": "aunt means the sister of your mother or father.",
+     "dit": "Aunt means the sister of your mother or father.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "aunt means the sister of your mother or father."
     }
    ],
    "ecran": {
@@ -471,15 +478,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "uncle. My uncle's farm is in Bafang.",
+     "dit": "Uncle. My uncle's farm is in Bafang.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "uncle. My uncle's farm is in Bafang."
     },
     {
      "qui": "marvette",
-     "dit": "uncle means the brother of your mother or father.",
+     "dit": "Uncle means the brother of your mother or father.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "uncle means the brother of your mother or father."
     }
    ],
    "ecran": {
@@ -493,15 +502,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "cousin. My cousin's wedding is on Saturday.",
+     "dit": "Cousin. My cousin's wedding is on Saturday.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "cousin. My cousin's wedding is on Saturday."
     },
     {
      "qui": "marvette",
-     "dit": "cousin means the child of your aunt or uncle.",
+     "dit": "Cousin means the child of your aunt or uncle.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "cousin means the child of your aunt or uncle."
     }
    ],
    "ecran": {
@@ -515,9 +526,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "the car of Paul",
+     "dit": "The car of Paul",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "the car of Paul"
     },
     {
      "qui": "john",
@@ -545,9 +557,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "the Paul's car",
+     "dit": "The Paul's car",
      "pose": "explique",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "the Paul's car"
     },
     {
      "qui": "john",
@@ -575,9 +588,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "my parent's house (two parents)",
+     "dit": "My parent's house (two parents)",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "my parent's house (two parents)"
     },
     {
      "qui": "john",
@@ -721,14 +735,15 @@
     },
     {
      "qui": "john",
-     "dit": "the car of my father",
+     "dit": "The car of my father",
      "pose": "reflechi",
      "duree": 2.1,
+     "ecrit": "the car of my father",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: my father's car.",
+     "dit": "The answer is “my father's car”.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -745,14 +760,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "the room of Léa",
+     "dit": "The room of Léa",
      "pose": "reflechi",
      "duree": 1.7,
+     "ecrit": "the room of Léa",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Léa's room.",
+     "dit": "The answer is “Léa's room”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -769,14 +785,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "the bikes of the children",
+     "dit": "The bikes of the children",
      "pose": "reflechi",
      "duree": 2.1,
+     "ecrit": "the bikes of the children",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: the children's bikes.",
+     "dit": "The answer is “the children's bikes”.",
      "pose": "pouce",
      "duree": 2.6
     }

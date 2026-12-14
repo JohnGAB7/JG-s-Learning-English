@@ -22,9 +22,10 @@
     },
     {
      "qui": "apprenante",
-     "dit": "this books",
+     "dit": "This books",
      "pose": "inquiete",
      "duree": 0.9,
+     "ecrit": "this books",
      "bulle": "erreur"
     },
     {
@@ -77,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "that: that phone. those: those shoes.",
+     "dit": "That: that phone. those: those shoes.",
      "pose": "montre",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "that: that phone. those: those shoes."
     }
    ],
    "ecran": {
@@ -331,15 +333,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "here. Come here, please.",
+     "dit": "Here. Come here, please.",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "here. Come here, please."
     },
     {
      "qui": "marvette",
-     "dit": "here means in this place.",
+     "dit": "Here means in this place.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "here means in this place."
     }
    ],
    "ecran": {
@@ -353,15 +357,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "there. My car is over there.",
+     "dit": "There. My car is over there.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "there. My car is over there."
     },
     {
      "qui": "marvette",
-     "dit": "there means in that place.",
+     "dit": "There means in that place.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "there means in that place."
     }
    ],
    "ecran": {
@@ -375,15 +381,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "over there. Who's that man over there?",
+     "dit": "Over there. Who's that man over there?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "over there. Who's that man over there?"
     },
     {
      "qui": "marvette",
-     "dit": "over there means in that place, a little far.",
+     "dit": "Over there means in that place, a little far.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "over there means in that place, a little far."
     }
    ],
    "ecran": {
@@ -397,15 +405,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "which. Which one do you want?",
+     "dit": "Which. Which one do you want?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "which. Which one do you want?"
     },
     {
      "qui": "marvette",
-     "dit": "which means used to ask someone to choose.",
+     "dit": "Which means used to ask someone to choose.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "which means used to ask someone to choose."
     }
    ],
    "ecran": {
@@ -419,15 +429,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "one. I like this one.",
+     "dit": "One. I like this one.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "one. I like this one."
     },
     {
      "qui": "marvette",
-     "dit": "one means used instead of a noun you don't want to repeat.",
+     "dit": "One means used instead of a noun you don't want to repeat.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "one means used instead of a noun you don't want to repeat."
     }
    ],
    "ecran": {
@@ -441,9 +453,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "this books",
+     "dit": "This books",
      "pose": "explique",
-     "duree": 0.9
+     "duree": 0.9,
+     "ecrit": "this books"
     },
     {
      "qui": "john",
@@ -657,7 +670,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: This.",
+     "dit": "The answer is “This”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -681,7 +694,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Those.",
+     "dit": "The answer is “Those”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -705,7 +718,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: These.",
+     "dit": "The answer is “These”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -721,21 +734,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "this or these means near; that or those means far.",
+     "dit": "This or these means near; that or those means far.",
      "pose": "presente",
      "duree": 4.3,
      "ecrit": "this / these = near; that / those = far."
     },
     {
      "qui": "marvette",
-     "dit": "this, that plus singular (is); these, those plus plural (are).",
+     "dit": "This, that plus singular (is); these, those plus plural (are).",
      "pose": "presente",
      "duree": 4.3,
      "ecrit": "this, that + singular (is); these, those + plural (are)."
     },
     {
      "qui": "marvette",
-     "dit": "this one or that one to choose without repeating the noun.",
+     "dit": "This one or that one to choose without repeating the noun.",
      "pose": "presente",
      "duree": 4.7,
      "ecrit": "this one / that one to choose without repeating the noun."
