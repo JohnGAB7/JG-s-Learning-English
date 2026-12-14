@@ -647,18 +647,30 @@ def chrome(im, d, meta, g):
 
 class Clip:
     """A short animated video inserted between pages to bring the lesson to life (JG, 2026-12-14, 12:51), e.g. a
-    mini scene made from JG's images. Read frame by frame with ffmpeg, in order; the last frame holds if the
-    page lasts longer than the clip. Its own sound is not used: the voice lines of the page play over it."""
+    mini scene JG makes without voice, text or logo (charter, section 5). Read frame by frame with ffmpeg, in order,
+    filling the 16:9 screen (cropped at the centre, as Actu-Basics does) and slowed down when the page is longer
+    than the clip, so it never freezes. Its own sound is not used: the voice lines of the page play over it."""
     _open: dict = {}
 
+    @staticmethod
+    def length(path: str) -> float:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(ROOT / path)],
+                           capture_output=True, text=True)
+        try:
+            return float(r.stdout.strip())
+        except ValueError:
+            return 0.0
+
     @classmethod
-    def frame(cls, path: str, i: int) -> Image.Image:
+    def frame(cls, path: str, i: int, dur: float = 0.0) -> Image.Image:
         st = cls._open.get(path)
         if st is None or i < st["i"]:
             if st:
                 st["p"].kill()
-            p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / path), "-vf",
-                                  f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0xF7F5EF",
+            n = cls.length(path)
+            slow = f"setpts=PTS*{max(1.0, dur / n):.4f}," if n and dur > n else ""
+            p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / path), "-an", "-vf",
+                                  f"{slow}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
                                   "-r", str(FPS), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
             st = cls._open[path] = {"p": p, "i": -1, "last": Image.new("RGBA", (W, H), C["paper"])}
         while st["i"] < i:
@@ -671,7 +683,7 @@ class Clip:
 
 
 def draw_clip(page, t, lt, li, meta, g):
-    im = Clip.frame(page["fichier"], int(t * FPS))
+    im = Clip.frame(page["fichier"], int(t * FPS), lt[-1][1] + GAP_PAGE + 0.1)
     d = ImageDraw.Draw(im)
     if page["lignes"] and lt[li][0] <= t <= lt[li][1] + 0.6:     # the voice over the clip, as a caption bubble
         cur = page["lignes"][li]
