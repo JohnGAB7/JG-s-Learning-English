@@ -136,6 +136,9 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Generated pages remain under `docs/` and must never be edited by hand. Never run a workflow or CI run. Standing approval (JG, 2026-11-15 22:34): once a site fix or improvement JG asked for is done and verified (build, validators, browser test), open the PR, merge it into master and verify it live, without asking again.
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
+## Merges (JG, 2026-12-14)
+- JG approves every merge in this project for both Claude accounts: once a pull request is ready (checks relevant to it pass, no conflict), Claude merges it without asking again. Publication on social networks stays JG's.
+
 ## Manga videos: new format (JG, 2026-12-14)
 - **Video creation charter: `tools/videos/CHARTE-VIDEOS.md`** is the single source of video rules for both Claude accounts. Every new JG decision on videos goes there, dated, the same day (JG, 2026-12-14: no information asymmetry). Images, characters and mini-videos are requested from JG with one complete ChatGPT prompt per item, as in Actu-Basics.
 - All English videos restart from zero in manga / comic style, animated in vector graphics, with JG's Learning English identity only (logo, palette), never Actu-Basics branding. Full plan: `plans/videos-manga-anglais.md` in the private repo JohnGAB7/grandir-chaque-jour.
