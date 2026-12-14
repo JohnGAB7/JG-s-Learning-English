@@ -1,0 +1,807 @@
+{
+ "id": "a1-036",
+ "niveau": "A1",
+ "numero": 36,
+ "titre": "Linking words: and, but, because",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 485.0,
+ "personnages_secondaires": {
+  "Koffi": "?",
+  "Mariam": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Abidjan, Koffi phones his friend Mariam to plan the weekend.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I don't like tea and coffee.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Linking words: and, but, because.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I don't like tea or coffee.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Linking words: and, but, because",
+    "niveau": "A1",
+    "numero": 36
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“And” adds information. It joins two words, two groups or two sentences: “bread and butter”, “I get up and I have a shower”.",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: A and B (adding), A, but B (contrast), A because B (reason), A or B (choice; negatives).",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Here is the rule: A and B (adding) · A, but B (contrast) · A because B (reason) · A or B (choice; negatives)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "A and B (adding) · A, but B (contrast) · A because B (reason) · A or B (choice; negatives)",
+    "titre": "And: adding"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "a full sentence after it only a noun after it question and answer",
+     "pose": "montre",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Structure",
+     "Example",
+     "Note"
+    ],
+    "lignes": [
+     [
+      "because + subject + verb",
+      "because it's raining",
+      "a full sentence after it"
+     ],
+     [
+      "because of + noun",
+      "because of the rain",
+      "only a noun after it"
+     ],
+     [
+      "Why…? — Because…",
+      "Why are you late? — Because the bus is late.",
+      "question and answer"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“But” shows a contrast or a surprise. We often put a comma before “but” when it joins two full sentences: “The hotel is small, but it's very nice.”",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't use “but” when there is no contrast: “I like cats and I like dogs too.” (not “but”).",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "But: contrast",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Because” gives a reason. It is followed by a subject and a verb: “I'm tired because I work at night.” It is the natural answer to “Why?”.",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Because of” is followed by a noun: “The train is late because of the snow.” Compare: “because it's snowing” or “because of the snow”.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "“Because of” is followed by a noun: “The train is late because of the snow.” Compare: “because it's snowing” / “because of the snow”."
+    },
+    {
+     "qui": "john",
+     "dit": "In informal speech, “because” often becomes “'cause” or “cos”. Don't write it in a formal text.",
+     "pose": "reflechi",
+     "duree": 7.3,
+     "ecrit": "In informal speech, “because” often becomes “'cause” or “cos” /kəz/. Don't write it in a formal text."
+    }
+   ],
+   "ecran": {
+    "titre": "Because: giving a reason",
+    "tableau": {
+     "entetes": [
+      "Structure",
+      "Example",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "because + subject + verb",
+       "because it's raining",
+       "a full sentence after it"
+      ],
+      [
+       "because of + noun",
+       "because of the rain",
+       "only a noun after it"
+      ],
+      [
+       "Why…? — Because…",
+       "Why are you late? — Because the bus is late.",
+       "question and answer"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Or” gives a choice: “Tea or coffee?”, “We can walk or take a taxi.”",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a negative sentence, English uses “or”, not “and”: “I don't like tea or coffee.” (I don't like either of them.) “I don't like tea and coffee” sounds wrong or changes the meaning.",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Or: choosing… and negatives",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With these words you go from very short sentences (“I live in Liège. I like it. It's rainy.”) to more natural speech: “I live in Liège and I like it, but it's often rainy.”",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "But don't make very long sentences with five “and”s: in writing, two clear sentences are better.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Making longer sentences",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My sister is a nurse and my brother is a teacher.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two sentences joined.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "My sister is a nurse and my brother is a teacher.",
+    "note": "Two sentences joined."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I buy tomatoes, onions and rice.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A list.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I buy tomatoes, onions and rice.",
+    "note": "A list."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She finishes work and goes to the gym.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same subject, not repeated.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She finishes work and goes to the gym.",
+    "note": "Same subject, not repeated."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“and” is almost always weak: or even. “fish and chips” =, “rock and roll” = “rock'n'roll”.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "“and” is almost always weak: /ən/ or even /n/. “fish and chips” = /ˌfɪʃ n ˈtʃɪps/, “rock and roll” = “rock'n'roll”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“and” is almost always weak: /ən/ or even /n/. “fish and chips” = /ˌfɪʃ n ˈtʃɪps/, “rock and roll” = “rock'n'roll”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“but” is weak in the middle of a sentence:. It is strong when you want to stress it.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "“but” is weak in the middle of a sentence: /bət/. It is strong /bʌt/ when you want to stress it."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“but” is weak in the middle of a sentence: /bət/. It is strong /bʌt/ when you want to stress it."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“because” is (UK) or (US), with the stress on the second syllable. In fast speech:.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“because” is /bɪˈkɒz/ (UK) or /bɪˈkʌz/ (US), with the stress on the second syllable. In fast speech: /kəz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“because” is /bɪˈkɒz/ (UK) or /bɪˈkʌz/ (US), with the stress on the second syllable. In fast speech: /kəz/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "and. I like tea and coffee.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "and means used to join words or ideas.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "and",
+    "exemple": "I like tea and coffee.",
+    "sens": "used to join words or ideas"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "but. It's small but nice.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "but means used to show a contrast.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "but",
+    "exemple": "It's small but nice.",
+    "sens": "used to show a contrast"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "because. I'm happy because it's Friday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "because means used to give a reason.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "because",
+    "exemple": "I'm happy because it's Friday.",
+    "sens": "used to give a reason"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "or. Tea or coffee?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "or means used to show a choice.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "or",
+    "exemple": "Tea or coffee?",
+    "sens": "used to show a choice"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "so. It's late, so I'm going home.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "so means used to show a result.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "so",
+    "exemple": "It's late, so I'm going home.",
+    "sens": "used to show a result"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't like tea and coffee.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't like tea or coffee.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a negative sentence: “or”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I don't like tea and coffee.",
+    "juste": "I don't like tea or coffee.",
+    "pourquoi": "In a negative sentence: “or”."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm late because the traffic.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm late because of the traffic.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a noun: “because of”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'm late because the traffic.",
+    "juste": "I'm late because of the traffic.",
+    "pourquoi": "Before a noun: “because of”."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm tired because of I work a lot.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm tired because I work a lot.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before subject + verb: “because”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'm tired because of I work a lot.",
+    "juste": "I'm tired because I work a lot.",
+    "pourquoi": "Before subject + verb: “because”."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Abidjan, Koffi phones his friend Mariam to plan the weekend.",
+   "personnages": {
+    "Koffi": "?",
+    "Mariam": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Koffi",
+     "dit": "Hi Mariam! Are you free on Saturday?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "free = not busy."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "In the morning, no, because I work. But I'm free in the afternoon.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "because = reason; but = contrast."
+    },
+    {
+     "qui": "Koffi",
+     "dit": "Great! We can go to the beach or watch a film.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "or = choice."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "The beach! I love the sea and it's very hot this week.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "and = adding."
+    },
+    {
+     "qui": "Koffi",
+     "dit": "OK. Let's take the bus, because my car is at the garage.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "because = reason."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "No problem. Can I bring my sister? She's on holiday and she's bored.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "bored = with nothing to do."
+    },
+    {
+     "qui": "Koffi",
+     "dit": "Of course! But she doesn't swim, right?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "“right?” = is that true?"
+    },
+    {
+     "qui": "Mariam",
+     "dit": "No, she can't swim, but she loves sitting in the sun and reading.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "but + and."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Koffi",
+     "dit": "Hi Mariam! Are you free on Saturday?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mariam",
+     "dit": "In the morning, no, because I work. But I'm free in the afternoon.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Koffi",
+     "dit": "Great! We can go to the beach or watch a film.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Mariam",
+     "dit": "The beach! I love the sea and it's very hot this week.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with and, but or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm hungry blank I want a sandwich.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: and.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm hungry ___ I want a sandwich.",
+    "reponse": "and",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with and, but or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The film is long blank it's very good.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: but.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The film is long ___ it's very good.",
+    "reponse": "but",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with and, but or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's tired blank she works at night.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: because.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She's tired ___ she works at night.",
+    "reponse": "because",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "and = adding; in a list: A, B and C.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "but = contrast (often with a comma before it); no “but” without a contrast.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "because + subject + verb (because it's raining); because of + noun (because of the rain).",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "or = choice; in a negative sentence: I don't like tea or coffee.",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "and = adding; in a list: A, B and C.",
+     "but = contrast (often with a comma before it); no “but” without a contrast.",
+     "because + subject + verb (because it's raining); because of + noun (because of the rain).",
+     "or = choice; in a negative sentence: I don't like tea or coffee."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-036/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-036/"
+}
