@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Draft the manga storyboard of a lesson video from the lesson's validated content (charter, section 2).
+
+    python3 tools/videos/manga/storyboard.py a1-001 [a1-002 ...]      (or: a1 / a2 for a whole level)
+
+Writes tools/videos/manga/storyboards/<id>.json (read by the render engine) and <id>.md (for the review by the
+other Claude account and by JG). Everything is in English, voice and screen: no French at all (JG, 2026-12-14).
+Content comes from tools/data/en/lessons/<id>.json: nothing is invented. A draft is then polished by hand; a polished storyboard has "etat": "relu-auteur".
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+DATA = ROOT / "tools/data"
+OUT = Path(__file__).resolve().parent / "storyboards"
+CASTING = json.loads((Path(__file__).resolve().parent / "casting.json").read_text(encoding="utf-8"))
+SITE = "https://johngab7.github.io/JG-s-Learning-English"
+OPENING = "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+SIGNATURE = "JG's Learning English. Clear English. For everyone."
+WPM = 140                      # speaking rate used to estimate durations (Kokoro, slowed a little)
+ABBREV = re.compile(r"\b(sb|sth|smb|qqn|qqch)\b", re.I)
+
+
+def load(lang: str, lid: str) -> dict:
+    return json.loads((DATA / lang / "lessons" / f"{lid}.json").read_text(encoding="utf-8"))
+
+
+def secs(text: str) -> float:
+    return round(len(text.split()) * 60 / WPM, 1)
+
+
+def spoken(text: str) -> str:
+    """What the voice reads: no phonetic symbols (they stay on screen), no middle dots or slashes."""
+    t = re.sub(r"\s*/[^/\s\d()][^/\d()]{0,25}?/", "", text)          # /aɪm/ is shown on screen, never read
+    t = t.replace(" · ", ", ").replace("·", ",")
+    t = re.sub(r"\s+/\s+", " or ", t)
+    t = re.sub(r"\s+([,.;:!?])", r"\1", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def line(who: str, say: str, pose: str = "neutre", **extra) -> dict:
+    d = {"qui": who, "dit": spoken(say), "pose": pose, "duree": secs(say)}
+    if d["dit"] != say:
+        d["ecrit"] = say
+    d.update(extra)
+    return d
+
+
+def sprite_for(name: str) -> str:
+    for sprite, names in CASTING["secondaires"].items():
+        if name in names:
+            return sprite
+    return "?"
+
+
+def examples(en: dict) -> list[list[str]]:
+    out = []
+    for s in en["sections"]:
+        out += s.get("exemples", [])
+    if len(out) < 3:
+        for s in en["sections"]:
+            for row in s.get("tableau", {}).get("lignes", []):
+                out.append([row[-1], ""])
+    return out[:3]
+
+
+def build(lid: str) -> dict:
+    en = load("en", lid)
+    level = en["niveau"]
+    dlg = en.get("dialogue", {})
+    cast = sorted({who for who, *_ in dlg.get("lignes", [])})
+    url = f"{SITE}/en/lessons/{lid}/"
+    pages = []
+
+    # 1. Hook (about 30 s): the learner is stuck in a real situation and makes the classic mistake
+    wrong, right, why = en["erreurs"][0]
+    pages.append({"type": "accroche", "decor": dlg.get("contexte", ""), "lignes": [
+        line("john", OPENING, "salue"),
+        line("apprenante", wrong, "inquiete", bulle="erreur"),
+        line("marvette", f"Almost! Today's lesson: {en['titre']}.", "presente"),
+        line("john", f"By the end of this video, you can say it right: {right}", "pouce"),
+    ], "ecran": {"titre": en["titre"], "niveau": level, "numero": en["n"]}})
+
+    # 2. The rule, formally first (RULE banner, chalkboard)
+    first = en["sections"][0]
+    pages.append({"type": "regle", "decor": "salle de classe, tableau à la craie", "lignes": [
+        line("marvette", first["texte"][0], "presente"),
+        line("john", f"Here is the rule: {en['formule']}.", "explique"),
+    ], "ecran": {"bandeau": "RULE", "craie": en["formule"], "titre": first["titre"]}})
+
+    # 3. Intuition in vector graphics: the table builds itself line by line, key parts light up in gold
+    tab = next((s["tableau"] for s in en["sections"] if s.get("tableau")), None)
+    if tab:
+        pages.append({"type": "intuition", "animation": "tableau-construit", "lignes": [
+            line("john", " ".join(r[-1] for r in tab["lignes"][:5]), "montre"),
+        ], "ecran": {"entetes": tab["entetes"], "lignes": tab["lignes"], "or": "colonne-forme"}})
+
+    # 2b. Each part of the lesson, explained in turn (text from the lesson, with its first examples)
+    for sec in en["sections"][1:]:
+        ls = [line("marvette" if j % 2 else "john", t, "explique") for j, t in enumerate(sec["texte"][:2])]
+        if sec.get("note"):
+            ls.append(line("john", sec["note"], "reflechi"))
+        pages.append({"type": "partie", "lignes": ls, "ecran": {"titre": sec["titre"], "tableau": sec.get("tableau")}})
+
+    # 4. Three worked examples in context, one per panel, two voices
+    for i, (ex, note) in enumerate(examples(en)):
+        who = "marvette" if i % 2 else "john"
+        pages.append({"type": "exemple", "lignes": [line(who, ex, "explique")] + ([line("john" if who == "marvette" else "marvette", note, "presente")] if note else []),
+                      "ecran": {"phrase": ex, "note": note}})
+
+    # 5. Pronunciation: listen, then a pause so the viewer repeats too
+    for tip in en.get("prononciation", [])[:3]:
+        pages.append({"type": "prononciation", "lignes": [line("marvette", tip, "ecoute"), line("john", "Your turn. Repeat after me.", "explique", pause=3)],
+                      "ecran": {"conseil": tip}})
+
+    # 5b. Words of the lesson, in context (five words)
+    for w, ex, meaning in en.get("mots", [])[:5]:
+        pages.append({"type": "mot", "lignes": [line("john", f"{w}. {ex}", "explique"), line("marvette", f"{w} means {meaning}.", "presente")],
+                      "ecran": {"mot": w, "exemple": ex, "sens": meaning}})
+
+    # 6. Frequent mistakes: wrong sentence, OOPS! stamp, correction right below (never the mistake alone)
+    for wrong, right, why in en["erreurs"][:3]:
+        pages.append({"type": "erreur", "lignes": [
+            line("apprenante", wrong, "explique"),
+            line("john", f"Oops! Say: {right}", "montre", tampon="OOPS!"),
+            line("marvette", why, "presente"),
+        ], "ecran": {"faux": wrong, "juste": right, "pourquoi": why}})
+
+    # 7. Mini comic dialogue, then shadowing (the viewer imitates)
+    if dlg:
+        pages.append({"type": "dialogue", "decor": dlg["contexte"], "personnages": {n: sprite_for(n) for n in cast},
+                      "lignes": [line(n, t, "neutre", note=note) for n, t, note in dlg["lignes"]]})
+        pages.append({"type": "shadowing", "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
+                      + [line(n, t, "neutre", pause=round(secs(t) + 1, 1)) for n, t, _ in dlg["lignes"][:4]]})
+
+    # 8. Your turn: two or three questions with a countdown, then the answer; full exercises on the site
+    ex0 = en["exercices"][0]
+    for q, a in ex0["items"][:3]:
+        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": [
+            line("john", q.replace("___", "blank"), "reflechi", pause=5), line("marvette", f"The answer is: {a}.", "pouce")],
+            "ecran": {"question": q, "reponse": a, "compte_a_rebours": 5}})
+
+    # 9. Summary, question to the audience, call to action, signature and logo
+    pages.append({"type": "a-retenir", "lignes": [line("marvette", t, "presente") for t in en["a_retenir"][:4]],
+                  "ecran": {"bandeau": "REMEMBER", "points": en["a_retenir"][:4]}})
+    pages.append({"type": "fin", "lignes": [
+        line("john", f"Your turn: write one sentence with today's rule in the comments. I read them all.", "explique"),
+        line("marvette", "The full exercises and a small homework are on the website. The link is in the description.", "presente"),
+        line("john", "If this helped you, like the video, share it and subscribe for the next lesson.", "pouce"),
+        line("marvette", SIGNATURE, "salue"),
+    ], "ecran": {"lien": url, "logo": True}})
+
+    total = round(sum(l["duree"] + l.get("pause", 0) for p in pages for l in p["lignes"]) + 3 * len(pages), 0)
+    short = [p for p in pages if p["type"] in ("accroche", "regle")] + [next(p for p in pages if p["type"] == "erreur")] + \
+            ([next(p for p in pages if p["type"] == "dialogue")] if dlg else [])
+    sb = {"id": lid, "niveau": level, "numero": en["n"], "titre": en["titre"], "etat": "brouillon-genere",
+          "duree_estimee_s": total, "personnages_secondaires": {n: sprite_for(n) for n in cast}, "pages": pages,
+          "short": [pages.index(p) for p in short], "lien": url}
+    text = json.dumps(sb, ensure_ascii=False)
+    if ABBREV.search(text):
+        raise SystemExit(f"{lid}: abbreviation found (charter, section 6)")
+    return sb
+
+
+def markdown(sb: dict) -> str:
+    m = [f"# {sb['id'].upper()} · {sb['titre']}", "",
+         f"Niveau {sb['niveau']} · durée estimée {int(sb['duree_estimee_s'] // 60)} min {int(sb['duree_estimee_s'] % 60):02d} s · état : {sb['etat']}", ""]
+    sec = sb["personnages_secondaires"]
+    if sec:
+        m.append("Personnages du dialogue : " + ", ".join(f"{n} → `{s}`" for n, s in sec.items()) + "\n")
+    for i, p in enumerate(sb["pages"], 1):
+        m.append(f"## Page {i} · {p['type']}" + (" (Short)" if i - 1 in sb["short"] else ""))
+        if p.get("decor"):
+            m.append(f"*Décor : {p['decor']}*")
+        for l in p["lignes"]:
+            who = CASTING["animateurs"].get(l["qui"], {}).get("nom") or ("Apprenante" if l["qui"] == "apprenante" else l["qui"])
+            extra = "".join(f" [{k} : {l[k]}]" for k in ("tampon", "pause") if k in l)
+            m.append(f"- **{who or 'Apprenante'}** ({l['pose']}) : {l['dit']}{extra}")
+        if p.get("ecran"):
+            m.append(f"- *Écran* : `{json.dumps(p['ecran'], ensure_ascii=False)[:300]}`")
+        m.append("")
+    return "\n".join(m)
+
+
+def main(args: list[str]) -> None:
+    ids = []
+    for a in args:
+        ids += sorted(f.stem for f in (DATA / "en/lessons").glob(f"{a}-*.json")) if a in ("a1", "a2") else [a]
+    OUT.mkdir(exist_ok=True)
+    for lid in ids:
+        sb = build(lid)
+        (OUT / f"{lid}.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (OUT / f"{lid}.md").write_text(markdown(sb), encoding="utf-8")
+        print(f"{lid}: {len(sb['pages'])} pages, about {sb['duree_estimee_s'] / 60:.1f} min, cast {sb['personnages_secondaires']}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:] or ["a1-001"])
