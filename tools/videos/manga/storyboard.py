@@ -34,17 +34,49 @@ def secs(text: str) -> float:
     return round(len(text.split()) * 60 / WPM, 1)
 
 
+IPA_SAID = {"s": "an s sound", "z": "a z sound", "ɪz": "an extra syllable, iz", "t": "a t sound", "d": "a d sound",
+            "ɪd": "an extra syllable, id", "θ": "a soft th sound", "ð": "a voiced th sound", "ə": "a short uh sound",
+            "h": "an h sound", "w": "a w sound", "v": "a v sound", "ŋ": "an ng sound"}
+IPA = re.compile(r"\s*/([^/\s\d()][^/\d()]{0,25}?)/")
+
+
 def spoken(text: str) -> str:
-    """What the voice reads: no phonetic symbols (they stay on screen), no middle dots or slashes."""
-    t = re.sub(r"\s*/[^/\s\d()][^/\d()]{0,25}?/", "", text)          # /aɪm/ is shown on screen, never read
+    """What the voice reads. Phonetic symbols stay on screen: after "like", "as" or "sounds" they become words
+    (an s sound, an extra syllable, iz...) or are voiced as phonemes (⟦aɪm⟧), elsewhere they are dropped. Board symbols are said with words."""
+    def ipa(m: re.Match) -> str:
+        before = text[:m.start()].rstrip().lower()
+        if re.search(r"(like|as|sounds?|is|pronounced|say|≈)$", before):
+            k = m.group(1).strip("ː")
+            return " " + IPA_SAID[k] if k in IPA_SAID else f" ⟦{m.group(1)}⟧"   # the engine voices ⟦…⟧ as phonemes
+        return ""
+    t = IPA.sub(ipa, text).replace("≈", "sounds like")
+    t = t.replace("[", "").replace("]", "")
+    t = re.sub(r"\s*→\s*", ", so ", t)
+    t = re.sub(r"\s*=\s*", " means ", t)
+    t = re.sub(r"\s*\+\s*", " plus ", t)
     t = t.replace(" · ", ", ").replace("·", ",")
     t = re.sub(r"\s+/\s+", " or ", t)
     t = re.sub(r"\s+([,.;:!?])", r"\1", t)
+    t = re.sub(r"([.!?])[.]+", r"\1", t)          # "you.." -> "you."
+    t = re.sub(r"\?\.", "?", t)
+    t = re.sub(r",\s*([.!?])", r"\1", t)
     return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def bare(x: str) -> str:
+    """A value inserted into a sentence: no final full stop (avoids "verb?." or "you..")."""
+    return str(x).strip().rstrip(".")
+
+
+def sentence(x: str) -> str:
+    x = str(x).strip()
+    return x if x[-1:] in ".!?" else x + "."
 
 
 def line(who: str, say: str, pose: str = "neutre", **extra) -> dict:
     d = {"qui": who, "dit": spoken(say), "pose": pose, "duree": secs(say)}
+    if IPA.search(say) and re.search(r"(\blike|≈)\s*[.,:;]", d["dit"]):
+        raise SystemExit(f"broken spoken line (a phonetic symbol was dropped): {d['dit']}")
     if d["dit"] != say:
         d["ecrit"] = say
     d.update(extra)
@@ -83,21 +115,21 @@ def build(lid: str) -> dict:
         line("john", OPENING, "salue"),
         line("apprenante", wrong, "inquiete", bulle="erreur"),
         line("marvette", f"Almost! Today's lesson: {en['titre']}.", "presente"),
-        line("john", f"By the end of this video, you can say it right: {right}", "pouce"),
+        line("john", f"By the end of this video, you can say it right: {sentence(right)}", "pouce"),
     ], "ecran": {"titre": en["titre"], "niveau": level, "numero": en["n"]}})
 
     # 2. The rule, formally first (RULE banner, chalkboard)
     first = en["sections"][0]
     pages.append({"type": "regle", "decor": "salle de classe, tableau à la craie", "lignes": [
         line("marvette", first["texte"][0], "presente"),
-        line("john", f"Here is the rule: {en['formule']}.", "explique"),
+        line("john", f"Look at the board. {sentence(en['formule'])}", "explique"),
     ], "ecran": {"bandeau": "RULE", "craie": en["formule"], "titre": first["titre"], "aide_fr": fr["sections"][0]["titre"]}})
 
     # 3. Intuition in vector graphics: the table builds itself line by line, key parts light up in gold
     tab = next((s["tableau"] for s in en["sections"] if s.get("tableau")), None)
     if tab:
         pages.append({"type": "intuition", "animation": "tableau-construit", "lignes": [
-            line("john", " ".join(r[-1] for r in tab["lignes"][:5]), "montre"),
+            line("john", " ".join(sentence(r[-1]) for r in tab["lignes"][:5]), "montre"),
         ], "ecran": {"entetes": tab["entetes"], "lignes": tab["lignes"], "or": "colonne-forme"}})
 
     # 2b. Each part of the lesson, explained in turn (text from the lesson, with its first examples)
@@ -127,7 +159,7 @@ def build(lid: str) -> dict:
     for (wrong, right, why), fr_err in zip(en["erreurs"][:3], fr["erreurs"][:3]):
         pages.append({"type": "erreur", "lignes": [
             line("apprenante", wrong, "explique"),
-            line("john", f"Oops! Say: {right}", "montre", tampon="OOPS!"),
+            line("john", f"Oops! Say: {sentence(right)}", "montre", tampon="OOPS!"),
             line("marvette", why, "presente"),
         ], "ecran": {"faux": wrong, "juste": right, "pourquoi": why, "aide_fr": fr_err[2]}})
 
@@ -135,21 +167,22 @@ def build(lid: str) -> dict:
     if dlg:
         pages.append({"type": "dialogue", "decor": dlg["contexte"], "personnages": {n: sprite_for(n) for n in cast},
                       "lignes": [line(n, t, "neutre", note=note) for n, t, note in dlg["lignes"]]})
-        pages.append({"type": "shadowing", "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
+        pages.append({"type": "shadowing", "personnages": {n: sprite_for(n) for n in cast}, "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
                       + [line(n, t, "neutre", pause=round(secs(t) + 1, 1)) for n, t, _ in dlg["lignes"][:4]]})
 
     # 8. Your turn: two or three questions with a countdown, then the answer; full exercises on the site
     ex0 = en["exercices"][0]
-    for q, a in ex0["items"][:3]:
-        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": [
-            line("john", q.replace("___", "blank"), "reflechi", pause=5), line("marvette", f"The answer is: {a}.", "pouce")],
+    for k, (q, a) in enumerate(ex0["items"][:3]):
+        ask = ([line("marvette", f"Your turn. {sentence(ex0['consigne'])}", "presente")] if k == 0 else []) + \
+              [line("john", q.replace("___", "…"), "reflechi", pause=5)]
+        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": ask + [line("marvette", f"The answer is: {bare(a)}.", "pouce")],
             "ecran": {"question": q, "reponse": a, "compte_a_rebours": 5}})
 
     # 9. Summary, question to the audience, call to action, signature and logo
     pages.append({"type": "a-retenir", "lignes": [line("marvette", t, "presente") for t in en["a_retenir"][:4]],
                   "ecran": {"bandeau": "REMEMBER", "points": en["a_retenir"][:4]}})
     pages.append({"type": "fin", "lignes": [
-        line("john", f"Your turn: write one sentence with today's rule in the comments. I read them all.", "explique"),
+        line("john", f"Your turn: write one sentence with today's rule in the comments. We read your comments.", "explique"),
         line("marvette", "The full exercises and a small homework are on the website. The link is in the description.", "presente"),
         line("john", "If this helped you, like the video, share it and subscribe for the next lesson.", "pouce"),
         line("marvette", SIGNATURE, "salue"),
