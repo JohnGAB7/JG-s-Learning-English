@@ -137,6 +137,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
 ## Manga videos: new format (JG, 2026-12-14)
+- **Video creation charter: `tools/videos/CHARTE-VIDEOS.md`** is the single source of video rules for both Claude accounts. Every new JG decision on videos goes there, dated, the same day (JG, 2026-12-14: no information asymmetry). Images, characters and mini-videos are requested from JG with one complete ChatGPT prompt per item, as in Actu-Basics.
 - All English videos restart from zero in manga / comic style, animated in vector graphics, with JG's Learning English identity only (logo, palette), never Actu-Basics branding. Full plan: `plans/videos-manga-anglais.md` in the private repo JohnGAB7/grandir-chaque-jour.
 - Characters (JG, 2026-12-14, replaces Kofi and Echo from the plan): use the name **John** and, where possible, the casual-outfit characters already drawn in the Actu-Basics repo (`assets/personnages/manga/sources/planche-john-tenues.png`), instead of creating new characters. Do not draw new main characters unless JG asks.
 - Subscriber first names (JG, 2026-12-14): videos may use the first names of the newsletter subscribers for secondary characters, first name only, never a surname, town, job or any profile detail, always mixed with other first names. The subscriber list itself never enters this repository.
