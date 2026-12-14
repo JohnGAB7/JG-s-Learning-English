@@ -7,12 +7,12 @@
  "duree_estimee_s": 475.0,
  "personnages_secondaires": {
   "Aminata": "infirmiere-pied",
-  "Thomas": "serveur-cafe-pied"
+  "Sagnol": "serveur-cafe-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "In Liège, Thomas and his flatmate Aminata want to make pancakes for some friends.",
+   "decor": "In Liège, Sagnol and his flatmate Aminata want to make pancakes for some friends.",
    "lignes": [
     {
      "qui": "john",
@@ -566,10 +566,10 @@
   },
   {
    "type": "dialogue",
-   "decor": "In Liège, Thomas and his flatmate Aminata want to make pancakes for some friends.",
+   "decor": "In Liège, Sagnol and his flatmate Aminata want to make pancakes for some friends.",
    "personnages": {
     "Aminata": "infirmiere-pied",
-    "Thomas": "serveur-cafe-pied"
+    "Sagnol": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -580,7 +580,7 @@
      "note": "Question: any."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Yes, there's some flour in the cupboard.",
      "pose": "neutre",
      "duree": 3.0,
@@ -594,7 +594,7 @@
      "note": "Plural countable: any."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Hmm, no, there aren't any eggs. And there's no milk.",
      "pose": "neutre",
      "duree": 4.3,
@@ -608,7 +608,7 @@
      "note": "A list."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "We've got some sugar. But we haven't got any butter.",
      "pose": "neutre",
      "duree": 4.3,
@@ -622,7 +622,7 @@
      "note": "A real question: any."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Yes, let's get some orange juice. And would you like some coffee before we go?",
      "pose": "neutre",
      "duree": 6.4,
@@ -641,7 +641,7 @@
    "type": "shadowing",
    "personnages": {
     "Aminata": "infirmiere-pied",
-    "Thomas": "serveur-cafe-pied"
+    "Sagnol": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -658,7 +658,7 @@
      "pause": 4.4
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Yes, there's some flour in the cupboard.",
      "pose": "neutre",
      "duree": 3.0,
@@ -672,7 +672,7 @@
      "pause": 3.6
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Hmm, no, there aren't any eggs. And there's no milk.",
      "pose": "neutre",
      "duree": 4.3,
