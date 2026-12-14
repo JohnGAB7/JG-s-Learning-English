@@ -6,9 +6,9 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 482.0,
  "personnages_secondaires": {
-  "Chloé": "cliente-pied",
+  "Sophie": "voisine-tresses-pied",
   "Kwame": "voisin-cles-pied",
-  "Marie": "voisine-tresses-pied"
+  "Marie": "cliente-pied"
  },
  "pages": [
   {
@@ -569,13 +569,13 @@
    "type": "dialogue",
    "decor": "During a lunch break in Montreal, some colleagues play “Have you ever…?”.",
    "personnages": {
-    "Chloé": "cliente-pied",
+    "Sophie": "voisine-tresses-pied",
     "Kwame": "voisin-cles-pied",
-    "Marie": "voisine-tresses-pied"
+    "Marie": "cliente-pied"
    },
    "lignes": [
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "OK, my turn. Have you ever eaten poutine, Kwame?",
      "pose": "neutre",
      "duree": 3.9,
@@ -589,7 +589,7 @@
      "note": "Detail in the past simple; superlative + I've ever."
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Ha! And have you ever been skiing?",
      "pose": "neutre",
      "duree": 3.0,
@@ -604,13 +604,13 @@
     },
     {
      "qui": "Marie",
-     "dit": "Have you ever tried, Chloé?",
+     "dit": "Have you ever tried, Sophie?",
      "pose": "neutre",
      "duree": 2.1,
      "note": "Another ever question."
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Yes, lots of times. I went to Mont-Tremblant last winter.",
      "pose": "neutre",
      "duree": 4.3,
@@ -635,9 +635,9 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Chloé": "cliente-pied",
+    "Sophie": "voisine-tresses-pied",
     "Kwame": "voisin-cles-pied",
-    "Marie": "voisine-tresses-pied"
+    "Marie": "cliente-pied"
    },
    "lignes": [
     {
@@ -647,7 +647,7 @@
      "duree": 3.9
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "OK, my turn. Have you ever eaten poutine, Kwame?",
      "pose": "neutre",
      "duree": 3.9,
@@ -661,7 +661,7 @@
      "pause": 8.7
     },
     {
-     "qui": "Chloé",
+     "qui": "Sophie",
      "dit": "Ha! And have you ever been skiing?",
      "pose": "neutre",
      "duree": 3.0,
