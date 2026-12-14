@@ -1,0 +1,823 @@
+{
+ "id": "a2-085",
+ "niveau": "A2",
+ "numero": 85,
+ "titre": "Transport",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 559.0,
+ "personnages_secondaires": {
+  "Bruno": "?",
+  "Jasmine": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Montreal, Bruno, a Belgian student who has just arrived, asks his neighbour Jasmine for information.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I go to work with the bus.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Transport.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I go to work by bus.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Transport",
+    "niveau": "A2",
+    "numero": 85
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To say how you travel in general, use “by” with no article: “by car”, “by bus”, “by train”, “by plane” (or “by air”), “by bike”, “by taxi”, “by boat”. Exception: “on foot” (walking).",
+     "pose": "presente",
+     "duree": 14.1
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: by bus or by car or on foot, on the bus, in the car, get on or off (bus, train), get in or out of (car, taxi), take or catch or miss the bus, How long does it take? — It takes 20 minutes..",
+     "pose": "explique",
+     "duree": 22.3,
+     "ecrit": "Here is the rule: by bus / by car / on foot · on the bus, in the car · get on / off (bus, train), get in / out of (car, taxi) · take / catch / miss the bus · How long does it take? — It takes 20 minutes.."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "by bus / by car / on foot · on the bus, in the car · get on / off (bus, train), get in / out of (car, taxi) · take / catch / miss the bus · How long does it take? — It takes 20 minutes.",
+    "titre": "By bus, by car, on foot"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "drive take the bus take the train fly cycle or ride a bike",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "drive take the bus take the train fly cycle / ride a bike"
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "In general",
+     "With article / possessive",
+     "Matching verb"
+    ],
+    "lignes": [
+     [
+      "by car",
+      "in my car / in the car",
+      "drive"
+     ],
+     [
+      "by bus",
+      "on the bus",
+      "take the bus"
+     ],
+     [
+      "by train",
+      "on the train",
+      "take the train"
+     ],
+     [
+      "by plane",
+      "on the plane",
+      "fly"
+     ],
+     [
+      "by bike",
+      "on my bike",
+      "cycle / ride a bike"
+     ],
+     [
+      "on foot",
+      "—",
+      "walk"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bus, train, plane, boat, bike: “get on” or “get off”. “Get off at the next stop.” Car and taxi: “get in(to)” or “get out of”. “She got out of the taxi.”",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Bus, train, plane, boat, bike: “get on” / “get off”. “Get off at the next stop.” Car and taxi: “get in(to)” / “get out of”. “She got out of the taxi.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“take”: use a type of transport (“I take the train every day”); “catch”: get it in time (“I caught the 8.15”); “miss”: be too late for it (“I missed the last bus”). “wait for”: “I’m waiting for the bus”, never “waiting the bus”.",
+     "pose": "explique",
+     "duree": 18.4
+    }
+   ],
+   "ecran": {
+    "titre": "Getting on, getting off, taking, missing",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For time: “How long does it take (to get to the airport)?” — “It takes about forty minutes by taxi.” In the past: “It took two hours.” With a person: “It takes me an hour to get to work.”",
+     "pose": "explique",
+     "duree": 16.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For distance: “How far is it (from here)?” — “It’s about five kilometres.” or “It’s a ten-minute walk.”; “It’s two hours by car.”",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "For distance: “How far is it (from here)?” — “It’s about five kilometres.” / “It’s a ten-minute walk.”; “It’s two hours by car.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Time and distance",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vocabulary: “a bus stop”, “a (railway or train) station”, “a platform”, “a timetable” (UK; US “schedule”), “a ticket”, “a fare” (the price of the journey), “a pass” (a ticket for many journeys, e.g. for a month).",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Vocabulary: “a bus stop”, “a (railway / train) station”, “a platform”, “a timetable” (UK; US “schedule”), “a ticket”, “a fare” (the price of the journey), “a pass” (a ticket for many journeys, e.g. for a month)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Underground trains: “the underground” or “the Tube” in London, “the subway” in New York and Toronto, “the metro” in Paris, Montreal or Brussels. “a coach” (UK) = a long-distance bus.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "Public transport",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Driving: “drive”, “a driving licence” (UK) or “a driver’s license” (US), “park”, “a car park” (UK) or “a parking lot” (US), “a traffic jam” (a long line of cars that can’t move), “traffic lights”, “a roundabout” (a circle where roads meet).",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "Driving: “drive”, “a driving licence” (UK) / “a driver’s license” (US), “park”, “a car park” (UK) / “a parking lot” (US), “a traffic jam” (a long line of cars that can’t move), “traffic lights”, “a roundabout” (a circle where roads meet)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "UK or US: “petrol or gas”, “a lorry or a truck”, “a motorway or a highway (freeway)”, “a taxi or a cab”, “a pavement or a sidewalk”, “a return ticket or a round-trip ticket”.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "UK / US: “petrol / gas”, “a lorry / a truck”, “a motorway / a highway (freeway)”, “a taxi / a cab”, “a pavement / a sidewalk”, “a return ticket / a round-trip ticket”."
+    },
+    {
+     "qui": "john",
+     "dit": "To take someone somewhere by car: “drive someone” or “give someone a lift” (UK) or “a ride” (US): “Can you give me a lift to the station?”",
+     "pose": "reflechi",
+     "duree": 11.6,
+     "ecrit": "To take someone somewhere by car: “drive someone” or “give someone a lift” (UK) / “a ride” (US): “Can you give me a lift to the station?”"
+    }
+   ],
+   "ecran": {
+    "titre": "On the road: British and American English",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How do you get to work? — By bus, usually.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "by + transport, no article.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "How do you get to work? — By bus, usually.",
+    "note": "by + transport, no article."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I met an old friend on the train this morning.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "on the train (article).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I met an old friend on the train this morning.",
+    "note": "on the train (article)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My children walk to school. It’s only ten minutes on foot.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "walk or on foot.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "walk / on foot."
+    }
+   ],
+   "ecran": {
+    "phrase": "My children walk to school. It’s only ten minutes on foot.",
+    "note": "walk / on foot."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“bus” in the singular, “buses” in the plural: one more syllable.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“bus” /bʌs/ in the singular, “buses” /ˈbʌsɪz/ in the plural: one more syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“bus” /bʌs/ in the singular, “buses” /ˈbʌsɪz/ in the plural: one more syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“vehicle”: the h is silent, “VEE-uh-kl”.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“vehicle” /ˈviːəkl/: the h is silent, “VEE-uh-kl”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“vehicle” /ˈviːəkl/: the h is silent, “VEE-uh-kl”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“journey”: “JUR-nee”, with the vowel of “bird”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“journey” /ˈdʒɜːni/: “JUR-nee”, with the vowel of “bird”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“journey” /ˈdʒɜːni/: “JUR-nee”, with the vowel of “bird”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "get on. We got on the train at Lille.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "get on means enter a bus, train or plane.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "get on",
+    "exemple": "We got on the train at Lille.",
+    "sens": "enter a bus, train or plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "get off. Get off at the third stop.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "get off means leave a bus, train or plane.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "get off",
+    "exemple": "Get off at the third stop.",
+    "sens": "leave a bus, train or plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "catch. I caught the last bus home.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "catch means get a bus or train in time.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "catch",
+    "exemple": "I caught the last bus home.",
+    "sens": "get a bus or train in time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "miss. Hurry up, we’re going to miss the plane!",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "miss means be too late for a bus, train or plane.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "miss",
+    "exemple": "Hurry up, we’re going to miss the plane!",
+    "sens": "be too late for a bus, train or plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "journey. The journey from Yaoundé to Douala takes four hours.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "journey means travelling from one place to another (UK).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "journey",
+    "exemple": "The journey from Yaoundé to Douala takes four hours.",
+    "sens": "travelling from one place to another (UK)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I go to work with the bus.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I go to work by bus.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In general: by + transport, no article.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I go to work with the bus.",
+    "juste": "I go to work by bus.",
+    "pourquoi": "In general: by + transport, no article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I came by foot.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I came on foot. or I walked.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: I came on foot. / I walked.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Walking = on foot.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I came by foot.",
+    "juste": "I came on foot. / I walked.",
+    "pourquoi": "Walking = on foot."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I came by my car.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I came in my car. or I drove.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: I came in my car. / I drove.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a possessive: in my car.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I came by my car.",
+    "juste": "I came in my car. / I drove.",
+    "pourquoi": "With a possessive: in my car."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Montreal, Bruno, a Belgian student who has just arrived, asks his neighbour Jasmine for information.",
+   "personnages": {
+    "Bruno": "?",
+    "Jasmine": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Bruno",
+     "dit": "Excuse me, Jasmine, what’s the best way to get to McGill University from here?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "the best way to get to…"
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "You can take the metro. It’s quicker than the bus.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "take the metro."
+    },
+    {
+     "qui": "Bruno",
+     "dit": "How long does it take?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Asking about time."
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "About twenty minutes. Get on at Jean-Talon and get off at McGill station.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "get on / get off."
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Do I need to change?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "change = take another line."
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "Yes, change once, at Berri-UQAM. And buy a monthly pass, it’s cheaper.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "a monthly pass."
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Great. And in winter, can I go by bike?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "by bike."
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "Some people do, but it’s freezing! I usually walk to the station and take the metro.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "walk to…"
+    },
+    {
+     "qui": "Bruno",
+     "dit": "OK. If I miss the last metro at night, what can I do?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "miss = be too late for."
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "Take a night bus or a taxi. Or call me, I can give you a lift!",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "give someone a lift."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Excuse me, Jasmine, what’s the best way to get to McGill University from here?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "You can take the metro. It’s quicker than the bus.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Bruno",
+     "dit": "How long does it take?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Jasmine",
+     "dit": "About twenty minutes. Get on at Jean-Talon and get off at McGill station.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with by, on or in.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I usually go to work blank train.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: by.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I usually go to work ___ train.",
+    "reponse": "by",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with by, on or in.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We came blank foot.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: on.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We came ___ foot.",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with by, on or in.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There was a lot of noise blank the bus.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: on.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "There was a lot of noise ___ the bus.",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In general: by car or bus or train or plane or bike, but on foot. With an article: in the car, on the bus.",
+     "pose": "presente",
+     "duree": 10.3,
+     "ecrit": "In general: by car / bus / train / plane / bike, but on foot. With an article: in the car, on the bus."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bus, train, plane: get on or get off. Car, taxi: get in(to) or get out of.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Bus, train, plane: get on / get off. Car, taxi: get in(to) / get out of."
+    },
+    {
+     "qui": "marvette",
+     "dit": "take (use), catch (get in time), miss (be too late for), wait for.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Time: How long does it take? — It takes (me) twenty minutes. Distance: It’s a ten-minute walk.",
+     "pose": "presente",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "In general: by car / bus / train / plane / bike, but on foot. With an article: in the car, on the bus.",
+     "Bus, train, plane: get on / get off. Car, taxi: get in(to) / get out of.",
+     "take (use), catch (get in time), miss (be too late for), wait for.",
+     "Time: How long does it take? — It takes (me) twenty minutes. Distance: It’s a ten-minute walk."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-085/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-085/"
+}

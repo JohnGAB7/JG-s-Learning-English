@@ -1,0 +1,847 @@
+{
+ "id": "a2-084",
+ "niveau": "A2",
+ "numero": 84,
+ "titre": "Studies",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 520.0,
+ "personnages_secondaires": {
+  "Aïcha": "?",
+  "Tom": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a student residence in Manchester, Aïcha (from Senegal) talks to Tom, a British student.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I passed my exam yesterday but I don't know the result yet.",
+     "pose": "inquiete",
+     "duree": 5.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Studies.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I took my exam yesterday but I don't know the result yet.",
+     "pose": "pouce",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Studies",
+    "niveau": "A2",
+    "numero": 84
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“nursery school” or “pre-school”, “primary school” (US “elementary school”), “secondary school” (UK; also “high school”, especially US), then “university” (US often “college”).",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: I’m at university or at school., I’m studying law. or I’m doing a degree in…, My favourite subject is…, I’m good at…, take an exam → pass or fail it..",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "Here is the rule: I’m at university / at school. · I’m studying law. / I’m doing a degree in… · My favourite subject is… · I’m good at… · take an exam → pass / fail it.."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I’m at university / at school. · I’m studying law. / I’m doing a degree in… · My favourite subject is… · I’m good at… · take an exam → pass / fail it.",
+    "titre": "Stages of education"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "école maternelle école primaire collège, then lycée (Belgium: secondaire) université, grande école, haute école",
+     "pose": "montre",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Age (about)",
+     "United Kingdom",
+     "United States",
+     "France / Belgium"
+    ],
+    "lignes": [
+     [
+      "3–5",
+      "nursery school",
+      "preschool / kindergarten",
+      "école maternelle"
+     ],
+     [
+      "5–11",
+      "primary school",
+      "elementary school",
+      "école primaire"
+     ],
+     [
+      "11–16 / 18",
+      "secondary school",
+      "middle school, then high school",
+      "collège, then lycée (Belgium: secondaire)"
+     ],
+     [
+      "18+",
+      "university",
+      "college / university",
+      "université, grande école, haute école"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Subjects: “maths” (US “math”), “English”, “French”, “history”, “geography”, “biology”, “chemistry”, “physics”, “computer science” or “IT”, “economics”, “PE” (physical education), “art”, “music”.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Subjects: “maths” (US “math”), “English”, “French”, “history”, “geography”, “biology”, “chemistry”, “physics”, “computer science” / “IT”, “economics”, “PE” (physical education), “art”, “music”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Words ending in -ics are singular: “Maths is my favourite subject.” “Physics is difficult.” Languages always take a capital letter: “English”, “Spanish”.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "School subjects",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Careful: “take an exam” (UK also “sit an exam”) = do the exam. “pass an exam” = succeed. “fail an exam” = not succeed. “retake or resit an exam” = take it again.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "Careful: “take an exam” (UK also “sit an exam”) = do the exam. “pass an exam” = succeed. “fail an exam” = not succeed. “retake / resit an exam” = take it again."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Results: “marks” (UK) or “grades” (US); “I got a good mark in English.” “She got an A.” In English, “a note” is a short written message, not a school result.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "Exams: the big trap",
+    "tableau": {
+     "entetes": [
+      "Meaning",
+      "English",
+      "Careful"
+     ],
+     "lignes": [
+      [
+       "do an exam",
+       "take / sit an exam",
+       "not “pass”"
+      ],
+      [
+       "succeed in an exam",
+       "pass an exam",
+       "a common confusion"
+      ],
+      [
+       "not succeed",
+       "fail an exam",
+       ""
+      ],
+      [
+       "study again before an exam",
+       "revise (UK) / study (US)",
+       "revise also = change a text"
+      ],
+      [
+       "a number or letter for your work",
+       "a mark (UK) / a grade (US)",
+       "a note = a short message"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say “study + subject” or “do a degree in + subject”: “I’m studying law.” “She’s doing a degree in medicine.” (a university qualification = a degree). “major in” (US) = have as your main subject.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Qualifications: “a bachelor’s (degree)” (usually three years in the UK, four in the US), “a master’s (degree)”, “a PhD” (a doctorate). “a diploma” or “a certificate” are often for shorter courses.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Higher education",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“college”: in the UK, a place to study after 16, or part of a university (Oxford, Cambridge); in the US, university. It is not the French “collège” (= “secondary school”, ages 11–15).",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "“professor” = a senior university teacher; a teacher in a secondary school = “a teacher”. “a licence” = official permission (e.g. a driving licence; US “license”); the French university “licence” = “a bachelor’s degree”.",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "john",
+     "dit": "“study” + subject, “learn” + skill: “I study history at university”; “I’m learning to drive” or “I’m learning English”.",
+     "pose": "reflechi",
+     "duree": 8.1,
+     "ecrit": "“study” + subject, “learn” + skill: “I study history at university”; “I’m learning to drive” / “I’m learning English”."
+    }
+   ],
+   "ecran": {
+    "titre": "Confusing words",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My daughter started primary school in September.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “the”: the institution.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My daughter started primary school in September.",
+    "note": "No “the”: the institution."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He’s at university in Leeds. He’s in his second year.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "be at university = be a student.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "He’s at university in Leeds. He’s in his second year.",
+    "note": "be at university = be a student."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I went to a bilingual secondary school in Buea.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "secondary school = 11–18.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I went to a bilingual secondary school in Buea.",
+    "note": "secondary school = 11–18."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“university” starts with the sound (“you”), so “a university”, not “an”.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“university” /ˌjuːnɪˈvɜːsəti/ starts with the sound /j/ (“you”), so “a university”, not “an”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“university” /ˌjuːnɪˈvɜːsəti/ starts with the sound /j/ (“you”), so “a university”, not “an”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“biology”: stress on the second syllable, “bye-OL-uh-jee”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“biology” /baɪˈɒlədʒi/: stress on the second syllable, “bye-OL-uh-jee”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“biology” /baɪˈɒlədʒi/: stress on the second syllable, “bye-OL-uh-jee”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“chemistry”: the ch is.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "“chemistry” /ˈkemɪstri/: the ch is /k/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“chemistry” /ˈkemɪstri/: the ch is /k/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "subject. History is my favourite subject.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "subject means something you study at school, e.g. maths.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "subject",
+    "exemple": "History is my favourite subject.",
+    "sens": "something you study at school, e.g. maths"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "take an exam. We take our exams in June.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "take an exam means do an exam.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "take an exam",
+    "exemple": "We take our exams in June.",
+    "sens": "do an exam"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "pass. Did you pass your driving test?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "pass means succeed in an exam or test.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "pass",
+    "exemple": "Did you pass your driving test?",
+    "sens": "succeed in an exam or test"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "fail. He failed the test, but he can try again.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "fail means not succeed in an exam or test.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "fail",
+    "exemple": "He failed the test, but he can try again.",
+    "sens": "not succeed in an exam or test"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "mark. She always gets good marks in French.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "mark means a number or letter for your work (UK).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "mark",
+    "exemple": "She always gets good marks in French.",
+    "sens": "a number or letter for your work (UK)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I passed my exam yesterday but I don't know the result yet.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I took my exam yesterday but I don't know the result yet.",
+     "pose": "montre",
+     "duree": 6.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "take = do; pass = succeed.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I passed my exam yesterday but I don't know the result yet.",
+    "juste": "I took my exam yesterday but I don't know the result yet.",
+    "pourquoi": "take = do; pass = succeed."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I had a good note in maths.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I got a good mark in maths. (US: grade)",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "School result = mark or grade.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "School result = mark / grade."
+    }
+   ],
+   "ecran": {
+    "faux": "I had a good note in maths.",
+    "juste": "I got a good mark in maths. (US: grade)",
+    "pourquoi": "School result = mark / grade."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My professor of English at the lycée…",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My English teacher at secondary school…",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A professor teaches at university.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "My professor of English at the lycée…",
+    "juste": "My English teacher at secondary school…",
+    "pourquoi": "A professor teaches at university."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a student residence in Manchester, Aïcha (from Senegal) talks to Tom, a British student.",
+   "personnages": {
+    "Aïcha": "?",
+    "Tom": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Tom",
+     "dit": "What are you studying, Aïcha?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "study + subject."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "I’m doing a master’s in civil engineering. And you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "do a master’s in…"
+    },
+    {
+     "qui": "Tom",
+     "dit": "I’m in my first year. I’m doing a degree in history.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "in my first year."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Did you always like history at school?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Past question."
+    },
+    {
+     "qui": "Tom",
+     "dit": "Yes, it was my favourite subject. But I was terrible at maths!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "terrible at = very bad at."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "I was the opposite. I loved maths and physics.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "the opposite = the contrary."
+    },
+    {
+     "qui": "Tom",
+     "dit": "Have you got any exams this term?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "term = part of the school year."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Yes, I’m taking two exams in January. I need to revise a lot.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "take an exam; revise."
+    },
+    {
+     "qui": "Tom",
+     "dit": "Good luck! I’m sure you’ll pass.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "pass = succeed."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Thanks! I hope so.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "I hope so = I hope that is true."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Tom",
+     "dit": "What are you studying, Aïcha?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "I’m doing a master’s in civil engineering. And you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Tom",
+     "dit": "I’m in my first year. I’m doing a degree in history.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Did you always like history at school?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with take, pass or fail (in the correct form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I’m blank my English exam tomorrow. I’m nervous.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: taking.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I’m ___ my English exam tomorrow. I’m nervous.",
+    "reponse": "taking",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with take, pass or fail (in the correct form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Great news: I blank my exam! I got 16 out of 20.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: passed.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Great news: I ___ my exam! I got 16 out of 20.",
+    "reponse": "passed",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with take, pass or fail (in the correct form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He didn’t study, so he blank the test.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: failed.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He didn’t study, so he ___ the test.",
+    "reponse": "failed",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "take or sit an exam = do it; pass = succeed; fail = not succeed; retake or resit = do it again.",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "take / sit an exam = do it; pass = succeed; fail = not succeed; retake / resit = do it again."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A school result = a mark (UK) or a grade (US); “a note” is a short message.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "A school result = a mark (UK) / a grade (US); “a note” is a short message."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I’m studying law, I’m doing a degree in…, a bachelor’s, a master’s, a PhD, graduate.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "I’m studying law · I’m doing a degree in… · a bachelor’s, a master’s, a PhD · graduate."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ages 11–18 = secondary school; school teacher = teacher; professor = university; professional learning = training or a course.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Ages 11–18 = secondary school; school teacher = teacher; professor = university; professional learning = training / a course."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "take / sit an exam = do it; pass = succeed; fail = not succeed; retake / resit = do it again.",
+     "A school result = a mark (UK) / a grade (US); “a note” is a short message.",
+     "I’m studying law · I’m doing a degree in… · a bachelor’s, a master’s, a PhD · graduate.",
+     "Ages 11–18 = secondary school; school teacher = teacher; professor = university; professional learning = training / a course."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-084/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-084/"
+}
