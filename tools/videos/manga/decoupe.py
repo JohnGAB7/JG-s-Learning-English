@@ -16,7 +16,7 @@ from PIL import Image, ImageFilter
 from scipy import ndimage
 
 # paper tolerance per sheet (flood tolerance, closed-hole tolerance): lower where white clothes are close to the paper
-TOLERANCES = {"planche-scientifique": (12, 2), "planche-polyvalente": (30, 8)}
+TOLERANCES = {"planche-scientifique": (12, 2), "planche-voisins": (22, 2), "planche-metiers": (12, 2), "planche-services": (12, 2), "planche-polyvalente": (30, 8)}
 
 ROOT = Path(__file__).resolve().parents[3]
 FOLDER = ROOT / "assets/personnages/manga"
@@ -61,6 +61,22 @@ SHEETS = {
         ("objet-carnet-stylo", (1232, 408, 1370, 555)), ("objet-stylo", (1368, 417, 1428, 555)),
         ("objet-telephone", (1235, 565, 1329, 692)), ("objet-sac-courses", (1311, 566, 1447, 750)),
         ("objet-dossier", (1241, 752, 1423, 881)), ("objet-micro", (1257, 882, 1389, 1064)),
+    ],
+    # JG, 2026-12-14: secondary cast (full-body poses; busts stay on the sheets and are cut when a video needs them)
+    "planche-voisins": [
+        ("voisin-lunettes-pied", (5, 30, 252, 995)), ("voisine-tresses-pied", (338, 40, 560, 995)),
+        ("voisine-ainee-pied", (676, 75, 908, 985)), ("voisin-chemise-jaune-pied", (1002, 40, 1240, 992)),
+        ("objet-cles-maison", (1390, 70, 1482, 205)), ("objet-tasse", (1393, 205, 1517, 352)),
+        ("objet-carnet-crayon", (1383, 372, 1532, 517)), ("objet-smartphone", (1398, 528, 1497, 652)),
+        ("objet-panier-marche", (1366, 658, 1527, 817)), ("objet-ballon-foot", (1386, 832, 1507, 957)),
+    ],
+    "planche-metiers": [
+        ("infirmiere-pied", (10, 20, 292, 712)), ("serveur-cafe-pied", (356, 65, 634, 712)),
+        ("responsable-pied", (682, 55, 952, 712)), ("etudiant-pied", (1006, 25, 1268, 712)),
+    ],
+    "planche-services": [
+        ("chauffeur-taxi-pied", (10, 40, 332, 672)), ("serveuse-pied", (392, 38, 688, 672)),
+        ("voisin-cles-pied", (688, 38, 978, 672)), ("cliente-pied", (1006, 38, 1262, 672)),
     ],
 }
 
