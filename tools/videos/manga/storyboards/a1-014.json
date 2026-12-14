@@ -4,10 +4,10 @@
  "numero": 14,
  "titre": "Possessive adjectives (my, your…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 491.0,
+ "duree_estimee_s": 495.0,
  "personnages_secondaires": {
-  "Fatou": "?",
-  "Mia": "?"
+  "Mia": "infirmiere-pied",
+  "Fatou": "cliente-pied"
  },
  "pages": [
   {
@@ -35,7 +35,7 @@
     },
     {
      "qui": "john",
-     "dit": "By the end of this video, you can say it right: Marie and her brother",
+     "dit": "By the end of this video, you can say it right: Marie and her brother.",
      "pose": "pouce",
      "duree": 6.4
     }
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I → my, you → your, he → his, she → her, it → its, we → our, they → their (+ noun, never an article).",
+     "dit": "Look at the board. I, so my, you, so your, he, so his, she, so her, it, so its, we, so our, they, so their ( plus noun, never an article).",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: I → my · you → your · he → his · she → her · it → its · we → our · they → their (+ noun, never an article)."
+     "ecrit": "Look at the board. I → my · you → your · he → his · she → her · it → its · we → our · they → their (+ noun, never an article)."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "my keys your children his parents her parents its legs",
+     "dit": "my keys. your children. his parents. her parents. its legs.",
      "pose": "montre",
      "duree": 4.3
     }
@@ -287,9 +287,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Karim → his.",
+     "dit": "Karim, so his.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Karim → his."
     }
    ],
    "ecran": {
@@ -308,9 +309,10 @@
     },
     {
      "qui": "john",
-     "dit": "Sophie → her.",
+     "dit": "Sophie, so her.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Sophie → her."
     }
    ],
    "ecran": {
@@ -329,9 +331,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "a company → its.",
+     "dit": "a company, so its.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "a company → its."
     }
    ],
    "ecran": {
@@ -344,7 +347,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“his”: breathed h + voiced z. Without the h, it sounds like “is”.",
+     "dit": "“his”: breathed h plus voiced z. Without the h, it sounds like “is”.",
      "pose": "ecoute",
      "duree": 6.0,
      "ecrit": "“his” /hɪz/: breathed h + voiced z. Without the h, it sounds like “is”."
@@ -366,7 +369,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“her” is when strong; in fast speech, often: Call her mother.",
+     "dit": "“her” is ⟦hɜː⟧ when strong; in fast speech, often: Call her mother.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "“her” is /hɜː/ when strong; in fast speech, often /ə/: Call her mother /ˈkɔːl ə ˈmʌðə/."
@@ -388,7 +391,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“their”, “there” and “they're” all sound like; “your” and “you're” like; “its” and “it's” like.",
+     "dit": "“their”, “there” and “they're” all sound like ⟦ðeə⟧; “your” and “you're” like ⟦jɔː⟧; “its” and “it's” like ⟦ɪts⟧.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "“their”, “there” and “they're” all sound like /ðeə/; “your” and “you're” like /jɔː/; “its” and “it's” like /ɪts/."
@@ -526,16 +529,17 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: Marie and her brother",
+     "dit": "Oops! Say: Marie and her brother.",
      "pose": "montre",
      "duree": 2.6,
      "tampon": "OOPS!"
     },
     {
      "qui": "marvette",
-     "dit": "The possessive depends on the owner (Marie = her).",
+     "dit": "The possessive depends on the owner (Marie means her).",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "The possessive depends on the owner (Marie = her)."
     }
    ],
    "ecran": {
@@ -563,9 +567,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Owner = Paul → his.",
+     "dit": "Owner means Paul, so his.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Owner = Paul → his."
     }
    ],
    "ecran": {
@@ -609,8 +614,8 @@
    "type": "dialogue",
    "decor": "At a family party in Ottawa, Mia shows photos to her new colleague, Fatou.",
    "personnages": {
-    "Fatou": "?",
-    "Mia": "?"
+    "Mia": "infirmiere-pied",
+    "Fatou": "cliente-pied"
    },
    "lignes": [
     {
@@ -673,6 +678,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Mia": "infirmiere-pied",
+    "Fatou": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -715,8 +724,14 @@
    "consigne": "Complete with the possessive that matches the subject.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the possessive that matches the subject.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
      "qui": "john",
-     "dit": "I love blank job.",
+     "dit": "I love … job.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -740,7 +755,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "We're in blank kitchen.",
+     "dit": "We're in … kitchen.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -764,7 +779,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They're with blank friends.",
+     "dit": "They're with … friends.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -787,9 +802,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "my, your, his, her, its, our, their + noun. They never change and never take an article.",
+     "dit": "my, your, his, her, its, our, their plus noun. They never change and never take an article.",
      "pose": "presente",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "my, your, his, her, its, our, their + noun. They never change and never take an article."
     },
     {
      "qui": "marvette",
@@ -826,7 +842,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

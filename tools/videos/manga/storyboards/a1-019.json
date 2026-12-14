@@ -4,10 +4,10 @@
  "numero": 19,
  "titre": "The alphabet and spelling your name",
  "etat": "brouillon-genere",
- "duree_estimee_s": 514.0,
+ "duree_estimee_s": 521.0,
  "personnages_secondaires": {
-  "Agent": "?",
-  "Hélène": "?"
+  "Agent": "responsable-pied",
+  "Hélène": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -35,10 +35,10 @@
     },
     {
      "qui": "john",
-     "dit": "By the end of this video, you can say it right: E =",
+     "dit": "By the end of this video, you can say it right: E means.",
      "pose": "pouce",
      "duree": 6.0,
-     "ecrit": "By the end of this video, you can say it right: E = /iː/"
+     "ecrit": "By the end of this video, you can say it right: E = /iː/."
     }
    ],
    "ecran": {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: A, E, I, O, U, G, J, R, double L, capital, hyphen, at, dot.",
+     "dit": "Look at the board. A, E, I, O, U, G, J, R, double L, capital, hyphen, at, dot.",
      "pose": "explique",
      "duree": 16.3,
-     "ecrit": "Here is the rule: A /eɪ/ · E /iː/ · I /aɪ/ · O /əʊ/ · U /juː/ · G /dʒiː/ · J /dʒeɪ/ · R /ɑː/ · double L · capital · hyphen · at · dot."
+     "ecrit": "Look at the board. A /eɪ/ · E /iː/ · I /aɪ/ · O /əʊ/ · U /juː/ · G /dʒiː/ · J /dʒeɪ/ · R /ɑː/ · double L · capital · hyphen · at · dot."
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "day, say see, tea bed, ten my, why no, go",
+     "dit": "day, say. see, tea. bed, ten. my, why. no, go.",
      "pose": "montre",
      "duree": 4.3
     }
@@ -140,7 +140,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "E is (like “see”) and I is (like “eye”). G is (like “gee”) and J is (like “jay”). A is (like “day”) and R is (like “car”). U is (like “you”), and W is “double u”, not “double v”.",
+     "dit": "E is ⟦iː⟧ (like “see”) and I is ⟦aɪ⟧ (like “eye”). G is ⟦dʒiː⟧ (like “gee”) and J is ⟦dʒeɪ⟧ (like “jay”). A is ⟦eɪ⟧ (like “day”) and R is ⟦ɑː⟧ (like “car”). U is ⟦juː⟧ (like “you”), and W is “double u”, not “double v”.",
      "pose": "explique",
      "duree": 19.7,
      "ecrit": "E is /iː/ (like “see”) and I is /aɪ/ (like “eye”). G is /dʒiː/ (like “gee”) and J is /dʒeɪ/ (like “jay”). A is /eɪ/ (like “day”) and R is /ɑː/ (like “car”). U is /juː/ (like “you”), and W is “double u”, not “double v”."
@@ -420,7 +420,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "H is: don't forget the “tch” at the end. Some speakers say.",
+     "dit": "H is ⟦eɪtʃ⟧: don't forget the “tch” at the end. Some speakers say ⟦heɪtʃ⟧.",
      "pose": "ecoute",
      "duree": 6.0,
      "ecrit": "H is /eɪtʃ/: don't forget the “tch” at the end. Some speakers say /heɪtʃ/."
@@ -558,10 +558,10 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: E =",
+     "dit": "Oops! Say: E means.",
      "pose": "montre",
      "duree": 2.1,
-     "ecrit": "Oops! Say: E = /iː/",
+     "ecrit": "Oops! Say: E = /iː/.",
      "tampon": "OOPS!"
     },
     {
@@ -589,10 +589,10 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: I =",
+     "dit": "Oops! Say: I means.",
      "pose": "montre",
      "duree": 2.1,
-     "ecrit": "Oops! Say: I = /aɪ/",
+     "ecrit": "Oops! Say: I = /aɪ/.",
      "tampon": "OOPS!"
     },
     {
@@ -620,10 +620,10 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: G =",
+     "dit": "Oops! Say: G means.",
      "pose": "montre",
      "duree": 2.1,
-     "ecrit": "Oops! Say: G = /dʒiː/",
+     "ecrit": "Oops! Say: G = /dʒiː/.",
      "tampon": "OOPS!"
     },
     {
@@ -644,8 +644,8 @@
    "type": "dialogue",
    "decor": "A customer calls a car rental office in Toronto to make a booking.",
    "personnages": {
-    "Agent": "?",
-    "Hélène": "?"
+    "Agent": "responsable-pied",
+    "Hélène": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -715,6 +715,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Hélène": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -756,6 +760,13 @@
    "type": "a-toi",
    "consigne": "Write the sound of the letter: /eɪ/, /iː/, /e/, /aɪ/, /əʊ/, /uː/ or /ɑː/.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the sound of the letter:,,,,, or.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Your turn. Write the sound of the letter: /eɪ/, /iː/, /e/, /aɪ/, /əʊ/, /uː/ or /ɑː/."
+    },
     {
      "qui": "john",
      "dit": "E",
@@ -832,21 +843,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "E =, I =, A =, R =, U =.",
+     "dit": "E means, I means, A means, R means, U means.",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "E = /iː/, I = /aɪ/, A = /eɪ/, R = /ɑː/, U = /juː/."
     },
     {
      "qui": "marvette",
-     "dit": "G = (gee) and J = (jay).",
+     "dit": "G means (gee) and J means (jay).",
      "pose": "presente",
      "duree": 3.9,
      "ecrit": "G = /dʒiː/ (gee) and J = /dʒeɪ/ (jay)."
     },
     {
      "qui": "marvette",
-     "dit": "double L, capital M, hyphen, apostrophe; @ = at,. = dot, _ = underscore.",
+     "dit": "double L, capital M, hyphen, apostrophe; @ means at. means dot, _ means underscore.",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "double L, capital M, hyphen, apostrophe; @ = at, . = dot, _ = underscore."
@@ -873,7 +884,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

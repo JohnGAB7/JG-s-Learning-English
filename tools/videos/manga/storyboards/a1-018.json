@@ -4,10 +4,10 @@
  "numero": 18,
  "titre": "Prepositions of time (at, on, in)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 504.0,
+ "duree_estimee_s": 507.0,
  "personnages_secondaires": {
-  "Ben": "?",
-  "Sarah": "?"
+  "Sarah": "voisine-tresses-pied",
+  "Ben": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -35,7 +35,7 @@
     },
     {
      "qui": "john",
-     "dit": "By the end of this video, you can say it right: on Monday",
+     "dit": "By the end of this video, you can say it right: on Monday.",
      "pose": "pouce",
      "duree": 5.6
     }
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Imagine a pyramid: at the top, the most exact time (at + a clock time); in the middle, a day (on); at the bottom, longer periods (in + month, season, year, century).",
+     "dit": "Imagine a pyramid: at the top, the most exact time (at plus a clock time); in the middle, a day (on); at the bottom, longer periods (in plus month, season, year, century).",
      "pose": "presente",
-     "duree": 13.7
+     "duree": 13.7,
+     "ecrit": "Imagine a pyramid: at the top, the most exact time (at + a clock time); in the middle, a day (on); at the bottom, longer periods (in + month, season, year, century)."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: at + clock time or exact moment or night or the weekend, on + day or date, in + month or season or year or the morning, Ø + this or next or last or every or today or tomorrow.",
+     "dit": "Look at the board. at plus clock time or exact moment or night or the weekend, on plus day or date, in plus month or season or year or the morning, Ø plus this or next or last or every or today or tomorrow.",
      "pose": "explique",
      "duree": 20.1,
-     "ecrit": "Here is the rule: at + clock time / exact moment / night / the weekend · on + day / date · in + month / season / year / the morning · Ø + this / next / last / every / today / tomorrow."
+     "ecrit": "Look at the board. at + clock time / exact moment / night / the weekend · on + day / date · in + month / season / year / the morning · Ø + this / next / last / every / today / tomorrow."
     }
    ],
    "ecran": {
@@ -77,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "at 7 o'clock, at half past six, at noon, at midnight, at lunchtime, at the moment at Christmas, at Easter, at the weekend on Monday, on Fridays, on my birthday, on Christmas Day on 5 May, on 21 March 2026 in June, in (the) winter, in 2025, in the 21st century",
+     "dit": "at 7 o'clock, at half past six, at noon, at midnight, at lunchtime, at the moment. at Christmas, at Easter, at the weekend. on Monday, on Fridays, on my birthday, on Christmas Day. on 5 May, on 21 March 2026. in June, in (the) winter, in 2025, in the 21st century.",
      "pose": "montre",
      "duree": 21.9
     }
@@ -246,9 +247,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Clock time → at.",
+     "dit": "Clock time, so at.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Clock time → at."
     }
    ],
    "ecran": {
@@ -267,9 +269,10 @@
     },
     {
      "qui": "john",
-     "dit": "Day → on.",
+     "dit": "Day, so on.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Day → on."
     }
    ],
    "ecran": {
@@ -288,9 +291,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Month → in.",
+     "dit": "Month, so in.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Month → in."
     }
    ],
    "ecran": {
@@ -485,16 +489,17 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: on Monday",
+     "dit": "Oops! Say: on Monday.",
      "pose": "montre",
      "duree": 1.7,
      "tampon": "OOPS!"
     },
     {
      "qui": "marvette",
-     "dit": "Day → on.",
+     "dit": "Day, so on.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Day → on."
     }
    ],
    "ecran": {
@@ -515,16 +520,17 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: in June",
+     "dit": "Oops! Say: in June.",
      "pose": "montre",
      "duree": 1.7,
      "tampon": "OOPS!"
     },
     {
      "qui": "marvette",
-     "dit": "Month → in.",
+     "dit": "Month, so in.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Month → in."
     }
    ],
    "ecran": {
@@ -545,16 +551,17 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: at 8 o'clock",
+     "dit": "Oops! Say: at 8 o'clock.",
      "pose": "montre",
      "duree": 2.1,
      "tampon": "OOPS!"
     },
     {
      "qui": "marvette",
-     "dit": "Clock time → at.",
+     "dit": "Clock time, so at.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Clock time → at."
     }
    ],
    "ecran": {
@@ -568,8 +575,8 @@
    "type": "dialogue",
    "decor": "Two colleagues in Brussels plan a meeting with a Canadian client.",
    "personnages": {
-    "Ben": "?",
-    "Sarah": "?"
+    "Sarah": "voisine-tresses-pied",
+    "Ben": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -632,6 +639,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Sarah": "voisine-tresses-pied",
+    "Ben": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -674,8 +685,14 @@
    "consigne": "Complete with at, on or in.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with at, on or in.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "blank 6.30",
+     "dit": "… 6.30",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -699,7 +716,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank Tuesday",
+     "dit": "… Tuesday",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -723,7 +740,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank October",
+     "dit": "… October",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -746,19 +763,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "at + clock time, exact moment, night, Christmas, the weekend (UK).",
+     "dit": "at plus clock time, exact moment, night, Christmas, the weekend (UK).",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "at + clock time, exact moment, night, Christmas, the weekend (UK)."
     },
     {
      "qui": "marvette",
-     "dit": "on + day, date, Monday morning, my birthday.",
+     "dit": "on plus day, date, Monday morning, my birthday.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "on + day, date, Monday morning, my birthday."
     },
     {
      "qui": "marvette",
-     "dit": "in + month, season, year, century, the morning or afternoon or evening.",
+     "dit": "in plus month, season, year, century, the morning or afternoon or evening.",
      "pose": "presente",
      "duree": 5.1,
      "ecrit": "in + month, season, year, century, the morning / afternoon / evening."
@@ -785,7 +804,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

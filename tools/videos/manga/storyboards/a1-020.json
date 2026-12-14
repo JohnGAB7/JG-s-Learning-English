@@ -4,10 +4,10 @@
  "numero": 20,
  "titre": "Numbers from 20 to 1,000",
  "etat": "brouillon-genere",
- "duree_estimee_s": 470.0,
+ "duree_estimee_s": 473.0,
  "personnages_secondaires": {
-  "Agent": "?",
-  "Client": "?"
+  "Agent": "responsable-pied",
+  "Client": "cliente-pied"
  },
  "pages": [
   {
@@ -35,7 +35,7 @@
     },
     {
      "qui": "john",
-     "dit": "By the end of this video, you can say it right: forty",
+     "dit": "By the end of this video, you can say it right: forty.",
      "pose": "pouce",
      "duree": 5.1
     }
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: twenty, thirty, forty, fifty…, twenty-one (hyphen), two hundred and fifty (UK), a thousand, 1,000 (comma), 2.5 = two point five.",
+     "dit": "Look at the board. twenty, thirty, forty, fifty…, twenty-one (hyphen), two hundred and fifty (UK), a thousand, 1,000 (comma), 2.5 means two point five.",
      "pose": "explique",
      "duree": 12.4,
-     "ecrit": "Here is the rule: twenty, thirty, forty, fifty… · twenty-one (hyphen) · two hundred and fifty (UK) · a thousand · 1,000 (comma) · 2.5 = two point five."
+     "ecrit": "Look at the board. twenty, thirty, forty, fifty… · twenty-one (hyphen) · two hundred and fifty (UK) · a thousand · 1,000 (comma) · 2.5 = two point five."
     }
    ],
    "ecran": {
@@ -77,10 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "thir-, like thirteen no u fif-, like fifteen",
+     "dit": "thir-, like thirteen. no u. fif-, like fifteen.",
      "pose": "montre",
      "duree": 3.4,
-     "ecrit": " thir-, like thirteen no u fif-, like fifteen "
+     "ecrit": " thir-, like thirteen. no u. fif-, like fifteen. "
     }
    ],
    "ecran": {
@@ -203,9 +203,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "In British English, put “and” between the hundreds and the rest: 250 = two hundred and fifty; 105 = a hundred and five. In American English, “and” is often left out: two hundred fifty.",
+     "dit": "In British English, put “and” between the hundreds and the rest: 250 means two hundred and fifty; 105 means a hundred and five. In American English, “and” is often left out: two hundred fifty.",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "In British English, put “and” between the hundreds and the rest: 250 = two hundred and fifty; 105 = a hundred and five. In American English, “and” is often left out: two hundred fifty."
     }
    ],
    "ecran": {
@@ -251,9 +252,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "In English, a comma separates thousands: 1,000, 2,500. Some languages write 1 000 or 1.000. English uses a point for decimals: 2.5, said “two point five”. After the point, say each digit: 3.75 = three point seven five.",
+     "dit": "In English, a comma separates thousands: 1,000, 2,500. Some languages write 1 000 or 1.000. English uses a point for decimals: 2.5, said “two point five”. After the point, say each digit: 3.75 means three point seven five.",
      "pose": "explique",
-     "duree": 16.3
+     "duree": 16.3,
+     "ecrit": "In English, a comma separates thousands: 1,000, 2,500. Some languages write 1 000 or 1.000. English uses a point for decimals: 2.5, said “two point five”. After the point, say each digit: 3.75 = three point seven five."
     },
     {
      "qui": "marvette",
@@ -272,7 +274,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Years up to 1999 are said in two pairs: 1985 = nineteen eighty-five; 1906 = nineteen oh six. Years 2000 to 2009 are “two thousand (and) + number”: 2005 = two thousand and five (UK) or two thousand five (US). From 2010, people mostly use pairs: 2026 = twenty twenty-six (you also hear “two thousand and twenty-six”).",
+     "dit": "Years up to 1999 are said in two pairs: 1985 means nineteen eighty-five; 1906 means nineteen oh six. Years 2000 to 2009 are “two thousand (and) plus number”: 2005 means two thousand and five (UK) or two thousand five (US). From 2010, people mostly use pairs: 2026 means twenty twenty-six (you also hear “two thousand and twenty-six”).",
      "pose": "explique",
      "duree": 24.4,
      "ecrit": "Years up to 1999 are said in two pairs: 1985 = nineteen eighty-five; 1906 = nineteen oh six. Years 2000 to 2009 are “two thousand (and) + number”: 2005 = two thousand and five (UK) / two thousand five (US). From 2010, people mostly use pairs: 2026 = twenty twenty-six (you also hear “two thousand and twenty-six”)."
@@ -379,7 +381,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In “two hundred and fifty”, “and” is very weak: →.",
+     "dit": "In “two hundred and fifty”, “and” is very weak:, so.",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "In “two hundred and fifty”, “and” is very weak: /ən/ → /tuː ˈhʌndrəd ən ˈfɪfti/."
@@ -539,7 +541,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: forty",
+     "dit": "Oops! Say: forty.",
      "pose": "montre",
      "duree": 1.3,
      "tampon": "OOPS!"
@@ -569,7 +571,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: twenty-one",
+     "dit": "Oops! Say: twenty-one.",
      "pose": "montre",
      "duree": 1.3,
      "tampon": "OOPS!"
@@ -599,7 +601,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: twenty-one",
+     "dit": "Oops! Say: twenty-one.",
      "pose": "montre",
      "duree": 1.3,
      "tampon": "OOPS!"
@@ -622,8 +624,8 @@
    "type": "dialogue",
    "decor": "In an estate agent's office in Liège, a client asks about a flat.",
    "personnages": {
-    "Agent": "?",
-    "Client": "?"
+    "Agent": "responsable-pied",
+    "Client": "cliente-pied"
    },
    "lignes": [
     {
@@ -693,6 +695,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Client": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -734,6 +740,12 @@
    "type": "a-toi",
    "consigne": "Write the number in letters.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the number in letters.",
+     "pose": "presente",
+     "duree": 3.0
+    },
     {
      "qui": "john",
      "dit": "40",
@@ -826,9 +838,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "1,000 (comma for thousands); 2.5 = two point five (point for decimals).",
+     "dit": "1,000 (comma for thousands); 2.5 means two point five (point for decimals).",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "1,000 (comma for thousands); 2.5 = two point five (point for decimals)."
     }
    ],
    "ecran": {
@@ -846,7 +859,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

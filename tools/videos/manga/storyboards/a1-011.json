@@ -4,10 +4,10 @@
  "numero": 11,
  "titre": "Articles: a, an, the",
  "etat": "brouillon-genere",
- "duree_estimee_s": 556.0,
+ "duree_estimee_s": 559.0,
  "personnages_secondaires": {
-  "Laura": "?",
-  "Yanis": "?"
+  "Yanis": "voisin-cles-pied",
+  "Laura": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: a + consonant sound, an + vowel sound, the = specific or known or unique, Ø = general idea (plural, uncountable), meals, languages, sports, at home, by bus.",
+     "dit": "Look at the board. a plus consonant sound, an plus vowel sound, the means specific or known or unique, Ø means general idea (plural, uncountable), meals, languages, sports, at home, by bus.",
      "pose": "explique",
      "duree": 15.0,
-     "ecrit": "Here is the rule: a + consonant sound · an + vowel sound · the = specific / known / unique · Ø = general idea (plural, uncountable), meals, languages, sports, at home, by bus."
+     "ecrit": "Look at the board. a + consonant sound · an + vowel sound · the = specific / known / unique · Ø = general idea (plural, uncountable), meals, languages, sports, at home, by bus."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "a book, a car, a house, a big apple a university, a European city, a one-way ticket an apple, an egg, an idea, an old man, an umbrella an hour, an honest person, an heir an MP, an X-ray, an FBI agent",
+     "dit": "a book, a car, a house, a big apple. a university, a European city, a one-way ticket. an apple, an egg, an idea, an old man, an umbrella. an hour, an honest person, an heir. an MP, an X-ray, an FBI agent.",
      "pose": "montre",
      "duree": 18.0
     }
@@ -123,7 +123,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Use “a or an” only before a singular countable noun. It has no plural: in the plural, use nothing or “some” (lesson 31): a book → books or some books.",
+     "dit": "Use “a or an” only before a singular countable noun. It has no plural: in the plural, use nothing or “some” (lesson 31): a book, so books or some books.",
      "pose": "explique",
      "duree": 12.9,
      "ecrit": "Use “a / an” only before a singular countable noun. It has no plural: in the plural, use nothing or “some” (lesson 31): a book → books / some books."
@@ -237,14 +237,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To choose, ask two questions. 1) Is it specific, known to both people, or unique? → the. 2) If not, is it a singular countable noun? → a or an. If not (plural or uncountable, in general) → no article.",
+     "dit": "To choose, ask two questions. 1) Is it specific, known to both people, or unique?, so the. 2) If not, is it a singular countable noun?, so a or an. If not (plural or uncountable, in general), so no article.",
      "pose": "explique",
      "duree": 17.1,
      "ecrit": "To choose, ask two questions. 1) Is it specific, known to both people, or unique? → the. 2) If not, is it a singular countable noun? → a / an. If not (plural or uncountable, in general) → no article."
     },
     {
      "qui": "marvette",
-     "dit": "“The” sounds like before a consonant sound (the book) and often before a vowel sound (the apple), but many speakers today say everywhere.",
+     "dit": "“The” sounds like ⟦ðə⟧ before a consonant sound (the book) and often before a vowel sound (the apple), but many speakers today say ⟦ðə⟧ everywhere.",
      "pose": "explique",
      "duree": 11.1,
      "ecrit": "“The” sounds like /ðə/ before a consonant sound (the book) and often /ði/ before a vowel sound (the apple), but many speakers today say /ðə/ everywhere."
@@ -308,9 +308,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "a = in each.",
+     "dit": "a means in each.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "a = in each."
     }
    ],
    "ecran": {
@@ -589,8 +590,8 @@
    "type": "dialogue",
    "decor": "Two friends look for a restaurant in the evening in Brussels.",
    "personnages": {
-    "Laura": "?",
-    "Yanis": "?"
+    "Yanis": "voisin-cles-pied",
+    "Laura": "responsable-pied"
    },
    "lignes": [
     {
@@ -653,6 +654,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Yanis": "voisin-cles-pied",
+    "Laura": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -695,8 +700,14 @@
    "consigne": "Complete with a or an.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a or an.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "blank orange",
+     "dit": "… orange",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -720,7 +731,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank hour",
+     "dit": "… hour",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -744,7 +755,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank university",
+     "dit": "… university",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
@@ -767,9 +778,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "a + consonant sound, an + vowel sound: a university, an hour.",
+     "dit": "a plus consonant sound, an plus vowel sound: a university, an hour.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "a + consonant sound, an + vowel sound: a university, an hour."
     },
     {
      "qui": "marvette",
@@ -806,7 +818,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

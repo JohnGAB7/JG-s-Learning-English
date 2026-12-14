@@ -4,10 +4,10 @@
  "numero": 16,
  "titre": "There is / there are",
  "etat": "brouillon-genere",
- "duree_estimee_s": 528.0,
+ "duree_estimee_s": 531.0,
  "personnages_secondaires": {
-  "Landlord": "?",
-  "Élodie": "?"
+  "Landlord": "voisin-chemise-jaune-pied",
+  "Élodie": "serveuse-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: There's + singular or uncountable, There are + plural, Is there…? or Are there any…?, There isn't or aren't (any), There's no….",
+     "dit": "Look at the board. There's plus singular or uncountable, There are plus plural, Is there…? or Are there any…?, There isn't or aren't (any), There's no….",
      "pose": "explique",
      "duree": 12.9,
-     "ecrit": "Here is the rule: There's + singular / uncountable · There are + plural · Is there…? / Are there any…? · There isn't / aren't (any) · There's no…."
+     "ecrit": "Look at the board. There's + singular / uncountable · There are + plural · Is there…? / Are there any…? · There isn't / aren't (any) · There's no…."
     }
    ],
    "ecran": {
@@ -126,7 +126,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Another very common way: “there's no” or “there are no” + noun, with no article: There's no bus today. There are no taxis. With “no”, the verb stays positive: never “there isn't no”.",
+     "dit": "Another very common way: “there's no” or “there are no” plus noun, with no article: There's no bus today. There are no taxis. With “no”, the verb stays positive: never “there isn't no”.",
      "pose": "explique",
      "duree": 14.1,
      "ecrit": "Another very common way: “there's no” / “there are no” + noun, with no article: There's no bus today. There are no taxis. With “no”, the verb stays positive: never “there isn't no”."
@@ -149,7 +149,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "To ask about quantity: How many + plural noun + are there? or How much + uncountable noun + is there? (lesson 30).",
+     "dit": "To ask about quantity: How many plus plural noun plus are there? or How much plus uncountable noun plus is there? (lesson 30).",
      "pose": "explique",
      "duree": 9.9,
      "ecrit": "To ask about quantity: How many + plural noun + are there? / How much + uncountable noun + is there? (lesson 30)."
@@ -199,9 +199,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Don't confuse “there are” and “they are” either: There are two parks in my town. They are big and green. And in writing: there (in that place), their (possessive), they're (= they are) sound the same (lesson 14).",
+     "dit": "Don't confuse “there are” and “they are” either: There are two parks in my town. They are big and green. And in writing: there (in that place), their (possessive), they're ( means they are) sound the same (lesson 14).",
      "pose": "explique",
-     "duree": 16.3
+     "duree": 16.3,
+     "ecrit": "Don't confuse “there are” and “they are” either: There are two parks in my town. They are big and green. And in writing: there (in that place), their (possessive), they're (= they are) sound the same (lesson 14)."
     }
    ],
    "ecran": {
@@ -311,9 +312,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Uncountable → is.",
+     "dit": "Uncountable, so is.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Uncountable → is."
     }
    ],
    "ecran": {
@@ -515,9 +517,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Plural → there are.",
+     "dit": "Plural, so there are.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Plural → there are."
     }
    ],
    "ecran": {
@@ -545,9 +548,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Uncountable → there is.",
+     "dit": "Uncountable, so there is.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Uncountable → there is."
     }
    ],
    "ecran": {
@@ -592,8 +596,8 @@
    "type": "dialogue",
    "decor": "A Belgian student who is new in Québec City visits a flat with the landlord.",
    "personnages": {
-    "Landlord": "?",
-    "Élodie": "?"
+    "Landlord": "voisin-chemise-jaune-pied",
+    "Élodie": "serveuse-pied"
    },
    "lignes": [
     {
@@ -663,6 +667,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Landlord": "voisin-chemise-jaune-pied",
+    "Élodie": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -705,8 +713,14 @@
    "consigne": "Complete with there's or there are.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with there's or there are.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "blank a bank next to the post office.",
+     "dit": "… a bank next to the post office.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -730,7 +744,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank five people in my family.",
+     "dit": "… five people in my family.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -754,7 +768,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank some water on the floor.",
+     "dit": "… some water on the floor.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -777,20 +791,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "There's + singular or uncountable; there are + plural.",
+     "dit": "There's plus singular or uncountable; there are plus plural.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "There's + singular or uncountable; there are + plural."
     },
     {
      "qui": "marvette",
-     "dit": "Negative: there isn't or aren't (any) or there's no or there are no + noun.",
+     "dit": "Negative: there isn't or aren't (any) or there's no or there are no plus noun.",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "Negative: there isn't / aren't (any) or there's no / there are no + noun."
     },
     {
      "qui": "marvette",
-     "dit": "Question: Is there…? Are there any…? → Yes, there is. or No, there aren't. How many… are there?",
+     "dit": "Question: Is there…? Are there any…?, so Yes, there is. or No, there aren't. How many… are there?",
      "pose": "presente",
      "duree": 7.7,
      "ecrit": "Question: Is there…? Are there any…? → Yes, there is. / No, there aren't. How many… are there?"
@@ -817,7 +832,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

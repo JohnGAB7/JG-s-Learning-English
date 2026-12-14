@@ -4,10 +4,10 @@
  "numero": 17,
  "titre": "Prepositions of place (in, on, under…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 526.0,
+ "duree_estimee_s": 530.0,
  "personnages_secondaires": {
-  "Eric": "?",
-  "Sandra": "?"
+  "Eric": "voisin-lunettes-pied",
+  "Sandra": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: in (inside, city, country), on (surface, bus, train), at (point, address, at home or work or school), under, next to, between, behind, in front of, opposite, near.",
+     "dit": "Look at the board. in (inside, city, country), on (surface, bus, train), at (point, address, at home or work or school), under, next to, between, behind, in front of, opposite, near.",
      "pose": "explique",
      "duree": 17.1,
-     "ecrit": "Here is the rule: in (inside, city, country) · on (surface, bus, train) · at (point, address, at home / work / school) · under · next to · between · behind · in front of · opposite · near."
+     "ecrit": "Look at the board. in (inside, city, country) · on (surface, bus, train) · at (point, address, at home / work / school) · under · next to · between · behind · in front of · opposite · near."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "in the kitchen, in a box, in Montréal, in Belgium, in the garden, in the car on the table, on the wall, on the floor, on page 12, on the river at the door, at the bus stop, at the station, at school, at a party, at 15 Rue Royale",
+     "dit": "in the kitchen, in a box, in Montréal, in Belgium, in the garden, in the car. on the table, on the wall, on the floor, on page 12, on the river. at the door, at the bus stop, at the station, at school, at a party, at 15 Rue Royale.",
      "pose": "montre",
      "duree": 21.4
     }
@@ -325,7 +325,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Short prepositions are weak in the sentence: at, from, to. “in” and “on” stay quite clear:,.",
+     "dit": "Short prepositions are weak in the sentence: at, from, to. “in” and “on” stay quite clear:.",
      "pose": "ecoute",
      "duree": 9.0,
      "ecrit": "Short prepositions are weak in the sentence: at /ət/, from /frəm/, to /tə/. “in” and “on” stay quite clear: /ɪn/, /ɒn/."
@@ -369,7 +369,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“opposite”: stress on the first syllable; the end is, not “-zite”.",
+     "dit": "“opposite”: stress on the first syllable; the end is ⟦zɪt⟧, not “-zite”.",
      "pose": "ecoute",
      "duree": 5.6,
      "ecrit": "“opposite” /ˈɒpəzɪt/: stress on the first syllable; the end is /zɪt/, not “-zite”."
@@ -590,8 +590,8 @@
    "type": "dialogue",
    "decor": "A flatmate in Douala looks for his things before he goes to work.",
    "personnages": {
-    "Eric": "?",
-    "Sandra": "?"
+    "Eric": "voisin-lunettes-pied",
+    "Sandra": "responsable-pied"
    },
    "lignes": [
     {
@@ -654,6 +654,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Eric": "voisin-lunettes-pied",
+    "Sandra": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -696,8 +700,14 @@
    "consigne": "Complete with in, on or at.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with in, on or at.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "The milk is blank the fridge.",
+     "dit": "The milk is … the fridge.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -721,7 +731,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "There's a clock blank the wall.",
+     "dit": "There's a clock … the wall.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -745,7 +755,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I'm waiting blank the bus stop.",
+     "dit": "I'm waiting … the bus stop.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -768,9 +778,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "in = inside, city, country; on = surface; at = exact point, address, place of activity.",
+     "dit": "in means inside, city, country; on means surface; at means exact point, address, place of activity.",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "in = inside, city, country; on = surface; at = exact point, address, place of activity."
     },
     {
      "qui": "marvette",
@@ -807,7 +818,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

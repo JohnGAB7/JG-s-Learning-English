@@ -4,10 +4,10 @@
  "numero": 13,
  "titre": "This, that, these, those",
  "etat": "brouillon-genere",
- "duree_estimee_s": 482.0,
+ "duree_estimee_s": 486.0,
  "personnages_secondaires": {
-  "Customer": "?",
-  "Seller": "?"
+  "Customer": "cliente-pied",
+  "Seller": "serveur-cafe-pied"
  },
  "pages": [
   {
@@ -35,7 +35,7 @@
     },
     {
      "qui": "john",
-     "dit": "By the end of this video, you can say it right: these books",
+     "dit": "By the end of this video, you can say it right: these books.",
      "pose": "pouce",
      "duree": 5.6
     }
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: this + singular or these + plural (near), that + singular or those + plural (far), this one or that one.",
+     "dit": "Look at the board. this plus singular or these plus plural (near), that plus singular or those plus plural (far), this one or that one.",
      "pose": "explique",
      "duree": 11.6,
-     "ecrit": "Here is the rule: this + singular / these + plural (near) · that + singular / those + plural (far) · this one / that one."
+     "ecrit": "Look at the board. this + singular / these + plural (near) · that + singular / those + plural (far) · this one / that one."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "that: that phone those: those shoes",
+     "dit": "that: that phone. those: those shoes.",
      "pose": "montre",
      "duree": 2.6
     }
@@ -447,7 +447,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: these books",
+     "dit": "Oops! Say: these books.",
      "pose": "montre",
      "duree": 1.7,
      "tampon": "OOPS!"
@@ -532,8 +532,8 @@
    "type": "dialogue",
    "decor": "At a market in Yaoundé, a customer buys fruit and fabric.",
    "personnages": {
-    "Customer": "?",
-    "Seller": "?"
+    "Customer": "cliente-pied",
+    "Seller": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -596,6 +596,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Customer": "cliente-pied",
+    "Seller": "serveur-cafe-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -638,8 +642,15 @@
    "consigne": "Complete as shown (near / far).",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete as shown (near or far).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Your turn. Complete as shown (near / far)."
+    },
+    {
      "qui": "john",
-     "dit": "blank book (near) is very interesting.",
+     "dit": "… book (near) is very interesting.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -663,7 +674,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank houses (far) are very old.",
+     "dit": "… houses (far) are very old.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -687,7 +698,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank glasses (near) are mine.",
+     "dit": "… glasses (near) are mine.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -710,16 +721,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "this or these = near; that or those = far.",
+     "dit": "this or these means near; that or those means far.",
      "pose": "presente",
      "duree": 4.3,
      "ecrit": "this / these = near; that / those = far."
     },
     {
      "qui": "marvette",
-     "dit": "this, that + singular (is); these, those + plural (are).",
+     "dit": "this, that plus singular (is); these, those plus plural (are).",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "this, that + singular (is); these, those + plural (are)."
     },
     {
      "qui": "marvette",
@@ -750,7 +762,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
