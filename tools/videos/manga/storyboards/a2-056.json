@@ -1,0 +1,819 @@
+{
+ "id": "a2-056",
+ "niveau": "A2",
+ "numero": 56,
+ "titre": "Should (giving advice)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 495.0,
+ "personnages_secondaires": {
+  "Inès": "?",
+  "Mariam": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Inès, a student in Brussels, can't sleep before her exams. She talks to her friend Mariam.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "You should to rest.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Should (giving advice).",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: You should rest.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Should (giving advice)",
+    "niveau": "A2",
+    "numero": 56
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Should” is a modal verb, like must and will: it never changes (no -s) and it is followed by the base verb without to.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: should or shouldn't + base verb, Should I + base …?, I (don't) think you should + base.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Here is the rule: should / shouldn't + base verb · Should I + base …? · I (don't) think you should + base."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "should / shouldn't + base verb · Should I + base …? · I (don't) think you should + base",
+    "titre": "The form"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You should rest. You shouldn't work so much. Should I call the doctor? What should we do? Should I go? — Yes, you should.",
+     "pose": "montre",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Pattern",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "positive",
+      "subject + should + base",
+      "You should rest."
+     ],
+     [
+      "negative",
+      "subject + shouldn't + base",
+      "You shouldn't work so much."
+     ],
+     [
+      "question",
+      "Should + subject + base?",
+      "Should I call the doctor?"
+     ],
+     [
+      "Wh- question",
+      "Wh- + should + subject + base?",
+      "What should we do?"
+     ],
+     [
+      "short answer",
+      "Yes, you should. / No, you shouldn't.",
+      "Should I go? — Yes, you should."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“You should + base” is the simplest way to give advice. To be more polite or less direct, add “I think” or “maybe”: “I think you should…”, “Maybe you should…”.",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "For negative advice, English prefers “I don't think you should…” to “I think you shouldn't…”, as with will (lesson 49).",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Giving advice",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To ask for someone's opinion, use “Should I…?” or “What or Where or When should I…?”. You can also ask “What do you think I should do?”.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "To ask for someone's opinion, use “Should I…?” or “What / Where / When should I…?”. You can also ask “What do you think I should do?”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be careful: in “What do you think I should do?”, the word order after “do you think” is like a statement: I should do, not “should I do”.",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "Asking for advice",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Should” is advice: you can choose. “Must” and “have to” are obligation (lesson 54). Compare: “You should wear a coat” (it's a good idea, it's cold) and “You must wear a helmet” (it's the rule).",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Ought to” means almost the same as should, but it is less common and a bit more formal: “You ought to apologise”. “You'd better + base” is stronger: if you don't do it, there will be a problem.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Should, must or have to?",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Strength",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "should",
+       "advice",
+       "You should see a doctor."
+      ],
+      [
+       "ought to",
+       "advice (more formal, less common)",
+       "You ought to see a doctor."
+      ],
+      [
+       "had better ('d better)",
+       "strong advice, or there's a problem",
+       "You'd better see a doctor before it gets worse."
+      ],
+      [
+       "must / have to",
+       "obligation",
+       "You must / have to see a doctor to get a certificate."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Should” also expresses what is right or correct: a moral opinion or a criticism. It can also show a logical expectation: what will probably happen if everything is normal.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The fixed phrase “If I were you, I'd…” is another very common way to give advice; you will study its grammar at B1.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Should for what is right or expected",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You look tired. You should go to bed early.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Simple advice.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "You look tired. You should go to bed early.",
+    "note": "Simple advice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I think you should talk to your manager.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Softer advice.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I think you should talk to your manager.",
+    "note": "Softer advice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't think you should buy that car. It's too old.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative advice: I don't think + should.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "I don't think you should buy that car. It's too old.",
+    "note": "Negative advice: I don't think + should."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“should” is: the l is silent, and the vowel is short as in “book”. Weak form:.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“should” is /ʃʊd/: the l is silent, and the vowel is short as in “book”. Weak form: /ʃəd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“should” is /ʃʊd/: the l is silent, and the vowel is short as in “book”. Weak form: /ʃəd/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“shouldn't” is: two syllables, a light t.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“shouldn't” is /ˈʃʊdnt/: two syllables, a light t."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“shouldn't” is /ˈʃʊdnt/: two syllables, a light t."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“could”, “would” and “should” all rhyme:,, (the l is never pronounced).",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“could”, “would” and “should” all rhyme: /kʊd/, /wʊd/, /ʃʊd/ (the l is never pronounced)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“could”, “would” and “should” all rhyme: /kʊd/, /wʊd/, /ʃʊd/ (the l is never pronounced)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "advice. Can I give you some advice?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "advice means an opinion about what someone should do (uncountable).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "advice",
+    "exemple": "Can I give you some advice?",
+    "sens": "an opinion about what someone should do (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "advise. The doctor advised me to rest.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "advise means to tell someone what you think they should do.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "advise",
+    "exemple": "The doctor advised me to rest.",
+    "sens": "to tell someone what you think they should do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "suggest. I suggest taking the train.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "suggest means to give an idea for someone to think about.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "suggest",
+    "exemple": "I suggest taking the train.",
+    "sens": "to give an idea for someone to think about"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "idea. That's a good idea.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "idea means a thought or plan.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "idea",
+    "exemple": "That's a good idea.",
+    "sens": "a thought or plan"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "rest. You should rest this afternoon.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "rest means to relax, sleep or stop working; a time of relaxing.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "mot": "rest",
+    "exemple": "You should rest this afternoon.",
+    "sens": "to relax, sleep or stop working; a time of relaxing"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You should to rest.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You should rest.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No to after should.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "You should to rest.",
+    "juste": "You should rest.",
+    "pourquoi": "No to after should."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He shoulds study more.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He should study more.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "should never takes -s.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He shoulds study more.",
+    "juste": "He should study more.",
+    "pourquoi": "should never takes -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do I should call her?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Should I call her?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question: Should + subject, no do.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Do I should call her?",
+    "juste": "Should I call her?",
+    "pourquoi": "Question: Should + subject, no do."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Inès, a student in Brussels, can't sleep before her exams. She talks to her friend Mariam.",
+   "personnages": {
+    "Inès": "?",
+    "Mariam": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Inès",
+     "dit": "I can't sleep at all. My exams start next week. What should I do?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Asking for advice."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "First, you shouldn't drink coffee after four o'clock.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Negative advice."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Oh. I drink three cups in the evening!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Surprise."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "That's too much. And I think you should turn off your phone an hour before bed.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Softer advice with I think."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Should I study at night when it's quiet?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Yes / no question with should."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "No, I don't think you should. Your brain needs rest. Study in the morning.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "I don't think you should."
+    },
+    {
+     "qui": "Inès",
+     "dit": "OK. Maybe I should go for a walk every day too.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Maybe I should = a gentle idea."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Great idea! And if you still can't sleep, you should see a doctor.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Advice for the future."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Inès",
+     "dit": "I can't sleep at all. My exams start next week. What should I do?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Mariam",
+     "dit": "First, you shouldn't drink coffee after four o'clock.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Inès",
+     "dit": "Oh. I drink three cups in the evening!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Mariam",
+     "dit": "That's too much. And I think you should turn off your phone an hour before bed.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with should or shouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You have a fever. You blank go to work today.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: shouldn't.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You have a fever. You ___ go to work today.",
+    "reponse": "shouldn't",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with should or shouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's very cold. You blank wear a warm jacket.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: should.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It's very cold. You ___ wear a warm jacket.",
+    "reponse": "should",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with should or shouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You blank eat so much sugar. It's bad for your teeth.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: shouldn't.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You ___ eat so much sugar. It's bad for your teeth.",
+    "reponse": "shouldn't",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "should or shouldn't + base verb = advice.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "should / shouldn't + base verb = advice."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Questions: Should I…? or What should I do? (no do).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Questions: Should I…? / What should I do? (no do)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "More polite: I think you should… or Maybe you should…; negative: I don't think you should…",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "More polite: I think you should… / Maybe you should…; negative: I don't think you should…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "should = advice (a choice); must or have to = obligation.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "should = advice (a choice); must / have to = obligation."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "should / shouldn't + base verb = advice.",
+     "Questions: Should I…? / What should I do? (no do).",
+     "More polite: I think you should… / Maybe you should…; negative: I don't think you should…",
+     "should = advice (a choice); must / have to = obligation."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-056/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-056/"
+}

@@ -1,0 +1,845 @@
+{
+ "id": "a2-053",
+ "niveau": "A2",
+ "numero": 53,
+ "titre": "Just, already, yet",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 466.0,
+ "personnages_secondaires": {
+  "Awa": "?",
+  "Hugo": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "The day before moving house in Lyon, Awa and her partner Hugo check their to-do list.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I come from finishing my work.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Just, already, yet.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've just finished my work.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Just, already, yet",
+    "niveau": "A2",
+    "numero": 53
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Just” shows that an action happened a very short time ago. It goes between have or has and the past participle.",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "“Just” shows that an action happened a very short time ago. It goes between have / has and the past participle."
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: have or has + just or already + past participle, haven't + past participle … yet, Have … + past participle … yet?.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Here is the rule: have / has + just / already + past participle · haven't + past participle … yet · Have … + past participle … yet?."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "have / has + just / already + past participle · haven't + past participle … yet · Have … + past participle … yet?",
+    "titre": "Just: a very short time ago"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is it done? I expect it. Not done, but I will do it. No, but soon. We are waiting for it.",
+     "pose": "montre",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Type of sentence",
+     "Example",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "question",
+      "Have you done your homework yet?",
+      "Is it done? I expect it."
+     ],
+     [
+      "negative",
+      "I haven't done it yet.",
+      "Not done, but I will do it."
+     ],
+     [
+      "short answer",
+      "Not yet.",
+      "No, but soon."
+     ],
+     [
+      "question",
+      "Has the parcel arrived yet?",
+      "We are waiting for it."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Already” shows that an action is finished, often sooner than expected. In positive sentences it goes between have or has and the past participle; it can also go at the end for emphasis.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "“Already” shows that an action is finished, often sooner than expected. In positive sentences it goes between have / has and the past participle; it can also go at the end for emphasis."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a question, “already” shows surprise: “Have you already finished?” (That was quick!).",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Already: sooner than expected",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Yet” goes at the end of the sentence. In a question, it asks if something expected has happened. In a negative, it means the action has not happened, but we expect it to happen.",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "We do not use it in simple positive sentences with this meaning. A typical short answer is “Not yet.”",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Yet: in questions and negatives",
+    "tableau": {
+     "entetes": [
+      "Type of sentence",
+      "Example",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "question",
+       "Have you done your homework yet?",
+       "Is it done? I expect it."
+      ],
+      [
+       "negative",
+       "I haven't done it yet.",
+       "Not done, but I will do it."
+      ],
+      [
+       "short answer",
+       "Not yet.",
+       "No, but soon."
+      ],
+      [
+       "question",
+       "Has the parcel arrived yet?",
+       "We are waiting for it."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Just and already: between the helper verb and the past participle (middle of the sentence). Yet: at the end of the sentence.",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Still” can be added to show impatience: “I still haven't received my visa” (I expected it before now). It goes before haven't or hasn't.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "“Still” can be added to show impatience: “I still haven't received my visa” (I expected it before now). It goes before haven't / hasn't."
+    }
+   ],
+   "ecran": {
+    "titre": "Positions: a summary",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "Sentence",
+      "Position"
+     ],
+     "lignes": [
+      [
+       "just",
+       "He has just called.",
+       "have + just + participle"
+      ],
+      [
+       "already",
+       "They've already left.",
+       "have + already + participle"
+      ],
+      [
+       "yet (question)",
+       "Have they left yet?",
+       "end of sentence"
+      ],
+      [
+       "yet (negative)",
+       "They haven't left yet.",
+       "end of sentence"
+      ],
+      [
+       "still",
+       "They still haven't left.",
+       "before haven't"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In American English, people very often use the past simple with just, already and yet: “I just ate”, “Did you eat yet?”, “I already told him”. This is correct in the USA and in English-speaking Canada.",
+     "pose": "explique",
+     "duree": 15.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "In British English, the present perfect is still the norm: “I've just eaten”, “Have you eaten yet?”. This site uses the British form, but you should understand both.",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "American English: the past simple",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've just finished my report.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "A few minutes ago.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I've just finished my report.",
+    "note": "A few minutes ago."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's just left the office.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "She isn't here now — you missed her.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "She's just left the office.",
+    "note": "She isn't here now — you missed her."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The bus has just arrived. Let's run!",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Result: we must hurry.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The bus has just arrived. Let's run!",
+    "note": "Result: we must hurry."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“just” is: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen.",
+     "pose": "ecoute",
+     "duree": 10.7,
+     "ecrit": "“just” is /dʒʌst/: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen /aɪv dʒʌs ˈsiːn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“just” is /dʒʌst/: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen /aɪv dʒʌs ˈsiːn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“already” is: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“already” is /ɔːlˈredi/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“already” is /ɔːlˈredi/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“yet” is, with the y sound of “yes”. Do not say “jet”.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“yet” is /jet/, with the y sound of “yes”. Do not say “jet” /dʒet/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“yet” is /jet/, with the y sound of “yes”. Do not say “jet” /dʒet/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "just. I've just woken up.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "just means a very short time ago.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "just",
+    "exemple": "I've just woken up.",
+    "sens": "a very short time ago"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "already. They've already left.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "already means before now, or sooner than expected.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "already",
+    "exemple": "They've already left.",
+    "sens": "before now, or sooner than expected"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "yet. Has she replied yet?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "yet means until now (in questions and negatives).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "yet",
+    "exemple": "Has she replied yet?",
+    "sens": "until now (in questions and negatives)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "still. I still haven't paid.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "still means continuing until now, often longer than expected.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "still",
+    "exemple": "I still haven't paid.",
+    "sens": "continuing until now, often longer than expected"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "pack. Have you packed your suitcase?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "pack means to put things in a bag or box.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "pack",
+    "exemple": "Have you packed your suitcase?",
+    "sens": "to put things in a bag or box"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I come from finishing my work.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've just finished my work.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a very recent action: have just + past participle.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I come from finishing my work.",
+    "juste": "I've just finished my work.",
+    "pourquoi": "For a very recent action: have just + past participle."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I've finished already my homework.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've already finished my homework.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "already goes between have and the participle (or at the end).",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "I've finished already my homework.",
+    "juste": "I've already finished my homework.",
+    "pourquoi": "already goes between have and the participle (or at the end)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I haven't yet finished.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I haven't finished yet.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "yet usually goes at the end (the middle position is very formal).",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "I haven't yet finished.",
+    "juste": "I haven't finished yet.",
+    "pourquoi": "yet usually goes at the end (the middle position is very formal)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "The day before moving house in Lyon, Awa and her partner Hugo check their to-do list.",
+   "personnages": {
+    "Awa": "?",
+    "Hugo": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Awa",
+     "dit": "Have you called the moving company yet?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "yet in a question."
+    },
+    {
+     "qui": "Hugo",
+     "dit": "Yes, I've just called them. They're coming at eight tomorrow.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "just = a moment ago."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Great. I've already packed the kitchen.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "already = done, early."
+    },
+    {
+     "qui": "Hugo",
+     "dit": "Already? That was fast! Have you packed the books yet?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Surprise, then a yet question."
+    },
+    {
+     "qui": "Awa",
+     "dit": "No, not yet. I haven't found enough boxes.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Not yet."
+    },
+    {
+     "qui": "Hugo",
+     "dit": "I've just bought ten more. They're in the car.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Recent action with a result now."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Perfect. Oh, and we still haven't told the bank our new address.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "still haven't = impatience."
+    },
+    {
+     "qui": "Hugo",
+     "dit": "Don't worry, I'll do it online tonight.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "will for an instant decision."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Awa",
+     "dit": "Have you called the moving company yet?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Hugo",
+     "dit": "Yes, I've just called them. They're coming at eight tomorrow.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Awa",
+     "dit": "Great. I've already packed the kitchen.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Hugo",
+     "dit": "Already? That was fast! Have you packed the books yet?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with just, already or yet.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have you finished blank?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: yet.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Have you finished ___?",
+    "reponse": "yet",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with just, already or yet.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've blank eaten, thanks. I'm not hungry.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: already.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've ___ eaten, thanks. I'm not hungry.",
+    "reponse": "already",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with just, already or yet.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's blank gone out. You missed her by one minute.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: just.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She's ___ gone out. You missed her by one minute.",
+    "reponse": "just",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "have just + past participle = a very short time ago (I've just arrived).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "already (sooner than expected): between have and the participle, in positive sentences.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "yet at the end: questions and negatives; Not yet.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "still + haven't = not yet, and I'm impatient.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "have just + past participle = a very short time ago (I've just arrived).",
+     "already (sooner than expected): between have and the participle, in positive sentences.",
+     "yet at the end: questions and negatives; Not yet.",
+     "still + haven't = not yet, and I'm impatient."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-053/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-053/"
+}

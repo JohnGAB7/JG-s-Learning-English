@@ -1,0 +1,821 @@
+{
+ "id": "a2-060",
+ "niveau": "A2",
+ "numero": 60,
+ "titre": "Something, anything, nothing, someone…",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 449.0,
+ "personnages_secondaires": {
+  "Inès": "?",
+  "Marco": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two colleagues arrive for a meeting at a company's offices in Lausanne.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I don't know nothing.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Something, anything, nothing, someone….",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I don't know anything. or I know nothing.",
+     "pose": "pouce",
+     "duree": 8.1,
+     "ecrit": "By the end of this video, you can say it right: I don't know anything. / I know nothing."
+    }
+   ],
+   "ecran": {
+    "titre": "Something, anything, nothing, someone…",
+    "niveau": "A2",
+    "numero": 60
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Combine some-, any-, no-, every- with -thing (a thing), -one or -body (a person) and -where (a place). “-one” and “-body” mean exactly the same; “-body” is a little more informal.",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: some- (positive, offers), any- (negatives, questions; “it doesn't matter which” in positives), no- + positive verb, every- + singular verb, something + adjective or else or to + verb.",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "Here is the rule: some- (positive, offers) · any- (negatives, questions; “it doesn't matter which” in positives) · no- + positive verb · every- + singular verb · something + adjective / else / to + verb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "some- (positive, offers) · any- (negatives, questions; “it doesn't matter which” in positives) · no- + positive verb · every- + singular verb · something + adjective / else / to + verb",
+    "titre": "The table of words"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "somewhere anywhere nowhere everywhere",
+     "pose": "montre",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "",
+     "-thing (thing)",
+     "-one / -body (person)",
+     "-where (place)"
+    ],
+    "lignes": [
+     [
+      "some-",
+      "something",
+      "someone / somebody",
+      "somewhere"
+     ],
+     [
+      "any-",
+      "anything",
+      "anyone / anybody",
+      "anywhere"
+     ],
+     [
+      "no-",
+      "nothing",
+      "no one / nobody",
+      "nowhere"
+     ],
+     [
+      "every-",
+      "everything",
+      "everyone / everybody",
+      "everywhere"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “some-” in positive sentences: There's someone at the door. I want to eat something. Also use it in questions when you offer or ask for something and expect “yes”: Would you like something to drink? Can someone help me?",
+     "pose": "explique",
+     "duree": 17.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “any-” in negative sentences (with not or n't) and in most questions: I can't see anything. Is anyone there? Did you go anywhere at the weekend?",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Use “any-” in negative sentences (with not / n't) and in most questions: I can't see anything. Is anyone there? Did you go anywhere at the weekend?"
+    }
+   ],
+   "ecran": {
+    "titre": "Some- or any-?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Nothing, no one, nobody, nowhere” already have a negative meaning. So the verb stays POSITIVE: I know nothing. Nobody called. Never say “I don't know nothing”: in standard English, two negatives are wrong.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "So there are two ways to say the same thing: I can't see anything (more common in speaking) or I can see nothing (stronger, more written). As the subject of a sentence, only no- is possible: Nobody knows (never “Anybody doesn't know”).",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "So there are two ways to say the same thing: I can't see anything (more common in speaking) / I can see nothing (stronger, more written). As the subject of a sentence, only no- is possible: Nobody knows (never “Anybody doesn't know”)."
+    }
+   ],
+   "ecran": {
+    "titre": "No- and double negatives",
+    "tableau": {
+     "entetes": [
+      "Meaning",
+      "With any- + not",
+      "With no-"
+     ],
+     "lignes": [
+      [
+       "zero things seen",
+       "I can't see anything.",
+       "I can see nothing."
+      ],
+      [
+       "zero people here",
+       "There isn't anyone.",
+       "There's no one. / There's nobody."
+      ],
+      [
+       "zero places to go",
+       "We aren't going anywhere.",
+       "We're going nowhere."
+      ],
+      [
+       "zero people know (subject)",
+       "—",
+       "Nobody knows. / No one knows."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a positive sentence, “any-” means “it doesn't matter which thing or person or place”: You can sit anywhere. Anyone can learn English.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "In a positive sentence, “any-” means “it doesn't matter which thing / person / place”: You can sit anywhere. Anyone can learn English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Every-” means “all”: everything, everyone, everywhere. Be careful: everyone or everybody takes a SINGULAR verb, even if the meaning is plural: Everyone is here.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "“Every-” means “all”: everything, everyone, everywhere. Be careful: everyone / everybody takes a SINGULAR verb, even if the meaning is plural: Everyone is here."
+    }
+   ],
+   "ecran": {
+    "titre": "Any- in positive sentences: “it doesn't matter which”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The adjective goes AFTER these words, not before: something interesting, nothing new, somewhere warm. No “of”: don't say “something of interesting”.",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Else” means “other” or “more”, and also goes after: someone else, anything else?, everywhere else.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Adjectives, else, and the pronouns after",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got something for you.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive: some-.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got something for you.",
+    "note": "Positive: some-."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you like something to eat?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "An offer: some-.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you like something to eat?",
+    "note": "An offer: some-."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't know anyone in this city.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: any-.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I don't know anyone in this city.",
+    "note": "Negative: any-."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“some-” sounds like (like “sum”): something, someone.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“some-” sounds like /ˈsʌm/ (like “sum”): something /ˈsʌmθɪŋ/, someone /ˈsʌmwʌn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“some-” sounds like /ˈsʌm/ (like “sum”): something /ˈsʌmθɪŋ/, someone /ˈsʌmwʌn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“any-” sounds like: anything.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "“any-” sounds like /ˈeni/: anything /ˈeniθɪŋ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“any-” sounds like /ˈeni/: anything /ˈeniθɪŋ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“nothing”: the o sounds like as in “mother”, not like “no”. But “nobody” starts like “no”.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "“nothing” /ˈnʌθɪŋ/: the o sounds like /ʌ/ as in “mother”, not like “no”. But “nobody” /ˈnəʊbədi/ starts like “no”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“nothing” /ˈnʌθɪŋ/: the o sounds like /ʌ/ as in “mother”, not like “no”. But “nobody” /ˈnəʊbədi/ starts like “no”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "something. I've got something to tell you.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "something means a thing that you don't name exactly.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "something",
+    "exemple": "I've got something to tell you.",
+    "sens": "a thing that you don't name exactly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "anything. Do you need anything?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "anything means any thing (in questions and negatives).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "anything",
+    "exemple": "Do you need anything?",
+    "sens": "any thing (in questions and negatives)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "nothing. There's nothing in the box.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "nothing means not anything.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "nothing",
+    "exemple": "There's nothing in the box.",
+    "sens": "not anything"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "someone. Someone is calling you.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "someone means a person you don't name.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "someone",
+    "exemple": "Someone is calling you.",
+    "sens": "a person you don't name"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "nobody. Nobody answered the phone.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "nobody means no person.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "nobody",
+    "exemple": "Nobody answered the phone.",
+    "sens": "no person"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't know nothing.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't know anything. or I know nothing.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: I don't know anything. / I know nothing.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No double negatives.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I don't know nothing.",
+    "juste": "I don't know anything. / I know nothing.",
+    "pourquoi": "No double negatives."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Nobody don't know.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Nobody knows.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No- + positive verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Nobody don't know.",
+    "juste": "Nobody knows.",
+    "pourquoi": "No- + positive verb."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Everyone are here.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Everyone is here.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Every- + singular verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Everyone are here.",
+    "juste": "Everyone is here.",
+    "pourquoi": "Every- + singular verb."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two colleagues arrive for a meeting at a company's offices in Lausanne.",
+   "personnages": {
+    "Inès": "?",
+    "Marco": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Inès",
+     "dit": "Hello? Is anyone here? The room is empty.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Question: anyone."
+    },
+    {
+     "qui": "Marco",
+     "dit": "No, nobody's here. Maybe the meeting is somewhere else.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "nobody + positive verb; somewhere else."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Did someone send an email about it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "someone: she expects yes."
+    },
+    {
+     "qui": "Marco",
+     "dit": "Let me check… No, there's nothing in my inbox.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "nothing."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Look, there's something on the table. It's a note.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Positive: something."
+    },
+    {
+     "qui": "Marco",
+     "dit": "It says: “Everyone is in room 4B. Coffee for everybody!”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Everyone + is."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Great! I didn't have anything for breakfast.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Negative: anything."
+    },
+    {
+     "qui": "Marco",
+     "dit": "Me neither. Let's go. I hope there's something to eat too!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "something + to + verb."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Inès",
+     "dit": "Hello? Is anyone here? The room is empty.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Marco",
+     "dit": "No, nobody's here. Maybe the meeting is somewhere else.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Inès",
+     "dit": "Did someone send an email about it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Marco",
+     "dit": "Let me check… No, there's nothing in my inbox.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with something, anything, someone or anyone.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There's blank at the door.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: someone.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "There's ___ at the door.",
+    "reponse": "someone",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with something, anything, someone or anyone.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I didn't buy blank at the market.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: anything.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I didn't buy ___ at the market.",
+    "reponse": "anything",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with something, anything, someone or anyone.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would you like blank to drink?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: something.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Would you like ___ to drink?",
+    "reponse": "something",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "some- (positive, offers), any- (negatives, questions), no- (positive verb), every- (all).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "No double negatives: I don't know anything or I know nothing.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "No double negatives: I don't know anything / I know nothing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative subject: Nobody knows, Nothing happened.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective, else or to + verb after: something new, someone else, nothing to do.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "some- (positive, offers), any- (negatives, questions), no- (positive verb), every- (all).",
+     "No double negatives: I don't know anything / I know nothing.",
+     "Negative subject: Nobody knows, Nothing happened.",
+     "Adjective, else or to + verb after: something new, someone else, nothing to do."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-060/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-060/"
+}

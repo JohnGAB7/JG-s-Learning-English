@@ -1,0 +1,897 @@
+{
+ "id": "a2-059",
+ "niveau": "A2",
+ "numero": 59,
+ "titre": "Uncountable nouns",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 496.0,
+ "personnages_secondaires": {
+  "Employee": "?",
+  "Grace": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A Cameroonian student arrives at Brussels Airport and speaks to someone at the information desk.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Thanks for the informations.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Uncountable nouns.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Thanks for the information.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Uncountable nouns",
+    "niveau": "A2",
+    "numero": 59
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An uncountable noun is a substance, a mass or an abstract idea that we don't count: water, rice, music, happiness. In English, it follows four rules.",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: uncountable: no a or an, no -s, singular verb, some or much or a little + noun, a piece of or a cup of or a slice of + noun.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Here is the rule: uncountable: no a / an, no -s, singular verb · some / much / a little + noun · a piece of / a cup of / a slice of + noun."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "uncountable: no a / an, no -s, singular verb · some / much / a little + noun · a piece of / a cup of / a slice of + noun",
+    "titre": "The grammar rules"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "an information, two informations many advices, a few advices The furnitures are new. How many luggages have you got?",
+     "pose": "montre",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Possible",
+     "Not possible"
+    ],
+    "lignes": [
+     [
+      "some information, any information",
+      "an information, two informations"
+     ],
+     [
+      "much advice, a lot of advice, a little advice",
+      "many advices, a few advices"
+     ],
+     [
+      "The furniture is new.",
+      "The furnitures are new."
+     ],
+     [
+      "How much luggage have you got?",
+      "How many luggages have you got?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These nouns are uncountable in English, but countable in many other languages. Learn them one by one: no logical rule explains them.",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Because “weather” is uncountable, don't say “a beautiful weather” or “What a beautiful weather!”. Say “beautiful weather” and “What beautiful weather!”. In the same way: “Good news!” (no a).",
+     "pose": "reflechi",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "The trap nouns",
+    "tableau": {
+     "entetes": [
+      "Uncountable noun",
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "information",
+       "facts about something",
+       "Thanks for the information."
+      ],
+      [
+       "advice",
+       "an opinion about what someone should do",
+       "Can you give me some advice?"
+      ],
+      [
+       "news",
+       "new information about events",
+       "The news is on at eight."
+      ],
+      [
+       "furniture",
+       "chairs, tables, beds…",
+       "We need some new furniture."
+      ],
+      [
+       "luggage / baggage",
+       "bags and suitcases for a trip",
+       "How much luggage do you have?"
+      ],
+      [
+       "homework",
+       "school work you do at home",
+       "I've got a lot of homework."
+      ],
+      [
+       "work",
+       "the activity of working (but a job = a position)",
+       "I've got too much work."
+      ],
+      [
+       "travel",
+       "travelling in general",
+       "Travel is expensive."
+      ],
+      [
+       "accommodation",
+       "a place to live or stay",
+       "We're looking for accommodation."
+      ],
+      [
+       "equipment",
+       "the things you need for an activity",
+       "The equipment is new."
+      ],
+      [
+       "progress",
+       "improvement",
+       "You're making good progress."
+      ],
+      [
+       "weather",
+       "sun, rain, wind, temperature",
+       "What lovely weather!"
+      ],
+      [
+       "hair",
+       "what grows on your head",
+       "Her hair is long."
+      ],
+      [
+       "bread, toast",
+       "food made from flour",
+       "Two slices of toast, please."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To talk about one unit or an exact quantity, add a countable noun + of: a piece of advice, two pieces of furniture, a piece of information.",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "For food and drink, use the container or the shape: a cup of tea, a glass of water, a bottle of milk, a slice of bread, a loaf of bread (a whole one), a bar of chocolate, a kilo of rice, a bowl of soup, a can of cola (US) or a tin of tomatoes (UK).",
+     "pose": "explique",
+     "duree": 24.0,
+     "ecrit": "For food and drink, use the container or the shape: a cup of tea, a glass of water, a bottle of milk, a slice of bread, a loaf of bread (a whole one), a bar of chocolate, a kilo of rice, a bowl of soup, a can of cola (US) / a tin of tomatoes (UK)."
+    }
+   ],
+   "ecran": {
+    "titre": "Counting an uncountable noun",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some nouns are uncountable with one meaning and countable with another. The meaning changes, sometimes a lot.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a café, people also say “a coffee, two teas, three beers” for cups or glasses.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Nouns with two uses",
+    "tableau": {
+     "entetes": [
+      "Uncountable",
+      "Countable"
+     ],
+     "lignes": [
+      [
+       "coffee (the drink)",
+       "a coffee (a cup of coffee)"
+      ],
+      [
+       "chicken (the meat)",
+       "a chicken (the whole animal)"
+      ],
+      [
+       "glass (the material)",
+       "a glass (for drinking); glasses (for your eyes)"
+      ],
+      [
+       "paper (the material)",
+       "a paper (a newspaper; a scientific article)"
+      ],
+      [
+       "time (minutes, hours)",
+       "a time (an occasion): three times"
+      ],
+      [
+       "room (space)",
+       "a room (part of a building)"
+      ],
+      [
+       "hair (all of it)",
+       "a hair (one single hair)"
+      ],
+      [
+       "experience (knowledge from doing things)",
+       "an experience (something that happened to you)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Often English has another, countable word for one unit. This is the most natural solution when you want to count.",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "work → a job, a task; travel → a trip, a journey; luggage → a suitcase, a bag; furniture → a chair, a table; advice → a tip, a suggestion; money → a coin, a note (US: a bill).",
+     "pose": "explique",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "titre": "Countable alternatives",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let me give you a piece of advice.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "One unit of advice.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Let me give you a piece of advice.",
+    "note": "One unit of advice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can I have a glass of water, please?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Container + of.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Can I have a glass of water, please?",
+    "note": "Container + of."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We bought two loaves of bread.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "loaf → loaves.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We bought two loaves of bread.",
+    "note": "loaf → loaves."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“advice” (noun, unvoiced s) and “advise” (verb, voiced z): the last sound changes the word.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“advice” /ədˈvaɪs/ (noun, unvoiced s) and “advise” /ədˈvaɪz/ (verb, voiced z): the last sound changes the word."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“advice” /ədˈvaɪs/ (noun, unvoiced s) and “advise” /ədˈvaɪz/ (verb, voiced z): the last sound changes the word."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“furniture”: stress on the first syllable; the t sounds like.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“furniture” /ˈfɜːnɪtʃə/: stress on the first syllable; the t sounds like /tʃ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“furniture” /ˈfɜːnɪtʃə/: stress on the first syllable; the t sounds like /tʃ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“luggage”: the end sounds like (as in “village”).",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“luggage” /ˈlʌɡɪdʒ/: the end sounds like /ɪdʒ/ (as in “village”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“luggage” /ˈlʌɡɪdʒ/: the end sounds like /ɪdʒ/ (as in “village”)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "information. I need some information.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "information means facts about something.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "mot": "information",
+    "exemple": "I need some information.",
+    "sens": "facts about something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "advice. Can I give you some advice?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "advice means an opinion about what someone should do.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "advice",
+    "exemple": "Can I give you some advice?",
+    "sens": "an opinion about what someone should do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "news. I've got some good news!",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "news means new information about something that happened.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "news",
+    "exemple": "I've got some good news!",
+    "sens": "new information about something that happened"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "furniture. This furniture is from IKEA.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "furniture means chairs, tables, beds and similar things.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "furniture",
+    "exemple": "This furniture is from IKEA.",
+    "sens": "chairs, tables, beds and similar things"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "luggage. Don't leave your luggage here.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "luggage means the bags you take on a trip.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "luggage",
+    "exemple": "Don't leave your luggage here.",
+    "sens": "the bags you take on a trip"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Thanks for the informations.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Thanks for the information.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Information is uncountable: no -s.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Thanks for the informations.",
+    "juste": "Thanks for the information.",
+    "pourquoi": "Information is uncountable: no -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you give me an advice?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you give me some advice? or a piece of advice?",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: Can you give me some advice? / a piece of advice?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Advice is uncountable: no an.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Can you give me an advice?",
+    "juste": "Can you give me some advice? / a piece of advice?",
+    "pourquoi": "Advice is uncountable: no an."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The news are bad.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The news is bad.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "News takes a singular verb.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "The news are bad.",
+    "juste": "The news is bad.",
+    "pourquoi": "News takes a singular verb."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A Cameroonian student arrives at Brussels Airport and speaks to someone at the information desk.",
+   "personnages": {
+    "Employee": "?",
+    "Grace": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Grace",
+     "dit": "Excuse me, can you give me some information about buses to the city centre?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "some information: no -s."
+    },
+    {
+     "qui": "Employee",
+     "dit": "Of course. The train is faster, but the bus is cheaper. How much luggage have you got?",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "How much + luggage."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Two big suitcases and a backpack.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Countable: suitcases."
+    },
+    {
+     "qui": "Employee",
+     "dit": "Then my advice is to take the train. There isn't much room on the bus.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "room = space (uncountable)."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Thanks for the advice. Is there any accommodation for students near the university?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "accommodation: uncountable."
+    },
+    {
+     "qui": "Employee",
+     "dit": "Yes, there's a student residence. Here's a leaflet with all the information.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "all the information."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Great news! And the weather? Is it always this cold?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "No a before news or weather."
+    },
+    {
+     "qui": "Employee",
+     "dit": "Not always. But buy a warm coat. Welcome to Belgium, and good luck with your studies!",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "A friendly ending."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Grace",
+     "dit": "Excuse me, can you give me some information about buses to the city centre?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Employee",
+     "dit": "Of course. The train is faster, but the bus is cheaper. How much luggage have you got?",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    },
+    {
+     "qui": "Grace",
+     "dit": "Two big suitcases and a backpack.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Employee",
+     "dit": "Then my advice is to take the train. There isn't much room on the bus.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "advice",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: U.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "advice",
+    "reponse": "U",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "suitcase",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: C.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "suitcase",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "furniture",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: U.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "furniture",
+    "reponse": "U",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Uncountable: no a or an, no -s, singular verb (The news is…).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Uncountable: no a / an, no -s, singular verb (The news is…)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traps: information, advice, news, furniture, luggage, homework, work, travel, accommodation, progress, weather, hair.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "To count: a piece of advice, a cup of tea, a slice of bread, a loaf of bread.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two uses: coffee or a coffee, time or three times, room or a room.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Two uses: coffee / a coffee, time / three times, room / a room."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Uncountable: no a / an, no -s, singular verb (The news is…).",
+     "Traps: information, advice, news, furniture, luggage, homework, work, travel, accommodation, progress, weather, hair.",
+     "To count: a piece of advice, a cup of tea, a slice of bread, a loaf of bread.",
+     "Two uses: coffee / a coffee, time / three times, room / a room."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-059/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-059/"
+}
