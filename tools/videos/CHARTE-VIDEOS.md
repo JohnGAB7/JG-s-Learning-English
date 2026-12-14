@@ -30,11 +30,12 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 - Look propre aux vidéos d'anglais (JG, 14/12/2026) : John en veste et cravate appartient déjà aux vidéos de statistiques d'Actu-Basics ; dans les vidéos d'anglais, John garde son visage mais change de look. Planche reçue de JG le 14/12/2026 et découpée en 12 sprites (`assets/personnages/manga/`, voir son README) : sweat à capuche ouvert vert tilleul sur t-shirt blanc, jean sarcelle foncé, baskets blanches, casque audio autour du cou, petit badge or en forme de bulle de dialogue ; jamais de veste ni de cravate.
 - Planches reçues de JG le 14/12/2026 « pour Marvette et autres », découpées dans `assets/personnages/manga/` : une présentatrice de cours d'anglais (chemise sarcelle), la même femme en scientifique (blouse de labo), et une femme polyvalente (gilet jaune : étudiante, commerçante, entretien, micro). Décision de JG (14/12/2026) : **Marvette** est la présentatrice en chemise sarcelle et, quand le thème s'y prête, la même femme en blouse de scientifique ; elle co-anime avec John. Rôle de la femme en gilet jaune : apprenante des situations de la vie courante (proposition, prénom à choisir).
 - Aucun nouveau personnage principal sans demande de JG.
-- Rôles proposés, en attente de confirmation de JG : John professeur, Lina apprenante.
+- Rôles : John professeur, Marvette co-animatrice. Apprenante (femme en gilet jaune) : **Kemi**, prénom choisi par Claude à la demande de JG (« donne le prénom que tu veux », 14/12/2026).
 
 ## 4. Prénoms (JG, 14/12/2026)
 
 - Les personnages secondaires peuvent porter les prénoms des inscrits de la newsletter : **prénom seul**, jamais de nom de famille, de ville, de métier ni aucun détail de leur profil, toujours mêlés à d'autres prénoms. Exception décidée par JG le 14/12/2026 : Marvette peut apparaître en scientifique. La liste des inscrits n'entre jamais dans ce dépôt.
+- Mise en œuvre (JG, 14/12/2026 : « mettre les prénoms de toutes les personnes de Grandir chaque jour ») : dans les vidéos seulement, quelques prénoms des dialogues des leçons sont remplacés par les prénoms des inscrits (`prenoms_video` dans `tools/videos/manga/casting.json`), chacun dans trois à cinq vidéos, au milieu d'une centaine d'autres prénoms. Rien ne signale qui est inscrit. Les leçons du site gardent leurs prénoms. Les surnoms ne sont pas utilisés.
 - Rien de personnel sur JG dans les vidéos.
 
 ## 5. Images, personnages et mini-vidéos (JG, 14/12/2026)
@@ -42,6 +43,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 - Claude ne dessine ni personnages, ni décors, ni objets. Quand il en faut pour rendre une vidéo plus vivante, Claude les demande à JG, exactement comme le projet Actu-Basics : un prompt ChatGPT complet par image, prêt à coller tel quel, un bloc par image, jamais de gabarit à compléter.
 - Les mini-vidéos animées (ouvertures, transitions) se demandent aussi à JG, avec un prompt complet et l'image de départ.
 - Les images sont demandées avant de construire la vidéo. Le moteur les détoure sans les retoucher. Nombres, phrases, flèches et schémas restent dessinés par le moteur. Jamais de logo dessiné par une IA.
+- Images Pixabay (JG, 14/12/2026) : Pixabay est une source d'images autorisée, comme dans Actu-Basics. On cherche d'abord sur Pixabay (illustrations et images vectorielles de préférence, accordées au style manga), et on ne demande une image ChatGPT à JG que si rien ne convient. Recherche : `render-videos.yml` avec `parts=pixabay` (le seul workflow que Claude lance), candidats poussés sur la branche `ref`, image retenue copiée dans `assets/` avec sa provenance (page, auteur, licence). La clé est le secret GitHub `PIXABAY_API_KEY` de ce dépôt, jamais écrite dans un fichier ni dans un message ; JG l'ajoute dans les réglages du dépôt (même clé que celle d'Actu-Basics, un secret ne se partage pas entre dépôts). Jamais de logo ni de marque reconnaissable.
 
 ## 6. Voix et langue
 
@@ -49,6 +51,8 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
+
+- Animations vectorielles (JG, 14/12/2026 : « mettre de la vectorisation comme les grandes chaînes YouTube si nécessaire ») : quand cela aide à comprendre, les éléments se tracent trait par trait avec une pointe de crayon (cadre de la règle au tableau, filet des tableaux, soulignement des exemples, cercle autour de la correction). Formules, tableaux et figures restent dessinés par le moteur, nets, dans un style propre à JG's Learning English, sans copier l'apparence d'une autre chaîne ; jamais par simple décoration.
 
 - Rendu sur GitHub Actions avec `.github/workflows/render-videos.yml`, jamais en local. C'est le seul workflow que Claude lance.
 - Chaque vidéo reste un brouillon tant que JG ne l'a pas validée. La publication est faite par JG.
@@ -70,7 +74,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 Animateurs, dans toutes les vidéos : **John** (professeur, sweat vert tilleul, `john-*`) et **Marvette** (co-animatrice, chemise sarcelle `presentatrice-*`, ou blouse de scientifique `scientifique-*` quand le thème s'y prête).
 
-Apprenante des situations : la femme en gilet jaune (`polyvalente-*` : étudiante, commerçante, entretien, micro), prénom à choisir par JG.
+Apprenante des situations : la femme en gilet jaune (`polyvalente-*` : étudiante, commerçante, entretien, micro), **Kemi** (14/12/2026).
 
 Personnages secondaires (planches de JG du 14/12/2026 ; poses en pied découpées, bustes et expressions disponibles sur les planches dans `assets/personnages/manga/sources/`, à découper au besoin) :
 
