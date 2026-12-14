@@ -370,15 +370,20 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     box = (40, 120, 1880, 1010)
     panel(d, box, C["white"])
     d.text((80, 140), page.get("decor", ""), font=font("sans_i", 32), fill=C["teal2"])
-    # same two characters, same sides, on every dialogue and shadowing page
+    # same characters, same places, on every dialogue and shadowing page (two to four people)
     cast = page.get("personnages") or {}
     names = list(cast) or list(dict.fromkeys(l["qui"] for l in page["lignes"]))
-    names = names[:2]
+    group = {n: n.split(" and ") for n in names if " and " in n and all(p in names for p in n.split(" and "))}
+    shown = [n for n in names if n not in group][:4]
+    h = 620 if len(shown) <= 2 else 560
+    slots = [200, 1680] if len(shown) <= 2 else [120 + k * (1640 // (len(shown) - 1)) for k in range(len(shown))]
     pos = {}
-    for k, n in enumerate(names):
-        sp = sprite(cast.get(n) or mapping.get(n, PLACEHOLDER[k % len(PLACEHOLDER)]), 620)
-        x = 200 if k == 0 else 1880 - 200 - sp.width
-        active = page["lignes"][li]["qui"] == n
+    speaking = page["lignes"][li]["qui"]
+    for k, n in enumerate(shown):
+        sp = sprite(cast.get(n) or mapping.get(n, PLACEHOLDER[k % len(PLACEHOLDER)]), h)
+        x = slots[k] if (len(shown) > 2 or k == 0) else slots[k] - sp.width
+        x = max(60, min(x - (sp.width // 2 if len(shown) > 2 else 0), 1860 - sp.width))
+        active = speaking == n or n in group.get(speaking, [])
         bob = int(4 * math.sin(t * 7)) if active and lt[li][0] <= t <= lt[li][1] else 0
         if not active:
             a = np.array(sp)
@@ -386,6 +391,8 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
             sp = Image.fromarray(a)
         im.alpha_composite(sp, (x, 1000 - sp.height + bob))
         pos[n] = (x + sp.width // 2, 1000 - sp.height)
+    for g, parts in group.items():
+        pos[g] = (sum(pos[p][0] for p in parts) // len(parts), min(pos[p][1] for p in parts))
     cur = page["lignes"][li]
     cx = pos.get(cur["qui"], (960, 400))[0]
     bx0 = 120 if cx < 960 else 820
