@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "work, so worked, watch, so watched, clean, so cleaned. live, so lived, like, so liked, dance, so danced. study, so studied, try, so tried, carry, so carried. play, so played, enjoy, so enjoyed, stay, so stayed. stop, so stopped, plan, so planned, prefer, so preferred.",
+     "dit": "Work, so worked, watch, so watched, clean, so cleaned. live, so lived, like, so liked, dance, so danced. study, so studied, try, so tried, carry, so carried. play, so played, enjoy, so enjoyed, stay, so stayed. stop, so stopped, plan, so planned, prefer, so preferred.",
      "pose": "montre",
      "duree": 19.3,
      "ecrit": "work → worked, watch → watched, clean → cleaned. live → lived, like → liked, dance → danced. study → studied, try → tried, carry → carried. play → played, enjoy → enjoyed, stay → stayed. stop → stopped, plan → planned, prefer → preferred."
@@ -434,15 +434,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "yesterday. I called my sister yesterday.",
+     "dit": "Yesterday. I called my sister yesterday.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "yesterday. I called my sister yesterday."
     },
     {
      "qui": "marvette",
-     "dit": "yesterday means the day before today.",
+     "dit": "Yesterday means the day before today.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "yesterday means the day before today."
     }
    ],
    "ecran": {
@@ -456,15 +458,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "ago. We moved here three years ago.",
+     "dit": "Ago. We moved here three years ago.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "ago. We moved here three years ago."
     },
     {
      "qui": "marvette",
-     "dit": "ago means before now (it comes after the time period).",
+     "dit": "Ago means before now (it comes after the time period).",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "ago means before now (it comes after the time period)."
     }
    ],
    "ecran": {
@@ -478,15 +482,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "last. I travelled a lot last year.",
+     "dit": "Last. I travelled a lot last year.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "last. I travelled a lot last year."
     },
     {
      "qui": "marvette",
-     "dit": "last means the one before this one (last week, last year).",
+     "dit": "Last means the one before this one (last week, last year).",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "last means the one before this one (last week, last year)."
     }
    ],
    "ecran": {
@@ -500,15 +506,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "arrive. The train arrived late.",
+     "dit": "Arrive. The train arrived late.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "arrive. The train arrived late."
     },
     {
      "qui": "marvette",
-     "dit": "arrive means to reach a place.",
+     "dit": "Arrive means to reach a place.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "arrive means to reach a place."
     }
    ],
    "ecran": {
@@ -522,15 +530,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "decide. She decided to learn English.",
+     "dit": "Decide. She decided to learn English.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "decide. She decided to learn English."
     },
     {
      "qui": "marvette",
-     "dit": "decide means to choose to do something.",
+     "dit": "Decide means to choose to do something.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "decide means to choose to do something."
     }
    ],
    "ecran": {
@@ -752,14 +762,15 @@
     },
     {
      "qui": "john",
-     "dit": "play",
+     "dit": "Play",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "play",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: played.",
+     "dit": "The answer is “played”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -776,14 +787,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "study",
+     "dit": "Study",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "study",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: studied.",
+     "dit": "The answer is “studied”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -800,14 +812,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "live",
+     "dit": "Live",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "live",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: lived.",
+     "dit": "The answer is “lived”.",
      "pose": "pouce",
      "duree": 1.7
     }

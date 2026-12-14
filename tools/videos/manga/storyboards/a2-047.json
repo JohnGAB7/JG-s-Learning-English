@@ -77,9 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "the tallest. the nicest. the biggest. the happiest. the newest.",
+     "dit": "The tallest. the nicest. the biggest. the happiest. the newest.",
      "pose": "montre",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "the tallest. the nicest. the biggest. the happiest. the newest."
     }
    ],
    "ecran": {
@@ -255,7 +256,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "high, so the highest.",
+     "dit": "High, so the highest.",
      "pose": "presente",
      "duree": 1.7,
      "ecrit": "high → the highest."
@@ -277,7 +278,7 @@
     },
     {
      "qui": "john",
-     "dit": "busy, so the busiest.",
+     "dit": "Busy, so the busiest.",
      "pose": "presente",
      "duree": 1.7,
      "ecrit": "busy → the busiest."
@@ -299,7 +300,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "beautiful: long, so the most.",
+     "dit": "Beautiful: long, so the most.",
      "pose": "presente",
      "duree": 2.1,
      "ecrit": "beautiful: long → the most."
@@ -381,15 +382,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "famous. It's the most famous square in Brussels.",
+     "dit": "Famous. It's the most famous square in Brussels.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "famous. It's the most famous square in Brussels."
     },
     {
      "qui": "marvette",
-     "dit": "famous means known by many people.",
+     "dit": "Famous means known by many people.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "famous means known by many people."
     }
    ],
    "ecran": {
@@ -403,15 +406,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "popular. Football is the most popular sport here.",
+     "dit": "Popular. Football is the most popular sport here.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "popular. Football is the most popular sport here."
     },
     {
      "qui": "marvette",
-     "dit": "popular means liked by many people.",
+     "dit": "Popular means liked by many people.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "popular means liked by many people."
     }
    ],
    "ecran": {
@@ -425,15 +430,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "high. It's the highest mountain in the country.",
+     "dit": "High. It's the highest mountain in the country.",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "high. It's the highest mountain in the country."
     },
     {
      "qui": "marvette",
-     "dit": "high means a long way from the ground; tall.",
+     "dit": "High means a long way from the ground; tall.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "high means a long way from the ground; tall."
     }
    ],
    "ecran": {
@@ -447,15 +454,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "long. The Nile is one of the longest rivers in the world.",
+     "dit": "Long. The Nile is one of the longest rivers in the world.",
      "pose": "explique",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "long. The Nile is one of the longest rivers in the world."
     },
     {
      "qui": "marvette",
-     "dit": "long means having a big distance from one end to the other.",
+     "dit": "Long means having a big distance from one end to the other.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "long means having a big distance from one end to the other."
     }
    ],
    "ecran": {
@@ -469,15 +478,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "dangerous. It's the most dangerous road in the region.",
+     "dit": "Dangerous. It's the most dangerous road in the region.",
      "pose": "explique",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "dangerous. It's the most dangerous road in the region."
     },
     {
      "qui": "marvette",
-     "dit": "dangerous means able to hurt you.",
+     "dit": "Dangerous means able to hurt you.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "dangerous means able to hurt you."
     }
    ],
    "ecran": {
@@ -565,7 +576,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "good, so the best; and in plus group.",
+     "dit": "Good, so the best; and in plus group.",
      "pose": "presente",
      "duree": 3.4,
      "ecrit": "good → the best; and in + group."
@@ -699,14 +710,15 @@
     },
     {
      "qui": "john",
-     "dit": "cheap",
+     "dit": "Cheap",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "cheap",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: the cheapest.",
+     "dit": "The answer is “the cheapest”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -723,14 +735,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "big",
+     "dit": "Big",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "big",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: the biggest.",
+     "dit": "The answer is “the biggest”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -747,14 +760,15 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "funny",
+     "dit": "Funny",
      "pose": "reflechi",
      "duree": 0.4,
+     "ecrit": "funny",
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: the funniest.",
+     "dit": "The answer is “the funniest”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -783,7 +797,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "in plus place or group (in the world, in my class); of plus period or list (of the year, of the three).",
+     "dit": "In plus place or group (in the world, in my class); of plus period or list (of the year, of the three).",
      "pose": "presente",
      "duree": 9.4,
      "ecrit": "in + place or group (in the world, in my class); of + period or list (of the year, of the three)."
