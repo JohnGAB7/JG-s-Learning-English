@@ -39,3 +39,11 @@ JG's request (2026-11-14): the website must replace email lessons, so every less
 ## Check
 Run `python3 tools/validate_lessons.py <first> <last>` from the repo root until it prints "no errors" for your range. Do **not** run tools/build.py, do not edit any other file, do not commit.
 - **Pas d'abréviations** (JG, 2026-11-16) : jamais *sb, sth, qqn, qqch* ; écrire *someone, something, quelqu’un, quelque chose*.
+
+## Enrichment blocks (JG, 2026-12-14, inspired by his tutor's lessons) — optional, being rolled out to A1 and A2
+- `echauffement`: 3–6 warm-up questions to talk about yourself before the grammar (shown at the top).
+- `mots_pieges`: [[word from `mots`, trap note]] — stress, false friend, wrong form; shown under the word.
+- `mission`: {`situation`, `phrases`: 4–8 [english sentence, translation (fr) / short note (en)], `consignes`: 3–5 precise instructions} — a real-life speaking task.
+- `je_sais`: 3–6 "I can…" statements, shown as a self-check grid (Not yet / Almost / Yes).
+- `devoir`: one short homework (about 10 minutes).
+Pilot: A1-006.

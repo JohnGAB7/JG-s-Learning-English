@@ -140,6 +140,18 @@
 .exercise{border:1px solid var(--line);border-top:3px solid var(--ws);border-radius:var(--radius);padding:16px 20px;margin:16px 0;background:var(--surface)}
 .exercise h3{margin:0 0 6px}
 .lesson-takeaway ul{margin:8px 0 0}
+/* Enrichment blocks (JG, 2026-12-14): warm-up, word traps, speaking mission, self-check, homework */
+.warmup,.mission{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--ws,var(--gold));border-radius:var(--radius);padding:16px 22px;margin:20px 0 28px}
+.warmup h2{margin-top:0}
+.warmup ol,.mission ul{margin:8px 0 0}
+.word-trap{display:inline-block;margin-top:4px;font-size:.86em;color:var(--muted);line-height:1.4}
+.self-check{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-m);font-size:.95rem}
+.self-check th,.self-check td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.self-check td.can-box{text-align:center;width:64px}
+@media (max-width:560px){.self-check{font-size:.88rem}.self-check th:not(:first-child){font-size:.72rem}.self-check td.can-box{width:40px;padding:8px 2px}}
+.self-check input{width:20px;height:20px;accent-color:var(--teal)}
+.homework{border:1px dashed var(--line);border-radius:var(--radius);padding:14px 20px;margin:20px 0}
+.homework p{margin:6px 0 0}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mistakes .wrong{color:#E59A8C}}
 :root[data-theme=dark] .mistakes .wrong{color:#E59A8C}
 
