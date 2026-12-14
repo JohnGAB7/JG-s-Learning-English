@@ -39,6 +39,8 @@ Mise en scène (JG, 14/12/2026, 12 h 43 et 12 h 46 : « il faut être très mét
 - Aucun nouveau personnage principal sans demande de JG.
 - Rôles : John professeur, Marvette co-animatrice. Apprenante (femme en gilet jaune) : **Kemi**, prénom choisi par Claude à la demande de JG (« donne le prénom que tu veux », 14/12/2026).
 
+Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, sprites `john-*`) ou sweat bleu avec casque cuivré (sprites `john-bleu-*`, mêmes 12 poses). Une vidéo garde une seule tenue du début à la fin : clé `"tenues": {"john": "bleu"}` du storyboard ; sans cette clé, la tenue verte.
+
 ## 4. Prénoms (JG, 14/12/2026)
 
 - Les personnages secondaires peuvent porter les prénoms des inscrits de la newsletter : **prénom seul**, jamais de nom de famille, de ville, de métier ni aucun détail de leur profil, toujours mêlés à d'autres prénoms. Exception décidée par JG le 14/12/2026 : Marvette peut apparaître en scientifique. La liste des inscrits n'entre jamais dans ce dépôt.
