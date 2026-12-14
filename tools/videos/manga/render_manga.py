@@ -233,10 +233,14 @@ def piece(text: str, t: float, span: tuple, limit: int = 78) -> str:
     return cs[-1]
 
 
+TENUE: dict = {}          # outfit per host for this video, storyboard "tenues": {"john": "bleu"} -> john-bleu-* sprites
+
+
 def host_sprite(who: str, pose: str) -> str:
     pose = POSES.get(who, {}).get(pose, pose)
-    name = PREFIX[who] + pose
-    return name if (SPRITES / f"{name}.png").is_file() else PREFIX[who] + ("neutre" if who != "apprenante" else "explique")
+    pre = PREFIX[who] + (TENUE[who] + "-" if TENUE.get(who) else "")
+    name = pre + pose
+    return name if (SPRITES / f"{name}.png").is_file() else pre + ("neutre" if who != "apprenante" else "explique")
 
 
 def voice_of(who: str, mapping: dict | None = None) -> str:
@@ -744,6 +748,7 @@ def main() -> None:
     mapping = {n: s for n, s in sb.get("personnages_secondaires", {}).items() if s != "?"}
     global _debit
     _debit = DEBIT.get(sb["niveau"], 0.9)
+    TENUE.update(sb.get("tenues", {}))
 
     # 1. voice and timing: one clip per line, then its pause, then a short gap
     timeline, audio, subs, t = [], [], [], 0.0

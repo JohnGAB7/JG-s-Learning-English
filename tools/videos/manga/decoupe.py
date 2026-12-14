@@ -29,6 +29,12 @@ SHEETS = {
         "john-reflechi", "john-explique", "john-montre", "john-pouce", "john-ecoute",
         "john-salue", "john-presente",
     ],
+    # JG, 2026-12-14, 13:03: John's second outfit (blue hoodie, copper headphones), same 12 poses in the same order
+    "planche-john-bleu": [
+        "john-bleu-neutre", "john-bleu-surprise", "john-bleu-rire", "john-bleu-gene", "john-bleu-determine",
+        "john-bleu-reflechi", "john-bleu-explique", "john-bleu-montre", "john-bleu-pouce", "john-bleu-ecoute",
+        "john-bleu-salue", "john-bleu-presente",
+    ],
     # JG, 2026-12-14: English presenter (teal shirt), same face as the scientist sheet
     "planche-presentatrice": [
         ("presentatrice-pied", (20, 5, 300, 1020)), ("presentatrice-neutre", (332, 10, 594, 337)),
