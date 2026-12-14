@@ -4,7 +4,7 @@
  "numero": 90,
  "titre": "A2 review and check",
  "etat": "brouillon-genere",
- "duree_estimee_s": 495.0,
+ "duree_estimee_s": 660.0,
  "personnages_secondaires": {
   "Mrs Tremblay": "voisine-ainee-pied",
   "Malik": "serveur-cafe-pied"
@@ -270,6 +270,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We're going to visit my aunt this summer.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Plan: going to.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We're going to visit my aunt this summer.",
+    "note": "Plan: going to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The phone is ringing. I'll answer it.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Decision now: will.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The phone is ringing. I'll answer it.",
+    "note": "Decision now: will."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm seeing the dentist tomorrow at nine.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Arrangement: present continuous.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm seeing the dentist tomorrow at nine.",
+    "note": "Arrangement: present continuous."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -281,10 +344,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Was. Were. Have in I've.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "ecrit": "Your turn. Repeat after me: Was. Were. Have  in I've.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -303,10 +367,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Gonna.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -328,11 +392,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "-ed endings: /t/ (worked), /d/ (played), /ɪd/ only after t or d (wanted)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Comparatives: than is weak: bigger than me sounds like “bigger thən me”.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "Comparatives: than is weak /ðən/: bigger than me sounds like “bigger thən me”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Comparatives: than is weak /ðən/: bigger than me sounds like “bigger thən me”."
    }
   },
   {
@@ -456,6 +542,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Improve. My listening has improved a lot.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "improve. My listening has improved a lot."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Improve means get better.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "improve means get better."
+    }
+   ],
+   "ecran": {
+    "mot": "improve",
+    "exemple": "My listening has improved a lot.",
+    "sens": "get better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Goal. My goal is to reach B1 by June.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "goal. My goal is to reach B1 by June."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Goal means something you want to achieve.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "goal means something you want to achieve."
+    }
+   ],
+   "ecran": {
+    "mot": "goal",
+    "exemple": "My goal is to reach B1 by June.",
+    "sens": "something you want to achieve"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confident. I feel more confident when I speak now.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "confident. I feel more confident when I speak now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confident means sure of your abilities.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "confident means sure of your abilities."
+    }
+   ],
+   "ecran": {
+    "mot": "confident",
+    "exemple": "I feel more confident when I speak now.",
+    "sens": "sure of your abilities"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Remember. Do you remember the irregular verbs?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "remember. Do you remember the irregular verbs?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remember means keep something in your memory.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "remember means keep something in your memory."
+    }
+   ],
+   "ecran": {
+    "mot": "remember",
+    "exemple": "Do you remember the irregular verbs?",
+    "sens": "keep something in your memory"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Check. Check your answers at the end.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "check. Check your answers at the end."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check means look again to see if something is correct.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "check means look again to see if something is correct."
+    }
+   ],
+   "ecran": {
+    "mot": "check",
+    "exemple": "Check your answers at the end.",
+    "sens": "look again to see if something is correct"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -544,6 +750,67 @@
     "juste": "She is taller than me.",
     "pourquoi": "Short adjective: -er (lesson 46).",
     "aide_fr": "Adjectif court : -er (leçon 46)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's enough big.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's big enough.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enough after the adjective (lesson 48).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "enough after the adjective (lesson 48)."
+    }
+   ],
+   "ecran": {
+    "faux": "It's enough big.",
+    "juste": "It's big enough.",
+    "pourquoi": "enough after the adjective (lesson 48).",
+    "aide_fr": "enough après l'adjectif (leçon 48)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You don't have to smoke here. (forbidden)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You mustn't smoke here.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Forbidden: mustn't (lesson 55).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "You don't have to smoke here. (forbidden)",
+    "juste": "You mustn't smoke here.",
+    "pourquoi": "Forbidden: mustn't (lesson 55).",
+    "aide_fr": "Interdiction : mustn't (leçon 55)."
    }
   },
   {
@@ -734,6 +1001,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Choose will, going to or the present continuous.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose will, going to or the present continuous.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the black clouds! It (will rain or is going to rain).",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "Look at the black clouds! It (will rain / is going to rain).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is going to rain”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Look at the black clouds! It (will rain / is going to rain).",
+    "reponse": "is going to rain",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose will, going to or the present continuous.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“The phone's ringing.” “I (will answer or am answering) it.”",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "“The phone's ringing.” “I (will answer / am answering) it.”",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will answer”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“The phone's ringing.” “I (will answer / am answering) it.”",
+    "reponse": "will answer",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose will, going to or the present continuous.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I (meet or am meeting) the doctor at ten tomorrow.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "I (meet / am meeting) the doctor at ten tomorrow.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am meeting”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I (meet / am meeting) the doctor at ten tomorrow.",
+    "reponse": "am meeting",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -778,21 +1126,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -802,7 +1150,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-090/",
     "logo": true
    }
   }
@@ -810,8 +1157,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-090/"
 }

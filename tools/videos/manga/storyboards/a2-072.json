@@ -4,7 +4,7 @@
  "numero": 72,
  "titre": "Common phrasal verbs (get up, turn on…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 474.0,
+ "duree_estimee_s": 638.0,
  "personnages_secondaires": {
   "Maya": "cliente-pied",
   "Jérémy": "etudiant-pied"
@@ -333,6 +333,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can you turn on the light?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Turn on means start.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "turn on = start."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can you turn on the light?",
+    "note": "turn on = start."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Put on your coat. It's cold.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Put on means wear.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "put on = wear."
+    }
+   ],
+   "ecran": {
+    "phrase": "Put on your coat. It's cold.",
+    "note": "put on = wear."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I threw away the old newspapers.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Throw away means put in the bin.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "throw away = put in the bin."
+    }
+   ],
+   "ecran": {
+    "phrase": "I threw away the old newspapers.",
+    "note": "throw away = put in the bin."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -343,10 +409,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Get UP. Turn it OFF. Come BACK.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.1,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -364,10 +430,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Tur-ni-ton. Pi-ki-tup.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -386,14 +452,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Way-kup.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "wake up /weɪk ʌp/: the k joins the u: “way-kup”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Look after ⟦lʊk ˈɑːftə⟧: stress on af-; in American English the r is pronounced.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "look after /lʊk ˈɑːftə/: stress on af-; in American English the r is pronounced."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "look after /lʊk ˈɑːftə/: stress on af-; in American English the r is pronounced."
    }
   },
   {
@@ -517,6 +605,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take off. Please take off your shoes in the house.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "take off. Please take off your shoes in the house."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take off means remove clothes.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "take off means remove clothes."
+    }
+   ],
+   "ecran": {
+    "mot": "take off",
+    "exemple": "Please take off your shoes in the house.",
+    "sens": "remove clothes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pick up. Can you pick up the paper on the floor?",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "pick up. Can you pick up the paper on the floor?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pick up means take something from a surface.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "pick up means take something from a surface."
+    }
+   ],
+   "ecran": {
+    "mot": "pick up",
+    "exemple": "Can you pick up the paper on the floor?",
+    "sens": "take something from a surface"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look for. She is looking for a new job.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "look for. She is looking for a new job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look for means try to find.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "look for means try to find."
+    }
+   ],
+   "ecran": {
+    "mot": "look for",
+    "exemple": "She is looking for a new job.",
+    "sens": "try to find"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look after. Who looks after your dog when you travel?",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "look after. Who looks after your dog when you travel?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look after means take care of.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "look after means take care of."
+    }
+   ],
+   "ecran": {
+    "mot": "look after",
+    "exemple": "Who looks after your dog when you travel?",
+    "sens": "take care of"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Give up. The exercise is hard, but don't give up.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "give up. The exercise is hard, but don't give up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Give up means stop trying.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "give up means stop trying."
+    }
+   ],
+   "ecran": {
+    "mot": "give up",
+    "exemple": "The exercise is hard, but don't give up.",
+    "sens": "stop trying"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -605,6 +813,67 @@
     "juste": "Can you turn on the light?",
     "pourquoi": "Lights and machines: turn on / switch on, not open.",
     "aide_fr": "Allumer une lumière, un appareil : turn on / switch on, pas open."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Pick up them.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Pick them up.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronoun in the middle.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Pick up them.",
+    "juste": "Pick them up.",
+    "pourquoi": "Pronoun in the middle.",
+    "aide_fr": "Pronom au milieu."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm looking my keys.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm looking for my keys.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look for means try to find; for is necessary.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "look for = try to find; for is necessary."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm looking my keys.",
+    "juste": "I'm looking for my keys.",
+    "pourquoi": "look for = try to find; for is necessary.",
+    "aide_fr": "Chercher = look for ; le for est obligatoire."
    }
   },
   {
@@ -795,6 +1064,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Replace the noun with it or them and write the sentence again.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Replace the noun with it or them and write the sentence again.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Turn on the radio.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Turn it on”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Turn on the radio.",
+    "reponse": "Turn it on.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Replace the noun with it or them and write the sentence again.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pick up the toys.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Pick them up”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Pick up the toys.",
+    "reponse": "Pick them up.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Replace the noun with it or them and write the sentence again.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Put on your gloves.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Put them on”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Put on your gloves.",
+    "reponse": "Put them on.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -840,21 +1187,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -864,7 +1211,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-072/",
     "logo": true
    }
   }
@@ -872,8 +1218,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-072/"
 }

@@ -4,7 +4,7 @@
  "numero": 86,
  "titre": "Agreeing and disagreeing",
  "etat": "brouillon-genere",
- "duree_estimee_s": 443.0,
+ "duree_estimee_s": 602.0,
  "personnages_secondaires": {
   "Nadia": "cliente-pied",
   "Daniel": "voisin-lunettes-pied"
@@ -273,6 +273,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I work on Saturdays.” “So do I.”",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Present simple: do.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "“I work on Saturdays.” “So do I.”",
+    "note": "Present simple: do."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I wasn't at home.” “Neither was I.”",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past of to be: was.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "“I wasn't at home.” “Neither was I.”",
+    "note": "Past of to be: was."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“English is easy.” “I'm not sure. The grammar is easy, but the pronunciation is difficult.”",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Soft disagreement plus reason.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Soft disagreement + reason."
+    }
+   ],
+   "ecran": {
+    "phrase": "“English is easy.” “I'm not sure. The grammar is easy, but the pronunciation is difficult.”",
+    "note": "Soft disagreement + reason."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -284,10 +348,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A-GREE.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -309,7 +373,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -327,14 +391,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: So do I.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In So do I, the stress is on I: so do I. In Neither can I, also on I."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I don't think so: stress on think and a falling voice at the end for a clear opinion.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on think.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "I don't think so: stress on think and a falling voice at the end for a clear opinion."
    }
   },
   {
@@ -458,6 +543,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exactly. “We need more time.” “Exactly!”",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "exactly. “We need more time.” “Exactly!”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exactly means used to say you agree completely.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "exactly means used to say you agree completely."
+    }
+   ],
+   "ecran": {
+    "mot": "exactly",
+    "exemple": "“We need more time.” “Exactly!”",
+    "sens": "used to say you agree completely"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point. That's a good point.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "point. That's a good point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point means an idea in a discussion.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "point means an idea in a discussion."
+    }
+   ],
+   "ecran": {
+    "mot": "point",
+    "exemple": "That's a good point.",
+    "sens": "an idea in a discussion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sure. I'm not sure that's a good idea.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "sure. I'm not sure that's a good idea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sure means certain.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "sure means certain."
+    }
+   ],
+   "ecran": {
+    "mot": "sure",
+    "exemple": "I'm not sure that's a good idea.",
+    "sens": "certain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reason. Give me one reason to stay.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "reason. Give me one reason to stay."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reason means why something happens or is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "reason means why something happens or is true."
+    }
+   ],
+   "ecran": {
+    "mot": "reason",
+    "exemple": "Give me one reason to stay.",
+    "sens": "why something happens or is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither. “I'm not hungry.” “Neither am I.”",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "neither. “I'm not hungry.” “Neither am I.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither means also not.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "neither means also not."
+    }
+   ],
+   "ecran": {
+    "mot": "neither",
+    "exemple": "“I'm not hungry.” “Neither am I.”",
+    "sens": "also not"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -545,6 +750,67 @@
     "juste": "“I'm tired.” “So am I.”",
     "pourquoi": "Same auxiliary as the first sentence: am.",
     "aide_fr": "Même auxiliaire que la première phrase : am."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“I can't swim.” “Neither can't I.”",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I can't swim.” “Neither can I.”.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive verb after neither.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "“I can't swim.” “Neither can't I.”",
+    "juste": "“I can't swim.” “Neither can I.”",
+    "pourquoi": "Positive verb after neither.",
+    "aide_fr": "Verbe affirmatif après neither."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I agree you.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree with you.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree with plus person.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "agree with + person."
+    }
+   ],
+   "ecran": {
+    "faux": "I agree you.",
+    "juste": "I agree with you.",
+    "pourquoi": "agree with + person.",
+    "aide_fr": "agree with + personne."
    }
   },
   {
@@ -735,6 +1001,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with So … I or Neither … I.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I live in Brussels.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “So do I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I live in Brussels.",
+    "reponse": "So do I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not ready.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither am I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I'm not ready.",
+    "reponse": "Neither am I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can speak French.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “So can I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I can speak French.",
+    "reponse": "So can I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -779,21 +1123,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -803,7 +1147,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-086/",
     "logo": true
    }
   }
@@ -811,8 +1154,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-086/"
 }

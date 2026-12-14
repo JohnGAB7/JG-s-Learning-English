@@ -4,7 +4,7 @@
  "numero": 88,
  "titre": "Adjectives ending in -ed and -ing",
  "etat": "brouillon-genere",
- "duree_estimee_s": 417.0,
+ "duree_estimee_s": 567.0,
  "personnages_secondaires": {
   "Lucie": "infirmiere-pied",
   "Didier": "serveur-cafe-pied"
@@ -266,6 +266,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The instructions are confusing. I'm confused.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Confuse.",
+     "pose": "presente",
+     "duree": 0.4,
+     "ecrit": "confuse."
+    }
+   ],
+   "ecran": {
+    "phrase": "The instructions are confusing. I'm confused.",
+    "note": "confuse."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was disappointed with my results.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Feeling.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "I was disappointed with my results.",
+    "note": "Feeling."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That noise is really annoying!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Cause.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "That noise is really annoying!",
+    "note": "Cause."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -277,10 +341,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Bored. Tired. Amazed.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -299,10 +363,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Interested. Excited. Disappointed.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -321,14 +385,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Embarrassed.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "After a voiceless sound like s, -ed sounds like t: embarrassed /ɪmˈbærəst/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Interesting usually has three syllables: IN-tres-ting.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "interesting /ˈɪntrəstɪŋ/ usually has three syllables: IN-tres-ting."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "interesting /ˈɪntrəstɪŋ/ usually has three syllables: IN-tres-ting."
    }
   },
   {
@@ -452,6 +538,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exciting. Football is an exciting sport.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "exciting. Football is an exciting sport."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exciting means making you feel excited.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "exciting means making you feel excited."
+    }
+   ],
+   "ecran": {
+    "mot": "exciting",
+    "exemple": "Football is an exciting sport.",
+    "sens": "making you feel excited"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tired. I'm tired. I need a rest.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "tired. I'm tired. I need a rest."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tired means needing rest or sleep.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tired means needing rest or sleep."
+    }
+   ],
+   "ecran": {
+    "mot": "tired",
+    "exemple": "I'm tired. I need a rest.",
+    "sens": "needing rest or sleep"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tiring. Cleaning the house is tiring.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tiring. Cleaning the house is tiring."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tiring means making you feel tired.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tiring means making you feel tired."
+    }
+   ],
+   "ecran": {
+    "mot": "tiring",
+    "exemple": "Cleaning the house is tiring.",
+    "sens": "making you feel tired"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Worried. She's worried about her son.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "worried. She's worried about her son."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worried means thinking a lot about a problem.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "worried means thinking a lot about a problem."
+    }
+   ],
+   "ecran": {
+    "mot": "worried",
+    "exemple": "She's worried about her son.",
+    "sens": "thinking a lot about a problem"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confusing. This map is confusing.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "confusing. This map is confusing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confusing means difficult to understand.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "confusing means difficult to understand."
+    }
+   ],
+   "ecran": {
+    "mot": "confusing",
+    "exemple": "This map is confusing.",
+    "sens": "difficult to understand"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -540,6 +746,67 @@
     "juste": "I'm interested in music.",
     "pourquoi": "Feeling + preposition: interested in.",
     "aide_fr": "Sentiment + préposition : interested in."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is worried for her exam.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is worried about her exam.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worried about.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "worried about."
+    }
+   ],
+   "ecran": {
+    "faux": "She is worried for her exam.",
+    "juste": "She is worried about her exam.",
+    "pourquoi": "worried about.",
+    "aide_fr": "worried about."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was a very excited match.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was a very exciting match.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The match causes the feeling: -ing.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It was a very excited match.",
+    "juste": "It was a very exciting match.",
+    "pourquoi": "The match causes the feeling: -ing.",
+    "aide_fr": "Le match provoque le sentiment : -ing."
    }
   },
   {
@@ -733,6 +1000,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Use the verb in brackets with -ed or -ing.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Use the verb in brackets with -ed or -ing.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "This exercise is …. I don't understand it. (confuse)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “confusing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This exercise is ___. I don't understand it. (confuse)",
+    "reponse": "confusing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Use the verb in brackets with -ed or -ing.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The children are … about the holidays. (excite)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “excited”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The children are ___ about the holidays. (excite)",
+    "reponse": "excited",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Use the verb in brackets with -ed or -ing.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After the long walk, we were …. (tire)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “tired”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "After the long walk, we were ___. (tire)",
+    "reponse": "tired",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -778,21 +1123,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -802,7 +1147,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-088/",
     "logo": true
    }
   }
@@ -810,8 +1154,8 @@
  "short": [
   0,
   1,
-  16,
-  19
+  25,
+  30
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-088/"
 }

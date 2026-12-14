@@ -4,7 +4,7 @@
  "numero": 73,
  "titre": "Make or do?",
  "etat": "brouillon-genere",
- "duree_estimee_s": 437.0,
+ "duree_estimee_s": 592.0,
  "personnages_secondaires": {
   "Fatou": "cliente-pied",
   "Omar": "etudiant-pied"
@@ -270,6 +270,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't make a noise. The baby is sleeping.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Make a noise.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "make a noise."
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't make a noise. The baby is sleeping.",
+    "note": "make a noise."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We need to make a decision today.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make a decision.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "make a decision."
+    }
+   ],
+   "ecran": {
+    "phrase": "We need to make a decision today.",
+    "note": "make a decision."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She made a lot of friends at university.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Make friends.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "make friends."
+    }
+   ],
+   "ecran": {
+    "phrase": "She made a lot of friends at university.",
+    "note": "make friends."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -284,7 +350,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -303,10 +369,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I do.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -325,14 +391,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Duz. Doze.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "does /dʌz/ sounds like “duz”, not “doze”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Done rhymes with sun and fun.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "done /dʌn/ rhymes with sun and fun."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "done /dʌn/ rhymes with sun and fun."
    }
   },
   {
@@ -456,6 +544,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Favour. Could you do me a favour?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "favour. Could you do me a favour?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Favour means something kind you do to help someone.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "favour means something kind you do to help someone."
+    }
+   ],
+   "ecran": {
+    "mot": "favour",
+    "exemple": "Could you do me a favour?",
+    "sens": "something kind you do to help someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Progress. You are making good progress in English.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "progress. You are making good progress in English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Progress means getting better step by step.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "progress means getting better step by step."
+    }
+   ],
+   "ecran": {
+    "mot": "progress",
+    "exemple": "You are making good progress in English.",
+    "sens": "getting better step by step"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Effort. She made an effort to arrive on time.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "effort. She made an effort to arrive on time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Effort means work or energy to do something difficult.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "effort means work or energy to do something difficult."
+    }
+   ],
+   "ecran": {
+    "mot": "effort",
+    "exemple": "She made an effort to arrive on time.",
+    "sens": "work or energy to do something difficult"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dishes. Who's doing the dishes tonight?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "dishes. Who's doing the dishes tonight?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dishes means plates, cups and other things to wash after a meal.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "dishes means plates, cups and other things to wash after a meal."
+    }
+   ],
+   "ecran": {
+    "mot": "dishes",
+    "exemple": "Who's doing the dishes tonight?",
+    "sens": "plates, cups and other things to wash after a meal"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shopping. I do the shopping on Saturdays.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "shopping. I do the shopping on Saturdays."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shopping means buying food and things for the house.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "shopping means buying food and things for the house."
+    }
+   ],
+   "ecran": {
+    "mot": "shopping",
+    "exemple": "I do the shopping on Saturdays.",
+    "sens": "buying food and things for the house"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -543,6 +751,67 @@
     "juste": "She makes a cake.",
     "pourquoi": "A cake is a new object: make.",
     "aide_fr": "Un gâteau est un nouvel objet : make."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you make me a favour?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you do me a favour?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do someone a favour.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "do someone a favour."
+    }
+   ],
+   "ecran": {
+    "faux": "Can you make me a favour?",
+    "juste": "Can you do me a favour?",
+    "pourquoi": "do someone a favour.",
+    "aide_fr": "Rendre service : do someone a favour."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We make sport every week.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We do sport every week.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sport is an activity: do.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "We make sport every week.",
+    "juste": "We do sport every week.",
+    "pourquoi": "Sport is an activity: do.",
+    "aide_fr": "Le sport est une activité : do."
    }
   },
   {
@@ -733,6 +1002,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write make or do before each noun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write make or do before each noun.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "… a phone call",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “make”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ a phone call",
+    "reponse": "make",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write make or do before each noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… the dishes",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “do”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ the dishes",
+    "reponse": "do",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write make or do before each noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… money",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “make”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ money",
+    "reponse": "make",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -779,21 +1126,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -803,7 +1150,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-073/",
     "logo": true
    }
   }
@@ -811,8 +1157,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-073/"
 }
