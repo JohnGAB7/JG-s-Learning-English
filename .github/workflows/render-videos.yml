@@ -60,7 +60,7 @@ jobs:
   render:
     needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 330
     strategy:
       fail-fast: false
       matrix:
@@ -89,6 +89,26 @@ jobs:
           base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           [ -s kokoro/kokoro-v1.0.onnx ] || curl -sSL -o kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
           [ -s kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin $base/voices-v1.0.bin
+      # Chatterbox for John and Marvette (JG, 2026-12-14, 15:41), in its own environment as in Actu-Basics
+      # (torch for the processor, Chatterbox from GitHub, MIT licence). Environment and Hugging Face models cached.
+      - name: Chatterbox environment and models (cached)
+        if: inputs.parts == 'manga'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ runner.temp }}/venv-chatterbox
+            ~/.cache/huggingface
+          key: chatterbox-v3-py313
+      - name: Install Chatterbox if missing
+        if: inputs.parts == 'manga'
+        run: |
+          v="$RUNNER_TEMP/venv-chatterbox"
+          if [ ! -x "$v/bin/python" ] || ! "$v/bin/python" -c "import chatterbox" 2>/dev/null; then
+            python3 -m venv "$v"
+            "$v/bin/pip" install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            "$v/bin/pip" install -q "git+https://github.com/resemble-ai/chatterbox.git"
+          fi
+          echo "JGLE_CHATTERBOX_PYTHON=$v/bin/python" >> "$GITHUB_ENV"
       - name: Manga video (JG, 2026-12-14)
         if: inputs.parts == 'manga'
         run: python3 tools/videos/manga/render_manga.py ${{ matrix.id }} && python3 tools/videos/manga/render_manga.py ${{ matrix.id }} --short
@@ -103,6 +123,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: video-${{ matrix.id }}
-          path: tools/videos/out/
+          path: |
+            tools/videos/out/
+            !tools/videos/out/voix-cache/
           retention-days: 14
           compression-level: 0

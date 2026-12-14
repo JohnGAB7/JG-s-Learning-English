@@ -144,6 +144,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - All English videos restart from zero in manga / comic style, animated in vector graphics, with JG's Learning English identity only (logo, palette), never Actu-Basics branding. Full plan: `plans/videos-manga-anglais.md` in the private repo JohnGAB7/grandir-chaque-jour.
 - Characters (JG, 2026-12-14, replaces Kofi and Echo from the plan): use the name **John** and, where possible, the casual-outfit characters already drawn in the Actu-Basics repo (`assets/personnages/manga/sources/planche-john-tenues.png`), instead of creating new characters. Do not draw new main characters unless JG asks.
 - Subscriber first names (JG, 2026-12-14): videos may use the first names of the newsletter subscribers for secondary characters, first name only, never a surname, town, job or any profile detail, always mixed with other first names. The subscriber list itself never enters this repository.
+- Voices (JG, 2026-12-14, 15:41): John = Chatterbox with the am_fenrir timbre, Marvette = exactly Actu-Basics' English Chatterbox voice (af_heart timbre, same reference and settings); Kemi and secondary characters keep their Kokoro voices; speed 0.9. render-videos.yml installs Chatterbox (parts=manga); renders take about one hour per video.
 - Old-style videos already on YouTube stay online until replaced. Work branch: `claude2/videos-manga` (second Claude account).
 
 ## Videos and channels (JG, 2026-11-15 11:41 and 11:52)

@@ -5,8 +5,9 @@
     python3 tools/videos/manga/render_manga.py a1-001 --sheet-only -> tools/videos/out/<id>-pages.png (no voice, layout check)
 
 Storyboard: tools/videos/manga/storyboards/<id>.json (storyboard.py). Sprites: assets/personnages/manga/.
-Voice: Kokoro, English only, voice per character from casting.json (JGLE_KOKORO_DIR = folder with
-kokoro-v1.0.onnx and voices-v1.0.bin). Renders run on GitHub Actions only (render-videos.yml, engine=manga).
+Voice: English only, voice per character from casting.json: Kokoro (JGLE_KOKORO_DIR = folder with
+kokoro-v1.0.onnx and voices-v1.0.bin), or Chatterbox for John and Marvette ("chatterbox:<reference voice>",
+JGLE_CHATTERBOX_PYTHON = Python of its own environment, server chatterbox_server.py). Renders run on GitHub Actions only (render-videos.yml, engine=manga).
 Page layout: a big content panel (chalkboard, table, sentence, OOPS! stamp, countdown) and a character panel
 with the speaker and a speech bubble; dialogue pages use the whole width for the two characters.
 """
@@ -261,11 +262,82 @@ def display_name(who: str) -> str:
 _kokoro = None
 
 
-def tts(text: str, voice: str) -> np.ndarray:
+# Chatterbox voices (JG, 2026-12-14, 15:41): John = Chatterbox with the am_fenrir timbre, Marvette = exactly the
+# English voice of Actu-Basics (Chatterbox, af_heart timbre, same reference text and settings as its tts.yaml).
+# casting.json writes them "chatterbox:<kokoro voice of the reference>". The timbre comes from a 10-second reference
+# read by Kokoro (not versioned, rebuilt identically). Lines with phonetic symbols (⟦…⟧) stay on Kokoro with the
+# reference voice, because Chatterbox cannot read phonemes. Each clip is cached (the Short reuses the long video's).
+CB_REFERENCE = ("Paris. How many people live there? The national statistics institute publishes three answers. "
+                "Two point one million. Eleven million. Thirteen point three million. Same institute, same year, same city. "
+                "And yet, from the first to the last, we multiply by more than six. So, who got it wrong? Make a guess. "
+                "Nobody. All three numbers are right. They simply don't answer the same question.")
+CB_CACHE = VIDEOS / "out" / "voix-cache"
+_cb = None
+
+
+def _kokoro_engine():
     global _kokoro
     if _kokoro is None:
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
+    return _kokoro
+
+
+def _cb_reference(ref_voice: str) -> Path:
+    CB_CACHE.mkdir(parents=True, exist_ok=True)
+    path = CB_CACHE / f"reference-{ref_voice}.wav"
+    if not path.exists():
+        a, sr = _kokoro_engine().create(CB_REFERENCE, voice=ref_voice, speed=1.0, lang="en-us")
+        write_wav(path, a[: int(10 * sr)], sr)
+    return path
+
+
+def write_wav(path: Path, a: np.ndarray, sr: int) -> None:
+    import wave
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+def chatterbox(text: str, ref_voice: str) -> np.ndarray:
+    import hashlib
+    import wave
+    global _cb
+    key = hashlib.sha256(json.dumps([text, ref_voice, CB_REFERENCE, "v3", 0.6, 0.5, 7]).encode()).hexdigest()[:16]
+    dest = CB_CACHE / f"cb-{key}.wav"
+    if not dest.exists():
+        ref = _cb_reference(ref_voice)
+        if _cb is None:
+            py = os.environ.get("JGLE_CHATTERBOX_PYTHON")
+            if not py:
+                raise SystemExit("Chatterbox voice needed: set JGLE_CHATTERBOX_PYTHON (render-videos.yml installs it)")
+            _cb = subprocess.Popen([py, str(HERE / "chatterbox_server.py")], stdin=subprocess.PIPE,
+                                   stdout=subprocess.PIPE, text=True)
+            if not json.loads(_cb.stdout.readline() or "{}").get("ok"):
+                raise SystemExit("Chatterbox server did not start")
+        _cb.stdin.write(json.dumps({"texte": text, "reference": str(ref), "destination": str(dest)}) + "\n")
+        _cb.stdin.flush()
+        r = json.loads(_cb.stdout.readline() or "{}")
+        if not r.get("ok"):
+            raise SystemExit(f"Chatterbox failed on {text!r}: {r.get('error')}")
+    with wave.open(str(dest), "rb") as w:
+        sr, a = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32767
+    if sr != SR:
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                            "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"], input=a.tobytes(), capture_output=True, check=True)
+        a = np.frombuffer(r.stdout, np.float32).copy()
+    return a
+
+
+def tts(text: str, voice: str) -> np.ndarray:
+    if voice.startswith("chatterbox:"):
+        voice = voice.split(":", 1)[1]
+        if "⟦" not in text:
+            t = re.sub(r"[“”«»]", '"', text).replace("’", "'")
+            return slow(chatterbox(t, voice), _debit)
+    _kokoro_engine()
     t = re.sub(r"[“”«»]", '"', text).replace("’", "'")
     if "⟦" in t:                       # ⟦aɪm⟧: phonetic symbols are voiced as raw phonemes, the rest is phonemized
         ph = [p.strip() if i % 2 else _kokoro.tokenizer.phonemize(p.strip(), "en-us") for i, p in enumerate(re.split(r"⟦([^⟧]*)⟧", t)) if p.strip()]
