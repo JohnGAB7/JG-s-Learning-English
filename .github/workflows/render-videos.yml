@@ -12,13 +12,43 @@ on:
         description: Lesson ids, space-separated (e.g. a1-003 a2-043)
         required: true
       parts:
-        description: "What to render: all, long, short, or manga (new manga engine, storyboards in tools/videos/manga/storyboards)"
+        description: "What to render: all, long, short, manga (new manga engine), or pixabay (image search: ids = searches 'name | english keywords | type' separated by ';', candidates pushed to the ref branch)"
         default: all
         required: true
 permissions:
   contents: read
 jobs:
+  # Pixabay image search (JG, 2026-12-14): same workflow, so it stays the only one Claude dispatches.
+  pixabay:
+    if: inputs.parts == 'pixabay'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml pillow
+      - name: Search
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SEARCHES: ${{ inputs.ids }}
+        run: |
+          printf '%s\n' "$SEARCHES" | tr ';' '\n' > "$RUNNER_TEMP/searches.txt"
+          python tools/videos/pixabay/chercher.py "$RUNNER_TEMP/searches.txt" "$RUNNER_TEMP/pixabay" 8
+      - name: Push the candidates to the ref branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p recherches/pixabay && cp -r "$RUNNER_TEMP/pixabay/." recherches/pixabay/
+          git add recherches/pixabay
+          git commit -q -m "Pixabay candidates (run ${{ github.run_id }})" || echo "Nothing new"
+          git push -q origin HEAD:${{ inputs.ref }}
   plan:
+    if: inputs.parts != 'pixabay'
     runs-on: ubuntu-latest
     outputs:
       ids: ${{ steps.m.outputs.ids }}

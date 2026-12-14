@@ -43,6 +43,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 - Claude ne dessine ni personnages, ni décors, ni objets. Quand il en faut pour rendre une vidéo plus vivante, Claude les demande à JG, exactement comme le projet Actu-Basics : un prompt ChatGPT complet par image, prêt à coller tel quel, un bloc par image, jamais de gabarit à compléter.
 - Les mini-vidéos animées (ouvertures, transitions) se demandent aussi à JG, avec un prompt complet et l'image de départ.
 - Les images sont demandées avant de construire la vidéo. Le moteur les détoure sans les retoucher. Nombres, phrases, flèches et schémas restent dessinés par le moteur. Jamais de logo dessiné par une IA.
+- Images Pixabay (JG, 14/12/2026) : Pixabay est une source d'images autorisée, comme dans Actu-Basics. On cherche d'abord sur Pixabay (illustrations et images vectorielles de préférence, accordées au style manga), et on ne demande une image ChatGPT à JG que si rien ne convient. Recherche : `render-videos.yml` avec `parts=pixabay` (le seul workflow que Claude lance), candidats poussés sur la branche `ref`, image retenue copiée dans `assets/` avec sa provenance (page, auteur, licence). La clé est le secret GitHub `PIXABAY_API_KEY` de ce dépôt, jamais écrite dans un fichier ni dans un message ; JG l'ajoute dans les réglages du dépôt (même clé que celle d'Actu-Basics, un secret ne se partage pas entre dépôts). Jamais de logo ni de marque reconnaissable.
 
 ## 6. Voix et langue
 
