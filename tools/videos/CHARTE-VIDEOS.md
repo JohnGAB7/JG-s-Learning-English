@@ -15,7 +15,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 ## 2. Déroulé d'une vidéo de leçon
 
 1. Accroche (30 s) dans une vraie situation, avec la question du jour. Ouverture : « Hello! Let's make English clearer, more natural, and easier to use in everyday life. » (jamais le nom de la chaîne au début).
-2. La règle, d'abord formelle (bandeau RULE, tableau à la craie), terme anglais et traduction à l'écran.
+2. La règle, d'abord formelle (bandeau RULE, tableau à la craie), en anglais.
 3. L'intuition en vectoriel.
 4. Trois exemples résolus en contexte, un par case.
 5. Prononciation, avec une pause pour répéter.
@@ -45,7 +45,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 ## 6. Voix et langue
 
-- Voix Kokoro, anglais seulement, aucune voix française (une explication en français apparaît en texte à l'écran). Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
+- Tout est en anglais, la voix comme l'écran : aucun mot de français dans les vidéos, pas même en sous-titre ou en traduction (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Voix Kokoro. Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
