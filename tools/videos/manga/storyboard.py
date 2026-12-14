@@ -4,8 +4,9 @@
     python3 tools/videos/manga/storyboard.py a1-001 [a1-002 ...]      (or: a1 / a2 for a whole level)
 
 Writes tools/videos/manga/storyboards/<id>.json (read by the render engine) and <id>.md (for the review by the
-other Claude account and by JG). Everything is in English, voice and screen: no French at all (JG, 2026-12-14).
-Content comes from tools/data/en/lessons/<id>.json: nothing is invented. A draft is then polished by hand; a polished storyboard has "etat": "relu-auteur".
+other Claude account and by JG). Voice and screen are in English; a few short French notes may appear on screen
+("aide_fr": the rule's title and the reason of each mistake), never spoken (JG, 2026-12-14). Content comes from
+tools/data/en/lessons/<id>.json and, for those notes, tools/data/fr/lessons/<id>.json: nothing is invented. A draft is then polished by hand; a polished storyboard has "etat": "relu-auteur".
 """
 from __future__ import annotations
 
@@ -69,7 +70,7 @@ def examples(en: dict) -> list[list[str]]:
 
 
 def build(lid: str) -> dict:
-    en = load("en", lid)
+    en, fr = load("en", lid), load("fr", lid)
     level = en["niveau"]
     dlg = en.get("dialogue", {})
     cast = sorted({who for who, *_ in dlg.get("lignes", [])})
@@ -90,7 +91,7 @@ def build(lid: str) -> dict:
     pages.append({"type": "regle", "decor": "salle de classe, tableau à la craie", "lignes": [
         line("marvette", first["texte"][0], "presente"),
         line("john", f"Here is the rule: {en['formule']}.", "explique"),
-    ], "ecran": {"bandeau": "RULE", "craie": en["formule"], "titre": first["titre"]}})
+    ], "ecran": {"bandeau": "RULE", "craie": en["formule"], "titre": first["titre"], "aide_fr": fr["sections"][0]["titre"]}})
 
     # 3. Intuition in vector graphics: the table builds itself line by line, key parts light up in gold
     tab = next((s["tableau"] for s in en["sections"] if s.get("tableau")), None)
@@ -123,12 +124,12 @@ def build(lid: str) -> dict:
                       "ecran": {"mot": w, "exemple": ex, "sens": meaning}})
 
     # 6. Frequent mistakes: wrong sentence, OOPS! stamp, correction right below (never the mistake alone)
-    for wrong, right, why in en["erreurs"][:3]:
+    for (wrong, right, why), fr_err in zip(en["erreurs"][:3], fr["erreurs"][:3]):
         pages.append({"type": "erreur", "lignes": [
             line("apprenante", wrong, "explique"),
             line("john", f"Oops! Say: {right}", "montre", tampon="OOPS!"),
             line("marvette", why, "presente"),
-        ], "ecran": {"faux": wrong, "juste": right, "pourquoi": why}})
+        ], "ecran": {"faux": wrong, "juste": right, "pourquoi": why, "aide_fr": fr_err[2]}})
 
     # 7. Mini comic dialogue, then shadowing (the viewer imitates)
     if dlg:

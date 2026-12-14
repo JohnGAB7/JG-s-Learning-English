@@ -45,7 +45,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 ## 6. Voix et langue
 
-- Tout est en anglais, la voix comme l'écran : aucun mot de français dans les vidéos, pas même en sous-titre ou en traduction (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Voix Kokoro. Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
+- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix Kokoro. Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
