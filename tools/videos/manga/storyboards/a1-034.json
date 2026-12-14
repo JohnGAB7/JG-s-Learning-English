@@ -362,15 +362,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "menu. Can I see the menu, please?",
+     "dit": "Menu. Can I see the menu, please?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "menu. Can I see the menu, please?"
     },
     {
      "qui": "marvette",
-     "dit": "menu means a list of the food in a restaurant.",
+     "dit": "Menu means a list of the food in a restaurant.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "menu means a list of the food in a restaurant."
     }
    ],
    "ecran": {
@@ -384,15 +386,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "order. Are you ready to order?",
+     "dit": "Order. Are you ready to order?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "order. Are you ready to order?"
     },
     {
      "qui": "marvette",
-     "dit": "order means ask for food or drink in a restaurant.",
+     "dit": "Order means ask for food or drink in a restaurant.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "order means ask for food or drink in a restaurant."
     }
    ],
    "ecran": {
@@ -406,15 +410,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "waiter. The waiter is very friendly.",
+     "dit": "Waiter. The waiter is very friendly.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "waiter. The waiter is very friendly."
     },
     {
      "qui": "marvette",
-     "dit": "waiter means a person who brings food in a restaurant.",
+     "dit": "Waiter means a person who brings food in a restaurant.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "waiter means a person who brings food in a restaurant."
     }
    ],
    "ecran": {
@@ -428,15 +434,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "bill. Could I have the bill, please?",
+     "dit": "Bill. Could I have the bill, please?",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "bill. Could I have the bill, please?"
     },
     {
      "qui": "marvette",
-     "dit": "bill means a paper that shows how much to pay (US: check).",
+     "dit": "Bill means a paper that shows how much to pay (US: check).",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "bill means a paper that shows how much to pay (US: check)."
     }
    ],
    "ecran": {
@@ -450,15 +458,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "starter. I'd like soup as a starter.",
+     "dit": "Starter. I'd like soup as a starter.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "starter. I'd like soup as a starter."
     },
     {
      "qui": "marvette",
-     "dit": "starter means a small dish at the start of a meal (US: appetizer).",
+     "dit": "Starter means a small dish at the start of a meal (US: appetizer).",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "starter means a small dish at the start of a meal (US: appetizer)."
     }
    ],
    "ecran": {
@@ -702,7 +712,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: 'd like.",
+     "dit": "The answer is “'d like”.",
      "pose": "pouce",
      "duree": 2.1
     }
@@ -726,7 +736,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: like.",
+     "dit": "The answer is “like”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -750,7 +760,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: likes.",
+     "dit": "The answer is “likes”.",
      "pose": "pouce",
      "duree": 1.7
     }
