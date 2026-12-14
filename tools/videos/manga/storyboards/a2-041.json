@@ -4,7 +4,7 @@
  "numero": 41,
  "titre": "The past simple: regular verbs",
  "etat": "relu-auteur",
- "duree_estimee_s": 466.0,
+ "duree_estimee_s": 639.0,
  "personnages_secondaires": {
   "Sophie": "voisine-tresses-pied",
   "Daniel": "voisin-lunettes-pied"
@@ -357,6 +357,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They moved to Montreal in 2021.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A year in the past: in 2021.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "They moved to Montreal in 2021.",
+    "note": "A year in the past: in 2021."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I didn't watch the match.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not “didn't watched”.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I didn't watch the match.",
+    "note": "Not “didn't watched”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He didn't answer my email.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Didn't plus base verb.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "didn't + base verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "He didn't answer my email.",
+    "note": "didn't + base verb."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -420,21 +484,41 @@
    }
   },
   {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A common mistake is to say “worked” in two syllables. Say it in one syllable: worked. Only verbs ending in a t or d sound get an extra syllable.",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Worked. Asked. Helped.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A common mistake is to say “worked” with two syllables (“work-ed”). Only verbs ending in a t or d sound get an extra syllable."
+   }
+  },
+  {
    "type": "mot",
    "lignes": [
     {
      "qui": "john",
      "dit": "Yesterday. I called my sister yesterday.",
      "pose": "explique",
-     "duree": 2.6,
-     "ecrit": "yesterday. I called my sister yesterday."
+     "duree": 2.6
     },
     {
      "qui": "marvette",
      "dit": "Yesterday means the day before today.",
      "pose": "presente",
-     "duree": 2.6,
-     "ecrit": "yesterday means the day before today."
+     "duree": 2.6
     }
    ],
    "ecran": {
@@ -450,15 +534,13 @@
      "qui": "john",
      "dit": "Ago. We moved here three years ago.",
      "pose": "explique",
-     "duree": 3.0,
-     "ecrit": "ago. We moved here three years ago."
+     "duree": 3.0
     },
     {
      "qui": "marvette",
      "dit": "Ago means before now (it comes after the time period).",
      "pose": "presente",
-     "duree": 4.3,
-     "ecrit": "ago means before now (it comes after the time period)."
+     "duree": 4.3
     }
    ],
    "ecran": {
@@ -474,15 +556,13 @@
      "qui": "john",
      "dit": "Last. I travelled a lot last year.",
      "pose": "explique",
-     "duree": 3.0,
-     "ecrit": "last. I travelled a lot last year."
+     "duree": 3.0
     },
     {
      "qui": "marvette",
      "dit": "Last means the one before this one (last week, last year).",
      "pose": "presente",
-     "duree": 4.7,
-     "ecrit": "last means the one before this one (last week, last year)."
+     "duree": 4.7
     }
    ],
    "ecran": {
@@ -498,15 +578,13 @@
      "qui": "john",
      "dit": "Arrive. The train arrived late.",
      "pose": "explique",
-     "duree": 2.1,
-     "ecrit": "arrive. The train arrived late."
+     "duree": 2.1
     },
     {
      "qui": "marvette",
      "dit": "Arrive means to reach a place.",
      "pose": "presente",
-     "duree": 2.6,
-     "ecrit": "arrive means to reach a place."
+     "duree": 2.6
     }
    ],
    "ecran": {
@@ -522,21 +600,129 @@
      "qui": "john",
      "dit": "Decide. She decided to learn English.",
      "pose": "explique",
-     "duree": 2.6,
-     "ecrit": "decide. She decided to learn English."
+     "duree": 2.6
     },
     {
      "qui": "marvette",
      "dit": "Decide means to choose to do something.",
      "pose": "presente",
-     "duree": 3.0,
-     "ecrit": "decide means to choose to do something."
+     "duree": 3.0
     }
    ],
    "ecran": {
     "mot": "decide",
     "exemple": "She decided to learn English.",
     "sens": "to choose to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Move. They moved to Canada in 2020.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move means to go to live in a new place; to change position.",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "mot": "move",
+    "exemple": "They moved to Canada in 2020.",
+    "sens": "to go to live in a new place; to change position"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finish. I finished work at six.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finish means to complete something; to end.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "finish",
+    "exemple": "I finished work at six.",
+    "sens": "to complete something; to end"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stay. We stayed in a small hotel.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stay means to remain in a place; to live somewhere for a short time.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "mot": "stay",
+    "exemple": "We stayed in a small hotel.",
+    "sens": "to remain in a place; to live somewhere for a short time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Travel. He travelled to Kribi by bus.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Travel means to go from one place to another, often far.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "travel",
+    "exemple": "He travelled to Kribi by bus.",
+    "sens": "to go from one place to another, often far"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Happen. What happened last night?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Happen means to take place (an event).",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "happen",
+    "exemple": "What happened last night?",
+    "sens": "to take place (an event)"
    }
   },
   {
@@ -629,6 +815,68 @@
     "juste": "I watched the match last night.",
     "pourquoi": "With a finished time (last night), use the past simple.",
     "aide_fr": "Avec un moment passé terminé (last night), on utilise le prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He studyed English.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He studied English.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a consonant, y becomes i, e, d: studied.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Consonant + y → -ied."
+    }
+   ],
+   "ecran": {
+    "faux": "He studyed English.",
+    "juste": "He studied English.",
+    "pourquoi": "Consonant + y → -ied.",
+    "aide_fr": "Consonne + y → ied."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We stoped the car.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We stopped the car.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short stressed verb ending in vowel plus consonant: double the consonant.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Short stressed verb ending in vowel + consonant: double the consonant."
+    }
+   ],
+   "ecran": {
+    "faux": "We stoped the car.",
+    "juste": "We stopped the car.",
+    "pourquoi": "Short stressed verb ending in vowel + consonant: double the consonant.",
+    "aide_fr": "Verbe court accentué en voyelle + consonne : on double la consonne."
    }
   },
   {
@@ -822,6 +1070,88 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Is -ed pronounced /t/, /d/ or /ɪd/?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Is E-D pronounced t, d or id?",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Your turn. Is -ed pronounced /t/, /d/ or /ɪd/?"
+    },
+    {
+     "qui": "john",
+     "dit": "Watched",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: a t sound.",
+     "pose": "pouce",
+     "duree": 1.7,
+     "ecrit": "The answer is “/t/”."
+    }
+   ],
+   "ecran": {
+    "question": "watched",
+    "reponse": "/t/",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Is -ed pronounced /t/, /d/ or /ɪd/?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wanted",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: an extra syllable, id.",
+     "pose": "pouce",
+     "duree": 1.7,
+     "ecrit": "The answer is “/ɪd/”."
+    }
+   ],
+   "ecran": {
+    "question": "wanted",
+    "reponse": "/ɪd/",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Is -ed pronounced /t/, /d/ or /ɪd/?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cleaned",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: a d sound.",
+     "pose": "pouce",
+     "duree": 1.7,
+     "ecrit": "The answer is “/d/”."
+    }
+   ],
+   "ecran": {
+    "question": "cleaned",
+    "reponse": "/d/",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -865,21 +1195,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -889,7 +1219,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-041/",
     "logo": true
    }
   }
@@ -897,8 +1226,7 @@
  "short": [
   0,
   1,
-  18,
-  21
- ],
- "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-041/"
+  27,
+  32
+ ]
 }
