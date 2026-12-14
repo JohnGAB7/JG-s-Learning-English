@@ -160,8 +160,13 @@ def host_sprite(who: str, pose: str) -> str:
     return name if (SPRITES / f"{name}.png").is_file() else PREFIX[who] + ("neutre" if who != "apprenante" else "explique")
 
 
-def voice_of(who: str) -> str:
-    return CASTING["animateurs"].get(who, {}).get("voix", "af_heart")
+def voice_of(who: str, mapping: dict | None = None) -> str:
+    """Several free Kokoro voices, US and UK accents (JG, 2026-12-14): hosts and learner have their own voice,
+    each secondary sprite has a fixed voice (casting.json, voix_secondaires)."""
+    if who in CASTING["animateurs"]:
+        return CASTING["animateurs"][who].get("voix", "af_heart")
+    sp = (mapping or {}).get(who) or next((s for s, names in CASTING["secondaires"].items() if who in names), "")
+    return CASTING.get("voix_secondaires", {}).get(sp, "af_heart")
 
 
 def display_name(who: str) -> str:
@@ -491,7 +496,7 @@ def main() -> None:
     for page in sb["pages"]:
         lt, start = [], t
         for l in page["lignes"]:
-            a = np.zeros(int(l["duree"] * SR), np.float32) if sheet else tts(l["dit"], voice_of(l["qui"]))
+            a = np.zeros(int(l["duree"] * SR), np.float32) if sheet else tts(l["dit"], voice_of(l["qui"], {**mapping, **page.get("personnages", {})}))
             dur = len(a) / SR
             lt.append((t - start, t - start + dur))
             subs.append((t, t + dur, re.sub(r"⟦([^⟧]*)⟧", r"/\1/", l.get("ecrit", l["dit"]))))
