@@ -17,12 +17,19 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 1. Accroche (30 s) dans une vraie situation, avec la question du jour. Ouverture : « Hello! Let's make English clearer, more natural, and easier to use in everyday life. » (jamais le nom de la chaîne au début).
 2. La règle, d'abord formelle (bandeau RULE, tableau à la craie), en anglais.
 3. L'intuition en vectoriel.
-4. Trois exemples résolus en contexte, un par case.
+4. Des exemples résolus en contexte, un par case : jusqu'à six (JG, 14/12/2026, 12 h 43 : « allonger avec des exemples »). Puis tous les mots de la leçon (jusqu'à dix) et jusqu'à cinq erreurs fréquentes.
 5. Prononciation, avec une pause pour répéter.
 6. Erreurs fréquentes : la phrase fausse, le tampon OOPS!, la correction juste en dessous ; jamais l'erreur seule à l'écran.
 7. Mini-dialogue de BD à écouter puis imiter (shadowing).
-8. À toi ! : deux ou trois questions avec compte à rebours et correction, puis renvoi au site.
-9. Résumé (À RETENIR), question au public, invitation à liker, commenter, partager et s'abonner, puis « JG's Learning English. Clear English. For everyone. » et le logo.
+8. À toi ! : deux exercices de la leçon, trois questions chacun, avec compte à rebours et correction. Pas de devoir dans la vidéo.
+9. Résumé (À RETENIR), puis la fin, **sans aucun lien à l'écran** (JG, 14/12/2026, 12 h 43) : une phrase à écrire en commentaire, où trouver plus de ressources (la leçon complète avec l'audio, d'autres exercices et les cartes de révision sur le site, lien dans la description), l'invitation à liker, partager et s'abonner, puis « JG's Learning English. Clear English. For everyone. » **Aucun logo dans les vidéos, longues comme Shorts** (JG, 14/12/2026, 12 h 51 : le titre de la leçon suffit ; YouTube ajoute son filigrane en bas à droite).
+
+Mise en scène (JG, 14/12/2026, 12 h 43 et 12 h 46 : « il faut être très méticuleux ») :
+- **Aucun visage caché, aucune tête coupée.** Les bulles sont petites : elles n'ont que la taille de leur texte, et une longue réplique s'affiche en courts morceaux successifs, au rythme de la voix. Dans le panneau de droite, la bulle est au-dessus de la tête du personnage, jamais dessus.
+- **Dialogue** : à deux, la bulle se place dans l'espace entre les personnages, à hauteur des visages, sa queue vers la bouche de celui qui parle ; à trois ou quatre, les personnages sont plus petits et la bulle passe au-dessus des têtes.
+- **Orientation** : les personnages se tournent vers ce qu'ils montrent. Dans les pages de leçon, le personnage est à gauche de l'écran et le tableau à sa gauche à lui, donc à droite de l'écran : les dessins tendent la main de ce côté, sans être retournés (JG, 14/12/2026, 12 h 46 et 12 h 51). Dans un dialogue, chacun est tourné vers le milieu de la scène.
+- **Vidéos extrêmement vivantes** (JG, 14/12/2026, 12 h 51) : la caméra vit (chaque page arrive par un léger zoom, puis la caméra avance lentement), les personnages respirent, un nouveau personnage entre en sautant depuis le bas, des lignes de vitesse manga accompagnent la surprise et l'erreur, le texte et les tableaux se construisent au rythme de la voix. Ce n'est pas qu'un dialogue du début à la fin : de **courtes mini-vidéos animées** (page `clip` du storyboard : `fichier`, voix facultative en bulle par-dessus, ou `duree` sans voix) s'insèrent entre les pages pour relancer l'attention. Elles se demandent à JG (prompt complet et image de départ, section 5) ou viennent de Pixabay (vidéos libres de droits).
+- **Bouches et yeux** : comme Actu-Basics, chaque dessin peut avoir trois variantes sur la même toile, `<nom>--parle` (bouche entrouverte), `<nom>--a` (bouche ouverte sur « a ») et `<nom>--cligne` (yeux fermés). Le moteur fait alors bouger la bouche pendant que le personnage parle (environ 9 changements par seconde) et cligner les yeux toutes les 3,7 s. Les variantes viennent de planches ChatGPT de JG (4 états côte à côte), découpées par `decoupe.py`.
 
 ## 3. Personnages (JG, 14/12/2026)
 
@@ -31,6 +38,8 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 - Planches reçues de JG le 14/12/2026 « pour Marvette et autres », découpées dans `assets/personnages/manga/` : une présentatrice de cours d'anglais (chemise sarcelle), la même femme en scientifique (blouse de labo), et une femme polyvalente (gilet jaune : étudiante, commerçante, entretien, micro). Décision de JG (14/12/2026) : **Marvette** est la présentatrice en chemise sarcelle et, quand le thème s'y prête, la même femme en blouse de scientifique ; elle co-anime avec John. Rôle de la femme en gilet jaune : apprenante des situations de la vie courante (proposition, prénom à choisir).
 - Aucun nouveau personnage principal sans demande de JG.
 - Rôles : John professeur, Marvette co-animatrice. Apprenante (femme en gilet jaune) : **Kemi**, prénom choisi par Claude à la demande de JG (« donne le prénom que tu veux », 14/12/2026).
+
+Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, sprites `john-*`) ou sweat bleu avec casque cuivré (sprites `john-bleu-*`, mêmes 12 poses). Une vidéo garde une seule tenue du début à la fin : clé `"tenues": {"john": "bleu"}` du storyboard ; sans cette clé, la tenue verte.
 
 ## 4. Prénoms (JG, 14/12/2026)
 
@@ -41,13 +50,15 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 ## 5. Images, personnages et mini-vidéos (JG, 14/12/2026)
 
 - Claude ne dessine ni personnages, ni décors, ni objets. Quand il en faut pour rendre une vidéo plus vivante, Claude les demande à JG, exactement comme le projet Actu-Basics : un prompt ChatGPT complet par image, prêt à coller tel quel, un bloc par image, jamais de gabarit à compléter.
-- Les mini-vidéos animées (ouvertures, transitions) se demandent aussi à JG, avec un prompt complet et l'image de départ.
+- **Mini-vidéos (JG, 14/12/2026, 12 h 51 et 12 h 56)** : pour que la vidéo ne soit pas qu'une suite de pages, de courts plans animés (environ 5 s) s'insèrent entre les pages, en ouverture d'une leçon et avant un dialogue notamment. Ils sont toujours **sans voix, sans texte et sans logo** : Claude les assemble (page `clip` du storyboard : plan en plein écran, recadré au centre, ralenti si la voix dure plus longtemps, voix des personnages en bulle par-dessus). Ordre des sources : 1) les plans déjà faits par JG, dans `assets/videos/manga/` (dont six plans repris d'Actu-Basics, sans sa marque) ; 2) Pixabay ; 3) sinon Claude demande le plan à JG, avec l'image de départ et un prompt complet prêt à coller (image vers vidéo), et JG le crée et l'envoie.
+- Images : d'abord Pixabay ; si rien n'est satisfaisant, JG les génère avec ChatGPT à partir d'un prompt complet de Claude.
 - Les images sont demandées avant de construire la vidéo. Le moteur les détoure sans les retoucher. Nombres, phrases, flèches et schémas restent dessinés par le moteur. Jamais de logo dessiné par une IA.
 - Images Pixabay (JG, 14/12/2026) : Pixabay est une source d'images autorisée, comme dans Actu-Basics. On cherche d'abord sur Pixabay (illustrations et images vectorielles de préférence, accordées au style manga), et on ne demande une image ChatGPT à JG que si rien ne convient. Recherche : `render-videos.yml` avec `parts=pixabay` (le seul workflow que Claude lance), candidats poussés sur la branche `ref`, image retenue copiée dans `assets/` avec sa provenance (page, auteur, licence). La clé est le secret GitHub `PIXABAY_API_KEY` de ce dépôt, jamais écrite dans un fichier ni dans un message ; JG l'ajoute dans les réglages du dépôt (même clé que celle d'Actu-Basics, un secret ne se partage pas entre dépôts). Jamais de logo ni de marque reconnaissable.
 
 ## 6. Voix et langue
 
-- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix Kokoro. Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
+- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix gratuites, **plusieurs voix pour habituer l'oreille à divers accents, américains et britanniques**, avec une voix principale (décisions de JG, 14/12/2026, 12 h 17, 12 h 30 et 12 h 43 : « Américain et britannique », qui remplace « uniquement des voix européennes » de 12 h 23). Une voix fixe par personnage (`casting.json`), voix Kokoro : John `am_michael` (américain) et Marvette `bf_emma` (britannique) portent la leçon, Kemi `af_heart` ; secondaires (`voix_secondaires`) : af_bella, bf_isabella, af_nicole, af_sarah, bf_emma, af_kore, bm_george, am_fenrir, am_puck, bm_fable. D'autres voix gratuites (Qwen3-TTS, Apache 2.0) pourront s'ajouter après un test d'écoute validé par JG.
+- **Débit (JG, 14/12/2026, 12 h 43 et 12 h 51 : « exactement comme dans Actu-Basics », 0,9)** : comme Actu-Basics (DEC-058), Kokoro parle à son rythme naturel puis la voix est ralentie de 10 % sans changer sa hauteur (ffmpeg atempo, `DEBIT` dans render_manga.py). Respiration de 0,6 s entre deux répliques et de 1,1 s entre deux pages.
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
