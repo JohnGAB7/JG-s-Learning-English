@@ -499,15 +499,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "weekday. The bank is open on weekdays.",
+     "dit": "Weekday. The bank is open on weekdays.",
      "pose": "explique",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "weekday. The bank is open on weekdays."
     },
     {
      "qui": "marvette",
-     "dit": "weekday means any day from Monday to Friday.",
+     "dit": "Weekday means any day from Monday to Friday.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "weekday means any day from Monday to Friday."
     }
    ],
    "ecran": {
@@ -521,15 +523,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "weekend. We go to the beach at the weekend.",
+     "dit": "Weekend. We go to the beach at the weekend.",
      "pose": "explique",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "weekend. We go to the beach at the weekend."
     },
     {
      "qui": "marvette",
-     "dit": "weekend means Saturday and Sunday.",
+     "dit": "Weekend means Saturday and Sunday.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "weekend means Saturday and Sunday."
     }
    ],
    "ecran": {
@@ -543,15 +547,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "date. What's the date today?",
+     "dit": "Date. What's the date today?",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "date. What's the date today?"
     },
     {
      "qui": "marvette",
-     "dit": "date means the number of the day and the month.",
+     "dit": "Date means the number of the day and the month.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "date means the number of the day and the month."
     }
    ],
    "ecran": {
@@ -565,15 +571,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "birthday. Happy birthday!",
+     "dit": "Birthday. Happy birthday!",
      "pose": "explique",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "birthday. Happy birthday!"
     },
     {
      "qui": "marvette",
-     "dit": "birthday means the day you were born, every year.",
+     "dit": "Birthday means the day you were born, every year.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "birthday means the day you were born, every year."
     }
    ],
    "ecran": {
@@ -587,15 +595,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "calendar. Write it on the calendar.",
+     "dit": "Calendar. Write it on the calendar.",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "calendar. Write it on the calendar."
     },
     {
      "qui": "marvette",
-     "dit": "calendar means a page or app that shows days and months.",
+     "dit": "Calendar means a page or app that shows days and months.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "calendar means a page or app that shows days and months."
     }
    ],
    "ecran": {
@@ -639,9 +649,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "in Monday",
+     "dit": "In Monday",
      "pose": "explique",
-     "duree": 0.9
+     "duree": 0.9,
+     "ecrit": "in Monday"
     },
     {
      "qui": "john",
@@ -669,9 +680,10 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "on July",
+     "dit": "On July",
      "pose": "explique",
-     "duree": 0.9
+     "duree": 0.9,
+     "ecrit": "on July"
     },
     {
      "qui": "john",
@@ -822,7 +834,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: on.",
+     "dit": "The answer is “on”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -846,7 +858,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: in.",
+     "dit": "The answer is “in”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -870,7 +882,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: at (US: on).",
+     "dit": "The answer is “at (US: on)”.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -893,7 +905,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "on Monday, on Mondays, on 5 May, in July, in summer, in 2026, at the weekend (US: on the weekend).",
+     "dit": "On Monday, on Mondays, on 5 May, in July, in summer, in 2026, at the weekend (US: on the weekend).",
      "pose": "presente",
      "duree": 9.4,
      "ecrit": "on Monday, on Mondays, on 5 May · in July, in summer, in 2026 · at the weekend (US: on the weekend)."
