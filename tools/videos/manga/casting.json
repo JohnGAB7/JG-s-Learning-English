@@ -1,17 +1,17 @@
 {
-  "_comment": "Single casting for every English manga video (charter, section 10). Voices: af_heart for everyone until JG decides on two voices (charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
+  "_comment": "Single casting for every English manga video (charter, section 10). Voices: American and British accents, one fixed voice per character, main voices John and Marvette (JG, 2026-12-14, 12:43; charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
   "animateurs": {
     "john": {
       "nom": "John",
       "role": "teacher",
       "sprites": "john-",
-      "voix": "af_heart"
+      "voix": "am_michael"
     },
     "marvette": {
       "nom": "Marvette",
       "role": "co-host",
       "sprites": "presentatrice-",
-      "voix": "af_heart"
+      "voix": "bf_emma"
     },
     "apprenante": {
       "nom": "Kemi",
@@ -196,5 +196,19 @@
     "Chloé": "Sophie",
     "Ben": "Daniel"
   },
-  "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names."
+  "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names.",
+  "voix_secondaires": {
+    "voisine-tresses-pied": "af_bella",
+    "cliente-pied": "bf_isabella",
+    "infirmiere-pied": "af_nicole",
+    "serveuse-pied": "af_sarah",
+    "responsable-pied": "bf_emma",
+    "voisine-ainee-pied": "af_kore",
+    "voisin-lunettes-pied": "bm_george",
+    "voisin-cles-pied": "am_fenrir",
+    "etudiant-pied": "am_puck",
+    "voisin-chemise-jaune-pied": "bm_fable",
+    "serveur-cafe-pied": "bm_george",
+    "chauffeur-taxi-pied": "am_fenrir"
+  }
 }
