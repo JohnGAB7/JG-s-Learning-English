@@ -4,10 +4,10 @@
  "numero": 60,
  "titre": "Something, anything, nothing, someone…",
  "etat": "brouillon-genere",
- "duree_estimee_s": 449.0,
+ "duree_estimee_s": 453.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Marco": "?"
+  "Inès": "cliente-pied",
+  "Marco": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: some- (positive, offers), any- (negatives, questions; “it doesn't matter which” in positives), no- + positive verb, every- + singular verb, something + adjective or else or to + verb.",
+     "dit": "Look at the board. some- (positive, offers), any- (negatives, questions; “it doesn't matter which” in positives), no- plus positive verb, every- plus singular verb, something plus adjective or else or to plus verb.",
      "pose": "explique",
      "duree": 15.9,
-     "ecrit": "Here is the rule: some- (positive, offers) · any- (negatives, questions; “it doesn't matter which” in positives) · no- + positive verb · every- + singular verb · something + adjective / else / to + verb."
+     "ecrit": "Look at the board. some- (positive, offers) · any- (negatives, questions; “it doesn't matter which” in positives) · no- + positive verb · every- + singular verb · something + adjective / else / to + verb."
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "somewhere anywhere nowhere everywhere",
+     "dit": "somewhere. anywhere. nowhere. everywhere.",
      "pose": "montre",
      "duree": 1.7
     }
@@ -303,7 +303,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“some-” sounds like (like “sum”): something, someone.",
+     "dit": "“some-” sounds like ⟦ˈsʌm⟧ (like “sum”): something, someone.",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“some-” sounds like /ˈsʌm/ (like “sum”): something /ˈsʌmθɪŋ/, someone /ˈsʌmwʌn/."
@@ -325,7 +325,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“any-” sounds like: anything.",
+     "dit": "“any-” sounds like ⟦ˈeni⟧: anything.",
      "pose": "ecoute",
      "duree": 2.6,
      "ecrit": "“any-” sounds like /ˈeni/: anything /ˈeniθɪŋ/."
@@ -347,7 +347,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“nothing”: the o sounds like as in “mother”, not like “no”. But “nobody” starts like “no”.",
+     "dit": "“nothing”: the o sounds like ⟦ʌ⟧ as in “mother”, not like “no”. But “nobody” starts like “no”.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "“nothing” /ˈnʌθɪŋ/: the o sounds like /ʌ/ as in “mother”, not like “no”. But “nobody” /ˈnəʊbədi/ starts like “no”."
@@ -523,9 +523,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "No- + positive verb.",
+     "dit": "No- plus positive verb.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "No- + positive verb."
     }
    ],
    "ecran": {
@@ -553,9 +554,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Every- + singular verb.",
+     "dit": "Every- plus singular verb.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Every- + singular verb."
     }
    ],
    "ecran": {
@@ -569,8 +571,8 @@
    "type": "dialogue",
    "decor": "Two colleagues arrive for a meeting at a company's offices in Lausanne.",
    "personnages": {
-    "Inès": "?",
-    "Marco": "?"
+    "Inès": "cliente-pied",
+    "Marco": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -633,6 +635,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Marco": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -675,8 +681,14 @@
    "consigne": "Complete with something, anything, someone or anyone.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with something, anything, someone or anyone.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
      "qui": "john",
-     "dit": "There's blank at the door.",
+     "dit": "There's … at the door.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -700,7 +712,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I didn't buy blank at the market.",
+     "dit": "I didn't buy … at the market.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -724,7 +736,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Would you like blank to drink?",
+     "dit": "Would you like … to drink?",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -766,9 +778,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Adjective, else or to + verb after: something new, someone else, nothing to do.",
+     "dit": "Adjective, else or to plus verb after: something new, someone else, nothing to do.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Adjective, else or to + verb after: something new, someone else, nothing to do."
     }
    ],
    "ecran": {
@@ -786,7 +799,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

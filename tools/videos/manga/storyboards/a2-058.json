@@ -4,10 +4,10 @@
  "numero": 58,
  "titre": "Much, many, a lot of, a few, a little",
  "etat": "brouillon-genere",
- "duree_estimee_s": 528.0,
+ "duree_estimee_s": 531.0,
  "personnages_secondaires": {
-  "Lucie": "?",
-  "Omar": "?"
+  "Lucie": "infirmiere-pied",
+  "Omar": "etudiant-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: many or a few + plural, much or a little + uncountable, a lot of + both, much or many mostly in negatives and questions.",
+     "dit": "Look at the board. many or a few plus plural, much or a little plus uncountable, a lot of plus both, much or many mostly in negatives and questions.",
      "pose": "explique",
      "duree": 13.7,
-     "ecrit": "Here is the rule: many / a few + plural · much / a little + uncountable · a lot of + both · much / many mostly in negatives and questions."
+     "ecrit": "Look at the board. many / a few + plural · much / a little + uncountable · a lot of + both · much / many mostly in negatives and questions."
     }
    ],
    "ecran": {
@@ -77,10 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "much money or a lot of money a little money little money How much money? too much money",
+     "dit": "much money or a lot of money. a little money. little money. How much money? too much money.",
      "pose": "montre",
      "duree": 7.7,
-     "ecrit": "much money / a lot of money a little money little money How much money? too much money"
+     "ecrit": "much money / a lot of money. a little money. little money. How much money? too much money."
     }
    ],
    "ecran": {
@@ -151,9 +151,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“A few” + plural countable noun means a small number, but enough: I've got a few friends in Lyon. “A little” + uncountable noun means a small amount: Can I have a little milk?",
+     "dit": "“A few” plus plural countable noun means a small number, but enough: I've got a few friends in Lyon. “A little” plus uncountable noun means a small amount: Can I have a little milk?",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "“A few” + plural countable noun means a small number, but enough: I've got a few friends in Lyon. “A little” + uncountable noun means a small amount: Can I have a little milk?"
     },
     {
      "qui": "marvette",
@@ -229,7 +230,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "“Too much or too many” = more than is good or necessary: too much sugar, too many people. Don't confuse it with “very much”: I like it very much, where “much” is an adverb.",
+     "dit": "“Too much or too many” means more than is good or necessary: too much sugar, too many people. Don't confuse it with “very much”: I like it very much, where “much” is an adverb.",
      "pose": "explique",
      "duree": 14.6,
      "ecrit": "“Too much / too many” = more than is good or necessary: too much sugar, too many people. Don't confuse it with “very much”: I like it very much, where “much” is an adverb."
@@ -527,9 +528,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Money is uncountable → much.",
+     "dit": "Money is uncountable, so much.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Money is uncountable → much."
     }
    ],
    "ecran": {
@@ -573,8 +575,8 @@
    "type": "dialogue",
    "decor": "Two friends prepare dinner for eight people in their shared flat in Montréal.",
    "personnages": {
-    "Lucie": "?",
-    "Omar": "?"
+    "Lucie": "infirmiere-pied",
+    "Omar": "etudiant-pied"
    },
    "lignes": [
     {
@@ -637,6 +639,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Omar": "etudiant-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -679,8 +685,14 @@
    "consigne": "Complete with much or many.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with much or many.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "How blank sisters have you got?",
+     "dit": "How … sisters have you got?",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -704,7 +716,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I haven't got blank time.",
+     "dit": "I haven't got … time.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -728,7 +740,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Are there blank shops in your town?",
+     "dit": "Are there … shops in your town?",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -751,7 +763,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "many or a few or few + plural; much or a little or little + uncountable; a lot of + both.",
+     "dit": "many or a few or few plus plural; much or a little or little plus uncountable; a lot of plus both.",
      "pose": "presente",
      "duree": 9.0,
      "ecrit": "many / a few / few + plural; much / a little / little + uncountable; a lot of + both."
@@ -765,16 +777,17 @@
     },
     {
      "qui": "marvette",
-     "dit": "a few or a little = some (positive); few or little = not enough (negative).",
+     "dit": "a few or a little means some (positive); few or little means not enough (negative).",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "a few / a little = some (positive); few / little = not enough (negative)."
     },
     {
      "qui": "marvette",
-     "dit": "How many + plural? How much + uncountable? How much is it? = price.",
+     "dit": "How many plus plural? How much plus uncountable? How much is it? means price.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "How many + plural? How much + uncountable? How much is it? = price."
     }
    ],
    "ecran": {
@@ -792,7 +805,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

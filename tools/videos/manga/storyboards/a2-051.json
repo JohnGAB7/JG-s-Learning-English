@@ -4,10 +4,10 @@
  "numero": 51,
  "titre": "The present perfect: a first look",
  "etat": "brouillon-genere",
- "duree_estimee_s": 478.0,
+ "duree_estimee_s": 481.0,
  "personnages_secondaires": {
-  "Clémence": "?",
-  "Olivier": "?"
+  "Clémence": "responsable-pied",
+  "Olivier": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -52,17 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The present perfect uses the helper verb have (has for he or she or it) + the past participle. Short forms: I've, you've, he's or she's or it's, we've, they've; negative haven't or hasn't.",
+     "dit": "The present perfect uses the helper verb have (has for he or she or it) plus the past participle. Short forms: I've, you've, he's or she's or it's, we've, they've; negative haven't or hasn't.",
      "pose": "presente",
      "duree": 14.6,
      "ecrit": "The present perfect uses the helper verb have (has for he / she / it) + the past participle. Short forms: I've, you've, he's / she's / it's, we've, they've; negative haven't / hasn't."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: have or has + past participle (worked, seen, gone, been…).",
+     "dit": "Look at the board. have or has plus past participle (worked, seen, gone, been…).",
      "pose": "explique",
      "duree": 6.0,
-     "ecrit": "Here is the rule: have / has + past participle (worked, seen, gone, been…)."
+     "ecrit": "Look at the board. have / has + past participle (worked, seen, gone, been…)."
     }
    ],
    "ecran": {
@@ -119,9 +119,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For regular verbs, the past participle is the same as the past simple: base + -ed (worked, played, studied, stopped).",
+     "dit": "For regular verbs, the past participle is the same as the past simple: base plus -ed (worked, played, studied, stopped).",
      "pose": "explique",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "For regular verbs, the past participle is the same as the past simple: base + -ed (worked, played, studied, stopped)."
     },
     {
      "qui": "marvette",
@@ -235,9 +236,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Often a present sentence could say the same thing: “I've lost my keys” = I don't have my keys now.",
+     "dit": "Often a present sentence could say the same thing: “I've lost my keys” means I don't have my keys now.",
      "pose": "explique",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "Often a present sentence could say the same thing: “I've lost my keys” = I don't have my keys now."
     }
    ],
    "ecran": {
@@ -290,9 +292,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The verb go has two possible participles in the present perfect, with different meanings. “Has been to” = went there and came back (experience). “Has gone to” = went there and is still there (not here now).",
+     "dit": "The verb go has two possible participles in the present perfect, with different meanings. “Has been to” means went there and came back (experience). “Has gone to” means went there and is still there (not here now).",
      "pose": "explique",
-     "duree": 15.9
+     "duree": 15.9,
+     "ecrit": "The verb go has two possible participles in the present perfect, with different meanings. “Has been to” = went there and came back (experience). “Has gone to” = went there and is still there (not here now)."
     }
    ],
    "ecran": {
@@ -353,9 +356,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "never = not at any time.",
+     "dit": "never means not at any time.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "never = not at any time."
     }
    ],
    "ecran": {
@@ -390,7 +394,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In a question, “have” is weak: Have you seen…?. In a short answer, it is strong: Yes, I HAVE.",
+     "dit": "In a question, “have” is weak: Have you seen…? In a short answer, it is strong: Yes, I HAVE.",
      "pose": "ecoute",
      "duree": 9.9,
      "ecrit": "In a question, “have” is weak: Have you seen…? /həv juː ˈsiːn/. In a short answer, it is strong: Yes, I HAVE /hæv/."
@@ -635,8 +639,8 @@
    "type": "dialogue",
    "decor": "In Brussels, Clémence is interviewing Olivier for a job in a travel agency.",
    "personnages": {
-    "Clémence": "?",
-    "Olivier": "?"
+    "Clémence": "responsable-pied",
+    "Olivier": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -699,6 +703,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Clémence": "responsable-pied",
+    "Olivier": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -740,6 +748,12 @@
    "type": "a-toi",
    "consigne": "Write the past participle.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the past participle.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "go",
@@ -813,7 +827,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Present perfect = have or has + past participle (worked, seen, gone, been, done).",
+     "dit": "Present perfect means have or has plus past participle (worked, seen, gone, been, done).",
      "pose": "presente",
      "duree": 6.0,
      "ecrit": "Present perfect = have / has + past participle (worked, seen, gone, been, done)."
@@ -832,9 +846,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Finished past time (yesterday, in 2020, ago, When…?) = past simple, never present perfect.",
+     "dit": "Finished past time (yesterday, in 2020, ago, When…?) means past simple, never present perfect.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Finished past time (yesterday, in 2020, ago, When…?) = past simple, never present perfect."
     }
    ],
    "ecran": {
@@ -852,7 +867,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

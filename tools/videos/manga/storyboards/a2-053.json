@@ -4,10 +4,10 @@
  "numero": 53,
  "titre": "Just, already, yet",
  "etat": "brouillon-genere",
- "duree_estimee_s": 466.0,
+ "duree_estimee_s": 470.0,
  "personnages_secondaires": {
-  "Awa": "?",
-  "Hugo": "?"
+  "Awa": "serveuse-pied",
+  "Hugo": "etudiant-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: have or has + just or already + past participle, haven't + past participle … yet, Have … + past participle … yet?.",
+     "dit": "Look at the board. have or has plus just or already plus past participle, haven't plus past participle … yet, Have … plus past participle … yet?",
      "pose": "explique",
      "duree": 12.4,
-     "ecrit": "Here is the rule: have / has + just / already + past participle · haven't + past participle … yet · Have … + past participle … yet?."
+     "ecrit": "Look at the board. have / has + just / already + past participle · haven't + past participle … yet · Have … + past participle … yet?"
     }
    ],
    "ecran": {
@@ -329,7 +329,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“just” is: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen.",
+     "dit": "“just” is ⟦dʒʌst⟧: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen.",
      "pose": "ecoute",
      "duree": 10.7,
      "ecrit": "“just” is /dʒʌst/: j as in “jean”, u as in “cup”. Before a consonant, the final t often disappears: I've just seen /aɪv dʒʌs ˈsiːn/."
@@ -351,7 +351,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“already” is: stress on the second syllable.",
+     "dit": "“already” is ⟦ɔːlˈredi⟧: stress on the second syllable.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“already” is /ɔːlˈredi/: stress on the second syllable."
@@ -373,7 +373,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“yet” is, with the y sound of “yes”. Do not say “jet”.",
+     "dit": "“yet” is ⟦jet⟧, with the y sound of “yes”. Do not say “jet”.",
      "pose": "ecoute",
      "duree": 6.0,
      "ecrit": "“yet” is /jet/, with the y sound of “yes”. Do not say “jet” /dʒet/."
@@ -518,9 +518,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "For a very recent action: have just + past participle.",
+     "dit": "For a very recent action: have just plus past participle.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "For a very recent action: have just + past participle."
     }
    ],
    "ecran": {
@@ -594,8 +595,8 @@
    "type": "dialogue",
    "decor": "The day before moving house in Lyon, Awa and her partner Hugo check their to-do list.",
    "personnages": {
-    "Awa": "?",
-    "Hugo": "?"
+    "Awa": "serveuse-pied",
+    "Hugo": "etudiant-pied"
    },
    "lignes": [
     {
@@ -658,6 +659,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Awa": "serveuse-pied",
+    "Hugo": "etudiant-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -700,8 +705,14 @@
    "consigne": "Complete with just, already or yet.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with just, already or yet.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "Have you finished blank?",
+     "dit": "Have you finished …?",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -725,7 +736,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I've blank eaten, thanks. I'm not hungry.",
+     "dit": "I've … eaten, thanks. I'm not hungry.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -749,7 +760,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "She's blank gone out. You missed her by one minute.",
+     "dit": "She's … gone out. You missed her by one minute.",
      "pose": "reflechi",
      "duree": 4.3,
      "pause": 5
@@ -772,9 +783,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "have just + past participle = a very short time ago (I've just arrived).",
+     "dit": "have just plus past participle means a very short time ago (I've just arrived).",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "have just + past participle = a very short time ago (I've just arrived)."
     },
     {
      "qui": "marvette",
@@ -790,9 +802,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "still + haven't = not yet, and I'm impatient.",
+     "dit": "still plus haven't means not yet, and I'm impatient.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "still + haven't = not yet, and I'm impatient."
     }
    ],
    "ecran": {
@@ -810,7 +823,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

@@ -4,10 +4,10 @@
  "numero": 59,
  "titre": "Uncountable nouns",
  "etat": "brouillon-genere",
- "duree_estimee_s": 496.0,
+ "duree_estimee_s": 499.0,
  "personnages_secondaires": {
-  "Employee": "?",
-  "Grace": "?"
+  "Grace": "infirmiere-pied",
+  "Employee": "serveur-cafe-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: uncountable: no a or an, no -s, singular verb, some or much or a little + noun, a piece of or a cup of or a slice of + noun.",
+     "dit": "Look at the board. uncountable: no a or an, no -s, singular verb, some or much or a little plus noun, a piece of or a cup of or a slice of plus noun.",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: uncountable: no a / an, no -s, singular verb · some / much / a little + noun · a piece of / a cup of / a slice of + noun."
+     "ecrit": "Look at the board. uncountable: no a / an, no -s, singular verb · some / much / a little + noun · a piece of / a cup of / a slice of + noun."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "an information, two informations many advices, a few advices The furnitures are new. How many luggages have you got?",
+     "dit": "an information, two informations. many advices, a few advices. The furnitures are new. How many luggages have you got?",
      "pose": "montre",
      "duree": 8.1
     }
@@ -212,9 +212,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To talk about one unit or an exact quantity, add a countable noun + of: a piece of advice, two pieces of furniture, a piece of information.",
+     "dit": "To talk about one unit or an exact quantity, add a countable noun plus of: a piece of advice, two pieces of furniture, a piece of information.",
      "pose": "explique",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "To talk about one unit or an exact quantity, add a countable noun + of: a piece of advice, two pieces of furniture, a piece of information."
     },
     {
      "qui": "marvette",
@@ -300,9 +301,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "work → a job, a task; travel → a trip, a journey; luggage → a suitcase, a bag; furniture → a chair, a table; advice → a tip, a suggestion; money → a coin, a note (US: a bill).",
+     "dit": "work, so a job, a task; travel, so a trip, a journey; luggage, so a suitcase, a bag; furniture, so a chair, a table; advice, so a tip, a suggestion; money, so a coin, a note (US: a bill).",
      "pose": "explique",
-     "duree": 16.7
+     "duree": 16.7,
+     "ecrit": "work → a job, a task; travel → a trip, a journey; luggage → a suitcase, a bag; furniture → a chair, a table; advice → a tip, a suggestion; money → a coin, a note (US: a bill)."
     }
    ],
    "ecran": {
@@ -342,9 +344,10 @@
     },
     {
      "qui": "john",
-     "dit": "Container + of.",
+     "dit": "Container plus of.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Container + of."
     }
    ],
    "ecran": {
@@ -363,9 +366,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "loaf → loaves.",
+     "dit": "loaf, so loaves.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "loaf → loaves."
     }
    ],
    "ecran": {
@@ -400,7 +404,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“furniture”: stress on the first syllable; the t sounds like.",
+     "dit": "“furniture”: stress on the first syllable; the t sounds like ⟦tʃ⟧.",
      "pose": "ecoute",
      "duree": 5.1,
      "ecrit": "“furniture” /ˈfɜːnɪtʃə/: stress on the first syllable; the t sounds like /tʃ/."
@@ -422,7 +426,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“luggage”: the end sounds like (as in “village”).",
+     "dit": "“luggage”: the end sounds like ⟦ɪdʒ⟧ (as in “village”).",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“luggage” /ˈlʌɡɪdʒ/: the end sounds like /ɪdʒ/ (as in “village”)."
@@ -644,8 +648,8 @@
    "type": "dialogue",
    "decor": "A Cameroonian student arrives at Brussels Airport and speaks to someone at the information desk.",
    "personnages": {
-    "Employee": "?",
-    "Grace": "?"
+    "Grace": "infirmiere-pied",
+    "Employee": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -708,6 +712,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Grace": "infirmiere-pied",
+    "Employee": "serveur-cafe-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -749,6 +757,12 @@
    "type": "a-toi",
    "consigne": "Write C (countable) or U (uncountable).",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write C (countable) or U (uncountable).",
+     "pose": "presente",
+     "duree": 3.4
+    },
     {
      "qui": "john",
      "dit": "advice",
@@ -862,7 +876,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

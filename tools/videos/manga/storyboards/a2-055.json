@@ -4,11 +4,11 @@
  "numero": 55,
  "titre": "Mustn’t or don’t have to?",
  "etat": "brouillon-genere",
- "duree_estimee_s": 440.0,
+ "duree_estimee_s": 445.0,
  "personnages_secondaires": {
-  "Guard": "?",
-  "Linda": "?",
-  "Ryan": "?"
+  "Guard": "chauffeur-taxi-pied",
+  "Linda": "cliente-pied",
+  "Ryan": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -30,9 +30,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Almost! Today's lesson: Mustn’t or don’t have to?.",
+     "dit": "Almost! Today's lesson: Mustn’t or don’t have to?",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Almost! Today's lesson: Mustn’t or don’t have to?."
     },
     {
      "qui": "john",
@@ -59,10 +60,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: mustn't + base = not allowed, don't or doesn't have to + base = not necessary.",
+     "dit": "Look at the board. mustn't plus base means not allowed, don't or doesn't have to plus base means not necessary.",
      "pose": "explique",
      "duree": 9.0,
-     "ecrit": "Here is the rule: mustn't + base = not allowed · don't / doesn't have to + base = not necessary."
+     "ecrit": "Look at the board. mustn't + base = not allowed · don't / doesn't have to + base = not necessary."
     }
    ],
    "ecran": {
@@ -160,9 +161,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "In British English, “needn't + base” means the same as “don't have to”: “You needn't bring anything”. “Don't need to” is also very common.",
+     "dit": "In British English, “needn't plus base” means the same as “don't have to”: “You needn't bring anything”. “Don't need to” is also very common.",
      "pose": "explique",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "In British English, “needn't + base” means the same as “don't have to”: “You needn't bring anything”. “Don't need to” is also very common."
     },
     {
      "qui": "marvette",
@@ -268,7 +270,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“mustn't” is: the first t is silent. Don't say “must-ent”.",
+     "dit": "“mustn't” is ⟦ˈmʌsnt⟧: the first t is silent. Don't say “must-ent”.",
      "pose": "ecoute",
      "duree": 4.7,
      "ecrit": "“mustn't” is /ˈmʌsnt/: the first t is silent. Don't say “must-ent”."
@@ -312,7 +314,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“needn't” is, two syllables.",
+     "dit": "“needn't” is ⟦ˈniːdnt⟧, two syllables.",
      "pose": "ecoute",
      "duree": 2.1,
      "ecrit": "“needn't” is /ˈniːdnt/, two syllables."
@@ -457,9 +459,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Free = no need to pay, not a prohibition.",
+     "dit": "Free means no need to pay, not a prohibition.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "Free = no need to pay, not a prohibition."
     }
    ],
    "ecran": {
@@ -534,9 +537,9 @@
    "type": "dialogue",
    "decor": "In a museum in Ottawa, a guard talks to two visitors from Douala, Linda and her son Ryan.",
    "personnages": {
-    "Guard": "?",
-    "Linda": "?",
-    "Ryan": "?"
+    "Guard": "chauffeur-taxi-pied",
+    "Linda": "cliente-pied",
+    "Ryan": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -592,6 +595,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Guard": "chauffeur-taxi-pied",
+    "Linda": "cliente-pied",
+    "Ryan": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -633,6 +641,12 @@
    "type": "a-toi",
    "consigne": "Does the sentence show a prohibition or no obligation?",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Does the sentence show a prohibition or no obligation?",
+     "pose": "presente",
+     "duree": 4.7
+    },
     {
      "qui": "john",
      "dit": "You mustn't cross the road here.",
@@ -706,13 +720,14 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "mustn't + base = not allowed.",
+     "dit": "mustn't plus base means not allowed.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "mustn't + base = not allowed."
     },
     {
      "qui": "marvette",
-     "dit": "don't or doesn't have to + base = not necessary (you can choose).",
+     "dit": "don't or doesn't have to plus base means not necessary (you can choose).",
      "pose": "presente",
      "duree": 5.6,
      "ecrit": "don't / doesn't have to + base = not necessary (you can choose)."
@@ -747,7 +762,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

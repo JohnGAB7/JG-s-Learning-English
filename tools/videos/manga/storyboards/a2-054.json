@@ -4,10 +4,10 @@
  "numero": 54,
  "titre": "Must and have to",
  "etat": "brouillon-genere",
- "duree_estimee_s": 494.0,
+ "duree_estimee_s": 501.0,
  "personnages_secondaires": {
-  "Jean-Paul": "?",
-  "Nathalie": "?"
+  "Nathalie": "responsable-pied",
+  "Jean-Paul": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: must + base (never changes), have to or has to + base, had to (past), will have to (future).",
+     "dit": "Look at the board. must plus base (never changes), have to or has to plus base, had to (past), will have to (future).",
      "pose": "explique",
      "duree": 11.1,
-     "ecrit": "Here is the rule: must + base (never changes) · have to / has to + base · had to (past) · will have to (future)."
+     "ecrit": "Look at the board. must + base (never changes) · have to / has to + base · had to (past) · will have to (future)."
     }
    ],
    "ecran": {
@@ -329,7 +329,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“must” is often weak: or even before a consonant (I must go). For emphasis, say.",
+     "dit": "“must” is often weak: or even before a consonant (I must go). For emphasis, say ⟦mʌst⟧.",
      "pose": "ecoute",
      "duree": 9.0,
      "ecrit": "“must” is often weak: /məst/ or even /məs/ before a consonant (I must go /aɪ məs ˈɡəʊ/). For emphasis, say /mʌst/."
@@ -351,7 +351,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“have to” is with an f sound, not v; “has to” is with an s; “had to” is.",
+     "dit": "“have to” is ⟦ˈhæf tə⟧ with an f sound, not v; “has to” is ⟦ˈhæs tə⟧ with an s; “had to” is ⟦ˈhæt tə⟧.",
      "pose": "ecoute",
      "duree": 10.3,
      "ecrit": "“have to” is /ˈhæf tə/ with an f sound, not v; “has to” is /ˈhæs tə/ with an s; “had to” is /ˈhæt tə/."
@@ -373,7 +373,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“have got to” often sounds like in speech: I've got to go (sometimes written “gotta” in text messages — avoid it in writing).",
+     "dit": "“have got to” often sounds like ⟦ˈɡɒtə⟧ in speech: I've got to go (sometimes written “gotta” in text messages — avoid it in writing).",
      "pose": "ecoute",
      "duree": 11.6,
      "ecrit": "“have got to” often sounds like /ˈɡɒtə/ in speech: I've got to go /aɪv ˈɡɒtə ˈɡəʊ/ (sometimes written “gotta” in text messages — avoid it in writing)."
@@ -489,9 +489,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "shift means a period of work time, e.g. 7 a.m. to 3 p.m..",
+     "dit": "shift means a period of work time, e.g. 7 a.m. to 3 p.m.",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "shift means a period of work time, e.g. 7 a.m. to 3 p.m.."
     }
    ],
    "ecran": {
@@ -595,8 +596,8 @@
    "type": "dialogue",
    "decor": "Jean-Paul is starting a new job in a hospital in Liège. A colleague, Nathalie, explains the rules.",
    "personnages": {
-    "Jean-Paul": "?",
-    "Nathalie": "?"
+    "Nathalie": "responsable-pied",
+    "Jean-Paul": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -652,6 +653,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Nathalie": "responsable-pied",
+    "Jean-Paul": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -694,8 +699,14 @@
    "consigne": "Complete with must, have to or has to (sometimes more than one answer is possible).",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with must, have to or has to (sometimes more than one answer is possible).",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
      "qui": "john",
-     "dit": "My sister blank wear a uniform at school.",
+     "dit": "My sister … wear a uniform at school.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -719,7 +730,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I blank remember to buy bread.",
+     "dit": "I … remember to buy bread.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -743,7 +754,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Students blank arrive before 8:30.",
+     "dit": "Students … arrive before 8:30.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -766,22 +777,24 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "must + base: never changes, no to (I must go, she must go).",
+     "dit": "must plus base: never changes, no to (I must go, she must go).",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "must + base: never changes, no to (I must go, she must go)."
     },
     {
      "qui": "marvette",
-     "dit": "have to or has to + base: changes with the subject; questions with do or does (Do I have to…?).",
+     "dit": "have to or has to plus base: changes with the subject; questions with do or does (Do I have to…?).",
      "pose": "presente",
      "duree": 8.6,
      "ecrit": "have to / has to + base: changes with the subject; questions with do / does (Do I have to…?)."
     },
     {
      "qui": "marvette",
-     "dit": "must = personal obligation or written rule; have to = outside obligation (law, job).",
+     "dit": "must means personal obligation or written rule; have to means outside obligation (law, job).",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "must = personal obligation or written rule; have to = outside obligation (law, job)."
     },
     {
      "qui": "marvette",
@@ -805,7 +818,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

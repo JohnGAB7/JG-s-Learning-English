@@ -4,10 +4,10 @@
  "numero": 57,
  "titre": "Could / would you…? (polite requests)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 510.0,
+ "duree_estimee_s": 519.0,
  "personnages_secondaires": {
-  "Mr Ndiaye": "?",
-  "Receptionist": "?"
+  "Receptionist": "serveuse-pied",
+  "Mr Ndiaye": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -53,16 +53,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "To ask someone to do something, ask a question with a modal + you + base verb. The more “distant” the form, the more polite it sounds.",
+     "dit": "To ask someone to do something, ask a question with a modal plus you plus base verb. The more “distant” the form, the more polite it sounds.",
      "pose": "presente",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "To ask someone to do something, ask a question with a modal + you + base verb. The more “distant” the form, the more polite it sounds."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Can or Could or Would you + base …?, Would you mind + verb-ing …?, Can or Could or May I + base …?.",
+     "dit": "Look at the board. Can or Could or Would you plus base …?, Would you mind plus verb-ing …?, Can or Could or May I plus base …?",
      "pose": "explique",
      "duree": 12.9,
-     "ecrit": "Here is the rule: Can / Could / Would you + base …? · Would you mind + verb-ing …? · Can / Could / May I + base …?."
+     "ecrit": "Look at the board. Can / Could / Would you + base …? · Would you mind + verb-ing …? · Can / Could / May I + base …?"
     }
    ],
    "ecran": {
@@ -78,7 +79,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "with friends and family almost always OK service situations strangers, work when you ask a lot",
+     "dit": "with friends and family. almost always OK. service situations. strangers, work. when you ask a lot.",
      "pose": "montre",
      "duree": 6.9
     }
@@ -151,13 +152,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Would you mind + verb-ing?” means “Is it a problem for you to…?”. The verb after mind is always in the -ing form.",
+     "dit": "“Would you mind plus verb-ing?” means “Is it a problem for you to…?”. The verb after mind is always in the -ing form.",
      "pose": "explique",
-     "duree": 9.9
+     "duree": 9.9,
+     "ecrit": "“Would you mind + verb-ing?” means “Is it a problem for you to…?”. The verb after mind is always in the -ing form."
     },
     {
      "qui": "marvette",
-     "dit": "Trap: to say yes (to agree to help), you answer with a negative: “No, not at all.” or “Of course not.” (= it's no problem for me). Answering “Yes” would mean “yes, it is a problem”.",
+     "dit": "Trap: to say yes (to agree to help), you answer with a negative: “No, not at all.” or “Of course not.” ( means it's no problem for me). Answering “Yes” would mean “yes, it is a problem”.",
      "pose": "explique",
      "duree": 15.4,
      "ecrit": "Trap: to say yes (to agree to help), you answer with a negative: “No, not at all.” / “Of course not.” (= it's no problem for me). Answering “Yes” would mean “yes, it is a problem”."
@@ -298,7 +300,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Could you” often sounds like: d + y join to make; the same with “Would you”.",
+     "dit": "“Could you” often sounds like ⟦ˈkʊdʒuː⟧: d plus y join to make; the same with “Would you”.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "“Could you” often sounds like /ˈkʊdʒuː/: d + y join to make /dʒ/; the same with “Would you” /ˈwʊdʒuː/."
@@ -564,8 +566,8 @@
    "type": "dialogue",
    "decor": "At a hotel reception desk in Quebec City. Mr Ndiaye has just arrived after a long trip from Dakar.",
    "personnages": {
-    "Mr Ndiaye": "?",
-    "Receptionist": "?"
+    "Receptionist": "serveuse-pied",
+    "Mr Ndiaye": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -635,6 +637,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Mr Ndiaye": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -677,6 +683,13 @@
    "consigne": "Write the best request for each situation: Can you…? (friend) or Could you…? / Would you mind…? (stranger, work).",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Write the best request for each situation: Can you…? (friend) or Could you…? or Would you mind…? (stranger, work).",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "Your turn. Write the best request for each situation: Can you…? (friend) or Could you…? / Would you mind…? (stranger, work)."
+    },
+    {
      "qui": "john",
      "dit": "To your brother: pass you the remote control.",
      "pose": "reflechi",
@@ -685,9 +698,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Can you pass me the remote?.",
+     "dit": "The answer is: Can you pass me the remote?",
      "pose": "pouce",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "The answer is: Can you pass me the remote?."
     }
    ],
    "ecran": {
@@ -709,7 +723,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Could you turn your music down, please? or Would you mind turning your music down?.",
+     "dit": "The answer is: Could you turn your music down, please? or Would you mind turning your music down?",
      "pose": "pouce",
      "duree": 7.7,
      "ecrit": "The answer is: Could you turn your music down, please? / Would you mind turning your music down?."
@@ -734,7 +748,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Could you read my report, please? or Would you mind reading my report?.",
+     "dit": "The answer is: Could you read my report, please? or Would you mind reading my report?",
      "pose": "pouce",
      "duree": 6.9,
      "ecrit": "The answer is: Could you read my report, please? / Would you mind reading my report?."
@@ -751,7 +765,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Asking someone: Can you…? (informal) → Could or Would you…? (polite) → Would you mind + -ing? (very polite).",
+     "dit": "Asking someone: Can you…? (informal), so Could or Would you…? (polite), so Would you mind plus -ing? (very polite).",
      "pose": "presente",
      "duree": 8.1,
      "ecrit": "Asking someone: Can you…? (informal) → Could / Would you…? (polite) → Would you mind + -ing? (very polite)."
@@ -765,7 +779,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Would you mind…? → to agree: No, not at all or Of course not.",
+     "dit": "Would you mind…?, so to agree: No, not at all or Of course not.",
      "pose": "presente",
      "duree": 6.0,
      "ecrit": "Would you mind…? → to agree: No, not at all / Of course not."
@@ -793,7 +807,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

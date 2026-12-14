@@ -4,10 +4,10 @@
  "numero": 56,
  "titre": "Should (giving advice)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 495.0,
+ "duree_estimee_s": 498.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Mariam": "?"
+  "Inès": "cliente-pied",
+  "Mariam": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: should or shouldn't + base verb, Should I + base …?, I (don't) think you should + base.",
+     "dit": "Look at the board. should or shouldn't plus base verb, Should I plus base …?, I (don't) think you should plus base.",
      "pose": "explique",
      "duree": 10.3,
-     "ecrit": "Here is the rule: should / shouldn't + base verb · Should I + base …? · I (don't) think you should + base."
+     "ecrit": "Look at the board. should / shouldn't + base verb · Should I + base …? · I (don't) think you should + base."
     }
    ],
    "ecran": {
@@ -123,9 +123,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“You should + base” is the simplest way to give advice. To be more polite or less direct, add “I think” or “maybe”: “I think you should…”, “Maybe you should…”.",
+     "dit": "“You should plus base” is the simplest way to give advice. To be more polite or less direct, add “I think” or “maybe”: “I think you should…”, “Maybe you should…”.",
      "pose": "explique",
-     "duree": 12.9
+     "duree": 12.9,
+     "ecrit": "“You should + base” is the simplest way to give advice. To be more polite or less direct, add “I think” or “maybe”: “I think you should…”, “Maybe you should…”."
     },
     {
      "qui": "marvette",
@@ -172,9 +173,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "“Ought to” means almost the same as should, but it is less common and a bit more formal: “You ought to apologise”. “You'd better + base” is stronger: if you don't do it, there will be a problem.",
+     "dit": "“Ought to” means almost the same as should, but it is less common and a bit more formal: “You ought to apologise”. “You'd better plus base” is stronger: if you don't do it, there will be a problem.",
      "pose": "explique",
-     "duree": 16.3
+     "duree": 16.3,
+     "ecrit": "“Ought to” means almost the same as should, but it is less common and a bit more formal: “You ought to apologise”. “You'd better + base” is stronger: if you don't do it, there will be a problem."
     }
    ],
    "ecran": {
@@ -284,9 +286,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Negative advice: I don't think + should.",
+     "dit": "Negative advice: I don't think plus should.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "Negative advice: I don't think + should."
     }
    ],
    "ecran": {
@@ -299,7 +302,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“should” is: the l is silent, and the vowel is short as in “book”. Weak form:.",
+     "dit": "“should” is ⟦ʃʊd⟧: the l is silent, and the vowel is short as in “book”. Weak form:.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "“should” is /ʃʊd/: the l is silent, and the vowel is short as in “book”. Weak form: /ʃəd/."
@@ -321,7 +324,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“shouldn't” is: two syllables, a light t.",
+     "dit": "“shouldn't” is ⟦ˈʃʊdnt⟧: two syllables, a light t.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“shouldn't” is /ˈʃʊdnt/: two syllables, a light t."
@@ -548,9 +551,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Question: Should + subject, no do.",
+     "dit": "Question: Should plus subject, no do.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Question: Should + subject, no do."
     }
    ],
    "ecran": {
@@ -564,8 +568,8 @@
    "type": "dialogue",
    "decor": "Inès, a student in Brussels, can't sleep before her exams. She talks to her friend Mariam.",
    "personnages": {
-    "Inès": "?",
-    "Mariam": "?"
+    "Inès": "cliente-pied",
+    "Mariam": "responsable-pied"
    },
    "lignes": [
     {
@@ -628,6 +632,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Mariam": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -670,8 +678,14 @@
    "consigne": "Complete with should or shouldn't.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with should or shouldn't.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "You have a fever. You blank go to work today.",
+     "dit": "You have a fever. You … go to work today.",
      "pose": "reflechi",
      "duree": 4.3,
      "pause": 5
@@ -695,7 +709,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "It's very cold. You blank wear a warm jacket.",
+     "dit": "It's very cold. You … wear a warm jacket.",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -719,7 +733,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "You blank eat so much sugar. It's bad for your teeth.",
+     "dit": "You … eat so much sugar. It's bad for your teeth.",
      "pose": "reflechi",
      "duree": 4.7,
      "pause": 5
@@ -742,7 +756,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "should or shouldn't + base verb = advice.",
+     "dit": "should or shouldn't plus base verb means advice.",
      "pose": "presente",
      "duree": 3.4,
      "ecrit": "should / shouldn't + base verb = advice."
@@ -763,7 +777,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "should = advice (a choice); must or have to = obligation.",
+     "dit": "should means advice (a choice); must or have to means obligation.",
      "pose": "presente",
      "duree": 4.7,
      "ecrit": "should = advice (a choice); must / have to = obligation."
@@ -784,7 +798,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

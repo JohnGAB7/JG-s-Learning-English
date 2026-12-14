@@ -4,11 +4,11 @@
  "numero": 52,
  "titre": "Ever / never",
  "etat": "brouillon-genere",
- "duree_estimee_s": 479.0,
+ "duree_estimee_s": 482.0,
  "personnages_secondaires": {
-  "Chloé": "?",
-  "Kwame": "?",
-  "Marie": "?"
+  "Chloé": "cliente-pied",
+  "Kwame": "voisin-cles-pied",
+  "Marie": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -54,17 +54,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Ever” means “at any time in your life until now”. Put it between have or has and the past participle: Have you ever + past participle?",
+     "dit": "“Ever” means “at any time in your life until now”. Put it between have or has and the past participle: Have you ever plus past participle?",
      "pose": "presente",
      "duree": 11.1,
      "ecrit": "“Ever” means “at any time in your life until now”. Put it between have / has and the past participle: Have you ever + past participle?"
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Have or Has + subject + ever + past participle?, subject + have or has + never + past participle.",
+     "dit": "Look at the board. Have or Has plus subject plus ever plus past participle?, subject plus have or has plus never plus past participle.",
      "pose": "explique",
      "duree": 10.7,
-     "ecrit": "Here is the rule: Have / Has + subject + ever + past participle? · subject + have / has + never + past participle."
+     "ecrit": "Look at the board. Have / Has + subject + ever + past participle? · subject + have / has + never + past participle."
     }
    ],
    "ecran": {
@@ -124,9 +124,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "In a full negative answer, “never” replaces “not”: I've never + past participle. Never use never and not together (no double negative).",
+     "dit": "In a full negative answer, “never” replaces “not”: I've never plus past participle. Never use never and not together (no double negative).",
      "pose": "explique",
-     "duree": 9.4
+     "duree": 9.4,
+     "ecrit": "In a full negative answer, “never” replaces “not”: I've never + past participle. Never use never and not together (no double negative)."
     }
    ],
    "ecran": {
@@ -184,15 +185,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Superlative + noun + I've ever + past participle” describes an exceptional experience: “the best … I've ever …”.",
+     "dit": "“Superlative plus noun plus I've ever plus past participle” describes an exceptional experience: “the best … I've ever …”.",
      "pose": "explique",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "“Superlative + noun + I've ever + past participle” describes an exceptional experience: “the best … I've ever …”."
     },
     {
      "qui": "marvette",
-     "dit": "“It's the first time + I've + past participle” says something is happening for the first time. English uses the present perfect here, not the present simple.",
+     "dit": "“It's the first time plus I've plus past participle” says something is happening for the first time. English uses the present perfect here, not the present simple.",
      "pose": "explique",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "“It's the first time + I've + past participle” says something is happening for the first time. English uses the present perfect here, not the present simple."
     }
    ],
    "ecran": {
@@ -253,9 +256,10 @@
     },
     {
      "qui": "john",
-     "dit": "has + she + ever + participle.",
+     "dit": "has plus she plus ever plus participle.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "has + she + ever + participle."
     }
    ],
    "ecran": {
@@ -289,7 +293,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“ever” is (UK) or (US); “never” is: a short e as in “pet”.",
+     "dit": "“ever” is ⟦ˈevə⟧ (UK) or (US); “never” is ⟦ˈnevə⟧: a short e as in “pet”.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "“ever” is /ˈevə/ (UK) / /ˈevər/ (US); “never” is /ˈnevə/: a short e as in “pet”."
@@ -311,7 +315,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In “Have you ever…?”, the words link:; “you ever” sounds almost like.",
+     "dit": "In “Have you ever…?”, the words link:; “you ever” sounds almost like ⟦juˈwevə⟧.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "In “Have you ever…?”, the words link: /həv juː ˈevə/; “you ever” sounds almost like /juˈwevə/."
@@ -553,9 +557,9 @@
    "type": "dialogue",
    "decor": "During a lunch break in Montreal, some colleagues play “Have you ever…?”.",
    "personnages": {
-    "Chloé": "?",
-    "Kwame": "?",
-    "Marie": "?"
+    "Chloé": "cliente-pied",
+    "Kwame": "voisin-cles-pied",
+    "Marie": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -618,6 +622,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Chloé": "cliente-pied",
+    "Kwame": "voisin-cles-pied",
+    "Marie": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -660,8 +669,14 @@
    "consigne": "Complete with ever or never.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with ever or never.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "Have you blank been to Ghana?",
+     "dit": "Have you … been to Ghana?",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -685,7 +700,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I've blank eaten frogs' legs.",
+     "dit": "I've … eaten frogs' legs.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -709,7 +724,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Has your brother blank worked in a restaurant?",
+     "dit": "Has your brother … worked in a restaurant?",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -732,15 +747,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Have you ever + past participle? = life experience (ever = at any time in your life).",
+     "dit": "Have you ever plus past participle? means life experience (ever means at any time in your life).",
      "pose": "presente",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "Have you ever + past participle? = life experience (ever = at any time in your life)."
     },
     {
      "qui": "marvette",
-     "dit": "I've never + past participle: never is already negative, no not.",
+     "dit": "I've never plus past participle: never is already negative, no not.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "I've never + past participle: never is already negative, no not."
     },
     {
      "qui": "marvette",
@@ -771,7 +788,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
