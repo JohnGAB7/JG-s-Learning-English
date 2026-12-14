@@ -6,13 +6,13 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 475.0,
  "personnages_secondaires": {
-  "Claire": "infirmiere-pied",
+  "Vanele": "infirmiere-pied",
   "Fatou": "cliente-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "Fatou is back from a trip to Canada. Her friend Claire calls her from Lyon.",
+   "decor": "Fatou is back from a trip to Canada. Her friend Vanele calls her from Lyon.",
    "lignes": [
     {
      "qui": "john",
@@ -639,14 +639,14 @@
   },
   {
    "type": "dialogue",
-   "decor": "Fatou is back from a trip to Canada. Her friend Claire calls her from Lyon.",
+   "decor": "Fatou is back from a trip to Canada. Her friend Vanele calls her from Lyon.",
    "personnages": {
-    "Claire": "infirmiere-pied",
+    "Vanele": "infirmiere-pied",
     "Fatou": "cliente-pied"
    },
    "lignes": [
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Welcome back! How was Canada?",
      "pose": "neutre",
      "duree": 2.1,
@@ -660,7 +660,7 @@
      "note": "fly → flew; take → took."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Did you see the snow?",
      "pose": "neutre",
      "duree": 2.1,
@@ -674,7 +674,7 @@
      "note": "buy → bought."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Ha! What did you eat?",
      "pose": "neutre",
      "duree": 2.1,
@@ -688,7 +688,7 @@
      "note": "eat → ate; meet → met."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Did you speak French or English?",
      "pose": "neutre",
      "duree": 2.6,
@@ -706,7 +706,7 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Claire": "infirmiere-pied",
+    "Vanele": "infirmiere-pied",
     "Fatou": "cliente-pied"
    },
    "lignes": [
@@ -717,7 +717,7 @@
      "duree": 3.9
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Welcome back! How was Canada?",
      "pose": "neutre",
      "duree": 2.1,
@@ -731,7 +731,7 @@
      "pause": 7.0
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Did you see the snow?",
      "pose": "neutre",
      "duree": 2.1,

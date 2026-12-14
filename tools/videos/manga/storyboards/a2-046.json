@@ -6,13 +6,13 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 452.0,
  "personnages_secondaires": {
-  "Thomas": "serveur-cafe-pied",
+  "Sagnol": "serveur-cafe-pied",
   "Nadia": "cliente-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Thomas.",
+   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Sagnol.",
    "lignes": [
     {
      "qui": "john",
@@ -584,14 +584,14 @@
   },
   {
    "type": "dialogue",
-   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Thomas.",
+   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Sagnol.",
    "personnages": {
-    "Thomas": "serveur-cafe-pied",
+    "Sagnol": "serveur-cafe-pied",
     "Nadia": "cliente-pied"
    },
    "lignes": [
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "So, which flat do you prefer?",
      "pose": "neutre",
      "duree": 2.6,
@@ -605,7 +605,7 @@
      "note": "Two short comparatives."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Is it more expensive?",
      "pose": "neutre",
      "duree": 1.7,
@@ -619,7 +619,7 @@
      "note": "a bit = a small difference."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "And the other one?",
      "pose": "neutre",
      "duree": 1.7,
@@ -633,7 +633,7 @@
      "note": "much + comparative; noisy → noisier."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Hmm. A quieter flat is better for your sleep.",
      "pose": "neutre",
      "duree": 3.9,
@@ -651,7 +651,7 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Thomas": "serveur-cafe-pied",
+    "Sagnol": "serveur-cafe-pied",
     "Nadia": "cliente-pied"
    },
    "lignes": [
@@ -662,7 +662,7 @@
      "duree": 3.9
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "So, which flat do you prefer?",
      "pose": "neutre",
      "duree": 2.6,
@@ -676,7 +676,7 @@
      "pause": 6.6
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Is it more expensive?",
      "pose": "neutre",
      "duree": 1.7,
