@@ -136,6 +136,16 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Generated pages remain under `docs/` and must never be edited by hand. Never run a workflow or CI run. Standing approval (JG, 2026-11-15 22:34): once a site fix or improvement JG asked for is done and verified (build, validators, browser test), open the PR, merge it into master and verify it live, without asking again.
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
+## Merges (JG, 2026-12-14)
+- JG approves every merge in this project for both Claude accounts: once a pull request is ready (checks relevant to it pass, no conflict), Claude merges it without asking again. Publication on social networks stays JG's.
+
+## Manga videos: new format (JG, 2026-12-14)
+- **Video creation charter: `tools/videos/CHARTE-VIDEOS.md`** is the single source of video rules for both Claude accounts. Every new JG decision on videos goes there, dated, the same day (JG, 2026-12-14: no information asymmetry). Images, characters and mini-videos are requested from JG with one complete ChatGPT prompt per item, as in Actu-Basics.
+- All English videos restart from zero in manga / comic style, animated in vector graphics, with JG's Learning English identity only (logo, palette), never Actu-Basics branding. Full plan: `plans/videos-manga-anglais.md` in the private repo JohnGAB7/grandir-chaque-jour.
+- Characters (JG, 2026-12-14, replaces Kofi and Echo from the plan): use the name **John** and, where possible, the casual-outfit characters already drawn in the Actu-Basics repo (`assets/personnages/manga/sources/planche-john-tenues.png`), instead of creating new characters. Do not draw new main characters unless JG asks.
+- Subscriber first names (JG, 2026-12-14): videos may use the first names of the newsletter subscribers for secondary characters, first name only, never a surname, town, job or any profile detail, always mixed with other first names. The subscriber list itself never enters this repository.
+- Old-style videos already on YouTube stay online until replaced. Work branch: `claude2/videos-manga` (second Claude account).
+
 ## Videos and channels (JG, 2026-11-15 11:41 and 11:52)
 - JG's Learning English is an independent project with its own channels (YouTube, TikTok, Instagram, created by JG). Videos use only its own logo and palette, never Actu-Basics branding; only the Actu-Basics technical engine is reused.
 - Published long videos (JG, 2026-11-16): YouTube IDs in `tools/data/videos.json` (lesson id → video id); the build embeds them at the top of the lesson (FR and EN), other lessons keep the coming-soon slot. Channel: @JGsLearningEnglish.
