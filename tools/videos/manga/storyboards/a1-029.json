@@ -1,0 +1,863 @@
+{
+ "id": "a1-029",
+ "niveau": "A1",
+ "numero": 29,
+ "titre": "Wh- questions (what, where, who…)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 479.0,
+ "personnages_secondaires": {
+  "Emmanuel": "?",
+  "Julie": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a conversation café in Montreal, Julie meets Emmanuel, who is new from Cameroon.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Where you live?",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Wh- questions (what, where, who…).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Where do you live?",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Wh- questions (what, where, who…)",
+    "niveau": "A1",
+    "numero": 29
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Most of them start with “wh-”, so we call them Wh- words; “how” is in the same family. The question word always comes at the start of the question.",
+     "pose": "presente",
+     "duree": 12.4
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: Question word + auxiliary (is or are or do or does or can) + subject + verb…? — Where do you live?.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Here is the rule: Question word + auxiliary (is / are / do / does / can) + subject + verb…? — Where do you live?."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Question word + auxiliary (is / are / do / does / can) + subject + verb…? — Where do you live?",
+    "titre": "Question words"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What's your name? Where do you live? When is your birthday? Who is that man? Why are you sad?",
+     "pose": "montre",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "It asks about…",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "what",
+      "a thing, an idea",
+      "What's your name?"
+     ],
+     [
+      "where",
+      "a place",
+      "Where do you live?"
+     ],
+     [
+      "when",
+      "a time",
+      "When is your birthday?"
+     ],
+     [
+      "who",
+      "a person",
+      "Who is that man?"
+     ],
+     [
+      "why",
+      "a reason",
+      "Why are you sad?"
+     ],
+     [
+      "how",
+      "a way, a state",
+      "How do you go to work?"
+     ],
+     [
+      "which",
+      "a choice from a small group",
+      "Which bus goes to the centre?"
+     ],
+     [
+      "whose",
+      "the owner",
+      "Whose phone is this?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, you can't keep the order of a statement in a question (“Where you live?” is wrong). You need an auxiliary before the subject.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "With “be”, “can” or the present continuous, the auxiliary is already there: just put it before the subject. With the present simple, add “do” or “does”; the main verb is then in the base form (no s).",
+     "pose": "explique",
+     "duree": 15.9
+    }
+   ],
+   "ecran": {
+    "titre": "Word order: Wh- + auxiliary + subject + verb",
+    "tableau": {
+     "entetes": [
+      "Tense / verb",
+      "Question word",
+      "Auxiliary",
+      "Subject",
+      "Verb + rest"
+     ],
+     "lignes": [
+      [
+       "be",
+       "Where",
+       "is",
+       "your office?",
+       "—"
+      ],
+      [
+       "present simple",
+       "Where",
+       "do",
+       "you",
+       "live?"
+      ],
+      [
+       "present simple (he/she/it)",
+       "What time",
+       "does",
+       "the shop",
+       "open?"
+      ],
+      [
+       "present continuous",
+       "What",
+       "are",
+       "you",
+       "doing?"
+      ],
+      [
+       "can",
+       "How many languages",
+       "can",
+       "she",
+       "speak?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“How” goes with an adjective or adverb to ask about a measure: how old (age), how tall (height), how far (distance), how long (time), how often (frequency). “How much or how many” are in lesson 30.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "“How” goes with an adjective or adverb to ask about a measure: how old (age), how tall (height), how far (distance), how long (time), how often (frequency). “How much / how many” are in lesson 30."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“What” and “which” go with a noun: what time, what colour, what kind of music. Use “which” when the choice is small and known (Which one, the red or the blue?) and “what” when the choice is open.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "How + adjective, What / Which + noun",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When a verb has a preposition (be from, talk to, look at, wait for), the preposition stays at the end of the question in normal English: “Where are you from?”, not “From where are you?”.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "This is the normal form in speaking and in writing.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "The preposition at the end",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When “who” or “what” is the subject of the verb (you ask WHO does the action), don't use “do or does”: “Who lives here?”. Compare: “Who do you love?” (“you” is the subject).",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "When “who” or “what” is the subject of the verb (you ask WHO does the action), don't use “do / does”: “Who lives here?”. Compare: “Who do you love?” (“you” is the subject)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "At this level, learn the common questions: “Who wants coffee?”, “What happens next?”. Lesson 68 looks at this in more detail.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "When “who” or “what” is the subject",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Where does your sister work? — In a bank.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "does + work (no s).",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Where does your sister work? — In a bank.",
+    "note": "does + work (no s)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What are you reading? — A novel.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Present continuous.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "What are you reading? — A novel.",
+    "note": "Present continuous."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why is the shop closed?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "be: is before the subject.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Why is the shop closed?",
+    "note": "be: is before the subject."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In what, where, when, why, which, “wh” sounds like:,,,. But who, whose and whom start with:,.",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "In what, where, when, why, which, “wh” sounds like /w/: /wɒt/, /weə/, /wen/, /waɪ/. But who, whose and whom start with /h/: /huː/, /huːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In what, where, when, why, which, “wh” sounds like /w/: /wɒt/, /weə/, /wen/, /waɪ/. But who, whose and whom start with /h/: /huː/, /huːz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a Wh- question, the voice goes down at the end (like a statement): “Where do you LIVE? ↘”.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In a Wh- question, the voice goes down at the end (like a statement): “Where do you LIVE? ↘”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In fast speech, “do you” gets short: “Where do you live?” ≈; “What do you” ≈.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "In fast speech, “do you” gets short: “Where do you live?” ≈ /ˈweə dʒə ˈlɪv/; “What do you” ≈ /ˈwɒdʒə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In fast speech, “do you” gets short: “Where do you live?” ≈ /ˈweə dʒə ˈlɪv/; “What do you” ≈ /ˈwɒdʒə/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "what. What's your job?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "what means used to ask about a thing or information.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "what",
+    "exemple": "What's your job?",
+    "sens": "used to ask about a thing or information"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "where. Where is the station?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "where means used to ask about a place.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "where",
+    "exemple": "Where is the station?",
+    "sens": "used to ask about a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "when. When is the meeting?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "when means used to ask about a time.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "when",
+    "exemple": "When is the meeting?",
+    "sens": "used to ask about a time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "who. Who is your teacher?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "who means used to ask about a person.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "who",
+    "exemple": "Who is your teacher?",
+    "sens": "used to ask about a person"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "why. Why are you tired?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "why means used to ask about a reason.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "why",
+    "exemple": "Why are you tired?",
+    "sens": "used to ask about a reason"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Where you live?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Where do you live?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need the auxiliary “do” before the subject.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Where you live?",
+    "juste": "Where do you live?",
+    "pourquoi": "You need the auxiliary “do” before the subject."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Where does she lives?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Where does she live?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “does”, use the base verb, no s.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Where does she lives?",
+    "juste": "Where does she live?",
+    "pourquoi": "After “does”, use the base verb, no s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What age have you?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How old are you?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask about age with “How old + be”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "What age have you?",
+    "juste": "How old are you?",
+    "pourquoi": "Ask about age with “How old + be”."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a conversation café in Montreal, Julie meets Emmanuel, who is new from Cameroon.",
+   "personnages": {
+    "Emmanuel": "?",
+    "Julie": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Julie",
+     "dit": "Hi! What's your name?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "what + be."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "I'm Emmanuel. Nice to meet you.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A polite phrase."
+    },
+    {
+     "qui": "Julie",
+     "dit": "Where are you from, Emmanuel?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Preposition at the end."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "I'm from Bamenda, in Cameroon.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Answer with “from”."
+    },
+    {
+     "qui": "Julie",
+     "dit": "Cool! Why are you in Montreal?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "why + be."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Because I'm a student at the university. I study engineering.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Answer to why: because."
+    },
+    {
+     "qui": "Julie",
+     "dit": "And how often do you come to this café?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "how often = frequency."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Every Thursday. What about you? What do you do?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "“What do you do?” = What's your job?"
+    },
+    {
+     "qui": "Julie",
+     "dit": "I'm a nurse. Which language do you want to practise tonight, English or French?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "which = a choice of two."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "English, please!",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "A short answer."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Julie",
+     "dit": "Hi! What's your name?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "I'm Emmanuel. Nice to meet you.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Julie",
+     "dit": "Where are you from, Emmanuel?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "I'm from Bamenda, in Cameroon.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with what, where, when, who, why, how or whose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "blank do you live? — In Lille.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: Where.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ do you live? — In Lille.",
+    "reponse": "Where",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with what, where, when, who, why, how or whose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "blank is your birthday? — In May.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: When.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ is your birthday? — In May.",
+    "reponse": "When",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with what, where, when, who, why, how or whose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "blank is that woman? — She's my aunt.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: Who.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ is that woman? — She's my aunt.",
+    "reponse": "Who",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Order: question word + auxiliary + subject + verb (QASI): Where do you live? What are you doing?",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present simple: do or does + base verb (Where does she work?).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Present simple: do / does + base verb (Where does she work?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "How old or how often or how far or how long; What time or what colour or what kind of; which = small choice; whose = owner.",
+     "pose": "presente",
+     "duree": 11.6,
+     "ecrit": "How old / how often / how far / how long; What time / what colour / what kind of; which = small choice; whose = owner."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The preposition stays at the end: Where are you from? Who are you waiting for?",
+     "pose": "presente",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Order: question word + auxiliary + subject + verb (QASI): Where do you live? What are you doing?",
+     "Present simple: do / does + base verb (Where does she work?).",
+     "How old / how often / how far / how long; What time / what colour / what kind of; which = small choice; whose = owner.",
+     "The preposition stays at the end: Where are you from? Who are you waiting for?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-029/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-029/"
+}
