@@ -197,7 +197,7 @@ def skin(a: np.ndarray) -> np.ndarray:
     return (r > 150) & (g > 80) & (g < 185) & (b < 130) & (r - b > 70) & (a[..., 3] > 200)
 
 
-def patch_box(base: np.ndarray, other: np.ndarray, margin: int, min_area: int = 300):
+def patch_box(base: np.ndarray, other: np.ndarray, margin: int, min_area: int = 300, eyes: bool = False):
     """Box around what really changed on the face (skin becoming mouth or eye, or the reverse), ignoring the
     thin differences of a redrawn outline. Union of the two largest changes (two eyes, or mouth and chin)."""
     d = np.abs(base[..., :3] - other[..., :3]).sum(2)
@@ -209,6 +209,18 @@ def patch_box(base: np.ndarray, other: np.ndarray, margin: int, min_area: int = 
         area = int((lab[sl] == i + 1).sum())
         if area >= min_area:
             found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+    if eyes:
+        # On a small (full-length) figure an eye can stay under min_area: keep every change of at least a quarter of
+        # the largest one lying at the same height (the other eye), never an earring or the mouth below.
+        for i, sl in enumerate(ndimage.find_objects(lab)):
+            area = int((lab[sl] == i + 1).sum())
+            if 40 <= area < min_area:
+                found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+        found = sorted(found, reverse=True)
+        if found:
+            big = found[0]
+            top, bottom = big[1][1], big[1][3]
+            found = [f for f in found if f[0] >= big[0] / 4 and top - 10 <= (f[1][1] + f[1][3]) / 2 <= bottom + 10][:2]
     found = sorted(found, reverse=True)[:2]
     if not found:
         return None
@@ -247,7 +259,7 @@ def expressions() -> None:
         # the variants and laid on the first drawing, with soft edges.
         base = np.asarray(aligned[0]).astype(int)
         mouth = patch_box(base, np.asarray(aligned[2]).astype(int), 10)
-        eyes = patch_box(base, np.asarray(aligned[3]).astype(int), 8)
+        eyes = patch_box(base, np.asarray(aligned[3]).astype(int), 8, eyes=True)
         aligned[0].save(FOLDER / f"{name}.png", optimize=True)
         for c, state, box in zip(aligned[1:], STATES[1:], (mouth, mouth, eyes)):
             if box is None:
