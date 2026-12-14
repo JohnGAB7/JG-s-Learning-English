@@ -4,10 +4,10 @@
  "numero": 31,
  "titre": "Some and any",
  "etat": "brouillon-genere",
- "duree_estimee_s": 472.0,
+ "duree_estimee_s": 475.0,
  "personnages_secondaires": {
-  "Aminata": "?",
-  "Thomas": "?"
+  "Aminata": "infirmiere-pied",
+  "Thomas": "serveur-cafe-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: some + plural or uncountable (positive, offers, requests), any + plural or uncountable (negatives, questions).",
+     "dit": "Look at the board. some plus plural or uncountable (positive, offers, requests), any plus plural or uncountable (negatives, questions).",
      "pose": "explique",
      "duree": 8.6,
-     "ecrit": "Here is the rule: some + plural / uncountable (positive, offers, requests) · any + plural / uncountable (negatives, questions)."
+     "ecrit": "Look at the board. some + plural / uncountable (positive, offers, requests) · any + plural / uncountable (negatives, questions)."
     }
    ],
    "ecran": {
@@ -169,9 +169,10 @@
     },
     {
      "qui": "john",
-     "dit": "“Any” in a positive sentence has another meaning: “it doesn't matter which”. “Take any seat” = sit where you want.",
+     "dit": "“Any” in a positive sentence has another meaning: “it doesn't matter which”. “Take any seat” means sit where you want.",
      "pose": "reflechi",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "“Any” in a positive sentence has another meaning: “it doesn't matter which”. “Take any seat” = sit where you want."
     }
    ],
    "ecran": {
@@ -184,9 +185,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "You can replace “not … any” with “no” + noun and a positive verb: “There isn't any milk” = “There's no milk”. “No” is a little stronger.",
+     "dit": "You can replace “not … any” with “no” plus noun and a positive verb: “There isn't any milk” means “There's no milk”. “No” is a little stronger.",
      "pose": "explique",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "You can replace “not … any” with “no” + noun and a positive verb: “There isn't any milk” = “There's no milk”. “No” is a little stronger."
     },
     {
      "qui": "marvette",
@@ -290,7 +292,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Before a noun, “some” is weak: “some water” =. Alone or at the end of a sentence, it is strong: “Yes, I've got some” =.",
+     "dit": "Before a noun, “some” is weak: “some water” means. Alone or at the end of a sentence, it is strong: “Yes, I've got some” means.",
      "pose": "ecoute",
      "duree": 12.0,
      "ecrit": "Before a noun, “some” is weak: “some water” = /səm ˈwɔːtə/. Alone or at the end of a sentence, it is strong: “Yes, I've got some” = /sʌm/."
@@ -312,7 +314,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“any” is (“enny”). “many” and “any” rhyme.",
+     "dit": "“any” is ⟦ˈeni⟧ (“enny”). “many” and “any” rhyme.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“any” is /ˈeni/ (“enny”). “many” and “any” rhyme."
@@ -334,7 +336,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Link before a vowel: “any eggs” =; “some apples” =.",
+     "dit": "Link before a vowel: “any eggs” means; “some apples” means.",
      "pose": "ecoute",
      "duree": 6.0,
      "ecrit": "Link before a vowel: “any eggs” = /ˌeni ˈeɡz/; “some apples” = /səm ˈæplz/."
@@ -556,8 +558,8 @@
    "type": "dialogue",
    "decor": "In Liège, Thomas and his flatmate Aminata want to make pancakes for some friends.",
    "personnages": {
-    "Aminata": "?",
-    "Thomas": "?"
+    "Aminata": "infirmiere-pied",
+    "Thomas": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -627,6 +629,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Aminata": "infirmiere-pied",
+    "Thomas": "serveur-cafe-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -669,8 +675,14 @@
    "consigne": "Complete with some or any.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with some or any.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "There are blank apples on the table.",
+     "dit": "There are … apples on the table.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -694,7 +706,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I haven't got blank brothers.",
+     "dit": "I haven't got … brothers.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -718,7 +730,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Is there blank coffee?",
+     "dit": "Is there … coffee?",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -741,9 +753,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "some + plural or uncountable in positive sentences; any in negatives and questions.",
+     "dit": "some plus plural or uncountable in positive sentences; any in negatives and questions.",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "some + plural or uncountable in positive sentences; any in negatives and questions."
     },
     {
      "qui": "marvette",
@@ -760,7 +773,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "not any = no; never two negatives (I haven't got any money or I've got no money).",
+     "dit": "not any means no; never two negatives (I haven't got any money or I've got no money).",
      "pose": "presente",
      "duree": 7.3,
      "ecrit": "not any = no; never two negatives (I haven't got any money / I've got no money)."
@@ -781,7 +794,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

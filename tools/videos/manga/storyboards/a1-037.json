@@ -4,10 +4,10 @@
  "numero": 37,
  "titre": "Asking for directions",
  "etat": "brouillon-genere",
- "duree_estimee_s": 480.0,
+ "duree_estimee_s": 485.0,
  "personnages_secondaires": {
-  "Ama": "?",
-  "Luc": "?"
+  "Ama": "voisine-tresses-pied",
+  "Luc": "etudiant-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Excuse me, how do I get to…? — Go straight on, turn left at…, take the second right. It's on the left or opposite….",
+     "dit": "Look at the board. Excuse me, how do I get to…? — Go straight on, turn left at…, take the second right. It's on the left or opposite….",
      "pose": "explique",
      "duree": 12.0,
-     "ecrit": "Here is the rule: Excuse me, how do I get to…? — Go straight on, turn left at…, take the second right. It's on the left / opposite…."
+     "ecrit": "Look at the board. Excuse me, how do I get to…? — Go straight on, turn left at…, take the second right. It's on the left / opposite…."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "a simple question the most natural question you don't know if there is one very polite asking about distance",
+     "dit": "a simple question. the most natural question. you don't know if there is one. very polite. asking about distance.",
      "pose": "montre",
      "duree": 8.1
     }
@@ -282,9 +282,10 @@
     },
     {
      "qui": "john",
-     "dit": "at + place.",
+     "dit": "at plus place.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "at + place."
     }
    ],
    "ecran": {
@@ -319,7 +320,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“straight” is, like “great”: don't say the gh.",
+     "dit": "“straight” is ⟦streɪt⟧, like “great”: don't say the gh.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“straight” is /streɪt/, like “great”: don't say the gh."
@@ -363,7 +364,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Excuse me”: the s in “excuse” (verb) is.",
+     "dit": "“Excuse me”: the s in “excuse” (verb) is a z sound.",
      "pose": "ecoute",
      "duree": 4.7,
      "ecrit": "“Excuse me” /ɪkˈskjuːz miː/: the s in “excuse” (verb) is /z/."
@@ -586,8 +587,8 @@
    "type": "dialogue",
    "decor": "In Brussels, Ama, a tourist from Ghana, is looking for the Grand-Place. She asks a man in the street, Luc.",
    "personnages": {
-    "Ama": "?",
-    "Luc": "?"
+    "Ama": "voisine-tresses-pied",
+    "Luc": "etudiant-pied"
    },
    "lignes": [
     {
@@ -664,6 +665,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Ama": "voisine-tresses-pied",
+    "Luc": "etudiant-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -706,8 +711,14 @@
    "consigne": "Complete with on, at, past, opposite, straight or the.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with on, at, past, opposite, straight or the.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
      "qui": "john",
-     "dit": "Go blank on.",
+     "dit": "Go … on.",
      "pose": "reflechi",
      "duree": 1.3,
      "pause": 5
@@ -731,7 +742,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Turn left blank the traffic lights.",
+     "dit": "Turn left … the traffic lights.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -755,7 +766,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The bank is blank the right.",
+     "dit": "The bank is … the right.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -820,7 +831,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

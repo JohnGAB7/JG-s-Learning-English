@@ -4,10 +4,10 @@
  "numero": 38,
  "titre": "Shopping",
  "etat": "brouillon-genere",
- "duree_estimee_s": 515.0,
+ "duree_estimee_s": 522.0,
  "personnages_secondaires": {
-  "Assistant": "?",
-  "Fatima": "?"
+  "Assistant": "responsable-pied",
+  "Fatima": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In British English, we often name a shop after the person who works there + ’s: “the baker's”, “the butcher's”, “the chemist's”. You can also say “the bakery”, “the pharmacy”.",
+     "dit": "In British English, we often name a shop after the person who works there plus ’s: “the baker's”, “the butcher's”, “the chemist's”. You can also say “the bakery”, “the pharmacy”.",
      "pose": "presente",
-     "duree": 12.9
+     "duree": 12.9,
+     "ecrit": "In British English, we often name a shop after the person who works there + ’s: “the baker's”, “the butcher's”, “the chemist's”. You can also say “the bakery”, “the pharmacy”."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Can I help you? — I'm just looking or I'm looking for…, Have you got it in…?, Can I try it on?, Can I pay by card?.",
+     "dit": "Look at the board. Can I help you? — I'm just looking or I'm looking for…, Have you got it in…?, Can I try it on?, Can I pay by card?",
      "pose": "explique",
      "duree": 14.6,
-     "ecrit": "Here is the rule: Can I help you? — I'm just looking / I'm looking for… · Have you got it in…? · Can I try it on? · Can I pay by card?."
+     "ecrit": "Look at the board. Can I help you? — I'm just looking / I'm looking for… · Have you got it in…? · Can I try it on? · Can I pay by card?"
     }
    ],
    "ecran": {
@@ -324,7 +325,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "try on + them or these trousers.",
+     "dit": "try on plus them or these trousers.",
      "pose": "presente",
      "duree": 3.0,
      "ecrit": "try on + them / these trousers."
@@ -340,7 +341,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“receipt” is: don't say the p (“ri-seet”).",
+     "dit": "“receipt” is ⟦rɪˈsiːt⟧: don't say the p (“ri-seet”).",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“receipt” is /rɪˈsiːt/: don't say the p (“ri-seet”)."
@@ -362,7 +363,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Can I try it on?” is linked in one chain: ≈ “kuh-nai-trai-yi-ton”.",
+     "dit": "“Can I try it on?” is linked in one chain: sounds like “kuh-nai-trai-yi-ton”.",
      "pose": "ecoute",
      "duree": 7.3,
      "ecrit": "“Can I try it on?” is linked in one chain: /kən aɪ ˈtraɪ ɪt ˈɒn/ ≈ “kuh-nai-trai-yi-ton”."
@@ -384,7 +385,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“chemist's”: “ch” sounds like. The final -sts needs practice.",
+     "dit": "“chemist's”: “ch” sounds like ⟦k⟧. The final -sts needs practice.",
      "pose": "ecoute",
      "duree": 4.7,
      "ecrit": "“chemist's” /ˈkemɪsts/: “ch” sounds like /k/. The final -sts needs practice."
@@ -529,9 +530,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Say “pay for” + the thing you buy.",
+     "dit": "Say “pay for” plus the thing you buy.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Say “pay for” + the thing you buy."
     }
    ],
    "ecran": {
@@ -606,8 +608,8 @@
    "type": "dialogue",
    "decor": "In Montreal, in November, Fatima is looking for a winter coat in a clothes shop.",
    "personnages": {
-    "Assistant": "?",
-    "Fatima": "?"
+    "Assistant": "responsable-pied",
+    "Fatima": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -684,6 +686,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Assistant": "responsable-pied",
+    "Fatima": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -725,6 +731,12 @@
    "type": "a-toi",
    "consigne": "Where do you buy these things? Write the name of the shop (British English).",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Where do you buy these things? Write the name of the shop (British English).",
+     "pose": "presente",
+     "duree": 6.9
+    },
     {
      "qui": "john",
      "dit": "bread and croissants",
@@ -841,7 +853,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

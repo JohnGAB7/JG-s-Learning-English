@@ -4,10 +4,10 @@
  "numero": 36,
  "titre": "Linking words: and, but, because",
  "etat": "brouillon-genere",
- "duree_estimee_s": 485.0,
+ "duree_estimee_s": 488.0,
  "personnages_secondaires": {
-  "Koffi": "?",
-  "Mariam": "?"
+  "Koffi": "chauffeur-taxi-pied",
+  "Mariam": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: A and B (adding), A, but B (contrast), A because B (reason), A or B (choice; negatives).",
+     "dit": "Look at the board. A and B (adding), A, but B (contrast), A because B (reason), A or B (choice; negatives).",
      "pose": "explique",
      "duree": 10.3,
-     "ecrit": "Here is the rule: A and B (adding) · A, but B (contrast) · A because B (reason) · A or B (choice; negatives)."
+     "ecrit": "Look at the board. A and B (adding) · A, but B (contrast) · A because B (reason) · A or B (choice; negatives)."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "a full sentence after it only a noun after it question and answer",
+     "dit": "a full sentence after it. only a noun after it. question and answer.",
      "pose": "montre",
      "duree": 5.6
     }
@@ -291,7 +291,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“and” is almost always weak: or even. “fish and chips” =, “rock and roll” = “rock'n'roll”.",
+     "dit": "“and” is almost always weak: or even. “fish and chips” means, “rock and roll” means “rock'n'roll”.",
      "pose": "ecoute",
      "duree": 9.0,
      "ecrit": "“and” is almost always weak: /ən/ or even /n/. “fish and chips” = /ˌfɪʃ n ˈtʃɪps/, “rock and roll” = “rock'n'roll”."
@@ -335,7 +335,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“because” is (UK) or (US), with the stress on the second syllable. In fast speech:.",
+     "dit": "“because” is ⟦bɪˈkɒz⟧ (UK) or (US), with the stress on the second syllable. In fast speech:.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "“because” is /bɪˈkɒz/ (UK) or /bɪˈkʌz/ (US), with the stress on the second syllable. In fast speech: /kəz/."
@@ -540,9 +540,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Before subject + verb: “because”.",
+     "dit": "Before subject plus verb: “because”.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Before subject + verb: “because”."
     }
    ],
    "ecran": {
@@ -556,8 +557,8 @@
    "type": "dialogue",
    "decor": "In Abidjan, Koffi phones his friend Mariam to plan the weekend.",
    "personnages": {
-    "Koffi": "?",
-    "Mariam": "?"
+    "Koffi": "chauffeur-taxi-pied",
+    "Mariam": "responsable-pied"
    },
    "lignes": [
     {
@@ -620,6 +621,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Koffi": "chauffeur-taxi-pied",
+    "Mariam": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -662,8 +667,14 @@
    "consigne": "Complete with and, but or because.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with and, but or because.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "I'm hungry blank I want a sandwich.",
+     "dit": "I'm hungry … I want a sandwich.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -687,7 +698,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The film is long blank it's very good.",
+     "dit": "The film is long … it's very good.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -711,7 +722,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "She's tired blank she works at night.",
+     "dit": "She's tired … she works at night.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -734,27 +745,31 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "and = adding; in a list: A, B and C.",
+     "dit": "and means adding; in a list: A, B and C.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "and = adding; in a list: A, B and C."
     },
     {
      "qui": "marvette",
-     "dit": "but = contrast (often with a comma before it); no “but” without a contrast.",
+     "dit": "but means contrast (often with a comma before it); no “but” without a contrast.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "but = contrast (often with a comma before it); no “but” without a contrast."
     },
     {
      "qui": "marvette",
-     "dit": "because + subject + verb (because it's raining); because of + noun (because of the rain).",
+     "dit": "because plus subject plus verb (because it's raining); because of plus noun (because of the rain).",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "because + subject + verb (because it's raining); because of + noun (because of the rain)."
     },
     {
      "qui": "marvette",
-     "dit": "or = choice; in a negative sentence: I don't like tea or coffee.",
+     "dit": "or means choice; in a negative sentence: I don't like tea or coffee.",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "or = choice; in a negative sentence: I don't like tea or coffee."
     }
    ],
    "ecran": {
@@ -772,7 +787,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

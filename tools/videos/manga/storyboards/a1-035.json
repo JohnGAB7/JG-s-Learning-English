@@ -4,10 +4,10 @@
  "numero": 35,
  "titre": "Adjectives: position and order",
  "etat": "brouillon-genere",
- "duree_estimee_s": 470.0,
+ "duree_estimee_s": 474.0,
  "personnages_secondaires": {
-  "Agent": "?",
-  "Moana": "?"
+  "Agent": "responsable-pied",
+  "Moana": "serveuse-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: (a or an) + opinion + size + age + shape + colour + origin + material + NOUN, be or look or feel + adjective.",
+     "dit": "Look at the board. (a or an) plus opinion plus size plus age plus shape plus colour plus origin plus material plus NOUN, be or look or feel plus adjective.",
      "pose": "explique",
      "duree": 13.3,
-     "ecrit": "Here is the rule: (a / an) + opinion + size + age + shape + colour + origin + material + NOUN · be / look / feel + adjective."
+     "ecrit": "Look at the board. (a / an) + opinion + size + age + shape + colour + origin + material + NOUN · be / look / feel + adjective."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "a tall man two tall women tall children the important people the red one",
+     "dit": "a tall man. two tall women. tall children. the important people. the red one.",
      "pose": "montre",
      "duree": 6.0
     }
@@ -171,9 +171,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "In practice, we rarely use more than two or three adjectives. Remember: opinion → size → age → colour → origin → material.",
+     "dit": "In practice, we rarely use more than two or three adjectives. Remember: opinion, so size, so age, so colour, so origin, so material.",
      "pose": "explique",
-     "duree": 9.9
+     "duree": 9.9,
+     "ecrit": "In practice, we rarely use more than two or three adjectives. Remember: opinion → size → age → colour → origin → material."
     },
     {
      "qui": "john",
@@ -360,9 +361,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In adjective + noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”.",
+     "dit": "In adjective plus noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”.",
      "pose": "ecoute",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "In adjective + noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”."
     },
     {
      "qui": "john",
@@ -381,9 +383,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In noun + noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”.",
+     "dit": "In noun plus noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”.",
      "pose": "ecoute",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "In noun + noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”."
     },
     {
      "qui": "john",
@@ -402,7 +405,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“an” links to the next word: “an old car” = ≈ “a-nold car”.",
+     "dit": "“an” links to the next word: “an old car” means sounds like “a-nold car”.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "“an” links to the next word: “an old car” = /ən ˈəʊld kɑː/ ≈ “a-nold car”."
@@ -600,7 +603,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: an old French house",
+     "dit": "Oops! Say: an old French house.",
      "pose": "montre",
      "duree": 2.6,
      "tampon": "OOPS!"
@@ -623,8 +626,8 @@
    "type": "dialogue",
    "decor": "At Brussels airport, Moana can't find her bag. She describes it to the man at the lost property office.",
    "personnages": {
-    "Agent": "?",
-    "Moana": "?"
+    "Agent": "responsable-pied",
+    "Moana": "serveuse-pied"
    },
    "lignes": [
     {
@@ -701,6 +704,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Moana": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -743,6 +750,12 @@
    "consigne": "Add the adjective in brackets in the right place.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Add the adjective in brackets in the right place.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
      "qui": "john",
      "dit": "I've got a car. (new)",
      "pose": "reflechi",
@@ -751,7 +764,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: I've got a new car..",
+     "dit": "The answer is: I've got a new car.",
      "pose": "pouce",
      "duree": 3.4
     }
@@ -775,7 +788,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: They are French students..",
+     "dit": "The answer is: They are French students.",
      "pose": "pouce",
      "duree": 3.0
     }
@@ -799,7 +812,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: It's an interesting book..",
+     "dit": "The answer is: It's an interesting book.",
      "pose": "pouce",
      "duree": 3.0
     }
@@ -854,7 +867,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

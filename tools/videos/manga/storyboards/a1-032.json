@@ -4,10 +4,10 @@
  "numero": 32,
  "titre": "The imperative (instructions)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 437.0,
+ "duree_estimee_s": 439.0,
  "personnages_secondaires": {
-  "Grandma": "?",
-  "Léa": "?"
+  "Grandma": "voisine-ainee-pied",
+  "Léa": "serveuse-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Base verb (Open…), Don't + verb (Don't open…), Be or Don't be + adjective, Let's + verb.",
+     "dit": "Look at the board. Base verb (Open…), Don't plus verb (Don't open…), Be or Don't be plus adjective, Let's plus verb.",
      "pose": "explique",
      "duree": 10.3,
-     "ecrit": "Here is the rule: Base verb (Open…) · Don't + verb (Don't open…) · Be / Don't be + adjective · Let's + verb."
+     "ecrit": "Look at the board. Base verb (Open…) · Don't + verb (Don't open…) · Be / Don't be + adjective · Let's + verb."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "an instruction say not to do something about behaviour about behaviour for you and me",
+     "dit": "an instruction. say not to do something. about behaviour. about behaviour. for you and me.",
      "pose": "montre",
      "duree": 6.4
     }
@@ -190,9 +190,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Let's” (= let us) + base verb suggests doing something together: “Let's go to the beach!”.",
+     "dit": "“Let's” ( means let us) plus base verb suggests doing something together: “Let's go to the beach!”.",
      "pose": "explique",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "“Let's” (= let us) + base verb suggests doing something together: “Let's go to the beach!”."
     },
     {
      "qui": "marvette",
@@ -211,9 +212,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "On signs, you see the imperative (“Keep left”, “Push”, “Pull”, “Mind the gap”) and also “No + -ing” for things that are not allowed: “No smoking”, “No parking”.",
+     "dit": "On signs, you see the imperative (“Keep left”, “Push”, “Pull”, “Mind the gap”) and also “No plus -ing” for things that are not allowed: “No smoking”, “No parking”.",
      "pose": "explique",
-     "duree": 12.0
+     "duree": 12.0,
+     "ecrit": "On signs, you see the imperative (“Keep left”, “Push”, “Pull”, “Mind the gap”) and also “No + -ing” for things that are not allowed: “No smoking”, “No parking”."
     },
     {
      "qui": "marvette",
@@ -238,9 +240,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Positive + please.",
+     "dit": "Positive plus please.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Positive + please."
     }
    ],
    "ecran": {
@@ -316,7 +319,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Don't” is; in fast speech the t often disappears before a consonant: “Don't worry” ≈.",
+     "dit": "“Don't” is ⟦dəʊnt⟧; in fast speech the t often disappears before a consonant: “Don't worry” sounds like ⟦dəʊn ˈwʌri⟧.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "“Don't” is /dəʊnt/; in fast speech the t often disappears before a consonant: “Don't worry” ≈ /dəʊn ˈwʌri/."
@@ -338,7 +341,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Let's” is one syllable; “Let's go” =.",
+     "dit": "“Let's” is one syllable; “Let's go” means.",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“Let's” /lets/ is one syllable; “Let's go” = /lets ˈɡəʊ/."
@@ -513,9 +516,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Negative: “Don't” + verb.",
+     "dit": "Negative: “Don't” plus verb.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Negative: “Don't” + verb."
     }
    ],
    "ecran": {
@@ -559,8 +563,8 @@
    "type": "dialogue",
    "decor": "On a video call from Douala, Léa's grandmother teaches her to make fried plantain. Léa is in Paris.",
    "personnages": {
-    "Grandma": "?",
-    "Léa": "?"
+    "Grandma": "voisine-ainee-pied",
+    "Léa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -630,6 +634,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Grandma": "voisine-ainee-pied",
+    "Léa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -672,6 +680,12 @@
    "consigne": "Write the negative imperative.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Write the negative imperative.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
      "qui": "john",
      "dit": "Open the window.",
      "pose": "reflechi",
@@ -680,7 +694,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Don't open the window..",
+     "dit": "The answer is: Don't open the window.",
      "pose": "pouce",
      "duree": 3.0
     }
@@ -704,7 +718,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Don't be late..",
+     "dit": "The answer is: Don't be late.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -728,7 +742,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Don't sit here..",
+     "dit": "The answer is: Don't sit here.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -744,15 +758,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Imperative = base verb, no subject, no s: Open the door. The same for one or many people.",
+     "dit": "Imperative means base verb, no subject, no s: Open the door. The same for one or many people.",
      "pose": "presente",
-     "duree": 7.7
+     "duree": 7.7,
+     "ecrit": "Imperative = base verb, no subject, no s: Open the door. The same for one or many people."
     },
     {
      "qui": "marvette",
-     "dit": "Negative: Don't + verb (Don't touch!); with an adjective: Be careful! Don't be late!",
+     "dit": "Negative: Don't plus verb (Don't touch!); with an adjective: Be careful! Don't be late!",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Negative: Don't + verb (Don't touch!); with an adjective: Be careful! Don't be late!"
     },
     {
      "qui": "marvette",
@@ -762,9 +778,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Let's + verb to suggest (Let's go!); Let's not…; Let me… = I will do it.",
+     "dit": "Let's plus verb to suggest (Let's go!); Let's not…; Let me… means I will do it.",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "Let's + verb to suggest (Let's go!); Let's not…; Let me… = I will do it."
     }
    ],
    "ecran": {
@@ -782,7 +799,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

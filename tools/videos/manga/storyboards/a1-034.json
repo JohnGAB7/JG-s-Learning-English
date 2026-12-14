@@ -4,11 +4,11 @@
  "numero": 34,
  "titre": "Would like (asking politely)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 487.0,
+ "duree_estimee_s": 490.0,
  "personnages_secondaires": {
-  "Nadia": "?",
-  "Pieter": "?",
-  "Waiter": "?"
+  "Waiter": "serveur-cafe-pied",
+  "Nadia": "cliente-pied",
+  "Pieter": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I'd like + noun, I'd like to + verb, Would you like…? — Yes, please. or I'd love to!.",
+     "dit": "Look at the board. I'd like plus noun, I'd like to plus verb, Would you like…? — Yes, please. or I'd love to!",
      "pose": "explique",
      "duree": 10.7,
-     "ecrit": "Here is the rule: I'd like + noun · I'd like to + verb · Would you like…? — Yes, please. / I'd love to!."
+     "ecrit": "Look at the board. I'd like + noun · I'd like to + verb · Would you like…? — Yes, please. / I'd love to!"
     }
    ],
    "ecran": {
@@ -145,9 +145,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Would you like + noun?” offers something: “Would you like a biscuit?”. “Would you like to + verb?” invites someone: “Would you like to come to my party?”",
+     "dit": "“Would you like plus noun?” offers something: “Would you like a biscuit?”. “Would you like to plus verb?” invites someone: “Would you like to come to my party?”",
      "pose": "explique",
-     "duree": 12.0
+     "duree": 12.0,
+     "ecrit": "“Would you like + noun?” offers something: “Would you like a biscuit?”. “Would you like to + verb?” invites someone: “Would you like to come to my party?”"
     },
     {
      "qui": "marvette",
@@ -210,9 +211,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To say what you want another person to do, use “would like + person + to + verb”. Never use “that” here.",
+     "dit": "To say what you want another person to do, use “would like plus person plus to plus verb”. Never use “that” here.",
      "pose": "explique",
-     "duree": 9.4
+     "duree": 9.4,
+     "ecrit": "To say what you want another person to do, use “would like + person + to + verb”. Never use “that” here."
     },
     {
      "qui": "marvette",
@@ -294,7 +296,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“would” is: don't say the l. “Would” and “wood” sound the same.",
+     "dit": "“would” is ⟦wʊd⟧: don't say the l. “Would” and “wood” sound the same.",
      "pose": "ecoute",
      "duree": 5.6,
      "ecrit": "“would” is /wʊd/: don't say the l. “Would” and “wood” sound the same."
@@ -513,9 +515,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Would like + to + verb.",
+     "dit": "Would like plus to plus verb.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Would like + to + verb."
     }
    ],
    "ecran": {
@@ -559,9 +562,9 @@
    "type": "dialogue",
    "decor": "In a beach restaurant in Kribi, Cameroon. Nadia and her Belgian colleague Pieter order food.",
    "personnages": {
-    "Nadia": "?",
-    "Pieter": "?",
-    "Waiter": "?"
+    "Waiter": "serveur-cafe-pied",
+    "Nadia": "cliente-pied",
+    "Pieter": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -638,6 +641,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Waiter": "serveur-cafe-pied",
+    "Nadia": "cliente-pied",
+    "Pieter": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -680,8 +688,14 @@
    "consigne": "Complete with like, likes or 'd like.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with like, likes or 'd like.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
      "qui": "john",
-     "dit": "I blank a cup of tea, please.",
+     "dit": "I … a cup of tea, please.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -705,7 +719,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I blank tea. I drink it every morning.",
+     "dit": "I … tea. I drink it every morning.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -729,7 +743,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "She blank dancing. She goes every Saturday.",
+     "dit": "She … dancing. She goes every Saturday.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -752,9 +766,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "I'd like + noun (I'd like a coffee); I'd like + to + verb (I'd like to go). No s, no -ing.",
+     "dit": "I'd like plus noun (I'd like a coffee); I'd like plus to plus verb (I'd like to go). No s, no -ing.",
      "pose": "presente",
-     "duree": 9.4
+     "duree": 9.4,
+     "ecrit": "I'd like + noun (I'd like a coffee); I'd like + to + verb (I'd like to go). No s, no -ing."
     },
     {
      "qui": "marvette",
@@ -792,7 +807,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
