@@ -269,8 +269,11 @@ def draw_content(im, d, page, t, lt, li, meta):
                     d.rectangle((x0 + 40, yy - 8, x1 - 40, yy + 66), fill=C["mint"])
                 for j, cell in enumerate(r):
                     col = C["ink"] if j != 1 else C["teal"]
-                    f, ls, _ = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cw - 16), 2)
-                    d.text((x0 + 50 + j * cw, yy + (1 - ap) * 20), ls[0] if ls else "", font=f, fill=col)
+                    f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cw - 16), 2)
+                    if len(ls) == 2:          # two lines: smaller so both fit in the row
+                        f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 28, int(cw - 16), 2)
+                    for k, txt in enumerate(ls):
+                        d.text((x0 + 50 + j * cw, yy - (10 if len(ls) == 2 else 0) + k * int(fs * 1.1) + (1 - ap) * 20), txt, font=f, fill=col)
                 yy += 84
         else:
             cur = page["lignes"][li]
@@ -305,7 +308,7 @@ def draw_content(im, d, page, t, lt, li, meta):
                 d.line((x0 + 64, yy + s * 0.55, x0 + 64 + pw, yy + s * 0.55), fill=C["red"], width=8)
             yy += int(s * 1.2)
         if li >= 1:
-            stamp(im, "OOPS!", x1 - 260, y0 + 230, (t - lt[1][0]) / 0.45)
+            stamp(im, "OOPS!", x1 - 200, y0 + 90, (t - lt[1][0]) / 0.45)
             ap = ease((t - lt[1][0] - 0.3) / 0.5)
             if ap > 0:
                 d.rounded_rectangle((x0 + 50, y0 + 470, x1 - 50, y0 + 660), radius=26, fill=C["mint"], outline=C["teal"], width=4)
