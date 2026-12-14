@@ -727,6 +727,29 @@ def camera(im: Image.Image, t: float, dur: float) -> Image.Image:
 
 
 # --------------------------------------------------------------------------- subtitles
+SW, SH, SHORT_MAX = 1080, 1920, 170.0
+
+
+def vertical(page, t, lt, meta, g, mapping, caption: str) -> Image.Image:
+    """9:16 Short (JG, 2026-12-14): no logo, no YouTube mention, the brand name only small; the 16:9 page in the
+    middle, the lesson title above, the spoken line in big letters below, "Full lesson: link in bio" at the end."""
+    im = Image.new("RGBA", (SW, SH), C["paper"])
+    d = ImageDraw.Draw(im)
+    text_block(d, (60, 150), meta["titre"], "serif_b", 76, C["teal"], SW - 120, max_lines=3, spacing=1.15, align="center")
+    d.text((SW // 2, 110), f"English {meta['niveau']}", font=font("sans_b", 36), fill=C["teal2"], anchor="mm")
+    if page["type"] == "fin-short":
+        text_block(d, (60, 760), "Full lesson, exercises and more: link in bio", "serif_b", 72, C["ink"], SW - 120, max_lines=4, align="center")
+        text_block(d, (60, 1180), "Follow for more English lessons!", "sans_b", 54, C["teal"], SW - 120, max_lines=2, align="center")
+    else:
+        f = frame(page, t, lt, meta, g, mapping).convert("RGBA").resize((SW, int(SW * H / W)), Image.LANCZOS)
+        im.alpha_composite(f, (0, 520))
+        if caption:
+            text_block(d, (60, 520 + f.height + 80), caption, "sans_b", 58, C["ink"], SW - 120, max_lines=6, spacing=1.25, align="center")
+    d.text((SW // 2, SH - 120), "JG's Learning English", font=font("sans", 28), fill=C["teal2"], anchor="mm")
+    d.rectangle((0, SH - 12, int(SW * g), SH), fill=C["gold"])
+    return im
+
+
 def srt_time(t: float) -> str:
     ms = int(round(t * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
@@ -737,6 +760,12 @@ def main() -> None:
     key = sys.argv[1]
     sheet = "--sheet-only" in sys.argv
     sb = json.loads((HERE / "storyboards" / f"{key}.json").read_text(encoding="utf-8"))
+    short = "--short" in sys.argv
+    if short:                                      # TikTok / YouTube Shorts (JG, 2026-12-14, 12:14): pages marked Short
+        sb["pages"] = [p for i, p in enumerate(sb["pages"]) if i in set(sb.get("short", []))]
+        key_out = f"{key}-short"
+    else:
+        key_out = key
     if not sheet:
         missing = [f for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin") if not (VOICES / f).is_file()]
         if missing:
@@ -769,32 +798,47 @@ def main() -> None:
         audio.append(np.zeros(int(GAP_PAGE * SR), np.float32))
         t += GAP_PAGE
         timeline.append((page, start, t, lt))
+        if short and t > SHORT_MAX:
+            break
+    if short:                                      # closing card: the full lesson, link in bio (no logo, no YouTube)
+        dur = 3.0
+        timeline.append(({"type": "fin-short", "lignes": []}, t, t + dur, [(0.0, dur)]))
+        audio.append(np.zeros(int(dur * SR), np.float32))
+        t += dur
     total = t
 
     if sheet:                                      # one thumbnail per page, at the end of its last line
+        if short:
+            thumbs = [vertical(p, lt[-1][1] - 0.01, lt, meta, (s + lt[-1][1]) / total, mapping, next((x for a, b, x in subs if s <= a < e), "")).convert("RGB").resize((270, 480)) for p, s, e, lt in timeline]
+            sh = Image.new("RGB", (len(thumbs) * 280 + 10, 500), "#888")
+            for i, th in enumerate(thumbs):
+                sh.paste(th, (10 + i * 280, 10))
+            sh.save(out / f"{key_out}-pages.png")
+            print(f"{key_out}: {len(thumbs)} pages, about {total:.0f} s -> {out / (key_out + '-pages.png')}")
+            return
         thumbs = [frame(p, lt[-1][1] - 0.01, lt, meta, (s + lt[-1][1]) / total, mapping).convert("RGB").resize((480, 270)) for p, s, e, lt in timeline]
         cols = 5
         rows = math.ceil(len(thumbs) / cols)
         sh = Image.new("RGB", (cols * 490 + 10, rows * 280 + 10), "#888")
         for i, th in enumerate(thumbs):
             sh.paste(th, (10 + i % cols * 490, 10 + i // cols * 280))
-        sh.save(out / f"{key}-pages.png")
-        print(f"{key}: {len(thumbs)} pages, about {total / 60:.1f} min -> {out / (key + '-pages.png')}")
+        sh.save(out / f"{key_out}-pages.png")
+        print(f"{key}: {len(thumbs)} pages, about {total / 60:.1f} min -> {out / (key_out + '-pages.png')}")
         return
 
     wav = np.concatenate(audio)
     wav = (np.clip(wav / max(1e-6, np.abs(wav).max()) * 0.9, -1, 1) * 32767).astype(np.int16)
     import wave
-    with wave.open(str(out / f"{key}.wav"), "wb") as w:
+    with wave.open(str(out / f"{key_out}.wav"), "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(wav.tobytes())
-    with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
+    with open(out / f"{key_out}.srt", "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(subs, 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
 
     # 2. frames piped to ffmpeg, then the voice is muxed in
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-i", str(out / f"{key}.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                           "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", str(out / f"{key}.mp4")], stdin=subprocess.PIPE)
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{SW}x{SH}" if short else f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-i", str(out / f"{key_out}.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                           "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", str(out / f"{key_out}.mp4")], stdin=subprocess.PIPE)
     n = int(total * FPS)
     k = 0
     for i in range(n):
@@ -802,12 +846,16 @@ def main() -> None:
         while k < len(timeline) - 1 and tt >= timeline[k][2]:
             k += 1
         page, s, e, lt = timeline[k]
-        ff.stdin.write(frame(page, tt - s, lt, meta, tt / total, mapping).convert("RGB").tobytes())
+        if short:
+            cap = next((txt for a, b, txt in subs if a <= tt <= b), "")
+            ff.stdin.write(vertical(page, tt - s, lt, meta, tt / total, mapping, cap).convert("RGB").tobytes())
+        else:
+            ff.stdin.write(frame(page, tt - s, lt, meta, tt / total, mapping).convert("RGB").tobytes())
     ff.stdin.close()
     if ff.wait():
         raise SystemExit("ffmpeg failed")
-    (out / f"{key}.wav").unlink()
-    print(f"{key}: {total / 60:.1f} min -> {out / (key + '.mp4')}")
+    (out / f"{key_out}.wav").unlink()
+    print(f"{key}: {total / 60:.1f} min -> {out / (key_out + '.mp4')}")
 
 
 if __name__ == "__main__":
