@@ -52,22 +52,19 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 - Rendu sur GitHub Actions avec `.github/workflows/render-videos.yml`, jamais en local. C'est le seul workflow que Claude lance.
 - Chaque vidéo reste un brouillon tant que JG ne l'a pas validée. La publication est faite par JG.
-- Ordre : deux pilotes (A1-001, A2-041) validés par JG, puis chaque niveau avance de son côté (section 9) ; épisode 1 de « Sans tuteur » après les pilotes.
+- Ordre : storyboards écrits par lots (section 9), relus par le compte principal, puis rendus ; les pilotes A1-001 et A2-041 sont validés par JG avant les autres rendus ; épisode 1 de « Sans tuteur » après les pilotes.
 
 ## 8. Coordination entre les comptes (JG, 14/12/2026)
 
 - Tout plan ou document rédigé par un compte est aussi enregistré en Markdown dans `plans/` du dépôt grandir-chaque-jour (les documents Claude d'un compte sont invisibles pour l'autre).
 - Toute décision de JG sur les vidéos est reportée ici, datée, et notée dans `REPRISE.md`.
 
-## 9. Partage du travail entre les deux comptes (JG, 14/12/2026)
+## 9. Partage du travail entre les deux comptes (JG, 14/12/2026, 11 h 04 ; remplace le partage par niveau de 11 h)
 
-- Chaque compte produit un niveau : **second compte = A1**, **compte principal = A2** (JG a laissé le choix « ou l'inverse » ; ce partage est celui retenu, à échanger seulement d'un commun accord noté ici).
-- Cohérence parfaite : chacun doit savoir ce que l'autre crée. Donc :
-  1. **un seul moteur** (`tools/videos/manga/`) et une seule charte pour les deux niveaux ; une amélioration du moteur par l'un profite à l'autre, et elle passe par une PR annoncée dans `suivi/avancees.md` (dépôt grandir-chaque-jour) ;
-  2. **un seul casting** (section 10) : mêmes personnages, mêmes prénoms, mêmes rôles dans les deux niveaux ; un personnage ne change jamais de métier ni de caractère d'une vidéo à l'autre ;
-  3. avant d'écrire une vidéo, lire le tableau « Vidéos » (section 11) et la noter « en cours » ; une fois rendue, noter son état et les personnages secondaires utilisés ;
-  4. même structure (section 2), mêmes jingles, bandeaux, tampons et couleurs ; les dialogues A1 restent très simples, ceux d'A2 peuvent réutiliser les mêmes situations un cran plus loin.
-- Le compte principal étant en pause le 14/12, le second construit le moteur et les pilotes A1 ; le principal reprend A2 sur cette base à son retour.
+- **Le second compte écrit tout** : les cours manquants et les storyboards de toutes les vidéos A1 et A2, en grand nombre, sur plusieurs branches (`claude2/storyboards-a1-…`, `claude2/storyboards-a2-…`, `claude2/lecons-a2-…`), chacune avec sa PR.
+- **Le compte principal relit et valide** chaque PR de storyboards ou de cours (relecture de la PR sur GitHub, avec ses corrections). Le second ne lance le rendu d'une vidéo qu'après cette validation, puis JG valide la vidéo rendue avant toute publication.
+- Si le principal est en pause, les PR attendent sa relecture ; le second continue d'écrire les lots suivants.
+- Cohérence : un seul moteur (`tools/videos/manga/`), une seule charte, un seul casting (section 10) ; chaque storyboard note les personnages secondaires utilisés dans le tableau « Vidéos » (section 11).
 
 ## 10. Casting (JG, 14/12/2026)
 
@@ -96,7 +93,6 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 
 ## 11. Vidéos
 
-| Leçon | Niveau | Compte | État | Personnages secondaires |
+| Leçon | Niveau | Écrit par | État (storyboard → relu → rendu → validé JG) | Personnages secondaires |
 | --- | --- | --- | --- | --- |
 | A1-001 | A1 | second | moteur en construction | à définir |
-| A2-041 | A2 | principal | à faire à son retour | à définir |
