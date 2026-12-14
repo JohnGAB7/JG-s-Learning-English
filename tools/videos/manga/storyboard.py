@@ -37,6 +37,9 @@ def secs(text: str) -> float:
 IPA_SAID = {"s": "an s sound", "z": "a z sound", "ɪz": "an extra syllable, iz", "t": "a t sound", "d": "a d sound",
             "ɪd": "an extra syllable, id", "θ": "a soft th sound", "ð": "a voiced th sound", "ə": "a short uh sound",
             "h": "an h sound", "w": "a w sound", "v": "a v sound", "ŋ": "an ng sound"}
+LETTER = {"p": "p", "b": "b", "t": "t", "d": "d", "k": "k", "g": "g", "f": "f", "v": "v", "s": "s", "z": "z",
+          "ʃ": "sh", "tʃ": "ch", "dʒ": "j", "m": "m", "n": "n", "l": "l", "r": "r", "h": "h", "w": "w", "j": "y",
+          "ɪd": "id", "ɪz": "iz"}
 IPA = re.compile(r"\s*/([^/\s\d()][^/\d()]{0,25}?)/")
 
 
@@ -45,7 +48,15 @@ def spoken(text: str) -> str:
     (an s sound, an extra syllable, iz...) or are voiced as phonemes (⟦aɪm⟧), elsewhere they are dropped. Board symbols are said with words."""
     def ipa(m: re.Match) -> str:
         before = text[:m.start()].rstrip().lower()
-        if re.search(r"(like|as|sounds?|is|pronounced|say|≈)$", before):
+        after = text[m.end():m.end() + 2]
+        k = m.group(1).strip("ː")
+        last = re.findall(r"[a-zà-ÿ'’-]+$", before)
+        if last and last[0] not in ("like", "as", "sounds", "sound", "is", "pronounced", "say", "after", "or", "and",
+                                          "usually", "often", "also", "only", "then", "becomes"):
+            return ""                                    # transcription of the word just before: screen only
+        if after.startswith(",") or re.search(r"(,|:|\(|\bafter|\bor|\band)$", before):
+            return " " + LETTER[k] if k in LETTER else f" ⟦{m.group(1)}⟧"   # a list of sounds: "after p, k, f..."
+        if re.search(r"(like|as|sounds?|is|pronounced|say|usually|often|also|only|then|becomes|≈)$", before):
             k = m.group(1).strip("ː")
             return " " + IPA_SAID[k] if k in IPA_SAID else f" ⟦{m.group(1)}⟧"   # the engine voices ⟦…⟧ as phonemes
         return ""
@@ -60,6 +71,8 @@ def spoken(text: str) -> str:
     t = re.sub(r"([.!?])[.]+", r"\1", t)          # "you.." -> "you."
     t = re.sub(r"\?\.", "?", t)
     t = re.sub(r",\s*([.!?])", r"\1", t)
+    t = re.sub(r"\s*…\s*\?", "?", t)
+    t = re.sub(r"([.!?]\s+[“\"‘]?)([a-z])", lambda m: m.group(1) + m.group(2).upper(), t)
     return re.sub(r"\s{2,}", " ", t).strip()
 
 
@@ -75,9 +88,9 @@ def sentence(x: str) -> str:
 
 def line(who: str, say: str, pose: str = "neutre", **extra) -> dict:
     said = spoken(say)
-    said = said[:1].upper() + said[1:]  # every voice chunk starts with a capital letter
+    said = re.sub(r"^([“\"‘']*)([a-z])", lambda m: m.group(1) + m.group(2).upper(), said)  # capital letter first
     d = {"qui": who, "dit": said, "pose": pose, "duree": secs(say)}
-    if IPA.search(say) and re.search(r"(\blike|≈)\s*[.,:;]", d["dit"]):
+    if re.search(r"(,\s*,|:\s*,|\(\s*,)", d["dit"]) or (IPA.search(say) and re.search(r"(\blike|≈)\s*[.,:;]", d["dit"])):
         raise SystemExit(f"broken spoken line (a phonetic symbol was dropped): {d['dit']}")
     if d["dit"] != say:
         d["ecrit"] = say
