@@ -91,23 +91,28 @@ jobs:
           [ -s kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin $base/voices-v1.0.bin
       # Chatterbox for John and Marvette (JG, 2026-12-14, 15:41), in its own environment as in Actu-Basics
       # (torch for the processor, Chatterbox from GitHub, MIT licence). Environment and Hugging Face models cached.
-      - name: Chatterbox environment and models (cached)
+      - uses: actions/setup-python@v5
+        if: inputs.parts == 'manga'
+        id: py311
+        with:
+          python-version: "3.11"
+          update-environment: false
+      - name: Chatterbox models (Hugging Face cache)
         if: inputs.parts == 'manga'
         uses: actions/cache@v4
         with:
-          path: |
-            ${{ runner.temp }}/venv-chatterbox
-            ~/.cache/huggingface
-          key: chatterbox-v3-py313
-      - name: Install Chatterbox if missing
+          path: ~/.cache/huggingface
+          key: chatterbox-hf-v3
+      # torch 2.6.0 for the processor first (the version Chatterbox pins), so pip never pulls the CUDA build,
+      # which filled the runner's disk on 2026-12-14.
+      - name: Install Chatterbox
         if: inputs.parts == 'manga'
         run: |
           v="$RUNNER_TEMP/venv-chatterbox"
-          if [ ! -x "$v/bin/python" ] || ! "$v/bin/python" -c "import chatterbox" 2>/dev/null; then
-            python3 -m venv "$v"
-            "$v/bin/pip" install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-            "$v/bin/pip" install -q "git+https://github.com/resemble-ai/chatterbox.git"
-          fi
+          "${{ steps.py311.outputs.python-path }}" -m venv "$v"
+          "$v/bin/pip" install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          "$v/bin/pip" install -q "git+https://github.com/resemble-ai/chatterbox.git"
+          "$v/bin/python" -c "import torch, chatterbox; print('torch', torch.__version__)"
           echo "JGLE_CHATTERBOX_PYTHON=$v/bin/python" >> "$GITHUB_ENV"
       - name: Manga video (JG, 2026-12-14)
         if: inputs.parts == 'manga'
