@@ -1,13 +1,32 @@
 {
   "_comment": "Single casting for every English manga video (charter, section 10). Voices: af_heart for everyone until JG decides on two voices (charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change.",
   "animateurs": {
-    "john": {"nom": "John", "role": "teacher", "sprites": "john-", "voix": "af_heart"},
-    "marvette": {"nom": "Marvette", "role": "co-host", "sprites": "presentatrice-", "voix": "af_heart"},
-    "apprenante": {"nom": "", "role": "learner (first name to be chosen by JG)", "sprites": "polyvalente-", "voix": "af_heart"}
+    "john": {
+      "nom": "John",
+      "role": "teacher",
+      "sprites": "john-",
+      "voix": "af_heart"
+    },
+    "marvette": {
+      "nom": "Marvette",
+      "role": "co-host",
+      "sprites": "presentatrice-",
+      "voix": "af_heart"
+    },
+    "apprenante": {
+      "nom": "",
+      "role": "learner (first name to be chosen by JG)",
+      "sprites": "polyvalente-",
+      "voix": "af_heart"
+    }
   },
   "secondaires": {
-    "voisin-lunettes-pied": [],
-    "voisine-tresses-pied": [],
+    "voisin-lunettes-pied": [
+      "Daniel"
+    ],
+    "voisine-tresses-pied": [
+      "Sophie"
+    ],
     "voisine-ainee-pied": [],
     "voisin-chemise-jaune-pied": [],
     "infirmiere-pied": [],
@@ -16,7 +35,11 @@
     "etudiant-pied": [],
     "chauffeur-taxi-pied": [],
     "serveuse-pied": [],
-    "voisin-cles-pied": [],
-    "cliente-pied": []
+    "voisin-cles-pied": [
+      "Karim"
+    ],
+    "cliente-pied": [
+      "Anna"
+    ]
   }
 }
