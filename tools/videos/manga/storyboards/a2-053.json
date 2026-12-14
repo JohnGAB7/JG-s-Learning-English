@@ -395,15 +395,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "just. I've just woken up.",
+     "dit": "Just. I've just woken up.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "just. I've just woken up."
     },
     {
      "qui": "marvette",
-     "dit": "just means a very short time ago.",
+     "dit": "Just means a very short time ago.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "just means a very short time ago."
     }
    ],
    "ecran": {
@@ -417,15 +419,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "already. They've already left.",
+     "dit": "Already. They've already left.",
      "pose": "explique",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "already. They've already left."
     },
     {
      "qui": "marvette",
-     "dit": "already means before now, or sooner than expected.",
+     "dit": "Already means before now, or sooner than expected.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "already means before now, or sooner than expected."
     }
    ],
    "ecran": {
@@ -439,15 +443,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "yet. Has she replied yet?",
+     "dit": "Yet. Has she replied yet?",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "yet. Has she replied yet?"
     },
     {
      "qui": "marvette",
-     "dit": "yet means until now (in questions and negatives).",
+     "dit": "Yet means until now (in questions and negatives).",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "yet means until now (in questions and negatives)."
     }
    ],
    "ecran": {
@@ -461,15 +467,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "still. I still haven't paid.",
+     "dit": "Still. I still haven't paid.",
      "pose": "explique",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "still. I still haven't paid."
     },
     {
      "qui": "marvette",
-     "dit": "still means continuing until now, often longer than expected.",
+     "dit": "Still means continuing until now, often longer than expected.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "still means continuing until now, often longer than expected."
     }
    ],
    "ecran": {
@@ -483,15 +491,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "pack. Have you packed your suitcase?",
+     "dit": "Pack. Have you packed your suitcase?",
      "pose": "explique",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "pack. Have you packed your suitcase?"
     },
     {
      "qui": "marvette",
-     "dit": "pack means to put things in a bag or box.",
+     "dit": "Pack means to put things in a bag or box.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "pack means to put things in a bag or box."
     }
    ],
    "ecran": {
@@ -549,9 +559,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "already goes between have and the participle (or at the end).",
+     "dit": "Already goes between have and the participle (or at the end).",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "already goes between have and the participle (or at the end)."
     }
    ],
    "ecran": {
@@ -579,9 +590,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "yet usually goes at the end (the middle position is very formal).",
+     "dit": "Yet usually goes at the end (the middle position is very formal).",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "yet usually goes at the end (the middle position is very formal)."
     }
    ],
    "ecran": {
@@ -719,7 +731,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: yet.",
+     "dit": "The answer is “yet”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -743,7 +755,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: already.",
+     "dit": "The answer is “already”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -767,7 +779,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: just.",
+     "dit": "The answer is “just”.",
      "pose": "pouce",
      "duree": 1.7
     }
@@ -783,26 +795,28 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "have just plus past participle means a very short time ago (I've just arrived).",
+     "dit": "Have just plus past participle means a very short time ago (I've just arrived).",
      "pose": "presente",
      "duree": 6.0,
      "ecrit": "have just + past participle = a very short time ago (I've just arrived)."
     },
     {
      "qui": "marvette",
-     "dit": "already (sooner than expected): between have and the participle, in positive sentences.",
+     "dit": "Already (sooner than expected): between have and the participle, in positive sentences.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "already (sooner than expected): between have and the participle, in positive sentences."
     },
     {
      "qui": "marvette",
-     "dit": "yet at the end: questions and negatives; Not yet.",
+     "dit": "Yet at the end: questions and negatives; Not yet.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "yet at the end: questions and negatives; Not yet."
     },
     {
      "qui": "marvette",
-     "dit": "still plus haven't means not yet, and I'm impatient.",
+     "dit": "Still plus haven't means not yet, and I'm impatient.",
      "pose": "presente",
      "duree": 3.9,
      "ecrit": "still + haven't = not yet, and I'm impatient."
