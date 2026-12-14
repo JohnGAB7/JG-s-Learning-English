@@ -8,12 +8,12 @@
  "personnages_secondaires": {
   "Waiter": "serveur-cafe-pied",
   "Grace": "infirmiere-pied",
-  "Thomas": "chauffeur-taxi-pied"
+  "Sagnol": "chauffeur-taxi-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Thomas have a business lunch.",
+   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Sagnol have a business lunch.",
    "lignes": [
     {
      "qui": "john",
@@ -569,11 +569,11 @@
   },
   {
    "type": "dialogue",
-   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Thomas have a business lunch.",
+   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Sagnol have a business lunch.",
    "personnages": {
     "Waiter": "serveur-cafe-pied",
     "Grace": "infirmiere-pied",
-    "Thomas": "chauffeur-taxi-pied"
+    "Sagnol": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -598,7 +598,7 @@
      "note": "The special dish today."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Perfect, I'll have the mussels, please.",
      "pose": "neutre",
      "duree": 2.6,
@@ -619,7 +619,7 @@
      "note": "Asking about drinks."
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "A bottle of sparkling water, please.",
      "pose": "neutre",
      "duree": 2.6,
@@ -653,7 +653,7 @@
    "personnages": {
     "Waiter": "serveur-cafe-pied",
     "Grace": "infirmiere-pied",
-    "Thomas": "chauffeur-taxi-pied"
+    "Sagnol": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -684,7 +684,7 @@
      "pause": 6.1
     },
     {
-     "qui": "Thomas",
+     "qui": "Sagnol",
      "dit": "Perfect, I'll have the mussels, please.",
      "pose": "neutre",
      "duree": 2.6,
