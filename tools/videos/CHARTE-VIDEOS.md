@@ -47,7 +47,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 ## 6. Voix et langue
 
-- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix Kokoro. Règle actuelle : `af_heart` seule ; le plan propose deux voix (une par personnage), en attente de l'accord de JG.
+- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix Kokoro, **plusieurs voix gratuites pour habituer l'oreille à divers accents** (décision de JG, 14/12/2026) : américain et britannique, hommes et femmes, une voix fixe par personnage (`casting.json`). John `am_michael` (américain), Marvette `bf_emma` (britannique), Kemi `af_heart` (américaine) ; chaque personnage secondaire a sa voix (`voix_secondaires` : af_bella, bf_isabella, af_nicole, af_sarah, bf_emma, af_kore, bm_george, am_fenrir, am_puck, bm_fable). Kokoro ne propose en anglais que les accents américain et britannique ; d'autres accents demanderaient une autre voix gratuite, à proposer à JG.
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation
