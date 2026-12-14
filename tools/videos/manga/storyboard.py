@@ -90,6 +90,20 @@ def sprite_for(name: str) -> str:
     return "?"
 
 
+def cast_sprites(names) -> dict:
+    """Sprite per speaker; two speakers never share a sprite (the second takes the next free one of the same pool)."""
+    out, used = {}, set()
+    pools = CASTING.get("pools", {})
+    for n in names:
+        sp = sprite_for(n)
+        if sp in used:
+            pool = next((v for v in pools.values() if sp in v), [])
+            sp = next((x for x in pool[pool.index(sp) + 1:] + pool if x not in used), sp)
+        used.add(sp)
+        out[n] = sp
+    return out
+
+
 def examples(en: dict) -> list[list[str]]:
     out = []
     for s in en["sections"]:
@@ -105,7 +119,7 @@ def build(lid: str) -> dict:
     en, fr = load("en", lid), load("fr", lid)
     level = en["niveau"]
     dlg = en.get("dialogue", {})
-    cast = sorted({who for who, *_ in dlg.get("lignes", [])})
+    cast = list(dict.fromkeys(who for who, *_ in dlg.get("lignes", [])))
     url = f"{SITE}/en/lessons/{lid}/"
     pages = []
 
@@ -165,9 +179,9 @@ def build(lid: str) -> dict:
 
     # 7. Mini comic dialogue, then shadowing (the viewer imitates)
     if dlg:
-        pages.append({"type": "dialogue", "decor": dlg["contexte"], "personnages": {n: sprite_for(n) for n in cast},
+        pages.append({"type": "dialogue", "decor": dlg["contexte"], "personnages": cast_sprites(cast),
                       "lignes": [line(n, t, "neutre", note=note) for n, t, note in dlg["lignes"]]})
-        pages.append({"type": "shadowing", "personnages": {n: sprite_for(n) for n in cast}, "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
+        pages.append({"type": "shadowing", "personnages": cast_sprites(cast), "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
                       + [line(n, t, "neutre", pause=round(secs(t) + 1, 1)) for n, t, _ in dlg["lignes"][:4]]})
 
     # 8. Your turn: two or three questions with a countdown, then the answer; full exercises on the site
@@ -192,7 +206,7 @@ def build(lid: str) -> dict:
     short = [p for p in pages if p["type"] in ("accroche", "regle")] + [next(p for p in pages if p["type"] == "erreur")] + \
             ([next(p for p in pages if p["type"] == "dialogue")] if dlg else [])
     sb = {"id": lid, "niveau": level, "numero": en["n"], "titre": en["titre"], "etat": "brouillon-genere",
-          "duree_estimee_s": total, "personnages_secondaires": {n: sprite_for(n) for n in cast}, "pages": pages,
+          "duree_estimee_s": total, "personnages_secondaires": cast_sprites(cast), "pages": pages,
           "short": [pages.index(p) for p in short], "lien": url}
     text = json.dumps(sb, ensure_ascii=False)
     if ABBREV.search(text):
