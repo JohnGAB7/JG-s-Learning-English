@@ -63,6 +63,8 @@ Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, s
 
 ## 7. Production et validation
 
+- Shorts manga (JG, 14/12/2026, 12 h 14) : chaque vidéo a son Short vertical 9:16 de moins de 2 min 55, fait des pages marquées « Short » du storyboard (accroche, règle, une erreur, dialogue), sans aucun logo et sans mention de YouTube ; le nom « JG's Learning English » seulement en petit ; carte de fin « Full lesson, exercises and more: link in bio ». Rendu par `render_manga.py <id> --short`, lancé avec la vidéo longue (`parts=manga`). JG voit chaque vidéo longue et ses Shorts avant tout rangement.
+
 - Animations vectorielles (JG, 14/12/2026 : « mettre de la vectorisation comme les grandes chaînes YouTube si nécessaire ») : quand cela aide à comprendre, les éléments se tracent trait par trait avec une pointe de crayon (cadre de la règle au tableau, filet des tableaux, soulignement des exemples, cercle autour de la correction). Formules, tableaux et figures restent dessinés par le moteur, nets, dans un style propre à JG's Learning English, sans copier l'apparence d'une autre chaîne ; jamais par simple décoration.
 
 - Rendu sur GitHub Actions avec `.github/workflows/render-videos.yml`, jamais en local. C'est le seul workflow que Claude lance.
