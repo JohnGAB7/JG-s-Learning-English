@@ -671,7 +671,7 @@ class Clip:
             slow = f"setpts=PTS*{max(1.0, dur / n):.4f}," if n and dur > n else ""
             p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / path), "-an", "-vf",
                                   f"{slow}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}",
-                                  "-r", str(FPS), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+                                  "-r", str(FPS), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
             st = cls._open[path] = {"p": p, "i": -1, "last": Image.new("RGBA", (W, H), C["paper"])}
         while st["i"] < i:
             raw = st["p"].stdout.read(W * H * 3)
@@ -688,8 +688,9 @@ def draw_clip(page, t, lt, li, meta, g):
     if page["lignes"] and lt[li][0] <= t <= lt[li][1] + 0.6:     # the voice over the clip, as a caption bubble
         cur = page["lignes"][li]
         text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 90)
-        bh = bubble_height(text, 1300, 40, "x")
-        bubble(d, (310, 990 - bh, 1610, 990), text, (960, 990), 1.0, who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=40)
+        bw = min(1300, max(520, int(font("sans", 40).getlength(text)) + 90))
+        bh = bubble_height(text, bw, 40, "x")
+        bubble(d, (960 - bw // 2, 990 - bh, 960 + bw // 2, 990), text, (960, 990), 1.0, who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=40)
     chrome(im, d, meta, g)
     return im
 
