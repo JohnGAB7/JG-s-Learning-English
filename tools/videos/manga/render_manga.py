@@ -85,6 +85,32 @@ def fit(text: str, kind: str, size: int, width: int, max_lines: int) -> tuple:
     return f, wrap(text, f, width)[:max_lines], s
 
 
+def trace_path(d: ImageDraw.ImageDraw, pts, prog: float, color, width: int, tip: bool = True):
+    """Vector-style draw-on (JG, 2026-12-14): a polyline appears stroke by stroke, with a pen tip while drawing."""
+    prog = max(0.0, min(1.0, prog))
+    if prog <= 0 or len(pts) < 2:
+        return
+    segs = [(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+    lens = [math.dist(a, b) for a, b in segs]
+    left = sum(lens) * prog
+    for (a, b), L in zip(segs, lens):
+        if left <= 0:
+            break
+        k = min(1.0, left / L) if L else 1.0
+        e = (a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k)
+        d.line((a, e), fill=color, width=width)
+        left -= L
+    if tip and prog < 1:
+        d.ellipse((e[0] - width, e[1] - width, e[0] + width, e[1] + width), fill=C["gold"])
+
+
+def trace_ellipse(d, box, prog: float, color, width: int):
+    x0, y0, x1, y1 = box
+    cx, cy, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2, (y1 - y0) / 2
+    pts = [(cx + rx * math.cos(math.radians(a)), cy + ry * math.sin(math.radians(a))) for a in range(-160, 215, 8)]
+    trace_path(d, pts, prog, color, width)
+
+
 def text_block(d: ImageDraw.ImageDraw, xy, text, kind, size, color, width, max_lines=6, spacing=1.25, align="left", reveal=1.0):
     """Draw wrapped text; reveal < 1 shows only the first words (word-by-word build)."""
     f, ls, s = fit(text, kind, size, width, max_lines)
@@ -239,6 +265,8 @@ def draw_content(im, d, page, t, lt, li, meta):
         d.text((x0 + 300, y0 + 52), e.get("titre", ""), font=font("serif", 40), fill=C["chalk"])
         p = (t - lt[0][0]) / max(1.0, lt[-1][1] - lt[0][0])
         text_block(d, (x0 + 70, y0 + 190), e.get("craie", ""), "serif_b", 64, C["chalk"], x1 - x0 - 140, max_lines=6, spacing=1.4, reveal=ease(p * 1.6))
+        fx0, fy0, fx1, fy1 = x0 + 40, y0 + 160, x1 - 40, y1 - 140
+        trace_path(d, [(fx0, fy0), (fx1, fy0), (fx1, fy1), (fx0, fy1), (fx0, fy0)], (p - 0.55) / 0.35, C["chalk"], 4)
         if e.get("aide_fr") and p > 0.5:
             d.text((x0 + 70, y1 - 110), "FR : " + e["aide_fr"], font=font("sans_i", 32), fill=C["gold"])
         return
@@ -259,6 +287,7 @@ def draw_content(im, d, page, t, lt, li, meta):
             yy = y0 + 160
             for j, h in enumerate(heads):
                 d.text((x0 + 50 + j * cw, yy), h, font=font("sans_b", 30), fill=C["teal2"])
+            trace_path(d, [(x0 + 40, yy + 46), (x1 - 40, yy + 46)], (t - lt[0][0]) / 0.8, C["teal"], 4)
             yy += 56
             span = max(1.0, lt[-1][1] - lt[0][0])
             for i, r in enumerate(rows):
@@ -282,6 +311,11 @@ def draw_content(im, d, page, t, lt, li, meta):
         banner(d, x0 + 50, y0 + 40, "EXAMPLE", bg=C["lime"])
         p = (t - lt[0][0]) / max(0.5, lt[0][1] - lt[0][0])
         text_block(d, (x0 + 60, y0 + 260), e.get("phrase", ""), "serif_b", 80, C["teal"], x1 - x0 - 120, max_lines=4, spacing=1.2, reveal=ease(p))
+        f, ls, sz = fit(e.get("phrase", ""), "serif_b", 80, x1 - x0 - 120, 4)
+        if ls:                                       # hand-drawn wavy underline under the example
+            uy, ux1 = y0 + 260 + int(len(ls) * sz * 1.2) + 6, x0 + 60 + int(max(f.getlength(l) for l in ls))
+            wave = [(x, uy + 6 * math.sin((x - x0) / 18)) for x in range(x0 + 60, ux1, 12)]
+            trace_path(d, wave, (p - 1.0) / 0.6, C["lime"], 6)
         if e.get("note") and li >= 1:
             text_block(d, (x0 + 60, y0 + 640), e["note"], "sans_i", 40, C["teal2"], x1 - x0 - 120, max_lines=3)
     elif typ == "prononciation":
@@ -313,6 +347,9 @@ def draw_content(im, d, page, t, lt, li, meta):
             if ap > 0:
                 d.rounded_rectangle((x0 + 50, y0 + 470, x1 - 50, y0 + 660), radius=26, fill=C["mint"], outline=C["teal"], width=4)
                 text_block(d, (x0 + 90, y0 + 500), "✓ " + e.get("juste", ""), "serif_b", 66, C["teal"], x1 - x0 - 180, max_lines=2)
+                fj, lj, _ = fit("✓ " + e.get("juste", ""), "serif_b", 66, x1 - x0 - 180, 2)
+                ew = max(fj.getlength(l) for l in lj) if lj else 300
+                trace_ellipse(d, (x0 + 66, y0 + 486, min(x1 - 66, x0 + 120 + ew), y0 + 644), (t - lt[1][0] - 0.8) / 0.9, C["gold"], 5)
         if li >= 2:
             text_block(d, (x0 + 60, y0 + 700), e.get("pourquoi", ""), "sans", 38, C["ink"], x1 - x0 - 120, max_lines=2)
             if e.get("aide_fr"):
