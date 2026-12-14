@@ -7,12 +7,12 @@
  "duree_estimee_s": 443.0,
  "personnages_secondaires": {
   "Nadia": "cliente-pied",
-  "Ben": "voisin-cles-pied"
+  "Daniel": "voisin-lunettes-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "In a café in Montreal. Two friends, Nadia and Ben, plan a weekend trip.",
+   "decor": "In a café in Montreal. Two friends, Nadia and Daniel, plan a weekend trip.",
    "lignes": [
     {
      "qui": "john",
@@ -549,10 +549,10 @@
   },
   {
    "type": "dialogue",
-   "decor": "In a café in Montreal. Two friends, Nadia and Ben, plan a weekend trip.",
+   "decor": "In a café in Montreal. Two friends, Nadia and Daniel, plan a weekend trip.",
    "personnages": {
     "Nadia": "cliente-pied",
-    "Ben": "voisin-cles-pied"
+    "Daniel": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -563,7 +563,7 @@
      "note": "Giving an opinion."
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "I agree. The train is comfortable.",
      "pose": "neutre",
      "duree": 2.6,
@@ -577,7 +577,7 @@
      "note": "Negative sentence."
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "Neither do I! But the train is expensive.",
      "pose": "neutre",
      "duree": 3.4,
@@ -591,7 +591,7 @@
      "note": "Polite disagreement."
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "That's true. And I want to arrive early.",
      "pose": "neutre",
      "duree": 3.4,
@@ -605,7 +605,7 @@
      "note": "So do I; asking for an opinion."
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "Perfect. Let's book the tickets now.",
      "pose": "neutre",
      "duree": 2.6,
@@ -617,7 +617,7 @@
    "type": "shadowing",
    "personnages": {
     "Nadia": "cliente-pied",
-    "Ben": "voisin-cles-pied"
+    "Daniel": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -634,7 +634,7 @@
      "pause": 5.3
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "I agree. The train is comfortable.",
      "pose": "neutre",
      "duree": 2.6,
@@ -648,7 +648,7 @@
      "pause": 4.4
     },
     {
-     "qui": "Ben",
+     "qui": "Daniel",
      "dit": "Neither do I! But the train is expensive.",
      "pose": "neutre",
      "duree": 3.4,
