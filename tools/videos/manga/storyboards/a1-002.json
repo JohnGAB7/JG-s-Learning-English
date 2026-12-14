@@ -1,0 +1,858 @@
+{
+ "id": "a1-002",
+ "niveau": "A1",
+ "numero": 2,
+ "titre": "Introducing yourself",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 527.0,
+ "personnages_secondaires": {
+  "Julie": "?",
+  "Samuel": "?",
+  "Tom": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a conference in Montréal, two people meet during the coffee break.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I call myself Lucas.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Introducing yourself.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'm Lucas. or My name is Lucas.",
+     "pose": "pouce",
+     "duree": 7.7,
+     "ecrit": "By the end of this video, you can say it right: I'm Lucas. / My name is Lucas."
+    }
+   ],
+   "ecran": {
+    "titre": "Introducing yourself",
+    "niveau": "A1",
+    "numero": 2
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your greeting depends on the time of day and on the situation. “Hello” is fine everywhere. “Hi” and “Hey” are relaxed: for friends, close colleagues and messages. Say “Good morning” until about 12 o'clock, “Good afternoon” until about 5 or 6 pm, and “Good evening” after that.",
+     "pose": "presente",
+     "duree": 20.1
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: Hello, I'm + name. I'm from + country. I'm a or an + job. I'm + age. Nice to meet you..",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "Here is the rule: Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you.."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you.",
+    "titre": "Saying hello and goodbye"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Until about 12 pm. From 12 pm to about 6 pm. After about 6 pm. Any time of day. Only to leave, never to arrive.",
+     "pose": "montre",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Situation",
+     "Formal",
+     "Relaxed",
+     "Note"
+    ],
+    "lignes": [
+     [
+      "Arriving (morning)",
+      "Good morning.",
+      "Morning! / Hi!",
+      "Until about 12 pm."
+     ],
+     [
+      "Arriving (afternoon)",
+      "Good afternoon.",
+      "Hi! / Hello!",
+      "From 12 pm to about 6 pm."
+     ],
+     [
+      "Arriving (evening)",
+      "Good evening.",
+      "Hi! / Hey!",
+      "After about 6 pm."
+     ],
+     [
+      "Leaving",
+      "Goodbye.",
+      "Bye! / See you!",
+      "Any time of day."
+     ],
+     [
+      "Leaving at night, going to bed",
+      "Good night.",
+      "Night!",
+      "Only to leave, never to arrive."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To give your name, say “I'm…” (the most natural) or “My name is…” (a little more formal). Your “first name” is your personal name. Your “surname” (British) or “last name” (American) is your family name.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "To ask someone's name, say “What's your name?”. In official places (a hotel, an office), you also hear “Can I have your name, please?” or “What's your surname?”.",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "john",
+     "dit": "Don't say “I call myself Lucas”. Say “I'm Lucas” or “My name is Lucas”.",
+     "pose": "reflechi",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Giving your name",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For where you come from, say “I'm from + country or city”. For your nationality, say “I'm + nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian.",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "For the place where you live now, say “I live in + city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase.",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "john",
+     "dit": "A few countries take “the”: the UK, the USA, the Netherlands, the Philippines. The others don't: say “I'm from France”, never “from the France”.",
+     "pose": "reflechi",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Country, nationality and city",
+    "tableau": {
+     "entetes": [
+      "Country",
+      "Nationality",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "France",
+       "French",
+       "I'm from France. I'm French."
+      ],
+      [
+       "Belgium",
+       "Belgian",
+       "She's from Belgium. She's Belgian."
+      ],
+      [
+       "Canada",
+       "Canadian",
+       "We're from Canada. We're Canadian."
+      ],
+      [
+       "Cameroon",
+       "Cameroonian",
+       "He's from Cameroon. He's Cameroonian."
+      ],
+      [
+       "Switzerland",
+       "Swiss",
+       "I'm from Switzerland. I'm Swiss."
+      ],
+      [
+       "the United Kingdom (the UK)",
+       "British",
+       "They're from the UK. They're British."
+      ],
+      [
+       "the United States (the USA)",
+       "American",
+       "Are you from the USA? Are you American?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For your job, say “I'm a or an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”.",
+     "pose": "explique",
+     "duree": 19.7,
+     "ecrit": "For your job, say “I'm a / an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The natural question about someone's job is “What do you do?”. The answer is your job, not what you are doing today.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Job and age",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When you meet a new person, say “Nice to meet you”. The other person answers “Nice to meet you too” or “You too”. In very formal situations, you hear “Pleased to meet you” and, rarely, “How do you do?”. The answer to “How do you do?” is also “How do you do?”.",
+     "pose": "explique",
+     "duree": 22.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "To introduce another person, say “This is + name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Answering and introducing someone",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hi, I'm Lucas.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The most common way when you speak.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Hi, I'm Lucas.",
+    "note": "The most common way when you speak."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My name is Aïcha Mbarga.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "A little more formal.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My name is Aïcha Mbarga.",
+    "note": "A little more formal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My first name is Tom and my surname is Dupont.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "First name + surname.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My first name is Tom and my surname is Dupont.",
+    "note": "First name + surname."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say “Nice to meet you” in one breath: “to” is weak, and “meet you” often joins as.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes or no question): the voice goes up.",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes / no question): the voice goes up."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“What's your name?”: the voice goes down at the end (Wh- question). “Are you French?” (yes / no question): the voice goes up."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Nationalities have fixed stress: CaNAdian, BELgian, JapaNESE, CameROOnian.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "Nationalities have fixed stress: CaNAdian /kəˈneɪdiən/, BELgian /ˈbeldʒən/, JapaNESE /ˌdʒæpəˈniːz/, CameROOnian /ˌkæməˈruːniən/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Nationalities have fixed stress: CaNAdian /kəˈneɪdiən/, BELgian /ˈbeldʒən/, JapaNESE /ˌdʒæpəˈniːz/, CameROOnian /ˌkæməˈruːniən/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "name. What's your name?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "name means the word people call you.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "name",
+    "exemple": "What's your name?",
+    "sens": "the word people call you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "surname. My surname is Martin.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "surname means your family name (American: last name).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "surname",
+    "exemple": "My surname is Martin.",
+    "sens": "your family name (American: last name)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "nationality. What's your nationality?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "nationality means the country you belong to officially.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "nationality",
+    "exemple": "What's your nationality?",
+    "sens": "the country you belong to officially"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "country. Canada is a big country.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "country means an area of land with its own government.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "country",
+    "exemple": "Canada is a big country.",
+    "sens": "an area of land with its own government"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "job. I like my job.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "job means the work you do to get money.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "job",
+    "exemple": "I like my job.",
+    "sens": "the work you do to get money"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I call myself Lucas.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm Lucas. or My name is Lucas.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: I'm Lucas. / My name is Lucas.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "English uses “to be” or “my name is” for names.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I call myself Lucas.",
+    "juste": "I'm Lucas. / My name is Lucas.",
+    "pourquoi": "English uses “to be” or “my name is” for names."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm french.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm French.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nationalities start with a capital letter.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I'm french.",
+    "juste": "I'm French.",
+    "pourquoi": "Nationalities start with a capital letter."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm engineer.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm an engineer.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use a or an before a job in the singular.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Use a / an before a job in the singular."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm engineer.",
+    "juste": "I'm an engineer.",
+    "pourquoi": "Use a / an before a job in the singular."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a conference in Montréal, two people meet during the coffee break.",
+   "personnages": {
+    "Julie": "?",
+    "Samuel": "?",
+    "Tom": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Julie",
+     "dit": "Hi! I'm Julie. Nice to meet you.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A greeting + name + polite phrase."
+    },
+    {
+     "qui": "Samuel",
+     "dit": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "“too” in the answer."
+    },
+    {
+     "qui": "Julie",
+     "dit": "I'm from Belgium, from Liège. And you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Country, then city."
+    },
+    {
+     "qui": "Samuel",
+     "dit": "I'm Cameroonian, but I live in Montréal now.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Nationality + where he lives now."
+    },
+    {
+     "qui": "Julie",
+     "dit": "Oh, nice! What do you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The usual question about a job."
+    },
+    {
+     "qui": "Samuel",
+     "dit": "I'm a software developer. And you?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "a before the job."
+    },
+    {
+     "qui": "Julie",
+     "dit": "I'm an architect. Oh, this is my colleague, Tom.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "an before a vowel sound; “This is” to introduce."
+    },
+    {
+     "qui": "Tom",
+     "dit": "Hello, Samuel. Pleased to meet you.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A more formal answer."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Julie",
+     "dit": "Hi! I'm Julie. Nice to meet you.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Samuel",
+     "dit": "Nice to meet you too. I'm Samuel. Where are you from, Julie?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Julie",
+     "dit": "I'm from Belgium, from Liège. And you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Samuel",
+     "dit": "I'm Cameroonian, but I live in Montréal now.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the best phrase.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You arrive at the office at 9 am: Good morning or Good night?",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "You arrive at the office at 9 am: Good morning / Good night?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: Good morning.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You arrive at the office at 9 am: Good morning / Good night?",
+    "reponse": "Good morning",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the best phrase.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You arrive at a dinner at 8 pm: Good evening or Good night?",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "You arrive at a dinner at 8 pm: Good evening / Good night?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: Good evening.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You arrive at a dinner at 8 pm: Good evening / Good night?",
+    "reponse": "Good evening",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the best phrase.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You leave your friends at 11 pm to go to bed: Good evening or Good night?",
+     "pose": "reflechi",
+     "duree": 6.9,
+     "ecrit": "You leave your friends at 11 pm to go to bed: Good evening / Good night?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: Good night.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You leave your friends at 11 pm to go to bed: Good evening / Good night?",
+    "reponse": "Good night",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Introduce yourself: I'm Lucas or My name is Lucas, never “I call myself”.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Introduce yourself: I'm Lucas / My name is Lucas, never “I call myself”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Job: I'm a or an + job. Question: What do you do?",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Job: I'm a / an + job. Question: What do you do?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age: I'm 25. Question: How old are you?",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Introduce yourself: I'm Lucas / My name is Lucas, never “I call myself”.",
+     "Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian.",
+     "Job: I'm a / an + job. Question: What do you do?",
+     "Age: I'm 25. Question: How old are you?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-002/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-002/"
+}

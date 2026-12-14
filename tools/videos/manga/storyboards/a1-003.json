@@ -1,0 +1,925 @@
+{
+ "id": "a1-003",
+ "niveau": "A1",
+ "numero": 3,
+ "titre": "Numbers from 0 to 20",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 453.0,
+ "personnages_secondaires": {
+  "Mrs Owona": "?",
+  "Receptionist": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At the reception of a hotel in Brussels, a guest arrives and gives her details.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "fiveteen",
+     "pose": "inquiete",
+     "duree": 0.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Numbers from 0 to 20.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: fifteen",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Numbers from 0 to 20",
+    "niveau": "A1",
+    "numero": 3
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The numbers from 0 to 12 have no rule: each one is a different word. Learn the spelling too, because some are not written the way they sound (eight, two, one).",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: 0 zero, 1 one, 2 two … 12 twelve, 13–19: number + -teen (thirteen, fifteen, eighteen), 20 twenty.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Here is the rule: 0 zero · 1 one · 2 two … 12 twelve · 13–19: number + -teen (thirteen, fifteen, eighteen) · 20 twenty."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "0 zero · 1 one · 2 two … 12 twelve · 13–19: number + -teen (thirteen, fifteen, eighteen) · 20 twenty",
+    "titre": "0 to 12: words to learn by heart"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "also “oh” or “nought” in some situations w sound at the start silent w tongue between the teeth, breathe out sounds like “for”",
+     "pose": "montre",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Digit",
+     "Word",
+     "Sound",
+     "Note"
+    ],
+    "lignes": [
+     [
+      "0",
+      "zero",
+      "/ˈzɪərəʊ/",
+      "also “oh” or “nought” in some situations"
+     ],
+     [
+      "1",
+      "one",
+      "/wʌn/",
+      "w sound at the start"
+     ],
+     [
+      "2",
+      "two",
+      "/tuː/",
+      "silent w"
+     ],
+     [
+      "3",
+      "three",
+      "/θriː/",
+      "tongue between the teeth, breathe out"
+     ],
+     [
+      "4",
+      "four",
+      "/fɔː/",
+      "sounds like “for”"
+     ],
+     [
+      "5",
+      "five",
+      "/faɪv/",
+      "clear v at the end"
+     ],
+     [
+      "6",
+      "six",
+      "/sɪks/",
+      "short i"
+     ],
+     [
+      "7",
+      "seven",
+      "/ˈsevn/",
+      "stress on SE-"
+     ],
+     [
+      "8",
+      "eight",
+      "/eɪt/",
+      "silent gh"
+     ],
+     [
+      "9",
+      "nine",
+      "/naɪn/",
+      "rhymes with “fine”"
+     ],
+     [
+      "10",
+      "ten",
+      "/ten/",
+      ""
+     ],
+     [
+      "11",
+      "eleven",
+      "/ɪˈlevn/",
+      "stress on -LE-"
+     ],
+     [
+      "12",
+      "twelve",
+      "/twelv/",
+      "the w is pronounced here"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "From 13 to 19, add -teen to the number. Three numbers change: three → thirteen, five → fifteen, eight → eighteen (only one t, not “eightteen”). Four keeps its u: fourteen.",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "When you say the number alone, stress -TEEN: thirTEEN, fourTEEN. This helps people hear the difference from thirty and forty (30, 40), which are stressed at the start (THIRty). You will see them in lesson 20.",
+     "pose": "explique",
+     "duree": 15.4
+    }
+   ],
+   "ecran": {
+    "titre": "13 to 19: the -teen ending",
+    "tableau": {
+     "entetes": [
+      "Digit",
+      "Word",
+      "Trap"
+     ],
+     "lignes": [
+      [
+       "13",
+       "thirteen",
+       "thir-, not “threeteen”"
+      ],
+      [
+       "14",
+       "fourteen",
+       "keeps the u of four"
+      ],
+      [
+       "15",
+       "fifteen",
+       "fif-, not “fiveteen”"
+      ],
+      [
+       "16",
+       "sixteen",
+       ""
+      ],
+      [
+       "17",
+       "seventeen",
+       ""
+      ],
+      [
+       "18",
+       "eighteen",
+       "only one t"
+      ],
+      [
+       "19",
+       "nineteen",
+       "keeps the e of nine"
+      ],
+      [
+       "20",
+       "twenty",
+       "stress on TWEN-"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are several ways to say 0. “Zero” is the general word (temperatures, maths, and almost everywhere in American English).",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a phone number, a room number or a bus number, British people often say “oh”, like the letter O. In football, British English says “nil”: two-nil (2-0). In tennis, 0 is “love”.",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Zero: zero, oh or nil?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, say a phone number digit by digit: 06 12 = “oh six, one two”. Make a small pause between the groups.",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "When two digits are the same, British people often say “double”: 77 = “double seven”. Americans usually say “seven seven”. For three of the same digit, say “triple” or each digit.",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "American English says “call me at…”; British English says “call me on…”.",
+     "pose": "reflechi",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Phone numbers",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After a number bigger than 1, the noun takes -s: one book, two books, twelve students. After “one”, the noun stays singular. The number itself never takes -s: “three apples”, never “threes apples”.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "“A” and “one” both mean 1, but “one” makes the number important: I have one brother (only one, not two).",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Numbers with nouns and small sums",
+    "tableau": {
+     "entetes": [
+      "Sum",
+      "In English"
+     ],
+     "lignes": [
+      [
+       "3 + 4 = 7",
+       "Three plus four is seven."
+      ],
+      [
+       "10 − 6 = 4",
+       "Ten minus six is four."
+      ],
+      [
+       "5 × 3 = 15",
+       "Five times three is fifteen."
+      ],
+      [
+       "20 ÷ 2 = 10",
+       "Twenty divided by two is ten."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My son is fifteen.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age with “to be”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My son is fifteen.",
+    "note": "Age with “to be”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Room thirteen is on the first floor.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A room number.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Room thirteen is on the first floor.",
+    "note": "A room number."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's zero degrees today.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Temperature: zero.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "It's zero degrees today.",
+    "note": "Temperature: zero."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Alone, a -teen number is stressed at the end: thirTEEN. Before a noun the stress can move (THIRteen students), but the long of -teen is always clear.",
+     "pose": "ecoute",
+     "duree": 12.4,
+     "ecrit": "Alone, a -teen number is stressed at the end: thirTEEN /θɜːˈtiːn/. Before a noun the stress can move (THIRteen students), but the long /iː/ of -teen is always clear."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Alone, a -teen number is stressed at the end: thirTEEN /θɜːˈtiːn/. Before a noun the stress can move (THIRteen students), but the long /iː/ of -teen is always clear."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Three”: put your tongue between your teeth and breathe out. Don't say “tree” or “free”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“Three” /θriː/: put your tongue between your teeth and breathe out. Don't say “tree” or “free”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“Three” /θriː/: put your tongue between your teeth and breathe out. Don't say “tree” or “free”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Eight” sounds like “ate”: the gh is silent.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“Eight” /eɪt/ sounds like “ate”: the gh is silent."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“Eight” /eɪt/ sounds like “ate”: the gh is silent."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "number. What's your phone number?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "number means a word or sign like 1, 2 or 3.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "number",
+    "exemple": "What's your phone number?",
+    "sens": "a word or sign like 1, 2 or 3"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "zero. It's zero degrees outside.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "zero means the number 0.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "mot": "zero",
+    "exemple": "It's zero degrees outside.",
+    "sens": "the number 0"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "double. My number has double five in it.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "double means two of the same digit, one after the other.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "double",
+    "exemple": "My number has double five in it.",
+    "sens": "two of the same digit, one after the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "plus. Two plus three is five.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "plus means and (in a sum, +).",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "plus",
+    "exemple": "Two plus three is five.",
+    "sens": "and (in a sum, +)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "minus. Ten minus four is six.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "minus means take away (in a sum, −).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "mot": "minus",
+    "exemple": "Ten minus four is six.",
+    "sens": "take away (in a sum, −)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "fiveteen",
+     "pose": "explique",
+     "duree": 0.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: fifteen",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "five changes to fif-.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "fiveteen",
+    "juste": "fifteen",
+    "pourquoi": "five changes to fif-."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "eightteen",
+     "pose": "explique",
+     "duree": 0.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: eighteen",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Only one t.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "eightteen",
+    "juste": "eighteen",
+    "pourquoi": "Only one t."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "threeteen",
+     "pose": "explique",
+     "duree": 0.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: thirteen",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "three changes to thir-.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "threeteen",
+    "juste": "thirteen",
+    "pourquoi": "three changes to thir-."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the reception of a hotel in Brussels, a guest arrives and gives her details.",
+   "personnages": {
+    "Mrs Owona": "?",
+    "Receptionist": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Receptionist",
+     "dit": "Good evening. Can I have your name, please?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A polite way to ask a name."
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "Yes, it's Grace Owona. I have a reservation for two nights.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "two + plural noun."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Thank you. And what's your phone number?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "The usual question."
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "It's oh-six, double seven, one-three, one-four, one-nine.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Digit by digit, with “oh” and “double”."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Sorry, is that thirteen or thirty?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Checking a -teen number."
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "Thirteen: one-three.",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "She repeats it digit by digit."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Perfect. You're in room eleven, on the second floor. Here's your key.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A room number."
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "Thank you. And what time is breakfast?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A question about time."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "From seven to ten.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "from … to … for times."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Good evening. Can I have your name, please?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "Yes, it's Grace Owona. I have a reservation for two nights.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Thank you. And what's your phone number?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mrs Owona",
+     "dit": "It's oh-six, double seven, one-three, one-four, one-nine.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "8",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: eight.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "8",
+    "reponse": "eight",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "12",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: twelve.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "12",
+    "reponse": "twelve",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "15",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: fifteen.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "15",
+    "reponse": "fifteen",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "0 to 12: different words to learn (one, two, eight, twelve).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "0 to 12: different words to learn (one /wʌn/, two /tuː/, eight /eɪt/, twelve)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "13 to 19: number + -teen, with thirteen, fifteen, eighteen (one t).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Zero: zero (general), oh (phone, room), nil (British football).",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Phone numbers: digit by digit, “double” for two of the same digit.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "0 to 12: different words to learn (one /wʌn/, two /tuː/, eight /eɪt/, twelve).",
+     "13 to 19: number + -teen, with thirteen, fifteen, eighteen (one t).",
+     "Zero: zero (general), oh (phone, room), nil (British football).",
+     "Phone numbers: digit by digit, “double” for two of the same digit."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-003/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-003/"
+}

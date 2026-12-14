@@ -1,0 +1,841 @@
+{
+ "id": "a1-007",
+ "niveau": "A1",
+ "numero": 7,
+ "titre": "Adverbs of frequency",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 476.0,
+ "personnages_secondaires": {
+  "Coach": "?",
+  "Émilie": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A fitness coach in Ottawa asks a new client about her habits.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I go always to work by bus.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Adverbs of frequency.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I always go to work by bus.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Adverbs of frequency",
+    "niveau": "A1",
+    "numero": 7
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Adverbs of frequency say how many times an action happens. The percentages in the table are not exact: they help you compare the words.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: subject + always or usually or often or sometimes or never + verb, subject + be + adverb, How often…? — once or twice or three times a week.",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "Here is the rule: subject + always / usually / often / sometimes / never + verb · subject + be + adverb · How often…? — once / twice / three times a week."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "subject + always / usually / often / sometimes / never + verb · subject + be + adverb · How often…? — once / twice / three times a week",
+    "titre": "From “always” to “never”"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I always have breakfast. She usually walks to work. We often eat rice. They sometimes go to the cinema. He rarely drinks coffee.",
+     "pose": "montre",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Adverb",
+     "How often",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "always",
+      "100%",
+      "every time",
+      "I always have breakfast."
+     ],
+     [
+      "usually",
+      "≈ 90%",
+      "almost every time",
+      "She usually walks to work."
+     ],
+     [
+      "often",
+      "≈ 70%",
+      "many times",
+      "We often eat rice."
+     ],
+     [
+      "sometimes",
+      "≈ 50%",
+      "some of the time",
+      "They sometimes go to the cinema."
+     ],
+     [
+      "rarely / seldom",
+      "≈ 10%",
+      "not often",
+      "He rarely drinks coffee."
+     ],
+     [
+      "hardly ever",
+      "≈ 5%",
+      "almost never",
+      "I hardly ever watch TV."
+     ],
+     [
+      "never",
+      "0%",
+      "not at any time",
+      "My father never smokes."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In many languages the adverb goes after the verb. In English, it goes BEFORE the main verb: I often eat. This is the most common mistake.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "With he or she or it, the verb keeps its -s: She often eats. The adverb doesn't change the verb.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "With he / she / it, the verb keeps its -s: She often eats. The adverb doesn't change the verb."
+    }
+   ],
+   "ecran": {
+    "titre": "Position: before the main verb",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With the verb “to be”, it is the opposite: the adverb goes AFTER am or is or are. She is always late. They are never tired.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "With the verb “to be”, it is the opposite: the adverb goes AFTER am / is / are. She is always late. They are never tired."
+    },
+    {
+     "qui": "marvette",
+     "dit": "When there is an auxiliary or a modal (have got, can, will…), the adverb goes between it and the main verb: I can never remember his name. I've always got my phone with me.",
+     "pose": "explique",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "titre": "After “to be” and between two verbs",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "subject + be + adverb",
+       "He is often tired.",
+       "after be"
+      ],
+      [
+       "subject + adverb + verb",
+       "He often feels tired.",
+       "before the main verb"
+      ],
+      [
+       "subject + auxiliary + adverb + verb",
+       "He doesn't often go out.",
+       "after doesn't"
+      ],
+      [
+       "subject + modal + adverb + verb",
+       "I can never find my keys.",
+       "after can"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To make them stronger, “sometimes”, “usually”, “normally” and “often” can also go at the start of the sentence, and “sometimes” can go at the end. “Always”, “never”, “rarely” and “hardly ever” don't go at the start in normal style.",
+     "pose": "explique",
+     "duree": 16.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "So don't say “Always I go…” or “Never I eat…”.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Usually, sometimes, often at the start or end",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For an exact frequency, use an expression with several words: every day, every week, once a week, twice a month, three times a year. These go at the end of the sentence (sometimes at the start), never between the subject and the verb.",
+     "pose": "explique",
+     "duree": 18.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say “twice a week”: “a” means “in each”. “Per week” is more formal or technical. For two times, say “twice”; from three, say “three times, four times”.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Frequency expressions and questions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I usually get up at seven.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "usually before get up.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I usually get up at seven.",
+    "note": "usually before get up."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She never eats meat.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "never before eats; no doesn't.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "She never eats meat.",
+    "note": "never before eats; no doesn't."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We sometimes play football on Sundays.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "sometimes before play.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We sometimes play football on Sundays.",
+    "note": "sometimes before play."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“often” is (silent t) or: both are correct. American:.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“often” is /ˈɒfn/ (silent t) or /ˈɒftən/: both are correct. American: /ˈɔːfn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“often” is /ˈɒfn/ (silent t) or /ˈɒftən/: both are correct. American: /ˈɔːfn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“usually”: stress on the first syllable, with the sound of “television”. In fast speech:.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“usually” /ˈjuːʒuəli/: stress on the first syllable, with the /ʒ/ sound of “television”. In fast speech: /ˈjuːʒli/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“usually” /ˈjuːʒuəli/: stress on the first syllable, with the /ʒ/ sound of “television”. In fast speech: /ˈjuːʒli/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“always”: stress on AL-, and say the l lightly.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“always” /ˈɔːlweɪz/: stress on AL-, and say the l lightly."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“always” /ˈɔːlweɪz/: stress on AL-, and say the l lightly."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "always. I always lock the door.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "always means every time.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "always",
+    "exemple": "I always lock the door.",
+    "sens": "every time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "usually. We usually eat at seven.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "usually means in most cases.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "mot": "usually",
+    "exemple": "We usually eat at seven.",
+    "sens": "in most cases"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "often. Do you often travel?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "often means many times.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "often",
+    "exemple": "Do you often travel?",
+    "sens": "many times"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "sometimes. She sometimes works at night.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "sometimes means on some occasions, not always.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "sometimes",
+    "exemple": "She sometimes works at night.",
+    "sens": "on some occasions, not always"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "rarely. It rarely snows in Douala.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "rarely means not often.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "rarely",
+    "exemple": "It rarely snows in Douala.",
+    "sens": "not often"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I go always to work by bus.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I always go to work by bus.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The adverb goes before the main verb.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I go always to work by bus.",
+    "juste": "I always go to work by bus.",
+    "pourquoi": "The adverb goes before the main verb."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She always is late.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is always late.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With “to be”, the adverb goes after the verb.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "She always is late.",
+    "juste": "She is always late.",
+    "pourquoi": "With “to be”, the adverb goes after the verb."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't never eat fish.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I never eat fish.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Never” is already negative: no don't.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I don't never eat fish.",
+    "juste": "I never eat fish.",
+    "pourquoi": "“Never” is already negative: no don't."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A fitness coach in Ottawa asks a new client about her habits.",
+   "personnages": {
+    "Coach": "?",
+    "Émilie": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Coach",
+     "dit": "So, Émilie, how often do you do sport?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A question about frequency."
+    },
+    {
+     "qui": "Émilie",
+     "dit": "Not very often. I go swimming once a week, usually on Saturday.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "once a week; usually."
+    },
+    {
+     "qui": "Coach",
+     "dit": "OK. Do you ever walk to work?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "ever in a question."
+    },
+    {
+     "qui": "Émilie",
+     "dit": "Sometimes, in summer. But in winter I always take the bus. It's too cold!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "always before take."
+    },
+    {
+     "qui": "Coach",
+     "dit": "And what about food? Do you often eat fast food?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "often between subject and verb."
+    },
+    {
+     "qui": "Émilie",
+     "dit": "No, I hardly ever eat fast food. But I'm often hungry at night.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "hardly ever; often after 'm."
+    },
+    {
+     "qui": "Coach",
+     "dit": "Do you sleep well?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A simple question."
+    },
+    {
+     "qui": "Émilie",
+     "dit": "Not really. I never go to bed before midnight.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "never: no don't."
+    },
+    {
+     "qui": "Coach",
+     "dit": "OK. Let's start with three short walks a week.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "three … a week."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Coach",
+     "dit": "So, Émilie, how often do you do sport?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Émilie",
+     "dit": "Not very often. I go swimming once a week, usually on Saturday.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Coach",
+     "dit": "OK. Do you ever walk to work?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Émilie",
+     "dit": "Sometimes, in summer. But in winter I always take the bus. It's too cold!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the right adverb for each percentage: always, usually, often, sometimes, hardly ever, never.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "100%",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: always.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "100%",
+    "reponse": "always",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the right adverb for each percentage: always, usually, often, sometimes, hardly ever, never.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "0%",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: never.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "0%",
+    "reponse": "never",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the right adverb for each percentage: always, usually, often, sometimes, hardly ever, never.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "≈ 50%",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: sometimes.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "≈ 50%",
+    "reponse": "sometimes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "always > usually > often > sometimes > rarely > hardly ever > never.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before the main verb (I often eat), but after “to be” (I'm often late).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never is already negative: I never eat meat, not “I don't never”.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exact frequency at the end: once a week, twice a month, three times a year, every day.",
+     "pose": "presente",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "always > usually > often > sometimes > rarely > hardly ever > never.",
+     "Before the main verb (I often eat), but after “to be” (I'm often late).",
+     "Never is already negative: I never eat meat, not “I don't never”.",
+     "Exact frequency at the end: once a week, twice a month, three times a year, every day."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-007/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-007/"
+}

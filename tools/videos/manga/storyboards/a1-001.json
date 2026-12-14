@@ -1,0 +1,795 @@
+{
+ "id": "a1-001",
+ "niveau": "A1",
+ "numero": 1,
+ "titre": "The verb “to be”",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 378.0,
+ "personnages_secondaires": {
+  "Anna": "?",
+  "Karim": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "First day on a course. Two people meet.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have 25 years.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The verb “to be”.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'm 25.",
+     "pose": "pouce",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "The verb “to be”",
+    "niveau": "A1",
+    "numero": 1
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“To be” is irregular. It has three forms in the present: am, is and are. Learn them by heart: you need them in almost every sentence.",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: I am, you are, he or she or it is, we are, they are.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Here is the rule: I am · you are · he / she / it is · we are · they are."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I am · you are · he / she / it is · we are · they are",
+    "titre": "The present forms"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm Sara. You're late. He's my brother. She's a doctor. It's cold.",
+     "pose": "montre",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Full form",
+     "Short form",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "I",
+      "I am",
+      "I'm",
+      "I'm Sara."
+     ],
+     [
+      "you",
+      "you are",
+      "you're",
+      "You're late."
+     ],
+     [
+      "he",
+      "he is",
+      "he's",
+      "He's my brother."
+     ],
+     [
+      "she",
+      "she is",
+      "she's",
+      "She's a doctor."
+     ],
+     [
+      "it",
+      "it is",
+      "it's",
+      "It's cold."
+     ],
+     [
+      "we",
+      "we are",
+      "we're",
+      "We're friends."
+     ],
+     [
+      "they",
+      "they are",
+      "they're",
+      "They're at work."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We use it to say who we are (name, nationality, job), how we feel, where we are, and to describe people and things.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "What we use “to be” for",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” + an adjective or a number. This is the most common mistake for beginners.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "“To be”, not “have”",
+    "tableau": {
+     "entetes": [
+      "Topic",
+      "Correct English"
+     ],
+     "lignes": [
+      [
+       "Age",
+       "I'm 30. / I'm 30 years old."
+      ],
+      [
+       "Hunger and thirst",
+       "I'm hungry. I'm thirsty."
+      ],
+      [
+       "Cold and heat",
+       "I'm cold. I'm hot."
+      ],
+      [
+       "Fear",
+       "I'm afraid. / I'm scared."
+      ],
+      [
+       "Right and wrong",
+       "I'm right. You're wrong."
+      ],
+      [
+       "Weather",
+       "It's sunny. It's cold."
+      ],
+      [
+       "Time",
+       "I'm late. I'm early."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Most English sentences need a subject; the imperative is the exception (Open the door!). When there is no person, use “it”: for time, weather, distance and situations.",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never say “Is late” or “Is raining”. Say “It's late”, “It's raining”.",
+     "pose": "explique",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Use a subject (except in the imperative)",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm Marie. I'm French.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Name and nationality.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm Marie. I'm French.",
+    "note": "Name and nationality."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He's a nurse.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Job: use a or an before a job.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Job: use a / an before a job."
+    }
+   ],
+   "ecran": {
+    "phrase": "He's a nurse.",
+    "note": "Job: use a / an before a job."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're tired but happy.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Feelings.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "We're tired but happy.",
+    "note": "Feelings."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I'm” sounds like: the word “time” without the t.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“I'm” sounds like /aɪm/: the word “time” without the t."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“I'm” sounds like /aɪm/: the word “time” without the t."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “he's” and “she's”, the s sounds like. In “it's”, it sounds like.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "student. I am a student.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "student means a person who studies at a school or university.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "mot": "student",
+    "exemple": "I am a student.",
+    "sens": "a person who studies at a school or university"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "ready. Are you ready?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "ready means prepared to do something.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "ready",
+    "exemple": "Are you ready?",
+    "sens": "prepared to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "tired. I'm tired tonight.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "tired means needing rest or sleep.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "tired",
+    "exemple": "I'm tired tonight.",
+    "sens": "needing rest or sleep"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "busy. She is very busy.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "busy means with a lot of things to do.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "busy",
+    "exemple": "She is very busy.",
+    "sens": "with a lot of things to do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "hungry. We're hungry. Let's eat!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "hungry means wanting food.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "hungry",
+    "exemple": "We're hungry. Let's eat!",
+    "sens": "wanting food"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have 25 years.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm 25.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age uses “to be”, never “have”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I have 25 years.",
+    "juste": "I'm 25.",
+    "pourquoi": "Age uses “to be”, never “have”."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have hungry.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm hungry.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hunger, thirst, cold, fear: “to be” + adjective.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "I have hungry.",
+    "juste": "I'm hungry.",
+    "pourquoi": "Hunger, thirst, cold, fear: “to be” + adjective."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Is cold today.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's cold today.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The subject “it” is necessary.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Is cold today.",
+    "juste": "It's cold today.",
+    "pourquoi": "The subject “it” is necessary."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "First day on a course. Two people meet.",
+   "personnages": {
+    "Anna": "?",
+    "Karim": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Anna",
+     "dit": "Hi! I'm Anna. Are you new here?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Anna says her name and asks a question."
+    },
+    {
+     "qui": "Karim",
+     "dit": "Yes, I am. I'm Karim. I'm from Douala.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Short answer: “Yes, I am.”"
+    },
+    {
+     "qui": "Anna",
+     "dit": "Nice to meet you, Karim. Are you a student?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A polite phrase when you meet someone."
+    },
+    {
+     "qui": "Karim",
+     "dit": "No, I'm not. I'm a nurse. And you?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "“I'm a nurse”: a before the job."
+    },
+    {
+     "qui": "Anna",
+     "dit": "I'm a teacher. Oh, it's nine o'clock. We're late!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "“It's” for the time; “we're late”."
+    },
+    {
+     "qui": "Karim",
+     "dit": "Oh no! Let's go. I'm ready.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "“Let's go” = we go now, together."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Anna",
+     "dit": "Hi! I'm Anna. Are you new here?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Karim",
+     "dit": "Yes, I am. I'm Karim. I'm from Douala.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Anna",
+     "dit": "Nice to meet you, Karim. Are you a student?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Karim",
+     "dit": "No, I'm not. I'm a nurse. And you?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with am, is or are.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I blank happy.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: am.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ happy.",
+    "reponse": "am",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with am, is or are.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They blank in Brussels.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: are.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They ___ in Brussels.",
+    "reponse": "are",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with am, is or are.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My brother blank a developer.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: is.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My brother ___ a developer.",
+    "reponse": "is",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I am, you are, he or she or it is, we are, they are. When you speak: I'm, you're, he's, she's, it's, we're, they're.",
+     "pose": "presente",
+     "duree": 12.0,
+     "ecrit": "I am · you are · he / she / it is · we are · they are. When you speak: I'm, you're, he's, she's, it's, we're, they're."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age, hunger, thirst, cold, heat, fear, right, wrong: use “to be”.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "A subject in every statement (not in the imperative): “It's late”, “It's raining”.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a job: a or an (She's a nurse. He's an engineer.).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Before a job: a / an (She's a nurse. He's an engineer.)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "I am · you are · he / she / it is · we are · they are. When you speak: I'm, you're, he's, she's, it's, we're, they're.",
+     "Age, hunger, thirst, cold, heat, fear, right, wrong: use “to be”.",
+     "A subject in every statement (not in the imperative): “It's late”, “It's raining”.",
+     "Before a job: a / an (She's a nurse. He's an engineer.)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-001/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  17,
+  20
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-001/"
+}
