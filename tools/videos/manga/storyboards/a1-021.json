@@ -4,10 +4,10 @@
  "numero": 21,
  "titre": "Telling the time",
  "etat": "brouillon-genere",
- "duree_estimee_s": 480.0,
+ "duree_estimee_s": 486.0,
  "personnages_secondaires": {
-  "Lucie": "?",
-  "Tom": "?"
+  "Lucie": "infirmiere-pied",
+  "Tom": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: It's + time: seven o'clock, ten past seven, half past seven, a quarter to eight, seven forty-five.",
+     "dit": "Look at the board. It's plus time: seven o'clock, ten past seven, half past seven, a quarter to eight, seven forty-five.",
      "pose": "explique",
      "duree": 10.7,
-     "ecrit": "Here is the rule: It's + time: seven o'clock · ten past seven · half past seven · a quarter to eight · seven forty-five."
+     "ecrit": "Look at the board. It's + time: seven o'clock · ten past seven · half past seven · a quarter to eight · seven forty-five."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "exact hour 5 minutes after 7 15 minutes after 7 30 minutes after 7 20 minutes before 8",
+     "dit": "exact hour. 5 minutes after 7. 15 minutes after 7. 30 minutes after 7. 20 minutes before 8.",
      "pose": "montre",
      "duree": 7.7
     }
@@ -139,15 +139,17 @@
     },
     {
      "qui": "marvette",
-     "dit": "15 minutes = “a quarter”, 30 minutes = “half”. We say “a quarter past”, “a quarter to”, but “half past” (never “a half past”).",
+     "dit": "15 minutes means “a quarter”, 30 minutes means “half”. We say “a quarter past”, “a quarter to”, but “half past” (never “a half past”).",
      "pose": "explique",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "15 minutes = “a quarter”, 30 minutes = “half”. We say “a quarter past”, “a quarter to”, but “half past” (never “a half past”)."
     },
     {
      "qui": "john",
-     "dit": "Careful: with “to”, you say the NEXT hour. 7:45 = a quarter to EIGHT. In American English you also hear “a quarter after seven” (7:15) and “a quarter of eight” (7:45).",
+     "dit": "Careful: with “to”, you say the NEXT hour. 7:45 means a quarter to EIGHT. In American English you also hear “a quarter after seven” (7:15) and “a quarter of eight” (7:45).",
      "pose": "reflechi",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "Careful: with “to”, you say the NEXT hour. 7:45 = a quarter to EIGHT. In American English you also hear “a quarter after seven” (7:15) and “a quarter of eight” (7:45)."
     }
    ],
    "ecran": {
@@ -209,9 +211,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "For 01 to 09 minutes, say “oh” for the zero: 9:05 = “nine oh five”.",
+     "dit": "For 01 to 09 minutes, say “oh” for the zero: 9:05 means “nine oh five”.",
      "pose": "explique",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "For 01 to 09 minutes, say “oh” for the zero: 9:05 = “nine oh five”."
     }
    ],
    "ecran": {
@@ -358,9 +361,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "nearly = almost.",
+     "dit": "nearly means almost.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "nearly = almost."
     }
    ],
    "ecran": {
@@ -373,7 +377,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“o'clock” is: the first o is weak, the stress is on “clock”.",
+     "dit": "“o'clock” is ⟦əˈklɒk⟧: the first o is weak, the stress is on “clock”.",
      "pose": "ecoute",
      "duree": 5.6,
      "ecrit": "“o'clock” is /əˈklɒk/: the first o is weak, the stress is on “clock”."
@@ -592,9 +596,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "30 minutes = “half past” + the hour.",
+     "dit": "30 minutes means “half past” plus the hour.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "30 minutes = “half past” + the hour."
     }
    ],
    "ecran": {
@@ -622,9 +627,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Minutes first, then “to” + the next hour.",
+     "dit": "Minutes first, then “to” plus the next hour.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Minutes first, then “to” + the next hour."
     }
    ],
    "ecran": {
@@ -638,8 +644,8 @@
    "type": "dialogue",
    "decor": "At Brussels-South station, Lucie asks a traveller the time and looks for her train.",
    "personnages": {
-    "Lucie": "?",
-    "Tom": "?"
+    "Lucie": "infirmiere-pied",
+    "Tom": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -702,6 +708,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Tom": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -744,6 +754,12 @@
    "consigne": "Write the time in words with o'clock, past or to.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Write the time in words with o'clock, past or to.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
      "qui": "john",
      "dit": "7:00",
      "pose": "reflechi",
@@ -752,7 +768,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: It's seven o'clock..",
+     "dit": "The answer is: It's seven o'clock.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -776,7 +792,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: It's a quarter past seven..",
+     "dit": "The answer is: It's a quarter past seven.",
      "pose": "pouce",
      "duree": 3.4
     }
@@ -800,7 +816,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: It's half past seven..",
+     "dit": "The answer is: It's half past seven.",
      "pose": "pouce",
      "duree": 3.0
     }
@@ -855,7 +871,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

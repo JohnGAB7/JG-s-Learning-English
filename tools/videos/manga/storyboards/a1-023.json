@@ -4,10 +4,10 @@
  "numero": 23,
  "titre": "Family",
  "etat": "brouillon-genere",
- "duree_estimee_s": 448.0,
+ "duree_estimee_s": 450.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Kofi": "?"
+  "Kofi": "voisin-lunettes-pied",
+  "Inès": "cliente-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I've got + number + family word, my sister's husband, my parents' house.",
+     "dit": "Look at the board. I've got plus number plus family word, my sister's husband, my parents' house.",
      "pose": "explique",
      "duree": 8.1,
-     "ecrit": "Here is the rule: I've got + number + family word · my sister's husband · my parents' house."
+     "ecrit": "Look at the board. I've got + number + family word · my sister's husband · my parents' house."
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "dad, mum (US mom) kids bro, sis (very informal) —",
+     "dit": "dad, mum (US mom). kids. bro, sis (very informal). —.",
      "pose": "montre",
      "duree": 4.3
     }
@@ -275,9 +275,10 @@
     },
     {
      "qui": "john",
-     "dit": "children = plural of child.",
+     "dit": "children means plural of child.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "children = plural of child."
     }
    ],
    "ecran": {
@@ -311,7 +312,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“mother”, “brother”, “other”: the o is (like in “but”) and the th is:,.",
+     "dit": "“mother”, “brother”, “other”: the o is ⟦ʌ⟧ (like in “but”) and the th is a voiced th sound:.",
      "pose": "ecoute",
      "duree": 7.3,
      "ecrit": "“mother”, “brother”, “other”: the o is /ʌ/ (like in “but”) and the th is /ð/: /ˈmʌðə/, /ˈbrʌðə/."
@@ -355,7 +356,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“aunt” is in British English and in American English (like “ant”, the insect).",
+     "dit": "“aunt” is ⟦ɑːnt⟧ in British English and in American English (like “ant”, the insect).",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "“aunt” is /ɑːnt/ in British English and /ænt/ in American English (like “ant”, the insect)."
@@ -500,9 +501,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Irregular plural: child → children.",
+     "dit": "Irregular plural: child, so children.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Irregular plural: child → children."
     }
    ],
    "ecran": {
@@ -530,9 +532,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "“Parents” = mother and father only; the wider family = relatives.",
+     "dit": "“Parents” means mother and father only; the wider family means relatives.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "“Parents” = mother and father only; the wider family = relatives."
     }
    ],
    "ecran": {
@@ -576,8 +579,8 @@
    "type": "dialogue",
    "decor": "In Brussels, Inès shows family photos to her colleague Kofi.",
    "personnages": {
-    "Inès": "?",
-    "Kofi": "?"
+    "Kofi": "voisin-lunettes-pied",
+    "Inès": "cliente-pied"
    },
    "lignes": [
     {
@@ -640,6 +643,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Kofi": "voisin-lunettes-pied",
+    "Inès": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -681,6 +688,12 @@
    "type": "a-toi",
    "consigne": "Give the female word.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the female word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "father",
@@ -754,15 +767,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "parents = mother and father only; the wider family = relatives.",
+     "dit": "parents means mother and father only; the wider family means relatives.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "parents = mother and father only; the wider family = relatives."
     },
     {
      "qui": "marvette",
-     "dit": "child → children; wife → wives; cousin is male and female.",
+     "dit": "child, so children; wife, so wives; cousin is male and female.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "child → children; wife → wives; cousin is male and female."
     },
     {
      "qui": "marvette",
@@ -792,7 +807,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

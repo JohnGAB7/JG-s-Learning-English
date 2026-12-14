@@ -4,10 +4,10 @@
  "numero": 30,
  "titre": "How much / how many",
  "etat": "brouillon-genere",
- "duree_estimee_s": 457.0,
+ "duree_estimee_s": 460.0,
  "personnages_secondaires": {
-  "Claire": "?",
-  "Mama Ngo": "?"
+  "Claire": "infirmiere-pied",
+  "Mama Ngo": "voisine-ainee-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: How many + plural noun…?, How much + uncountable noun…?, How much is it? or How much does it cost?.",
+     "dit": "Look at the board. How many plus plural noun…?, How much plus uncountable noun…?, How much is it? or How much does it cost?",
      "pose": "explique",
      "duree": 11.1,
-     "ecrit": "Here is the rule: How many + plural noun…? · How much + uncountable noun…? · How much is it? / How much does it cost?."
+     "ecrit": "Look at the board. How many + plural noun…? · How much + uncountable noun…? · How much is it? / How much does it cost?"
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "rice, bread, sugar, milk, water money, time, work information, advice, news furniture, luggage, homework time (minutes, hours)",
+     "dit": "rice, bread, sugar, milk, water. money, time, work. information, advice, news. furniture, luggage, homework. time (minutes, hours).",
      "pose": "montre",
      "duree": 7.3
     }
@@ -118,9 +118,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Use “how many” with a plural countable noun. Then use normal question order (lesson 29): how many + noun + auxiliary + subject + verb.",
+     "dit": "Use “how many” with a plural countable noun. Then use normal question order (lesson 29): how many plus noun plus auxiliary plus subject plus verb.",
      "pose": "explique",
-     "duree": 10.7
+     "duree": 10.7,
+     "ecrit": "Use “how many” with a plural countable noun. Then use normal question order (lesson 29): how many + noun + auxiliary + subject + verb."
     },
     {
      "qui": "marvette",
@@ -262,9 +263,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "how many + are there.",
+     "dit": "how many plus are there.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "how many + are there."
     }
    ],
    "ecran": {
@@ -283,9 +285,10 @@
     },
     {
      "qui": "john",
-     "dit": "how many + have you got.",
+     "dit": "how many plus have you got.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "how many + have you got."
     }
    ],
    "ecran": {
@@ -304,9 +307,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "times = occasions (countable).",
+     "dit": "times means occasions (countable).",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "times = occasions (countable)."
     }
    ],
    "ecran": {
@@ -341,7 +345,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“How much is it?” is linked in one chain: ≈ “how-mu-chi-zit”.",
+     "dit": "“How much is it?” is linked in one chain: sounds like “how-mu-chi-zit”.",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "“How much is it?” is linked in one chain: /haʊ ˈmʌtʃ ɪz ɪt/ ≈ “how-mu-chi-zit”."
@@ -363,7 +367,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“a lot of” is and often sounds like “a lotta” in informal speech.",
+     "dit": "“a lot of” is ⟦ə ˈlɒt əv⟧ and often sounds like “a lotta” in informal speech.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "“a lot of” is /ə ˈlɒt əv/ and often sounds like “a lotta” in informal speech."
@@ -584,8 +588,8 @@
    "type": "dialogue",
    "decor": "At Mokolo market in Yaoundé, Claire is shopping at Mama Ngo's stall.",
    "personnages": {
-    "Claire": "?",
-    "Mama Ngo": "?"
+    "Claire": "infirmiere-pied",
+    "Mama Ngo": "voisine-ainee-pied"
    },
    "lignes": [
     {
@@ -655,6 +659,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Claire": "infirmiere-pied",
+    "Mama Ngo": "voisine-ainee-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -697,8 +705,14 @@
    "consigne": "Complete with much or many.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with much or many.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "How blank eggs do you need?",
+     "dit": "How … eggs do you need?",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -722,7 +736,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "How blank milk is there in the fridge?",
+     "dit": "How … milk is there in the fridge?",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -746,7 +760,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "How blank people work here?",
+     "dit": "How … people work here?",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -769,15 +783,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "how many + plural countable noun: How many children have you got?",
+     "dit": "how many plus plural countable noun: How many children have you got?",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "how many + plural countable noun: How many children have you got?"
     },
     {
      "qui": "marvette",
-     "dit": "how much + singular uncountable noun: How much water do you drink?",
+     "dit": "how much plus singular uncountable noun: How much water do you drink?",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "how much + singular uncountable noun: How much water do you drink?"
     },
     {
      "qui": "marvette",
@@ -808,7 +824,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

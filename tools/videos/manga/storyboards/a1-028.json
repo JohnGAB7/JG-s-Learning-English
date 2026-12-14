@@ -4,10 +4,10 @@
  "numero": 28,
  "titre": "Can / can’t (ability, permission)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 480.0,
+ "duree_estimee_s": 483.0,
  "personnages_secondaires": {
-  "Moussa": "?",
-  "Mrs Tremblay": "?"
+  "Mrs Tremblay": "voisine-ainee-pied",
+  "Moussa": "chauffeur-taxi-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: subject + can or can't + verb (no to), Can + subject + verb…?, Yes, I can. or No, I can't..",
+     "dit": "Look at the board. subject plus can or can't plus verb (no to), Can plus subject plus verb…?, Yes, I can. or No, I can't.",
      "pose": "explique",
      "duree": 11.6,
-     "ecrit": "Here is the rule: subject + can / can't + verb (no to) · Can + subject + verb…? · Yes, I can. / No, I can't.."
+     "ecrit": "Look at the board. subject + can / can't + verb (no to) · Can + subject + verb…? · Yes, I can. / No, I can't."
     }
    ],
    "ecran": {
@@ -131,9 +131,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "To say how well: “very well”, “well”, “a little”, “not very well”, “can't… at all” (= not in any way). Careful: say “well” (adverb), not “good”.",
+     "dit": "To say how well: “very well”, “well”, “a little”, “not very well”, “can't… at all” ( means not in any way). Careful: say “well” (adverb), not “good”.",
      "pose": "explique",
-     "duree": 11.1
+     "duree": 11.1,
+     "ecrit": "To say how well: “very well”, “well”, “a little”, “not very well”, “can't… at all” (= not in any way). Careful: say “well” (adverb), not “good”."
     },
     {
      "qui": "john",
@@ -271,9 +272,10 @@
     },
     {
      "qui": "john",
-     "dit": "can't = I try but it's not possible.",
+     "dit": "can't means I try but it's not possible.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "can't = I try but it's not possible."
     }
    ],
    "ecran": {
@@ -307,7 +309,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In a positive sentence, “can” is weak and quick: “I can swim” =. Stress the main verb.",
+     "dit": "In a positive sentence, “can” is weak and quick: “I can swim” means. Stress the main verb.",
      "pose": "ecoute",
      "duree": 8.6,
      "ecrit": "In a positive sentence, “can” is weak and quick: “I can swim” = /aɪ kən ˈswɪm/. Stress the main verb."
@@ -572,8 +574,8 @@
    "type": "dialogue",
    "decor": "In Quebec City, Moussa has an interview for a summer job in a hotel. Mrs Tremblay asks him questions.",
    "personnages": {
-    "Moussa": "?",
-    "Mrs Tremblay": "?"
+    "Mrs Tremblay": "voisine-ainee-pied",
+    "Moussa": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -643,6 +645,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Mrs Tremblay": "voisine-ainee-pied",
+    "Moussa": "chauffeur-taxi-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -685,8 +691,14 @@
    "consigne": "Complete with can or can't.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with can or can't.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "Fish blank swim.",
+     "dit": "Fish … swim.",
      "pose": "reflechi",
      "duree": 1.3,
      "pause": 5
@@ -710,7 +722,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "A baby blank drive a car.",
+     "dit": "A baby … drive a car.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -734,7 +746,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Birds blank fly.",
+     "dit": "Birds … fly.",
      "pose": "reflechi",
      "duree": 1.3,
      "pause": 5
@@ -757,9 +769,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "can + base verb, no “to”, no s, no “do”: She can swim. Can she swim? She can't swim.",
+     "dit": "can plus base verb, no “to”, no s, no “do”: She can swim. Can she swim? She can't swim.",
      "pose": "presente",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "can + base verb, no “to”, no s, no “do”: She can swim. Can she swim? She can't swim."
     },
     {
      "qui": "marvette",
@@ -797,7 +810,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

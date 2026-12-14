@@ -4,10 +4,10 @@
  "numero": 27,
  "titre": "The home and its rooms",
  "etat": "brouillon-genere",
- "duree_estimee_s": 481.0,
+ "duree_estimee_s": 485.0,
  "personnages_secondaires": {
-  "Mr Peeters": "?",
-  "Yasmine": "?"
+  "Mr Peeters": "voisin-chemise-jaune-pied",
+  "Yasmine": "cliente-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: There is or There are + room or furniture + place, on the first floor, upstairs or downstairs, at home, go home.",
+     "dit": "Look at the board. There is or There are plus room or furniture plus place, on the first floor, upstairs or downstairs, at home, go home.",
      "pose": "explique",
      "duree": 12.4,
-     "ecrit": "Here is the rule: There is / There are + room / furniture + place · on the first floor · upstairs / downstairs · at home, go home."
+     "ecrit": "Look at the board. There is / There are + room / furniture + place · on the first floor · upstairs / downstairs · at home, go home."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "an apartment the first floor the second floor the basement the elevator",
+     "dit": "an apartment. the first floor. the second floor. the basement. the elevator.",
      "pose": "montre",
      "duree": 5.1
     }
@@ -123,9 +123,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Many room names are compound words: bed + room = bedroom, bath + room = bathroom. Say “in the kitchen”, “in the living room”.",
+     "dit": "Many room names are compound words: bed plus room means bedroom, bath plus room means bathroom. Say “in the kitchen”, “in the living room”.",
      "pose": "explique",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "Many room names are compound words: bed + room = bedroom, bath + room = bathroom. Say “in the kitchen”, “in the living room”."
     },
     {
      "qui": "marvette",
@@ -281,9 +282,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“At home” = in your house or flat: “I'm at home.” Don't say “at the house” for your own home.",
+     "dit": "“At home” means in your house or flat: “I'm at home.” Don't say “at the house” for your own home.",
      "pose": "explique",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "“At home” = in your house or flat: “I'm at home.” Don't say “at the house” for your own home."
     },
     {
      "qui": "marvette",
@@ -350,9 +352,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "in + room or place.",
+     "dit": "in plus room or place.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "in + room or place."
     }
    ],
    "ecran": {
@@ -365,7 +368,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“cupboard” is: don't say the p (“kub-ed”).",
+     "dit": "“cupboard” is ⟦ˈkʌbəd⟧: don't say the p (“kub-ed”).",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“cupboard” is /ˈkʌbəd/: don't say the p (“kub-ed”)."
@@ -584,9 +587,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Your own home = at home.",
+     "dit": "Your own home means at home.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Your own home = at home."
     }
    ],
    "ecran": {
@@ -630,8 +634,8 @@
    "type": "dialogue",
    "decor": "In Brussels, Yasmine visits a flat to rent with the landlord, Mr Peeters.",
    "personnages": {
-    "Mr Peeters": "?",
-    "Yasmine": "?"
+    "Mr Peeters": "voisin-chemise-jaune-pied",
+    "Yasmine": "cliente-pied"
    },
    "lignes": [
     {
@@ -701,6 +705,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Mr Peeters": "voisin-chemise-jaune-pied",
+    "Yasmine": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -742,6 +750,12 @@
    "type": "a-toi",
    "consigne": "In which room do you do these things?",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. In which room do you do these things?",
+     "pose": "presente",
+     "duree": 4.3
+    },
     {
      "qui": "john",
      "dit": "You sleep here.",
@@ -815,7 +829,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "flat (UK) or apartment (US); ground floor (UK) = street level; first floor (UK) = the floor above; on the first floor.",
+     "dit": "flat (UK) or apartment (US); ground floor (UK) means street level; first floor (UK) means the floor above; on the first floor.",
      "pose": "presente",
      "duree": 9.4,
      "ecrit": "flat (UK) / apartment (US); ground floor (UK) = street level; first floor (UK) = the floor above; on the first floor."
@@ -854,7 +868,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

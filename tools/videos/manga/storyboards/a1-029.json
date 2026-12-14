@@ -4,10 +4,10 @@
  "numero": 29,
  "titre": "Wh- questions (what, where, who…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 479.0,
+ "duree_estimee_s": 484.0,
  "personnages_secondaires": {
-  "Emmanuel": "?",
-  "Julie": "?"
+  "Julie": "serveuse-pied",
+  "Emmanuel": "chauffeur-taxi-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Question word + auxiliary (is or are or do or does or can) + subject + verb…? — Where do you live?.",
+     "dit": "Look at the board. Question word plus auxiliary (is or are or do or does or can) plus subject plus verb…? — Where do you live?",
      "pose": "explique",
      "duree": 11.1,
-     "ecrit": "Here is the rule: Question word + auxiliary (is / are / do / does / can) + subject + verb…? — Where do you live?."
+     "ecrit": "Look at the board. Question word + auxiliary (is / are / do / does / can) + subject + verb…? — Where do you live?"
     }
    ],
    "ecran": {
@@ -275,9 +275,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "does + work (no s).",
+     "dit": "does plus work (no s).",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "does + work (no s)."
     }
    ],
    "ecran": {
@@ -332,7 +333,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In what, where, when, why, which, “wh” sounds like:,,,. But who, whose and whom start with:,.",
+     "dit": "In what, where, when, why, which, “wh” sounds like a w sound:,,. But who, whose and whom start with:.",
      "pose": "ecoute",
      "duree": 10.3,
      "ecrit": "In what, where, when, why, which, “wh” sounds like /w/: /wɒt/, /weə/, /wen/, /waɪ/. But who, whose and whom start with /h/: /huː/, /huːz/."
@@ -375,7 +376,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In fast speech, “do you” gets short: “Where do you live?” ≈; “What do you” ≈.",
+     "dit": "In fast speech, “do you” gets short: “Where do you live?” sounds like ⟦ˈweə dʒə ˈlɪv⟧; “What do you” sounds like ⟦ˈwɒdʒə⟧.",
      "pose": "ecoute",
      "duree": 8.6,
      "ecrit": "In fast speech, “do you” gets short: “Where do you live?” ≈ /ˈweə dʒə ˈlɪv/; “What do you” ≈ /ˈwɒdʒə/."
@@ -580,9 +581,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Ask about age with “How old + be”.",
+     "dit": "Ask about age with “How old plus be”.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Ask about age with “How old + be”."
     }
    ],
    "ecran": {
@@ -596,8 +598,8 @@
    "type": "dialogue",
    "decor": "At a conversation café in Montreal, Julie meets Emmanuel, who is new from Cameroon.",
    "personnages": {
-    "Emmanuel": "?",
-    "Julie": "?"
+    "Julie": "serveuse-pied",
+    "Emmanuel": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -674,6 +676,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Julie": "serveuse-pied",
+    "Emmanuel": "chauffeur-taxi-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -716,8 +722,14 @@
    "consigne": "Complete with what, where, when, who, why, how or whose.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with what, where, when, who, why, how or whose.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
      "qui": "john",
-     "dit": "blank do you live? — In Lille.",
+     "dit": "… do you live? — In Lille.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -741,7 +753,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank is your birthday? — In May.",
+     "dit": "… is your birthday? — In May.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -765,7 +777,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank is that woman? — She's my aunt.",
+     "dit": "… is that woman? — She's my aunt.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -788,20 +800,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Order: question word + auxiliary + subject + verb (QASI): Where do you live? What are you doing?",
+     "dit": "Order: question word plus auxiliary plus subject plus verb (QASI): Where do you live? What are you doing?",
      "pose": "presente",
-     "duree": 7.7
+     "duree": 7.7,
+     "ecrit": "Order: question word + auxiliary + subject + verb (QASI): Where do you live? What are you doing?"
     },
     {
      "qui": "marvette",
-     "dit": "Present simple: do or does + base verb (Where does she work?).",
+     "dit": "Present simple: do or does plus base verb (Where does she work?).",
      "pose": "presente",
      "duree": 5.1,
      "ecrit": "Present simple: do / does + base verb (Where does she work?)."
     },
     {
      "qui": "marvette",
-     "dit": "How old or how often or how far or how long; What time or what colour or what kind of; which = small choice; whose = owner.",
+     "dit": "How old or how often or how far or how long; What time or what colour or what kind of; which means small choice; whose means owner.",
      "pose": "presente",
      "duree": 11.6,
      "ecrit": "How old / how often / how far / how long; What time / what colour / what kind of; which = small choice; whose = owner."
@@ -828,7 +841,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

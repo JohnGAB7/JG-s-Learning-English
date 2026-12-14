@@ -4,10 +4,10 @@
  "numero": 24,
  "titre": "Describing a person",
  "etat": "brouillon-genere",
- "duree_estimee_s": 478.0,
+ "duree_estimee_s": 486.0,
  "personnages_secondaires": {
-  "Awa": "?",
-  "Marc": "?"
+  "Marc": "chauffeur-taxi-pied",
+  "Awa": "serveuse-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: be + height or character (He's tall and kind), have got + hair or eyes (He's got short black hair), wear glasses.",
+     "dit": "Look at the board. be plus height or character (He's tall and kind), have got plus hair or eyes (He's got short black hair), wear glasses.",
      "pose": "explique",
      "duree": 12.0,
-     "ecrit": "Here is the rule: be + height / character (He's tall and kind) · have got + hair / eyes (He's got short black hair) · wear glasses."
+     "ecrit": "Look at the board. be + height / character (He's tall and kind) · have got + hair / eyes (He's got short black hair) · wear glasses."
     }
    ],
    "ecran": {
@@ -114,9 +114,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For height, body and age, use “be” + adjective. Adjectives never take an s: “They're tall”, not “They're talls”.",
+     "dit": "For height, body and age, use “be” plus adjective. Adjectives never take an s: “They're tall”, not “They're talls”.",
      "pose": "explique",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "For height, body and age, use “be” + adjective. Adjectives never take an s: “They're tall”, not “They're talls”."
     },
     {
      "qui": "marvette",
@@ -215,9 +216,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For character, use “be” + adjective: “She's kind.” You can add “very”, “quite” (fairly) and “a bit” (a little). We use “a bit” mostly for negative qualities: “He's a bit lazy.”",
+     "dit": "For character, use “be” plus adjective: “She's kind.” You can add “very”, “quite” (fairly) and “a bit” (a little). We use “a bit” mostly for negative qualities: “He's a bit lazy.”",
      "pose": "explique",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "For character, use “be” + adjective: “She's kind.” You can add “very”, “quite” (fairly) and “a bit” (a little). We use “a bit” mostly for negative qualities: “He's a bit lazy.”"
     },
     {
      "qui": "marvette",
@@ -327,9 +329,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "be + two adjectives.",
+     "dit": "be plus two adjectives.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "be + two adjectives."
     }
    ],
    "ecran": {
@@ -364,7 +367,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“eyes” sounds like “I's”; the final s is.",
+     "dit": "“eyes” sounds like “I's”; the final s is a z sound.",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“eyes” /aɪz/ sounds like “I's”; the final s is /z/."
@@ -608,8 +611,8 @@
    "type": "dialogue",
    "decor": "Marc must meet his wife's cousin at Montreal airport. He has never seen her.",
    "personnages": {
-    "Awa": "?",
-    "Marc": "?"
+    "Marc": "chauffeur-taxi-pied",
+    "Awa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -672,6 +675,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Awa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -714,6 +721,12 @@
    "consigne": "Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
      "qui": "john",
      "dit": "… — He's tall with short hair.",
      "pose": "reflechi",
@@ -722,9 +735,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: What does he look like?.",
+     "dit": "The answer is: What does he look like?",
      "pose": "pouce",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "The answer is: What does he look like?."
     }
    ],
    "ecran": {
@@ -746,9 +760,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: What is he like?.",
+     "dit": "The answer is: What is he like?",
      "pose": "pouce",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "The answer is: What is he like?."
     }
    ],
    "ecran": {
@@ -770,9 +785,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: What does she look like?.",
+     "dit": "The answer is: What does she look like?",
      "pose": "pouce",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "The answer is: What does she look like?."
     }
    ],
    "ecran": {
@@ -786,19 +802,21 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "What does she look like? = appearance; What is she like? = character; How is she? = health.",
+     "dit": "What does she look like? means appearance; What is she like? means character; How is she? means health.",
      "pose": "presente",
-     "duree": 7.7
+     "duree": 7.7,
+     "ecrit": "What does she look like? = appearance; What is she like? = character; How is she? = health."
     },
     {
      "qui": "marvette",
-     "dit": "be + height, age, character: She's tall, young and friendly.",
+     "dit": "be plus height, age, character: She's tall, young and friendly.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "be + height, age, character: She's tall, young and friendly."
     },
     {
      "qui": "marvette",
-     "dit": "have got + hair or eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article.",
+     "dit": "have got plus hair or eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article.",
      "pose": "presente",
      "duree": 9.0,
      "ecrit": "have got + hair / eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article."
@@ -825,7 +843,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

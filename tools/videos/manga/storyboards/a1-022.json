@@ -4,10 +4,10 @@
  "numero": 22,
  "titre": "Days, months and dates",
  "etat": "brouillon-genere",
- "duree_estimee_s": 463.0,
+ "duree_estimee_s": 466.0,
  "personnages_secondaires": {
-  "Ngono": "?",
-  "Paul": "?"
+  "Ngono": "infirmiere-pied",
+  "Paul": "serveur-cafe-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: on + day or date (on Monday, on 5 May), in + month or season or year (in May, in 2026), at the weekend.",
+     "dit": "Look at the board. on plus day or date (on Monday, on 5 May), in plus month or season or year (in May, in 2026), at the weekend.",
      "pose": "explique",
      "duree": 12.9,
-     "ecrit": "Here is the rule: on + day / date (on Monday, on 5 May) · in + month / season / year (in May, in 2026) · at the weekend."
+     "ecrit": "Look at the board. on + day / date (on Monday, on 5 May) · in + month / season / year (in May, in 2026) · at the weekend."
     }
    ],
    "ecran": {
@@ -433,7 +433,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Wednesday” is: don't say the first d (“wenz-day”).",
+     "dit": "“Wednesday” is ⟦ˈwenzdeɪ⟧: don't say the first d (“wenz-day”).",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“Wednesday” is /ˈwenzdeɪ/: don't say the first d (“wenz-day”)."
@@ -477,7 +477,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The -th of ordinals is: fourth, fifth, sixth. In “fifth” and “twelfth” you hear: push the air out and keep the th.",
+     "dit": "The -th of ordinals is a soft th sound: fourth, fifth, sixth. In “fifth” and “twelfth” you hear: push the air out and keep the th.",
      "pose": "ecoute",
      "duree": 10.3,
      "ecrit": "The -th of ordinals is /θ/: fourth, fifth, sixth. In “fifth” and “twelfth” you hear /fθ/: push the air out and keep the th."
@@ -645,7 +645,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: on Monday",
+     "dit": "Oops! Say: on Monday.",
      "pose": "montre",
      "duree": 1.7,
      "tampon": "OOPS!"
@@ -675,7 +675,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: in July",
+     "dit": "Oops! Say: in July.",
      "pose": "montre",
      "duree": 1.7,
      "tampon": "OOPS!"
@@ -698,8 +698,8 @@
    "type": "dialogue",
    "decor": "In Yaoundé, Ngono and Paul are planning a birthday party.",
    "personnages": {
-    "Ngono": "?",
-    "Paul": "?"
+    "Ngono": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -762,6 +762,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Ngono": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -804,8 +808,14 @@
    "consigne": "Complete with on, in or at.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with on, in or at.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "I play football blank Fridays.",
+     "dit": "I play football … Fridays.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -829,7 +839,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Her birthday is blank March.",
+     "dit": "Her birthday is … March.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -853,7 +863,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "We relax blank the weekend.",
+     "dit": "We relax … the weekend.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -917,7 +927,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
