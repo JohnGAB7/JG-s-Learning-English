@@ -11,15 +11,21 @@
  },
  "pages": [
   {
-   "type": "accroche",
-   "decor": "Classroom, morning. The learner arrives for her first lesson.",
+   "type": "clip",
+   "fichier": "assets/videos/manga/kiosque-matin.mp4",
    "lignes": [
     {
      "qui": "john",
      "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
      "pose": "salue",
      "duree": 6.0
-    },
+    }
+   ]
+  },
+  {
+   "type": "accroche",
+   "decor": "Classroom, morning. The learner arrives for her first lesson.",
+   "lignes": [
     {
      "qui": "apprenante",
      "dit": "I have 25 years.",
@@ -766,6 +772,18 @@
    }
   },
   {
+   "type": "clip",
+   "fichier": "assets/videos/manga/rue-ecole-matin.mp4",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "First day on a course. Two people meet.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
    "type": "dialogue",
    "decor": "First day on a course. Two people meet.",
    "personnages": {
@@ -1089,9 +1107,9 @@
   }
  ],
  "short": [
-  0,
   1,
-  24,
-  29
+  2,
+  25,
+  31
  ]
 }
