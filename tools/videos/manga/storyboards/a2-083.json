@@ -4,10 +4,10 @@
  "numero": 83,
  "titre": "Work and jobs",
  "etat": "brouillon-genere",
- "duree_estimee_s": 512.0,
+ "duree_estimee_s": 518.0,
  "personnages_secondaires": {
-  "Claire": "?",
-  "Samuel": "?"
+  "Claire": "infirmiere-pied",
+  "Samuel": "voisin-chemise-jaune-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: What do you do? — I’m a or an + job., I work as a…, I work for + company or in + sector or at + place., I’m responsible for…, I work full-time or part-time..",
+     "dit": "Look at the board. What do you do? — I’m a or an plus job., I work as a…, I work for plus company or in plus sector or at plus place., I’m responsible for…, I work full-time or part-time.",
      "pose": "explique",
      "duree": 18.9,
-     "ecrit": "Here is the rule: What do you do? — I’m a / an + job. · I work as a… · I work for + company / in + sector / at + place. · I’m responsible for… · I work full-time / part-time.."
+     "ecrit": "Look at the board. What do you do? — I’m a / an + job. · I work as a… · I work for + company / in + sector / at + place. · I’m responsible for… · I work full-time / part-time."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "looks after patients repairs cars gives legal advice grows food, keeps animals helps customers",
+     "dit": "looks after patients. repairs cars. gives legal advice. grows food, keeps animals. helps customers.",
      "pose": "montre",
      "duree": 6.0
     }
@@ -133,9 +133,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Many job words end in -er, -or, -ist or -ian: “teach → teacher”, “act → actor”, “science → scientist”, “electric → electrician”.",
+     "dit": "Many job words end in -er, -or, -ist or -ian: “teach, so teacher”, “act, so actor”, “science, so scientist”, “electric, so electrician”.",
      "pose": "explique",
-     "duree": 9.4
+     "duree": 9.4,
+     "ecrit": "Many job words end in -er, -or, -ist or -ian: “teach → teacher”, “act → actor”, “science → scientist”, “electric → electrician”."
     },
     {
      "qui": "marvette",
@@ -198,14 +199,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“work for” + company or boss: “I work for a bank.” “She works for Mr Diallo.”",
+     "dit": "“work for” plus company or boss: “I work for a bank.” “She works for Mr Diallo.”",
      "pose": "explique",
      "duree": 6.9,
      "ecrit": "“work for” + company / boss: “I work for a bank.” “She works for Mr Diallo.”"
     },
     {
      "qui": "marvette",
-     "dit": "“work in” + sector or general place: “I work in marketing or in tourism or in an office or in a hospital.” “work at” + a specific place: “He works at the Hilton or at Brussels Airport.”",
+     "dit": "“work in” plus sector or general place: “I work in marketing or in tourism or in an office or in a hospital.” “work at” plus a specific place: “He works at the Hilton or at Brussels Airport.”",
      "pose": "explique",
      "duree": 15.9,
      "ecrit": "“work in” + sector or general place: “I work in marketing / in tourism / in an office / in a hospital.” “work at” + a specific place: “He works at the Hilton / at Brussels Airport.”"
@@ -297,9 +298,10 @@
     },
     {
      "qui": "john",
-     "dit": "work as + job.",
+     "dit": "work as plus job.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "work as + job."
     }
    ],
    "ecran": {
@@ -599,8 +601,8 @@
    "type": "dialogue",
    "decor": "At a wedding in Ottawa, Samuel (from Cameroon) meets Claire, a Canadian guest.",
    "personnages": {
-    "Claire": "?",
-    "Samuel": "?"
+    "Claire": "infirmiere-pied",
+    "Samuel": "voisin-chemise-jaune-pied"
    },
    "lignes": [
     {
@@ -677,6 +679,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Claire": "infirmiere-pied",
+    "Samuel": "voisin-chemise-jaune-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -718,6 +724,12 @@
    "type": "a-toi",
    "consigne": "Read the description and give the job with “a” or “an”.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Read the description and give the job with “a” or “an”.",
+     "pose": "presente",
+     "duree": 5.6
+    },
     {
      "qui": "john",
      "dit": "This person repairs cars.",
@@ -798,7 +810,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "work for + company, in + sector or place, at + specific place, as + role, on + project.",
+     "dit": "work for plus company, in plus sector or place, at plus specific place, as plus role, on plus project.",
      "pose": "presente",
      "duree": 9.9,
      "ecrit": "work for + company · in + sector / place · at + specific place · as + role · on + project."
@@ -832,7 +844,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

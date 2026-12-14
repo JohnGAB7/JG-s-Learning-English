@@ -4,10 +4,10 @@
  "numero": 82,
  "titre": "The weather",
  "etat": "brouillon-genere",
- "duree_estimee_s": 456.0,
+ "duree_estimee_s": 459.0,
  "personnages_secondaires": {
-  "Léa": "?",
-  "Mrs Reid": "?"
+  "Mrs Reid": "responsable-pied",
+  "Léa": "serveuse-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: What’s the weather like?, It’s sunny or cloudy or windy or cold., It’s raining or snowing., It’s 20 degrees., It’s going to rain., Lovely day, isn’t it?.",
+     "dit": "Look at the board. What’s the weather like?, It’s sunny or cloudy or windy or cold., It’s raining or snowing., It’s 20 degrees., It’s going to rain., Lovely day, isn’t it?",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: What’s the weather like? · It’s sunny / cloudy / windy / cold. · It’s raining / snowing. · It’s 20 degrees. · It’s going to rain. · Lovely day, isn’t it?."
+     "ecrit": "Look at the board. What’s the weather like? · It’s sunny / cloudy / windy / cold. · It’s raining / snowing. · It’s 20 degrees. · It’s going to rain. · Lovely day, isn’t it?"
     }
    ],
    "ecran": {
@@ -140,7 +140,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "We say “It’s sunny or cloudy or windy or foggy” (adjective), but “It’s raining or snowing” (verb in the present continuous: now). “It rains a lot in Wales” = present simple for a habit.",
+     "dit": "We say “It’s sunny or cloudy or windy or foggy” (adjective), but “It’s raining or snowing” (verb in the present continuous: now). “It rains a lot in Wales” means present simple for a habit.",
      "pose": "explique",
      "duree": 14.6,
      "ecrit": "We say “It’s sunny / cloudy / windy / foggy” (adjective), but “It’s raining / snowing” (verb in the present continuous: now). “It rains a lot in Wales” = present simple for a habit."
@@ -205,7 +205,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Degrees: “It’s 25 degrees.” or “It’s minus five.” (−5). The UK and Canada use Celsius; the US uses Fahrenheit (25 °C ≈ 77 °F).",
+     "dit": "Degrees: “It’s 25 degrees.” or “It’s minus five.” (−5). The UK and Canada use Celsius; the US uses Fahrenheit (25 °C sounds like 77 °F).",
      "pose": "explique",
      "duree": 10.3,
      "ecrit": "Degrees: “It’s 25 degrees.” / “It’s minus five.” (−5). The UK and Canada use Celsius; the US uses Fahrenheit (25 °C ≈ 77 °F)."
@@ -291,9 +291,10 @@
     },
     {
      "qui": "john",
-     "dit": "Past: It was + adjective.",
+     "dit": "Past: It was plus adjective.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Past: It was + adjective."
     }
    ],
    "ecran": {
@@ -516,9 +517,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Weather: It’s + adjective.",
+     "dit": "Weather: It’s plus adjective.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Weather: It’s + adjective."
     }
    ],
    "ecran": {
@@ -593,8 +595,8 @@
    "type": "dialogue",
    "decor": "At a bus stop in Edinburgh, Mrs Reid talks to Léa, a Belgian student who has just arrived.",
    "personnages": {
-    "Léa": "?",
-    "Mrs Reid": "?"
+    "Mrs Reid": "responsable-pied",
+    "Léa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -664,6 +666,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Mrs Reid": "responsable-pied",
+    "Léa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -705,6 +711,12 @@
    "type": "a-toi",
    "consigne": "Give the weather adjective.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the weather adjective.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "sun",
@@ -817,7 +829,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

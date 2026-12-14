@@ -4,10 +4,10 @@
  "numero": 78,
  "titre": "Phoning and leaving a message",
  "etat": "brouillon-genere",
- "duree_estimee_s": 522.0,
+ "duree_estimee_s": 526.0,
  "personnages_secondaires": {
-  "Brice": "?",
-  "Receptionist": "?"
+  "Receptionist": "serveuse-pied",
+  "Brice": "etudiant-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Hello, this is…, Could I speak to…?, I'm calling about…, Can I leave a message?, Could you ask him to call me back?, My number is….",
+     "dit": "Look at the board. Hello, this is…, Could I speak to…?, I'm calling about…, Can I leave a message?, Could you ask him to call me back?, My number is….",
      "pose": "explique",
      "duree": 15.0,
-     "ecrit": "Here is the rule: Hello, this is… · Could I speak to…? · I'm calling about… · Can I leave a message? · Could you ask him to call me back? · My number is…."
+     "ecrit": "Look at the board. Hello, this is… · Could I speak to…? · I'm calling about… · Can I leave a message? · Could you ask him to call me back? · My number is…."
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "neutral polite neutral neutral",
+     "dit": "neutral. polite. neutral. neutral.",
      "pose": "montre",
      "duree": 1.7
     }
@@ -357,9 +357,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Double” in numbers: 0044 = “oh oh double four” or “double oh double four” (UK).",
+     "dit": "“Double” in numbers: 0044 means “oh oh double four” or “double oh double four” (UK).",
      "pose": "ecoute",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "“Double” in numbers: 0044 = “oh oh double four” or “double oh double four” (UK)."
     },
     {
      "qui": "john",
@@ -378,7 +379,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“I'll” is short:; “I'll call you back” =. The l in “call” is dark, at the back of the mouth.",
+     "dit": "“I'll” is short:; “I'll call you back” means. The l in “call” is dark, at the back of the mouth.",
      "pose": "ecoute",
      "duree": 10.7,
      "ecrit": "“I'll” is short: /aɪl/; “I'll call you back” = /aɪl ˈkɔːl ju ˈbæk/. The l in “call” is dark, at the back of the mouth."
@@ -585,9 +586,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Connect a caller = put through.",
+     "dit": "Connect a caller means put through.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Connect a caller = put through."
     }
    ],
    "ecran": {
@@ -601,8 +603,8 @@
    "type": "dialogue",
    "decor": "Brice, in Yaoundé, phones a company in Toronto about his job application.",
    "personnages": {
-    "Brice": "?",
-    "Receptionist": "?"
+    "Receptionist": "serveuse-pied",
+    "Brice": "etudiant-pied"
    },
    "lignes": [
     {
@@ -679,6 +681,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Brice": "etudiant-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -721,6 +727,12 @@
    "consigne": "Write the phrase for the situation.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Write the phrase for the situation.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
      "dit": "You want to know who is calling.",
      "pose": "reflechi",
@@ -729,9 +741,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Who's calling, please?.",
+     "dit": "The answer is: Who's calling, please?",
      "pose": "pouce",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "The answer is: Who's calling, please?."
     }
    ],
    "ecran": {
@@ -753,10 +766,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Hold on, please. or Just a moment, please..",
+     "dit": "The answer is: Hold on, please. or Just a moment, please.",
      "pose": "pouce",
      "duree": 4.7,
-     "ecrit": "The answer is: Hold on, please. / Just a moment, please.."
+     "ecrit": "The answer is: Hold on, please. / Just a moment, please."
     }
    ],
    "ecran": {
@@ -778,9 +791,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Can I take a message?.",
+     "dit": "The answer is: Can I take a message?",
      "pose": "pouce",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "The answer is: Can I take a message?."
     }
    ],
    "ecran": {
@@ -814,9 +828,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Numbers: one by one, 0 = oh, 77 = double seven, in groups.",
+     "dit": "Numbers: one by one, 0 means oh, 77 means double seven, in groups.",
      "pose": "presente",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "Numbers: one by one, 0 = oh, 77 = double seven, in groups."
     }
    ],
    "ecran": {
@@ -834,7 +849,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

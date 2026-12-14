@@ -4,10 +4,10 @@
  "numero": 76,
  "titre": "Talking about your weekend",
  "etat": "brouillon-genere",
- "duree_estimee_s": 511.0,
+ "duree_estimee_s": 513.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Kwame": "?"
+  "Kwame": "voisin-cles-pied",
+  "Inès": "cliente-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: How was your weekend? — It was… I went or had or saw… What about you?, That sounds great!, What are you doing this weekend?.",
+     "dit": "Look at the board. How was your weekend? — It was… I went or had or saw… What about you?, That sounds great!, What are you doing this weekend?",
      "pose": "explique",
      "duree": 13.3,
-     "ecrit": "Here is the rule: How was your weekend? — It was… I went / had / saw… What about you? · That sounds great! · What are you doing this weekend?."
+     "ecrit": "Look at the board. How was your weekend? — It was… I went / had / saw… What about you? · That sounds great! · What are you doing this weekend?"
     }
    ],
    "ecran": {
@@ -225,7 +225,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "“That sounds…” + adjective is very common: “That sounds fun or great or lovely or awful”. You can also ask a follow-up question: “Really? Where did you go?”",
+     "dit": "“That sounds…” plus adjective is very common: “That sounds fun or great or lovely or awful”. You can also ask a follow-up question: “Really? Where did you go?”",
      "pose": "explique",
      "duree": 12.0,
      "ecrit": "“That sounds…” + adjective is very common: “That sounds fun / great / lovely / awful”. You can also ask a follow-up question: “Really? Where did you go?”"
@@ -302,9 +302,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Answer + detail + question back.",
+     "dit": "Answer plus detail plus question back.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Answer + detail + question back."
     }
    ],
    "ecran": {
@@ -344,9 +345,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "had a lie-in = stayed in bed late.",
+     "dit": "had a lie-in means stayed in bed late.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "had a lie-in = stayed in bed late."
     }
    ],
    "ecran": {
@@ -381,7 +383,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Did you” is linked in speech: (“didja”). “What did you do?” ≈.",
+     "dit": "“Did you” is linked in speech: (“didja”). “What did you do?” sounds like ⟦ˈwɒdɪdʒə ˈduː⟧.",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "“Did you” is linked in speech: /ˈdɪdʒə/ (“didja”). “What did you do?” ≈ /ˈwɒdɪdʒə ˈduː/."
@@ -625,8 +627,8 @@
    "type": "dialogue",
    "decor": "Monday morning at the coffee machine in a company in Lyon. Inès and Kwame talk about their weekend.",
    "personnages": {
-    "Inès": "?",
-    "Kwame": "?"
+    "Kwame": "voisin-cles-pied",
+    "Inès": "cliente-pied"
    },
    "lignes": [
     {
@@ -703,6 +705,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Kwame": "voisin-cles-pied",
+    "Inès": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -744,6 +750,12 @@
    "type": "a-toi",
    "consigne": "Write the past simple.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the past simple.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "go",
@@ -824,9 +836,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did + base verb.",
+     "dit": "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did plus base verb.",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did + base verb."
     },
     {
      "qui": "marvette",
@@ -856,7 +869,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

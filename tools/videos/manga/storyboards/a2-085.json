@@ -4,10 +4,10 @@
  "numero": 85,
  "titre": "Transport",
  "etat": "brouillon-genere",
- "duree_estimee_s": 559.0,
+ "duree_estimee_s": 563.0,
  "personnages_secondaires": {
-  "Bruno": "?",
-  "Jasmine": "?"
+  "Bruno": "voisin-chemise-jaune-pied",
+  "Jasmine": "infirmiere-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: by bus or by car or on foot, on the bus, in the car, get on or off (bus, train), get in or out of (car, taxi), take or catch or miss the bus, How long does it take? — It takes 20 minutes..",
+     "dit": "Look at the board. by bus or by car or on foot, on the bus, in the car, get on or off (bus, train), get in or out of (car, taxi), take or catch or miss the bus, How long does it take? — It takes 20 minutes.",
      "pose": "explique",
      "duree": 22.3,
-     "ecrit": "Here is the rule: by bus / by car / on foot · on the bus, in the car · get on / off (bus, train), get in / out of (car, taxi) · take / catch / miss the bus · How long does it take? — It takes 20 minutes.."
+     "ecrit": "Look at the board. by bus / by car / on foot · on the bus, in the car · get on / off (bus, train), get in / out of (car, taxi) · take / catch / miss the bus · How long does it take? — It takes 20 minutes."
     }
    ],
    "ecran": {
@@ -77,10 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "drive take the bus take the train fly cycle or ride a bike",
+     "dit": "drive. take the bus. take the train. fly. cycle or ride a bike.",
      "pose": "montre",
      "duree": 5.6,
-     "ecrit": "drive take the bus take the train fly cycle / ride a bike"
+     "ecrit": "drive. take the bus. take the train. fly. cycle / ride a bike."
     }
    ],
    "ecran": {
@@ -180,9 +180,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Underground trains: “the underground” or “the Tube” in London, “the subway” in New York and Toronto, “the metro” in Paris, Montreal or Brussels. “a coach” (UK) = a long-distance bus.",
+     "dit": "Underground trains: “the underground” or “the Tube” in London, “the subway” in New York and Toronto, “the metro” in Paris, Montreal or Brussels. “a coach” (UK) means a long-distance bus.",
      "pose": "explique",
-     "duree": 12.9
+     "duree": 12.9,
+     "ecrit": "Underground trains: “the underground” or “the Tube” in London, “the subway” in New York and Toronto, “the metro” in Paris, Montreal or Brussels. “a coach” (UK) = a long-distance bus."
     }
    ],
    "ecran": {
@@ -231,9 +232,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "by + transport, no article.",
+     "dit": "by plus transport, no article.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "by + transport, no article."
     }
    ],
    "ecran": {
@@ -478,9 +480,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "In general: by + transport, no article.",
+     "dit": "In general: by plus transport, no article.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "In general: by + transport, no article."
     }
    ],
    "ecran": {
@@ -509,9 +512,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Walking = on foot.",
+     "dit": "Walking means on foot.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Walking = on foot."
     }
    ],
    "ecran": {
@@ -556,8 +560,8 @@
    "type": "dialogue",
    "decor": "In Montreal, Bruno, a Belgian student who has just arrived, asks his neighbour Jasmine for information.",
    "personnages": {
-    "Bruno": "?",
-    "Jasmine": "?"
+    "Bruno": "voisin-chemise-jaune-pied",
+    "Jasmine": "infirmiere-pied"
    },
    "lignes": [
     {
@@ -634,6 +638,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Bruno": "voisin-chemise-jaune-pied",
+    "Jasmine": "infirmiere-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -676,8 +684,14 @@
    "consigne": "Complete with by, on or in.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with by, on or in.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "I usually go to work blank train.",
+     "dit": "I usually go to work … train.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -701,7 +715,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "We came blank foot.",
+     "dit": "We came … foot.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -725,7 +739,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "There was a lot of noise blank the bus.",
+     "dit": "There was a lot of noise … the bus.",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -788,7 +802,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

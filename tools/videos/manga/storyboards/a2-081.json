@@ -4,10 +4,10 @@
  "numero": 81,
  "titre": "At the doctor’s",
  "etat": "brouillon-genere",
- "duree_estimee_s": 501.0,
+ "duree_estimee_s": 507.0,
  "personnages_secondaires": {
-  "Doctor": "?",
-  "Kofi": "?"
+  "Doctor": "infirmiere-pied",
+  "Kofi": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I’ve got a headache or a sore throat or a cold., My back hurts., I feel sick or dizzy., I’ve had it for three days., You should rest..",
+     "dit": "Look at the board. I’ve got a headache or a sore throat or a cold., My back hurts., I feel sick or dizzy., I’ve had it for three days., You should rest.",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: I’ve got a headache / a sore throat / a cold. · My back hurts. · I feel sick / dizzy. · I’ve had it for three days. · You should rest.."
+     "ecrit": "Look at the board. I’ve got a headache / a sore throat / a cold. · My back hurts. · I feel sick / dizzy. · I’ve had it for three days. · You should rest."
     }
    ],
    "ecran": {
@@ -78,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "I’ve got a + -ache I’ve got a + -ache I’ve got a sore + body part My + body part + hurts plural: hurt",
+     "dit": "I’ve got a plus -ache. I’ve got a plus -ache. I’ve got a sore plus body part. My plus body part plus hurts. plural: hurt.",
      "pose": "montre",
-     "duree": 10.7
+     "duree": 10.7,
+     "ecrit": "I’ve got a + -ache. I’ve got a + -ache. I’ve got a sore + body part. My + body part + hurts. plural: hurt."
     }
    ],
    "ecran": {
@@ -129,13 +130,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Three main structures. 1) “I’ve got a + -ache word”: “I’ve got a headache”, “a stomach ache”, “a backache”, “earache”, “toothache” (in the UK, earache and toothache often have no “a”).",
+     "dit": "Three main structures. 1) “I’ve got a plus -ache word”: “I’ve got a headache”, “a stomach ache”, “a backache”, “earache”, “toothache” (in the UK, earache and toothache often have no “a”).",
      "pose": "explique",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "Three main structures. 1) “I’ve got a + -ache word”: “I’ve got a headache”, “a stomach ache”, “a backache”, “earache”, “toothache” (in the UK, earache and toothache often have no “a”)."
     },
     {
      "qui": "marvette",
-     "dit": "2) “My + body part + hurts”: “My back hurts.” “My feet hurt.” (plural → hurt). You can also say “My leg is sore.” or “I’ve got a sore throat.”",
+     "dit": "2) “My plus body part plus hurts”: “My back hurts.” “My feet hurt.” (plural, so hurt). You can also say “My leg is sore.” or “I’ve got a sore throat.”",
      "pose": "explique",
      "duree": 12.9,
      "ecrit": "2) “My + body part + hurts”: “My back hurts.” “My feet hurt.” (plural → hurt). You can also say “My leg is sore.” / “I’ve got a sore throat.”"
@@ -196,9 +198,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "With “I feel” + adjective: “I feel sick” (UK: you want to vomit; US: “sick” = ill in general), “I feel dizzy” (the room seems to turn), “I feel tired”, “I don’t feel well”.",
+     "dit": "With “I feel” plus adjective: “I feel sick” (UK: you want to vomit; US: “sick” means ill in general), “I feel dizzy” (the room seems to turn), “I feel tired”, “I don’t feel well”.",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "With “I feel” + adjective: “I feel sick” (UK: you want to vomit; US: “sick” = ill in general), “I feel dizzy” (the room seems to turn), “I feel tired”, “I don’t feel well”."
     }
    ],
    "ecran": {
@@ -288,9 +291,10 @@
     },
     {
      "qui": "john",
-     "dit": "toothache = pain in a tooth.",
+     "dit": "toothache means pain in a tooth.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "toothache = pain in a tooth."
     }
    ],
    "ecran": {
@@ -346,7 +350,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“stomach”: the ch is, “STUM-uk”.",
+     "dit": "“stomach”: the ch is ⟦k⟧, “STUM-uk”.",
      "pose": "ecoute",
      "duree": 3.0,
      "ecrit": "“stomach” /ˈstʌmək/: the ch is /k/, “STUM-uk”."
@@ -368,7 +372,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“cough”: the gh is, “koff”.",
+     "dit": "“cough”: the gh is ⟦f⟧, “koff”.",
      "pose": "ecoute",
      "duree": 3.0,
      "ecrit": "“cough” /kɒf/: the gh is /f/, “koff”."
@@ -513,9 +517,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Pain in your head = a headache.",
+     "dit": "Pain in your head means a headache.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "Pain in your head = a headache."
     }
    ],
    "ecran": {
@@ -589,8 +594,8 @@
    "type": "dialogue",
    "decor": "Kofi, a Ghanaian student in Bristol, goes to see a GP because he doesn’t feel well.",
    "personnages": {
-    "Doctor": "?",
-    "Kofi": "?"
+    "Doctor": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -667,6 +672,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Doctor": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -709,15 +718,21 @@
    "consigne": "Complete with “I’ve got a”, “My … hurts” or “I feel”.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with “I’ve got a”, “My … hurts” or “I feel”.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
      "qui": "john",
-     "dit": "blank headache.",
+     "dit": "… headache.",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: I’ve got a headache..",
+     "dit": "The answer is: I’ve got a headache.",
      "pose": "pouce",
      "duree": 3.0
     }
@@ -734,14 +749,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "(knee) blank.",
+     "dit": "(knee) ….",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: My knee hurts..",
+     "dit": "The answer is: My knee hurts.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -758,14 +773,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank dizzy.",
+     "dit": "… dizzy.",
      "pose": "reflechi",
      "duree": 0.9,
      "pause": 5
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: I feel dizzy..",
+     "dit": "The answer is: I feel dizzy.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -781,7 +796,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "an appointment; at the doctor’s; emergency = A&E (UK) or the ER (US).",
+     "dit": "an appointment; at the doctor’s; emergency means A&E (UK) or the ER (US).",
      "pose": "presente",
      "duree": 5.6,
      "ecrit": "an appointment; at the doctor’s; emergency = A&E (UK) / the ER (US)."
@@ -823,7 +838,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

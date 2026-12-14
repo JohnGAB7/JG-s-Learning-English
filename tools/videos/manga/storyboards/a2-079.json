@@ -4,11 +4,11 @@
  "numero": 79,
  "titre": "At the restaurant",
  "etat": "brouillon-genere",
- "duree_estimee_s": 506.0,
+ "duree_estimee_s": 510.0,
  "personnages_secondaires": {
-  "Grace": "?",
-  "Thomas": "?",
-  "Waiter": "?"
+  "Waiter": "serveur-cafe-pied",
+  "Grace": "infirmiere-pied",
+  "Thomas": "chauffeur-taxi-pied"
  },
  "pages": [
   {
@@ -61,10 +61,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I'd like to book a table for…, A table for two, please., I'll have… or Could I have…?, Could we have the bill, please?.",
+     "dit": "Look at the board. I'd like to book a table for…, A table for two, please., I'll have… or Could I have…?, Could we have the bill, please?",
      "pose": "explique",
      "duree": 13.3,
-     "ecrit": "Here is the rule: I'd like to book a table for… · A table for two, please. · I'll have… / Could I have…? · Could we have the bill, please?."
+     "ecrit": "Look at the board. I'd like to book a table for… · A table for two, please. · I'll have… / Could I have…? · Could we have the bill, please?"
     }
    ],
    "ecran": {
@@ -80,9 +80,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Yes. For my starter, I'll have the soup. Could I have the grilled chicken, please? Medium, please. (rare = red inside, medium = pink inside, well done = cooked all through) Yes, some chips and a salad. A bottle of still water, please. (still = without bubbles, sparkling = with bubbles)",
+     "dit": "Yes. For my starter, I'll have the soup. Could I have the grilled chicken, please? Medium, please. (rare means red inside, medium means pink inside, well done means cooked all through). Yes, some chips and a salad. A bottle of still water, please. (still means without bubbles, sparkling means with bubbles).",
      "pose": "montre",
-     "duree": 21.9
+     "duree": 21.9,
+     "ecrit": "Yes. For my starter, I'll have the soup. Could I have the grilled chicken, please? Medium, please. (rare = red inside, medium = pink inside, well done = cooked all through). Yes, some chips and a salad. A bottle of still water, please. (still = without bubbles, sparkling = with bubbles)."
     }
    ],
    "ecran": {
@@ -274,9 +275,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "There are + number + of us.",
+     "dit": "There are plus number plus of us.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "There are + number + of us."
     }
    ],
    "ecran": {
@@ -289,7 +291,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“I'll have” is; in fast speech the h is often weak: “I'll 'ave the fish”.",
+     "dit": "“I'll have” is ⟦aɪl hæv⟧; in fast speech the h is often weak: “I'll 'ave the fish”.",
      "pose": "ecoute",
      "duree": 7.3,
      "ecrit": "“I'll have” is /aɪl hæv/; in fast speech the h is often weak: “I'll 'ave the fish”."
@@ -503,7 +505,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: The bill, please. (US: The check, please.)",
+     "dit": "Oops! Say: The bill, please. (US: The check, please.).",
      "pose": "montre",
      "duree": 3.9,
      "tampon": "OOPS!"
@@ -541,9 +543,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Don't say “We are + number”.",
+     "dit": "Don't say “We are plus number”.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Don't say “We are + number”."
     }
    ],
    "ecran": {
@@ -557,9 +560,9 @@
    "type": "dialogue",
    "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Thomas have a business lunch.",
    "personnages": {
-    "Grace": "?",
-    "Thomas": "?",
-    "Waiter": "?"
+    "Waiter": "serveur-cafe-pied",
+    "Grace": "infirmiere-pied",
+    "Thomas": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -636,6 +639,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Waiter": "serveur-cafe-pied",
+    "Grace": "infirmiere-pied",
+    "Thomas": "chauffeur-taxi-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -677,6 +685,12 @@
    "type": "a-toi",
    "consigne": "Who says this: the waiter or the customer?",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Who says this: the waiter or the customer?",
+     "pose": "presente",
+     "duree": 4.3
+    },
     {
      "qui": "john",
      "dit": "Are you ready to order?",
@@ -757,7 +771,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Order: I'll have… or Could I have…?; starter (UK) = first dish, main course (US entrée!).",
+     "dit": "Order: I'll have… or Could I have…?; starter (UK) means first dish, main course (US entrée!).",
      "pose": "presente",
      "duree": 6.9,
      "ecrit": "Order: I'll have… / Could I have…?; starter (UK) = first dish, main course (US entrée!)."
@@ -791,7 +805,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

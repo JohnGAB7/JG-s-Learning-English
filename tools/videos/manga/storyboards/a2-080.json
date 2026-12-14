@@ -4,10 +4,10 @@
  "numero": 80,
  "titre": "At the hotel and travelling",
  "etat": "brouillon-genere",
- "duree_estimee_s": 542.0,
+ "duree_estimee_s": 546.0,
  "personnages_secondaires": {
-  "Amina": "?",
-  "Receptionist": "?"
+  "Receptionist": "serveuse-pied",
+  "Amina": "cliente-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I’d like to book a double room for two nights., I’d like to check in or check out, please., I’m afraid the shower doesn’t work., A return to…, please., My flight is delayed..",
+     "dit": "Look at the board. I’d like to book a double room for two nights., I’d like to check in or check out, please., I’m afraid the shower doesn’t work., A return to…, please., My flight is delayed.",
      "pose": "explique",
      "duree": 17.6,
-     "ecrit": "Here is the rule: I’d like to book a double room for two nights. · I’d like to check in / check out, please. · I’m afraid the shower doesn’t work. · A return to…, please. · My flight is delayed.."
+     "ecrit": "Look at the board. I’d like to book a double room for two nights. · I’d like to check in / check out, please. · I’m afraid the shower doesn’t work. · A return to…, please. · My flight is delayed."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "one small bed one big bed two separate beds very common in the UK meals included in the price",
+     "dit": "one small bed. one big bed. two separate beds. very common in the UK. meals included in the price.",
      "pose": "montre",
      "duree": 8.1
     }
@@ -129,9 +129,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Questions to ask: “What time is breakfast?”, “What time is check-out?” (= when must you leave the room?), “Can I leave my luggage here?”",
+     "dit": "Questions to ask: “What time is breakfast?”, “What time is check-out?” ( means when must you leave the room?), “Can I leave my luggage here?”",
      "pose": "explique",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "Questions to ask: “What time is breakfast?”, “What time is check-out?” (= when must you leave the room?), “Can I leave my luggage here?”"
     }
    ],
    "ecran": {
@@ -195,9 +196,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Asking for information: “Which platform does the train to York leave from?”, “What time is the next train to London?”, “Do I need to change?” (= take another train).",
+     "dit": "Asking for information: “Which platform does the train to York leave from?”, “What time is the next train to London?”, “Do I need to change?” ( means take another train).",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "Asking for information: “Which platform does the train to York leave from?”, “What time is the next train to London?”, “Do I need to change?” (= take another train)."
     },
     {
      "qui": "john",
@@ -222,9 +224,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Booking: type of room + number of nights.",
+     "dit": "Booking: type of room plus number of nights.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Booking: type of room + number of nights."
     }
    ],
    "ecran": {
@@ -264,9 +267,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "available = free, not booked.",
+     "dit": "available means free, not booked.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "available = free, not booked."
     }
    ],
    "ecran": {
@@ -301,7 +305,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“suite” (a big hotel room) is, like “sweet”.",
+     "dit": "“suite” (a big hotel room) is ⟦swiːt⟧, like “sweet”.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“suite” (a big hotel room) is /swiːt/, like “sweet”."
@@ -545,8 +549,8 @@
    "type": "dialogue",
    "decor": "Amina, from Yaoundé, arrives at a hotel in London in the evening after a delayed flight.",
    "personnages": {
-    "Amina": "?",
-    "Receptionist": "?"
+    "Receptionist": "serveuse-pied",
+    "Amina": "cliente-pied"
    },
    "lignes": [
     {
@@ -623,6 +627,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Amina": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -664,6 +672,12 @@
    "type": "a-toi",
    "consigne": "Give the type of room: single, double or twin.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the type of room: single, double or twin.",
+     "pose": "presente",
+     "duree": 4.7
+    },
     {
      "qui": "john",
      "dit": "I’m travelling alone.",
@@ -737,7 +751,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Book: I’d like to book a single or double or twin room for two nights. Twin = two separate beds.",
+     "dit": "Book: I’d like to book a single or double or twin room for two nights. Twin means two separate beds.",
      "pose": "presente",
      "duree": 8.6,
      "ecrit": "Book: I’d like to book a single / double / twin room for two nights. Twin = two separate beds."
@@ -776,7 +790,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

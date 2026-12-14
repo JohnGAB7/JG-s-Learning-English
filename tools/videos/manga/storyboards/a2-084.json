@@ -4,10 +4,10 @@
  "numero": 84,
  "titre": "Studies",
  "etat": "brouillon-genere",
- "duree_estimee_s": 520.0,
+ "duree_estimee_s": 525.0,
  "personnages_secondaires": {
-  "Aïcha": "?",
-  "Tom": "?"
+  "Tom": "voisin-lunettes-pied",
+  "Aïcha": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I’m at university or at school., I’m studying law. or I’m doing a degree in…, My favourite subject is…, I’m good at…, take an exam → pass or fail it..",
+     "dit": "Look at the board. I’m at university or at school., I’m studying law. or I’m doing a degree in…, My favourite subject is…, I’m good at…, take an exam, so pass or fail it.",
      "pose": "explique",
      "duree": 16.3,
-     "ecrit": "Here is the rule: I’m at university / at school. · I’m studying law. / I’m doing a degree in… · My favourite subject is… · I’m good at… · take an exam → pass / fail it.."
+     "ecrit": "Look at the board. I’m at university / at school. · I’m studying law. / I’m doing a degree in… · My favourite subject is… · I’m good at… · take an exam → pass / fail it."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "école maternelle école primaire collège, then lycée (Belgium: secondaire) université, grande école, haute école",
+     "dit": "école maternelle. école primaire. collège, then lycée (Belgium: secondaire). université, grande école, haute école.",
      "pose": "montre",
      "duree": 6.0
     }
@@ -145,7 +145,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Careful: “take an exam” (UK also “sit an exam”) = do the exam. “pass an exam” = succeed. “fail an exam” = not succeed. “retake or resit an exam” = take it again.",
+     "dit": "Careful: “take an exam” (UK also “sit an exam”) means do the exam. “pass an exam” means succeed. “fail an exam” means not succeed. “retake or resit an exam” means take it again.",
      "pose": "explique",
      "duree": 14.1,
      "ecrit": "Careful: “take an exam” (UK also “sit an exam”) = do the exam. “pass an exam” = succeed. “fail an exam” = not succeed. “retake / resit an exam” = take it again."
@@ -200,9 +200,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Say “study + subject” or “do a degree in + subject”: “I’m studying law.” “She’s doing a degree in medicine.” (a university qualification = a degree). “major in” (US) = have as your main subject.",
+     "dit": "Say “study plus subject” or “do a degree in plus subject”: “I’m studying law.” “She’s doing a degree in medicine.” (a university qualification means a degree). “major in” (US) means have as your main subject.",
      "pose": "explique",
-     "duree": 15.0
+     "duree": 15.0,
+     "ecrit": "Say “study + subject” or “do a degree in + subject”: “I’m studying law.” “She’s doing a degree in medicine.” (a university qualification = a degree). “major in” (US) = have as your main subject."
     },
     {
      "qui": "marvette",
@@ -221,19 +222,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“college”: in the UK, a place to study after 16, or part of a university (Oxford, Cambridge); in the US, university. It is not the French “collège” (= “secondary school”, ages 11–15).",
+     "dit": "“college”: in the UK, a place to study after 16, or part of a university (Oxford, Cambridge); in the US, university. It is not the French “collège” ( means “secondary school”, ages 11–15).",
      "pose": "explique",
-     "duree": 13.7
+     "duree": 13.7,
+     "ecrit": "“college”: in the UK, a place to study after 16, or part of a university (Oxford, Cambridge); in the US, university. It is not the French “collège” (= “secondary school”, ages 11–15)."
     },
     {
      "qui": "marvette",
-     "dit": "“professor” = a senior university teacher; a teacher in a secondary school = “a teacher”. “a licence” = official permission (e.g. a driving licence; US “license”); the French university “licence” = “a bachelor’s degree”.",
+     "dit": "“professor” means a senior university teacher; a teacher in a secondary school means “a teacher”. “a licence” means official permission (e.g. a driving licence; US “license”); the French university “licence” means “a bachelor’s degree”.",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "“professor” = a senior university teacher; a teacher in a secondary school = “a teacher”. “a licence” = official permission (e.g. a driving licence; US “license”); the French university “licence” = “a bachelor’s degree”."
     },
     {
      "qui": "john",
-     "dit": "“study” + subject, “learn” + skill: “I study history at university”; “I’m learning to drive” or “I’m learning English”.",
+     "dit": "“study” plus subject, “learn” plus skill: “I study history at university”; “I’m learning to drive” or “I’m learning English”.",
      "pose": "reflechi",
      "duree": 8.1,
      "ecrit": "“study” + subject, “learn” + skill: “I study history at university”; “I’m learning to drive” / “I’m learning English”."
@@ -276,9 +279,10 @@
     },
     {
      "qui": "john",
-     "dit": "be at university = be a student.",
+     "dit": "be at university means be a student.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "be at university = be a student."
     }
    ],
    "ecran": {
@@ -297,9 +301,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "secondary school = 11–18.",
+     "dit": "secondary school means 11–18.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "secondary school = 11–18."
     }
    ],
    "ecran": {
@@ -312,7 +317,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“university” starts with the sound (“you”), so “a university”, not “an”.",
+     "dit": "“university” starts with the sound ⟦j⟧ (“you”), so “a university”, not “an”.",
      "pose": "ecoute",
      "duree": 5.6,
      "ecrit": "“university” /ˌjuːnɪˈvɜːsəti/ starts with the sound /j/ (“you”), so “a university”, not “an”."
@@ -356,7 +361,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“chemistry”: the ch is.",
+     "dit": "“chemistry”: the ch is ⟦k⟧.",
      "pose": "ecoute",
      "duree": 2.6,
      "ecrit": "“chemistry” /ˈkemɪstri/: the ch is /k/."
@@ -501,9 +506,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "take = do; pass = succeed.",
+     "dit": "take means do; pass means succeed.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "take = do; pass = succeed."
     }
    ],
    "ecran": {
@@ -524,14 +530,14 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: I got a good mark in maths. (US: grade)",
+     "dit": "Oops! Say: I got a good mark in maths. (US: grade).",
      "pose": "montre",
      "duree": 4.7,
      "tampon": "OOPS!"
     },
     {
      "qui": "marvette",
-     "dit": "School result = mark or grade.",
+     "dit": "School result means mark or grade.",
      "pose": "presente",
      "duree": 2.6,
      "ecrit": "School result = mark / grade."
@@ -555,7 +561,7 @@
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: My English teacher at secondary school…",
+     "dit": "Oops! Say: My English teacher at secondary school….",
      "pose": "montre",
      "duree": 3.4,
      "tampon": "OOPS!"
@@ -578,8 +584,8 @@
    "type": "dialogue",
    "decor": "In a student residence in Manchester, Aïcha (from Senegal) talks to Tom, a British student.",
    "personnages": {
-    "Aïcha": "?",
-    "Tom": "?"
+    "Tom": "voisin-lunettes-pied",
+    "Aïcha": "responsable-pied"
    },
    "lignes": [
     {
@@ -656,6 +662,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Tom": "voisin-lunettes-pied",
+    "Aïcha": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -698,8 +708,14 @@
    "consigne": "Complete with take, pass or fail (in the correct form).",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with take, pass or fail (in the correct form).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
      "qui": "john",
-     "dit": "I’m blank my English exam tomorrow. I’m nervous.",
+     "dit": "I’m … my English exam tomorrow. I’m nervous.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -723,7 +739,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Great news: I blank my exam! I got 16 out of 20.",
+     "dit": "Great news: I … my exam! I got 16 out of 20.",
      "pose": "reflechi",
      "duree": 5.1,
      "pause": 5
@@ -747,7 +763,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "He didn’t study, so he blank the test.",
+     "dit": "He didn’t study, so he … the test.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -770,14 +786,14 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "take or sit an exam = do it; pass = succeed; fail = not succeed; retake or resit = do it again.",
+     "dit": "take or sit an exam means do it; pass means succeed; fail means not succeed; retake or resit means do it again.",
      "pose": "presente",
      "duree": 9.4,
      "ecrit": "take / sit an exam = do it; pass = succeed; fail = not succeed; retake / resit = do it again."
     },
     {
      "qui": "marvette",
-     "dit": "A school result = a mark (UK) or a grade (US); “a note” is a short message.",
+     "dit": "A school result means a mark (UK) or a grade (US); “a note” is a short message.",
      "pose": "presente",
      "duree": 7.3,
      "ecrit": "A school result = a mark (UK) / a grade (US); “a note” is a short message."
@@ -791,7 +807,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Ages 11–18 = secondary school; school teacher = teacher; professor = university; professional learning = training or a course.",
+     "dit": "Ages 11–18 means secondary school; school teacher means teacher; professor means university; professional learning means training or a course.",
      "pose": "presente",
      "duree": 8.1,
      "ecrit": "Ages 11–18 = secondary school; school teacher = teacher; professor = university; professional learning = training / a course."
@@ -812,7 +828,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

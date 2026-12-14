@@ -4,10 +4,10 @@
  "numero": 75,
  "titre": "Sequencing words: so, then, after that",
  "etat": "brouillon-genere",
- "duree_estimee_s": 495.0,
+ "duree_estimee_s": 497.0,
  "personnages_secondaires": {
-  "Nora": "?",
-  "Samuel": "?"
+  "Samuel": "voisin-chemise-jaune-pied",
+  "Nora": "cliente-pied"
  },
  "pages": [
   {
@@ -59,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: First, … Then … After that, … Finally, …, cause, so + result, after + noun or -ing or clause.",
+     "dit": "Look at the board. First, … Then … After that, … Finally, …, cause, so plus result, after plus noun or -ing or clause.",
      "pose": "explique",
      "duree": 11.1,
-     "ecrit": "Here is the rule: First, … Then … After that, … Finally, … · cause, so + result · after + noun / -ing / clause."
+     "ecrit": "Look at the board. First, … Then … After that, … Finally, … · cause, so + result · after + noun / -ing / clause."
     }
    ],
    "ecran": {
@@ -135,9 +135,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "“So” and “because” show the same link in opposite directions: “because” introduces the cause, “so” the result. “We stayed at home because it was raining.” = “It was raining, so we stayed at home.”",
+     "dit": "“So” and “because” show the same link in opposite directions: “because” introduces the cause, “so” the result. “We stayed at home because it was raining.” means “It was raining, so we stayed at home.”",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "“So” and “because” show the same link in opposite directions: “because” introduces the cause, “so” the result. “We stayed at home because it was raining.” = “It was raining, so we stayed at home.”"
     }
    ],
    "ecran": {
@@ -173,9 +174,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Before” and “after” are prepositions or conjunctions: they need something after them. Say “after lunch” (+ noun), “after eating” (+ -ing) or “after we ate” (+ clause).",
+     "dit": "“Before” and “after” are prepositions or conjunctions: they need something after them. Say “after lunch” ( plus noun), “after eating” ( plus -ing) or “after we ate” ( plus clause).",
      "pose": "explique",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "“Before” and “after” are prepositions or conjunctions: they need something after them. Say “after lunch” (+ noun), “after eating” (+ -ing) or “after we ate” (+ clause)."
     },
     {
      "qui": "marvette",
@@ -318,7 +320,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“then” is with a voiced th (tongue between the teeth); don't confuse it with “than”.",
+     "dit": "“then” is ⟦ðen⟧ with a voiced th (tongue between the teeth); don't confuse it with “than”.",
      "pose": "ecoute",
      "duree": 7.3,
      "ecrit": "“then” is /ðen/ with a voiced th (tongue between the teeth); don't confuse it with “than” /ðən/."
@@ -568,9 +570,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Result = so; because = cause.",
+     "dit": "Result means so; because means cause.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Result = so; because = cause."
     }
    ],
    "ecran": {
@@ -584,8 +587,8 @@
    "type": "dialogue",
    "decor": "In Liège, Nora tells her colleague Samuel how she cooked a meal for her mother's birthday.",
    "personnages": {
-    "Nora": "?",
-    "Samuel": "?"
+    "Samuel": "voisin-chemise-jaune-pied",
+    "Nora": "cliente-pied"
    },
    "lignes": [
     {
@@ -662,6 +665,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Samuel": "voisin-chemise-jaune-pied",
+    "Nora": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -703,6 +710,12 @@
    "type": "a-toi",
    "consigne": "Choose the right word.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "(First or Finally), wash your hands. Then start cooking.",
@@ -779,29 +792,31 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Order: first (of all) → then or next → after that or afterwards → later → finally.",
+     "dit": "Order: first (of all), so then or next, so after that or afterwards, so later, so finally.",
      "pose": "presente",
      "duree": 7.3,
      "ecrit": "Order: first (of all) → then / next → after that / afterwards → later → finally."
     },
     {
      "qui": "marvette",
-     "dit": "so = result (It was late, so I left); because = cause (I left because it was late).",
+     "dit": "so means result (It was late, so I left); because means cause (I left because it was late).",
      "pose": "presente",
-     "duree": 7.7
+     "duree": 7.7,
+     "ecrit": "so = result (It was late, so I left); because = cause (I left because it was late)."
     },
     {
      "qui": "marvette",
-     "dit": "after + noun or -ing or clause; alone at the start: After that or Afterwards, never “After, …”.",
+     "dit": "after plus noun or -ing or clause; alone at the start: After that or Afterwards, never “After, …”.",
      "pose": "presente",
      "duree": 7.7,
      "ecrit": "after + noun / -ing / clause; alone at the start: After that or Afterwards, never “After, …”."
     },
     {
      "qui": "marvette",
-     "dit": "finally = last step; in the end = final result; at the end of + noun; eventually = after a long time.",
+     "dit": "finally means last step; in the end means final result; at the end of plus noun; eventually means after a long time.",
      "pose": "presente",
-     "duree": 9.4
+     "duree": 9.4,
+     "ecrit": "finally = last step; in the end = final result; at the end of + noun; eventually = after a long time."
     }
    ],
    "ecran": {
@@ -819,7 +834,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

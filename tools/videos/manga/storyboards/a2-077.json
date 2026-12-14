@@ -4,10 +4,10 @@
  "numero": 77,
  "titre": "Writing a simple email",
  "etat": "brouillon-genere",
- "duree_estimee_s": 494.0,
+ "duree_estimee_s": 498.0,
  "personnages_secondaires": {
-  "Ahmed": "?",
-  "Julie": "?"
+  "Julie": "serveuse-pied",
+  "Ahmed": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Dear Ms… or Hi…, — I'm writing to… — Could you…? or I've attached… — I look forward to hearing from you. — Kind regards, or Best wishes,.",
+     "dit": "Look at the board. Dear Ms… or Hi…, — I'm writing to… — Could you…? or I've attached… — I look forward to hearing from you. — Kind regards, or Best wishes.",
      "pose": "explique",
      "duree": 13.7,
-     "ecrit": "Here is the rule: Dear Ms… / Hi…, — I'm writing to… — Could you…? / I've attached… — I look forward to hearing from you. — Kind regards, / Best wishes,."
+     "ecrit": "Look at the board. Dear Ms… / Hi…, — I'm writing to… — Could you…? / I've attached… — I look forward to hearing from you. — Kind regards, / Best wishes,."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "the topic in 2 to 5 words say hello in the right style say why you are writing details and request finish politely",
+     "dit": "the topic in 2 to 5 words. say hello in the right style. say why you are writing. details and request. finish politely.",
      "pose": "montre",
      "duree": 9.9
     }
@@ -189,9 +189,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To say why you are writing: “I'm writing to…” (+ verb) or “I'm writing about…” (+ noun). This is the present continuous, never “I write you”.",
+     "dit": "To say why you are writing: “I'm writing to…” ( plus verb) or “I'm writing about…” ( plus noun). This is the present continuous, never “I write you”.",
      "pose": "explique",
-     "duree": 11.1
+     "duree": 11.1,
+     "ecrit": "To say why you are writing: “I'm writing to…” (+ verb) or “I'm writing about…” (+ noun). This is the present continuous, never “I write you”."
     },
     {
      "qui": "marvette",
@@ -259,9 +260,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "writing to + verb.",
+     "dit": "writing to plus verb.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "writing to + verb."
     }
    ],
    "ecran": {
@@ -280,9 +282,10 @@
     },
     {
      "qui": "john",
-     "dit": "writing about + noun.",
+     "dit": "writing about plus noun.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "writing about + noun."
     }
    ],
    "ecran": {
@@ -338,7 +341,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“attached”: only two syllables; the -ed sounds like.",
+     "dit": "“attached”: only two syllables; the -ed sounds like a t sound.",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“attached” /əˈtætʃt/: only two syllables; the -ed sounds like /t/."
@@ -360,7 +363,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Ms” is or; “Mrs”; “Mr”.",
+     "dit": "“Ms” is ⟦mɪz⟧ or; “Mrs”; “Mr”.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“Ms” is /mɪz/ or /məz/; “Mrs” /ˈmɪsɪz/; “Mr” /ˈmɪstə/."
@@ -582,8 +585,8 @@
    "type": "dialogue",
    "decor": "In an office in Brussels, Ahmed helps his colleague Julie write an email in English to a hotel in Dublin.",
    "personnages": {
-    "Ahmed": "?",
-    "Julie": "?"
+    "Julie": "serveuse-pied",
+    "Ahmed": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -660,6 +663,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Julie": "serveuse-pied",
+    "Ahmed": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -701,6 +708,12 @@
    "type": "a-toi",
    "consigne": "Write F (formal) or Fr (friendly).",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write F (formal) or Fr (friendly).",
+     "pose": "presente",
+     "duree": 3.4
+    },
     {
      "qui": "john",
      "dit": "Dear Sir or Madam,",
@@ -774,27 +787,28 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Plan: subject → greeting → reason (I'm writing to…) → details and request → closing → sign-off.",
+     "dit": "Plan: subject, so greeting, so reason (I'm writing to…), so details and request, so closing, so sign-off.",
      "pose": "presente",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "Plan: subject → greeting → reason (I'm writing to…) → details and request → closing → sign-off."
     },
     {
      "qui": "marvette",
-     "dit": "Formal: Dear Mr or Ms + family name, or Dear Sir or Madam; Kind regards or Yours sincerely or Yours faithfully.",
+     "dit": "Formal: Dear Mr or Ms plus family name, or Dear Sir or Madam; Kind regards or Yours sincerely or Yours faithfully.",
      "pose": "presente",
      "duree": 9.0,
      "ecrit": "Formal: Dear Mr / Ms + family name, or Dear Sir or Madam; Kind regards / Yours sincerely / Yours faithfully."
     },
     {
      "qui": "marvette",
-     "dit": "Friendly: Hi + first name; See you soon or Love or Cheers.",
+     "dit": "Friendly: Hi plus first name; See you soon or Love or Cheers.",
      "pose": "presente",
      "duree": 5.1,
      "ecrit": "Friendly: Hi + first name; See you soon / Love / Cheers."
     },
     {
      "qui": "marvette",
-     "dit": "Key phrases: Could you…?, I've attached…, Please let me know if…, I look forward to hearing from you (+ -ing).",
+     "dit": "Key phrases: Could you…?, I've attached…, Please let me know if…, I look forward to hearing from you ( plus -ing).",
      "pose": "presente",
      "duree": 9.9,
      "ecrit": "Key phrases: Could you…? · I've attached… · Please let me know if… · I look forward to hearing from you (+ -ing)."
@@ -815,7 +829,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
