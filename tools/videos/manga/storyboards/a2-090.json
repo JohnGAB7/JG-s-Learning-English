@@ -1,0 +1,817 @@
+{
+ "id": "a2-090",
+ "niveau": "A2",
+ "numero": 90,
+ "titre": "A2 review and check",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 495.0,
+ "personnages_secondaires": {
+  "Mrs Tremblay": "voisine-ainee-pied",
+  "Malik": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Last class of the A2 course in Montreal. The teacher, Mrs Tremblay, talks with a student, Malik.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have seen him yesterday.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: A2 review and check.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I saw him yesterday.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "A2 review and check",
+    "niveau": "A2",
+    "numero": 90
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Past simple: a finished action at a finished time: I visited Ghent last year. Negatives and questions with did plus base verb: I didn't go. Did you go? (lessons 41, 42, 67).",
+     "pose": "presente",
+     "duree": 13.7,
+     "ecrit": "Past simple: a finished action at a finished time: I visited Ghent last year. Negatives and questions with did + base verb: I didn't go. Did you go? (lessons 41, 42, 67)."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Past simple (did), past continuous (was or were plus -ing), used to, present perfect (have plus past participle; ever, never, just, already, yet), going to or will or present continuous for the future, -er or more, the -est or the most, as … as, too, enough, much, many, a few, a little, must, have to, mustn't, don't have to, should, Could you?, Let's….",
+     "pose": "explique",
+     "duree": 33.0,
+     "ecrit": "Look at the board. past simple (did) · past continuous (was / were + -ing) · used to · present perfect (have + past participle; ever, never, just, already, yet) · going to / will / present continuous for the future · -er / more, the -est / the most, as … as · too, enough · much, many, a few, a little · must, have to, mustn't, don't have to, should · Could you…? · Let's…."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "past simple (did) · past continuous (was / were + -ing) · used to · present perfect (have + past participle; ever, never, just, already, yet) · going to / will / present continuous for the future · -er / more, the -est / the most, as … as · too, enough · much, many, a few, a little · must, have to, mustn't, don't have to, should · Could you…? · Let's…",
+    "titre": "Talking about the past",
+    "aide_fr": "Parler du passé"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We met in 2019. It was raining at eight. I used to smoke. I've lost my keys.",
+     "pose": "montre",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Tense",
+     "Use",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "past simple",
+      "finished action, finished time",
+      "We met in 2019."
+     ],
+     [
+      "past continuous",
+      "action in progress in the past",
+      "It was raining at eight."
+     ],
+     [
+      "used to",
+      "old habit, not now",
+      "I used to smoke."
+     ],
+     [
+      "present perfect",
+      "experience, result now",
+      "I've lost my keys."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be going to: a plan already decided, or a prediction from what you can see: I'm going to study medicine. Look at the clouds: it's going to rain (lesson 45).",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Will: a decision at the moment of speaking, a promise, an opinion about the future: I'll help you. I think it will be sunny (lesson 49).",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Talking about the future",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Comparatives and superlatives: cheaper, the cheapest; more expensive, the most expensive; good, better, the best; bad, worse, the worst (lessons 46, 47). Equal things: as tall as; not as big as (lesson 66).",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too and enough: too expensive (more than you want); not old enough (less than you need) (lesson 48).",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Comparing and quantities",
+    "tableau": {
+     "entetes": [
+      "Point",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "comparative",
+       "Lyon is bigger than Namur."
+      ],
+      [
+       "superlative",
+       "It's the best film of the year."
+      ],
+      [
+       "as … as",
+       "My bag is as heavy as yours."
+      ],
+      [
+       "too / enough",
+       "It's too cold. I'm not warm enough."
+      ],
+      [
+       "a few / a little",
+       "a few friends, a little sugar"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Obligation and advice: must and have to (necessary), mustn't (forbidden), don't have to (not necessary), should (advice) (lessons 54, 55, 56).",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Requests and suggestions: Could you? Would you? (polite requests, lesson 57); Let's…, How about plus -ing? (lesson 87); agreeing and disagreeing: I agree, Me neither, I see what you mean, but… (lesson 86).",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "Requests and suggestions: Could you…? Would you…? (polite requests, lesson 57); Let's…, How about + -ing? (lesson 87); agreeing and disagreeing: I agree, Me neither, I see what you mean, but… (lesson 86)."
+    }
+   ],
+   "ecran": {
+    "titre": "Everyday functions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was watching TV when you called.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past continuous plus past simple.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Past continuous + past simple."
+    }
+   ],
+   "ecran": {
+    "phrase": "I was watching TV when you called.",
+    "note": "Past continuous + past simple."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have you ever eaten snails?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Experience: present perfect.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you ever eaten snails?",
+    "note": "Experience: present perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She used to play the piano.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Old habit.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "She used to play the piano.",
+    "note": "Old habit."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Weak forms make your English natural: was, were, have in I've, to in going to.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "Weak forms make your English natural: was /wəz/, were /wə/, have /əv/ in I've, to /tə/ in going to."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Weak forms make your English natural: was /wəz/, were /wə/, have /əv/ in I've, to /tə/ in going to."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Going to often sounds like “gonna” in fast speech; write going to, but understand gonna.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "going to often sounds like “gonna” in fast speech; write going to, but understand gonna."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "going to often sounds like “gonna” in fast speech; write going to, but understand gonna."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed endings: t (worked), d (played), id only after t or d (wanted).",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "-ed endings: /t/ (worked), /d/ (played), /ɪd/ only after t or d (wanted)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "-ed endings: /t/ (worked), /d/ (played), /ɪd/ only after t or d (wanted)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Review. Let's review the past simple.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "review. Let's review the past simple."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Review means study again something you have learnt.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "review means study again something you have learnt."
+    }
+   ],
+   "ecran": {
+    "mot": "review",
+    "exemple": "Let's review the past simple.",
+    "sens": "study again something you have learnt"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Level. I'm at A2 level in English.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "level. I'm at A2 level in English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Level means a stage of ability.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "level means a stage of ability."
+    }
+   ],
+   "ecran": {
+    "mot": "level",
+    "exemple": "I'm at A2 level in English.",
+    "sens": "a stage of ability"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Progress. You've made a lot of progress this year.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "progress. You've made a lot of progress this year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Progress means getting better step by step.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "progress means getting better step by step."
+    }
+   ],
+   "ecran": {
+    "mot": "progress",
+    "exemple": "You've made a lot of progress this year.",
+    "sens": "getting better step by step"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mistake. Find the mistake in each sentence.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "mistake. Find the mistake in each sentence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mistake means something that is not correct.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mistake means something that is not correct."
+    }
+   ],
+   "ecran": {
+    "mot": "mistake",
+    "exemple": "Find the mistake in each sentence.",
+    "sens": "something that is not correct"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Practise. Practise speaking every day.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "practise. Practise speaking every day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Practise means do something many times to get better.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "practise means do something many times to get better."
+    }
+   ],
+   "ecran": {
+    "mot": "practise",
+    "exemple": "Practise speaking every day.",
+    "sens": "do something many times to get better"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have seen him yesterday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I saw him yesterday.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finished time: past simple (lesson 51).",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I have seen him yesterday.",
+    "juste": "I saw him yesterday.",
+    "pourquoi": "Finished time: past simple (lesson 51).",
+    "aide_fr": "Moment terminé : prétérit (leçon 51)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't went.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't go.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Did plus base verb (lesson 41).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "did + base verb (lesson 41)."
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't went.",
+    "juste": "I didn't go.",
+    "pourquoi": "did + base verb (lesson 41).",
+    "aide_fr": "did + base verbale (leçon 41)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is more tall than me.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is taller than me.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short adjective: -er (lesson 46).",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "She is more tall than me.",
+    "juste": "She is taller than me.",
+    "pourquoi": "Short adjective: -er (lesson 46).",
+    "aide_fr": "Adjectif court : -er (leçon 46)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Last class of the A2 course in Montreal. The teacher, Mrs Tremblay, talks with a student, Malik.",
+   "personnages": {
+    "Mrs Tremblay": "voisine-ainee-pied",
+    "Malik": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "So, Malik, how was the A2 course for you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Past simple question."
+    },
+    {
+     "qui": "Malik",
+     "dit": "It was great! I've learnt a lot. Before, I used to be very shy in English.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "present perfect; used to."
+    },
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "And now you speak much more easily than before.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Comparative."
+    },
+    {
+     "qui": "Malik",
+     "dit": "Thanks! But the present perfect is still a bit confusing for me.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "-ing adjective."
+    },
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "That's normal. You should review lessons 51 to 53.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Advice: should."
+    },
+    {
+     "qui": "Malik",
+     "dit": "I will. And I'm going to start B1 in January.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "will; going to."
+    },
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "Excellent. Don't worry, you don't have to be perfect. Just practise every day.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "don't have to."
+    },
+    {
+     "qui": "Malik",
+     "dit": "I agree. Let's meet again in B1!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Agreeing; Let's."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mrs Tremblay": "voisine-ainee-pied",
+    "Malik": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "So, Malik, how was the A2 course for you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Malik",
+     "dit": "It was great! I've learnt a lot. Before, I used to be very shy in English.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Mrs Tremblay",
+     "dit": "And now you speak much more easily than before.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Malik",
+     "dit": "Thanks! But the present perfect is still a bit confusing for me.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right past form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the right past form.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I … (meet) my best friend in 2015.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “met”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (meet) my best friend in 2015.",
+    "reponse": "met",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right past form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We … (walk) home when it started to rain.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were walking”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "We ___ (walk) home when it started to rain.",
+    "reponse": "were walking",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right past form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She … (live) in Paris, but now she lives in Lyon.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “used to live”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "She ___ (live) in Paris, but now she lives in Lyon.",
+    "reponse": "used to live",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Past: past simple (finished time), past continuous (in progress), used to (old habit), present perfect (experience, result now).",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Future: going to (plan, prediction), will (decision now, promise), present continuous (arrangement).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare: -er or more, the -est or the most, as … as, too or enough, many, much, a few, a little.",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "Compare: -er / more, the -est / the most, as … as · too / enough · many, much, a few, a little."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Functions: must, mustn't, don't have to, should, Could you?, Let's…, How about plus -ing?",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Functions: must, mustn't, don't have to, should · Could you…? · Let's…, How about + -ing?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Past: past simple (finished time), past continuous (in progress), used to (old habit), present perfect (experience, result now).",
+     "Future: going to (plan, prediction), will (decision now, promise), present continuous (arrangement).",
+     "Compare: -er / more, the -est / the most, as … as · too / enough · many, much, a few, a little.",
+     "Functions: must, mustn't, don't have to, should · Could you…? · Let's…, How about + -ing?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-090/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  17,
+  20
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-090/"
+}

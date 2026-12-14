@@ -1,0 +1,799 @@
+{
+ "id": "a2-074",
+ "niveau": "A2",
+ "numero": 74,
+ "titre": "Say or tell?",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 429.0,
+ "personnages_secondaires": {
+  "Laura": "responsable-pied",
+  "Marc": "chauffeur-taxi-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At the office in Brussels. Laura asks her colleague Marc about a meeting he missed.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She said me her name.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Say or tell?",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Almost! Today's lesson: Say or tell?."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She told me her name.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Say or tell?",
+    "niveau": "A2",
+    "numero": 74
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tell is followed by the person who receives the information: tell me, tell your teacher, tell them. Then comes the information: She told me her name. He told us that he was tired.",
+     "pose": "presente",
+     "duree": 14.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Tell plus person (tell me, tell Anna that…), say plus words (say hello, say that…), say something to someone, tell the truth or a lie or a story or the time, say sorry or hello or goodbye, tell someone to do something, said, told.",
+     "pose": "explique",
+     "duree": 23.6,
+     "ecrit": "Look at the board. tell + person (tell me, tell Anna that…) · say + words (say hello, say that…) · say something to someone · tell the truth / a lie / a story / the time · say sorry / hello / goodbye · tell someone to do something · said /sed/, told."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "tell + person (tell me, tell Anna that…) · say + words (say hello, say that…) · say something to someone · tell the truth / a lie / a story / the time · say sorry / hello / goodbye · tell someone to do something · said /sed/, told",
+    "titre": "The main rule: tell + person",
+    "aide_fr": "La règle principale : tell + personne"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She told me the answer. He told us that he was late. Say hello to everybody. She said that she was hungry. What did he say to you?",
+     "pose": "montre",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Pattern",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "tell + person + information",
+      "She told me the answer."
+     ],
+     [
+      "tell + person + that…",
+      "He told us that he was late."
+     ],
+     [
+      "say + words",
+      "Say hello to everybody."
+     ],
+     [
+      "say + that…",
+      "She said that she was hungry."
+     ],
+     [
+      "say + something + to + person",
+      "What did he say to you?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Both verbs are irregular: say, said, said; tell, told, told. Said is pronounced ⟦sed⟧, like red, not like paid.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Both verbs are irregular: say, said, said; tell, told, told. Said is pronounced /sed/, like red, not like paid."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With the exact words in quotation marks, use say: “I'm ready,” she said. He said, “Let's go!” Tell is not used like this.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Past forms and direct speech",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With tell (no person needed): tell the truth, tell a lie, tell a story, tell a joke, tell the time (read a clock), tell the difference.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "With say: say hello, say goodbye, say sorry, say please, say thank you, say yes, say no, say a word, say a prayer.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Fixed expressions",
+    "tableau": {
+     "entetes": [
+      "tell",
+      "say"
+     ],
+     "lignes": [
+      [
+       "tell the truth",
+       "say sorry"
+      ],
+      [
+       "tell a lie",
+       "say hello / goodbye"
+      ],
+      [
+       "tell a story / a joke",
+       "say thank you"
+      ],
+      [
+       "tell the time",
+       "say yes / no"
+      ],
+      [
+       "tell someone to do something",
+       "say something to someone"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can you tell me your phone number?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "tell + person."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can you tell me your phone number?",
+    "note": "tell + person."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He said thank you and left.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Say plus words.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "say + words."
+    }
+   ],
+   "ecran": {
+    "phrase": "He said thank you and left.",
+    "note": "say + words."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What did she say to you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say … to plus person.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "say … to + person."
+    }
+   ],
+   "ecran": {
+    "phrase": "What did she say to you?",
+    "note": "say … to + person."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Said rhymes with red and bed. Don't say “sayed” or “sade”.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "said /sed/ rhymes with red and bed. Don't say “sayed” or “sade”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "said /sed/ rhymes with red and bed. Don't say “sayed” or “sade”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Says also has a short e: “sez”, not “says” with the sound of say.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "says /sez/ also has a short e: “sez”, not “says” with the sound of say."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "says /sez/ also has a short e: “sez”, not “says” with the sound of say."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Told rhymes with cold and old.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "told /təʊld/ rhymes with cold and old."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "told /təʊld/ rhymes with cold and old."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say. Say hello to your family for me.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "say. Say hello to your family for me."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say means speak words.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "say means speak words."
+    }
+   ],
+   "ecran": {
+    "mot": "say",
+    "exemple": "Say hello to your family for me.",
+    "sens": "speak words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tell. Tell me what happened.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tell. Tell me what happened."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell means give information to someone.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tell means give information to someone."
+    }
+   ],
+   "ecran": {
+    "mot": "tell",
+    "exemple": "Tell me what happened.",
+    "sens": "give information to someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Truth. Please tell me the truth.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "truth. Please tell me the truth."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Truth means what is real and correct.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "truth means what is real and correct."
+    }
+   ],
+   "ecran": {
+    "mot": "truth",
+    "exemple": "Please tell me the truth.",
+    "sens": "what is real and correct"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lie. He told a lie about his age.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "lie. He told a lie about his age."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lie means something you say that is not true.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "lie means something you say that is not true."
+    }
+   ],
+   "ecran": {
+    "mot": "lie",
+    "exemple": "He told a lie about his age.",
+    "sens": "something you say that is not true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Story. My grandmother tells great stories.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "story. My grandmother tells great stories."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Story means a description of events, real or invented.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "story means a description of events, real or invented."
+    }
+   ],
+   "ecran": {
+    "mot": "story",
+    "exemple": "My grandmother tells great stories.",
+    "sens": "a description of events, real or invented"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She said me her name.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She told me her name.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a person after the verb: tell.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "She said me her name.",
+    "juste": "She told me her name.",
+    "pourquoi": "With a person after the verb: tell.",
+    "aide_fr": "Avec une personne juste après le verbe : tell."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He told that he was tired.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He said that he was tired.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No person: say.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "He told that he was tired.",
+    "juste": "He said that he was tired.",
+    "pourquoi": "No person: say.",
+    "aide_fr": "Sans personne : say."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you say me the time?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you tell me the time?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person; tell the time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tell + person; tell the time."
+    }
+   ],
+   "ecran": {
+    "faux": "Can you say me the time?",
+    "juste": "Can you tell me the time?",
+    "pourquoi": "tell + person; tell the time.",
+    "aide_fr": "tell + personne ; tell the time."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the office in Brussels. Laura asks her colleague Marc about a meeting he missed.",
+   "personnages": {
+    "Laura": "responsable-pied",
+    "Marc": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Laura",
+     "dit": "Marc, did the manager tell you about the new project?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "tell + person + about."
+    },
+    {
+     "qui": "Marc",
+     "dit": "No, she didn't tell me anything. What did she say?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "tell me; say."
+    },
+    {
+     "qui": "Laura",
+     "dit": "She said that we start next Monday.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "say that…"
+    },
+    {
+     "qui": "Marc",
+     "dit": "Next Monday? She told me the date was in March!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "told me."
+    },
+    {
+     "qui": "Laura",
+     "dit": "I know. She said sorry for the change.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "say sorry."
+    },
+    {
+     "qui": "Marc",
+     "dit": "OK. Can you tell me the time of the next meeting?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "tell me the time."
+    },
+    {
+     "qui": "Laura",
+     "dit": "Ten o'clock. She told us to bring our laptops.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "tell + person + to + verb."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Thanks, Laura. I'll say hello to her after lunch.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "say hello to."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Laura": "responsable-pied",
+    "Marc": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Laura",
+     "dit": "Marc, did the manager tell you about the new project?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Marc",
+     "dit": "No, she didn't tell me anything. What did she say?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Laura",
+     "dit": "She said that we start next Monday.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Marc",
+     "dit": "Next Monday? She told me the date was in March!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of say or tell.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right form of say or tell.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Can you … me your address?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “tell”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Can you ___ me your address?",
+    "reponse": "tell",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of say or tell.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She … hello and sat down.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “said”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ hello and sat down.",
+    "reponse": "said",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of say or tell.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He … us a funny story yesterday.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “told”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He ___ us a funny story yesterday.",
+    "reponse": "told",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person: tell me, tell your boss, tell them that…",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "tell + person: tell me, tell your boss, tell them that…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say plus words: say hello, say yes, say that…, say something to someone.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "say + words: say hello, say yes, say that… · say something to someone."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell the truth, tell a lie, tell a story, tell a joke, tell the time.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "tell the truth, tell a lie, tell a story, tell a joke, tell the time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say sorry, say hello, say goodbye, say thank you.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "say sorry, say hello, say goodbye, say thank you."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "tell + person: tell me, tell your boss, tell them that…",
+     "say + words: say hello, say yes, say that… · say something to someone.",
+     "tell the truth, tell a lie, tell a story, tell a joke, tell the time.",
+     "say sorry, say hello, say goodbye, say thank you."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-074/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  16,
+  19
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-074/"
+}

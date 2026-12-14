@@ -1,0 +1,818 @@
+{
+ "id": "a2-073",
+ "niveau": "A2",
+ "numero": 73,
+ "titre": "Make or do?",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 437.0,
+ "personnages_secondaires": {
+  "Fatou": "cliente-pied",
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Sunday morning. Fatou and her flatmate Omar share the jobs in the flat.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I did a mistake.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Make or do?",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Almost! Today's lesson: Make or do?."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I made a mistake.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Make or do?",
+    "niveau": "A2",
+    "numero": 73
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make means create, build or produce something that did not exist before: make a cake, make a dress, make a film, make coffee. After make, you can often see a result.",
+     "pose": "presente",
+     "duree": 13.3,
+     "ecrit": "Make = create, build or produce something that did not exist before: make a cake, make a dress, make a film, make coffee. After make, you can often see a result."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Make means create, produce (make a cake, make a decision, make a mistake, make money), do means activity, task, work (do homework, do the shopping, do sport, do your best), What are you doing?, What do you do? Means your job.",
+     "pose": "explique",
+     "duree": 20.6,
+     "ecrit": "Look at the board. make = create, produce (make a cake, make a decision, make a mistake, make money) · do = activity, task, work (do homework, do the shopping, do sport, do your best) · What are you doing? · What do you do? = your job."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "make = create, produce (make a cake, make a decision, make a mistake, make money) · do = activity, task, work (do homework, do the shopping, do sport, do your best) · What are you doing? · What do you do? = your job",
+    "titre": "The general idea",
+    "aide_fr": "L'idée générale"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Make a cake, make tea, make a list. Do homework, do the cleaning, do yoga. What are you doing? Do something!",
+     "pose": "montre",
+     "duree": 9.0,
+     "ecrit": "make a cake, make tea, make a list. do homework, do the cleaning, do yoga. What are you doing? Do something!"
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Verb",
+     "Idea",
+     "Examples"
+    ],
+    "lignes": [
+     [
+      "make",
+      "create, produce, cook",
+      "make a cake, make tea, make a list"
+     ],
+     [
+      "do",
+      "an activity, a task, work",
+      "do homework, do the cleaning, do yoga"
+     ],
+     [
+      "do",
+      "general or unknown action",
+      "What are you doing? Do something!"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Food and drink: make breakfast, make lunch, make dinner, make a sandwich, make coffee, make tea.",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speaking and sounds: make a phone call, make a noise, make a joke, make a suggestion, make a complaint, make a promise.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Common expressions with make",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Housework: do the housework, do the cleaning, do the washing, do the ironing, do the dishes (also wash up), do the shopping.",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Work and study: do homework, do an exercise, do a test, do a course, do a job, do business, do research.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Common expressions with do",
+    "tableau": {
+     "entetes": [
+      "make",
+      "do"
+     ],
+     "lignes": [
+      [
+       "make a mistake",
+       "do an exercise"
+      ],
+      [
+       "make the bed",
+       "do the dishes"
+      ],
+      [
+       "make a phone call",
+       "do the shopping"
+      ],
+      [
+       "make money",
+       "do business"
+      ],
+      [
+       "make an effort",
+       "do your best"
+      ],
+      [
+       "make dinner",
+       "do the cooking"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ask yourself: is there a new object at the end? Then make. Is it a task or an activity? Then do.",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Activities with -ing usually take do: do the cooking, do the washing, do some reading. But cook a meal or make dinner.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "When you don't know",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I made a chocolate cake for her birthday.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A new object: make.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I made a chocolate cake for her birthday.",
+    "note": "A new object: make."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have you done your homework?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "A task: do.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you done your homework?",
+    "note": "A task: do."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What do you do? I'm a nurse.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do means your job.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Do = your job."
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you do? I'm a nurse.",
+    "note": "Do = your job."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make rhymes with cake and take; made rhymes with paid.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "make /meɪk/ rhymes with cake and take; made /meɪd/ rhymes with paid."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "make /meɪk/ rhymes with cake and take; made /meɪd/ rhymes with paid."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Do is long in “I do”, but weak in questions: What do you do? Sounds like “wha-də-yə-do”.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "do /duː/ is long in “I do”, but weak /də/ in questions: What do you do? sounds like “wha-də-yə-do”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "do /duː/ is long in “I do”, but weak /də/ in questions: What do you do? sounds like “wha-də-yə-do”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Does sounds like “duz”, not “doze”.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "does /dʌz/ sounds like “duz”, not “doze”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "does /dʌz/ sounds like “duz”, not “doze”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mistake. Everybody makes mistakes.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "mistake. Everybody makes mistakes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mistake means something that is not correct.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mistake means something that is not correct."
+    }
+   ],
+   "ecran": {
+    "mot": "mistake",
+    "exemple": "Everybody makes mistakes.",
+    "sens": "something that is not correct"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Decision. It was a difficult decision to make.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "decision. It was a difficult decision to make."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Decision means a choice after thinking.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "decision means a choice after thinking."
+    }
+   ],
+   "ecran": {
+    "mot": "decision",
+    "exemple": "It was a difficult decision to make.",
+    "sens": "a choice after thinking"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Noise. The children are making a lot of noise.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "noise. The children are making a lot of noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Noise means a sound, often loud or unpleasant.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "noise means a sound, often loud or unpleasant."
+    }
+   ],
+   "ecran": {
+    "mot": "noise",
+    "exemple": "The children are making a lot of noise.",
+    "sens": "a sound, often loud or unpleasant"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Homework. I do my homework after dinner.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "homework. I do my homework after dinner."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Homework means work a teacher gives you to do at home.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "homework means work a teacher gives you to do at home."
+    }
+   ],
+   "ecran": {
+    "mot": "homework",
+    "exemple": "I do my homework after dinner.",
+    "sens": "work a teacher gives you to do at home"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Housework. We share the housework.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "housework. We share the housework."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Housework means cleaning and other jobs in the home.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "housework means cleaning and other jobs in the home."
+    }
+   ],
+   "ecran": {
+    "mot": "housework",
+    "exemple": "We share the housework.",
+    "sens": "cleaning and other jobs in the home"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I did a mistake.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I made a mistake.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A mistake: always make.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I did a mistake.",
+    "juste": "I made a mistake.",
+    "pourquoi": "A mistake: always make.",
+    "aide_fr": "Une erreur : toujours make."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have to make my homework.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have to do my homework.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Homework is a task: do.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I have to make my homework.",
+    "juste": "I have to do my homework.",
+    "pourquoi": "Homework is a task: do.",
+    "aide_fr": "Les devoirs sont une tâche : do."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She does a cake.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She makes a cake.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A cake is a new object: make.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "She does a cake.",
+    "juste": "She makes a cake.",
+    "pourquoi": "A cake is a new object: make.",
+    "aide_fr": "Un gâteau est un nouvel objet : make."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Sunday morning. Fatou and her flatmate Omar share the jobs in the flat.",
+   "personnages": {
+    "Fatou": "cliente-pied",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Fatou",
+     "dit": "OK, Omar, let's make a plan for today.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "make a plan."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Good idea. I can do the shopping this morning.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "do the shopping."
+    },
+    {
+     "qui": "Fatou",
+     "dit": "Great. And I'll do the cleaning and make the beds.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "do the cleaning; make the beds."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Who's making lunch?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "make lunch."
+    },
+    {
+     "qui": "Fatou",
+     "dit": "Me. I want to make a big salad. Can you do me a favour and buy tomatoes?",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "do someone a favour."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Sure. Oh, and I have to do my English homework this afternoon.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "do homework."
+    },
+    {
+     "qui": "Fatou",
+     "dit": "No problem. I'll make some coffee and we can both study.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "make coffee."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Perfect. We're making progress!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "make progress."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Fatou": "cliente-pied",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Fatou",
+     "dit": "OK, Omar, let's make a plan for today.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Omar",
+     "dit": "Good idea. I can do the shopping this morning.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Fatou",
+     "dit": "Great. And I'll do the cleaning and make the beds.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Omar",
+     "dit": "Who's making lunch?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of make or do.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right form of make or do.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Can you … me a cup of tea?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “make”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Can you ___ me a cup of tea?",
+    "reponse": "make",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of make or do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … my homework every evening.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “do”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ my homework every evening.",
+    "reponse": "do",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of make or do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She … a mistake in the test yesterday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “made”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ a mistake in the test yesterday.",
+    "reponse": "made",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make means create or produce something new (a cake, coffee, a list, a film).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "make = create or produce something new (a cake, coffee, a list, a film)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do means an activity, a task, work (homework, the shopping, sport, an exercise).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "do = an activity, a task, work (homework, the shopping, sport, an exercise)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make a mistake, make a decision, make money, make friends, make the bed.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "make a mistake, make a decision, make money, make friends, make the bed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do the dishes, do the housework, do your best, do someone a favour.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "do the dishes, do the housework, do your best, do someone a favour."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "make = create or produce something new (a cake, coffee, a list, a film).",
+     "do = an activity, a task, work (homework, the shopping, sport, an exercise).",
+     "make a mistake, make a decision, make money, make friends, make the bed.",
+     "do the dishes, do the housework, do your best, do someone a favour."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-073/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  17,
+  20
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-073/"
+}

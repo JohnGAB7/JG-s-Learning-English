@@ -1,0 +1,817 @@
+{
+ "id": "a2-088",
+ "niveau": "A2",
+ "numero": 88,
+ "titre": "Adjectives ending in -ed and -ing",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 417.0,
+ "personnages_secondaires": {
+  "Lucie": "infirmiere-pied",
+  "Didier": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Monday morning in a school in Liège. Two teachers, Lucie and Didier, talk about a school trip.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'm boring in this class.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Adjectives ending in -ed and -ing.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'm bored in this class.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Adjectives ending in -ed and -ing",
+    "niveau": "A2",
+    "numero": 88
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed adjectives describe a feeling. They usually talk about people (or animals): I'm bored. She was surprised. We're very excited.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. -ed means how a person feels (I'm bored, she's interested), -ing means what causes the feeling (a boring film, an interesting book), interested in, worried about, excited about, bored with, tired of, frightened of.",
+     "pose": "explique",
+     "duree": 19.3,
+     "ecrit": "Look at the board. -ed = how a person feels (I'm bored, she's interested) · -ing = what causes the feeling (a boring film, an interesting book) · interested in · worried about · excited about · bored with · tired of · frightened of."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "-ed = how a person feels (I'm bored, she's interested) · -ing = what causes the feeling (a boring film, an interesting book) · interested in · worried about · excited about · bored with · tired of · frightened of",
+    "titre": "The rule",
+    "aide_fr": "La règle"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This film is boring. Her job is tiring. The match is exciting. The book is interesting. The result was surprising.",
+     "pose": "montre",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Feeling (-ed)",
+     "Cause (-ing)"
+    ],
+    "lignes": [
+     [
+      "I'm bored.",
+      "This film is boring."
+     ],
+     [
+      "She's tired.",
+      "Her job is tiring."
+     ],
+     [
+      "We're excited.",
+      "The match is exciting."
+     ],
+     [
+      "He's interested.",
+      "The book is interesting."
+     ],
+     [
+      "They were surprised.",
+      "The result was surprising."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Feelings about interest: bored or boring, interested or interesting, excited or exciting, amazed or amazing, surprised or surprising.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Feelings about interest: bored / boring, interested / interesting, excited / exciting, amazed / amazing, surprised / surprising."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative feelings: tired or tiring, confused or confusing, disappointed or disappointing, worried or worrying, frightened or frightening, embarrassed or embarrassing, annoyed or annoying.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Negative feelings: tired / tiring, confused / confusing, disappointed / disappointing, worried / worrying, frightened / frightening, embarrassed / embarrassing, annoyed / annoying."
+    }
+   ],
+   "ecran": {
+    "titre": "Twelve common pairs",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "-ed (feeling)",
+      "-ing (cause)"
+     ],
+     "lignes": [
+      [
+       "amaze",
+       "amazed",
+       "amazing"
+      ],
+      [
+       "confuse",
+       "confused",
+       "confusing"
+      ],
+      [
+       "disappoint",
+       "disappointed",
+       "disappointing"
+      ],
+      [
+       "worry",
+       "worried",
+       "worrying"
+      ],
+      [
+       "frighten",
+       "frightened",
+       "frightening"
+      ],
+      [
+       "embarrass",
+       "embarrassed",
+       "embarrassing"
+      ],
+      [
+       "annoy",
+       "annoyed",
+       "annoying"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many -ed adjectives take a preposition before a noun or a verb-ing: interested in, bored with (or bored of in informal British English), tired of ( means fed up), worried about, excited about, surprised at or by, disappointed with, frightened of, embarrassed about.",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "Many -ed adjectives take a preposition before a noun or a verb-ing: interested in, bored with (or bored of in informal British English), tired of (= fed up), worried about, excited about, surprised at / by, disappointed with, frightened of, embarrassed about."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Examples: I'm interested in photography. She's worried about her exam. We're excited about the holidays. He's tired of waiting.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Prepositions after -ed adjectives",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm tired because the journey was tiring.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Feeling plus cause.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Feeling + cause."
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm tired because the journey was tiring.",
+    "note": "Feeling + cause."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The museum was interesting. We were very interested.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Same pair.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "The museum was interesting. We were very interested.",
+    "note": "Same pair."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Are you bored? This programme is so boring.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question plus description.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Question + description."
+    }
+   ],
+   "ecran": {
+    "phrase": "Are you bored? This programme is so boring.",
+    "note": "Question + description."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -ed ending follows the usual rules: bored (d), tired (d), amazed (d).",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "The -ed ending follows the usual rules: bored /bɔːd/ (d), tired /taɪəd/ (d), amazed /əˈmeɪzd/ (d)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The -ed ending follows the usual rules: bored /bɔːd/ (d), tired /taɪəd/ (d), amazed /əˈmeɪzd/ (d)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After t or d, -ed is a syllable: interested, excited, disappointed.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "After t or d, -ed is a syllable /ɪd/: interested /ˈɪntrəstɪd/, excited /ɪkˈsaɪtɪd/, disappointed /ˌdɪsəˈpɔɪntɪd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "After t or d, -ed is a syllable /ɪd/: interested /ˈɪntrəstɪd/, excited /ɪkˈsaɪtɪd/, disappointed /ˌdɪsəˈpɔɪntɪd/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After a voiceless sound like s, -ed sounds like t: embarrassed.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "After a voiceless sound like s, -ed sounds like t: embarrassed /ɪmˈbærəst/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "After a voiceless sound like s, -ed sounds like t: embarrassed /ɪmˈbærəst/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bored. The children are bored. Let's play a game.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "bored. The children are bored. Let's play a game."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bored means not interested, with nothing to do.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "bored means not interested, with nothing to do."
+    }
+   ],
+   "ecran": {
+    "mot": "bored",
+    "exemple": "The children are bored. Let's play a game.",
+    "sens": "not interested, with nothing to do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boring. This TV programme is boring.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "boring. This TV programme is boring."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boring means making you feel bored.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "boring means making you feel bored."
+    }
+   ],
+   "ecran": {
+    "mot": "boring",
+    "exemple": "This TV programme is boring.",
+    "sens": "making you feel bored"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Interested. Are you interested in history?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "interested. Are you interested in history?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interested means wanting to know more about something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "interested means wanting to know more about something."
+    }
+   ],
+   "ecran": {
+    "mot": "interested",
+    "exemple": "Are you interested in history?",
+    "sens": "wanting to know more about something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Interesting. That's an interesting idea.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "interesting. That's an interesting idea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interesting means making you want to know more.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "interesting means making you want to know more."
+    }
+   ],
+   "ecran": {
+    "mot": "interesting",
+    "exemple": "That's an interesting idea.",
+    "sens": "making you want to know more"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Excited. I'm so excited about my new job!",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "excited. I'm so excited about my new job!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Excited means very happy and full of energy about something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "excited means very happy and full of energy about something."
+    }
+   ],
+   "ecran": {
+    "mot": "excited",
+    "exemple": "I'm so excited about my new job!",
+    "sens": "very happy and full of energy about something"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm boring in this class.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm bored in this class.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Your feeling: -ed. “I'm boring” means you make others bored.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I'm boring in this class.",
+    "juste": "I'm bored in this class.",
+    "pourquoi": "Your feeling: -ed. “I'm boring” means you make others bored.",
+    "aide_fr": "Ton sentiment : -ed. « I'm boring » veut dire que tu ennuies les autres."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The film was very interested.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The film was very interesting.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The film causes the feeling: -ing.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The film was very interested.",
+    "juste": "The film was very interesting.",
+    "pourquoi": "The film causes the feeling: -ing.",
+    "aide_fr": "Le film provoque le sentiment : -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm interesting in music.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm interested in music.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Feeling plus preposition: interested in.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Feeling + preposition: interested in."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm interesting in music.",
+    "juste": "I'm interested in music.",
+    "pourquoi": "Feeling + preposition: interested in.",
+    "aide_fr": "Sentiment + préposition : interested in."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday morning in a school in Liège. Two teachers, Lucie and Didier, talk about a school trip.",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Lucie",
+     "dit": "How was the school trip to the science museum?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A question."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Amazing! The children were really excited.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "amazing (cause); excited (feeling)."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Were they interested in the exhibitions?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "interested in."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes, very. The robot show was fascinating.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "fascinating = very interesting."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "And the bus journey? Two hours is long.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Asking about the journey."
+    },
+    {
+     "qui": "Didier",
+     "dit": "It was tiring. Some children were bored, and I was tired at the end.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "tiring; bored; tired."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "That's normal. But I'm surprised there were no problems!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "surprised."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Me too! It was a very satisfying day.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "satisfying = it made us happy."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Lucie",
+     "dit": "How was the school trip to the science museum?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Didier",
+     "dit": "Amazing! The children were really excited.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Were they interested in the exhibitions?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes, very. The robot show was fascinating.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right adjective.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right adjective.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "The film was very (bored or boring).",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "The film was very (bored / boring).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “boring”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The film was very (bored / boring).",
+    "reponse": "boring",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right adjective.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm (interested or interesting) in cooking.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "I'm (interested / interesting) in cooking.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “interested”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm (interested / interesting) in cooking.",
+    "reponse": "interested",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right adjective.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We were (surprised or surprising) to see him.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "We were (surprised / surprising) to see him.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “surprised”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We were (surprised / surprising) to see him.",
+    "reponse": "surprised",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed means how a person feels: bored, tired, interested, excited, worried.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "-ed = how a person feels: bored, tired, interested, excited, worried."
+    },
+    {
+     "qui": "marvette",
+     "dit": "-ing means what causes the feeling: boring, tiring, interesting, exciting, worrying.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "-ing = what causes the feeling: boring, tiring, interesting, exciting, worrying."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“I'm boring” is not the same as “I'm bored”: say how you feel with -ed.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interested in, worried about, excited about, frightened of, tired of.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "interested in · worried about · excited about · frightened of · tired of."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "-ed = how a person feels: bored, tired, interested, excited, worried.",
+     "-ing = what causes the feeling: boring, tiring, interesting, exciting, worrying.",
+     "“I'm boring” is not the same as “I'm bored”: say how you feel with -ed.",
+     "interested in · worried about · excited about · frightened of · tired of."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-088/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  16,
+  19
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-088/"
+}
