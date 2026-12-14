@@ -63,7 +63,9 @@ SHEETS = {
         ("objet-telephone", (1235, 565, 1329, 692)), ("objet-sac-courses", (1311, 566, 1447, 750)),
         ("objet-dossier", (1241, 752, 1423, 881)), ("objet-micro", (1257, 882, 1389, 1064)),
     ],
-    # JG, 2026-12-14: secondary cast (full-body poses; busts stay on the sheets and are cut when a video needs them)
+    # JG, 2026-12-14: secondary cast (full-body poses; busts stay on the sheets and are cut when a video needs them).
+    # Metiers and services boxes start at the top of the sheet: the hair reaches it and was cut flat before
+    # (JG, 2026-12-14, 12:58: heads cut in the videos).
     "planche-voisins": [
         ("voisin-lunettes-pied", (5, 30, 252, 995)), ("voisine-tresses-pied", (338, 40, 560, 995)),
         ("voisine-ainee-pied", (676, 75, 908, 985)), ("voisin-chemise-jaune-pied", (1002, 40, 1240, 992)),
@@ -72,12 +74,12 @@ SHEETS = {
         ("objet-panier-marche", (1366, 658, 1527, 817)), ("objet-ballon-foot", (1386, 832, 1507, 957)),
     ],
     "planche-metiers": [
-        ("infirmiere-pied", (10, 20, 292, 712)), ("serveur-cafe-pied", (356, 65, 634, 712)),
-        ("responsable-pied", (682, 55, 952, 712)), ("etudiant-pied", (1006, 25, 1268, 712)),
+        ("infirmiere-pied", (10, 2, 292, 712)), ("serveur-cafe-pied", (356, 2, 634, 712)),
+        ("responsable-pied", (682, 2, 952, 712)), ("etudiant-pied", (1006, 2, 1268, 712)),
     ],
     "planche-services": [
-        ("chauffeur-taxi-pied", (10, 40, 332, 672)), ("serveuse-pied", (392, 38, 688, 672)),
-        ("voisin-cles-pied", (688, 38, 978, 672)), ("cliente-pied", (1006, 38, 1262, 672)),
+        ("chauffeur-taxi-pied", (10, 2, 332, 672)), ("serveuse-pied", (392, 2, 688, 672)),
+        ("voisin-cles-pied", (688, 2, 978, 672)), ("cliente-pied", (1006, 2, 1262, 672)),
     ],
 }
 
