@@ -6,13 +6,13 @@
  "etat": "brouillon-genere",
  "duree_estimee_s": 460.0,
  "personnages_secondaires": {
-  "Claire": "infirmiere-pied",
+  "Vanele": "infirmiere-pied",
   "Mama Ngo": "voisine-ainee-pied"
  },
  "pages": [
   {
    "type": "accroche",
-   "decor": "At Mokolo market in Yaoundé, Claire is shopping at Mama Ngo's stall.",
+   "decor": "At Mokolo market in Yaoundé, Vanele is shopping at Mama Ngo's stall.",
    "lignes": [
     {
      "qui": "john",
@@ -597,14 +597,14 @@
   },
   {
    "type": "dialogue",
-   "decor": "At Mokolo market in Yaoundé, Claire is shopping at Mama Ngo's stall.",
+   "decor": "At Mokolo market in Yaoundé, Vanele is shopping at Mama Ngo's stall.",
    "personnages": {
-    "Claire": "infirmiere-pied",
+    "Vanele": "infirmiere-pied",
     "Mama Ngo": "voisine-ainee-pied"
    },
    "lignes": [
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Good morning! How much are the mangoes?",
      "pose": "neutre",
      "duree": 3.0,
@@ -618,7 +618,7 @@
      "note": "each = for one."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "OK. I'd like six, please. And how much is a kilo of tomatoes?",
      "pose": "neutre",
      "duree": 5.6,
@@ -632,7 +632,7 @@
      "note": "kilos = countable."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Just one. And some rice, please.",
      "pose": "neutre",
      "duree": 2.6,
@@ -646,7 +646,7 @@
      "note": "how much + uncountable."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Two kilos. So, how much is that altogether?",
      "pose": "neutre",
      "duree": 3.4,
@@ -660,7 +660,7 @@
      "note": "A big number."
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Here you are. Thank you!",
      "pose": "neutre",
      "duree": 2.1,
@@ -671,7 +671,7 @@
   {
    "type": "shadowing",
    "personnages": {
-    "Claire": "infirmiere-pied",
+    "Vanele": "infirmiere-pied",
     "Mama Ngo": "voisine-ainee-pied"
    },
    "lignes": [
@@ -682,7 +682,7 @@
      "duree": 3.9
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "Good morning! How much are the mangoes?",
      "pose": "neutre",
      "duree": 3.0,
@@ -696,7 +696,7 @@
      "pause": 3.1
     },
     {
-     "qui": "Claire",
+     "qui": "Vanele",
      "dit": "OK. I'd like six, please. And how much is a kilo of tomatoes?",
      "pose": "neutre",
      "duree": 5.6,
