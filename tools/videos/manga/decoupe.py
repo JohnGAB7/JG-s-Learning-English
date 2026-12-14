@@ -13,7 +13,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 from scipy import ndimage
 
 # paper tolerance per sheet (flood tolerance, closed-hole tolerance): lower where white clothes are close to the paper
@@ -192,6 +192,45 @@ def align(ref: np.ndarray, im: np.ndarray, radius: int = 12) -> tuple[int, int]:
     return arg
 
 
+def skin(a: np.ndarray) -> np.ndarray:
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    return (r > 150) & (g > 80) & (g < 185) & (b < 130) & (r - b > 70) & (a[..., 3] > 200)
+
+
+def patch_box(base: np.ndarray, other: np.ndarray, margin: int, min_area: int = 300, eyes: bool = False):
+    """Box around what really changed on the face (skin becoming mouth or eye, or the reverse), ignoring the
+    thin differences of a redrawn outline. Union of the two largest changes (two eyes, or mouth and chin)."""
+    d = np.abs(base[..., :3] - other[..., :3]).sum(2)
+    m = (d > 140) & (skin(base) ^ skin(other))
+    m = ndimage.binary_closing(ndimage.binary_opening(m, iterations=1), iterations=4)
+    lab, _ = ndimage.label(m)
+    found = []
+    for i, sl in enumerate(ndimage.find_objects(lab)):
+        area = int((lab[sl] == i + 1).sum())
+        if area >= min_area:
+            found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+    if eyes:
+        # On a small (full-length) figure an eye can stay under min_area: keep every change of at least a quarter of
+        # the largest one lying at the same height (the other eye), never an earring or the mouth below.
+        for i, sl in enumerate(ndimage.find_objects(lab)):
+            area = int((lab[sl] == i + 1).sum())
+            if 40 <= area < min_area:
+                found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+        found = sorted(found, reverse=True)
+        if found:
+            big = found[0]
+            top, bottom = big[1][1], big[1][3]
+            found = [f for f in found if f[0] >= big[0] / 4 and top - 10 <= (f[1][1] + f[1][3]) / 2 <= bottom + 10][:2]
+    found = sorted(found, reverse=True)[:2]
+    if not found:
+        return None
+    x0 = min(b[0] for _, b in found) - margin
+    y0 = min(b[1] for _, b in found) - margin
+    x1 = max(b[2] for _, b in found) + margin
+    y1 = max(b[3] for _, b in found) + margin
+    return (max(0, x0), max(0, y0), min(base.shape[1] - 1, x1), min(base.shape[0] - 1, y1))
+
+
 def expressions() -> None:
     for plate in sorted((FOLDER / "sources").glob("expressions-*.png")):
         name = plate.stem[len("expressions-"):]
@@ -209,14 +248,29 @@ def expressions() -> None:
             c.alpha_composite(im, ((W - im.width) // 2, H - im.height))
             canvases.append(c)
         ref = np.asarray(canvases[0])[..., 3].astype(np.float32) / 255
-        for c, state in zip(canvases, STATES):
-            if state:
-                dx, dy = align(ref, np.asarray(c)[..., 3].astype(np.float32) / 255)
-                c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-                c2.paste(c, (dx, dy), c)
-                c = c2
-            c.save(FOLDER / (f"{name}--{state}.png" if state else f"{name}.png"), optimize=True)
-            print(name, state or "base")
+        aligned = [canvases[0]]
+        for c in canvases[1:]:
+            dx, dy = align(ref, np.asarray(c)[..., 3].astype(np.float32) / 255)
+            c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            c2.paste(c, (dx, dy), c)
+            aligned.append(c2)
+        # An AI redraw is never identical to the pixel: swapping the whole drawing would make hair and clothes
+        # shimmer. Only the mouth (from the "a" state) and the eyes (from the closed-eyes state) are taken from
+        # the variants and laid on the first drawing, with soft edges.
+        base = np.asarray(aligned[0]).astype(int)
+        mouth = patch_box(base, np.asarray(aligned[2]).astype(int), 10)
+        eyes = patch_box(base, np.asarray(aligned[3]).astype(int), 8, eyes=True)
+        aligned[0].save(FOLDER / f"{name}.png", optimize=True)
+        for c, state, box in zip(aligned[1:], STATES[1:], (mouth, mouth, eyes)):
+            if box is None:
+                raise SystemExit(f"{plate.name}: no {state} change found on the face; check the plate")
+            mask = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(mask).rectangle(box, fill=255)
+            mask = mask.filter(ImageFilter.GaussianBlur(4))
+            out = aligned[0].copy()
+            out.paste(c, (0, 0), mask)
+            out.save(FOLDER / f"{name}--{state}.png", optimize=True)
+            print(name, state, box)
 
 
 if __name__ == "__main__":
