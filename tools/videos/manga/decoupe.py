@@ -15,15 +15,52 @@ import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage
 
+# paper tolerance per sheet (flood tolerance, closed-hole tolerance): lower where white clothes are close to the paper
+TOLERANCES = {"planche-scientifique": (12, 2), "planche-polyvalente": (30, 8)}
+
 ROOT = Path(__file__).resolve().parents[3]
 FOLDER = ROOT / "assets/personnages/manga"
 
-# sheet -> sprite names, in reading order (rows top to bottom, then left to right)
+# sheet -> sprite names in reading order (poses found automatically), or (name, box) pairs when poses touch
 SHEETS = {
     "planche-john-anglais": [
         "john-neutre", "john-surprise", "john-rire", "john-gene", "john-determine",
         "john-reflechi", "john-explique", "john-montre", "john-pouce", "john-ecoute",
         "john-salue", "john-presente",
+    ],
+    # JG, 2026-12-14: English presenter (teal shirt), same face as the scientist sheet
+    "planche-presentatrice": [
+        ("presentatrice-pied", (20, 5, 300, 1020)), ("presentatrice-neutre", (332, 10, 594, 337)),
+        ("presentatrice-rire", (617, 20, 869, 337)), ("presentatrice-reflechie", (897, 20, 1146, 337)),
+        ("presentatrice-surprise", (1146, 20, 1407, 337)), ("presentatrice-presente", (311, 342, 660, 676)),
+        ("presentatrice-montre", (665, 345, 941, 676)), ("presentatrice-livre", (991, 341, 1281, 676)),
+        ("presentatrice-ecoute", (316, 692, 600, 1022)), ("presentatrice-ecrit", (610, 679, 930, 1022)),
+        ("presentatrice-pouce", (950, 684, 1270, 1022)),
+        ("objet-livre-ouvert", (1298, 405, 1535, 566)), ("objet-fiches", (1321, 576, 1516, 738)),
+        ("objet-carnet-bleu", (1305, 742, 1490, 932)),
+    ],
+    # JG, 2026-12-14: scientist in a lab coat (same face as the presenter)
+    "planche-scientifique": [
+        ("scientifique-pied", (16, 17, 295, 1004)), ("scientifique-neutre", (299, 47, 604, 450)),
+        ("scientifique-rire", (604, 47, 900, 450)), ("scientifique-reflechie", (902, 60, 1214, 449)),
+        ("scientifique-presente", (268, 478, 615, 957)), ("scientifique-carnet", (615, 478, 900, 957)),
+        ("scientifique-fiole", (900, 488, 1250, 957)),
+        ("objet-becher", (1214, 149, 1338, 306)), ("objet-tubes", (1351, 124, 1520, 309)),
+        ("objet-ballon", (1302, 323, 1441, 524)), ("objet-molecule", (1258, 536, 1510, 706)),
+        ("objet-chaine", (1252, 790, 1531, 888)),
+    ],
+    # JG, 2026-12-14: versatile woman in a yellow cardigan (student, shop, interview, microphone)
+    "planche-polyvalente": [
+        ("polyvalente-pied", (2, 15, 288, 1076)), ("polyvalente-etudiante", (288, 15, 530, 380)),
+        ("polyvalente-commercante", (530, 18, 829, 377)), ("polyvalente-entretien", (828, 36, 1150, 377)),
+        ("polyvalente-micro", (1172, 18, 1428, 380)), ("polyvalente-explique", (266, 387, 555, 693)),
+        ("polyvalente-reflechie", (555, 390, 770, 693)), ("polyvalente-surprise", (770, 389, 996, 692)),
+        ("polyvalente-rire", (996, 395, 1218, 692)), ("polyvalente-inquiete", (256, 712, 470, 1037)),
+        ("polyvalente-pouce", (474, 719, 706, 1037)), ("polyvalente-montre", (706, 713, 960, 1037)),
+        ("polyvalente-salue", (960, 710, 1229, 1037)),
+        ("objet-carnet-stylo", (1232, 408, 1370, 555)), ("objet-stylo", (1368, 417, 1428, 555)),
+        ("objet-telephone", (1235, 565, 1329, 692)), ("objet-sac-courses", (1311, 566, 1447, 750)),
+        ("objet-dossier", (1241, 752, 1423, 881)), ("objet-micro", (1257, 882, 1389, 1064)),
     ],
 }
 
@@ -52,7 +89,7 @@ def poses(a: np.ndarray, paper: np.ndarray, tol: int = 30, min_area: int = 20000
     return [b for _, r in rows for b in sorted(r)]
 
 
-def cut(src: Image.Image, box: tuple, paper: np.ndarray, tol: int = 30, hole_tol: int = 12, hole_min: int = 400, debris: int = 150) -> Image.Image:
+def cut(src: Image.Image, box: tuple, paper: np.ndarray, largest_only: bool = False, tol: int = 30, hole_tol: int = 12, hole_min: int = 400, debris: int = 150) -> Image.Image:
     x0, y0, x1, y1 = box
     ink_rows = np.nonzero((np.abs(np.array(src.crop(box).convert("RGB")).astype(int) - paper).sum(2) > tol).any(1))[0]
     y1 = y0 + int(ink_rows.max()) + 1                                # cut exactly at the drawing's lowest line
@@ -79,7 +116,10 @@ def cut(src: Image.Image, box: tuple, paper: np.ndarray, tol: int = 30, hole_tol
     lab_o, n = ndimage.label(solid)
     if n > 1:
         sizes = ndimage.sum(np.ones_like(lab_o), lab_o, range(1, n + 1))
-        solid = np.isin(lab_o, [i + 1 for i, s in enumerate(sizes) if s >= debris])
+        if largest_only:                # hand-drawn box: drop the edges of neighbouring poses
+            solid = lab_o == int(np.argmax(sizes)) + 1
+        else:
+            solid = np.isin(lab_o, [i + 1 for i, s in enumerate(sizes) if s >= debris])
     solid[-4:] = solid[-5] & (np.abs(a[-4:] - paper).sum(2) > tol).any(0) | solid[-5]   # undo the barrier
     alpha = Image.fromarray((solid * 255).astype(np.uint8)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.7))
     im = src.crop(box).convert("RGBA")
@@ -92,11 +132,16 @@ def main() -> None:
         src = Image.open(FOLDER / "sources" / f"{sheet}.png").convert("RGB")
         a = np.array(src).astype(int)
         paper = background(a)
-        boxes = poses(a, paper)
-        if len(boxes) != len(names):
-            raise SystemExit(f"{sheet}: {len(boxes)} poses found, {len(names)} names expected")
-        for name, box in zip(names, boxes):
-            cut(src, box, paper).save(FOLDER / f"{name}.png", optimize=True)
+        if isinstance(names[0], tuple):
+            items, manual = names, True
+        else:
+            boxes = poses(a, paper)
+            if len(boxes) != len(names):
+                raise SystemExit(f"{sheet}: {len(boxes)} poses found, {len(names)} names expected")
+            items, manual = list(zip(names, boxes)), False
+        for name, box in items:
+            tol, hole_tol = TOLERANCES.get(sheet, (30, 12))
+            cut(src, box, paper, largest_only=manual, tol=tol, hole_tol=hole_tol).save(FOLDER / f"{name}.png", optimize=True)
             print(f"{name}.png  {box}")
 
 
