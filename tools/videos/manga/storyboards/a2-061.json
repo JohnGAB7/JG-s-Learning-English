@@ -1,0 +1,893 @@
+{
+ "id": "a2-061",
+ "niveau": "A2",
+ "numero": 61,
+ "titre": "Adverbs of manner (-ly)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 498.0,
+ "personnages_secondaires": {
+  "Instructor": "?",
+  "Kevin": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "After a driving lesson in Namur, an instructor talks to her student.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "He speaks well English.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Adverbs of manner (-ly).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: He speaks English well.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Adverbs of manner (-ly)",
+    "niveau": "A2",
+    "numero": 61
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An adjective describes a noun (a slow car, she is careful). An adverb of manner describes a verb: the way someone does the action (the car moves slowly, she drives carefully).",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: adjective + ly → adverb (slowly, carefully, easily, gently), good → well, fast, hard, late, early = same form, verb + object + adverb.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Here is the rule: adjective + ly → adverb (slowly, carefully, easily, gently) · good → well · fast, hard, late, early = same form · verb + object + adverb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "adjective + ly → adverb (slowly, carefully, easily, gently) · good → well · fast, hard, late, early = same form · verb + object + adverb",
+    "titre": "Adjective or adverb?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "quick → quickly, bad → badly, careful → carefully, polite → politely easy → easily, happy → happily, angry → angrily gentle → gently, simple → simply, possible → possibly, terrible → terribly fantastic → fantastically, automatic → automatically (exception: public → publicly) full → fully, dull → dully",
+     "pose": "montre",
+     "duree": 21.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Adjective ending",
+     "Rule",
+     "Examples"
+    ],
+    "lignes": [
+     [
+      "most adjectives",
+      "+ ly",
+      "quick → quickly, bad → badly, careful → carefully, polite → politely"
+     ],
+     [
+      "consonant + y",
+      "y → ily",
+      "easy → easily, happy → happily, angry → angrily"
+     ],
+     [
+      "-le (after a consonant)",
+      "e → y",
+      "gentle → gently, simple → simply, possible → possibly, terrible → terribly"
+     ],
+     [
+      "-ic",
+      "+ ally",
+      "fantastic → fantastically, automatic → automatically (exception: public → publicly)"
+     ],
+     [
+      "-ll",
+      "+ y",
+      "full → fully, dull → dully"
+     ],
+     [
+      "-ue",
+      "remove the e",
+      "true → truly"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Usually, add -ly to the adjective: slow → slowly, careful → carefully (double l, because careful already ends in l), quick → quickly.",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Some endings change the spelling.",
+     "pose": "explique",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "titre": "Forming the adverb: spelling rules",
+    "tableau": {
+     "entetes": [
+      "Adjective ending",
+      "Rule",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "most adjectives",
+       "+ ly",
+       "quick → quickly, bad → badly, careful → carefully, polite → politely"
+      ],
+      [
+       "consonant + y",
+       "y → ily",
+       "easy → easily, happy → happily, angry → angrily"
+      ],
+      [
+       "-le (after a consonant)",
+       "e → y",
+       "gentle → gently, simple → simply, possible → possibly, terrible → terribly"
+      ],
+      [
+       "-ic",
+       "+ ally",
+       "fantastic → fantastically, automatic → automatically (exception: public → publicly)"
+      ],
+      [
+       "-ll",
+       "+ y",
+       "full → fully, dull → dully"
+      ],
+      [
+       "-ue",
+       "remove the e",
+       "true → truly"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The adverb of “good” is “well”: She's a good cook. She cooks well. This is the most common irregular adverb, and the one learners forget most.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Some adverbs have the same form as the adjective: fast (a fast car or he drives fast), hard (hard work or she works hard), late (a late train or I arrived late), early (an early flight or we left early), straight (go straight on). Never say “fastly”.",
+     "pose": "explique",
+     "duree": 20.1,
+     "ecrit": "Some adverbs have the same form as the adjective: fast (a fast car / he drives fast), hard (hard work / she works hard), late (a late train / I arrived late), early (an early flight / we left early), straight (go straight on). Never say “fastly”."
+    },
+    {
+     "qui": "john",
+     "dit": "Adjectives that already end in -ly (friendly, lovely, lonely, silly, ugly) have no adverb. Say “in a friendly way”: She smiled in a friendly way.",
+     "pose": "reflechi",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Irregular adverbs and false friends",
+    "tableau": {
+     "entetes": [
+      "Adjective",
+      "Adverb",
+      "Trap"
+     ],
+     "lignes": [
+      [
+       "good",
+       "well",
+       "“goodly” doesn't exist"
+      ],
+      [
+       "fast",
+       "fast",
+       "“fastly” doesn't exist"
+      ],
+      [
+       "hard (difficult, with effort)",
+       "hard (with effort)",
+       "hardly = almost not"
+      ],
+      [
+       "late (not on time)",
+       "late (not on time)",
+       "lately = recently"
+      ],
+      [
+       "early",
+       "early",
+       "same form"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An adverb of manner goes after the verb, or after the object if there is one. Golden rule: NEVER put it between the verb and its object. Say: He speaks English well (not “He speaks well English”).",
+     "pose": "explique",
+     "duree": 15.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "For emphasis, some adverbs can go before the verb: She quickly closed the door. But “well” and the adverbs with the same form as the adjective (fast, hard) always go after.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Position of adverbs of manner",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "verb + adverb",
+       "She runs fast."
+      ],
+      [
+       "verb + object + adverb",
+       "She plays the piano beautifully."
+      ],
+      [
+       "adverb + verb (emphasis)",
+       "He slowly opened the letter."
+      ],
+      [
+       "❌ verb + adverb + object",
+       "❌ She plays beautifully the piano."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After be, look, feel, sound, smell, taste, seem, become and get, use an ADJECTIVE, not an adverb: you describe the subject, not an action. You look tired. This soup tastes good. The idea sounds great.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare: She looks happy (her appearance: adjective) or She looked at me happily (the action of looking: adverb).",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Compare: She looks happy (her appearance: adjective) / She looked at me happily (the action of looking: adverb)."
+    }
+   ],
+   "ecran": {
+    "titre": "Look, feel, sound… + adjective",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's a quiet person. She speaks quietly.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "quiet → quietly.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "She's a quiet person. She speaks quietly.",
+    "note": "quiet → quietly."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The test was easy. I passed it easily.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "easy → easily.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The test was easy. I passed it easily.",
+    "note": "easy → easily."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He's a bad singer. He sings badly.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "bad → badly.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "He's a bad singer. He sings badly.",
+    "note": "bad → badly."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -ly ending is weak:. The stress stays on the same syllable as the adjective: CAREful → CAREfully.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "The -ly ending is weak: /li/. The stress stays on the same syllable as the adjective: CAREful → CAREfully /ˈkeəfəli/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The -ly ending is weak: /li/. The stress stays on the same syllable as the adjective: CAREful → CAREfully /ˈkeəfəli/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“-fully” sounds like, not “full-y”: beautifully.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“-fully” sounds like /fəli/, not “full-y”: beautifully /ˈbjuːtɪfli/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“-fully” sounds like /fəli/, not “full-y”: beautifully /ˈbjuːtɪfli/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“-ically”: you often hear only at the end: fantastically.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "“-ically”: you often hear only /ɪkli/ at the end: fantastically /fænˈtæstɪkli/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“-ically”: you often hear only /ɪkli/ at the end: fantastically /fænˈtæstɪkli/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "carefully. Drive carefully. The road is wet.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "carefully means with attention, to avoid mistakes or danger.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "carefully",
+    "exemple": "Drive carefully. The road is wet.",
+    "sens": "with attention, to avoid mistakes or danger"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "slowly. Can you speak more slowly, please?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "slowly means at a low speed.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "slowly",
+    "exemple": "Can you speak more slowly, please?",
+    "sens": "at a low speed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "quickly. She finished her work quickly.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "quickly means fast, in a short time.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "quickly",
+    "exemple": "She finished her work quickly.",
+    "sens": "fast, in a short time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "well. He plays the guitar well.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "well means in a good way.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "well",
+    "exemple": "He plays the guitar well.",
+    "sens": "in a good way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "badly. I slept badly last night.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "badly means in a bad way.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "badly",
+    "exemple": "I slept badly last night.",
+    "sens": "in a bad way"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He speaks well English.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He speaks English well.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't separate the verb and its object.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "He speaks well English.",
+    "juste": "He speaks English well.",
+    "pourquoi": "Don't separate the verb and its object."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She sings very good.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She sings very well.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The adverb of good is well.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "She sings very good.",
+    "juste": "She sings very well.",
+    "pourquoi": "The adverb of good is well."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He drives fastly.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He drives fast.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fast is the same as an adjective and an adverb.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "He drives fastly.",
+    "juste": "He drives fast.",
+    "pourquoi": "Fast is the same as an adjective and an adverb."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "After a driving lesson in Namur, an instructor talks to her student.",
+   "personnages": {
+    "Instructor": "?",
+    "Kevin": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Instructor",
+     "dit": "Well done, Kevin. You drove very carefully today.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "carefully: how he drove."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Thanks! But I parked the car badly, didn't I?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "verb + object + adverb."
+    },
+    {
+     "qui": "Instructor",
+     "dit": "A little. You need to turn the wheel more slowly. And you sometimes brake too hard.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "more slowly; hard = adverb."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "I know. I get nervous when cars drive fast behind me.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "get + adjective; drive fast."
+    },
+    {
+     "qui": "Instructor",
+     "dit": "That's normal. Just breathe deeply and stay calm.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "stay + adjective (calm)."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Do you think I'm ready for the test?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A question."
+    },
+    {
+     "qui": "Instructor",
+     "dit": "Almost. You learn quickly and you listen well. Two more lessons, and you'll pass easily.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "quickly, well, easily."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "That sounds great! See you on Thursday.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "sound + adjective."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Instructor",
+     "dit": "Well done, Kevin. You drove very carefully today.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Thanks! But I parked the car badly, didn't I?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Instructor",
+     "dit": "A little. You need to turn the wheel more slowly. And you sometimes brake too hard.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Kevin",
+     "dit": "I know. I get nervous when cars drive fast behind me.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the adverb of the adjective.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "slow",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: slowly.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "slow",
+    "reponse": "slowly",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the adverb of the adjective.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "happy",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: happily.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "happy",
+    "reponse": "happily",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the adverb of the adjective.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "gentle",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: gently.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "gentle",
+    "reponse": "gently",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Adjective + ly → adverb; easy → easily, gentle → gently, fantastic → fantastically.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "good → well; fast, hard, late, early: same form. hardly = almost not, lately = recently.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Position: verb + object + adverb (She speaks English well).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "After be, look, feel, sound, smell, taste, seem: adjective (You look tired).",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Adjective + ly → adverb; easy → easily, gentle → gently, fantastic → fantastically.",
+     "good → well; fast, hard, late, early: same form. hardly = almost not, lately = recently.",
+     "Position: verb + object + adverb (She speaks English well).",
+     "After be, look, feel, sound, smell, taste, seem: adjective (You look tired)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-061/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-061/"
+}
