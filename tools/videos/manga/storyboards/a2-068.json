@@ -4,10 +4,10 @@
  "numero": 68,
  "titre": "Subject questions (Who called?)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 485.0,
+ "duree_estimee_s": 494.0,
  "personnages_secondaires": {
-  "Lucas": "?",
-  "Yasmine": "?"
+  "Yasmine": "cliente-pied",
+  "Lucas": "voisin-chemise-jaune-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Compare: Anna called Marc. If you don't know the person who called (the subject), you ask: Who called Marc? → Anna. If you don't know the person who received the call (the object), you ask: Who did Anna call? → Marc.",
+     "dit": "Compare: Anna called Marc. If you don't know the person who called (the subject), you ask: Who called Marc?, so Anna. If you don't know the person who received the call (the object), you ask: Who did Anna call?, so Marc.",
      "pose": "presente",
-     "duree": 17.6
+     "duree": 17.6,
+     "ecrit": "Compare: Anna called Marc. If you don't know the person who called (the subject), you ask: Who called Marc? → Anna. If you don't know the person who received the call (the object), you ask: Who did Anna call? → Marc."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Subject question: Who or What or Which + noun or How many + noun + verb (no auxiliary), Who called?, Object question: Who + did + subject + base form?, Who did you call?.",
+     "dit": "Look at the board. Subject question: Who or What or Which plus noun or How many plus noun plus verb (no auxiliary), Who called?, Object question: Who plus did plus subject plus base form?, Who did you call?",
      "pose": "explique",
      "duree": 17.6,
-     "ecrit": "Here is the rule: Subject question: Who / What / Which + noun / How many + noun + verb (no auxiliary) · Who called? · Object question: Who + did + subject + base form? · Who did you call?."
+     "ecrit": "Look at the board. Subject question: Who / What / Which + noun / How many + noun + verb (no auxiliary) · Who called? · Object question: Who + did + subject + base form? · Who did you call?"
     }
    ],
    "ecran": {
@@ -77,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Who did Anna call? → Marc. Who does Tom love? → Léa. What did the dog eat? → My sandwich.",
+     "dit": "Who did Anna call?, so Marc. Who does Tom love?, so Léa. What did the dog eat?, so My sandwich.",
      "pose": "montre",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "Who did Anna call? → Marc. Who does Tom love? → Léa. What did the dog eat? → My sandwich."
     }
    ],
    "ecran": {
@@ -157,9 +159,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The short answer uses the subject + the auxiliary for the tense: Who called? — Anna did. Who lives here? — My aunt does. Who is ready? — I am.",
+     "dit": "The short answer uses the subject plus the auxiliary for the tense: Who called? — Anna did. Who lives here? — My aunt does. Who is ready? — I am.",
      "pose": "explique",
-     "duree": 12.9
+     "duree": 12.9,
+     "ecrit": "The short answer uses the subject + the auxiliary for the tense: Who called? — Anna did. Who lives here? — My aunt does. Who is ready? — I am."
     },
     {
      "qui": "marvette",
@@ -205,9 +208,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Someone called you: who = subject.",
+     "dit": "Someone called you: who means subject.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Someone called you: who = subject."
     }
    ],
    "ecran": {
@@ -226,9 +230,10 @@
     },
     {
      "qui": "john",
-     "dit": "You called someone: who = object.",
+     "dit": "You called someone: who means object.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "You called someone: who = object."
     }
    ],
    "ecran": {
@@ -305,7 +310,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "happened: the -ed ending is, not.",
+     "dit": "happened: the -ed ending is a d sound, not.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "happened /ˈhæpənd/: the -ed ending is /d/, not /ɪd/."
@@ -510,7 +515,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Who + he or she or it form of the verb.",
+     "dit": "Who plus he or she or it form of the verb.",
      "pose": "presente",
      "duree": 4.7,
      "ecrit": "Who + he / she / it form of the verb."
@@ -527,8 +532,8 @@
    "type": "dialogue",
    "decor": "In a shared flat in Brussels, Yasmine comes home from work and finds the kitchen in a mess.",
    "personnages": {
-    "Lucas": "?",
-    "Yasmine": "?"
+    "Yasmine": "cliente-pied",
+    "Lucas": "voisin-chemise-jaune-pied"
    },
    "lignes": [
     {
@@ -605,6 +610,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Yasmine": "cliente-pied",
+    "Lucas": "voisin-chemise-jaune-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -647,6 +656,12 @@
    "consigne": "Read the sentence, then ask two questions with who: one about the subject and one about the object.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Read the sentence, then ask two questions with who: one about the subject and one about the object.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
      "qui": "john",
      "dit": "Paul helped Awa.",
      "pose": "reflechi",
@@ -680,7 +695,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Who phoned the doctor? or Who did your mother phone?.",
+     "dit": "The answer is: Who phoned the doctor? or Who did your mother phone?",
      "pose": "pouce",
      "duree": 5.6,
      "ecrit": "The answer is: Who phoned the doctor? / Who did your mother phone?."
@@ -705,7 +720,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Who loves Karim? or Who does Sara love?.",
+     "dit": "The answer is: Who loves Karim? or Who does Sara love?",
      "pose": "pouce",
      "duree": 4.7,
      "ecrit": "The answer is: Who loves Karim? / Who does Sara love?."
@@ -722,14 +737,14 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Subject question: Who or What + verb, no do or does or did (Who called? What happened?).",
+     "dit": "Subject question: Who or What plus verb, no do or does or did (Who called? What happened?).",
      "pose": "presente",
      "duree": 7.3,
      "ecrit": "Subject question: Who / What + verb, no do / does / did (Who called? What happened?)."
     },
     {
      "qui": "marvette",
-     "dit": "Object question: Who or What + did + subject + base form (Who did you call?).",
+     "dit": "Object question: Who or What plus did plus subject plus base form (Who did you call?).",
      "pose": "presente",
      "duree": 6.9,
      "ecrit": "Object question: Who / What + did + subject + base form (Who did you call?)."
@@ -742,7 +757,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Which or Whose or How many + noun can be subjects: How many people came?",
+     "dit": "Which or Whose or How many plus noun can be subjects: How many people came?",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "Which / Whose / How many + noun can be subjects: How many people came?"
@@ -763,7 +778,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

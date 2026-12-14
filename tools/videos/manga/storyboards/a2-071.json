@@ -4,10 +4,10 @@
  "numero": 71,
  "titre": "Prepositions of movement",
  "etat": "brouillon-genere",
- "duree_estimee_s": 503.0,
+ "duree_estimee_s": 508.0,
  "personnages_secondaires": {
-  "Aïcha": "?",
-  "Local": "?"
+  "Aïcha": "responsable-pied",
+  "Local": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: go to or come from, into ↔ out of, onto ↔ off, across (surface), through (space), along, past, over or under, up or down, around, verb of manner + preposition (run into, swim across), go home (no to).",
+     "dit": "Look at the board. go to or come from, into ↔ out of, onto ↔ off, across (surface), through (space), along, past, over or under, up or down, around, verb of manner plus preposition (run into, swim across), go home (no to).",
      "pose": "explique",
      "duree": 22.7,
-     "ecrit": "Here is the rule: go to / come from · into ↔ out of · onto ↔ off · across (surface) · through (space) · along · past · over / under · up / down · around · verb of manner + preposition (run into, swim across) · go home (no to)."
+     "ecrit": "Look at the board. go to / come from · into ↔ out of · onto ↔ off · across (surface) · through (space) · along · past · over / under · up / down · around · verb of manner + preposition (run into, swim across) · go home (no to)."
     }
    ],
    "ecran": {
@@ -118,15 +118,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Into = movement to the inside: She ran into the kitchen. Out of = movement to the outside: He jumped out of the car.",
+     "dit": "Into means movement to the inside: She ran into the kitchen. Out of means movement to the outside: He jumped out of the car.",
      "pose": "explique",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "Into = movement to the inside: She ran into the kitchen. Out of = movement to the outside: He jumped out of the car."
     },
     {
      "qui": "marvette",
-     "dit": "Onto = movement to a surface: The cat jumped onto the table. Off = movement away from a surface: Take your feet off the sofa! The child fell off his bike.",
+     "dit": "Onto means movement to a surface: The cat jumped onto the table. Off means movement away from a surface: Take your feet off the sofa! The child fell off his bike.",
      "pose": "explique",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "Onto = movement to a surface: The cat jumped onto the table. Off = movement away from a surface: Take your feet off the sofa! The child fell off his bike."
     }
    ],
    "ecran": {
@@ -139,15 +141,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Across = from one side to the other of a flat surface: walk across the road, swim across the river. Through = from one end to the other of a space with things all around: walk through the forest, drive through the tunnel.",
+     "dit": "Across means from one side to the other of a flat surface: walk across the road, swim across the river. Through means from one end to the other of a space with things all around: walk through the forest, drive through the tunnel.",
      "pose": "explique",
-     "duree": 18.4
+     "duree": 18.4,
+     "ecrit": "Across = from one side to the other of a flat surface: walk across the road, swim across the river. Through = from one end to the other of a space with things all around: walk through the forest, drive through the tunnel."
     },
     {
      "qui": "marvette",
-     "dit": "Along = following the side of something long: walk along the beach, along the river. Past = going by something without stopping: Go past the bank and turn left.",
+     "dit": "Along means following the side of something long: walk along the beach, along the river. Past means going by something without stopping: Go past the bank and turn left.",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "Along = following the side of something long: walk along the beach, along the river. Past = going by something without stopping: Go past the bank and turn left."
     }
    ],
    "ecran": {
@@ -198,9 +202,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Up = to a higher place: walk up the stairs, climb up the hill. Down = to a lower place: run down the stairs, ski down the mountain.",
+     "dit": "Up means to a higher place: walk up the stairs, climb up the hill. Down means to a lower place: run down the stairs, ski down the mountain.",
      "pose": "explique",
-     "duree": 12.0
+     "duree": 12.0,
+     "ecrit": "Up = to a higher place: walk up the stairs, climb up the hill. Down = to a lower place: run down the stairs, ski down the mountain."
     },
     {
      "qui": "marvette",
@@ -219,9 +224,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Other languages often say: verb of direction + manner (“cross the river swimming”). English says: verb of manner + preposition of direction (swim across the river).",
+     "dit": "Other languages often say: verb of direction plus manner (“cross the river swimming”). English says: verb of manner plus preposition of direction (swim across the river).",
      "pose": "explique",
-     "duree": 11.1
+     "duree": 11.1,
+     "ecrit": "Other languages often say: verb of direction + manner (“cross the river swimming”). English says: verb of manner + preposition of direction (swim across the river)."
     },
     {
      "qui": "marvette",
@@ -303,7 +309,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Prepositions are often weak: to, from. But at the end of a sentence they are strong: Where are you from?.",
+     "dit": "Prepositions are often weak: to, from. But at the end of a sentence they are strong: Where are you from?",
      "pose": "ecoute",
      "duree": 9.9,
      "ecrit": "Prepositions are often weak: to /tə/, from /frəm/. But at the end of a sentence they are strong: Where are you from? /frɒm/."
@@ -570,8 +576,8 @@
    "type": "dialogue",
    "decor": "In Bruges, a tourist, Aïcha, asks a local man the way to the museum.",
    "personnages": {
-    "Aïcha": "?",
-    "Local": "?"
+    "Aïcha": "responsable-pied",
+    "Local": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -641,6 +647,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Aïcha": "responsable-pied",
+    "Local": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -683,8 +693,14 @@
    "consigne": "Complete with into, out of, onto or off.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with into, out of, onto or off.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
      "qui": "john",
-     "dit": "The boy jumped blank the swimming pool.",
+     "dit": "The boy jumped … the swimming pool.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -708,7 +724,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Please take your bag blank the chair. I want to sit down.",
+     "dit": "Please take your bag … the chair. I want to sit down.",
      "pose": "reflechi",
      "duree": 5.1,
      "pause": 5
@@ -732,7 +748,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "She took her keys blank her bag.",
+     "dit": "She took her keys … her bag.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -755,7 +771,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "to = destination, from = start, towards = direction, go home (no to).",
+     "dit": "to means destination, from means start, towards means direction, go home (no to).",
      "pose": "presente",
      "duree": 6.9,
      "ecrit": "to = destination · from = start · towards = direction · go home (no to)."
@@ -776,9 +792,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Verb of manner + preposition: run into, swim across, walk up.",
+     "dit": "Verb of manner plus preposition: run into, swim across, walk up.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "Verb of manner + preposition: run into, swim across, walk up."
     }
    ],
    "ecran": {
@@ -796,7 +813,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

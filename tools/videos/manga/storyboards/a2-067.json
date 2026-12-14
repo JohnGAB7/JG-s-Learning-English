@@ -4,10 +4,10 @@
  "numero": 67,
  "titre": "Past questions (Did…?)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 468.0,
+ "duree_estimee_s": 472.0,
  "personnages_secondaires": {
-  "Grâce": "?",
-  "Patrick": "?"
+  "Grâce": "serveuse-pied",
+  "Patrick": "voisin-chemise-jaune-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "To ask a question in the past simple, put did before the subject, then use the base form of the verb (no -ed, no irregular form): You visited Rome. → Did you visit Rome?",
+     "dit": "To ask a question in the past simple, put did before the subject, then use the base form of the verb (no -ed, no irregular form): You visited Rome., so Did you visit Rome?",
      "pose": "presente",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "To ask a question in the past simple, put did before the subject, then use the base form of the verb (no -ed, no irregular form): You visited Rome. → Did you visit Rome?"
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: (Wh-) + did + subject + base form?, subject + didn't + base form, Yes, I did. or No, I didn't., be: Was or Were + subject…?.",
+     "dit": "Look at the board. (Wh-) plus did plus subject plus base form?, subject plus didn't plus base form, Yes, I did. or No, I didn't., be: Was or Were plus subject…?",
      "pose": "explique",
      "duree": 14.6,
-     "ecrit": "Here is the rule: (Wh-) + did + subject + base form? · subject + didn't + base form · Yes, I did. / No, I didn't. · be: Was / Were + subject…?."
+     "ecrit": "Look at the board. (Wh-) + did + subject + base form? · subject + didn't + base form · Yes, I did. / No, I didn't. · be: Was / Were + subject…?"
     }
    ],
    "ecran": {
@@ -119,9 +120,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Add the question word (see lesson 29) at the start: Wh- + did + subject + base form? Where did you go? What did you eat? When did they arrive?",
+     "dit": "Add the question word (see lesson 29) at the start: Wh- plus did plus subject plus base form? Where did you go? What did you eat? When did they arrive?",
      "pose": "explique",
-     "duree": 12.9
+     "duree": 12.9,
+     "ecrit": "Add the question word (see lesson 29) at the start: Wh- + did + subject + base form? Where did you go? What did you eat? When did they arrive?"
     },
     {
      "qui": "marvette",
@@ -140,9 +142,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Negatives work in the same way: subject + didn't (did not) + base form. I didn't see him. She didn't come.",
+     "dit": "Negatives work in the same way: subject plus didn't (did not) plus base form. I didn't see him. She didn't come.",
      "pose": "explique",
-     "duree": 9.0
+     "duree": 9.0,
+     "ecrit": "Negatives work in the same way: subject + didn't (did not) + base form. I didn't see him. She didn't come."
     },
     {
      "qui": "marvette",
@@ -161,7 +164,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "With be, we do not use did. Just change the order of the subject and was or were (see lesson 39): You were tired. → Were you tired? It was expensive. → Was it expensive?",
+     "dit": "With be, we do not use did. Just change the order of the subject and was or were (see lesson 39): You were tired., so Were you tired? It was expensive., so Was it expensive?",
      "pose": "explique",
      "duree": 15.0,
      "ecrit": "With be, we do not use did. Just change the order of the subject and was / were (see lesson 39): You were tired. → Were you tired? It was expensive. → Was it expensive?"
@@ -291,7 +294,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "did is; in questions it is often weak and joins the pronoun: “Did you” ≈ (“didja”).",
+     "dit": "did is ⟦dɪd⟧; in questions it is often weak and joins the pronoun: “Did you” sounds like ⟦ˈdɪdʒu⟧ (“didja”).",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "did is /dɪd/; in questions it is often weak and joins the pronoun: “Did you” ≈ /ˈdɪdʒu/ (“didja”)."
@@ -556,8 +559,8 @@
    "type": "dialogue",
    "decor": "On Monday morning, in an office in Yaoundé, Grâce asks her colleague Patrick about his weekend.",
    "personnages": {
-    "Grâce": "?",
-    "Patrick": "?"
+    "Grâce": "serveuse-pied",
+    "Patrick": "voisin-chemise-jaune-pied"
    },
    "lignes": [
     {
@@ -627,6 +630,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Grâce": "serveuse-pied",
+    "Patrick": "voisin-chemise-jaune-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -669,6 +676,12 @@
    "consigne": "Change each sentence into a question with did.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Change each sentence into a question with did.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
      "qui": "john",
      "dit": "You watched the match.",
      "pose": "reflechi",
@@ -677,9 +690,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Did you watch the match?.",
+     "dit": "The answer is: Did you watch the match?",
      "pose": "pouce",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "The answer is: Did you watch the match?."
     }
    ],
    "ecran": {
@@ -701,9 +715,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Did she buy a new car?.",
+     "dit": "The answer is: Did she buy a new car?",
      "pose": "pouce",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "The answer is: Did she buy a new car?."
     }
    ],
    "ecran": {
@@ -725,9 +740,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: Did they go to Liège?.",
+     "dit": "The answer is: Did they go to Liège?",
      "pose": "pouce",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "The answer is: Did they go to Liège?."
     }
    ],
    "ecran": {
@@ -741,15 +757,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Questions: (Wh-) + did + subject + base form? (Did you go? Where did you go?)",
+     "dit": "Questions: (Wh-) plus did plus subject plus base form? (Did you go? Where did you go?)",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "Questions: (Wh-) + did + subject + base form? (Did you go? Where did you go?)"
     },
     {
      "qui": "marvette",
-     "dit": "Negatives: didn't + base form (I didn't see).",
+     "dit": "Negatives: didn't plus base form (I didn't see).",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Negatives: didn't + base form (I didn't see)."
     },
     {
      "qui": "marvette",
@@ -781,7 +799,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

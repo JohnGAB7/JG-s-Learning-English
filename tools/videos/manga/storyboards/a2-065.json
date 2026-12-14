@@ -4,11 +4,11 @@
  "numero": 65,
  "titre": "Both, either, neither",
  "etat": "brouillon-genere",
- "duree_estimee_s": 529.0,
+ "duree_estimee_s": 532.0,
  "personnages_secondaires": {
-  "Agent": "?",
-  "Chloé": "?",
-  "Hugo": "?"
+  "Agent": "responsable-pied",
+  "Chloé": "cliente-pied",
+  "Hugo": "etudiant-pied"
  },
  "pages": [
   {
@@ -54,16 +54,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Both = the two (this one AND that one). Either = one or the other, it doesn't matter which. Neither = not this one and not that one.",
+     "dit": "Both means the two (this one AND that one). Either means one or the other, it doesn't matter which. Neither means not this one and not that one.",
      "pose": "presente",
-     "duree": 12.0
+     "duree": 12.0,
+     "ecrit": "Both = the two (this one AND that one). Either = one or the other, it doesn't matter which. Neither = not this one and not that one."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: both + plural noun, either or neither + singular noun, both or either or neither of + thethem, both A and B, either A or B, neither A nor B (positive verb).",
+     "dit": "Look at the board. both plus plural noun, either or neither plus singular noun, both or either or neither of plus thethem, both A and B, either A or B, neither A nor B (positive verb).",
      "pose": "explique",
      "duree": 17.6,
-     "ecrit": "Here is the rule: both + plural noun · either / neither + singular noun · both / either / neither of + the/my/them · both A and B · either A or B · neither A nor B (positive verb)."
+     "ecrit": "Look at the board. both + plural noun · either / neither + singular noun · both / either / neither of + the/my/them · both A and B · either A or B · neither A nor B (positive verb)."
     }
    ],
    "ecran": {
@@ -125,9 +126,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "With both, of is optional before a noun: both my brothers = both of my brothers. But it is necessary before a pronoun: both of them (never “both them”).",
+     "dit": "With both, of is optional before a noun: both my brothers means both of my brothers. But it is necessary before a pronoun: both of them (never “both them”).",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "With both, of is optional before a noun: both my brothers = both of my brothers. But it is necessary before a pronoun: both of them (never “both them”)."
     }
    ],
    "ecran": {
@@ -146,9 +148,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "At the end of a sentence, after an object pronoun: I love them both (= I love both of them).",
+     "dit": "At the end of a sentence, after an object pronoun: I love them both ( means I love both of them).",
      "pose": "explique",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "At the end of a sentence, after an object pronoun: I love them both (= I love both of them)."
     }
    ],
    "ecran": {
@@ -167,9 +170,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Neither … nor is already negative, so the verb stays positive: Neither Paul nor Ana eats meat (not “doesn't eat”). With a negative verb, use either … or: He doesn't eat either meat or fish (= He eats neither meat nor fish).",
+     "dit": "Neither … nor is already negative, so the verb stays positive: Neither Paul nor Ana eats meat (not “doesn't eat”). With a negative verb, use either … or: He doesn't eat either meat or fish ( means He eats neither meat nor fish).",
      "pose": "explique",
-     "duree": 18.0
+     "duree": 18.0,
+     "ecrit": "Neither … nor is already negative, so the verb stays positive: Neither Paul nor Ana eats meat (not “doesn't eat”). With a negative verb, use either … or: He doesn't eat either meat or fish (= He eats neither meat nor fish)."
     }
    ],
    "ecran": {
@@ -182,9 +186,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To say “not one of the two”, use neither: Neither of them came. “Both of them didn't come” sounds strange and is not clear. In the same way, after not, use either: I don't like either of them (= I like neither of them).",
+     "dit": "To say “not one of the two”, use neither: Neither of them came. “Both of them didn't come” sounds strange and is not clear. In the same way, after not, use either: I don't like either of them ( means I like neither of them).",
      "pose": "explique",
-     "duree": 18.9
+     "duree": 18.9,
+     "ecrit": "To say “not one of the two”, use neither: Neither of them came. “Both of them didn't come” sounds strange and is not clear. In the same way, after not, use either: I don't like either of them (= I like neither of them)."
     },
     {
      "qui": "marvette",
@@ -534,9 +539,9 @@
    "type": "dialogue",
    "decor": "In a travel agency in Liège, Chloé and her husband cannot choose between two trips.",
    "personnages": {
-    "Agent": "?",
-    "Chloé": "?",
-    "Hugo": "?"
+    "Agent": "responsable-pied",
+    "Chloé": "cliente-pied",
+    "Hugo": "etudiant-pied"
    },
    "lignes": [
     {
@@ -606,6 +611,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Chloé": "cliente-pied",
+    "Hugo": "etudiant-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -648,8 +658,14 @@
    "consigne": "Complete with both, either or neither.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with both, either or neither.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "blank my parents are from Bafoussam. (my father and my mother)",
+     "dit": "… my parents are from Bafoussam. (my father and my mother)",
      "pose": "reflechi",
      "duree": 4.7,
      "pause": 5
@@ -673,7 +689,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "You can come on Friday or Saturday. blank day is OK for me.",
+     "dit": "You can come on Friday or Saturday. … day is OK for me.",
      "pose": "reflechi",
      "duree": 5.6,
      "pause": 5
@@ -697,7 +713,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank shop was open, so we went home. (not one of the two)",
+     "dit": "… shop was open, so we went home. (not one of the two)",
      "pose": "reflechi",
      "duree": 5.6,
      "pause": 5
@@ -726,14 +742,14 @@
     },
     {
      "qui": "marvette",
-     "dit": "Both + plural noun; either or neither + singular noun; with of + thethem, plural noun.",
+     "dit": "Both plus plural noun; either or neither plus singular noun; with of plus thethem, plural noun.",
      "pose": "presente",
      "duree": 6.9,
      "ecrit": "Both + plural noun; either / neither + singular noun; with of + the/my/them, plural noun."
     },
     {
      "qui": "marvette",
-     "dit": "Never “the both”; both of + pronoun (both of them); position: We both like… or They are both…",
+     "dit": "Never “the both”; both of plus pronoun (both of them); position: We both like… or They are both…",
      "pose": "presente",
      "duree": 7.7,
      "ecrit": "Never “the both”; both of + pronoun (both of them); position: We both like… / They are both…"
@@ -760,7 +776,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

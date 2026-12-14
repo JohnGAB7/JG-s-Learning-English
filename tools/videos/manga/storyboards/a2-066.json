@@ -4,10 +4,10 @@
  "numero": 66,
  "titre": "As … as: comparing equal things",
  "etat": "brouillon-genere",
- "duree_estimee_s": 541.0,
+ "duree_estimee_s": 547.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Samuel": "?"
+  "Inès": "cliente-pied",
+  "Samuel": "voisin-chemise-jaune-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: as + adjective or adverb + as, not as … as = less … than, as much or as many + noun + as, the same (+ noun) as, similar to, different from.",
+     "dit": "Look at the board. as plus adjective or adverb plus as, not as … as means less … than, as much or as many plus noun plus as, the same ( plus noun) as, similar to, different from.",
      "pose": "explique",
      "duree": 18.0,
-     "ecrit": "Here is the rule: as + adjective / adverb + as · not as … as = less … than · as much / as many + noun + as · the same (+ noun) as · similar to · different from."
+     "ecrit": "Look at the board. as + adjective / adverb + as · not as … as = less … than · as much / as many + noun + as · the same (+ noun) as · similar to · different from."
     }
    ],
    "ecran": {
@@ -166,9 +166,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To compare quantities: as much + uncountable noun + as, as many + plural countable noun + as (see lesson 58). I don't earn as much money as you. She has as many books as a library!",
+     "dit": "To compare quantities: as much plus uncountable noun plus as, as many plus plural countable noun plus as (see lesson 58). I don't earn as much money as you. She has as many books as a library!",
      "pose": "explique",
-     "duree": 15.9
+     "duree": 15.9,
+     "ecrit": "To compare quantities: as much + uncountable noun + as, as many + plural countable noun + as (see lesson 58). I don't earn as much money as you. She has as many books as a library!"
     },
     {
      "qui": "marvette",
@@ -193,9 +194,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The same + noun + as: She has the same shoes as me.",
+     "dit": "The same plus noun plus as: She has the same shoes as me.",
      "pose": "explique",
-     "duree": 5.6
+     "duree": 5.6,
+     "ecrit": "The same + noun + as: She has the same shoes as me."
     }
    ],
    "ecran": {
@@ -235,9 +237,10 @@
     },
     {
      "qui": "john",
-     "dit": "as + a full clause.",
+     "dit": "as plus a full clause.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "as + a full clause."
     }
    ],
    "ecran": {
@@ -256,9 +259,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "as … as possible = the most … you can.",
+     "dit": "as … as possible means the most … you can.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "as … as possible = the most … you can."
     }
    ],
    "ecran": {
@@ -293,7 +297,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In as … as, the two as are weak and linked: “as good as” ≈.",
+     "dit": "In as … as, the two as are weak and linked: “as good as” sounds like ⟦əz ˈɡʊd əz⟧.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "In as … as, the two as are weak and linked: “as good as” ≈ /əz ˈɡʊd əz/."
@@ -535,8 +539,8 @@
    "type": "dialogue",
    "decor": "Two flatmates in Ottawa compare two flats before they move.",
    "personnages": {
-    "Inès": "?",
-    "Samuel": "?"
+    "Inès": "cliente-pied",
+    "Samuel": "voisin-chemise-jaune-pied"
    },
    "lignes": [
     {
@@ -606,6 +610,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Samuel": "voisin-chemise-jaune-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -648,8 +656,14 @@
    "consigne": "Complete with as … as and the adjective or adverb in brackets.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with as … as and the adjective or adverb in brackets.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
      "qui": "john",
-     "dit": "My sister is blank my mother. (tall)",
+     "dit": "My sister is … my mother. (tall)",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -673,7 +687,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "This exercise is blank the first one. (easy)",
+     "dit": "This exercise is … the first one. (easy)",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -697,7 +711,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "He drives blank a racing driver! (fast)",
+     "dit": "He drives … a racing driver! (fast)",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -720,27 +734,28 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "as + adjective or adverb (simple form) + as = equal.",
+     "dit": "as plus adjective or adverb (simple form) plus as means equal.",
      "pose": "presente",
      "duree": 4.7,
      "ecrit": "as + adjective / adverb (simple form) + as = equal."
     },
     {
      "qui": "marvette",
-     "dit": "not as … as = less … than (more natural than less … than).",
+     "dit": "not as … as means less … than (more natural than less … than).",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "not as … as = less … than (more natural than less … than)."
     },
     {
      "qui": "marvette",
-     "dit": "as much + uncountable + as, as many + plural + as (no of).",
+     "dit": "as much plus uncountable plus as, as many plus plural plus as (no of).",
      "pose": "presente",
      "duree": 6.4,
      "ecrit": "as much + uncountable + as · as many + plural + as (no of)."
     },
     {
      "qui": "marvette",
-     "dit": "the same (+ noun) as, similar to, different from: never “same than”.",
+     "dit": "the same ( plus noun) as, similar to, different from: never “same than”.",
      "pose": "presente",
      "duree": 6.0,
      "ecrit": "the same (+ noun) as · similar to · different from: never “same than”."
@@ -761,7 +776,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

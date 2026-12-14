@@ -4,10 +4,10 @@
  "numero": 61,
  "titre": "Adverbs of manner (-ly)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 498.0,
+ "duree_estimee_s": 501.0,
  "personnages_secondaires": {
-  "Instructor": "?",
-  "Kevin": "?"
+  "Instructor": "voisin-lunettes-pied",
+  "Kevin": "serveur-cafe-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: adjective + ly → adverb (slowly, carefully, easily, gently), good → well, fast, hard, late, early = same form, verb + object + adverb.",
+     "dit": "Look at the board. adjective plus ly, so adverb (slowly, carefully, easily, gently), good, so well, fast, hard, late, early means same form, verb plus object plus adverb.",
      "pose": "explique",
      "duree": 13.3,
-     "ecrit": "Here is the rule: adjective + ly → adverb (slowly, carefully, easily, gently) · good → well · fast, hard, late, early = same form · verb + object + adverb."
+     "ecrit": "Look at the board. adjective + ly → adverb (slowly, carefully, easily, gently) · good → well · fast, hard, late, early = same form · verb + object + adverb."
     }
    ],
    "ecran": {
@@ -77,9 +77,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "quick → quickly, bad → badly, careful → carefully, polite → politely easy → easily, happy → happily, angry → angrily gentle → gently, simple → simply, possible → possibly, terrible → terribly fantastic → fantastically, automatic → automatically (exception: public → publicly) full → fully, dull → dully",
+     "dit": "quick, so quickly, bad, so badly, careful, so carefully, polite, so politely. easy, so easily, happy, so happily, angry, so angrily. gentle, so gently, simple, so simply, possible, so possibly, terrible, so terribly. fantastic, so fantastically, automatic, so automatically (exception: public, so publicly). full, so fully, dull, so dully.",
      "pose": "montre",
-     "duree": 21.0
+     "duree": 21.0,
+     "ecrit": "quick → quickly, bad → badly, careful → carefully, polite → politely. easy → easily, happy → happily, angry → angrily. gentle → gently, simple → simply, possible → possibly, terrible → terribly. fantastic → fantastically, automatic → automatically (exception: public → publicly). full → fully, dull → dully."
     }
    ],
    "ecran": {
@@ -128,9 +129,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Usually, add -ly to the adjective: slow → slowly, careful → carefully (double l, because careful already ends in l), quick → quickly.",
+     "dit": "Usually, add -ly to the adjective: slow, so slowly, careful, so carefully (double l, because careful already ends in l), quick, so quickly.",
      "pose": "explique",
-     "duree": 9.9
+     "duree": 9.9,
+     "ecrit": "Usually, add -ly to the adjective: slow → slowly, careful → carefully (double l, because careful already ends in l), quick → quickly."
     },
     {
      "qui": "marvette",
@@ -320,9 +322,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "quiet → quietly.",
+     "dit": "quiet, so quietly.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "quiet → quietly."
     }
    ],
    "ecran": {
@@ -341,9 +344,10 @@
     },
     {
      "qui": "john",
-     "dit": "easy → easily.",
+     "dit": "easy, so easily.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "easy → easily."
     }
    ],
    "ecran": {
@@ -362,9 +366,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "bad → badly.",
+     "dit": "bad, so badly.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "bad → badly."
     }
    ],
    "ecran": {
@@ -377,7 +382,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The -ly ending is weak:. The stress stays on the same syllable as the adjective: CAREful → CAREfully.",
+     "dit": "The -ly ending is weak:. The stress stays on the same syllable as the adjective: CAREful, so CAREfully.",
      "pose": "ecoute",
      "duree": 8.6,
      "ecrit": "The -ly ending is weak: /li/. The stress stays on the same syllable as the adjective: CAREful → CAREfully /ˈkeəfəli/."
@@ -399,7 +404,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“-fully” sounds like, not “full-y”: beautifully.",
+     "dit": "“-fully” sounds like ⟦fəli⟧, not “full-y”: beautifully.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“-fully” sounds like /fəli/, not “full-y”: beautifully /ˈbjuːtɪfli/."
@@ -642,8 +647,8 @@
    "type": "dialogue",
    "decor": "After a driving lesson in Namur, an instructor talks to her student.",
    "personnages": {
-    "Instructor": "?",
-    "Kevin": "?"
+    "Instructor": "voisin-lunettes-pied",
+    "Kevin": "serveur-cafe-pied"
    },
    "lignes": [
     {
@@ -706,6 +711,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Instructor": "voisin-lunettes-pied",
+    "Kevin": "serveur-cafe-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -747,6 +756,12 @@
    "type": "a-toi",
    "consigne": "Write the adverb of the adjective.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the adverb of the adjective.",
+     "pose": "presente",
+     "duree": 3.4
+    },
     {
      "qui": "john",
      "dit": "slow",
@@ -820,21 +835,24 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Adjective + ly → adverb; easy → easily, gentle → gently, fantastic → fantastically.",
+     "dit": "Adjective plus ly, so adverb; easy, so easily, gentle, so gently, fantastic, so fantastically.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Adjective + ly → adverb; easy → easily, gentle → gently, fantastic → fantastically."
     },
     {
      "qui": "marvette",
-     "dit": "good → well; fast, hard, late, early: same form. hardly = almost not, lately = recently.",
+     "dit": "good, so well; fast, hard, late, early: same form. hardly means almost not, lately means recently.",
      "pose": "presente",
-     "duree": 6.9
+     "duree": 6.9,
+     "ecrit": "good → well; fast, hard, late, early: same form. hardly = almost not, lately = recently."
     },
     {
      "qui": "marvette",
-     "dit": "Position: verb + object + adverb (She speaks English well).",
+     "dit": "Position: verb plus object plus adverb (She speaks English well).",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "Position: verb + object + adverb (She speaks English well)."
     },
     {
      "qui": "marvette",
@@ -858,7 +876,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

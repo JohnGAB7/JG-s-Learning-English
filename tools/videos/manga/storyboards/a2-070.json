@@ -4,10 +4,10 @@
  "numero": 70,
  "titre": "So / neither do I",
  "etat": "brouillon-genere",
- "duree_estimee_s": 489.0,
+ "duree_estimee_s": 493.0,
  "personnages_secondaires": {
-  "Fatou": "?",
-  "Gabriel": "?"
+  "Fatou": "cliente-pied",
+  "Gabriel": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -53,16 +53,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "To say you are in the same situation as a POSITIVE sentence, use So + auxiliary + subject: I'm hungry. — So am I.",
+     "dit": "To say you are in the same situation as a POSITIVE sentence, use So plus auxiliary plus subject: I'm hungry. — So am I.",
      "pose": "presente",
-     "duree": 10.3
+     "duree": 10.3,
+     "ecrit": "To say you are in the same situation as a POSITIVE sentence, use So + auxiliary + subject: I'm hungry. — So am I."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: positive sentence → So + auxiliary + subject (So do I), negative sentence → Neither + positive auxiliary + subject (Neither do I), different: I do. or I don't., in speech: Me too or Me neither.",
+     "dit": "Look at the board. positive sentence, so So plus auxiliary plus subject (So do I), negative sentence, so Neither plus positive auxiliary plus subject (Neither do I), different: I do. or I don't., in speech: Me too or Me neither.",
      "pose": "explique",
      "duree": 18.4,
-     "ecrit": "Here is the rule: positive sentence → So + auxiliary + subject (So do I) · negative sentence → Neither + positive auxiliary + subject (Neither do I) · different: I do. / I don't. · in speech: Me too / Me neither."
+     "ecrit": "Look at the board. positive sentence → So + auxiliary + subject (So do I) · negative sentence → Neither + positive auxiliary + subject (Neither do I) · different: I do. / I don't. · in speech: Me too / Me neither."
     }
    ],
    "ecran": {
@@ -78,10 +79,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "be (present) be (past) modal can do (present simple) does (he or she or it)",
+     "dit": "be (present). be (past). modal can. do (present simple). does (he or she or it).",
      "pose": "montre",
      "duree": 6.4,
-     "ecrit": "be (present) be (past) modal can do (present simple) does (he / she / it)"
+     "ecrit": "be (present). be (past). modal can. do (present simple). does (he / she / it)."
     }
    ],
    "ecran": {
@@ -130,9 +131,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "After a NEGATIVE sentence, use Neither + positive auxiliary + subject: I don't like coffee. — Neither do I.",
+     "dit": "After a NEGATIVE sentence, use Neither plus positive auxiliary plus subject: I don't like coffee. — Neither do I.",
      "pose": "explique",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "After a NEGATIVE sentence, use Neither + positive auxiliary + subject: I don't like coffee. — Neither do I."
     },
     {
      "qui": "marvette",
@@ -178,7 +180,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "In speech, especially with friends, Me too (= So do I or So am I…) and Me neither (= Neither do I…) are very common, and you don't need to choose an auxiliary.",
+     "dit": "In speech, especially with friends, Me too ( means So do I or So am I…) and Me neither ( means Neither do I…) are very common, and you don't need to choose an auxiliary.",
      "pose": "explique",
      "duree": 14.1,
      "ecrit": "In speech, especially with friends, Me too (= So do I / So am I…) and Me neither (= Neither do I…) are very common, and you don't need to choose an auxiliary."
@@ -200,7 +202,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "If your situation is different, answer with subject + auxiliary, and change positive or negative: I love winter. — Oh, I don't. I can't dance. — Really? I can.",
+     "dit": "If your situation is different, answer with subject plus auxiliary, and change positive or negative: I love winter. — Oh, I don't. I can't dance. — Really? I can.",
      "pose": "explique",
      "duree": 12.4,
      "ecrit": "If your situation is different, answer with subject + auxiliary, and change positive / negative: I love winter. — Oh, I don't. I can't dance. — Really? I can."
@@ -223,7 +225,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "As with tags, look at the verb in the first sentence: be → am or is or are or was or were; modal → the same modal (can, will, should…); another verb in the present → do or does; in the past → did.",
+     "dit": "As with tags, look at the verb in the first sentence: be, so am or is or are or was or were; modal, so the same modal (can, will, should…); another verb in the present, so do or does; in the past, so did.",
      "pose": "explique",
      "duree": 18.9,
      "ecrit": "As with tags, look at the verb in the first sentence: be → am / is / are / was / were; modal → the same modal (can, will, should…); another verb in the present → do / does; in the past → did."
@@ -251,9 +253,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Present simple → do.",
+     "dit": "Present simple, so do.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Present simple → do."
     }
    ],
    "ecran": {
@@ -272,9 +275,10 @@
     },
     {
      "qui": "john",
-     "dit": "be → is (subject: my wife).",
+     "dit": "be, so is (subject: my wife).",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "be → is (subject: my wife)."
     }
    ],
    "ecran": {
@@ -293,9 +297,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Past simple → did.",
+     "dit": "Past simple, so did.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Past simple → did."
     }
    ],
    "ecran": {
@@ -496,9 +501,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "To say “me too”: So + auxiliary + subject. (“So I do” = “yes, that's true”, an emphatic confirmation.)",
+     "dit": "To say “me too”: So plus auxiliary plus subject. (“So I do” means “yes, that's true”, an emphatic confirmation.)",
      "pose": "presente",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "To say “me too”: So + auxiliary + subject. (“So I do” = “yes, that's true”, an emphatic confirmation.)"
     }
    ],
    "ecran": {
@@ -557,9 +563,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Negative sentence → neither.",
+     "dit": "Negative sentence, so neither.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "Negative sentence → neither."
     }
    ],
    "ecran": {
@@ -573,8 +580,8 @@
    "type": "dialogue",
    "decor": "Two new students, Fatou and Gabriel, meet in the cafeteria of a university in Lille.",
    "personnages": {
-    "Fatou": "?",
-    "Gabriel": "?"
+    "Fatou": "cliente-pied",
+    "Gabriel": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -651,6 +658,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Fatou": "cliente-pied",
+    "Gabriel": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -693,6 +704,13 @@
    "consigne": "Answer with So + auxiliary + I.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with So plus auxiliary plus I.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Your turn. Answer with So + auxiliary + I."
+    },
+    {
      "qui": "john",
      "dit": "I'm hungry.",
      "pose": "reflechi",
@@ -701,7 +719,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: So am I..",
+     "dit": "The answer is: So am I.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -725,7 +743,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: So do I..",
+     "dit": "The answer is: So do I.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -749,7 +767,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: So can I..",
+     "dit": "The answer is: So can I.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -765,15 +783,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Same (positive): So + auxiliary + subject (So do I, So am I, So can I, So did I).",
+     "dit": "Same (positive): So plus auxiliary plus subject (So do I, So am I, So can I, So did I).",
      "pose": "presente",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "Same (positive): So + auxiliary + subject (So do I, So am I, So can I, So did I)."
     },
     {
      "qui": "marvette",
-     "dit": "Same (negative): Neither + positive auxiliary + subject (Neither do I, Neither can I).",
+     "dit": "Same (negative): Neither plus positive auxiliary plus subject (Neither do I, Neither can I).",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Same (negative): Neither + positive auxiliary + subject (Neither do I, Neither can I)."
     },
     {
      "qui": "marvette",
@@ -783,7 +803,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Different: subject + opposite auxiliary (Oh, I don't. or Really? I can.).",
+     "dit": "Different: subject plus opposite auxiliary (Oh, I don't. or Really? I can.).",
      "pose": "presente",
      "duree": 5.1,
      "ecrit": "Different: subject + opposite auxiliary (Oh, I don't. / Really? I can.)."
@@ -804,7 +824,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

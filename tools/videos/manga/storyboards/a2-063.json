@@ -4,11 +4,11 @@
  "numero": 63,
  "titre": "Possessive pronouns (mine, yours…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 465.0,
+ "duree_estimee_s": 467.0,
  "personnages_secondaires": {
-  "Léa": "?",
-  "Nora": "?",
-  "Tom": "?"
+  "Nora": "cliente-pied",
+  "Tom": "voisin-lunettes-pied",
+  "Léa": "serveuse-pied"
  },
  "pages": [
   {
@@ -53,16 +53,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "A possessive adjective (lesson 14) goes BEFORE a noun: my car, your keys. A possessive pronoun stands ALONE, in place of possessive + noun: This car is mine (= my car).",
+     "dit": "A possessive adjective (lesson 14) goes BEFORE a noun: my car, your keys. A possessive pronoun stands ALONE, in place of possessive plus noun: This car is mine ( means my car).",
      "pose": "presente",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "A possessive adjective (lesson 14) goes BEFORE a noun: my car, your keys. A possessive pronoun stands ALONE, in place of possessive + noun: This car is mine (= my car)."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: my → mine, your → yours, his → his, her → hers, our → ours, their → theirs (no article, no apostrophe), a friend of mine.",
+     "dit": "Look at the board. my, so mine, your, so yours, his, so his, her, so hers, our, so ours, their, so theirs (no article, no apostrophe), a friend of mine.",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: my → mine · your → yours · his → his · her → hers · our → ours · their → theirs (no article, no apostrophe) · a friend of mine."
+     "ecrit": "Look at the board. my → mine · your → yours · his → his · her → hers · our → ours · their → theirs (no article, no apostrophe) · a friend of mine."
     }
    ],
    "ecran": {
@@ -78,7 +79,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The bag is mine. Is it yours? It's his. It's hers. —",
+     "dit": "The bag is mine. Is it yours? It's his. It's hers. —.",
      "pose": "montre",
      "duree": 5.1
     }
@@ -169,9 +170,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The 's form works like a possessive pronoun: “It's Paul's” = it belongs to Paul.",
+     "dit": "The 's form works like a possessive pronoun: “It's Paul's” means it belongs to Paul.",
      "pose": "explique",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "The 's form works like a possessive pronoun: “It's Paul's” = it belongs to Paul."
     }
    ],
    "ecran": {
@@ -184,7 +186,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To talk about one of your friends, say “a friend of mine” (or “one of my friends”). You can't say “a my friend”. The structure is: a or an or this or that + noun + of + possessive pronoun (or 's).",
+     "dit": "To talk about one of your friends, say “a friend of mine” (or “one of my friends”). You can't say “a my friend”. The structure is: a or an or this or that plus noun plus of plus possessive pronoun (or 's).",
      "pose": "explique",
      "duree": 18.0,
      "ecrit": "To talk about one of your friends, say “a friend of mine” (or “one of my friends”). You can't say “a my friend”. The structure is: a / an / this / that + noun + of + possessive pronoun (or 's)."
@@ -233,9 +235,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "mine = my pen.",
+     "dit": "mine means my pen.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "mine = my pen."
     }
    ],
    "ecran": {
@@ -254,9 +257,10 @@
     },
     {
      "qui": "john",
-     "dit": "ours = our flat.",
+     "dit": "ours means our flat.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "ours = our flat."
     }
    ],
    "ecran": {
@@ -275,9 +279,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "yours = your parents (plural verb).",
+     "dit": "yours means your parents (plural verb).",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "yours = your parents (plural verb)."
     }
    ],
    "ecran": {
@@ -290,7 +295,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“mine” rhymes with “fine”; “yours” sounds like “your” + z.",
+     "dit": "“mine” rhymes with “fine”; “yours” sounds like “your” plus z.",
      "pose": "ecoute",
      "duree": 5.1,
      "ecrit": "“mine” /maɪn/ rhymes with “fine”; “yours” /jɔːz/ sounds like “your” + z."
@@ -555,9 +560,9 @@
    "type": "dialogue",
    "decor": "After a yoga class in Brussels, some people look for their things in the changing room.",
    "personnages": {
-    "Léa": "?",
-    "Nora": "?",
-    "Tom": "?"
+    "Nora": "cliente-pied",
+    "Tom": "voisin-lunettes-pied",
+    "Léa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -620,6 +625,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Nora": "cliente-pied",
+    "Tom": "voisin-lunettes-pied",
+    "Léa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -661,6 +671,12 @@
    "type": "a-toi",
    "consigne": "Write the possessive pronoun.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the possessive pronoun.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "my",
@@ -734,9 +750,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "mine, yours, his, hers, ours, theirs replace possessive + noun.",
+     "dit": "mine, yours, his, hers, ours, theirs replace possessive plus noun.",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "mine, yours, his, hers, ours, theirs replace possessive + noun."
     },
     {
      "qui": "marvette",
@@ -773,7 +790,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

@@ -4,10 +4,10 @@
  "numero": 69,
  "titre": "Question tags (isn’t it?, don’t you?)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 491.0,
+ "duree_estimee_s": 494.0,
  "personnages_secondaires": {
-  "Ben": "?",
-  "Nadia": "?"
+  "Nadia": "cliente-pied",
+  "Ben": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "A tag has two words: the auxiliary (or be, or the modal verb) of the sentence + the matching subject pronoun. You are tired, aren't you? She can swim, can't she?",
+     "dit": "A tag has two words: the auxiliary (or be, or the modal verb) of the sentence plus the matching subject pronoun. You are tired, aren't you? She can swim, can't she?",
      "pose": "presente",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "A tag has two words: the auxiliary (or be, or the modal verb) of the sentence + the matching subject pronoun. You are tired, aren't you? She can swim, can't she?"
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: positive sentence + negative tag (isn't it?, don't you?), negative sentence + positive tag (is it?, do you?), auxiliary of the sentence + pronoun, no auxiliary → do or does or did, I am → aren't I?, Let's → shall we?.",
+     "dit": "Look at the board. positive sentence plus negative tag (isn't it?, don't you?), negative sentence plus positive tag (is it?, do you?), auxiliary of the sentence plus pronoun, no auxiliary, so do or does or did, I am, so aren't I?, Let's, so shall we?",
      "pose": "explique",
      "duree": 21.4,
-     "ecrit": "Here is the rule: positive sentence + negative tag (isn't it?, don't you?) · negative sentence + positive tag (is it?, do you?) · auxiliary of the sentence + pronoun · no auxiliary → do / does / did · I am → aren't I? · Let's → shall we?."
+     "ecrit": "Look at the board. positive sentence + negative tag (isn't it?, don't you?) · negative sentence + positive tag (is it?, do you?) · auxiliary of the sentence + pronoun · no auxiliary → do / does / did · I am → aren't I? · Let's → shall we?"
     }
    ],
    "ecran": {
@@ -77,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "positive → negative tag negative → positive tag same modal same past of be won't → will",
+     "dit": "positive, so negative tag. negative, so positive tag. same modal. same past of be. won't, so will.",
      "pose": "montre",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "positive → negative tag. negative → positive tag. same modal. same past of be. won't → will."
     }
    ],
    "ecran": {
@@ -236,9 +238,10 @@
     },
     {
      "qui": "john",
-     "dit": "Negative sentence → positive tag.",
+     "dit": "Negative sentence, so positive tag.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "Negative sentence → positive tag."
     }
    ],
    "ecran": {
@@ -272,7 +275,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The tag joins the sentence with no real pause: “It's cold, isn't it?” ≈.",
+     "dit": "The tag joins the sentence with no real pause: “It's cold, isn't it?” sounds like ⟦ɪts kəʊld ˈɪznt ɪt⟧.",
      "pose": "ecoute",
      "duree": 7.7,
      "ecrit": "The tag joins the sentence with no real pause: “It's cold, isn't it?” ≈ /ɪts kəʊld ˈɪznt ɪt/."
@@ -294,7 +297,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "isn't it often sounds like: the t of isn't almost disappears.",
+     "dit": "isn't it often sounds like ⟦ˈɪzənɪt⟧: the t of isn't almost disappears.",
      "pose": "ecoute",
      "duree": 5.1,
      "ecrit": "isn't it often sounds like /ˈɪzənɪt/: the t of isn't almost disappears."
@@ -316,7 +319,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "don't you ≈ and didn't you ≈: t + y join to make.",
+     "dit": "don't you sounds like ⟦ˈdəʊntʃu⟧ and didn't you sounds like ⟦ˈdɪdntʃu⟧: t plus y join to make.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "don't you ≈ /ˈdəʊntʃu/ and didn't you ≈ /ˈdɪdntʃu/: t + y join to make /tʃ/."
@@ -537,8 +540,8 @@
    "type": "dialogue",
    "decor": "At a bus stop in Montréal, in winter, Nadia starts a conversation with a stranger, Ben.",
    "personnages": {
-    "Ben": "?",
-    "Nadia": "?"
+    "Nadia": "cliente-pied",
+    "Ben": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -608,6 +611,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Ben": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -650,8 +657,14 @@
    "consigne": "Complete with the correct tag.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct tag.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "It's a nice restaurant, blank?",
+     "dit": "It's a nice restaurant, …?",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -675,7 +688,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "You aren't busy, blank?",
+     "dit": "You aren't busy, …?",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -699,7 +712,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They can speak English, blank?",
+     "dit": "They can speak English, …?",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -722,26 +735,28 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Tag = auxiliary of the sentence + subject pronoun (isn't it?, can't she?, weren't they?).",
+     "dit": "Tag means auxiliary of the sentence plus subject pronoun (isn't it?, can't she?, weren't they?).",
      "pose": "presente",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "Tag = auxiliary of the sentence + subject pronoun (isn't it?, can't she?, weren't they?)."
     },
     {
      "qui": "marvette",
-     "dit": "Positive → negative tag; negative (or never, nothing, nobody) → positive tag.",
+     "dit": "Positive, so negative tag; negative (or never, nothing, nobody), so positive tag.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "Positive → negative tag; negative (or never, nothing, nobody) → positive tag."
     },
     {
      "qui": "marvette",
-     "dit": "No auxiliary → do or does or did: You live here, don't you?",
+     "dit": "No auxiliary, so do or does or did: You live here, don't you?",
      "pose": "presente",
      "duree": 5.6,
      "ecrit": "No auxiliary → do / does / did: You live here, don't you?"
     },
     {
      "qui": "marvette",
-     "dit": "I am → aren't I?, Let's → shall we?",
+     "dit": "I am, so aren't I?, Let's, so shall we?",
      "pose": "presente",
      "duree": 4.3,
      "ecrit": "I am → aren't I? · Let's → shall we?"
@@ -762,7 +777,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
