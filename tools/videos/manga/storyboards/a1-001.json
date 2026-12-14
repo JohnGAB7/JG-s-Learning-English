@@ -4,7 +4,7 @@
  "numero": 1,
  "titre": "The verb “to be”",
  "etat": "relu-auteur",
- "duree_estimee_s": 383.0,
+ "duree_estimee_s": 522.0,
  "personnages_secondaires": {
   "Anna": "cliente-pied",
   "Karim": "voisin-cles-pied"
@@ -288,6 +288,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They're in Yaoundé.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Place.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "They're in Yaoundé.",
+    "note": "Place."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The room is small.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Description.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The room is small.",
+    "note": "Description."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's nine o'clock.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Time.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "It's nine o'clock.",
+    "note": "Time."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -354,21 +417,41 @@
    }
   },
   {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For the t h in “they”, put your tongue between your teeth and use your voice. It is not a z or a d.",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "For “th” in “they”, put your tongue between your teeth and use your voice: /ð/. It is not a z or a d."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: They. They're. There.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "For “th” in “they”, put your tongue between your teeth and use your voice: /ð/. It is not a z or a d."
+   }
+  },
+  {
    "type": "mot",
    "lignes": [
     {
      "qui": "john",
      "dit": "Student. I am a student.",
      "pose": "explique",
-     "duree": 2.1,
-     "ecrit": "student. I am a student."
+     "duree": 2.1
     },
     {
      "qui": "marvette",
      "dit": "Student means a person who studies at a school or university.",
      "pose": "presente",
-     "duree": 4.7,
-     "ecrit": "student means a person who studies at a school or university."
+     "duree": 4.7
     }
    ],
    "ecran": {
@@ -384,15 +467,13 @@
      "qui": "john",
      "dit": "Ready. Are you ready?",
      "pose": "explique",
-     "duree": 1.7,
-     "ecrit": "ready. Are you ready?"
+     "duree": 1.7
     },
     {
      "qui": "marvette",
      "dit": "Ready means prepared to do something.",
      "pose": "presente",
-     "duree": 2.6,
-     "ecrit": "ready means prepared to do something."
+     "duree": 2.6
     }
    ],
    "ecran": {
@@ -408,15 +489,13 @@
      "qui": "john",
      "dit": "Tired. I'm tired tonight.",
      "pose": "explique",
-     "duree": 1.7,
-     "ecrit": "tired. I'm tired tonight."
+     "duree": 1.7
     },
     {
      "qui": "marvette",
      "dit": "Tired means needing rest or sleep.",
      "pose": "presente",
-     "duree": 2.6,
-     "ecrit": "tired means needing rest or sleep."
+     "duree": 2.6
     }
    ],
    "ecran": {
@@ -432,15 +511,13 @@
      "qui": "john",
      "dit": "Busy. She is very busy.",
      "pose": "explique",
-     "duree": 2.1,
-     "ecrit": "busy. She is very busy."
+     "duree": 2.1
     },
     {
      "qui": "marvette",
      "dit": "Busy means with a lot of things to do.",
      "pose": "presente",
-     "duree": 3.9,
-     "ecrit": "busy means with a lot of things to do."
+     "duree": 3.9
     }
    ],
    "ecran": {
@@ -456,21 +533,85 @@
      "qui": "john",
      "dit": "Hungry. We're hungry. Let's eat!",
      "pose": "explique",
-     "duree": 2.1,
-     "ecrit": "hungry. We're hungry. Let's eat!"
+     "duree": 2.1
     },
     {
      "qui": "marvette",
      "dit": "Hungry means wanting food.",
      "pose": "presente",
-     "duree": 1.7,
-     "ecrit": "hungry means wanting food."
+     "duree": 1.7
     }
    ],
    "ecran": {
     "mot": "hungry",
     "exemple": "We're hungry. Let's eat!",
     "sens": "wanting food"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Late. Sorry, I'm late.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Late means after the right time.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "mot": "late",
+    "exemple": "Sorry, I'm late.",
+    "sens": "after the right time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Home. They are at home.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Home means the place where you live.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "mot": "home",
+    "exemple": "They are at home.",
+    "sens": "the place where you live"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Happy. My parents are happy.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Happy means feeling good.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "mot": "happy",
+    "exemple": "My parents are happy.",
+    "sens": "feeling good"
    }
   },
   {
@@ -561,6 +702,67 @@
     "juste": "It's cold today.",
     "pourquoi": "The subject “it” is necessary.",
     "aide_fr": "Le sujet « it » est obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is teacher.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She's a teacher.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use a or an before a job in the singular.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Use a / an before a job in the singular."
+    }
+   ],
+   "ecran": {
+    "faux": "She is teacher.",
+    "juste": "She's a teacher.",
+    "pourquoi": "Use a / an before a job in the singular.",
+    "aide_fr": "Devant un métier au singulier, on met toujours a ou an."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They is happy.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They're happy.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With they, we and you: always “are”.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "They is happy.",
+    "juste": "They're happy.",
+    "pourquoi": "With they, we and you: always “are”.",
+    "aide_fr": "Avec they, we et you : toujours « are »."
    }
   },
   {
@@ -737,6 +939,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the short form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the short form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "We are",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “we're”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "we are",
+    "reponse": "we're",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the short form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She is",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “she's”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "she is",
+    "reponse": "she's",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the short form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I am",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I am",
+    "reponse": "I'm",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -780,21 +1060,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -804,7 +1084,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-001/",
     "logo": true
    }
   }
@@ -812,8 +1091,7 @@
  "short": [
   0,
   1,
-  17,
-  20
- ],
- "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-001/"
+  24,
+  29
+ ]
 }
