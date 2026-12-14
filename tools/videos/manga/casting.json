@@ -1,22 +1,179 @@
 {
-  "_comment": "Single casting for every English manga video (charter, section 10). Voices: af_heart for everyone until JG decides on two voices (charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change.",
+  "_comment": "Single casting for every English manga video (charter, section 10). Voices: af_heart for everyone until JG decides on two voices (charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
   "animateurs": {
-    "john": {"nom": "John", "role": "teacher", "sprites": "john-", "voix": "af_heart"},
-    "marvette": {"nom": "Marvette", "role": "co-host", "sprites": "presentatrice-", "voix": "af_heart"},
-    "apprenante": {"nom": "", "role": "learner (first name to be chosen by JG)", "sprites": "polyvalente-", "voix": "af_heart"}
+    "john": {
+      "nom": "John",
+      "role": "teacher",
+      "sprites": "john-",
+      "voix": "af_heart"
+    },
+    "marvette": {
+      "nom": "Marvette",
+      "role": "co-host",
+      "sprites": "presentatrice-",
+      "voix": "af_heart"
+    },
+    "apprenante": {
+      "nom": "",
+      "role": "learner (first name to be chosen by JG)",
+      "sprites": "polyvalente-",
+      "voix": "af_heart"
+    }
   },
   "secondaires": {
-    "voisin-lunettes-pied": [],
-    "voisine-tresses-pied": [],
-    "voisine-ainee-pied": [],
-    "voisin-chemise-jaune-pied": [],
-    "infirmiere-pied": [],
-    "serveur-cafe-pied": [],
-    "responsable-pied": [],
-    "etudiant-pied": [],
-    "chauffeur-taxi-pied": [],
-    "serveuse-pied": [],
-    "voisin-cles-pied": [],
-    "cliente-pied": []
+    "voisin-lunettes-pied": [
+      "Ahmed",
+      "Daniel",
+      "Eric",
+      "Instructor",
+      "Jean-Paul",
+      "Kofi",
+      "Marco",
+      "Mr Ndiaye",
+      "Pieter",
+      "Tom"
+    ],
+    "voisine-tresses-pied": [
+      "Ama",
+      "Aïssatou",
+      "Clara and Mariam",
+      "Fatima",
+      "Hélène",
+      "Journalist",
+      "Lina",
+      "Marie",
+      "Nina",
+      "Sarah",
+      "Sophie"
+    ],
+    "voisine-ainee-pied": [
+      "Grandma",
+      "Mama Ngo",
+      "Mrs Ngo",
+      "Mrs Owona",
+      "Mrs Tremblay"
+    ],
+    "voisin-chemise-jaune-pied": [
+      "Bruno",
+      "Coach",
+      "Ibrahim",
+      "Julien",
+      "Landlord",
+      "Lucas",
+      "Mr Peeters",
+      "Patrick",
+      "Samuel"
+    ],
+    "infirmiere-pied": [
+      "Aminata",
+      "Claire",
+      "Doctor",
+      "Grace",
+      "Jasmine",
+      "Lucie",
+      "Mia",
+      "Ngono",
+      "Rose",
+      "Zoé"
+    ],
+    "serveur-cafe-pied": [
+      "Didier",
+      "Employee",
+      "Ibrahima",
+      "Kevin",
+      "Malik",
+      "Paul",
+      "Seller",
+      "Thomas",
+      "Waiter"
+    ],
+    "responsable-pied": [
+      "Agent",
+      "Assistant",
+      "Aïcha",
+      "Clémence",
+      "Hannah",
+      "Laura",
+      "Mariam",
+      "Mrs Gagnon",
+      "Mrs Reid",
+      "Nathalie",
+      "Sandra",
+      "Émilie"
+    ],
+    "etudiant-pied": [
+      "Brice",
+      "Hugo",
+      "Joël",
+      "Luc",
+      "Omar",
+      "Sami"
+    ],
+    "chauffeur-taxi-pied": [
+      "Emmanuel",
+      "Guard",
+      "Jake",
+      "Koffi",
+      "Marc",
+      "Moussa",
+      "Officer",
+      "Pierre",
+      "Théo"
+    ],
+    "serveuse-pied": [
+      "Amélie",
+      "Awa",
+      "Clara",
+      "Grâce",
+      "Julie",
+      "Léa",
+      "Moana",
+      "Receptionist",
+      "Samira",
+      "Élodie"
+    ],
+    "voisin-cles-pied": [
+      "Ben",
+      "Gabriel",
+      "Joseph",
+      "Karim",
+      "Kwame",
+      "Local",
+      "Olivier",
+      "Ryan",
+      "Yanis"
+    ],
+    "cliente-pied": [
+      "Amina",
+      "Anna",
+      "Chloé",
+      "Client",
+      "Customer",
+      "Fatou",
+      "Inès",
+      "Linda",
+      "Maya",
+      "Nadia",
+      "Nora",
+      "Yasmine"
+    ]
+  },
+  "pools": {
+    "femmes": [
+      "voisine-tresses-pied",
+      "cliente-pied",
+      "infirmiere-pied",
+      "serveuse-pied",
+      "responsable-pied",
+      "voisine-ainee-pied"
+    ],
+    "hommes": [
+      "voisin-lunettes-pied",
+      "voisin-cles-pied",
+      "etudiant-pied",
+      "voisin-chemise-jaune-pied",
+      "serveur-cafe-pied",
+      "chauffeur-taxi-pied"
+    ]
   }
 }
