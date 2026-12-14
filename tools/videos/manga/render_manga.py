@@ -31,9 +31,9 @@ VOICES = Path(os.environ.get("JGLE_KOKORO_DIR") or ROOT.parent / "le-monde-en-ch
 CASTING = json.loads((HERE / "casting.json").read_text(encoding="utf-8"))
 W, H, FPS, SR = 1920, 1080, 24, 24000
 SPEED = 1.0                    # Kokoro at its natural pace, then slowed without changing the pitch (atempo)
-# Slower voice (JG, 2026-12-14, 12:43), as in Actu-Basics (tts.yaml "debit", DEC-058: atempo after synthesis),
-# a little slower still for beginners. Longer breaths between lines and pages, so the learner can follow.
-DEBIT = {"A1": 0.85, "A2": 0.85, "B1": 0.9, "B2": 0.9, "C1": 0.9}
+# Slower voice (JG, 2026-12-14, 12:43 and 12:51): exactly as in Actu-Basics (tts.yaml "debit" 0.9, DEC-058:
+# atempo after synthesis). Longer breaths between lines and pages, so the learner can follow.
+DEBIT = {"A1": 0.9, "A2": 0.9, "B1": 0.9, "B2": 0.9, "C1": 0.9}
 GAP_LINE, GAP_PAGE = 0.6, 1.1
 
 C = dict(teal="#173A36", teal2="#315C57", paper="#F7F5EF", white="#FFFEFA", ink="#1E2120", lime="#A7C957",
@@ -175,7 +175,18 @@ def alive(name: str, height: int, t: float, talking: bool, flip: bool = False) -
         state = state if (state in vs or not state) else ("parle" if "parle" in vs else "")
     elif "cligne" in vs and (t + 0.9) % 3.7 < 0.14:
         state = "cligne"
-    return sprite(f"{name}--{state}" if state else name, height, flip)
+    base = sprite(f"{name}--{state}" if state else name, height, flip)
+    k = round(math.sin(2 * math.pi * t / 2.4) * 4) / 4              # breathing: 1.5 % taller and back, feet fixed
+    key = (name, height, flip, state, k)
+    if key not in _breath:
+        h2 = round(base.height * (1 + 0.015 * k))
+        im = Image.new("RGBA", (base.width, base.height + 12), (0, 0, 0, 0))
+        im.alpha_composite(base.resize((base.width, h2), Image.BILINEAR), (0, base.height + 12 - h2))
+        _breath[key] = im
+    return _breath[key]
+
+
+_breath: dict = {}
 
 
 def chunks(text: str, limit: int = 78) -> list[str]:
@@ -350,8 +361,10 @@ def stamp(im: Image.Image, text: str, cx: int, cy: int, p: float):
 
 
 # --------------------------------------------------------------------------- page content
-MAIN = (40, 120, 1250, 1010)
-SIDE = (1280, 120, 1880, 1010)
+# The characters stand on the left and the board is on their left hand, on the right of the screen: the drawings
+# reach out to that side, so they are never flipped (JG, 2026-12-14, 12:46 and 12:51).
+SIDE = (40, 120, 640, 1010)
+MAIN = (670, 120, 1880, 1010)
 
 
 def draw_content(im, d, page, t, lt, li, meta):
@@ -480,12 +493,11 @@ def draw_content(im, d, page, t, lt, li, meta):
             yy = text_block(d, (x0 + 110, yy), pt, "sans", 38, C["ink"], x1 - x0 - 170, max_lines=4) + 26
     elif typ == "fin":
         # no link on screen (JG, 2026-12-14): what to do now, and where to find more (link in the description)
-        logo = meta["logo"].resize((220, 220))
-        im.alpha_composite(logo, (int((x0 + x1 - logo.width) / 2), y0 + 30))
+        banner(d, x0 + 50, y0 + 40, "BEFORE YOU GO", bg=C["gold"])
         rows = [("COMMENT", "Write one sentence with today's rule", C["lime"]),
                 ("MORE PRACTICE", "Full lesson, audio, exercises: link in the description", C["mint"]),
                 ("LIKE · SHARE · SUBSCRIBE", "See you in the next lesson!", C["gold"])]
-        yy = y0 + 290
+        yy = y0 + 200
         for i, (head, sub, col) in enumerate(rows):
             if i > li:
                 break
@@ -494,7 +506,7 @@ def draw_content(im, d, page, t, lt, li, meta):
             d.rounded_rectangle((x0 + 60 + dx, yy, x1 - 60 + dx, yy + 150), radius=30, fill=col, outline=C["ink"], width=4)
             d.text((x0 + 100 + dx, yy + 18), head, font=font("sans_b", 44), fill=C["ink"])
             text_block(d, (x0 + 100 + dx, yy + 80), sub, "sans", 34, C["teal"], x1 - x0 - 200, max_lines=1)
-            yy += 175
+            yy += 185
         if li >= 3:
             text_block(d, (x0 + 60, y1 - 90), "Clear English. For everyone.", "serif_b", 48, C["ink"], x1 - x0 - 120, align="center")
 
@@ -502,6 +514,22 @@ def draw_content(im, d, page, t, lt, li, meta):
 def face_y(name: str, top: int, h: int) -> int:
     """Height of the mouth on a sprite: full-body drawings (-pied) have the face in the top tenth, busts lower."""
     return top + int(h * (0.09 if name.endswith("-pied") else 0.3))
+
+
+def speed_lines(im, d, box, centre, t):
+    """Manga concentration lines behind a character (surprise, mistake); they flicker to stay alive."""
+    import random
+    rnd = random.Random(int(t * 12))
+    x0, y0, x1, y1 = box
+    layer = Image.new("RGBA", (x1 - x0 - 12, y1 - y0 - 12), (0, 0, 0, 0))     # inside the panel only
+    ld = ImageDraw.Draw(layer)
+    cx, cy = centre[0] - x0 - 6, centre[1] - y0 - 6
+    for _ in range(46):
+        a = rnd.uniform(0, 2 * math.pi)
+        r0, r1 = rnd.uniform(170, 260), 900
+        ld.line((cx + r0 * math.cos(a), cy + r0 * math.sin(a), cx + r1 * math.cos(a), cy + r1 * math.sin(a)),
+                fill=(30, 33, 32, 90), width=rnd.choice((2, 3, 4)))
+    im.alpha_composite(layer, (x0 + 6, y0 + 6))
 
 
 def draw_side(im, d, page, t, lt, li):
@@ -518,10 +546,16 @@ def draw_side(im, d, page, t, lt, li):
     if probe.width > SIDE[2] - SIDE[0] - 40:
         h = int(h * (SIDE[2] - SIDE[0] - 40) / probe.width)
     talking = lt[li][0] <= t <= lt[li][1]
-    sp = alive(name, h, t, talking, flip=True)
+    sp = alive(name, h, t, talking)
     bob = int(3 * math.sin(t * 7)) if talking else 0      # the speaker moves while talking
     x = int((SIDE[0] + SIDE[2] - sp.width) / 2)
     top = SIDE[3] - 8 - sp.height
+    prev = page["lignes"][li - 1]["qui"] if li else None
+    if prev != who:                                        # a new speaker jumps in from below
+        k = ease((t - lt[li][0] + 0.05) / 0.3)
+        bob += int((1 - k) * 90)
+    if page["type"] in ("erreur", "accroche") and (line.get("tampon") or line.get("bulle") == "erreur"):
+        speed_lines(im, d, SIDE, (x + sp.width // 2, top + sp.height // 4), t)
     im.alpha_composite(sp, (x, top + bob))
     p = ease((t - lt[li][0]) / 0.25)
     text = piece(line.get("ecrit", line["dit"]), t, lt[li])
@@ -604,12 +638,54 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
 
 
 def chrome(im, d, meta, g):
-    im.alpha_composite(meta["logo_small"], (40, 18))
-    d.text((140, 40), meta["label"], font=font("sans_b", 30), fill=C["teal"])
+    """Lesson title only, no logo (JG, 2026-12-14, 12:51: YouTube adds its watermark at the bottom right)."""
+    f = font("sans_b", 30)
+    d.rounded_rectangle((30, 32, 58 + f.getlength(meta["label"]), 84), radius=24, fill=C["paper"])
+    d.text((44, 40), meta["label"], font=f, fill=C["teal"])
     d.rectangle((0, H - 10, int(W * g), H), fill=C["gold"])
 
 
+class Clip:
+    """A short animated video inserted between pages to bring the lesson to life (JG, 2026-12-14, 12:51), e.g. a
+    mini scene made from JG's images. Read frame by frame with ffmpeg, in order; the last frame holds if the
+    page lasts longer than the clip. Its own sound is not used: the voice lines of the page play over it."""
+    _open: dict = {}
+
+    @classmethod
+    def frame(cls, path: str, i: int) -> Image.Image:
+        st = cls._open.get(path)
+        if st is None or i < st["i"]:
+            if st:
+                st["p"].kill()
+            p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / path), "-vf",
+                                  f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0xF7F5EF",
+                                  "-r", str(FPS), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+            st = cls._open[path] = {"p": p, "i": -1, "last": Image.new("RGBA", (W, H), C["paper"])}
+        while st["i"] < i:
+            raw = st["p"].stdout.read(W * H * 3)
+            if len(raw) < W * H * 3:
+                break
+            st["last"] = Image.frombytes("RGB", (W, H), raw).convert("RGBA")
+            st["i"] += 1
+        return st["last"].copy()
+
+
+def draw_clip(page, t, lt, li, meta, g):
+    im = Clip.frame(page["fichier"], int(t * FPS))
+    d = ImageDraw.Draw(im)
+    if page["lignes"] and lt[li][0] <= t <= lt[li][1] + 0.6:     # the voice over the clip, as a caption bubble
+        cur = page["lignes"][li]
+        text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 90)
+        bh = bubble_height(text, 1300, 40, "x")
+        bubble(d, (310, 990 - bh, 1610, 990), text, (960, 990), 1.0, who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=40)
+    chrome(im, d, meta, g)
+    return im
+
+
 def frame(page, t, lt, meta, g, mapping) -> Image.Image:
+    if page["type"] == "clip":
+        li = max([i for i, (a, _) in enumerate(lt) if t >= a - 0.05] or [0])
+        return draw_clip(page, t, lt, li, meta, g)
     im = paper().copy() if not meta.get("_paper") else meta["_paper"].copy()
     d = ImageDraw.Draw(im)
     li = max([i for i, (a, _) in enumerate(lt) if t >= a - 0.05] or [0])
@@ -619,7 +695,18 @@ def frame(page, t, lt, meta, g, mapping) -> Image.Image:
         draw_content(im, d, page, t, lt, li, meta)
         draw_side(im, d, page, t, lt, li)
     chrome(im, d, meta, g)
-    return im
+    return camera(im, t, lt[-1][1] if lt else 1.0)
+
+
+def camera(im: Image.Image, t: float, dur: float) -> Image.Image:
+    """The camera lives (JG, 2026-12-14: extremely lively videos): each page arrives with a short punch-in, then
+    the camera pushes in slowly until the next page."""
+    z = 1 + 0.06 * (1 - ease(t / 0.4)) + 0.02 * min(1.0, max(0.0, t) / max(1.0, dur))
+    if z <= 1.001:
+        return im
+    w, h = int(W / z), int(H / z)
+    x, y = (W - w) // 2, (H - h) // 2 + 6
+    return im.crop((x, y, x + w, y + h)).resize((W, H), Image.BILINEAR)
 
 
 # --------------------------------------------------------------------------- subtitles
@@ -640,8 +727,6 @@ def main() -> None:
     out = VIDEOS / "out"
     out.mkdir(exist_ok=True)
     meta = {"label": f"{sb['niveau']} · {sb['numero']:03d} · {sb['titre']}", "niveau": sb["niveau"], "numero": sb["numero"], "titre": sb["titre"],
-            "logo": Image.open(ROOT / "tools/brand/logo-dark-512.png").convert("RGBA").resize((420, 420)),
-            "logo_small": Image.open(ROOT / "tools/brand/logo-dark-96.png").convert("RGBA").resize((80, 80)),
             "_paper": paper()}
     mapping = {n: s for n, s in sb.get("personnages_secondaires", {}).items() if s != "?"}
     global _debit
@@ -658,6 +743,11 @@ def main() -> None:
             subs.append((t, t + dur, re.sub(r"⟦([^⟧]*)⟧", r"/\1/", l.get("ecrit", l["dit"]))))
             audio += [a, np.zeros(int((l.get("pause", 0) + GAP_LINE) * SR), np.float32)]
             t += dur + l.get("pause", 0) + GAP_LINE
+        if not page["lignes"]:                    # a clip without voice: it lasts its "duree"
+            dur = float(page.get("duree", 3))
+            lt.append((0.0, dur))
+            audio.append(np.zeros(int(dur * SR), np.float32))
+            t += dur
         audio.append(np.zeros(int(GAP_PAGE * SR), np.float32))
         t += GAP_PAGE
         timeline.append((page, start, t, lt))
