@@ -4,10 +4,10 @@
  "numero": 1,
  "titre": "The verb “to be”",
  "etat": "brouillon-genere",
- "duree_estimee_s": 378.0,
+ "duree_estimee_s": 382.0,
  "personnages_secondaires": {
-  "Anna": "?",
-  "Karim": "?"
+  "Anna": "cliente-pied",
+  "Karim": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: I am, you are, he or she or it is, we are, they are.",
+     "dit": "Look at the board. I am, you are, he or she or it is, we are, they are.",
      "pose": "explique",
      "duree": 9.4,
-     "ecrit": "Here is the rule: I am · you are · he / she / it is · we are · they are."
+     "ecrit": "Look at the board. I am · you are · he / she / it is · we are · they are."
     }
    ],
    "ecran": {
@@ -156,9 +156,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” + an adjective or a number. This is the most common mistake for beginners.",
+     "dit": "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” plus an adjective or a number. This is the most common mistake for beginners.",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "Many languages say “I have 30 years” or “I have hunger”. English uses “to be” + an adjective or a number. This is the most common mistake for beginners."
     }
    ],
    "ecran": {
@@ -291,7 +292,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“I'm” sounds like: the word “time” without the t.",
+     "dit": "“I'm” sounds like ⟦aɪm⟧: the word “time” without the t.",
      "pose": "ecoute",
      "duree": 4.3,
      "ecrit": "“I'm” sounds like /aɪm/: the word “time” without the t."
@@ -313,7 +314,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like.",
+     "dit": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like ⟦ðeə⟧.",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "“you're” and “your” sound almost the same. “they're”, “their” and “there” all sound like /ðeə/."
@@ -335,7 +336,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In “he's” and “she's”, the s sounds like. In “it's”, it sounds like.",
+     "dit": "In “he's” and “she's”, the s sounds like a z sound. In “it's”, it sounds like an s sound.",
      "pose": "ecoute",
      "duree": 6.4,
      "ecrit": "In “he's” and “she's”, the s sounds like /z/. In “it's”, it sounds like /s/."
@@ -510,9 +511,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Hunger, thirst, cold, fear: “to be” + adjective.",
+     "dit": "Hunger, thirst, cold, fear: “to be” plus adjective.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Hunger, thirst, cold, fear: “to be” + adjective."
     }
    ],
    "ecran": {
@@ -556,8 +558,8 @@
    "type": "dialogue",
    "decor": "First day on a course. Two people meet.",
    "personnages": {
-    "Anna": "?",
-    "Karim": "?"
+    "Anna": "cliente-pied",
+    "Karim": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -606,6 +608,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Anna": "cliente-pied",
+    "Karim": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -648,8 +654,14 @@
    "consigne": "Complete with am, is or are.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with am, is or are.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "I blank happy.",
+     "dit": "I … happy.",
      "pose": "reflechi",
      "duree": 1.3,
      "pause": 5
@@ -673,7 +685,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They blank in Brussels.",
+     "dit": "They … in Brussels.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -697,7 +709,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "My brother blank a developer.",
+     "dit": "My brother … a developer.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -760,7 +772,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

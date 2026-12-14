@@ -4,11 +4,11 @@
  "numero": 2,
  "titre": "Introducing yourself",
  "etat": "brouillon-genere",
- "duree_estimee_s": 527.0,
+ "duree_estimee_s": 530.0,
  "personnages_secondaires": {
-  "Julie": "?",
-  "Samuel": "?",
-  "Tom": "?"
+  "Julie": "serveuse-pied",
+  "Samuel": "voisin-chemise-jaune-pied",
+  "Tom": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -60,10 +60,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Hello, I'm + name. I'm from + country. I'm a or an + job. I'm + age. Nice to meet you..",
+     "dit": "Look at the board. Hello, I'm plus name. I'm from plus country. I'm a or an plus job. I'm plus age. Nice to meet you.",
      "pose": "explique",
      "duree": 10.7,
-     "ecrit": "Here is the rule: Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you.."
+     "ecrit": "Look at the board. Hello, I'm + name. I'm from + country. I'm a / an + job. I'm + age. Nice to meet you."
     }
    ],
    "ecran": {
@@ -158,15 +158,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For where you come from, say “I'm from + country or city”. For your nationality, say “I'm + nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian.",
+     "dit": "For where you come from, say “I'm from plus country or city”. For your nationality, say “I'm plus nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian.",
      "pose": "explique",
-     "duree": 14.6
+     "duree": 14.6,
+     "ecrit": "For where you come from, say “I'm from + country or city”. For your nationality, say “I'm + nationality adjective”. In English, nationalities and languages always start with a capital letter: French, Belgian, Canadian."
     },
     {
      "qui": "marvette",
-     "dit": "For the place where you live now, say “I live in + city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase.",
+     "dit": "For the place where you live now, say “I live in plus city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase.",
      "pose": "explique",
-     "duree": 13.7
+     "duree": 13.7,
+     "ecrit": "For the place where you live now, say “I live in + city or country”. This sentence is in the present simple (lesson 6). For now, learn it as a fixed phrase."
     },
     {
      "qui": "john",
@@ -228,7 +230,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For your job, say “I'm a or an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”.",
+     "dit": "For your job, say “I'm a or an plus job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in plus area” (I work in IT, I work in a bank) or “I'm a student”.",
      "pose": "explique",
      "duree": 19.7,
      "ecrit": "For your job, say “I'm a / an + job”. You need the article: a before a consonant sound, an before a vowel sound. You can also say “I work in + area” (I work in IT, I work in a bank) or “I'm a student”."
@@ -256,9 +258,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "To introduce another person, say “This is + name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”.",
+     "dit": "To introduce another person, say “This is plus name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”.",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "To introduce another person, say “This is + name”, not “He is”: This is my colleague, Ana. On the phone, you also say “This is Paul” or “It's Paul”."
     }
    ],
    "ecran": {
@@ -319,9 +322,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "First name + surname.",
+     "dit": "First name plus surname.",
      "pose": "presente",
-     "duree": 1.7
+     "duree": 1.7,
+     "ecrit": "First name + surname."
     }
    ],
    "ecran": {
@@ -334,7 +338,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Say “Nice to meet you” in one breath: “to” is weak, and “meet you” often joins as.",
+     "dit": "Say “Nice to meet you” in one breath: “to” is weak, and “meet you” often joins as ⟦miːtʃuː⟧.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "Say “Nice to meet you” in one breath: “to” is weak /tə/, and “meet you” often joins as /miːtʃuː/."
@@ -601,9 +605,9 @@
    "type": "dialogue",
    "decor": "At a conference in Montréal, two people meet during the coffee break.",
    "personnages": {
-    "Julie": "?",
-    "Samuel": "?",
-    "Tom": "?"
+    "Julie": "serveuse-pied",
+    "Samuel": "voisin-chemise-jaune-pied",
+    "Tom": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -666,6 +670,11 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Julie": "serveuse-pied",
+    "Samuel": "voisin-chemise-jaune-pied",
+    "Tom": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -707,6 +716,12 @@
    "type": "a-toi",
    "consigne": "Choose the best phrase.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the best phrase.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "You arrive at the office at 9 am: Good morning or Good night?",
@@ -790,13 +805,14 @@
     },
     {
      "qui": "marvette",
-     "dit": "Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian.",
+     "dit": "Origin: I'm from plus country. Nationality with a capital letter: I'm French, I'm Canadian.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Origin: I'm from + country. Nationality with a capital letter: I'm French, I'm Canadian."
     },
     {
      "qui": "marvette",
-     "dit": "Job: I'm a or an + job. Question: What do you do?",
+     "dit": "Job: I'm a or an plus job. Question: What do you do?",
      "pose": "presente",
      "duree": 5.1,
      "ecrit": "Job: I'm a / an + job. Question: What do you do?"
@@ -823,7 +839,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

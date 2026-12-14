@@ -4,10 +4,10 @@
  "numero": 4,
  "titre": "“To be”: negatives and questions",
  "etat": "brouillon-genere",
- "duree_estimee_s": 527.0,
+ "duree_estimee_s": 531.0,
  "personnages_secondaires": {
-  "Nadia": "?",
-  "Pierre": "?"
+  "Nadia": "cliente-pied",
+  "Pierre": "chauffeur-taxi-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Negative: subject + am or is or are + not, Question: (Wh-) + am or is or are + subject?, Answer: Yes, I am. or No, I'm not..",
+     "dit": "Look at the board. Negative: subject plus am or is or are plus not, Question: (Wh-) plus am or is or are plus subject?, Answer: Yes, I am. or No, I'm not.",
      "pose": "explique",
      "duree": 14.6,
-     "ecrit": "Here is the rule: Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not.."
+     "ecrit": "Look at the board. Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "— you aren't he isn't we aren't they aren't",
+     "dit": "—. you aren't. he isn't. we aren't. they aren't.",
      "pose": "montre",
      "duree": 3.9
     }
@@ -129,9 +129,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "To ask a question with the answer yes or no, put the verb before the subject: You are French → Are you French? You don't need “do”.",
+     "dit": "To ask a question with the answer yes or no, put the verb before the subject: You are French, so Are you French? You don't need “do”.",
      "pose": "explique",
-     "duree": 11.6
+     "duree": 11.6,
+     "ecrit": "To ask a question with the answer yes or no, put the verb before the subject: You are French → Are you French? You don't need “do”."
     },
     {
      "qui": "marvette",
@@ -189,7 +190,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes or No + pronoun + verb. Use the same verb as in the question.",
+     "dit": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes or No plus pronoun plus verb. Use the same verb as in the question.",
      "pose": "explique",
      "duree": 12.0,
      "ecrit": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes / No + pronoun + verb. Use the same verb as in the question."
@@ -250,7 +251,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "For an open question, put the question word first, then the verb, then the subject: question word + am or is or are + subject? The main question words: what, where, who, how, how old, when, why.",
+     "dit": "For an open question, put the question word first, then the verb, then the subject: question word plus am or is or are plus subject? The main question words: what, where, who, how, how old, when, why.",
      "pose": "explique",
      "duree": 15.9,
      "ecrit": "For an open question, put the question word first, then the verb, then the subject: question word + am / is / are + subject? The main question words: what, where, who, how, how old, when, why."
@@ -278,9 +279,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Some ideas use a verb in English, not “be” + adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?",
+     "dit": "Some ideas use a verb in English, not “be” plus adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?",
      "pose": "explique",
-     "duree": 21.9
+     "duree": 21.9,
+     "ecrit": "Some ideas use a verb in English, not “be” + adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?"
     }
    ],
    "ecran": {
@@ -622,8 +624,8 @@
    "type": "dialogue",
    "decor": "Two colleagues talk on the phone before a meeting in Paris.",
    "personnages": {
-    "Nadia": "?",
-    "Pierre": "?"
+    "Nadia": "cliente-pied",
+    "Pierre": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -686,6 +688,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Pierre": "chauffeur-taxi-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -728,6 +734,12 @@
    "consigne": "Write the sentence in the negative (short form).",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Write the sentence in the negative (short form).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
      "qui": "john",
      "dit": "I am hungry.",
      "pose": "reflechi",
@@ -736,7 +748,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: I'm not hungry..",
+     "dit": "The answer is: I'm not hungry.",
      "pose": "pouce",
      "duree": 2.6
     }
@@ -760,10 +772,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: She isn't at work. or She's not at work..",
+     "dit": "The answer is: She isn't at work. or She's not at work.",
      "pose": "pouce",
      "duree": 5.1,
-     "ecrit": "The answer is: She isn't at work. / She's not at work.."
+     "ecrit": "The answer is: She isn't at work. / She's not at work."
     }
    ],
    "ecran": {
@@ -785,10 +797,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "The answer is: They aren't Canadian. or They're not Canadian..",
+     "dit": "The answer is: They aren't Canadian. or They're not Canadian.",
      "pose": "pouce",
      "duree": 4.3,
-     "ecrit": "The answer is: They aren't Canadian. / They're not Canadian.."
+     "ecrit": "The answer is: They aren't Canadian. / They're not Canadian."
     }
    ],
    "ecran": {
@@ -802,14 +814,14 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Negative: am or is or are + not → I'm not, she isn't (she's not), they aren't (they're not).",
+     "dit": "Negative: am or is or are plus not, so I'm not, she isn't (she's not), they aren't (they're not).",
      "pose": "presente",
      "duree": 8.1,
      "ecrit": "Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not)."
     },
     {
      "qui": "marvette",
-     "dit": "Yes or no question: change the order → Are you ready? Is it far? Never “do” with “to be”.",
+     "dit": "Yes or no question: change the order, so Are you ready? Is it far? Never “do” with “to be”.",
      "pose": "presente",
      "duree": 8.1,
      "ecrit": "Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”."
@@ -823,9 +835,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Open question: Wh- + be + subject → Where are you? What's your name?",
+     "dit": "Open question: Wh- plus be plus subject, so Where are you? What's your name?",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Open question: Wh- + be + subject → Where are you? What's your name?"
     }
    ],
    "ecran": {
@@ -843,7 +856,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

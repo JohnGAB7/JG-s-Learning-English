@@ -4,10 +4,10 @@
  "numero": 7,
  "titre": "Adverbs of frequency",
  "etat": "brouillon-genere",
- "duree_estimee_s": 476.0,
+ "duree_estimee_s": 483.0,
  "personnages_secondaires": {
-  "Coach": "?",
-  "Émilie": "?"
+  "Coach": "voisin-chemise-jaune-pied",
+  "Émilie": "responsable-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: subject + always or usually or often or sometimes or never + verb, subject + be + adverb, How often…? — once or twice or three times a week.",
+     "dit": "Look at the board. subject plus always or usually or often or sometimes or never plus verb, subject plus be plus adverb, How often…? — once or twice or three times a week.",
      "pose": "explique",
      "duree": 15.0,
-     "ecrit": "Here is the rule: subject + always / usually / often / sometimes / never + verb · subject + be + adverb · How often…? — once / twice / three times a week."
+     "ecrit": "Look at the board. subject + always / usually / often / sometimes / never + verb · subject + be + adverb · How often…? — once / twice / three times a week."
     }
    ],
    "ecran": {
@@ -318,7 +318,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“often” is (silent t) or: both are correct. American:.",
+     "dit": "“often” is ⟦ˈɒfn⟧ (silent t) or: both are correct. American:.",
      "pose": "ecoute",
      "duree": 5.1,
      "ecrit": "“often” is /ˈɒfn/ (silent t) or /ˈɒftən/: both are correct. American: /ˈɔːfn/."
@@ -583,8 +583,8 @@
    "type": "dialogue",
    "decor": "A fitness coach in Ottawa asks a new client about her habits.",
    "personnages": {
-    "Coach": "?",
-    "Émilie": "?"
+    "Coach": "voisin-chemise-jaune-pied",
+    "Émilie": "responsable-pied"
    },
    "lignes": [
     {
@@ -654,6 +654,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Coach": "voisin-chemise-jaune-pied",
+    "Émilie": "responsable-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -695,6 +699,12 @@
    "type": "a-toi",
    "consigne": "Write the right adverb for each percentage: always, usually, often, sometimes, hardly ever, never.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the right adverb for each percentage: always, usually, often, sometimes, hardly ever, never.",
+     "pose": "presente",
+     "duree": 6.9
+    },
     {
      "qui": "john",
      "dit": "100%",
@@ -745,9 +755,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "≈ 50%",
+     "dit": "sounds like 50%",
      "pose": "reflechi",
      "duree": 0.9,
+     "ecrit": "≈ 50%",
      "pause": 5
     },
     {
@@ -806,7 +817,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

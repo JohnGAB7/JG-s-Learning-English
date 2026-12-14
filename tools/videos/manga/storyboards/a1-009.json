@@ -4,10 +4,10 @@
  "numero": 9,
  "titre": "Present simple or present continuous?",
  "etat": "brouillon-genere",
- "duree_estimee_s": 517.0,
+ "duree_estimee_s": 520.0,
  "personnages_secondaires": {
-  "Awa": "?",
-  "Hugo": "?"
+  "Hugo": "etudiant-pied",
+  "Awa": "serveuse-pied"
  },
  "pages": [
   {
@@ -29,9 +29,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Almost! Today's lesson: Present simple or present continuous?.",
+     "dit": "Almost! Today's lesson: Present simple or present continuous?",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "Almost! Today's lesson: Present simple or present continuous?."
     },
     {
      "qui": "john",
@@ -58,10 +59,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Habit, fact, permanent, state → I work or I know, Now, temporary, change → I'm working.",
+     "dit": "Look at the board. Habit, fact, permanent, state, so I work or I know, Now, temporary, change, so I'm working.",
      "pose": "explique",
      "duree": 9.0,
-     "ecrit": "Here is the rule: Habit, fact, permanent, state → I work / I know · Now, temporary, change → I'm working."
+     "ecrit": "Look at the board. Habit, fact, permanent, state → I work / I know · Now, temporary, change → I'm working."
     }
    ],
    "ecran": {
@@ -166,9 +167,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "This is a classic trap: you want to say something about now, so you think “now = -ing”. But “want” is a state verb: I want a coffee now.",
+     "dit": "This is a classic trap: you want to say something about now, so you think “now means -ing”. But “want” is a state verb: I want a coffee now.",
      "pose": "explique",
-     "duree": 12.4
+     "duree": 12.4,
+     "ecrit": "This is a classic trap: you want to say something about now, so you think “now = -ing”. But “want” is a state verb: I want a coffee now."
     },
     {
      "qui": "john",
@@ -226,7 +228,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "The most common is “think”. I think it's a good idea (= my opinion, state) or I'm thinking about my holiday (= using my mind now, action).",
+     "dit": "The most common is “think”. I think it's a good idea ( means my opinion, state) or I'm thinking about my holiday ( means using my mind now, action).",
      "pose": "explique",
      "duree": 11.6,
      "ecrit": "The most common is “think”. I think it's a good idea (= my opinion, state) / I'm thinking about my holiday (= using my mind now, action)."
@@ -281,9 +283,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "usually → simple; today → continuous.",
+     "dit": "usually, so simple; today, so continuous.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "usually → simple; today → continuous."
     }
    ],
    "ecran": {
@@ -323,9 +326,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Listen! → continuous.",
+     "dit": "Listen!, so continuous.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "Listen! → continuous."
     }
    ],
    "ecran": {
@@ -382,7 +386,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“What do you do?” often sounds like, with stress on the last “do”. “What are you doing?”: stress on DO-ing.",
+     "dit": "“What do you do?” often sounds like ⟦wɒt də jə ˈduː⟧, with stress on the last “do”. “What are you doing?”: stress on DO-ing.",
      "pose": "ecoute",
      "duree": 10.3,
      "ecrit": "“What do you do?” often sounds like /wɒt də jə ˈduː/, with stress on the last “do”. “What are you doing?”: stress on DO-ing."
@@ -557,9 +561,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Action happening now (Look!) → present continuous.",
+     "dit": "Action happening now (Look!), so present continuous.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "Action happening now (Look!) → present continuous."
     }
    ],
    "ecran": {
@@ -587,9 +592,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Habit (every Monday) → present simple.",
+     "dit": "Habit (every Monday), so present simple.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Habit (every Monday) → present simple."
     }
    ],
    "ecran": {
@@ -603,8 +609,8 @@
    "type": "dialogue",
    "decor": "On a train from Paris to Brussels, two travellers start talking.",
    "personnages": {
-    "Awa": "?",
-    "Hugo": "?"
+    "Hugo": "etudiant-pied",
+    "Awa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -667,6 +673,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Hugo": "etudiant-pied",
+    "Awa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -708,6 +718,12 @@
    "type": "a-toi",
    "consigne": "Choose the right form.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "I (go or am going) to work by bike every day.",
@@ -796,9 +812,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Signal words: every day, usually, never → simple; now, at the moment, this week, Look! → continuous.",
+     "dit": "Signal words: every day, usually, never, so simple; now, at the moment, this week, Look!, so continuous.",
      "pose": "presente",
-     "duree": 7.3
+     "duree": 7.3,
+     "ecrit": "Signal words: every day, usually, never → simple; now, at the moment, this week, Look! → continuous."
     },
     {
      "qui": "marvette",
@@ -822,7 +839,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

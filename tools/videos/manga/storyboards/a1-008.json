@@ -4,10 +4,10 @@
  "numero": 8,
  "titre": "The present continuous",
  "etat": "brouillon-genere",
- "duree_estimee_s": 500.0,
+ "duree_estimee_s": 503.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Malik": "?"
+  "Malik": "serveur-cafe-pied",
+  "Inès": "cliente-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Make the present continuous with “to be” in the present (am, is, are) + the verb with -ing. All the rules of “to be” from lessons 1 and 4 work here: short forms, negatives with not, questions with a change of order, short answers with be.",
+     "dit": "Make the present continuous with “to be” in the present (am, is, are) plus the verb with -ing. All the rules of “to be” from lessons 1 and 4 work here: short forms, negatives with not, questions with a change of order, short answers with be.",
      "pose": "presente",
-     "duree": 19.7
+     "duree": 19.7,
+     "ecrit": "Make the present continuous with “to be” in the present (am, is, are) + the verb with -ing. All the rules of “to be” from lessons 1 and 4 work here: short forms, negatives with not, questions with a change of order, short answers with be."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: subject + am or is or are (+ not) + verb-ing, Am or Is or Are + subject + verb-ing?.",
+     "dit": "Look at the board. subject plus am or is or are ( plus not) plus verb-ing, Am or Is or Are plus subject plus verb-ing?",
      "pose": "explique",
      "duree": 10.7,
-     "ecrit": "Here is the rule: subject + am / is / are (+ not) + verb-ing · Am / Is / Are + subject + verb-ing?."
+     "ecrit": "Look at the board. subject + am / is / are (+ not) + verb-ing · Am / Is / Are + subject + verb-ing?"
     }
    ],
    "ecran": {
@@ -77,9 +78,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "be + -ing be + not + -ing be before the subject be only Wh- + be + subject + -ing",
+     "dit": "be plus -ing. be plus not plus -ing. be before the subject. be only. Wh- plus be plus subject plus -ing.",
      "pose": "montre",
-     "duree": 9.0
+     "duree": 9.0,
+     "ecrit": "be + -ing. be + not + -ing. be before the subject. be only. Wh- + be + subject + -ing."
     }
    ],
    "ecran": {
@@ -129,13 +131,14 @@
     },
     {
      "qui": "marvette",
-     "dit": "Double the last letter in one-syllable verbs that end in consonant + vowel + consonant (run, sit, stop), and in two-syllable verbs stressed on the last syllable (beGIN → beginning). Don't double w, x or y: snow → snowing, fix → fixing, play → playing.",
+     "dit": "Double the last letter in one-syllable verbs that end in consonant plus vowel plus consonant (run, sit, stop), and in two-syllable verbs stressed on the last syllable (beGIN, so beginning). Don't double w, x or y: snow, so snowing, fix, so fixing, play, so playing.",
      "pose": "explique",
-     "duree": 19.3
+     "duree": 19.3,
+     "ecrit": "Double the last letter in one-syllable verbs that end in consonant + vowel + consonant (run, sit, stop), and in two-syllable verbs stressed on the last syllable (beGIN → beginning). Don't double w, x or y: snow → snowing, fix → fixing, play → playing."
     },
     {
      "qui": "john",
-     "dit": "British or American: travel → travelling (UK) or traveling (US). British English doubles a final l even when the stress is not on the last syllable.",
+     "dit": "British or American: travel, so travelling (UK) or traveling (US). British English doubles a final l even when the stress is not on the last syllable.",
      "pose": "reflechi",
      "duree": 11.1,
      "ecrit": "British / American: travel → travelling (UK) / traveling (US). British English doubles a final l even when the stress is not on the last syllable."
@@ -325,7 +328,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "-ing is: a short i and a nasal sound at the back of the mouth, with no hard g at the end.",
+     "dit": "-ing is ⟦ɪŋ⟧: a short i and a nasal sound at the back of the mouth, with no hard g at the end.",
      "pose": "ecoute",
      "duree": 9.9,
      "ecrit": "-ing is /ɪŋ/: a short i and a nasal sound at the back of the mouth, with no hard g at the end."
@@ -544,9 +547,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Action happening now → present continuous.",
+     "dit": "Action happening now, so present continuous.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Action happening now → present continuous."
     }
    ],
    "ecran": {
@@ -590,8 +594,8 @@
    "type": "dialogue",
    "decor": "On a Saturday afternoon, Malik, in Brussels, calls his sister Inès in Toulouse.",
    "personnages": {
-    "Inès": "?",
-    "Malik": "?"
+    "Malik": "serveur-cafe-pied",
+    "Inès": "cliente-pied"
    },
    "lignes": [
     {
@@ -654,6 +658,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Malik": "serveur-cafe-pied",
+    "Inès": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -695,6 +703,12 @@
    "type": "a-toi",
    "consigne": "Write the -ing form.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the -ing form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "make",
@@ -768,16 +782,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "am or is or are + verb-ing. Negative with not; question with be first (never do).",
+     "dit": "am or is or are plus verb-ing. Negative with not; question with be first (never do).",
      "pose": "presente",
      "duree": 6.9,
      "ecrit": "am / is / are + verb-ing. Negative with not; question with be first (never do)."
     },
     {
      "qui": "marvette",
-     "dit": "Spelling: making (no e), running (double consonant), lying (-ie → -y).",
+     "dit": "Spelling: making (no e), running (double consonant), lying (-ie, so -y).",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "Spelling: making (no e), running (double consonant), lying (-ie → -y)."
     },
     {
      "qui": "marvette",
@@ -807,7 +822,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

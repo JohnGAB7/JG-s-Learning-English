@@ -4,12 +4,12 @@
  "numero": 10,
  "titre": "Subject and object pronouns",
  "etat": "brouillon-genere",
- "duree_estimee_s": 481.0,
+ "duree_estimee_s": 484.0,
  "personnages_secondaires": {
-  "Clara": "?",
-  "Clara and Mariam": "?",
-  "Mariam": "?",
-  "Paul": "?"
+  "Clara": "serveuse-pied",
+  "Mariam": "responsable-pied",
+  "Paul": "serveur-cafe-pied",
+  "Clara and Mariam": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -60,10 +60,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: Subject + verb + object: I, you, he, she, it, we, they → me, you, him, her, it, us, them.",
+     "dit": "Look at the board. Subject plus verb plus object: I, you, he, she, it, we, they, so me, you, him, her, it, us, them.",
      "pose": "explique",
      "duree": 15.4,
-     "ecrit": "Here is the rule: Subject + verb + object: I · you · he · she · it · we · they → me · you · him · her · it · us · them."
+     "ecrit": "Look at the board. Subject + verb + object: I · you · he · she · it · we · they → me · you · him · her · it · us · them."
     }
    ],
    "ecran": {
@@ -212,9 +212,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "When the thing is a pronoun (it, them), normally put the thing first, then “to” + person: Give it to me. “Give me it” is heard in informal British English, but “Give it to me” is always safe.",
+     "dit": "When the thing is a pronoun (it, them), normally put the thing first, then “to” plus person: Give it to me. “Give me it” is heard in informal British English, but “Give it to me” is always safe.",
      "pose": "explique",
-     "duree": 16.3
+     "duree": 16.3,
+     "ecrit": "When the thing is a pronoun (it, them), normally put the thing first, then “to” + person: Give it to me. “Give me it” is heard in informal British English, but “Give it to me” is always safe."
     }
    ],
    "ecran": {
@@ -554,10 +555,10 @@
    "type": "dialogue",
    "decor": "Two friends prepare a birthday party for their flatmate in their flat in Lyon.",
    "personnages": {
-    "Clara": "?",
-    "Clara and Mariam": "?",
-    "Mariam": "?",
-    "Paul": "?"
+    "Clara": "serveuse-pied",
+    "Mariam": "responsable-pied",
+    "Paul": "serveur-cafe-pied",
+    "Clara and Mariam": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -627,6 +628,12 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Clara": "serveuse-pied",
+    "Mariam": "responsable-pied",
+    "Paul": "serveur-cafe-pied",
+    "Clara and Mariam": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -668,6 +675,12 @@
    "type": "a-toi",
    "consigne": "Write the object pronoun.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the object pronoun.",
+     "pose": "presente",
+     "duree": 2.6
+    },
     {
      "qui": "john",
      "dit": "I",
@@ -754,9 +767,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "A thing = it. A person whose gender you don't know = they (+ are).",
+     "dit": "A thing means it. A person whose gender you don't know means they ( plus are).",
      "pose": "presente",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "A thing = it. A person whose gender you don't know = they (+ are)."
     },
     {
      "qui": "marvette",
@@ -781,7 +795,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
