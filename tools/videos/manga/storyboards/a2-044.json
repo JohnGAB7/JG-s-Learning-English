@@ -4,10 +4,10 @@
  "numero": 44,
  "titre": "“Used to” (past habits)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 490.0,
+ "duree_estimee_s": 496.0,
  "personnages_secondaires": {
-  "Inès": "?",
-  "Joseph": "?"
+  "Inès": "cliente-pied",
+  "Joseph": "voisin-cles-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: used to + base verb, didn't use to + base, Did … use to + base?.",
+     "dit": "Look at the board. used to plus base verb, didn't use to plus base, Did … use to plus base?",
      "pose": "explique",
      "duree": 9.4,
-     "ecrit": "Here is the rule: used to + base verb · didn't use to + base · Did … use to + base?."
+     "ecrit": "Look at the board. used to + base verb · didn't use to + base · Did … use to + base?"
     }
    ],
    "ecran": {
@@ -202,16 +202,17 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "“Be used to + noun or verb-ing” means “be familiar with something, find it normal”. It is a different structure and it exists in the present: “I'm used to the cold.” You will study it at B1.",
+     "dit": "“Be used to plus noun or verb-ing” means “be familiar with something, find it normal”. It is a different structure and it exists in the present: “I'm used to the cold.” You will study it at B1.",
      "pose": "explique",
      "duree": 15.9,
      "ecrit": "“Be used to + noun / verb-ing” means “be familiar with something, find it normal”. It is a different structure and it exists in the present: “I'm used to the cold.” You will study it at B1."
     },
     {
      "qui": "marvette",
-     "dit": "For now, remember: used to + base verb = finished past habit; be used to + -ing = find something normal.",
+     "dit": "For now, remember: used to plus base verb means finished past habit; be used to plus -ing means find something normal.",
      "pose": "explique",
-     "duree": 9.0
+     "duree": 9.0,
+     "ecrit": "For now, remember: used to + base verb = finished past habit; be used to + -ing = find something normal."
     }
    ],
    "ecran": {
@@ -288,7 +289,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“used to” is, with an s sound, like “juice” + “tuh”. The two t sounds join into one.",
+     "dit": "“used to” is ⟦ˈjuːs tə⟧, with an s sound, like “juice” plus “tuh”. The two t sounds join into one.",
      "pose": "ecoute",
      "duree": 8.6,
      "ecrit": "“used to” is /ˈjuːs tə/, with an s sound, like “juice” + “tuh”. The two t sounds join into one."
@@ -477,9 +478,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "There is no present “use to”: use usually + present simple.",
+     "dit": "There is no present “use to”: use usually plus present simple.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "There is no present “use to”: use usually + present simple."
     }
    ],
    "ecran": {
@@ -554,8 +556,8 @@
    "type": "dialogue",
    "decor": "A grandfather, Joseph, shows old photos of Bafoussam to his granddaughter Inès, who lives in Brussels.",
    "personnages": {
-    "Inès": "?",
-    "Joseph": "?"
+    "Inès": "cliente-pied",
+    "Joseph": "voisin-cles-pied"
    },
    "lignes": [
     {
@@ -618,6 +620,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Joseph": "voisin-cles-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -660,8 +666,14 @@
    "consigne": "Choose the right form: used to, use to or usually.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right form: used to, use to or usually.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
      "qui": "john",
-     "dit": "I blank play tennis, but I stopped last year.",
+     "dit": "I … play tennis, but I stopped last year.",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -685,7 +697,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Did you blank live in the city centre?",
+     "dit": "Did you … live in the city centre?",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -709,7 +721,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Now I blank cycle to work.",
+     "dit": "Now I … cycle to work.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -732,9 +744,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Used to + base verb = a past habit or situation that has changed.",
+     "dit": "Used to plus base verb means a past habit or situation that has changed.",
      "pose": "presente",
-     "duree": 6.0
+     "duree": 6.0,
+     "ecrit": "Used to + base verb = a past habit or situation that has changed."
     },
     {
      "qui": "marvette",
@@ -770,7 +783,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

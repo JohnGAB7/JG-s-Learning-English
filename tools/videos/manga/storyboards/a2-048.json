@@ -4,10 +4,10 @@
  "numero": 48,
  "titre": "“Too” and “enough”",
  "etat": "brouillon-genere",
- "duree_estimee_s": 464.0,
+ "duree_estimee_s": 466.0,
  "personnages_secondaires": {
-  "Aïssatou": "?",
-  "Kevin": "?"
+  "Kevin": "serveur-cafe-pied",
+  "Aïssatou": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: too + adjective (+ to + base), too much or too many + noun, adjective + enough (+ to + base), enough + noun.",
+     "dit": "Look at the board. too plus adjective ( plus to plus base), too much or too many plus noun, adjective plus enough ( plus to plus base), enough plus noun.",
      "pose": "explique",
      "duree": 13.3,
-     "ecrit": "Here is the rule: too + adjective (+ to + base) · too much / too many + noun · adjective + enough (+ to + base) · enough + noun."
+     "ecrit": "Look at the board. too + adjective (+ to + base) · too much / too many + noun · adjective + enough (+ to + base) · enough + noun."
     }
    ],
    "ecran": {
@@ -77,7 +77,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "There's too much traffic in Lagos. There are too many people on this bus. He talks too much. too little time, too few chairs",
+     "dit": "There's too much traffic in Lagos. There are too many people on this bus. He talks too much. too little time, too few chairs.",
      "pose": "montre",
      "duree": 10.3
     }
@@ -173,9 +173,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "In the negative, “not … enough” means “less than necessary”: it is often the opposite of too. “The room isn't big enough” = “The room is too small”.",
+     "dit": "In the negative, “not … enough” means “less than necessary”: it is often the opposite of too. “The room isn't big enough” means “The room is too small”.",
      "pose": "explique",
-     "duree": 12.0
+     "duree": 12.0,
+     "ecrit": "In the negative, “not … enough” means “less than necessary”: it is often the opposite of too. “The room isn't big enough” = “The room is too small”."
     }
    ],
    "ecran": {
@@ -221,13 +222,14 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Add “to + base verb” to show the result: “too + adjective + to” and “adjective + enough + to”.",
+     "dit": "Add “to plus base verb” to show the result: “too plus adjective plus to” and “adjective plus enough plus to”.",
      "pose": "explique",
-     "duree": 8.6
+     "duree": 8.6,
+     "ecrit": "Add “to + base verb” to show the result: “too + adjective + to” and “adjective + enough + to”."
     },
     {
      "qui": "marvette",
-     "dit": "To say who, add “for + noun or pronoun” before to: “too difficult for me to understand”.",
+     "dit": "To say who, add “for plus noun or pronoun” before to: “too difficult for me to understand”.",
      "pose": "explique",
      "duree": 7.3,
      "ecrit": "To say who, add “for + noun / pronoun” before to: “too difficult for me to understand”."
@@ -270,9 +272,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "too hot = a problem.",
+     "dit": "too hot means a problem.",
      "pose": "presente",
-     "duree": 2.1
+     "duree": 2.1,
+     "ecrit": "too hot = a problem."
     }
    ],
    "ecran": {
@@ -291,9 +294,10 @@
     },
     {
      "qui": "john",
-     "dit": "too + adverb.",
+     "dit": "too plus adverb.",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "too + adverb."
     }
    ],
    "ecran": {
@@ -312,9 +316,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "very cold = a lot; not too cold = still OK.",
+     "dit": "very cold means a lot; not too cold means still OK.",
      "pose": "presente",
-     "duree": 4.7
+     "duree": 4.7,
+     "ecrit": "very cold = a lot; not too cold = still OK."
     }
    ],
    "ecran": {
@@ -327,7 +332,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“too” is, the same sound as “two” and strong “to”. It is never weak and is often stressed: It's TOO expensive.",
+     "dit": "“too” is ⟦tuː⟧, the same sound as “two” and strong “to”. It is never weak and is often stressed: It's TOO expensive.",
      "pose": "ecoute",
      "duree": 9.4,
      "ecrit": "“too” is /tuː/, the same sound as “two” and strong “to”. It is never weak and is often stressed: It's TOO expensive."
@@ -349,7 +354,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“enough” is: the final gh sounds, and the stress is on the second syllable.",
+     "dit": "“enough” is ⟦ɪˈnʌf⟧: the final gh sounds ⟦f⟧, and the stress is on the second syllable.",
      "pose": "ecoute",
      "duree": 6.9,
      "ecrit": "“enough” is /ɪˈnʌf/: the final gh sounds /f/, and the stress is on the second syllable."
@@ -592,8 +597,8 @@
    "type": "dialogue",
    "decor": "Kevin and Aïssatou are looking for a room for their mother's birthday party in Yaoundé.",
    "personnages": {
-    "Aïssatou": "?",
-    "Kevin": "?"
+    "Kevin": "serveur-cafe-pied",
+    "Aïssatou": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -656,6 +661,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Kevin": "serveur-cafe-pied",
+    "Aïssatou": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -698,8 +707,14 @@
    "consigne": "Complete with too or enough.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with too or enough.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "I can't reach the shelf. I'm not tall blank.",
+     "dit": "I can't reach the shelf. I'm not tall ….",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -723,7 +738,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "The music is blank loud. Please turn it down.",
+     "dit": "The music is … loud. Please turn it down.",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -747,7 +762,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Do you have blank time to help me?",
+     "dit": "Do you have … time to help me?",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -770,26 +785,28 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "too + adjective or adverb = more than OK (a problem); very = a lot (no problem).",
+     "dit": "too plus adjective or adverb means more than OK (a problem); very means a lot (no problem).",
      "pose": "presente",
      "duree": 7.3,
      "ecrit": "too + adjective / adverb = more than OK (a problem); very = a lot (no problem)."
     },
     {
      "qui": "marvette",
-     "dit": "too much + uncountable, too many + plural.",
+     "dit": "too much plus uncountable, too many plus plural.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "too much + uncountable, too many + plural."
     },
     {
      "qui": "marvette",
-     "dit": "adjective + enough, but enough + noun.",
+     "dit": "adjective plus enough, but enough plus noun.",
      "pose": "presente",
-     "duree": 3.0
+     "duree": 3.0,
+     "ecrit": "adjective + enough, but enough + noun."
     },
     {
      "qui": "marvette",
-     "dit": "too … to or … enough to + base verb (do not repeat the object at the end).",
+     "dit": "too … to or … enough to plus base verb (do not repeat the object at the end).",
      "pose": "presente",
      "duree": 7.7,
      "ecrit": "too … to / … enough to + base verb (do not repeat the object at the end)."
@@ -810,7 +827,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

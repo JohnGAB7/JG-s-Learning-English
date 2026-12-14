@@ -4,10 +4,10 @@
  "numero": 49,
  "titre": "The future with “will”",
  "etat": "brouillon-genere",
- "duree_estimee_s": 458.0,
+ "duree_estimee_s": 461.0,
  "personnages_secondaires": {
-  "Grace": "?",
-  "Marc": "?"
+  "Grace": "infirmiere-pied",
+  "Marc": "chauffeur-taxi-pied"
  },
  "pages": [
   {
@@ -58,10 +58,10 @@
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: subject + will ('ll) + base verb, won't + base, Will + subject + base …?.",
+     "dit": "Look at the board. subject plus will ('ll) plus base verb, won't plus base, Will plus subject plus base …?",
      "pose": "explique",
      "duree": 9.4,
-     "ecrit": "Here is the rule: subject + will ('ll) + base verb · won't + base · Will + subject + base …?."
+     "ecrit": "Look at the board. subject + will ('ll) + base verb · won't + base · Will + subject + base …?"
     }
    ],
    "ecran": {
@@ -130,7 +130,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "We also use it to offer help, to promise, and to refuse (won't = doesn't want to or doesn't work).",
+     "dit": "We also use it to offer help, to promise, and to refuse (won't means doesn't want to or doesn't work).",
      "pose": "explique",
      "duree": 8.6,
      "ecrit": "We also use it to offer help, to promise, and to refuse (won't = doesn't want to / doesn't work)."
@@ -174,9 +174,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "For a negative opinion, English prefers “I don't think + will” to “I think + won't”: “I don't think it will rain” sounds more natural than “I think it won't rain”.",
+     "dit": "For a negative opinion, English prefers “I don't think plus will” to “I think plus won't”: “I don't think it will rain” sounds more natural than “I think it won't rain”.",
      "pose": "explique",
-     "duree": 13.3
+     "duree": 13.3,
+     "ecrit": "For a negative opinion, English prefers “I don't think + will” to “I think + won't”: “I don't think it will rain” sounds more natural than “I think it won't rain”."
     }
    ],
    "ecran": {
@@ -195,9 +196,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Summary: decision made now, offer, promise, opinion → will; plan already decided or visible evidence → be going to.",
+     "dit": "Summary: decision made now, offer, promise, opinion, so will; plan already decided or visible evidence, so be going to.",
      "pose": "explique",
-     "duree": 8.1
+     "duree": 8.1,
+     "ecrit": "Summary: decision made now, offer, promise, opinion → will; plan already decided or visible evidence → be going to."
     }
    ],
    "ecran": {
@@ -296,7 +298,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“I'll” is, “you'll”, “we'll”: the final l is a “dark” l, with the tongue pulled back.",
+     "dit": "“I'll” is ⟦aɪl⟧, “you'll”, “we'll”: the final l is a “dark” l, with the tongue pulled back.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "“I'll” is /aɪl/, “you'll” /juːl/, “we'll” /wiːl/: the final l is a “dark” l, with the tongue pulled back."
@@ -340,7 +342,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“it'll” is, two syllables joined closely.",
+     "dit": "“it'll” is ⟦ˈɪtl⟧, two syllables joined closely.",
      "pose": "ecoute",
      "duree": 3.0,
      "ecrit": "“it'll” is /ˈɪtl/, two syllables joined closely."
@@ -561,8 +563,8 @@
    "type": "dialogue",
    "decor": "In a small company in Abidjan, Marc and his colleague Grace are getting ready for an important meeting.",
    "personnages": {
-    "Grace": "?",
-    "Marc": "?"
+    "Grace": "infirmiere-pied",
+    "Marc": "chauffeur-taxi-pied"
    },
    "lignes": [
     {
@@ -625,6 +627,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Grace": "infirmiere-pied",
+    "Marc": "chauffeur-taxi-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -667,8 +673,14 @@
    "consigne": "Complete with will or won't.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with will or won't.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "Don't worry, I blank forget your birthday.",
+     "dit": "Don't worry, I … forget your birthday.",
      "pose": "reflechi",
      "duree": 3.0,
      "pause": 5
@@ -692,7 +704,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "It's late. I think I blank go to bed.",
+     "dit": "It's late. I think I … go to bed.",
      "pose": "reflechi",
      "duree": 3.9,
      "pause": 5
@@ -716,7 +728,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "She's very ill, so she blank come to work today.",
+     "dit": "She's very ill, so she … come to work today.",
      "pose": "reflechi",
      "duree": 4.3,
      "pause": 5
@@ -739,9 +751,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "will ('ll) + base verb, the same for every subject; negative: won't.",
+     "dit": "will ('ll) plus base verb, the same for every subject; negative: won't.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "will ('ll) + base verb, the same for every subject; negative: won't."
     },
     {
      "qui": "marvette",
@@ -757,7 +770,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "He'll probably… or He probably won't…; I don't think + will.",
+     "dit": "He'll probably… or He probably won't…; I don't think plus will.",
      "pose": "presente",
      "duree": 4.7,
      "ecrit": "He'll probably… / He probably won't…; I don't think + will."
@@ -778,7 +791,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

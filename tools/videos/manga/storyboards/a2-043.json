@@ -4,10 +4,10 @@
  "numero": 43,
  "titre": "The past continuous",
  "etat": "brouillon-genere",
- "duree_estimee_s": 467.0,
+ "duree_estimee_s": 470.0,
  "personnages_secondaires": {
-  "Léa": "?",
-  "Officer": "?"
+  "Officer": "chauffeur-taxi-pied",
+  "Léa": "serveuse-pied"
  },
  "pages": [
   {
@@ -52,17 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The past continuous uses the past of “to be” (was or were, lesson 39) + verb-ing. It is the present continuous (lesson 8) moved into the past: I am working → I was working.",
+     "dit": "The past continuous uses the past of “to be” (was or were, lesson 39) plus verb-ing. It is the present continuous (lesson 8) moved into the past: I am working, so I was working.",
      "pose": "presente",
      "duree": 14.6,
      "ecrit": "The past continuous uses the past of “to be” (was / were, lesson 39) + verb-ing. It is the present continuous (lesson 8) moved into the past: I am working → I was working."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: was or were + verb-ing, long action (was or were + -ing) + when + short action (past simple).",
+     "dit": "Look at the board. was or were plus verb-ing, long action (was or were plus -ing) plus when plus short action (past simple).",
      "pose": "explique",
      "duree": 10.3,
-     "ecrit": "Here is the rule: was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)."
+     "ecrit": "Look at the board. was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)."
     }
    ],
    "ecran": {
@@ -289,9 +289,10 @@
     },
     {
      "qui": "john",
-     "dit": "Question: were + you + doing.",
+     "dit": "Question: were plus you plus doing.",
      "pose": "presente",
-     "duree": 2.6
+     "duree": 2.6,
+     "ecrit": "Question: were + you + doing."
     }
    ],
    "ecran": {
@@ -325,7 +326,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In positive sentences, “was” and “were” are weak: was, were (UK): I was working.",
+     "dit": "In positive sentences, “was” and “were” are weak: was ⟦wəz⟧, were (UK): I was working.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/."
@@ -347,7 +348,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In short answers and at the end of a sentence, they are strong: Yes, I was. Yes, we were.",
+     "dit": "In short answers and at the end of a sentence, they are strong: Yes, I was ⟦wɒz⟧. Yes, we were.",
      "pose": "ecoute",
      "duree": 9.0,
      "ecrit": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/."
@@ -575,7 +576,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "they or we or you → were.",
+     "dit": "they or we or you, so were.",
      "pose": "presente",
      "duree": 3.0,
      "ecrit": "they / we / you → were."
@@ -592,8 +593,8 @@
    "type": "dialogue",
    "decor": "At a police station in Namur, an officer asks a witness about a small bike accident.",
    "personnages": {
-    "Léa": "?",
-    "Officer": "?"
+    "Officer": "chauffeur-taxi-pied",
+    "Léa": "serveuse-pied"
    },
    "lignes": [
     {
@@ -663,6 +664,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Officer": "chauffeur-taxi-pied",
+    "Léa": "serveuse-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -705,8 +710,14 @@
    "consigne": "Complete with was or were.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with was or were.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
      "qui": "john",
-     "dit": "I blank reading a book.",
+     "dit": "I … reading a book.",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -730,7 +741,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They blank having lunch.",
+     "dit": "They … having lunch.",
      "pose": "reflechi",
      "duree": 1.7,
      "pause": 5
@@ -754,7 +765,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "blank you working at 10?",
+     "dit": "… you working at 10?",
      "pose": "reflechi",
      "duree": 2.1,
      "pause": 5
@@ -777,7 +788,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Past continuous = was or were + verb-ing.",
+     "dit": "Past continuous means was or were plus verb-ing.",
      "pose": "presente",
      "duree": 3.4,
      "ecrit": "Past continuous = was / were + verb-ing."
@@ -796,9 +807,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "While + two long actions at the same time.",
+     "dit": "While plus two long actions at the same time.",
      "pose": "presente",
-     "duree": 3.9
+     "duree": 3.9,
+     "ecrit": "While + two long actions at the same time."
     }
    ],
    "ecran": {
@@ -816,7 +828,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

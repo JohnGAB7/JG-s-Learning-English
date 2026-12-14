@@ -4,10 +4,10 @@
  "numero": 50,
  "titre": "Present continuous for future arrangements",
  "etat": "brouillon-genere",
- "duree_estimee_s": 486.0,
+ "duree_estimee_s": 491.0,
  "personnages_secondaires": {
-  "Moussa": "?",
-  "Pierre": "?"
+  "Moussa": "chauffeur-taxi-pied",
+  "Pierre": "voisin-lunettes-pied"
  },
  "pages": [
   {
@@ -52,17 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "The form is the present continuous (lesson 8): am or is or are + verb-ing. What changes is the meaning: with a future time word, the sentence is about the future.",
+     "dit": "The form is the present continuous (lesson 8): am or is or are plus verb-ing. What changes is the meaning: with a future time word, the sentence is about the future.",
      "pose": "presente",
      "duree": 13.3,
      "ecrit": "The form is the present continuous (lesson 8): am / is / are + verb-ing. What changes is the meaning: with a future time word, the sentence is about the future."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: am or is or are + verb-ing + future time word (tomorrow, on Friday, at 6, next week).",
+     "dit": "Look at the board. am or is or are plus verb-ing plus future time word (tomorrow, on Friday, at 6, next week).",
      "pose": "explique",
      "duree": 9.4,
-     "ecrit": "Here is the rule: am / is / are + verb-ing + future time word (tomorrow, on Friday, at 6, next week)."
+     "ecrit": "Look at the board. am / is / are + verb-ing + future time word (tomorrow, on Friday, at 6, next week)."
     }
    ],
    "ecran": {
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "an appointment a day off asking about plans asking for details use be",
+     "dit": "an appointment. a day off. asking about plans. asking for details. use be.",
      "pose": "montre",
      "duree": 5.6
     }
@@ -371,9 +371,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "appointment means a fixed time to see a doctor, an official, etc..",
+     "dit": "appointment means a fixed time to see a doctor, an official, etc.",
      "pose": "presente",
-     "duree": 5.1
+     "duree": 5.1,
+     "ecrit": "appointment means a fixed time to see a doctor, an official, etc.."
     }
    ],
    "ecran": {
@@ -565,8 +566,8 @@
    "type": "dialogue",
    "decor": "On the phone, Moussa tries to arrange a meeting with his friend Pierre in Ottawa.",
    "personnages": {
-    "Moussa": "?",
-    "Pierre": "?"
+    "Moussa": "chauffeur-taxi-pied",
+    "Pierre": "voisin-lunettes-pied"
    },
    "lignes": [
     {
@@ -629,6 +630,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Moussa": "chauffeur-taxi-pied",
+    "Pierre": "voisin-lunettes-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -670,6 +675,12 @@
    "type": "a-toi",
    "consigne": "Is the sentence about the future (an arrangement) or about now?",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Is the sentence about the future (an arrangement) or about now?",
+     "pose": "presente",
+     "duree": 5.6
+    },
     {
      "qui": "john",
      "dit": "I'm meeting Sarah tomorrow.",
@@ -743,9 +754,10 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Present continuous + future time word = fixed arrangement (it could go in your diary).",
+     "dit": "Present continuous plus future time word means fixed arrangement (it could go in your diary).",
      "pose": "presente",
-     "duree": 6.4
+     "duree": 6.4,
+     "ecrit": "Present continuous + future time word = fixed arrangement (it could go in your diary)."
     },
     {
      "qui": "marvette",
@@ -781,7 +793,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

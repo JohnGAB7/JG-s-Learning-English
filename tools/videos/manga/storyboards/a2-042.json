@@ -4,10 +4,10 @@
  "numero": 42,
  "titre": "The past simple: irregular verbs",
  "etat": "brouillon-genere",
- "duree_estimee_s": 471.0,
+ "duree_estimee_s": 475.0,
  "personnages_secondaires": {
-  "Claire": "?",
-  "Fatou": "?"
+  "Claire": "infirmiere-pied",
+  "Fatou": "cliente-pied"
  },
  "pages": [
   {
@@ -52,16 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "An irregular verb has a special past form: go → went, see → saw, buy → bought. As with regular verbs, the form is the same for every subject (I went, she went, they went).",
+     "dit": "An irregular verb has a special past form: go, so went, see, so saw, buy, so bought. As with regular verbs, the form is the same for every subject (I went, she went, they went).",
      "pose": "presente",
-     "duree": 15.0
+     "duree": 15.0,
+     "ecrit": "An irregular verb has a special past form: go → went, see → saw, buy → bought. As with regular verbs, the form is the same for every subject (I went, she went, they went)."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: subject + irregular past (went, saw, took…), didn't + base, Did + subject + base …?.",
+     "dit": "Look at the board. subject plus irregular past (went, saw, took…), didn't plus base, Did plus subject plus base …?",
      "pose": "explique",
      "duree": 9.4,
-     "ecrit": "Here is the rule: subject + irregular past (went, saw, took…) · didn't + base · Did + subject + base …?."
+     "ecrit": "Look at the board. subject + irregular past (went, saw, took…) · didn't + base · Did + subject + base …?"
     }
    ],
    "ecran": {
@@ -77,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "place, cut, have a price, strike, allow pay for, carry to a place, have an idea, give lessons, take hold of be seated, start, take a liquid, move in water, move fast on foot, move towards have information, get bigger, travel by air, make a picture, send through the air rest at night, have a feeling, go away, continue to have, see someone, post, use money or time",
+     "dit": "place, cut, have a price, strike, allow. pay for, carry to a place, have an idea, give lessons, take hold of. be seated, start, take a liquid, move in water, move fast on foot, move towards. have information, get bigger, travel by air, make a picture, send through the air. rest at night, have a feeling, go away, continue to have, see someone, post, use money or time.",
      "pose": "montre",
      "duree": 29.1
     }
@@ -279,7 +280,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "read → read: same spelling, but different sounds ( now, in the past). The context and the time word tell you the tense.",
+     "dit": "read, so read: same spelling, but different sounds ( now, in the past). The context and the time word tell you the tense.",
      "pose": "explique",
      "duree": 10.3,
      "ecrit": "read → read: same spelling, but different sounds (/riːd/ now, /red/ in the past). The context and the time word tell you the tense."
@@ -301,9 +302,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "go → went",
+     "dit": "go, so went",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "go → went"
     }
    ],
    "ecran": {
@@ -322,9 +324,10 @@
     },
     {
      "qui": "john",
-     "dit": "buy → bought",
+     "dit": "buy, so bought",
      "pose": "presente",
-     "duree": 1.3
+     "duree": 1.3,
+     "ecrit": "buy → bought"
     }
    ],
    "ecran": {
@@ -343,9 +346,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "have → had; “have a great time” = enjoy yourself",
+     "dit": "have, so had; “have a great time” means enjoy yourself",
      "pose": "presente",
-     "duree": 4.3
+     "duree": 4.3,
+     "ecrit": "have → had; “have a great time” = enjoy yourself"
     }
    ],
    "ecran": {
@@ -358,7 +362,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "All -ought or -aught forms sound: bought, thought, taught, caught. The gh is silent.",
+     "dit": "All -ought or -aught forms sound ⟦ɔːt⟧: bought, thought, taught, caught. The gh is silent.",
      "pose": "ecoute",
      "duree": 8.1,
      "ecrit": "All -ought / -aught forms sound /ɔːt/: bought /bɔːt/, thought /θɔːt/, taught /tɔːt/, caught /kɔːt/. The gh is silent."
@@ -380,7 +384,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“said” is, not; “says” is.",
+     "dit": "“said” is ⟦sed⟧, not; “says” is ⟦sez⟧.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "“said” is /sed/, not /seɪd/; “says” is /sez/."
@@ -402,7 +406,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Past “read” is, like the colour “red”.",
+     "dit": "Past “read” is ⟦red⟧, like the colour “red”.",
      "pose": "ecoute",
      "duree": 3.4,
      "ecrit": "Past “read” is /red/, like the colour “red”."
@@ -607,9 +611,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "didn't + base, even with an irregular verb.",
+     "dit": "didn't plus base, even with an irregular verb.",
      "pose": "presente",
-     "duree": 3.4
+     "duree": 3.4,
+     "ecrit": "didn't + base, even with an irregular verb."
     }
    ],
    "ecran": {
@@ -623,8 +628,8 @@
    "type": "dialogue",
    "decor": "Fatou is back from a trip to Canada. Her friend Claire calls her from Lyon.",
    "personnages": {
-    "Claire": "?",
-    "Fatou": "?"
+    "Claire": "infirmiere-pied",
+    "Fatou": "cliente-pied"
    },
    "lignes": [
     {
@@ -687,6 +692,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Claire": "infirmiere-pied",
+    "Fatou": "cliente-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -728,6 +737,12 @@
    "type": "a-toi",
    "consigne": "Write the past simple of each irregular verb.",
    "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the past simple of each irregular verb.",
+     "pose": "presente",
+     "duree": 4.3
+    },
     {
      "qui": "john",
      "dit": "go",
@@ -813,7 +828,7 @@
     },
     {
      "qui": "marvette",
-     "dit": "Negatives and questions: didn't or Did + base (didn't go, Did you see…?).",
+     "dit": "Negatives and questions: didn't or Did plus base (didn't go, Did you see…?).",
      "pose": "presente",
      "duree": 5.6,
      "ecrit": "Negatives and questions: didn't / Did + base (didn't go, Did you see…?)."
@@ -840,7 +855,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },

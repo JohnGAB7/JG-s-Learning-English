@@ -4,10 +4,10 @@
  "numero": 45,
  "titre": "“Be going to” (plans and predictions)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 468.0,
+ "duree_estimee_s": 472.0,
  "personnages_secondaires": {
-  "Ama": "?",
-  "Lucas": "?"
+  "Lucas": "voisin-chemise-jaune-pied",
+  "Ama": "voisine-tresses-pied"
  },
  "pages": [
   {
@@ -52,17 +52,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "Use the present of “to be” (am or is or are), then “going to” and the base verb. Only “be” changes with the subject; “going to” + base verb never changes.",
+     "dit": "Use the present of “to be” (am or is or are), then “going to” and the base verb. Only “be” changes with the subject; “going to” plus base verb never changes.",
      "pose": "presente",
      "duree": 13.3,
      "ecrit": "Use the present of “to be” (am / is / are), then “going to” and the base verb. Only “be” changes with the subject; “going to” + base verb never changes."
     },
     {
      "qui": "john",
-     "dit": "Here is the rule: am or is or are + going to + base verb.",
+     "dit": "Look at the board. am or is or are plus going to plus base verb.",
      "pose": "explique",
      "duree": 6.4,
-     "ecrit": "Here is the rule: am / is / are + going to + base verb."
+     "ecrit": "Look at the board. am / is / are + going to + base verb."
     }
    ],
    "ecran": {
@@ -178,9 +178,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "“Gonna” is the fast pronunciation of “going to” + verb. You hear it everywhere in films and songs, but do not write it in an email or careful text. Note: “gonna” only replaces “going to” before a verb, never “going to” + a place (not “I'm gonna the shop”).",
+     "dit": "“Gonna” is the fast pronunciation of “going to” plus verb. You hear it everywhere in films and songs, but do not write it in an email or careful text. Note: “gonna” only replaces “going to” before a verb, never “going to” plus a place (not “I'm gonna the shop”).",
      "pose": "explique",
-     "duree": 21.0
+     "duree": 21.0,
+     "ecrit": "“Gonna” is the fast pronunciation of “going to” + verb. You hear it everywhere in films and songs, but do not write it in an email or careful text. Note: “gonna” only replaces “going to” before a verb, never “going to” + a place (not “I'm gonna the shop”)."
     }
    ],
    "ecran": {
@@ -279,7 +280,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In everyday speech, “going to” + verb often becomes (gonna) or with a weak to: I'm going to call.",
+     "dit": "In everyday speech, “going to” plus verb often becomes (gonna) or with a weak to: I'm going to call.",
      "pose": "ecoute",
      "duree": 10.7,
      "ecrit": "In everyday speech, “going to” + verb often becomes /ˈɡʌnə/ (gonna) or /ˈɡəʊɪŋ tə/ with a weak to: I'm going to call /aɪm ˈɡʌnə kɔːl/."
@@ -301,7 +302,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "In very fast conversation, “I'm going to” can even sound like. Learn to recognise it; you don't have to copy it.",
+     "dit": "In very fast conversation, “I'm going to” can even sound like ⟦ˈaɪmənə⟧. Learn to recognise it; you don't have to copy it.",
      "pose": "ecoute",
      "duree": 9.4,
      "ecrit": "In very fast conversation, “I'm going to” can even sound like /ˈaɪmənə/. Learn to recognise it; you don't have to copy it."
@@ -544,8 +545,8 @@
    "type": "dialogue",
    "decor": "Two friends, Ama and Lucas, talk about their summer plans in a café in Lille.",
    "personnages": {
-    "Ama": "?",
-    "Lucas": "?"
+    "Lucas": "voisin-chemise-jaune-pied",
+    "Ama": "voisine-tresses-pied"
    },
    "lignes": [
     {
@@ -601,6 +602,10 @@
   },
   {
    "type": "shadowing",
+   "personnages": {
+    "Lucas": "voisin-chemise-jaune-pied",
+    "Ama": "voisine-tresses-pied"
+   },
    "lignes": [
     {
      "qui": "marvette",
@@ -643,8 +648,14 @@
    "consigne": "Complete with am, is or are.",
    "lignes": [
     {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with am, is or are.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
      "qui": "john",
-     "dit": "I blank going to cook tonight.",
+     "dit": "I … going to cook tonight.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -668,7 +679,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "My sister blank going to study in Canada.",
+     "dit": "My sister … going to study in Canada.",
      "pose": "reflechi",
      "duree": 3.4,
      "pause": 5
@@ -692,7 +703,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They blank not going to come.",
+     "dit": "They … not going to come.",
      "pose": "reflechi",
      "duree": 2.6,
      "pause": 5
@@ -715,7 +726,7 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "am or is or are + going to + base verb (never -s or -ing after going to).",
+     "dit": "am or is or are plus going to plus base verb (never -s or -ing after going to).",
      "pose": "presente",
      "duree": 7.7,
      "ecrit": "am / is / are + going to + base verb (never -s or -ing after going to)."
@@ -755,7 +766,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
      "pose": "explique",
      "duree": 6.4
     },
