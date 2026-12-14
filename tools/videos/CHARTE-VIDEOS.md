@@ -27,7 +27,7 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 ## 3. Personnages (JG, 14/12/2026)
 
 - On utilise le nom **John** et, si possible, les personnages en tenue décontractée déjà dessinés pour Actu-Basics (`assets/personnages/manga/sources/planche-john-tenues.png` du dépôt le-monde-en-chiffres), au lieu de créer de nouveaux personnages. Kofi et Echo, proposés dans le plan, sont abandonnés.
-- Look propre aux vidéos d'anglais (JG, 14/12/2026) : John en veste et cravate appartient déjà aux vidéos de statistiques d'Actu-Basics ; dans les vidéos d'anglais, John garde son visage mais change de look. Proposition en attente de la planche de JG : sweat à capuche ouvert vert tilleul sur t-shirt blanc, jean sarcelle foncé, baskets blanches, casque audio autour du cou, petit badge or en forme de bulle de dialogue ; jamais de veste ni de cravate.
+- Look propre aux vidéos d'anglais (JG, 14/12/2026) : John en veste et cravate appartient déjà aux vidéos de statistiques d'Actu-Basics ; dans les vidéos d'anglais, John garde son visage mais change de look. Planche reçue de JG le 14/12/2026 et découpée en 12 sprites (`assets/personnages/manga/`, voir son README) : sweat à capuche ouvert vert tilleul sur t-shirt blanc, jean sarcelle foncé, baskets blanches, casque audio autour du cou, petit badge or en forme de bulle de dialogue ; jamais de veste ni de cravate.
 - Aucun nouveau personnage principal sans demande de JG.
 - Rôles proposés, en attente de confirmation de JG : John professeur, Lina apprenante.
 
