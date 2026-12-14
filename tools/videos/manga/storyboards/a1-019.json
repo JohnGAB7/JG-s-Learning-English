@@ -1,0 +1,908 @@
+{
+ "id": "a1-019",
+ "niveau": "A1",
+ "numero": 19,
+ "titre": "The alphabet and spelling your name",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 514.0,
+ "personnages_secondaires": {
+  "Agent": "?",
+  "Hélène": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A customer calls a car rental office in Toronto to make a booking.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "E said like “eh”",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The alphabet and spelling your name.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: E =",
+     "pose": "pouce",
+     "duree": 6.0,
+     "ecrit": "By the end of this video, you can say it right: E = /iː/"
+    }
+   ],
+   "ecran": {
+    "titre": "The alphabet and spelling your name",
+    "niveau": "A1",
+    "numero": 19
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The easiest way is to learn the letters in groups with the same vowel. Each group rhymes: A, H, J, K rhyme with “day”; B, C, D, E… rhyme with “see”.",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Here is the rule: A, E, I, O, U, G, J, R, double L, capital, hyphen, at, dot.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "Here is the rule: A /eɪ/ · E /iː/ · I /aɪ/ · O /əʊ/ · U /juː/ · G /dʒiː/ · J /dʒeɪ/ · R /ɑː/ · double L · capital · hyphen · at · dot."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "A /eɪ/ · E /iː/ · I /aɪ/ · O /əʊ/ · U /juː/ · G /dʒiː/ · J /dʒeɪ/ · R /ɑː/ · double L · capital · hyphen · at · dot",
+    "titre": "Letters grouped by sound"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "day, say see, tea bed, ten my, why no, go",
+     "pose": "montre",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Sound",
+     "Letters",
+     "Rhymes with"
+    ],
+    "lignes": [
+     [
+      "/eɪ/",
+      "A /eɪ/, H /eɪtʃ/, J /dʒeɪ/, K /keɪ/",
+      "day, say"
+     ],
+     [
+      "/iː/",
+      "B /biː/, C /siː/, D /diː/, E /iː/, G /dʒiː/, P /piː/, T /tiː/, V /viː/ (Z /ziː/ in the US)",
+      "see, tea"
+     ],
+     [
+      "/e/",
+      "F /ef/, L /el/, M /em/, N /en/, S /es/, X /eks/, Z /zed/ (UK)",
+      "bed, ten"
+     ],
+     [
+      "/aɪ/",
+      "I /aɪ/, Y /waɪ/",
+      "my, why"
+     ],
+     [
+      "/əʊ/",
+      "O /əʊ/",
+      "no, go"
+     ],
+     [
+      "/uː/",
+      "Q /kjuː/, U /juː/, W /ˈdʌbljuː/",
+      "you, two"
+     ],
+     [
+      "/ɑː/",
+      "R /ɑː/",
+      "car, far"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some English letter names sound like a DIFFERENT letter in other languages. This causes most mistakes on the phone.",
+     "pose": "explique",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "E is (like “see”) and I is (like “eye”). G is (like “gee”) and J is (like “jay”). A is (like “day”) and R is (like “car”). U is (like “you”), and W is “double u”, not “double v”.",
+     "pose": "explique",
+     "duree": 19.7,
+     "ecrit": "E is /iː/ (like “see”) and I is /aɪ/ (like “eye”). G is /dʒiː/ (like “gee”) and J is /dʒeɪ/ (like “jay”). A is /eɪ/ (like “day”) and R is /ɑː/ (like “car”). U is /juː/ (like “you”), and W is “double u”, not “double v”."
+    }
+   ],
+   "ecran": {
+    "titre": "Common traps",
+    "tableau": {
+     "entetes": [
+      "Letter",
+      "English name",
+      "Sounds like"
+     ],
+     "lignes": [
+      [
+       "E",
+       "/iː/",
+       "see"
+      ],
+      [
+       "I",
+       "/aɪ/",
+       "eye"
+      ],
+      [
+       "G",
+       "/dʒiː/",
+       "gee"
+      ],
+      [
+       "J",
+       "/dʒeɪ/",
+       "jay"
+      ],
+      [
+       "A",
+       "/eɪ/",
+       "day"
+      ],
+      [
+       "R",
+       "/ɑː/",
+       "car"
+      ],
+      [
+       "H",
+       "/eɪtʃ/",
+       "“aitch”"
+      ],
+      [
+       "Y",
+       "/waɪ/",
+       "why"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For two same letters together, say “double”: double L, double S, double T (in American English, people often say the two letters: L-L).",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Other words: capital (a big letter) or upper case; small letter or lower case; hyphen; apostrophe; space; accents: “e with an acute accent” (é), “e with a grave accent” (è). For an email: at (@), dot (.), underscore (_), dash or hyphen (-), slash (/).",
+     "pose": "explique",
+     "duree": 19.3
+    }
+   ],
+   "ecran": {
+    "titre": "Spelling: useful words",
+    "tableau": {
+     "entetes": [
+      "Sign",
+      "In English",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "@",
+       "at",
+       "paul at gmail dot com"
+      ],
+      [
+       ".",
+       "dot",
+       "www dot jg dot org"
+      ],
+      [
+       "_",
+       "underscore",
+       "anna underscore b"
+      ],
+      [
+       "-",
+       "hyphen / dash",
+       "Jean hyphen Pierre (Jean-Pierre)"
+      ],
+      [
+       "'",
+       "apostrophe",
+       "O apostrophe Brien (O'Brien)"
+      ],
+      [
+       "A / a",
+       "capital A / small a",
+       "capital M, small a, r, c"
+      ],
+      [
+       "é",
+       "e acute / e with an acute accent",
+       "Hélène: H, e acute, l, e grave, n, e"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To ask someone to spell: “How do you spell that?” or “How do you spell your surname?” or “Could you spell that, please?” (more polite). To check: “Sorry, could you repeat that?”; “Was that B or P?”; “Is that M for mother or N for night?”.",
+     "pose": "explique",
+     "duree": 19.7,
+     "ecrit": "To ask someone to spell: “How do you spell that?” / “How do you spell your surname?” / “Could you spell that, please?” (more polite). To check: “Sorry, could you repeat that?”; “Was that B or P?”; “Is that M for mother or N for night?”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the phone, people often say a word for a letter (“M for Mike, N for November”). Professionals use the international alphabet: Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.",
+     "pose": "explique",
+     "duree": 20.6
+    }
+   ],
+   "ecran": {
+    "titre": "Asking and checking",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many abbreviations are said letter by letter, with the English names of the letters: the UK, the USA, the EU, a CV, the BBC, a PC, an ID card. The stress is on the last letter.",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "Many abbreviations are said letter by letter, with the English names of the letters: the UK /ˌjuː ˈkeɪ/, the USA, the EU /ˌiː ˈjuː/, a CV /ˌsiː ˈviː/, the BBC, a PC, an ID card /ˌaɪ ˈdiː/. The stress is on the last letter."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remember (lesson 11): choose a or an by the sound of the first letter: an MP, an FBI agent, a UN report.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "Remember (lesson 11): choose a / an by the sound of the first letter: an MP /em/, an FBI agent /ef/, a UN report /juː/."
+    }
+   ],
+   "ecran": {
+    "titre": "Abbreviations",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My name is Gilles: G-I-double L-E-S.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say: gee, eye, double el, ee, es.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "My name is Gilles: G-I-double L-E-S.",
+    "note": "Say: gee, eye, double el, ee, es."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's Jean: J-E-A-N.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Say: jay, ee, ay, en.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "It's Jean: J-E-A-N.",
+    "note": "Say: jay, ee, ay, en."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My email is m.diallo@mail.com: M dot Diallo, D-I-A-double L-O, at mail dot com.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Saying an email address.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My email is m.diallo@mail.com: M dot Diallo, D-I-A-double L-O, at mail dot com.",
+    "note": "Saying an email address."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make E (one long sound, lips spread) different from I (two sounds, “a” then “i”).",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "Make E /iː/ (one long sound, lips spread) different from I /aɪ/ (two sounds, “a” then “i”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Make E /iː/ (one long sound, lips spread) different from I /aɪ/ (two sounds, “a” then “i”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "G and J both start with (as in “jam”); only the vowel changes.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "G /dʒiː/ and J /dʒeɪ/ both start with /dʒ/ (as in “jam”); only the vowel changes."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "G /dʒiː/ and J /dʒeɪ/ both start with /dʒ/ (as in “jam”); only the vowel changes."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "H is: don't forget the “tch” at the end. Some speakers say.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "H is /eɪtʃ/: don't forget the “tch” at the end. Some speakers say /heɪtʃ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "H is /eɪtʃ/: don't forget the “tch” at the end. Some speakers say /heɪtʃ/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "letter. There are 26 letters in the alphabet.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "letter means a sign like A, B or C.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "letter",
+    "exemple": "There are 26 letters in the alphabet.",
+    "sens": "a sign like A, B or C"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "alphabet. Can you say the alphabet in English?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "alphabet means all the letters of a language, in order.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "mot": "alphabet",
+    "exemple": "Can you say the alphabet in English?",
+    "sens": "all the letters of a language, in order"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "spell. How do you spell your name?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "spell means say or write the letters of a word in order.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "mot": "spell",
+    "exemple": "How do you spell your name?",
+    "sens": "say or write the letters of a word in order"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "capital. Write your name in capital letters.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "capital means a big letter, like A (not a).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "capital",
+    "exemple": "Write your name in capital letters.",
+    "sens": "a big letter, like A (not a)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "hyphen. Jean-Luc has a hyphen.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "hyphen means the short line (-) between two parts of a word.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "mot": "hyphen",
+    "exemple": "Jean-Luc has a hyphen.",
+    "sens": "the short line (-) between two parts of a word"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "E said like “eh”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: E =",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: E = /iː/",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The letter E sounds like “see”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "E said like “eh”",
+    "juste": "E = /iː/",
+    "pourquoi": "The letter E sounds like “see”."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I said like “ee”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I =",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: I = /aɪ/",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The letter I sounds like “eye”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I said like “ee”",
+    "juste": "I = /aɪ/",
+    "pourquoi": "The letter I sounds like “eye”."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "G said like “jay”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: G =",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: G = /dʒiː/",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "G sounds like “gee”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "G said like “jay”",
+    "juste": "G = /dʒiː/",
+    "pourquoi": "G sounds like “gee”."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A customer calls a car rental office in Toronto to make a booking.",
+   "personnages": {
+    "Agent": "?",
+    "Hélène": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Agent",
+     "dit": "Good morning, City Car Rental. Can I have your name, please?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A polite question."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Yes, it's Hélène Ngassa.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Name."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Sorry, how do you spell your first name?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Asking to spell."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "H, E, L, E, N, E. With accents on the first two Es, but that's not important.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "E = /iː/."
+    },
+    {
+     "qui": "Agent",
+     "dit": "OK. And your surname?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "surname = family name."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "N, G, A, double S, A.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "double S."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Is that G for Golf?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Checking a letter."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Yes, G for Golf. And my email is helene underscore ngassa at mail dot com.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "underscore, at, dot."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Perfect, thank you. Your booking number is K7: K for Kilo, 7.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "K for Kilo."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Agent",
+     "dit": "Good morning, City Car Rental. Can I have your name, please?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Yes, it's Hélène Ngassa.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Agent",
+     "dit": "Sorry, how do you spell your first name?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Hélène",
+     "dit": "H, E, L, E, N, E. With accents on the first two Es, but that's not important.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sound of the letter: /eɪ/, /iː/, /e/, /aɪ/, /əʊ/, /uː/ or /ɑː/.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "E",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is:.",
+     "pose": "pouce",
+     "duree": 1.7,
+     "ecrit": "The answer is: /iː/."
+    }
+   ],
+   "ecran": {
+    "question": "E",
+    "reponse": "/iː/",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sound of the letter: /eɪ/, /iː/, /e/, /aɪ/, /əʊ/, /uː/ or /ɑː/.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is:.",
+     "pose": "pouce",
+     "duree": 1.7,
+     "ecrit": "The answer is: /aɪ/."
+    }
+   ],
+   "ecran": {
+    "question": "I",
+    "reponse": "/aɪ/",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sound of the letter: /eɪ/, /iː/, /e/, /aɪ/, /əʊ/, /uː/ or /ɑː/.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "J",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is: (dʒeɪ).",
+     "pose": "pouce",
+     "duree": 2.1,
+     "ecrit": "The answer is: /eɪ/ (dʒeɪ)."
+    }
+   ],
+   "ecran": {
+    "question": "J",
+    "reponse": "/eɪ/ (dʒeɪ)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "E =, I =, A =, R =, U =.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "E = /iː/, I = /aɪ/, A = /eɪ/, R = /ɑː/, U = /juː/."
+    },
+    {
+     "qui": "marvette",
+     "dit": "G = (gee) and J = (jay).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "G = /dʒiː/ (gee) and J = /dʒeɪ/ (jay)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "double L, capital M, hyphen, apostrophe; @ = at,. = dot, _ = underscore.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "double L, capital M, hyphen, apostrophe; @ = at, . = dot, _ = underscore."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To ask: How do you spell that? Could you spell your name, please?",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "E = /iː/, I = /aɪ/, A = /eɪ/, R = /ɑː/, U = /juː/.",
+     "G = /dʒiː/ (gee) and J = /dʒeɪ/ (jay).",
+     "double L, capital M, hyphen, apostrophe; @ = at, . = dot, _ = underscore.",
+     "To ask: How do you spell that? Could you spell your name, please?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. I read them all.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-019/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-019/"
+}
