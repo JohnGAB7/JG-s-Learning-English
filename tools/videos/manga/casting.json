@@ -1,23 +1,23 @@
 {
-  "_comment": "Single casting for every English manga video (charter, section 10). Voices: af_heart for everyone until JG decides on two voices (charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
+  "_comment": "Single casting for every English manga video (charter, section 10). Voices: European (British) accents only, one fixed voice per character (JG, 2026-12-14, 12:23; charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
   "animateurs": {
     "john": {
       "nom": "John",
       "role": "teacher",
       "sprites": "john-",
-      "voix": "af_heart"
+      "voix": "bm_george"
     },
     "marvette": {
       "nom": "Marvette",
       "role": "co-host",
       "sprites": "presentatrice-",
-      "voix": "af_heart"
+      "voix": "bf_emma"
     },
     "apprenante": {
       "nom": "Kemi",
       "role": "learner (name chosen by Claude at JG's request, 2026-12-14)",
       "sprites": "polyvalente-",
-      "voix": "af_heart"
+      "voix": "bf_isabella"
     }
   },
   "secondaires": {
@@ -196,5 +196,19 @@
     "Chloé": "Sophie",
     "Ben": "Daniel"
   },
-  "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names."
+  "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names.",
+  "voix_secondaires": {
+    "voisine-tresses-pied": "bf_alice",
+    "cliente-pied": "bf_lily",
+    "infirmiere-pied": "bf_isabella",
+    "serveuse-pied": "bf_alice",
+    "responsable-pied": "bf_emma",
+    "voisine-ainee-pied": "bf_lily",
+    "voisin-lunettes-pied": "bm_daniel",
+    "voisin-cles-pied": "bm_lewis",
+    "etudiant-pied": "bm_fable",
+    "voisin-chemise-jaune-pied": "bm_lewis",
+    "serveur-cafe-pied": "bm_daniel",
+    "chauffeur-taxi-pied": "bm_fable"
+  }
 }
