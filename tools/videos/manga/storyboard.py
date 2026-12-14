@@ -74,7 +74,9 @@ def sentence(x: str) -> str:
 
 
 def line(who: str, say: str, pose: str = "neutre", **extra) -> dict:
-    d = {"qui": who, "dit": spoken(say), "pose": pose, "duree": secs(say)}
+    said = spoken(say)
+    said = said[:1].upper() + said[1:]  # every voice chunk starts with a capital letter
+    d = {"qui": who, "dit": said, "pose": pose, "duree": secs(say)}
     if IPA.search(say) and re.search(r"(\blike|≈)\s*[.,:;]", d["dit"]):
         raise SystemExit(f"broken spoken line (a phonetic symbol was dropped): {d['dit']}")
     if d["dit"] != say:
@@ -189,7 +191,7 @@ def build(lid: str) -> dict:
     for k, (q, a) in enumerate(ex0["items"][:3]):
         ask = ([line("marvette", f"Your turn. {sentence(ex0['consigne'])}", "presente")] if k == 0 else []) + \
               [line("john", q.replace("___", "…"), "reflechi", pause=5)]
-        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": ask + [line("marvette", f"The answer is: {bare(a)}.", "pouce")],
+        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": ask + [line("marvette", f"The answer is “{bare(a)}”.", "pouce")],
             "ecran": {"question": q, "reponse": a, "compte_a_rebours": 5}})
 
     # 9. Summary, question to the audience, call to action, signature and logo
@@ -237,9 +239,16 @@ def markdown(sb: dict) -> str:
 def main(args: list[str]) -> None:
     ids = []
     for a in args:
+        if a.startswith("--"):
+            continue
         ids += sorted(f.stem for f in (DATA / "en/lessons").glob(f"{a}-*.json")) if a in ("a1", "a2") else [a]
     OUT.mkdir(exist_ok=True)
+    force = "--force" in args
     for lid in ids:
+        old = OUT / f"{lid}.json"
+        if not force and old.exists() and json.loads(old.read_text(encoding="utf-8")).get("etat") == "relu-auteur":
+            print(f"{lid}: polished by hand (relu-auteur), kept; use --force to overwrite")
+            continue
         sb = build(lid)
         (OUT / f"{lid}.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         (OUT / f"{lid}.md").write_text(markdown(sb), encoding="utf-8")
