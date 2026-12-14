@@ -17,12 +17,18 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 1. Accroche (30 s) dans une vraie situation, avec la question du jour. Ouverture : « Hello! Let's make English clearer, more natural, and easier to use in everyday life. » (jamais le nom de la chaîne au début).
 2. La règle, d'abord formelle (bandeau RULE, tableau à la craie), en anglais.
 3. L'intuition en vectoriel.
-4. Trois exemples résolus en contexte, un par case.
+4. Des exemples résolus en contexte, un par case : jusqu'à six (JG, 14/12/2026, 12 h 43 : « allonger avec des exemples »). Puis tous les mots de la leçon (jusqu'à dix) et jusqu'à cinq erreurs fréquentes.
 5. Prononciation, avec une pause pour répéter.
 6. Erreurs fréquentes : la phrase fausse, le tampon OOPS!, la correction juste en dessous ; jamais l'erreur seule à l'écran.
 7. Mini-dialogue de BD à écouter puis imiter (shadowing).
-8. À toi ! : deux ou trois questions avec compte à rebours et correction, puis renvoi au site.
-9. Résumé (À RETENIR), question au public, invitation à liker, commenter, partager et s'abonner, puis « JG's Learning English. Clear English. For everyone. » et le logo.
+8. À toi ! : deux exercices de la leçon, trois questions chacun, avec compte à rebours et correction. Pas de devoir dans la vidéo.
+9. Résumé (À RETENIR), puis la fin, **sans aucun lien à l'écran** (JG, 14/12/2026, 12 h 43) : une phrase à écrire en commentaire, où trouver plus de ressources (la leçon complète avec l'audio, d'autres exercices et les cartes de révision sur le site, lien dans la description), l'invitation à liker, partager et s'abonner, puis « JG's Learning English. Clear English. For everyone. » et le logo (vidéo longue seulement ; jamais de logo dans les Shorts).
+
+Mise en scène (JG, 14/12/2026, 12 h 43 et 12 h 46 : « il faut être très méticuleux ») :
+- **Aucun visage caché, aucune tête coupée.** Les bulles sont petites : elles n'ont que la taille de leur texte, et une longue réplique s'affiche en courts morceaux successifs, au rythme de la voix. Dans le panneau de droite, la bulle est au-dessus de la tête du personnage, jamais dessus.
+- **Dialogue** : à deux, la bulle se place dans l'espace entre les personnages, à hauteur des visages, sa queue vers la bouche de celui qui parle ; à trois ou quatre, les personnages sont plus petits et la bulle passe au-dessus des têtes.
+- **Orientation** : les personnages se tournent vers ce qu'ils montrent. Dans les pages de leçon, le tableau est à gauche : le personnage, à droite, est retourné pour tendre la main vers le tableau. Dans un dialogue, chacun est tourné vers le milieu de la scène.
+- **Bouches et yeux** : comme Actu-Basics, chaque dessin peut avoir trois variantes sur la même toile, `<nom>--parle` (bouche entrouverte), `<nom>--a` (bouche ouverte sur « a ») et `<nom>--cligne` (yeux fermés). Le moteur fait alors bouger la bouche pendant que le personnage parle (environ 9 changements par seconde) et cligner les yeux toutes les 3,7 s. Les variantes viennent de planches ChatGPT de JG (4 états côte à côte), découpées par `decoupe.py`.
 
 ## 3. Personnages (JG, 14/12/2026)
 
@@ -47,7 +53,8 @@ Source unique des règles vidéo de JG's Learning English, pour les deux comptes
 
 ## 6. Voix et langue
 
-- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix gratuites, **plusieurs voix pour habituer l'oreille à divers accents, uniquement des accents européens** (décisions de JG, 14/12/2026, 12 h 17 et 12 h 23 : « c'est cela qui aide le plus »). Une voix fixe par personnage (`casting.json`). Pour l'instant, voix Kokoro britanniques : John `bm_george`, Marvette `bf_emma`, Kemi `bf_isabella` ; secondaires (`voix_secondaires`) : bf_alice, bf_lily, bf_isabella, bf_emma, bm_daniel, bm_lewis, bm_fable. Kokoro n'a pas d'autre accent européen ; des voix irlandaises, écossaises ou d'autres régions britanniques pourront venir d'un autre modèle gratuit à licence commerciale (Qwen3-TTS, Apache 2.0), après un test d'écoute validé par JG.
+- La voix est toujours en anglais, et l'écran aussi (décision de JG, 14/12/2026 : « on apprend l'anglais, pas le français »). Précision de JG le même jour : de courtes explications en français restent possibles à l'écran, ponctuellement (par exemple le sens de la règle ou le pourquoi d'une erreur), jamais lues par la voix. Voix gratuites, **plusieurs voix pour habituer l'oreille à divers accents, américains et britanniques**, avec une voix principale (décisions de JG, 14/12/2026, 12 h 17, 12 h 30 et 12 h 43 : « Américain et britannique », qui remplace « uniquement des voix européennes » de 12 h 23). Une voix fixe par personnage (`casting.json`), voix Kokoro : John `am_michael` (américain) et Marvette `bf_emma` (britannique) portent la leçon, Kemi `af_heart` ; secondaires (`voix_secondaires`) : af_bella, bf_isabella, af_nicole, af_sarah, bf_emma, af_kore, bm_george, am_fenrir, am_puck, bm_fable. D'autres voix gratuites (Qwen3-TTS, Apache 2.0) pourront s'ajouter après un test d'écoute validé par JG.
+- **Débit (JG, 14/12/2026, 12 h 43 : « réduire la vitesse exactement comme dans Actu-Basics »)** : comme Actu-Basics (DEC-058), Kokoro parle à son rythme naturel puis la voix est ralentie sans changer sa hauteur (ffmpeg atempo) : 0,85 en A1 et A2, 0,9 en B1, B2 et C1 (`DEBIT` dans render_manga.py). Respiration de 0,6 s entre deux répliques et de 1,1 s entre deux pages.
 - Aucune abréviation (someone, something en entier).
 
 ## 7. Production et validation

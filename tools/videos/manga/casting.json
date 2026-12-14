@@ -1,11 +1,11 @@
 {
-  "_comment": "Single casting for every English manga video (charter, section 10). Voices: European (British) accents only, one fixed voice per character (JG, 2026-12-14, 12:23; charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
+  "_comment": "Single casting for every English manga video (charter, section 10). Voices: American and British accents, one fixed voice per character, main voices John and Marvette (JG, 2026-12-14, 12:43; charter, section 6). Dialogue names from the lessons are mapped to a secondary sprite here, once, and never change. If two speakers of one dialogue share a sprite, the second one takes the next free sprite of the same pool (storyboard.py). Names that come from subscribers stay first names only (charter, section 4).",
   "animateurs": {
     "john": {
       "nom": "John",
       "role": "teacher",
       "sprites": "john-",
-      "voix": "bm_george"
+      "voix": "am_michael"
     },
     "marvette": {
       "nom": "Marvette",
@@ -17,7 +17,7 @@
       "nom": "Kemi",
       "role": "learner (name chosen by Claude at JG's request, 2026-12-14)",
       "sprites": "polyvalente-",
-      "voix": "bf_isabella"
+      "voix": "af_heart"
     }
   },
   "secondaires": {
@@ -198,17 +198,17 @@
   },
   "_prenoms_video": "Video only (JG, 2026-12-14): some dialogue names of the lessons are replaced in the videos by first names, mixed with all the other names, first name only, no other detail. The lessons on the site keep their names.",
   "voix_secondaires": {
-    "voisine-tresses-pied": "bf_alice",
-    "cliente-pied": "bf_lily",
-    "infirmiere-pied": "bf_isabella",
-    "serveuse-pied": "bf_alice",
+    "voisine-tresses-pied": "af_bella",
+    "cliente-pied": "bf_isabella",
+    "infirmiere-pied": "af_nicole",
+    "serveuse-pied": "af_sarah",
     "responsable-pied": "bf_emma",
-    "voisine-ainee-pied": "bf_lily",
-    "voisin-lunettes-pied": "bm_daniel",
-    "voisin-cles-pied": "bm_lewis",
-    "etudiant-pied": "bm_fable",
-    "voisin-chemise-jaune-pied": "bm_lewis",
-    "serveur-cafe-pied": "bm_daniel",
-    "chauffeur-taxi-pied": "bm_fable"
+    "voisine-ainee-pied": "af_kore",
+    "voisin-lunettes-pied": "bm_george",
+    "voisin-cles-pied": "am_fenrir",
+    "etudiant-pied": "am_puck",
+    "voisin-chemise-jaune-pied": "bm_fable",
+    "serveur-cafe-pied": "bm_george",
+    "chauffeur-taxi-pied": "am_fenrir"
   }
 }

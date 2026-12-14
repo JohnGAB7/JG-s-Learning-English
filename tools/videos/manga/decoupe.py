@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Cut the character sheets JG sends into transparent sprites (idea from Actu-Basics lmec/manga/decoupe.py).
 
-    python3 tools/videos/manga/decoupe.py          (needs numpy, pillow, scipy; offline tool)
+    python3 tools/videos/manga/decoupe.py                 (needs numpy, pillow, scipy; offline tool)
+    python3 tools/videos/manga/decoupe.py --expressions   (only the mouth and eye plates, sources/expressions-*.png)
 
 Each pose is found automatically: every blob of drawing on the paper becomes one sprite, read left to right,
 row by row, and named from NAMES. Only the paper background becomes transparent: the drawing is never
@@ -161,5 +162,59 @@ def main() -> None:
             print(f"{name}.png  {box}")
 
 
+# ---------------------------------------------------------------- mouths and eyes (JG, 2026-12-14: "les bouches doivent bouger")
+# As in Actu-Basics (lmec/manga/decoupe.py, expressions): a ChatGPT plate from JG, sources/expressions-<sprite>.png,
+# shows the same drawing four times, left to right: mouth closed, mouth half open, mouth open on "a", eyes closed.
+# The first becomes <sprite>.png, the others <sprite>--parle, --a and --cligne, all on the same canvas and aligned
+# to the pixel on the first one (render_manga.py alive() then moves the mouth and blinks the eyes).
+STATES = ["", "parle", "a", "cligne"]
+
+
+def align(ref: np.ndarray, im: np.ndarray, radius: int = 12) -> tuple[int, int]:
+    """Shift (dx, dy) that best lays the opacity of im on that of ref."""
+    best, arg = None, (0, 0)
+    h, w = ref.shape
+    for dy in range(-radius, radius + 1):
+        for dx in range(-radius, radius + 1):
+            a = ref[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)]
+            b = im[max(0, -dy):h + min(0, -dy), max(0, -dx):w + min(0, -dx)]
+            e = np.abs(a - b).mean()
+            if best is None or e < best:
+                best, arg = e, (dx, dy)
+    return arg
+
+
+def expressions() -> None:
+    for plate in sorted((FOLDER / "sources").glob("expressions-*.png")):
+        name = plate.stem[len("expressions-"):]
+        src = Image.open(plate).convert("RGB")
+        a = np.array(src).astype(int)
+        paper = background(a)
+        boxes = sorted(poses(a, paper), key=lambda b: b[0])
+        if len(boxes) != 4:
+            raise SystemExit(f"{plate.name}: {len(boxes)} drawings found, 4 expected (closed, half open, a, eyes closed)")
+        ims = [cut(src, b, paper) for b in boxes]
+        W, H = max(i.width for i in ims) + 40, max(i.height for i in ims) + 20
+        canvases = []
+        for im in ims:                                  # bottom and centre first
+            c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            c.alpha_composite(im, ((W - im.width) // 2, H - im.height))
+            canvases.append(c)
+        ref = np.asarray(canvases[0])[..., 3].astype(np.float32) / 255
+        for c, state in zip(canvases, STATES):
+            if state:
+                dx, dy = align(ref, np.asarray(c)[..., 3].astype(np.float32) / 255)
+                c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                c2.paste(c, (dx, dy), c)
+                c = c2
+            c.save(FOLDER / (f"{name}--{state}.png" if state else f"{name}.png"), optimize=True)
+            print(name, state or "base")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--expressions" in sys.argv:
+        expressions()
+    else:
+        main()
+        expressions()
