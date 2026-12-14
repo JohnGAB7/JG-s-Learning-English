@@ -59,7 +59,7 @@
     },
     {
      "qui": "john",
-     "dit": "Look at the board. positive sentence plus negative tag (isn't it?, don't you?), negative sentence plus positive tag (is it?, do you?), auxiliary of the sentence plus pronoun, no auxiliary, so do or does or did, I am, so aren't I?, Let's, so shall we?",
+     "dit": "Look at the board. Positive sentence plus negative tag (isn't it?, don't you?), negative sentence plus positive tag (is it?, do you?), auxiliary of the sentence plus pronoun, no auxiliary, so do or does or did, I am, so aren't I?, Let's, so shall we?",
      "pose": "explique",
      "duree": 21.4,
      "ecrit": "Look at the board. positive sentence + negative tag (isn't it?, don't you?) · negative sentence + positive tag (is it?, do you?) · auxiliary of the sentence + pronoun · no auxiliary → do / does / did · I am → aren't I? · Let's → shall we?"
@@ -78,7 +78,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Positive, so negative tag. negative, so positive tag. same modal. same past of be. won't, so will.",
+     "dit": "Positive, so negative tag. Negative, so positive tag. Same modal. Same past of be. Won't, so will.",
      "pose": "montre",
      "duree": 7.3,
      "ecrit": "positive → negative tag. negative → positive tag. same modal. same past of be. won't → will."
@@ -152,9 +152,10 @@
     },
     {
      "qui": "marvette",
-     "dit": "Let's: the tag is shall we? Let's go, shall we? With an imperative, you can add will you? to sound softer: Close the door, will you?",
+     "dit": "Let's: the tag is shall we? Let's go, shall we? With an imperative, you can add will you? To sound softer: Close the door, will you?",
      "pose": "explique",
-     "duree": 11.1
+     "duree": 11.1,
+     "ecrit": "Let's: the tag is shall we? Let's go, shall we? With an imperative, you can add will you? to sound softer: Close the door, will you?"
     }
    ],
    "ecran": {
@@ -188,7 +189,7 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Answer according to the facts, with a short answer: It's cold, isn't it? — Yes, it is. or No, it isn't.",
+     "dit": "Answer according to the facts, with a short answer: It's cold, isn't it? — Yes, it is. Or No, it isn't.",
      "pose": "explique",
      "duree": 9.0,
      "ecrit": "Answer according to the facts, with a short answer: It's cold, isn't it? — Yes, it is. / No, it isn't."
@@ -675,9 +676,10 @@
     },
     {
      "qui": "john",
-     "dit": "It's a nice restaurant, …?",
+     "dit": "It's a nice restaurant,?",
      "pose": "reflechi",
      "duree": 2.1,
+     "ecrit": "It's a nice restaurant, …?",
      "pause": 5
     },
     {
@@ -699,9 +701,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "You aren't busy, …?",
+     "dit": "You aren't busy,?",
      "pose": "reflechi",
      "duree": 1.7,
+     "ecrit": "You aren't busy, …?",
      "pause": 5
     },
     {
@@ -723,9 +726,10 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "They can speak English, …?",
+     "dit": "They can speak English,?",
      "pose": "reflechi",
      "duree": 2.1,
+     "ecrit": "They can speak English, …?",
      "pause": 5
     },
     {
