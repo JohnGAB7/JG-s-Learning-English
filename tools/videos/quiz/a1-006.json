@@ -1,0 +1,42 @@
+{
+ "id": "a1-006",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-006.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "She ___ in a bank.",
+   "choices": [
+    "work",
+    "works"
+   ],
+   "answer": "works",
+   "explanation": "He, she, it: verb plus s.",
+   "objective": "Add -s with he / she / it",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "Does she likes tea?",
+    "Does she like tea?"
+   ],
+   "answer": "Does she like tea?",
+   "explanation": "After does, use the base verb.",
+   "objective": "Ask a question with does",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Do you like pizza? — Yes, ___",
+   "choices": [
+    "I like.",
+    "I do."
+   ],
+   "answer": "I do.",
+   "explanation": "The short answer uses do.",
+   "objective": "Give a short answer",
+   "difficulty": "medium"
+  }
+ ]
+}

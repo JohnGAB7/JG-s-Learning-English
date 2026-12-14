@@ -1,0 +1,1343 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Good morning, Mrs Ngo. What time do you start work? I start at four in the morning. I make the bread with my son. By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Journalist: Good morning, Mrs Ngo. What time do you start work? / Mrs Ngo: I start at four in the morning. I make the bread with my son.",
+  "lines": [
+   [
+    "Journalist",
+    "Good morning, Mrs Ngo. What time do you start work?"
+   ],
+   [
+    "Mrs Ngo",
+    "I start at four in the morning. I make the bread with my son."
+   ]
+  ],
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ],
+  "context": "A journalist from a radio station in Yaoundé interviews a baker about her working day."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: The present simple. Use the present simple for habits, general facts and permanent situations: what you do every day, where you live, what you like. It is the tense you use most to talk about yourself.",
+  "pause": 0.0,
+  "screen": "A1 · 006 — The present simple  ·  FR: Le présent simple",
+  "level": "A1",
+  "num": "006",
+  "title": "The present simple",
+  "title_fr": "Le présent simple",
+  "intro": "Use the present simple for habits, general facts and permanent situations: what you do every day, where you live, what you like. It is the tense you use most to talk about yourself."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Use a verb in the present simple, with the -s for he / she / it and its spelling rules. Make negatives and questions with do / does, and give short answers. Know when to use the present simple: habits, facts, permanent situations, likes and opinions. Say the final -s correctly: /s/, /z/ or /ɪz/.",
+  "pause": 0.0,
+  "screen": "Use a verb in the present simple, with the -s for he / she / it and its spelling rules. · Make negatives and questions with do / does, and give short answers. · Know when to use the present simple: habits, facts, permanent situations, likes and opinions. · Say the final -s correctly: /s/, /z/ or /ɪz/.",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Use a verb in the present simple, with the -s for he / she / it and its spelling rules.",
+   "Make negatives and questions with do / does, and give short answers.",
+   "Know when to use the present simple: habits, facts, permanent situations, likes and opinions.",
+   "Say the final -s correctly: /s/, /z/ or /ɪz/."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the verb for he / she / it. work … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "work → ?",
+  "q": "work",
+  "a": "works",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the verb for he / she / it."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "A journalist from a radio station in Yaoundé interviews a baker about her working day. Listen.",
+  "pause": 0.0,
+  "screen": "A journalist from a radio station in Yaoundé interviews a baker about her working day.",
+  "text": "A journalist from a radio station in Yaoundé interviews a baker about her working day."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Good morning, Mrs Ngo. What time do you start work?",
+  "pause": 0.0,
+  "screen": "Journalist: Good morning, Mrs Ngo. What time do you start work?",
+  "who": "Journalist",
+  "line": "Good morning, Mrs Ngo. What time do you start work?",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "I start at four in the morning. I make the bread with my son.",
+  "pause": 0.0,
+  "screen": "Mrs Ngo: I start at four in the morning. I make the bread with my son.",
+  "who": "Mrs Ngo",
+  "line": "I start at four in the morning. I make the bread with my son.",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Does your son work here every day?",
+  "pause": 0.0,
+  "screen": "Journalist: Does your son work here every day?",
+  "who": "Journalist",
+  "line": "Does your son work here every day?",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "pause": 0.0,
+  "screen": "Mrs Ngo: No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "who": "Mrs Ngo",
+  "line": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "And when does the shop open?",
+  "pause": 0.0,
+  "screen": "Journalist: And when does the shop open?",
+  "who": "Journalist",
+  "line": "And when does the shop open?",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "It opens at six and closes at seven in the evening.",
+  "pause": 0.0,
+  "screen": "Mrs Ngo: It opens at six and closes at seven in the evening.",
+  "who": "Mrs Ngo",
+  "line": "It opens at six and closes at seven in the evening.",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Do you like your job?",
+  "pause": 0.0,
+  "screen": "Journalist: Do you like your job?",
+  "who": "Journalist",
+  "line": "Do you like your job?",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "pause": 0.0,
+  "screen": "Mrs Ngo: Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "who": "Mrs Ngo",
+  "line": "Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "repeat": false,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. I / you / we / they + verb, he / she / it + verb-s, don't / doesn't + verb, Do / Does + subject + verb?",
+  "pause": 0.0,
+  "screen": "I / you / we / they + verb · he / she / it + verb-s · don't / doesn't + verb · Do / Does + subject + verb?",
+  "text": "I / you / we / they + verb · he / she / it + verb-s · don't / doesn't + verb · Do / Does + subject + verb?"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "In the present simple, the verb keeps its base form (the dictionary form, without “to”) with every subject except one: with he, she, it (and any singular subject like “my sister” or “the shop”), add -s. This -s is the rule learners forget most. Remember: he / she / it → -s. “Have”, “do” and “go” are irregular with he / she / it: has, does, goes.",
+  "pause": 0.0,
+  "screen": "Positive sentences: remember the -s  ·  FR: La forme affirmative : attention au -s",
+  "heading": "Positive sentences: remember the -s",
+  "heading_fr": "La forme affirmative : attention au -s",
+  "body": [
+   "In the present simple, the verb keeps its base form (the dictionary form, without “to”) with every subject except one: with he, she, it (and any singular subject like “my sister” or “the shop”), add -s.",
+   "This -s is the rule learners forget most. Remember: he / she / it → -s. “Have”, “do” and “go” are irregular with he / she / it: has, does, goes."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: I. work: I work. live: I live. have: I have.",
+  "pause": 0.0,
+  "screen": "I – I work – I live – I have",
+  "heads": [
+   "Subject",
+   "work",
+   "live",
+   "have"
+  ],
+  "cells": [
+   "I",
+   "I work",
+   "I live",
+   "I have"
+  ],
+  "heading": "Positive sentences: remember the -s"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: you. work: you work. live: you live. have: you have.",
+  "pause": 0.0,
+  "screen": "you – you work – you live – you have",
+  "heads": [
+   "Subject",
+   "work",
+   "live",
+   "have"
+  ],
+  "cells": [
+   "you",
+   "you work",
+   "you live",
+   "you have"
+  ],
+  "heading": "Positive sentences: remember the -s"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: he / she / it. work: she works. live: he lives. have: it has.",
+  "pause": 0.0,
+  "screen": "he / she / it – she works – he lives – it has",
+  "heads": [
+   "Subject",
+   "work",
+   "live",
+   "have"
+  ],
+  "cells": [
+   "he / she / it",
+   "she works",
+   "he lives",
+   "it has"
+  ],
+  "heading": "Positive sentences: remember the -s"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: we. work: we work. live: we live. have: we have.",
+  "pause": 0.0,
+  "screen": "we – we work – we live – we have",
+  "heads": [
+   "Subject",
+   "work",
+   "live",
+   "have"
+  ],
+  "cells": [
+   "we",
+   "we work",
+   "we live",
+   "we have"
+  ],
+  "heading": "Positive sentences: remember the -s"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: they. work: they work. live: they live. have: they have.",
+  "pause": 0.0,
+  "screen": "they – they work – they live – they have",
+  "heads": [
+   "Subject",
+   "work",
+   "live",
+   "have"
+  ],
+  "cells": [
+   "they",
+   "they work",
+   "they live",
+   "they have"
+  ],
+  "heading": "Positive sentences: remember the -s"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I work in a bank.",
+  "pause": 3,
+  "screen": "I work in a bank.  ·  I → base form.",
+  "sentence": "I work in a bank.",
+  "note": "I → base form."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "My sister lives in Québec.",
+  "pause": 3,
+  "screen": "My sister lives in Québec.  ·  Singular subject → -s.",
+  "sentence": "My sister lives in Québec.",
+  "note": "Singular subject → -s."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The shop opens at nine.",
+  "pause": 3,
+  "screen": "The shop opens at nine.  ·  “The shop” = it → -s.",
+  "sentence": "The shop opens at nine.",
+  "note": "“The shop” = it → -s."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Most verbs just add -s. But some endings change the spelling, like plural nouns (lesson 12).",
+  "pause": 0.0,
+  "screen": "Spelling for he / she / it  ·  FR: L'orthographe de la 3e personne",
+  "heading": "Spelling for he / she / it",
+  "heading_fr": "L'orthographe de la 3e personne",
+  "body": [
+   "Most verbs just add -s. But some endings change the spelling, like plural nouns (lesson 12)."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: most verbs. Rule: + s. Examples: work → works, read → reads, play → plays.",
+  "pause": 0.0,
+  "screen": "most verbs – + s – work → works, read → reads, play → plays",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "most verbs",
+   "+ s",
+   "work → works, read → reads, play → plays"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: -s, -ss, -sh, -ch, -x, -z. Rule: + es. Examples: miss → misses, wash → washes, watch → watches, fix → fixes.",
+  "pause": 0.0,
+  "screen": "-s, -ss, -sh, -ch, -x, -z – + es – miss → misses, wash → washes, watch → watches, fix → fixes",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "-s, -ss, -sh, -ch, -x, -z",
+   "+ es",
+   "miss → misses, wash → washes, watch → watches, fix → fixes"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: -o. Rule: + es. Examples: go → goes, do → does.",
+  "pause": 0.0,
+  "screen": "-o – + es – go → goes, do → does",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "-o",
+   "+ es",
+   "go → goes, do → does"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: consonant + y. Rule: y → ies. Examples: study → studies, try → tries, carry → carries.",
+  "pause": 0.0,
+  "screen": "consonant + y – y → ies – study → studies, try → tries, carry → carries",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "consonant + y",
+   "y → ies",
+   "study → studies, try → tries, carry → carries"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: vowel + y. Rule: + s. Examples: play → plays, buy → buys, say → says.",
+  "pause": 0.0,
+  "screen": "vowel + y – + s – play → plays, buy → buys, say → says",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "vowel + y",
+   "+ s",
+   "play → plays, buy → buys, say → says"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Verb ending: have. Rule: irregular. Examples: have → has.",
+  "pause": 0.0,
+  "screen": "have – irregular – have → has",
+  "heads": [
+   "Verb ending",
+   "Rule",
+   "Examples"
+  ],
+  "cells": [
+   "have",
+   "irregular",
+   "have → has"
+  ],
+  "heading": "Spelling for he / she / it"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "“says” sounds like /sez/ and “does” like /dʌz/: the vowel changes when you speak.",
+  "pause": 0.0,
+  "screen": "“says” sounds like /sez/ and “does” like /dʌz/: the vowel changes when you speak.",
+  "text": "“says” sounds like /sez/ and “does” like /dʌz/: the vowel changes when you speak."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "“To be” and “have got” don't need help, but a normal verb needs an auxiliary in negatives and questions: do (or does with he / she / it). The main verb goes back to its base form, without -s: “does” already shows he / she / it. Negative: subject + don't / doesn't + base verb. Question: Do / Does + subject + base verb? Short answer: Yes, I do. / No, she doesn't. (Don't repeat the main verb.)",
+  "pause": 0.0,
+  "screen": "Negatives and questions with do / does  ·  FR: La négation et les questions avec do / does",
+  "heading": "Negatives and questions with do / does",
+  "heading_fr": "La négation et les questions avec do / does",
+  "body": [
+   "“To be” and “have got” don't need help, but a normal verb needs an auxiliary in negatives and questions: do (or does with he / she / it). The main verb goes back to its base form, without -s: “does” already shows he / she / it.",
+   "Negative: subject + don't / doesn't + base verb. Question: Do / Does + subject + base verb? Short answer: Yes, I do. / No, she doesn't. (Don't repeat the main verb.)"
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Negative. I / you / we / they: I don't (do not) eat meat. he / she / it: She doesn't (does not) eat meat.",
+  "pause": 0.0,
+  "screen": "Negative – I don't (do not) eat meat. – She doesn't (does not) eat meat.",
+  "heads": [
+   "",
+   "I / you / we / they",
+   "he / she / it"
+  ],
+  "cells": [
+   "Negative",
+   "I don't (do not) eat meat.",
+   "She doesn't (does not) eat meat."
+  ],
+  "heading": "Negatives and questions with do / does"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question. I / you / we / they: Do you eat meat?. he / she / it: Does she eat meat?.",
+  "pause": 0.0,
+  "screen": "Question – Do you eat meat? – Does she eat meat?",
+  "heads": [
+   "",
+   "I / you / we / they",
+   "he / she / it"
+  ],
+  "cells": [
+   "Question",
+   "Do you eat meat?",
+   "Does she eat meat?"
+  ],
+  "heading": "Negatives and questions with do / does"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Short answer (yes). I / you / we / they: Yes, I do. he / she / it: Yes, she does.",
+  "pause": 0.0,
+  "screen": "Short answer (yes) – Yes, I do. – Yes, she does.",
+  "heads": [
+   "",
+   "I / you / we / they",
+   "he / she / it"
+  ],
+  "cells": [
+   "Short answer (yes)",
+   "Yes, I do.",
+   "Yes, she does."
+  ],
+  "heading": "Negatives and questions with do / does"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Short answer (no). I / you / we / they: No, I don't. he / she / it: No, she doesn't.",
+  "pause": 0.0,
+  "screen": "Short answer (no) – No, I don't. – No, she doesn't.",
+  "heads": [
+   "",
+   "I / you / we / they",
+   "he / she / it"
+  ],
+  "cells": [
+   "Short answer (no)",
+   "No, I don't.",
+   "No, she doesn't."
+  ],
+  "heading": "Negatives and questions with do / does"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Wh- question. I / you / we / they: Where do you work?. he / she / it: What does he do?.",
+  "pause": 0.0,
+  "screen": "Wh- question – Where do you work? – What does he do?",
+  "heads": [
+   "",
+   "I / you / we / they",
+   "he / she / it"
+  ],
+  "cells": [
+   "Wh- question",
+   "Where do you work?",
+   "What does he do?"
+  ],
+  "heading": "Negatives and questions with do / does"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "He doesn't like coffee.",
+  "pause": 3,
+  "screen": "He doesn't like coffee.  ·  doesn't + like, no -s.",
+  "sentence": "He doesn't like coffee.",
+  "note": "doesn't + like, no -s."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Do your children speak English? — Yes, they do.",
+  "pause": 3,
+  "screen": "Do your children speak English? — Yes, they do.  ·  Question and short answer.",
+  "sentence": "Do your children speak English? — Yes, they do.",
+  "note": "Question and short answer."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "What time does the train leave?",
+  "pause": 3,
+  "screen": "What time does the train leave?  ·  Wh- word + does + subject + base verb.",
+  "sentence": "What time does the train leave?",
+  "note": "Wh- word + does + subject + base verb."
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "“Do” can be an auxiliary and a main verb in the same sentence: What do you do? (= What is your job?), She doesn't do her homework.",
+  "pause": 0.0,
+  "screen": "“Do” can be an auxiliary and a main verb in the same sentence: What do you do? (= What is your job?), She doesn't do her homework.",
+  "text": "“Do” can be an auxiliary and a main verb in the same sentence: What do you do? (= What is your job?), She doesn't do her homework."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "1. Habits and routines, often with a time or frequency word: every day, every week, on Mondays, at the weekend, always, usually, often, sometimes, never (adverbs of frequency: lesson 7). 2. Facts and general truths: things that are always true. 3. Permanent or long situations: where you live, where you work. 4. Likes, opinions and states: like, love, hate, want, know, understand, think (= have an opinion), believe. Use these state verbs in the present simple even for now (lesson 9). 5. Timetables (trains, classes, films): The film starts at eight.",
+  "pause": 0.0,
+  "screen": "When to use the present simple  ·  FR: Quand utiliser le présent simple",
+  "heading": "When to use the present simple",
+  "heading_fr": "Quand utiliser le présent simple",
+  "body": [
+   "1. Habits and routines, often with a time or frequency word: every day, every week, on Mondays, at the weekend, always, usually, often, sometimes, never (adverbs of frequency: lesson 7).",
+   "2. Facts and general truths: things that are always true.",
+   "3. Permanent or long situations: where you live, where you work.",
+   "4. Likes, opinions and states: like, love, hate, want, know, understand, think (= have an opinion), believe. Use these state verbs in the present simple even for now (lesson 9).",
+   "5. Timetables (trains, classes, films): The film starts at eight."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I get up at six every day.",
+  "pause": 3,
+  "screen": "I get up at six every day.  ·  Habit.",
+  "sentence": "I get up at six every day.",
+  "note": "Habit."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Water boils at 100 degrees.",
+  "pause": 3,
+  "screen": "Water boils at 100 degrees.  ·  General truth.",
+  "sentence": "Water boils at 100 degrees.",
+  "note": "General truth."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "They live in Douala.",
+  "pause": 3,
+  "screen": "They live in Douala.  ·  Permanent situation.",
+  "sentence": "They live in Douala.",
+  "note": "Permanent situation."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I don't understand this word.",
+  "pause": 3,
+  "screen": "I don't understand this word.  ·  State verb: no -ing form.",
+  "sentence": "I don't understand this word.",
+  "note": "State verb: no -ing form."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "The bus leaves at 7.15.",
+  "pause": 3,
+  "screen": "The bus leaves at 7.15.  ·  Timetable.",
+  "sentence": "The bus leaves at 7.15.",
+  "note": "Timetable."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Some languages use one present tense for “I work” (habit) and “I am working” (now). English has two: the present simple for habits and permanent things (I work in Brussels), and the present continuous for what is happening now (I'm working now, lesson 8). Saying “I work” about this moment is a common mistake. Also, English doesn't use the present simple for a period that started in the past and continues now: don't say “I live here since three years”. You will learn the right form at A2 / B1. For now, just remember: “since” and “for” + a period don't go with the present simple.",
+  "pause": 0.0,
+  "screen": "Present simple or not?  ·  FR: Différences avec le français",
+  "heading": "Present simple or not?",
+  "heading_fr": "Différences avec le français",
+  "body": [
+   "Some languages use one present tense for “I work” (habit) and “I am working” (now). English has two: the present simple for habits and permanent things (I work in Brussels), and the present continuous for what is happening now (I'm working now, lesson 8). Saying “I work” about this moment is a common mistake.",
+   "Also, English doesn't use the present simple for a period that started in the past and continues now: don't say “I live here since three years”. You will learn the right form at A2 / B1. For now, just remember: “since” and “for” + a period don't go with the present simple."
+  ],
+  "index": 5
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "work. do a job. My father works in a hospital.",
+  "pause": 1,
+  "screen": "work — do a job  ·  FR: travailler",
+  "word": "work",
+  "definition": "do a job",
+  "example": "My father works in a hospital.",
+  "fr": "travailler"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "start. begin. Classes start at eight.",
+  "pause": 1,
+  "screen": "start — begin  ·  FR: commencer",
+  "word": "start",
+  "definition": "begin",
+  "example": "Classes start at eight.",
+  "fr": "commencer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "finish. come to the end of something. I finish work at five.",
+  "pause": 1,
+  "screen": "finish — come to the end of something  ·  FR: finir, terminer",
+  "word": "finish",
+  "definition": "come to the end of something",
+  "example": "I finish work at five.",
+  "fr": "finir, terminer"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "get up. leave your bed in the morning. She gets up at six.",
+  "pause": 1,
+  "screen": "get up — leave your bed in the morning  ·  FR: se lever",
+  "word": "get up",
+  "definition": "leave your bed in the morning",
+  "example": "She gets up at six.",
+  "fr": "se lever"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "speak. use a language; talk. Do you speak Spanish?",
+  "pause": 1,
+  "screen": "speak — use a language; talk  ·  FR: parler (une langue)",
+  "word": "speak",
+  "definition": "use a language; talk",
+  "example": "Do you speak Spanish?",
+  "fr": "parler (une langue)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "understand. know the meaning of something. I don't understand.",
+  "pause": 1,
+  "screen": "understand — know the meaning of something  ·  FR: comprendre",
+  "word": "understand",
+  "definition": "know the meaning of something",
+  "example": "I don't understand.",
+  "fr": "comprendre"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "need. must have something. He needs a new bike.",
+  "pause": 1,
+  "screen": "need — must have something  ·  FR: avoir besoin de",
+  "word": "need",
+  "definition": "must have something",
+  "example": "He needs a new bike.",
+  "fr": "avoir besoin de"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "want. wish to have or do something. What do you want?",
+  "pause": 1,
+  "screen": "want — wish to have or do something  ·  FR: vouloir",
+  "word": "want",
+  "definition": "wish to have or do something",
+  "example": "What do you want?",
+  "fr": "vouloir"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "every day. on all days. We walk to school every day.",
+  "pause": 1,
+  "screen": "every day — on all days  ·  FR: tous les jours",
+  "word": "every day",
+  "definition": "on all days",
+  "example": "We walk to school every day.",
+  "fr": "tous les jours"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "weekend. Saturday and Sunday. What do you do at the weekend?",
+  "pause": 1,
+  "screen": "weekend — Saturday and Sunday  ·  FR: le week-end",
+  "word": "weekend",
+  "definition": "Saturday and Sunday",
+  "example": "What do you do at the weekend?",
+  "fr": "le week-end"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "The final -s sounds like /s/ after p, t, k, f sounds: works /wɜːks/, stops, laughs.",
+  "pause": 3,
+  "screen": "The final -s sounds like /s/ after p, t, k, f sounds: works /wɜːks/, stops, laughs.",
+  "text": "The final -s sounds like /s/ after p, t, k, f sounds: works /wɜːks/, stops, laughs."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "It sounds like /z/ after a vowel or a voiced sound: lives /lɪvz/, plays /pleɪz/, reads /riːdz/.",
+  "pause": 3,
+  "screen": "It sounds like /z/ after a vowel or a voiced sound: lives /lɪvz/, plays /pleɪz/, reads /riːdz/.",
+  "text": "It sounds like /z/ after a vowel or a voiced sound: lives /lɪvz/, plays /pleɪz/, reads /riːdz/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "It sounds like /ɪz/ (one extra syllable) after s, z, sh, ch, j, x sounds: watches /ˈwɒtʃɪz/, misses, washes, changes.",
+  "pause": 3,
+  "screen": "It sounds like /ɪz/ (one extra syllable) after s, z, sh, ch, j, x sounds: watches /ˈwɒtʃɪz/, misses, washes, changes.",
+  "text": "It sounds like /ɪz/ (one extra syllable) after s, z, sh, ch, j, x sounds: watches /ˈwɒtʃɪz/, misses, washes, changes."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“does” /dʌz/, “says” /sez/ and “goes” /ɡəʊz/ have special vowels: don't say them the way they are written.",
+  "pause": 3,
+  "screen": "“does” /dʌz/, “says” /sez/ and “goes” /ɡəʊz/ have special vowels: don't say them the way they are written.",
+  "text": "“does” /dʌz/, “says” /sez/ and “goes” /ɡəʊz/ have special vowels: don't say them the way they are written."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In questions, “do” and “does” are weak: Do you…? /də juː/, Does she…? /dəz ʃiː/. They are strong in short answers: Yes, I DO /duː/.",
+  "pause": 3,
+  "screen": "In questions, “do” and “does” are weak: Do you…? /də juː/, Does she…? /dəz ʃiː/. They are strong in short answers: Yes, I DO /duː/.",
+  "text": "In questions, “do” and “does” are weak: Do you…? /də juː/, Does she…? /dəz ʃiː/. They are strong in short answers: Yes, I DO /duː/."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: She work in Paris. Say: She works in Paris. He / she / it → verb + -s.",
+  "pause": 0.0,
+  "screen": "✗ She work in Paris. → ✓ She works in Paris.  ·  FR: He / she / it → verbe + -s.",
+  "wrong": "She work in Paris.",
+  "right": "She works in Paris.",
+  "why": "He / she / it → verb + -s.",
+  "why_fr": "He / she / it → verbe + -s."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He doesn't works on Sunday. Say: He doesn't work on Sunday. After doesn't, use the base verb, no -s.",
+  "pause": 0.0,
+  "screen": "✗ He doesn't works on Sunday. → ✓ He doesn't work on Sunday.  ·  FR: Après doesn't, le verbe est à la base, sans -s.",
+  "wrong": "He doesn't works on Sunday.",
+  "right": "He doesn't work on Sunday.",
+  "why": "After doesn't, use the base verb, no -s.",
+  "why_fr": "Après doesn't, le verbe est à la base, sans -s."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Does she likes tea? Say: Does she like tea? After does, use the base verb.",
+  "pause": 0.0,
+  "screen": "✗ Does she likes tea? → ✓ Does she like tea?  ·  FR: Après does, le verbe est à la base.",
+  "wrong": "Does she likes tea?",
+  "right": "Does she like tea?",
+  "why": "After does, use the base verb.",
+  "why_fr": "Après does, le verbe est à la base."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: You speak English? Say: Do you speak English? A normal question needs do.",
+  "pause": 0.0,
+  "screen": "✗ You speak English? → ✓ Do you speak English?  ·  FR: La question normale a besoin de do.",
+  "wrong": "You speak English?",
+  "right": "Do you speak English?",
+  "why": "A normal question needs do.",
+  "why_fr": "La question normale a besoin de do."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I not like fish. Say: I don't like fish. A normal verb needs don't / doesn't in the negative.",
+  "pause": 0.0,
+  "screen": "✗ I not like fish. → ✓ I don't like fish.  ·  FR: La négation d'un verbe ordinaire a besoin de don't / doesn't.",
+  "wrong": "I not like fish.",
+  "right": "I don't like fish.",
+  "why": "A normal verb needs don't / doesn't in the negative.",
+  "why_fr": "La négation d'un verbe ordinaire a besoin de don't / doesn't."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: He studys at university. Say: He studies at university. Consonant + y → ies.",
+  "pause": 0.0,
+  "screen": "✗ He studys at university. → ✓ He studies at university.  ·  FR: Consonne + y → ies.",
+  "wrong": "He studys at university.",
+  "right": "He studies at university.",
+  "why": "Consonant + y → ies.",
+  "why_fr": "Consonne + y → ies."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Do you like pizza? — Yes, I like. Say: Yes, I do. The short answer uses do, not the main verb.",
+  "pause": 0.0,
+  "screen": "✗ Do you like pizza? — Yes, I like. → ✓ Yes, I do.  ·  FR: La réponse courte reprend do, pas le verbe.",
+  "wrong": "Do you like pizza? — Yes, I like.",
+  "right": "Yes, I do.",
+  "why": "The short answer uses do, not the main verb.",
+  "why_fr": "La réponse courte reprend do, pas le verbe."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I work now, sorry. Say: I'm working now, sorry. For an action happening now, use the present continuous (lesson 8).",
+  "pause": 0.0,
+  "screen": "✗ I work now, sorry. → ✓ I'm working now, sorry.  ·  FR: Pour une action en cours, on utilise le présent continu (leçon 8).",
+  "wrong": "I work now, sorry.",
+  "right": "I'm working now, sorry.",
+  "why": "For an action happening now, use the present continuous (lesson 8).",
+  "why_fr": "Pour une action en cours, on utilise le présent continu (leçon 8)."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the verb for he / she / it.",
+  "pause": 0.0,
+  "screen": "1. He / she / it — Write the verb for he / she / it.",
+  "title": "1. He / she / it",
+  "instruction": "Write the verb for he / she / it."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "watch … watches",
+  "pause": 4,
+  "screen": "watch → watches",
+  "q": "watch",
+  "a": "watches"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "study … studies",
+  "pause": 4,
+  "screen": "study → studies",
+  "q": "study",
+  "a": "studies"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Put the verb in brackets in the present simple.",
+  "pause": 0.0,
+  "screen": "2. Complete — Put the verb in brackets in the present simple.",
+  "title": "2. Complete",
+  "instruction": "Put the verb in brackets in the present simple."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My brother blank (live) in Ghent. … lives",
+  "pause": 4,
+  "screen": "My brother ___ (live) in Ghent. → lives",
+  "q": "My brother ___ (live) in Ghent.",
+  "a": "lives"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "We blank (not / eat) meat. … don't eat",
+  "pause": 4,
+  "screen": "We ___ (not / eat) meat. → don't eat",
+  "q": "We ___ (not / eat) meat.",
+  "a": "don't eat"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "blank she blank (speak) German? … Does … speak",
+  "pause": 4,
+  "screen": "___ she ___ (speak) German? → Does … speak",
+  "q": "___ she ___ (speak) German?",
+  "a": "Does … speak"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the sentence in the negative, then as a question.",
+  "pause": 0.0,
+  "screen": "3. Negative and question — Write the sentence in the negative, then as a question.",
+  "title": "3. Negative and question",
+  "instruction": "Write the sentence in the negative, then as a question."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "He drinks coffee. … He doesn't drink coffee. / Does he drink coffee?",
+  "pause": 4,
+  "screen": "He drinks coffee. → He doesn't drink coffee. / Does he drink coffee?",
+  "q": "He drinks coffee.",
+  "a": "He doesn't drink coffee. / Does he drink coffee?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You play the guitar. … You don't play the guitar. / Do you play the guitar?",
+  "pause": 4,
+  "screen": "You play the guitar. → You don't play the guitar. / Do you play the guitar?",
+  "q": "You play the guitar.",
+  "a": "You don't play the guitar. / Do you play the guitar?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Anna teaches maths. … Anna doesn't teach maths. / Does Anna teach maths?",
+  "pause": 4,
+  "screen": "Anna teaches maths. → Anna doesn't teach maths. / Does Anna teach maths?",
+  "q": "Anna teaches maths.",
+  "a": "Anna doesn't teach maths. / Does Anna teach maths?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Correct it.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one mistake. Correct it.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Correct it."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She don't like football. … She doesn't like football.",
+  "pause": 4,
+  "screen": "She don't like football. → She doesn't like football.",
+  "q": "She don't like football.",
+  "a": "She doesn't like football."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Does he works here? … Does he work here?",
+  "pause": 4,
+  "screen": "Does he works here? → Does he work here?",
+  "q": "Does he works here?",
+  "a": "Does he work here?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "My mother teach English. … My mother teaches English.",
+  "pause": 4,
+  "screen": "My mother teach English. → My mother teaches English.",
+  "q": "My mother teach English.",
+  "a": "My mother teaches English."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Use the words to write a correct present simple sentence or question.",
+  "pause": 0.0,
+  "screen": "5. Write the sentence — Use the words to write a correct present simple sentence or question.",
+  "title": "5. Write the sentence",
+  "instruction": "Use the words to write a correct present simple sentence or question."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "my father / not work / on Saturdays … My father doesn't work on Saturdays.",
+  "pause": 4,
+  "screen": "my father / not work / on Saturdays → My father doesn't work on Saturdays.",
+  "q": "my father / not work / on Saturdays",
+  "a": "My father doesn't work on Saturdays."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "you / speak / English? — yes … Do you speak English? — Yes, I do.",
+  "pause": 4,
+  "screen": "you / speak / English? — yes → Do you speak English? — Yes, I do.",
+  "q": "you / speak / English? — yes",
+  "a": "Do you speak English? — Yes, I do."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "she / study / law / in Brussels … She studies law in Brussels.",
+  "pause": 4,
+  "screen": "she / study / law / in Brussels → She studies law in Brussels.",
+  "q": "she / study / law / in Brussels",
+  "a": "She studies law in Brussels."
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Good morning, Mrs Ngo. What time do you start work?",
+  "pause": 4,
+  "screen": "Journalist: Good morning, Mrs Ngo. What time do you start work?",
+  "who": "Journalist",
+  "line": "Good morning, Mrs Ngo. What time do you start work?",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "I start at four in the morning. I make the bread with my son.",
+  "pause": 4,
+  "screen": "Mrs Ngo: I start at four in the morning. I make the bread with my son.",
+  "who": "Mrs Ngo",
+  "line": "I start at four in the morning. I make the bread with my son.",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Does your son work here every day?",
+  "pause": 4,
+  "screen": "Journalist: Does your son work here every day?",
+  "who": "Journalist",
+  "line": "Does your son work here every day?",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "pause": 4,
+  "screen": "Mrs Ngo: No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "who": "Mrs Ngo",
+  "line": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "And when does the shop open?",
+  "pause": 4,
+  "screen": "Journalist: And when does the shop open?",
+  "who": "Journalist",
+  "line": "And when does the shop open?",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "It opens at six and closes at seven in the evening.",
+  "pause": 4,
+  "screen": "Mrs Ngo: It opens at six and closes at seven in the evening.",
+  "who": "Mrs Ngo",
+  "line": "It opens at six and closes at seven in the evening.",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Do you like your job?",
+  "pause": 4,
+  "screen": "Journalist: Do you like your job?",
+  "who": "Journalist",
+  "line": "Do you like your job?",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "pause": 4,
+  "screen": "Mrs Ngo: Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "who": "Mrs Ngo",
+  "line": "Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+  "repeat": true,
+  "speakers": [
+   "Journalist",
+   "Mrs Ngo"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Describe a normal day in five sentences in the present simple: when you get up, work or studies, meals, evening. Add one sentence about a person in your family (he / she). Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Describe a normal day in five sentences in the present simple: when you get up, work or studies, meals, evening. Add one sentence about a person in your family (he / she).",
+  "instruction": "Describe a normal day in five sentences in the present simple: when you get up, work or studies, meals, evening. Add one sentence about a person in your family (he / she)."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. I get up at half past six. I take the bus to work and I start at eight. I have lunch with my colleagues. In the evening, I cook and I read. My wife works at home, so she doesn't take the bus.",
+  "pause": 0.0,
+  "screen": "Example answer: I get up at half past six. I take the bus to work and I start at eight. I have lunch with my colleagues. In the evening, I cook and I read. My wife works at home, so she doesn't take the bus.",
+  "text": "I get up at half past six. I take the bus to work and I start at eight. I have lunch with my colleagues. In the evening, I cook and I read. My wife works at home, so she doesn't take the bus."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? work … works",
+  "pause": 2,
+  "screen": "work → works",
+  "q": "work",
+  "a": "works",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the verb for he / she / it. play … plays",
+  "pause": 4,
+  "screen": "Write the verb for he / she / it. play → plays",
+  "q": "play",
+  "a": "plays",
+  "label": "Quick check",
+  "instruction": "Write the verb for he / she / it."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Put the verb in brackets in the present simple. The museum blank (close) at six. … closes",
+  "pause": 4,
+  "screen": "Put the verb in brackets in the present simple. The museum ___ (close) at six. → closes",
+  "q": "The museum ___ (close) at six.",
+  "a": "closes",
+  "label": "Quick check",
+  "instruction": "Put the verb in brackets in the present simple."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the sentence in the negative, then as a question. They watch TV in the evening. … They don't watch TV in the evening. / Do they watch TV in the evening?",
+  "pause": 4,
+  "screen": "Write the sentence in the negative, then as a question. They watch TV in the evening. → They don't watch TV in the evening. / Do they watch TV in the evening?",
+  "q": "They watch TV in the evening.",
+  "a": "They don't watch TV in the evening. / Do they watch TV in the evening?",
+  "label": "Quick check",
+  "instruction": "Write the sentence in the negative, then as a question."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. He / she / it + verb-s (works, watches, studies, has, goes, does). Negative: don't / doesn't + base verb. Question: Do / Does + subject + base verb? The -s moves to does. Short answer: Yes, I do. / No, she doesn't. Uses: habits, general truths, permanent situations, likes and states, timetables. For an action happening now: present continuous (lesson 8), not present simple.",
+  "pause": 0.0,
+  "screen": "He / she / it + verb-s (works, watches, studies, has, goes, does). · Negative: don't / doesn't + base verb. Question: Do / Does + subject + base verb? The -s moves to does. · Short answer: Yes, I do. / No, she doesn't. · Uses: habits, general truths, permanent situations, likes and states, timetables. · For an action happening now: present continuous (lesson 8), not present simple.",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "He / she / it + verb-s (works, watches, studies, has, goes, does).",
+   "Negative: don't / doesn't + base verb. Question: Do / Does + subject + base verb? The -s moves to does.",
+   "Short answer: Yes, I do. / No, she doesn't.",
+   "Uses: habits, general truths, permanent situations, likes and states, timetables.",
+   "For an action happening now: present continuous (lesson 8), not present simple."
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: Adverbs of frequency. If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-007 Adverbs of frequency",
+  "key": "a1-006",
+  "next_key": "A1-007",
+  "next_title": "Adverbs of frequency"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]

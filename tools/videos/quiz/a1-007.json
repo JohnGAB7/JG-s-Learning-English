@@ -1,0 +1,42 @@
+{
+ "id": "a1-007",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-007.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Where does always go?",
+   "choices": [
+    "I always drink tea.",
+    "I drink always tea."
+   ],
+   "answer": "I always drink tea.",
+   "explanation": "The adverb goes before the main verb.",
+   "objective": "Place the adverb",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which is correct?",
+   "choices": [
+    "I don't never eat fish.",
+    "I never eat fish."
+   ],
+   "answer": "I never eat fish.",
+   "explanation": "Never is already negative.",
+   "objective": "Use never",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "I play tennis two times a week = I play tennis ___",
+   "choices": [
+    "twice a week",
+    "two times by week"
+   ],
+   "answer": "twice a week",
+   "explanation": "Two times = twice; each week = a week.",
+   "objective": "Say how often",
+   "difficulty": "medium"
+  }
+ ]
+}

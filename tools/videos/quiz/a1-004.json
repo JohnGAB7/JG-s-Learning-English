@@ -1,0 +1,42 @@
+{
+ "id": "a1-004",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-004.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "Which is correct?",
+   "choices": [
+    "I amn't hungry.",
+    "I'm not hungry."
+   ],
+   "answer": "I'm not hungry.",
+   "explanation": "With I, the only short form is I'm not.",
+   "objective": "Make the negative of to be",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "Which question is correct?",
+   "choices": [
+    "Do you are ready?",
+    "Are you ready?"
+   ],
+   "answer": "Are you ready?",
+   "explanation": "No do with to be: change the order.",
+   "objective": "Ask a question with to be",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Are you French? — No, ___",
+   "choices": [
+    "I'm not.",
+    "I amn't."
+   ],
+   "answer": "I'm not.",
+   "explanation": "Negative short answer with I: I'm not.",
+   "objective": "Give a short answer",
+   "difficulty": "easy"
+  }
+ ]
+}

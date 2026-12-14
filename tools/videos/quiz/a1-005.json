@@ -1,0 +1,42 @@
+{
+ "id": "a1-005",
+ "note": "YouTube Studio quiz manifest. Content comes from tools/data/en/lessons/a1-005.json (tables, erreurs). Timestamps are resolved from the real render by tools/videos/quiz.py.",
+ "quizzes": [
+  {
+   "after_stage": "understand",
+   "question": "He ___ a new phone.",
+   "choices": [
+    "have got",
+    "has got"
+   ],
+   "answer": "has got",
+   "explanation": "He, she, it: has got.",
+   "objective": "Use has got",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "mistakes",
+   "question": "How do you say your age?",
+   "choices": [
+    "I've got 30 years.",
+    "I'm 30."
+   ],
+   "answer": "I'm 30.",
+   "explanation": "Age uses to be.",
+   "objective": "Avoid the age trap",
+   "difficulty": "easy"
+  },
+  {
+   "after_stage": "transfer",
+   "question": "Have you got a car? — Yes, ___",
+   "choices": [
+    "I have.",
+    "I've got."
+   ],
+   "answer": "I have.",
+   "explanation": "Short answer: have alone, without got.",
+   "objective": "Give a short answer",
+   "difficulty": "medium"
+  }
+ ]
+}

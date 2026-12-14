@@ -1,0 +1,1331 @@
+[
+ {
+  "kind": "greeting",
+  "stage": "opening",
+  "voice": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "pause": 0.0,
+  "screen": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+  "text": "Hello! Let's make English clearer, more natural, and easier to use in everyday life."
+ },
+ {
+  "kind": "hook",
+  "stage": "opening",
+  "voice": "Hi, Pierre. Where are you? Are you at the office? No, I'm not. I'm on the train. Am I late? By the end of this video, you can say this too.",
+  "pause": 0.0,
+  "screen": "Nadia: Hi, Pierre. Where are you? Are you at the office? / Pierre: No, I'm not. I'm on the train. Am I late?",
+  "lines": [
+   [
+    "Nadia",
+    "Hi, Pierre. Where are you? Are you at the office?"
+   ],
+   [
+    "Pierre",
+    "No, I'm not. I'm on the train. Am I late?"
+   ]
+  ],
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ],
+  "context": "Two colleagues talk on the phone before a meeting in Paris."
+ },
+ {
+  "kind": "title",
+  "stage": "goals",
+  "voice": "Today: “To be”: negatives and questions. After the positive forms of “to be” (lesson 1), learn how to say “not” and how to ask questions. You need these sentences when you meet people, check information or correct a mistake.",
+  "pause": 0.0,
+  "screen": "A1 · 004 — “To be”: negatives and questions  ·  FR: « To be » : la négation et les questions",
+  "level": "A1",
+  "num": "004",
+  "title": "“To be”: negatives and questions",
+  "title_fr": "« To be » : la négation et les questions",
+  "intro": "After the positive forms of “to be” (lesson 1), learn how to say “not” and how to ask questions. You need these sentences when you meet people, check information or correct a mistake."
+ },
+ {
+  "kind": "list",
+  "stage": "goals",
+  "voice": "By the end of this video, you will be able to: Make the negative of “to be” with not, in the full form and the short forms. Ask a yes / no question by changing the order of the subject and the verb (Are you…? Is she…?). Give a correct short answer (Yes, I am. / No, she isn't.). Ask questions with a question word + be (Where are you? What is it?).",
+  "pause": 0.0,
+  "screen": "Make the negative of “to be” with not, in the full form and the short forms. · Ask a yes / no question by changing the order of the subject and the verb (Are you…? Is she…?). · Give a correct short answer (Yes, I am. / No, she isn't.). · Ask questions with a question word + be (Where are you? What is it?).",
+  "heading": "Today's goals",
+  "heading_fr": "Objectifs",
+  "items": [
+   "Make the negative of “to be” with not, in the full form and the short forms.",
+   "Ask a yes / no question by changing the order of the subject and the verb (Are you…? Is she…?).",
+   "Give a correct short answer (Yes, I am. / No, she isn't.).",
+   "Ask questions with a question word + be (Where are you? What is it?)."
+  ]
+ },
+ {
+  "kind": "question",
+  "stage": "warmup",
+  "voice": "Before we start, try this. Write the sentence in the negative (short form). I am hungry. … Keep your answer in mind. We'll check it later.",
+  "pause": 4,
+  "screen": "I am hungry. → ?",
+  "q": "I am hungry.",
+  "a": "I'm not hungry.",
+  "reveal": false,
+  "label": "Warm-up",
+  "instruction": "Write the sentence in the negative (short form)."
+ },
+ {
+  "kind": "context",
+  "stage": "model",
+  "voice": "Two colleagues talk on the phone before a meeting in Paris. Listen.",
+  "pause": 0.0,
+  "screen": "Two colleagues talk on the phone before a meeting in Paris.",
+  "text": "Two colleagues talk on the phone before a meeting in Paris."
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Hi, Pierre. Where are you? Are you at the office?",
+  "pause": 0.0,
+  "screen": "Nadia: Hi, Pierre. Where are you? Are you at the office?",
+  "who": "Nadia",
+  "line": "Hi, Pierre. Where are you? Are you at the office?",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, I'm not. I'm on the train. Am I late?",
+  "pause": 0.0,
+  "screen": "Pierre: No, I'm not. I'm on the train. Am I late?",
+  "who": "Pierre",
+  "line": "No, I'm not. I'm on the train. Am I late?",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "pause": 0.0,
+  "screen": "Nadia: No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "who": "Nadia",
+  "line": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, she is. But she isn't very well today.",
+  "pause": 0.0,
+  "screen": "Pierre: Yes, she is. But she isn't very well today.",
+  "who": "Pierre",
+  "line": "Yes, she is. But she isn't very well today.",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Oh no. What's the problem? Is she ill?",
+  "pause": 0.0,
+  "screen": "Nadia: Oh no. What's the problem? Is she ill?",
+  "who": "Nadia",
+  "line": "Oh no. What's the problem? Is she ill?",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "No, she isn't ill. She's just tired.",
+  "pause": 0.0,
+  "screen": "Pierre: No, she isn't ill. She's just tired.",
+  "who": "Pierre",
+  "line": "No, she isn't ill. She's just tired.",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "OK. Are the documents ready?",
+  "pause": 0.0,
+  "screen": "Nadia: OK. Are the documents ready?",
+  "who": "Nadia",
+  "line": "OK. Are the documents ready?",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "model",
+  "voice": "Yes, they are. They're in my bag. See you soon!",
+  "pause": 0.0,
+  "screen": "Pierre: Yes, they are. They're in my bag. See you soon!",
+  "who": "Pierre",
+  "line": "Yes, they are. They're in my bag. See you soon!",
+  "repeat": false,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "formula",
+  "stage": "understand",
+  "voice": "Here is the key pattern. Negative: subject + am / is / are + not, Question: (Wh-) + am / is / are + subject?, Answer: Yes, I am. / No, I'm not.",
+  "pause": 0.0,
+  "screen": "Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not.",
+  "text": "Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "To make “to be” negative, just add “not” after the verb: I am not, she is not, they are not. You don't need “do” with “to be”. When we speak, we use short forms. For is and are there are two short forms: join the subject and the verb (she's not, they're not) or join the verb and not (she isn't, they aren't). Both are correct and common. “'s not / 're not” makes the “not” a little stronger. With “I”, there is only one short form: I'm not. “Amn't” is not standard English.",
+  "pause": 0.0,
+  "screen": "The negative  ·  FR: La forme négative",
+  "heading": "The negative",
+  "heading_fr": "La forme négative",
+  "body": [
+   "To make “to be” negative, just add “not” after the verb: I am not, she is not, they are not. You don't need “do” with “to be”.",
+   "When we speak, we use short forms. For is and are there are two short forms: join the subject and the verb (she's not, they're not) or join the verb and not (she isn't, they aren't). Both are correct and common. “'s not / 're not” makes the “not” a little stronger.",
+   "With “I”, there is only one short form: I'm not. “Amn't” is not standard English."
+  ],
+  "index": 1
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: I. Full form: I am not. Short form 1: I'm not. Short form 2: —.",
+  "pause": 0.0,
+  "screen": "I – I am not – I'm not – —",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form 1",
+   "Short form 2"
+  ],
+  "cells": [
+   "I",
+   "I am not",
+   "I'm not",
+   "—"
+  ],
+  "heading": "The negative"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: you. Full form: you are not. Short form 1: you're not. Short form 2: you aren't.",
+  "pause": 0.0,
+  "screen": "you – you are not – you're not – you aren't",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form 1",
+   "Short form 2"
+  ],
+  "cells": [
+   "you",
+   "you are not",
+   "you're not",
+   "you aren't"
+  ],
+  "heading": "The negative"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: he / she / it. Full form: he is not. Short form 1: he's not. Short form 2: he isn't.",
+  "pause": 0.0,
+  "screen": "he / she / it – he is not – he's not – he isn't",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form 1",
+   "Short form 2"
+  ],
+  "cells": [
+   "he / she / it",
+   "he is not",
+   "he's not",
+   "he isn't"
+  ],
+  "heading": "The negative"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: we. Full form: we are not. Short form 1: we're not. Short form 2: we aren't.",
+  "pause": 0.0,
+  "screen": "we – we are not – we're not – we aren't",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form 1",
+   "Short form 2"
+  ],
+  "cells": [
+   "we",
+   "we are not",
+   "we're not",
+   "we aren't"
+  ],
+  "heading": "The negative"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Subject: they. Full form: they are not. Short form 1: they're not. Short form 2: they aren't.",
+  "pause": 0.0,
+  "screen": "they – they are not – they're not – they aren't",
+  "heads": [
+   "Subject",
+   "Full form",
+   "Short form 1",
+   "Short form 2"
+  ],
+  "cells": [
+   "they",
+   "they are not",
+   "they're not",
+   "they aren't"
+  ],
+  "heading": "The negative"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "I'm not tired.",
+  "pause": 3,
+  "screen": "I'm not tired.  ·  The only short form with I.",
+  "sentence": "I'm not tired.",
+  "note": "The only short form with I."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "She isn't at home. / She's not at home.",
+  "pause": 3,
+  "screen": "She isn't at home. / She's not at home.  ·  Two correct short forms.",
+  "sentence": "She isn't at home. / She's not at home.",
+  "note": "Two correct short forms."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "We aren't from Paris. We're from Lille.",
+  "pause": 3,
+  "screen": "We aren't from Paris. We're from Lille.  ·  Negative, then the correct information.",
+  "sentence": "We aren't from Paris. We're from Lille.",
+  "note": "Negative, then the correct information."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "It's not expensive.",
+  "pause": 3,
+  "screen": "It's not expensive.  ·  A description in the negative.",
+  "sentence": "It's not expensive.",
+  "note": "A description in the negative."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "To ask a question with the answer yes or no, put the verb before the subject: You are French → Are you French? You don't need “do”. “You are ready?” with a rising voice is possible only to show surprise. The normal question is “Are you ready?”.",
+  "pause": 0.0,
+  "screen": "Yes / no questions: change the order  ·  FR: La question fermée : on inverse",
+  "heading": "Yes / no questions: change the order",
+  "heading_fr": "La question fermée : on inverse",
+  "body": [
+   "To ask a question with the answer yes or no, put the verb before the subject: You are French → Are you French? You don't need “do”.",
+   "“You are ready?” with a rising voice is possible only to show surprise. The normal question is “Are you ready?”."
+  ],
+  "index": 2
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Statement: I am late. Question: Am I late?. Note: am before I.",
+  "pause": 0.0,
+  "screen": "I am late. – Am I late? – am before I",
+  "heads": [
+   "Statement",
+   "Question",
+   "Note"
+  ],
+  "cells": [
+   "I am late.",
+   "Am I late?",
+   "am before I"
+  ],
+  "heading": "Yes / no questions: change the order"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Statement: You are a student. Question: Are you a student?. Note: are before you.",
+  "pause": 0.0,
+  "screen": "You are a student. – Are you a student? – are before you",
+  "heads": [
+   "Statement",
+   "Question",
+   "Note"
+  ],
+  "cells": [
+   "You are a student.",
+   "Are you a student?",
+   "are before you"
+  ],
+  "heading": "Yes / no questions: change the order"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Statement: He is at work. Question: Is he at work?. Note: is before he.",
+  "pause": 0.0,
+  "screen": "He is at work. – Is he at work? – is before he",
+  "heads": [
+   "Statement",
+   "Question",
+   "Note"
+  ],
+  "cells": [
+   "He is at work.",
+   "Is he at work?",
+   "is before he"
+  ],
+  "heading": "Yes / no questions: change the order"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Statement: It is far. Question: Is it far?. Note: is before it.",
+  "pause": 0.0,
+  "screen": "It is far. – Is it far? – is before it",
+  "heads": [
+   "Statement",
+   "Question",
+   "Note"
+  ],
+  "cells": [
+   "It is far.",
+   "Is it far?",
+   "is before it"
+  ],
+  "heading": "Yes / no questions: change the order"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Statement: They are ready. Question: Are they ready?. Note: are before they.",
+  "pause": 0.0,
+  "screen": "They are ready. – Are they ready? – are before they",
+  "heads": [
+   "Statement",
+   "Question",
+   "Note"
+  ],
+  "cells": [
+   "They are ready.",
+   "Are they ready?",
+   "are before they"
+  ],
+  "heading": "Yes / no questions: change the order"
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Is your sister a doctor?",
+  "pause": 3,
+  "screen": "Is your sister a doctor?  ·  The subject can be a longer group of words.",
+  "sentence": "Is your sister a doctor?",
+  "note": "The subject can be a longer group of words."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Are the shops open on Sunday?",
+  "pause": 3,
+  "screen": "Are the shops open on Sunday?  ·  Plural subject: are.",
+  "sentence": "Are the shops open on Sunday?",
+  "note": "Plural subject: are."
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "Negative questions (Aren't you hungry? Isn't it beautiful?) show surprise or expect “yes”. With I, say “Aren't I?”: Aren't I right?",
+  "pause": 0.0,
+  "screen": "Negative questions (Aren't you hungry? Isn't it beautiful?) show surprise or expect “yes”. With I, say “Aren't I?”: Aren't I right?",
+  "text": "Negative questions (Aren't you hungry? Isn't it beautiful?) show surprise or expect “yes”. With I, say “Aren't I?”: Aren't I right?"
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes / No + pronoun + verb. Use the same verb as in the question. Important rule: never use a short form in a positive short answer. Say “Yes, I am”, “Yes, she is”, never “Yes, I'm” or “Yes, she's”. In negative answers, short forms are normal: No, I'm not. No, he isn't.",
+  "pause": 0.0,
+  "screen": "Short answers  ·  FR: Les réponses courtes",
+  "heading": "Short answers",
+  "heading_fr": "Les réponses courtes",
+  "body": [
+   "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes / No + pronoun + verb. Use the same verb as in the question.",
+   "Important rule: never use a short form in a positive short answer. Say “Yes, I am”, “Yes, she is”, never “Yes, I'm” or “Yes, she's”. In negative answers, short forms are normal: No, I'm not. No, he isn't."
+  ],
+  "index": 3
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question: Are you tired?. Yes: Yes, I am. No: No, I'm not.",
+  "pause": 0.0,
+  "screen": "Are you tired? – Yes, I am. – No, I'm not.",
+  "heads": [
+   "Question",
+   "Yes",
+   "No"
+  ],
+  "cells": [
+   "Are you tired?",
+   "Yes, I am.",
+   "No, I'm not."
+  ],
+  "heading": "Short answers"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question: Is he Belgian?. Yes: Yes, he is. No: No, he isn't. / No, he's not.",
+  "pause": 0.0,
+  "screen": "Is he Belgian? – Yes, he is. – No, he isn't. / No, he's not.",
+  "heads": [
+   "Question",
+   "Yes",
+   "No"
+  ],
+  "cells": [
+   "Is he Belgian?",
+   "Yes, he is.",
+   "No, he isn't. / No, he's not."
+  ],
+  "heading": "Short answers"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question: Is it cold?. Yes: Yes, it is. No: No, it isn't. / No, it's not.",
+  "pause": 0.0,
+  "screen": "Is it cold? – Yes, it is. – No, it isn't. / No, it's not.",
+  "heads": [
+   "Question",
+   "Yes",
+   "No"
+  ],
+  "cells": [
+   "Is it cold?",
+   "Yes, it is.",
+   "No, it isn't. / No, it's not."
+  ],
+  "heading": "Short answers"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question: Are we late?. Yes: Yes, we are. / Yes, you are. No: No, we aren't. / No, you aren't.",
+  "pause": 0.0,
+  "screen": "Are we late? – Yes, we are. / Yes, you are. – No, we aren't. / No, you aren't.",
+  "heads": [
+   "Question",
+   "Yes",
+   "No"
+  ],
+  "cells": [
+   "Are we late?",
+   "Yes, we are. / Yes, you are.",
+   "No, we aren't. / No, you aren't."
+  ],
+  "heading": "Short answers"
+ },
+ {
+  "kind": "row",
+  "stage": "understand",
+  "voice": "Question: Are they ready?. Yes: Yes, they are. No: No, they aren't. / No, they're not.",
+  "pause": 0.0,
+  "screen": "Are they ready? – Yes, they are. – No, they aren't. / No, they're not.",
+  "heads": [
+   "Question",
+   "Yes",
+   "No"
+  ],
+  "cells": [
+   "Are they ready?",
+   "Yes, they are.",
+   "No, they aren't. / No, they're not."
+  ],
+  "heading": "Short answers"
+ },
+ {
+  "kind": "tip",
+  "stage": "understand",
+  "voice": "In the answer, use a pronoun, not the noun: Is your brother at home? — Yes, he is (not “Yes, my brother is”).",
+  "pause": 0.0,
+  "screen": "In the answer, use a pronoun, not the noun: Is your brother at home? — Yes, he is (not “Yes, my brother is”).",
+  "text": "In the answer, use a pronoun, not the noun: Is your brother at home? — Yes, he is (not “Yes, my brother is”)."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "For an open question, put the question word first, then the verb, then the subject: question word + am / is / are + subject? The main question words: what, where, who, how, how old, when, why. When we speak, “is” is often short after the question word: What's, Where's, Who's, How's. In writing, don't shorten “are” in these questions (write “Where are you?”). You will study Wh- questions in more detail in lesson 29.",
+  "pause": 0.0,
+  "screen": "Questions with a question word  ·  FR: Les questions avec un mot interrogatif",
+  "heading": "Questions with a question word",
+  "heading_fr": "Les questions avec un mot interrogatif",
+  "body": [
+   "For an open question, put the question word first, then the verb, then the subject: question word + am / is / are + subject? The main question words: what, where, who, how, how old, when, why.",
+   "When we speak, “is” is often short after the question word: What's, Where's, Who's, How's. In writing, don't shorten “are” in these questions (write “Where are you?”). You will study Wh- questions in more detail in lesson 29."
+  ],
+  "index": 4
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Where are you? — I'm at the station.",
+  "pause": 3,
+  "screen": "Where are you? — I'm at the station.  ·  Place.",
+  "sentence": "Where are you? — I'm at the station.",
+  "note": "Place."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "What's your address?",
+  "pause": 3,
+  "screen": "What's your address?  ·  What + is.",
+  "sentence": "What's your address?",
+  "note": "What + is."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Who is that man? — He's my boss.",
+  "pause": 3,
+  "screen": "Who is that man? — He's my boss.  ·  Person.",
+  "sentence": "Who is that man? — He's my boss.",
+  "note": "Person."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "How are your parents?",
+  "pause": 3,
+  "screen": "How are your parents?  ·  Health and news.",
+  "sentence": "How are your parents?",
+  "note": "Health and news."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Why are you sad?",
+  "pause": 3,
+  "screen": "Why are you sad?  ·  Reason.",
+  "sentence": "Why are you sad?",
+  "note": "Reason."
+ },
+ {
+  "kind": "section",
+  "stage": "understand",
+  "voice": "Never mix “to be” and “do”: “Do you are…?” and “I don't be…” are wrong. With “to be”, change the order or add not. That's all. Some ideas use a verb in English, not “be” + adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?",
+  "pause": 0.0,
+  "screen": "Traps: “to be” or “do”?  ·  FR: Pièges : « to be » ou « do » ?",
+  "heading": "Traps: “to be” or “do”?",
+  "heading_fr": "Pièges : « to be » ou « do » ?",
+  "body": [
+   "Never mix “to be” and “do”: “Do you are…?” and “I don't be…” are wrong. With “to be”, change the order or add not. That's all.",
+   "Some ideas use a verb in English, not “be” + adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?"
+  ],
+  "index": 5
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Are you agree? ✗ → Do you agree? ✓",
+  "pause": 3,
+  "screen": "Are you agree? ✗ → Do you agree? ✓  ·  “Agree” is a verb: it needs do in questions (lesson 6).",
+  "sentence": "Are you agree? ✗ → Do you agree? ✓",
+  "note": "“Agree” is a verb: it needs do in questions (lesson 6)."
+ },
+ {
+  "kind": "example",
+  "stage": "understand",
+  "voice": "Is she right? — No, she isn't.",
+  "pause": 3,
+  "screen": "Is she right? — No, she isn't.  ·  “Right” is an adjective: use be.",
+  "sentence": "Is she right? — No, she isn't.",
+  "note": "“Right” is an adjective: use be."
+ },
+ {
+  "kind": "heading",
+  "stage": "understand",
+  "voice": "Words to remember.",
+  "pause": 0.0,
+  "screen": "Words to remember  ·  FR: Vocabulaire",
+  "text": "Words to remember",
+  "text_fr": "Vocabulaire"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "ready. prepared to do something. Are you ready to start?",
+  "pause": 1,
+  "screen": "ready — prepared to do something  ·  FR: prêt(e)",
+  "word": "ready",
+  "definition": "prepared to do something",
+  "example": "Are you ready to start?",
+  "fr": "prêt(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "sure. certain. Are you sure? — Yes, I am.",
+  "pause": 1,
+  "screen": "sure — certain  ·  FR: sûr(e), certain(e)",
+  "word": "sure",
+  "definition": "certain",
+  "example": "Are you sure? — Yes, I am.",
+  "fr": "sûr(e), certain(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "open. people can go in. Is the bank open today?",
+  "pause": 1,
+  "screen": "open — people can go in  ·  FR: ouvert(e)",
+  "word": "open",
+  "definition": "people can go in",
+  "example": "Is the bank open today?",
+  "fr": "ouvert(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "closed. not open. The museum isn't open; it's closed.",
+  "pause": 1,
+  "screen": "closed — not open  ·  FR: fermé(e)",
+  "word": "closed",
+  "definition": "not open",
+  "example": "The museum isn't open; it's closed.",
+  "fr": "fermé(e)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "far. a long way away. Is the station far from here?",
+  "pause": 1,
+  "screen": "far — a long way away  ·  FR: loin",
+  "word": "far",
+  "definition": "a long way away",
+  "example": "Is the station far from here?",
+  "fr": "loin"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "ill. not well, not healthy (American: sick). Is she ill? — No, she's just tired.",
+  "pause": 1,
+  "screen": "ill — not well, not healthy (American: sick)  ·  FR: malade (britannique ; « sick » en américain)",
+  "word": "ill",
+  "definition": "not well, not healthy (American: sick)",
+  "example": "Is she ill? — No, she's just tired.",
+  "fr": "malade (britannique ; « sick » en américain)"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "right. correct; true. Am I right?",
+  "pause": 1,
+  "screen": "right — correct; true  ·  FR: qui a raison ; correct",
+  "word": "right",
+  "definition": "correct; true",
+  "example": "Am I right?",
+  "fr": "qui a raison ; correct"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "wrong. not correct. No, you aren't right. You're wrong.",
+  "pause": 1,
+  "screen": "wrong — not correct  ·  FR: qui a tort ; incorrect",
+  "word": "wrong",
+  "definition": "not correct",
+  "example": "No, you aren't right. You're wrong.",
+  "fr": "qui a tort ; incorrect"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "free. not busy; also: costing no money. Are you free tonight?",
+  "pause": 1,
+  "screen": "free — not busy; also: costing no money  ·  FR: libre, disponible ; gratuit",
+  "word": "free",
+  "definition": "not busy; also: costing no money",
+  "example": "Are you free tonight?",
+  "fr": "libre, disponible ; gratuit"
+ },
+ {
+  "kind": "word",
+  "stage": "understand",
+  "voice": "expensive. costing a lot of money. It isn't expensive.",
+  "pause": 1,
+  "screen": "expensive — costing a lot of money  ·  FR: cher, chère",
+  "word": "expensive",
+  "definition": "costing a lot of money",
+  "example": "It isn't expensive.",
+  "fr": "cher, chère"
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“isn't” /ˈɪznt/ and “aren't” /ɑːnt/: the final t is light, sometimes almost silent before a consonant (She isn't here).",
+  "pause": 3,
+  "screen": "“isn't” /ˈɪznt/ and “aren't” /ɑːnt/: the final t is light, sometimes almost silent before a consonant (She isn't here).",
+  "text": "“isn't” /ˈɪznt/ and “aren't” /ɑːnt/: the final t is light, sometimes almost silent before a consonant (She isn't here)."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "Yes / no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end.",
+  "pause": 3,
+  "screen": "Yes / no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end.",
+  "text": "Yes / no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In questions, “are” is weak: Are you /ə juː/ or /ɑː jə/ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: /æm/.",
+  "pause": 3,
+  "screen": "In questions, “are” is weak: Are you /ə juː/ or /ɑː jə/ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: /æm/.",
+  "text": "In questions, “are” is weak: Are you /ə juː/ or /ɑː jə/ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: /æm/."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "In negatives, stress “not” or “-n't” so people hear it: I'm NOT tired. She ISn't here.",
+  "pause": 3,
+  "screen": "In negatives, stress “not” or “-n't” so people hear it: I'm NOT tired. She ISn't here.",
+  "text": "In negatives, stress “not” or “-n't” so people hear it: I'm NOT tired. She ISn't here."
+ },
+ {
+  "kind": "pron",
+  "stage": "notice",
+  "voice": "“What's” /wɒts/, “Where's” /weəz/, “Who's” /huːz/: the s joins the next word (Where's_it?).",
+  "pause": 3,
+  "screen": "“What's” /wɒts/, “Where's” /weəz/, “Who's” /huːz/: the s joins the next word (Where's_it?).",
+  "text": "“What's” /wɒts/, “Where's” /weəz/, “Who's” /huːz/: the s joins the next word (Where's_it?)."
+ },
+ {
+  "kind": "heading",
+  "stage": "mistakes",
+  "voice": "Now, the most common mistakes.",
+  "pause": 0.0,
+  "screen": "Common mistakes  ·  FR: Erreurs fréquentes",
+  "text": "Common mistakes",
+  "text_fr": "Erreurs fréquentes"
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Yes, I'm. Say: Yes, I am. No short form in a positive short answer.",
+  "pause": 0.0,
+  "screen": "✗ Yes, I'm. → ✓ Yes, I am.  ·  FR: Pas de contraction dans une réponse courte affirmative.",
+  "wrong": "Yes, I'm.",
+  "right": "Yes, I am.",
+  "why": "No short form in a positive short answer.",
+  "why_fr": "Pas de contraction dans une réponse courte affirmative."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: I amn't hungry. Say: I'm not hungry. With I, the only short form is I'm not.",
+  "pause": 0.0,
+  "screen": "✗ I amn't hungry. → ✓ I'm not hungry.  ·  FR: Avec I, une seule forme courte : I'm not.",
+  "wrong": "I amn't hungry.",
+  "right": "I'm not hungry.",
+  "why": "With I, the only short form is I'm not.",
+  "why_fr": "Avec I, une seule forme courte : I'm not."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Do you are ready? Say: Are you ready? No “do” with “to be”: change the order.",
+  "pause": 0.0,
+  "screen": "✗ Do you are ready? → ✓ Are you ready?  ·  FR: Avec « to be », pas de do : on inverse le sujet et le verbe.",
+  "wrong": "Do you are ready?",
+  "right": "Are you ready?",
+  "why": "No “do” with “to be”: change the order.",
+  "why_fr": "Avec « to be », pas de do : on inverse le sujet et le verbe."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: You are French? Say: Are you French? A normal question changes the order; it doesn't use only the voice.",
+  "pause": 0.0,
+  "screen": "✗ You are French? → ✓ Are you French?  ·  FR: La question normale se fait par inversion, pas seulement par l'intonation.",
+  "wrong": "You are French?",
+  "right": "Are you French?",
+  "why": "A normal question changes the order; it doesn't use only the voice.",
+  "why_fr": "La question normale se fait par inversion, pas seulement par l'intonation."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Are you agree? Say: Do you agree? “Agree” is a verb, not an adjective.",
+  "pause": 0.0,
+  "screen": "✗ Are you agree? → ✓ Do you agree?  ·  FR: « Agree » est un verbe, pas un adjectif.",
+  "wrong": "Are you agree?",
+  "right": "Do you agree?",
+  "why": "“Agree” is a verb, not an adjective.",
+  "why_fr": "« Agree » est un verbe, pas un adjectif."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Where you are? Say: Where are you? After the question word, the verb comes before the subject.",
+  "pause": 0.0,
+  "screen": "✗ Where you are? → ✓ Where are you?  ·  FR: Après le mot interrogatif, le verbe vient avant le sujet.",
+  "wrong": "Where you are?",
+  "right": "Where are you?",
+  "why": "After the question word, the verb comes before the subject.",
+  "why_fr": "Après le mot interrogatif, le verbe vient avant le sujet."
+ },
+ {
+  "kind": "mistake",
+  "stage": "mistakes",
+  "voice": "Not: Is your brother at home? — Yes, my brother is. Say: Yes, he is. Use a pronoun in short answers.",
+  "pause": 0.0,
+  "screen": "✗ Is your brother at home? — Yes, my brother is. → ✓ Yes, he is.  ·  FR: Dans la réponse courte, on utilise un pronom.",
+  "wrong": "Is your brother at home? — Yes, my brother is.",
+  "right": "Yes, he is.",
+  "why": "Use a pronoun in short answers.",
+  "why_fr": "Dans la réponse courte, on utilise un pronom."
+ },
+ {
+  "kind": "heading",
+  "stage": "practice",
+  "voice": "Your turn. Pause the video if you need more time.",
+  "pause": 0.0,
+  "screen": "Your turn  ·  FR: À toi !",
+  "text": "Your turn",
+  "text_fr": "À toi !"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write the sentence in the negative (short form).",
+  "pause": 0.0,
+  "screen": "1. Make it negative — Write the sentence in the negative (short form).",
+  "title": "1. Make it negative",
+  "instruction": "Write the sentence in the negative (short form)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "She is at work. … She isn't at work. / She's not at work.",
+  "pause": 4,
+  "screen": "She is at work. → She isn't at work. / She's not at work.",
+  "q": "She is at work.",
+  "a": "She isn't at work. / She's not at work."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "They are Canadian. … They aren't Canadian. / They're not Canadian.",
+  "pause": 4,
+  "screen": "They are Canadian. → They aren't Canadian. / They're not Canadian.",
+  "q": "They are Canadian.",
+  "a": "They aren't Canadian. / They're not Canadian."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Change the sentence into a question.",
+  "pause": 0.0,
+  "screen": "2. Make a question — Change the sentence into a question.",
+  "title": "2. Make a question",
+  "instruction": "Change the sentence into a question."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "You are tired. … Are you tired?",
+  "pause": 4,
+  "screen": "You are tired. → Are you tired?",
+  "q": "You are tired.",
+  "a": "Are you tired?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Paul is a teacher. … Is Paul a teacher?",
+  "pause": 4,
+  "screen": "Paul is a teacher. → Is Paul a teacher?",
+  "q": "Paul is a teacher.",
+  "a": "Is Paul a teacher?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The shop is open. … Is the shop open?",
+  "pause": 4,
+  "screen": "The shop is open. → Is the shop open?",
+  "q": "The shop is open.",
+  "a": "Is the shop open?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Give a short answer (yes or no, as shown).",
+  "pause": 0.0,
+  "screen": "3. Short answers — Give a short answer (yes or no, as shown).",
+  "title": "3. Short answers",
+  "instruction": "Give a short answer (yes or no, as shown)."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Are you French? (yes) … Yes, I am.",
+  "pause": 4,
+  "screen": "Are you French? (yes) → Yes, I am.",
+  "q": "Are you French? (yes)",
+  "a": "Yes, I am."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Is it far? (no) … No, it isn't. / No, it's not.",
+  "pause": 4,
+  "screen": "Is it far? (no) → No, it isn't. / No, it's not.",
+  "q": "Is it far? (no)",
+  "a": "No, it isn't. / No, it's not."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Is your mother a nurse? (yes) … Yes, she is.",
+  "pause": 4,
+  "screen": "Is your mother a nurse? (yes) → Yes, she is.",
+  "q": "Is your mother a nurse? (yes)",
+  "a": "Yes, she is."
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Each sentence has one mistake. Correct it.",
+  "pause": 0.0,
+  "screen": "4. Correct the mistake — Each sentence has one mistake. Correct it.",
+  "title": "4. Correct the mistake",
+  "instruction": "Each sentence has one mistake. Correct it."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Yes, she's. … Yes, she is.",
+  "pause": 4,
+  "screen": "Yes, she's. → Yes, she is.",
+  "q": "Yes, she's.",
+  "a": "Yes, she is."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Where you are from? … Where are you from?",
+  "pause": 4,
+  "screen": "Where you are from? → Where are you from?",
+  "q": "Where you are from?",
+  "a": "Where are you from?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Do you are a student? … Are you a student?",
+  "pause": 4,
+  "screen": "Do you are a student? → Are you a student?",
+  "q": "Do you are a student?",
+  "a": "Are you a student?"
+ },
+ {
+  "kind": "exercise",
+  "stage": "practice",
+  "voice": "Write a question with “to be” for each answer.",
+  "pause": 0.0,
+  "screen": "5. Write the question — Write a question with “to be” for each answer.",
+  "title": "5. Write the question",
+  "instruction": "Write a question with “to be” for each answer."
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "Yes, I'm free tonight. … Are you free tonight?",
+  "pause": 4,
+  "screen": "Yes, I'm free tonight. → Are you free tonight?",
+  "q": "Yes, I'm free tonight.",
+  "a": "Are you free tonight?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "No, it isn't expensive. … Is it expensive?",
+  "pause": 4,
+  "screen": "No, it isn't expensive. → Is it expensive?",
+  "q": "No, it isn't expensive.",
+  "a": "Is it expensive?"
+ },
+ {
+  "kind": "question",
+  "stage": "practice",
+  "voice": "The station? It's on the left. … Where's the station? / Where is the station?",
+  "pause": 4,
+  "screen": "The station? It's on the left. → Where's the station? / Where is the station?",
+  "q": "The station? It's on the left.",
+  "a": "Where's the station? / Where is the station?"
+ },
+ {
+  "kind": "heading",
+  "stage": "transfer",
+  "voice": "Now listen and repeat each line.",
+  "pause": 0.0,
+  "screen": "Listen and repeat",
+  "text": "Listen and repeat",
+  "text_fr": "Écoute et répète"
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Hi, Pierre. Where are you? Are you at the office?",
+  "pause": 4,
+  "screen": "Nadia: Hi, Pierre. Where are you? Are you at the office?",
+  "who": "Nadia",
+  "line": "Hi, Pierre. Where are you? Are you at the office?",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, I'm not. I'm on the train. Am I late?",
+  "pause": 4,
+  "screen": "Pierre: No, I'm not. I'm on the train. Am I late?",
+  "who": "Pierre",
+  "line": "No, I'm not. I'm on the train. Am I late?",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "pause": 4,
+  "screen": "Nadia: No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "who": "Nadia",
+  "line": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, she is. But she isn't very well today.",
+  "pause": 4,
+  "screen": "Pierre: Yes, she is. But she isn't very well today.",
+  "who": "Pierre",
+  "line": "Yes, she is. But she isn't very well today.",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Oh no. What's the problem? Is she ill?",
+  "pause": 4,
+  "screen": "Nadia: Oh no. What's the problem? Is she ill?",
+  "who": "Nadia",
+  "line": "Oh no. What's the problem? Is she ill?",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "No, she isn't ill. She's just tired.",
+  "pause": 4,
+  "screen": "Pierre: No, she isn't ill. She's just tired.",
+  "who": "Pierre",
+  "line": "No, she isn't ill. She's just tired.",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "OK. Are the documents ready?",
+  "pause": 4,
+  "screen": "Nadia: OK. Are the documents ready?",
+  "who": "Nadia",
+  "line": "OK. Are the documents ready?",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "bubble",
+  "stage": "transfer",
+  "voice": "Yes, they are. They're in my bag. See you soon!",
+  "pause": 4,
+  "screen": "Pierre: Yes, they are. They're in my bag. See you soon!",
+  "who": "Pierre",
+  "line": "Yes, they are. They're in my bag. See you soon!",
+  "repeat": true,
+  "speakers": [
+   "Nadia",
+   "Pierre"
+  ]
+ },
+ {
+  "kind": "open",
+  "stage": "transfer",
+  "voice": "Now, about you. Write three questions with “to be” for a new colleague. Then answer them for you, with short answers and one full sentence. Pause the video and do it now.",
+  "pause": 20,
+  "screen": "Write three questions with “to be” for a new colleague. Then answer them for you, with short answers and one full sentence.",
+  "instruction": "Write three questions with “to be” for a new colleague. Then answer them for you, with short answers and one full sentence."
+ },
+ {
+  "kind": "model",
+  "stage": "transfer",
+  "voice": "Here is an example answer. Are you from Brussels? — No, I'm not. I'm from Liège. Is your office on this floor? — Yes, it is. Are you busy today? — No, I'm not. I'm free this afternoon.",
+  "pause": 0.0,
+  "screen": "Example answer: Are you from Brussels? — No, I'm not. I'm from Liège. Is your office on this floor? — Yes, it is. Are you busy today? — No, I'm not. I'm free this afternoon.",
+  "text": "Are you from Brussels? — No, I'm not. I'm from Liège. Is your office on this floor? — Yes, it is. Are you busy today? — No, I'm not. I'm free this afternoon."
+ },
+ {
+  "kind": "heading",
+  "stage": "check",
+  "voice": "Quick check. No notes!",
+  "pause": 0.0,
+  "screen": "Quick check  ·  FR: Vérifie",
+  "text": "Quick check",
+  "text_fr": "Vérifie"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Remember the first question? I am hungry. … I'm not hungry.",
+  "pause": 2,
+  "screen": "I am hungry. → I'm not hungry.",
+  "q": "I am hungry.",
+  "a": "I'm not hungry.",
+  "label": "Remember?"
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Write the sentence in the negative (short form). It is cold today. … It isn't cold today. / It's not cold today.",
+  "pause": 4,
+  "screen": "Write the sentence in the negative (short form). It is cold today. → It isn't cold today. / It's not cold today.",
+  "q": "It is cold today.",
+  "a": "It isn't cold today. / It's not cold today.",
+  "label": "Quick check",
+  "instruction": "Write the sentence in the negative (short form)."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Change the sentence into a question. Your parents are in Douala. … Are your parents in Douala?",
+  "pause": 4,
+  "screen": "Change the sentence into a question. Your parents are in Douala. → Are your parents in Douala?",
+  "q": "Your parents are in Douala.",
+  "a": "Are your parents in Douala?",
+  "label": "Quick check",
+  "instruction": "Change the sentence into a question."
+ },
+ {
+  "kind": "question",
+  "stage": "check",
+  "voice": "Give a short answer (yes or no, as shown). Are the children at school? (no) … No, they aren't. / No, they're not.",
+  "pause": 4,
+  "screen": "Give a short answer (yes or no, as shown). Are the children at school? (no) → No, they aren't. / No, they're not.",
+  "q": "Are the children at school? (no)",
+  "a": "No, they aren't. / No, they're not.",
+  "label": "Quick check",
+  "instruction": "Give a short answer (yes or no, as shown)."
+ },
+ {
+  "kind": "list",
+  "stage": "recap",
+  "voice": "Let's recap. Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not). Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”. Short answer: Yes, I am / No, I'm not. No short form after Yes. Open question: Wh- + be + subject → Where are you? What's your name? “Agree” is a verb: I agree, Do you agree?",
+  "pause": 0.0,
+  "screen": "Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not). · Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”. · Short answer: Yes, I am / No, I'm not. No short form after Yes. · Open question: Wh- + be + subject → Where are you? What's your name? · “Agree” is a verb: I agree, Do you agree?",
+  "heading": "Let's recap",
+  "heading_fr": "À retenir",
+  "items": [
+   "Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not).",
+   "Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”.",
+   "Short answer: Yes, I am / No, I'm not. No short form after Yes.",
+   "Open question: Wh- + be + subject → Where are you? What's your name?",
+   "“Agree” is a verb: I agree, Do you agree?"
+  ]
+ },
+ {
+  "kind": "closing",
+  "stage": "closing",
+  "voice": "You'll find the lesson and practice materials in the link in the description. Next, watch: “Have got” (possession). If you enjoyed this video, like it, leave a comment and subscribe!",
+  "pause": 0.0,
+  "screen": "Lesson + practice: link in the description (no URL in the video)  ·  Next: A1-005 “Have got” (possession)",
+  "key": "a1-004",
+  "next_key": "A1-005",
+  "next_title": "“Have got” (possession)"
+ },
+ {
+  "kind": "signoff",
+  "stage": "closing",
+  "voice": "JG's Learning English. Clear English. For everyone.",
+  "pause": 0.0,
+  "screen": "JG's Learning English. Clear English. For everyone.",
+  "text": "JG's Learning English. Clear English. For everyone."
+ }
+]
