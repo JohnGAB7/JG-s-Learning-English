@@ -13,6 +13,8 @@ SRC = Path("/mnt/project-files/grandir-chaque-jour/actualites-site.json")
 D = Path(__file__).resolve().parent / "data"
 KEYS = ("date", "pays", "titre", "resume", "pourquoi", "source", "url", "lang")
 PAYS = {"monde", "afrique", "belgique", "cameroun", "canada", "france"}
+# Regions the site has no filter for are world news.
+MONDE = {"europe", "moyen-orient", "asie", "ameriques", "amerique", "oceanie", "amerique-latine"}
 
 
 def main():
@@ -26,6 +28,8 @@ def main():
     seen = {(it["url"], it["titre"].casefold()) for it in fr_items}   # casefold: a fixed capital letter is not a new item
     new = []
     for it in src:
+        if it.get("pays") in MONDE:
+            it = dict(it, pays="monde")
         key = (it.get("url"), str(it.get("titre", "")).casefold())
         if it.get("pays") not in PAYS or not str(it.get("url", "")).startswith("https://") or not it.get("titre") or key in seen:
             continue
