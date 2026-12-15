@@ -165,14 +165,34 @@ def variants(name: str) -> list[str]:
     return [v for v in ("parle", "a", "cligne") if (SPRITES / f"{name}--{v}.png").is_file()]
 
 
+# Voice loudness per video frame (0 = silence, 1 = loud), smoothed over three frames, and the current frame time:
+# the mouth opens with the syllables instead of a fixed rhythm (JG, 2026-12-15).
+_ENV = None
+_TT = 0.0
+
+
+def voice_envelope(wav: np.ndarray, n: int) -> np.ndarray:
+    hop = SR / FPS
+    env = np.array([math.sqrt(float(np.mean(np.square(wav[int(i * hop): int((i + 1) * hop)])))) if int(i * hop) < len(wav) else 0.0
+                    for i in range(n)], np.float32)
+    voiced = env[env > 0.01]
+    ref = float(np.percentile(voiced, 90)) if len(voiced) else 1.0
+    env = np.clip(env / max(ref, 1e-4), 0, 1)
+    return np.convolve(env, np.ones(3, np.float32) / 3, mode="same")
+
+
 def alive(name: str, height: int, t: float, talking: bool, flip: bool = False) -> Image.Image:
     """The character lives: while talking the mouth opens and closes (about 9 changes per second) and between
     lines the eyes blink every 3.7 s, when the drawing has its variants (JG, 2026-12-14: the mouths must move)."""
     vs = variants(name)
     state = ""
     if talking and ("parle" in vs or "a" in vs):
-        seq = [("parle", "a", "parle", "")[(sum(map(ord, name)) * 7 + i * 3) % 4] for i in range(64)]
-        state = seq[int(t * 9) % 64]
+        if _ENV is not None:                     # mouth follows the voice (JG, 2026-12-15: mouths moved oddly)
+            e = float(_ENV[min(len(_ENV) - 1, max(0, int(_TT * FPS)))])
+            state = "" if e < 0.18 else ("parle" if e < 0.55 or "a" not in vs else "a")
+        else:                                    # layout preview without voice
+            seq = [("parle", "a", "parle", "")[(sum(map(ord, name)) * 7 + i * 3) % 4] for i in range(64)]
+            state = seq[int(t * 9) % 64]
         state = state if (state in vs or not state) else ("parle" if "parle" in vs else "")
     elif "cligne" in vs and (t + 0.9) % 3.7 < 0.14:
         state = "cligne"
@@ -912,9 +932,12 @@ def main() -> None:
                            "-i", str(out / f"{key_out}.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", str(out / f"{key_out}.mp4")], stdin=subprocess.PIPE)
     n = int(total * FPS)
+    global _ENV, _TT
+    _ENV = voice_envelope(wav.astype(np.float32) / 32767, n)
     k = 0
     for i in range(n):
         tt = i / FPS
+        _TT = tt
         while k < len(timeline) - 1 and tt >= timeline[k][2]:
             k += 1
         page, s, e, lt = timeline[k]
