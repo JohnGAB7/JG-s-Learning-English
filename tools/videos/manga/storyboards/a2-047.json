@@ -1,0 +1,864 @@
+{
+ "id": "a2-047",
+ "niveau": "A2",
+ "numero": 47,
+ "titre": "Superlatives",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 445.0,
+ "personnages_secondaires": {
+  "Mirabelle": "serveuse-pied",
+  "Sami": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two colleagues, Sami and Mirabelle, are planning a weekend in Bruges and reading reviews online.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She is the most tall in the family.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Superlatives.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She is the tallest in the family.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Superlatives",
+    "niveau": "A2",
+    "numero": 47
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For one-syllable adjectives and two-syllable adjectives ending in -y, add -est and put “the” before it. The spelling rules are the same as for comparatives (lesson 46).",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. The plus short adjective-est, the most or the least plus long adjective, (in plus place or group; of plus period or list).",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. the + short adjective-est · the most / the least + long adjective · (in + place / group; of + period / list)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "the + short adjective-est · the most / the least + long adjective · (in + place / group; of + period / list)",
+    "titre": "Short adjectives: the + -est",
+    "aide_fr": "Adjectifs courts : the + -est"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The tallest. The nicest. The biggest. The happiest. The newest.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "the tallest. the nicest. the biggest. the happiest. the newest."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Rule",
+     "Adjective",
+     "Comparative",
+     "Superlative"
+    ],
+    "lignes": [
+     [
+      "+ -est",
+      "tall",
+      "taller",
+      "the tallest"
+     ],
+     [
+      "ends in -e: + -st",
+      "nice",
+      "nicer",
+      "the nicest"
+     ],
+     [
+      "1 vowel + 1 consonant: double it",
+      "big",
+      "bigger",
+      "the biggest"
+     ],
+     [
+      "consonant + -y: y → iest",
+      "happy",
+      "happier",
+      "the happiest"
+     ],
+     [
+      "ends in -w or vowel + -y: no doubling",
+      "new",
+      "newer",
+      "the newest"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For two-syllable adjectives that do not end in -y, and for adjectives with three or more syllables, use “the most” plus adjective.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "For two-syllable adjectives that do not end in -y, and for adjectives with three or more syllables, use “the most” + adjective."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For the opposite idea, use “the least” plus adjective, with any adjective: the least expensive, the least difficult.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "For the opposite idea, use “the least” + adjective, with any adjective: the least expensive, the least difficult."
+    }
+   ],
+   "ecran": {
+    "titre": "Long adjectives: the most + adjective",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Adjectives that are irregular in the comparative are also irregular in the superlative. They are some of the most common words in English.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Irregular superlatives",
+    "tableau": {
+     "entetes": [
+      "Adjective",
+      "Comparative",
+      "Superlative",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "good",
+       "better",
+       "the best",
+       "She's the best student in the class."
+      ],
+      [
+       "bad",
+       "worse",
+       "the worst",
+       "That was the worst day of my life."
+      ],
+      [
+       "far",
+       "further / farther",
+       "the furthest / the farthest",
+       "Which planet is the furthest from the sun?"
+      ],
+      [
+       "much / many",
+       "more",
+       "the most",
+       "Who has the most money?"
+      ],
+      [
+       "little",
+       "less",
+       "the least",
+       "He did the least work."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “in” before a place or a group seen as one unit: in the world, in my family, in the class, in the team. Do not say “the biggest city of the country”.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “of” before a period of time or a list of things: of the year, of my life, of all, of the three.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "In or of after a superlative?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“One of the plus superlative plus plural noun”: the noun is always plural, because you choose from many.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "“One of the + superlative + plural noun”: the noun is always plural, because you choose from many."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a possessive, there is no “the”: my best friend, our biggest problem.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Useful patterns",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mount Cameroon is the highest mountain in Cameroon.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "High, so the highest.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "high → the highest."
+    }
+   ],
+   "ecran": {
+    "phrase": "Mount Cameroon is the highest mountain in Cameroon.",
+    "note": "high → the highest."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Sunday is the busiest day at the market.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Busy, so the busiest.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "busy → the busiest."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sunday is the busiest day at the market.",
+    "note": "busy → the busiest."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This is the most beautiful beach in Senegal.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Beautiful: long, so the most.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "beautiful: long → the most."
+    }
+   ],
+   "ecran": {
+    "phrase": "This is the most beautiful beach in Senegal.",
+    "note": "beautiful: long → the most."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -est ending is ⟦ɪst⟧: biggest, nicest, happiest.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "The -est ending is /ɪst/: biggest /ˈbɪɡɪst/, nicest /ˈnaɪsɪst/, happiest /ˈhæpiɪst/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The -est ending is /ɪst/: biggest /ˈbɪɡɪst/, nicest /ˈnaɪsɪst/, happiest /ˈhæpiɪst/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“The” is ⟦ðə⟧ before a consonant sound and ⟦ði⟧ before a vowel sound: the biggest, the oldest.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "“the” is /ðə/ before a consonant sound and /ði/ before a vowel sound: the biggest /ðə/, the oldest /ði ˈəʊldɪst/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“the” is /ðə/ before a consonant sound and /ði/ before a vowel sound: the biggest /ðə/, the oldest /ði ˈəʊldɪst/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Most” is ⟦məʊst⟧ (UK) or ⟦moʊst⟧ (US).",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“most” is /məʊst/ (UK) or /moʊst/ (US)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“most” is /məʊst/ (UK) or /moʊst/ (US)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Famous. It's the most famous square in Brussels.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "famous. It's the most famous square in Brussels."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Famous means known by many people.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "famous means known by many people."
+    }
+   ],
+   "ecran": {
+    "mot": "famous",
+    "exemple": "It's the most famous square in Brussels.",
+    "sens": "known by many people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Popular. Football is the most popular sport here.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "popular. Football is the most popular sport here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Popular means liked by many people.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "popular means liked by many people."
+    }
+   ],
+   "ecran": {
+    "mot": "popular",
+    "exemple": "Football is the most popular sport here.",
+    "sens": "liked by many people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "High. It's the highest mountain in the country.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "high. It's the highest mountain in the country."
+    },
+    {
+     "qui": "marvette",
+     "dit": "High means a long way from the ground; tall.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "high means a long way from the ground; tall."
+    }
+   ],
+   "ecran": {
+    "mot": "high",
+    "exemple": "It's the highest mountain in the country.",
+    "sens": "a long way from the ground; tall"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Long. The Nile is one of the longest rivers in the world.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "long. The Nile is one of the longest rivers in the world."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Long means having a big distance from one end to the other.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "long means having a big distance from one end to the other."
+    }
+   ],
+   "ecran": {
+    "mot": "long",
+    "exemple": "The Nile is one of the longest rivers in the world.",
+    "sens": "having a big distance from one end to the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dangerous. It's the most dangerous road in the region.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "dangerous. It's the most dangerous road in the region."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dangerous means able to hurt you.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "dangerous means able to hurt you."
+    }
+   ],
+   "ecran": {
+    "mot": "dangerous",
+    "exemple": "It's the most dangerous road in the region.",
+    "sens": "able to hurt you"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is the most tall in the family.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is the tallest in the family.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short adjective: -est, not most.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "She is the most tall in the family.",
+    "juste": "She is the tallest in the family.",
+    "pourquoi": "Short adjective: -est, not most.",
+    "aide_fr": "Adjectif court : -est, pas most."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's the most biggest city.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's the biggest city.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never most plus -est.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Never most + -est."
+    }
+   ],
+   "ecran": {
+    "faux": "It's the most biggest city.",
+    "juste": "It's the biggest city.",
+    "pourquoi": "Never most + -est.",
+    "aide_fr": "Jamais most + -est."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He's the better player of the team.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He's the best player in the team.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Good, so the best; and in plus group.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "good → the best; and in + group."
+    }
+   ],
+   "ecran": {
+    "faux": "He's the better player of the team.",
+    "juste": "He's the best player in the team.",
+    "pourquoi": "good → the best; and in + group.",
+    "aide_fr": "good → the best ; et in + groupe."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two colleagues, Sami and Mirabelle, are planning a weekend in Bruges and reading reviews online.",
+   "personnages": {
+    "Mirabelle": "serveuse-pied",
+    "Sami": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mirabelle",
+     "dit": "Which hotel is the cheapest?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "cheap → the cheapest."
+    },
+    {
+     "qui": "Sami",
+     "dit": "The Canal Inn. But it's also the furthest from the centre.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "far → the furthest."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "What about the Belfry Hotel?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "“What about…?” asks about another option."
+    },
+    {
+     "qui": "Sami",
+     "dit": "It's the most expensive, but it has the best reviews in town.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "the most + long adjective; good → the best."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "What's the most famous thing to see in Bruges?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "the most famous."
+    },
+    {
+     "qui": "Sami",
+     "dit": "The Belfry, I think — the medieval tower in the main square. It's one of the most popular sights in the city.",
+     "pose": "neutre",
+     "duree": 9.4,
+     "note": "one of the + superlative + plural noun."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "And the best chocolate shop?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "the best."
+    },
+    {
+     "qui": "Sami",
+     "dit": "That's the most difficult question of the day!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "of + period (the day)."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mirabelle": "serveuse-pied",
+    "Sami": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Which hotel is the cheapest?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Sami",
+     "dit": "The Canal Inn. But it's also the furthest from the centre.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "What about the Belfry Hotel?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Sami",
+     "dit": "It's the most expensive, but it has the best reviews in town.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the superlative with the.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the superlative with the.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Cheap",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "cheap",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the cheapest”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "cheap",
+    "reponse": "the cheapest",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the superlative with the.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Big",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "big",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the biggest”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "big",
+    "reponse": "the biggest",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the superlative with the.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Funny",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "funny",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the funniest”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "funny",
+    "reponse": "the funniest",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Short adjective: the plus -est (the cheapest); long adjective: the most plus adjective.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Short adjective: the + -est (the cheapest); long adjective: the most + adjective."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irregular: the best, the worst, the furthest; the opposite: the least.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "In plus place or group (in the world, in my class); of plus period or list (of the year, of the three).",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "in + place or group (in the world, in my class); of + period or list (of the year, of the three)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "One of the plus superlative plus plural noun.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "One of the + superlative + plural noun."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Short adjective: the + -est (the cheapest); long adjective: the most + adjective.",
+     "Irregular: the best, the worst, the furthest; the opposite: the least.",
+     "in + place or group (in the world, in my class); of + period or list (of the year, of the three).",
+     "One of the + superlative + plural noun."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-047/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-047/"
+}

@@ -1,0 +1,858 @@
+{
+ "id": "a2-046",
+ "niveau": "A2",
+ "numero": 46,
+ "titre": "Comparatives",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 452.0,
+ "personnages_secondaires": {
+  "Sagnol": "serveur-cafe-pied",
+  "Nadia": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Sagnol.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She is more tall than me.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Comparatives.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She is taller than me.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Comparatives",
+    "niveau": "A2",
+    "numero": 46
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For a one-syllable adjective, add -er, then “than” before the thing you compare: cheap, so cheaper than, old, so older than, fast, so faster than.",
+     "pose": "presente",
+     "duree": 10.7,
+     "ecrit": "For a one-syllable adjective, add -er, then “than” before the thing you compare: cheap → cheaper than, old → older than, fast → faster than."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Short adjective plus -er plus than, more plus long adjective plus than, (much or a bit) plus comparative.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. short adjective + -er + than · more + long adjective + than · (much / a bit) + comparative."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "short adjective + -er + than · more + long adjective + than · (much / a bit) + comparative",
+    "titre": "Short adjectives: -er + than",
+    "aide_fr": "Adjectifs courts : -er + than"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Smaller, cheaper, taller. Nicer, larger, safer. Bigger, hotter, thinner, wetter. Easier, heavier, funnier, earlier. Newer, slower, greyer.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "smaller, cheaper, taller. nicer, larger, safer. bigger, hotter, thinner, wetter. easier, heavier, funnier, earlier. newer, slower, greyer."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Rule",
+     "Adjective",
+     "Comparative"
+    ],
+    "lignes": [
+     [
+      "1 syllable: + -er",
+      "small, cheap, tall",
+      "smaller, cheaper, taller"
+     ],
+     [
+      "ends in -e: + -r",
+      "nice, large, safe",
+      "nicer, larger, safer"
+     ],
+     [
+      "1 vowel + 1 consonant: double it",
+      "big, hot, thin, wet",
+      "bigger, hotter, thinner, wetter"
+     ],
+     [
+      "consonant + -y: y → ier",
+      "easy, heavy, funny, early",
+      "easier, heavier, funnier, earlier"
+     ],
+     [
+      "ends in -w, -x, or -y after a vowel: no doubling",
+      "new, slow, grey",
+      "newer, slower, greyer"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For two-syllable adjectives that do not end in -y, and for all adjectives with three or more syllables, put “more” before the adjective. The adjective does not change.",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "A few two-syllable adjectives can take both forms: quiet (quieter or more quiet), simple, narrow, clever, polite. With these words, “more” is rarely wrong, but the -er form often sounds more natural for quiet, simple, narrow and clever.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "A few two-syllable adjectives can take both forms: quiet (quieter / more quiet), simple, narrow, clever, polite. With these words, “more” is rarely wrong, but the -er form often sounds more natural for quiet, simple, narrow and clever."
+    }
+   ],
+   "ecran": {
+    "titre": "Long adjectives: more + adjective + than",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some very common adjectives (and adverbs) are irregular. Learn them by heart: you will use them all the time.",
+     "pose": "explique",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Further” and “farther” both mean “more far” for distance; “further” is more common in British English, and only “further” also means “more, extra” (further information).",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Irregular comparatives",
+    "tableau": {
+     "entetes": [
+      "Adjective / adverb",
+      "Comparative",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "good / well",
+       "better",
+       "Your English is better than mine."
+      ],
+      [
+       "bad / badly",
+       "worse",
+       "The traffic is worse today."
+      ],
+      [
+       "far",
+       "further / farther",
+       "Kribi is further than Limbé from Douala."
+      ],
+      [
+       "much / many",
+       "more",
+       "I have more work this week."
+      ],
+      [
+       "little (amount)",
+       "less",
+       "I want less sugar, please."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Than” introduces the second part of the comparison. Do not confuse it with “that” or with “then” (after that).",
+     "pose": "explique",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "After than, we usually use an object pronoun: “She's taller than me”. “Taller than I am” is more careful; “taller than I” alone sounds very formal.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Than, less and pronouns",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For a big difference, put much, a lot or far before the comparative. For a small difference, use a bit, a little or slightly. Never say “very bigger”.",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "To show a change over time, repeat the comparative with and: “bigger and bigger”, “more and more expensive”.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Making a comparison stronger or weaker",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lagos is bigger than Accra.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Big, so bigger (double g).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "big → bigger (double g)."
+    }
+   ],
+   "ecran": {
+    "phrase": "Lagos is bigger than Accra.",
+    "note": "big → bigger (double g)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This bag is cheaper than that one.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Cheap, so cheaper.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "cheap → cheaper."
+    }
+   ],
+   "ecran": {
+    "phrase": "This bag is cheaper than that one.",
+    "note": "cheap → cheaper."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English is more useful than Latin for my job.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Useful: 2 syllables, no -y, so more.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "useful: 2 syllables, no -y → more."
+    }
+   ],
+   "ecran": {
+    "phrase": "English is more useful than Latin for my job.",
+    "note": "useful: 2 syllables, no -y → more."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -er ending is a short uh sound in British English: bigger, cheaper; in American English the final r is pronounced ⟦ər⟧.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "The -er ending is /ə/ in British English: bigger /ˈbɪɡə/, cheaper /ˈtʃiːpə/; in American English the final r is pronounced /ər/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The -er ending is /ə/ in British English: bigger /ˈbɪɡə/, cheaper /ˈtʃiːpə/; in American English the final r is pronounced /ər/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Than” is almost always weak: ⟦ðən⟧: taller than me.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“than” is almost always weak: /ðən/: taller than me /ˈtɔːlə ðən miː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“than” is almost always weak: /ðən/: taller than me /ˈtɔːlə ðən miː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The th in “than” is voiced, with your tongue between your teeth: not “zan” or “dan”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "The th in “than” is voiced /ð/, with your tongue between your teeth: not “zan” or “dan”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The th in “than” is voiced /ð/, with your tongue between your teeth: not “zan” or “dan”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cheap. Buses are cheaper than taxis.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cheap. Buses are cheaper than taxis."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cheap means costing little money.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "cheap means costing little money."
+    }
+   ],
+   "ecran": {
+    "mot": "cheap",
+    "exemple": "Buses are cheaper than taxis.",
+    "sens": "costing little money"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Expensive. Rent is more expensive in Paris.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "expensive. Rent is more expensive in Paris."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Expensive means costing a lot of money.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "expensive means costing a lot of money."
+    }
+   ],
+   "ecran": {
+    "mot": "expensive",
+    "exemple": "Rent is more expensive in Paris.",
+    "sens": "costing a lot of money"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Comfortable. This chair is more comfortable.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "comfortable. This chair is more comfortable."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Comfortable means making you feel relaxed and pleasant.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "comfortable means making you feel relaxed and pleasant."
+    }
+   ],
+   "ecran": {
+    "mot": "comfortable",
+    "exemple": "This chair is more comfortable.",
+    "sens": "making you feel relaxed and pleasant"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quiet. The village is quieter than the city.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "quiet. The village is quieter than the city."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quiet means with little noise.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "quiet means with little noise."
+    }
+   ],
+   "ecran": {
+    "mot": "quiet",
+    "exemple": "The village is quieter than the city.",
+    "sens": "with little noise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Noisy. Our street is noisier at night.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "noisy. Our street is noisier at night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Noisy means making a lot of noise.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "noisy means making a lot of noise."
+    }
+   ],
+   "ecran": {
+    "mot": "noisy",
+    "exemple": "Our street is noisier at night.",
+    "sens": "making a lot of noise"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is more tall than me.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is taller than me.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "One-syllable adjective: -er, not more.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "She is more tall than me.",
+    "juste": "She is taller than me.",
+    "pourquoi": "One-syllable adjective: -er, not more.",
+    "aide_fr": "Adjectif d'une syllabe : -er, pas more."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This is more better.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This is better.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never more plus -er: use only one.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Never more + -er: use only one."
+    }
+   ],
+   "ecran": {
+    "faux": "This is more better.",
+    "juste": "This is better.",
+    "pourquoi": "Never more + -er: use only one.",
+    "aide_fr": "Jamais more + -er : un seul marqueur de comparaison."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My car is more good than yours.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My car is better than yours.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Good, so better (irregular).",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "good → better (irregular)."
+    }
+   ],
+   "ecran": {
+    "faux": "My car is more good than yours.",
+    "juste": "My car is better than yours.",
+    "pourquoi": "good → better (irregular).",
+    "aide_fr": "good → better (irrégulier)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Nadia can't choose between two flats in Montreal. She talks to her friend Sagnol.",
+   "personnages": {
+    "Sagnol": "serveur-cafe-pied",
+    "Nadia": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sagnol",
+     "dit": "So, which flat do you prefer?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A question about preference."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "The one on Rue Saint-Denis is bigger and brighter than the other one.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Two short comparatives."
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "Is it more expensive?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Long adjective: more."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes, a bit. It's 100 dollars more a month.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "a bit = a small difference."
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "And the other one?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A short question."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "It's cheaper and closer to my office, but it's much smaller and noisier.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "much + comparative; noisy → noisier."
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "Hmm. A quieter flat is better for your sleep.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "quiet → quieter; good → better."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "You're right. Sleep is more important than money!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "more + long adjective + than."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sagnol": "serveur-cafe-pied",
+    "Nadia": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "So, which flat do you prefer?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Nadia",
+     "dit": "The one on Rue Saint-Denis is bigger and brighter than the other one.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "Is it more expensive?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes, a bit. It's 100 dollars more a month.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the comparative form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the comparative form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Small",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "small",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “smaller”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "small",
+    "reponse": "smaller",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the comparative form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hot",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "hot",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “hotter”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "hot",
+    "reponse": "hotter",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the comparative form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Easy",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "easy",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “easier”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "easy",
+    "reponse": "easier",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Short adjective: -er plus than (cheaper than); long adjective: more plus adjective plus than.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Short adjective: -er + than (cheaper than); long adjective: more + adjective + than."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spelling: big, so bigger, easy, so easier, nice, so nicer.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Spelling: big → bigger, easy → easier, nice → nicer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irregular: good, so better, bad, so worse, far, so further or farther.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Irregular: good → better, bad → worse, far → further / farther."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never “more better”, never “very plus comparative”: much or a lot or a bit plus comparative.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Never “more better”, never “very + comparative”: much / a lot / a bit + comparative."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Short adjective: -er + than (cheaper than); long adjective: more + adjective + than.",
+     "Spelling: big → bigger, easy → easier, nice → nicer.",
+     "Irregular: good → better, bad → worse, far → further / farther.",
+     "Never “more better”, never “very + comparative”: much / a lot / a bit + comparative."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-046/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-046/"
+}

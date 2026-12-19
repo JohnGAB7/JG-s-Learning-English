@@ -1,0 +1,879 @@
+{
+ "id": "a2-043",
+ "niveau": "A2",
+ "numero": 43,
+ "titre": "The past continuous",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 470.0,
+ "personnages_secondaires": {
+  "Officer": "chauffeur-taxi-pied",
+  "Laurelle": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a police station in Namur, an officer asks a witness about a small bike accident.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I was knowing the answer.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The past continuous.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I knew the answer.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "The past continuous",
+    "niveau": "A2",
+    "numero": 43
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The past continuous uses the past of “to be” (was or were, lesson 39) plus verb-ing. It is the present continuous (lesson 8) moved into the past: I am working, so I was working.",
+     "pose": "presente",
+     "duree": 14.6,
+     "ecrit": "The past continuous uses the past of “to be” (was / were, lesson 39) + verb-ing. It is the present continuous (lesson 8) moved into the past: I am working → I was working."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Was or were plus verb-ing, long action (was or were plus -ing) plus when plus short action (past simple).",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "was / were + verb-ing · long action (was / were + -ing) + when + short action (past simple)",
+    "titre": "The form",
+    "aide_fr": "La forme"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Was I working? Were you working? Was she working? Were we working? Were they working?",
+     "pose": "montre",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Positive",
+     "Negative",
+     "Question"
+    ],
+    "lignes": [
+     [
+      "I",
+      "I was working",
+      "I wasn't working",
+      "Was I working?"
+     ],
+     [
+      "you",
+      "you were working",
+      "you weren't working",
+      "Were you working?"
+     ],
+     [
+      "he / she / it",
+      "she was working",
+      "she wasn't working",
+      "Was she working?"
+     ],
+     [
+      "we",
+      "we were working",
+      "we weren't working",
+      "Were we working?"
+     ],
+     [
+      "they",
+      "they were working",
+      "they weren't working",
+      "Were they working?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use it to say what was happening at a particular time in the past. The action started before that moment and continued after it.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Common time phrases: at 8 o'clock yesterday, at this time last week, all day or all evening, at midnight.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Common time phrases: at 8 o'clock yesterday, at this time last week, all day / all evening, at midnight."
+    }
+   ],
+   "ecran": {
+    "titre": "Use 1: an action in progress at a past time",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We use the two tenses together: the past continuous for the long action (the background), the past simple for the short action that happens in the middle of it.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“When” usually comes before the short action in the past simple. Use a comma when the when-clause comes first.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Use 2: an interrupted action (when + past simple)",
+    "tableau": {
+     "entetes": [
+      "Long action (past continuous)",
+      "Short action (past simple)"
+     ],
+     "lignes": [
+      [
+       "I was having a shower",
+       "when the phone rang."
+      ],
+      [
+       "We were walking home",
+       "when it started to rain."
+      ],
+      [
+       "She was driving to Ottawa",
+       "when she saw the accident."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“While” links two long actions that happen at the same time: both are in the past continuous. While can also introduce the long action before a past simple.",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "At the start of a story, the past continuous describes the scene: what was happening around, before the main event.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Use 3: two actions at the same time (while) and the background",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Do not use the past continuous for past habits: use the past simple or “used to” (lesson 44). Do not use it for states (be, have for possession, know, like…): use the past simple.",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "State verbs (know, like, want, need, believe, belong, understand) do not normally take -ing, in the past or in the present.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "When not to use it",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Correct English",
+      "Why"
+     ],
+     "lignes": [
+      [
+       "action in progress, interrupted",
+       "I was reading when he arrived.",
+       "past continuous + past simple"
+      ],
+      [
+       "past habit",
+       "On Saturdays I played / used to play football.",
+       "repeated action, not in progress"
+      ],
+      [
+       "knowledge",
+       "I knew the answer.",
+       "state verb"
+      ],
+      [
+       "possession",
+       "She had two cats.",
+       "state verb"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At 9 p.m. Yesterday, I was watching the news.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "At 9 p.m. yesterday, I was watching the news."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In progress at 9 p.m.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "At 9 p.m. yesterday, I was watching the news.",
+    "note": "In progress at 9 p.m."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What were you doing at this time last year?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Question: were plus you plus doing.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Question: were + you + doing."
+    }
+   ],
+   "ecran": {
+    "phrase": "What were you doing at this time last year?",
+    "note": "Question: were + you + doing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was raining all morning in Liège.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "A long, continuing action.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It was raining all morning in Liège.",
+    "note": "A long, continuing action."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In positive sentences, “was” and “were” are weak: was, were (UK): I was working.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In positive sentences, “was” and “were” are weak: was /wəz/, were /wə/ (UK): I was working /aɪ wəz ˈwɜːkɪŋ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In short answers and at the end of a sentence, they are strong: Yes, I was. Yes, we were.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In short answers and at the end of a sentence, they are strong: Yes, I was /wɒz/. Yes, we were /wɜː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Wasn't” and “weren't” are never weak.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/ are never weak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/ are never weak."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "While. While I was cooking, he called.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "while. While I was cooking, he called."
+    },
+    {
+     "qui": "marvette",
+     "dit": "While means during the time that.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "while means during the time that."
+    }
+   ],
+   "ecran": {
+    "mot": "while",
+    "exemple": "While I was cooking, he called.",
+    "sens": "during the time that"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suddenly. Suddenly, the lights went out.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "suddenly. Suddenly, the lights went out."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suddenly means quickly and when you do not expect it.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "suddenly means quickly and when you do not expect it."
+    }
+   ],
+   "ecran": {
+    "mot": "suddenly",
+    "exemple": "Suddenly, the lights went out.",
+    "sens": "quickly and when you do not expect it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ring. The phone rang at midnight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ring. The phone rang at midnight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ring means to make a bell sound (ring – rang).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "ring means to make a bell sound (ring – rang)."
+    }
+   ],
+   "ecran": {
+    "mot": "ring",
+    "exemple": "The phone rang at midnight.",
+    "sens": "to make a bell sound (ring – rang)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wait. We were waiting for the train.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "wait. We were waiting for the train."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wait means to stay until someone comes or something happens.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "wait means to stay until someone comes or something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "wait",
+    "exemple": "We were waiting for the train.",
+    "sens": "to stay until someone comes or something happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shine. The sun was shining.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "shine. The sun was shining."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shine means to give out bright light.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "shine means to give out bright light."
+    }
+   ],
+   "ecran": {
+    "mot": "shine",
+    "exemple": "The sun was shining.",
+    "sens": "to give out bright light"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was knowing the answer.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I knew the answer.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Know” is a state verb: no -ing.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "“know” is a state verb: no -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I was knowing the answer.",
+    "juste": "I knew the answer.",
+    "pourquoi": "“know” is a state verb: no -ing.",
+    "aide_fr": "« know » est un verbe d'état : pas de -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I arrived, she cooking.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I arrived, she was cooking.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need was or were.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "You need was / were."
+    }
+   ],
+   "ecran": {
+    "faux": "When I arrived, she cooking.",
+    "juste": "When I arrived, she was cooking.",
+    "pourquoi": "You need was / were.",
+    "aide_fr": "L'auxiliaire was / were est obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They was playing football.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They were playing football.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "They or we or you, so were.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "they / we / you → were."
+    }
+   ],
+   "ecran": {
+    "faux": "They was playing football.",
+    "juste": "They were playing football.",
+    "pourquoi": "they / we / you → were.",
+    "aide_fr": "they / we / you → were."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a police station in Namur, an officer asks a witness about a small bike accident.",
+   "personnages": {
+    "Officer": "chauffeur-taxi-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Officer",
+     "dit": "Can you tell me what happened?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A polite request."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Yes. I was waiting at the bus stop on Rue de Fer.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Background: past continuous."
+    },
+    {
+     "qui": "Officer",
+     "dit": "What was the weather like?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "“What was … like?” asks for a description."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "It was raining a little, and a lot of people were crossing the street.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Two background actions."
+    },
+    {
+     "qui": "Officer",
+     "dit": "And the cyclist?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "A short question."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "He was riding very fast. He was looking at his phone while he was riding.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "while + past continuous."
+    },
+    {
+     "qui": "Officer",
+     "dit": "Was he wearing a helmet?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Question: Was + he + -ing."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "No, he wasn't. When the car stopped suddenly, he hit it and fell.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Short answer, then the main events in the past simple."
+    },
+    {
+     "qui": "Officer",
+     "dit": "Thank you. That's very helpful.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Polite thanks."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Officer": "chauffeur-taxi-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Officer",
+     "dit": "Can you tell me what happened?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Yes. I was waiting at the bus stop on Rue de Fer.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Officer",
+     "dit": "What was the weather like?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "It was raining a little, and a lot of people were crossing the street.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with was or were.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I … reading a book.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ reading a book.",
+    "reponse": "was",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They … having lunch.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They ___ having lunch.",
+    "reponse": "were",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… you working at 10?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Were”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ you working at 10?",
+    "reponse": "Were",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Past continuous means was or were plus verb-ing.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Past continuous = was / were + verb-ing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It describes an action in progress at a past time, or the background of a story.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A long action (past continuous) is interrupted by a short one (past simple): I was cooking when you called.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "While plus two long actions at the same time.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "While + two long actions at the same time."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Past continuous = was / were + verb-ing.",
+     "It describes an action in progress at a past time, or the background of a story.",
+     "A long action (past continuous) is interrupted by a short one (past simple): I was cooking when you called.",
+     "While + two long actions at the same time."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-043/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-043/"
+}
