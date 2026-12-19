@@ -73,6 +73,8 @@ Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, s
 - Chaque vidéo reste un brouillon tant que JG ne l'a pas validée. La publication est faite par JG.
 - Ordre : storyboards écrits par lots (section 9), relus par le compte principal, puis rendus ; les pilotes A1-001 et A2-041 sont validés par JG avant les autres rendus ; épisode 1 de « Sans tuteur » après les pilotes.
 
+- **Publication (JG, 15/12/2026, 19 h 11 et 19 h 13)** : plan et fiche de publication pour YouTube, TikTok, Instagram et Facebook dans `/mnt/project-files/videos-manga/PLAN-PUBLICATION.md` (copie : `plans/publication-videos-manga.md` du dépôt grandir-chaque-jour), mis à jour par Claude à chaque vidéo validée (calendrier, titres, descriptions, légendes, commentaire épinglé). On repart de zéro : rien de l'ancien format n'est considéré comme publié, A1-001 est la première vidéo de la chaîne. Rythme proposé : longue A2 le lundi et longue A1 le jeudi à 18 h (YouTube, Facebook), Short le lendemain à 18 h (YouTube Shorts, TikTok, Instagram, Facebook). La publication reste faite par JG.
+
 ## 8. Coordination entre les comptes (JG, 14/12/2026)
 
 - Tout plan ou document rédigé par un compte est aussi enregistré en Markdown dans `plans/` du dépôt grandir-chaque-jour (les documents Claude d'un compte sont invisibles pour l'autre).
