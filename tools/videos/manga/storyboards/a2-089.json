@@ -1,0 +1,1181 @@
+{
+ "id": "a2-089",
+ "niveau": "A2",
+ "numero": 89,
+ "titre": "Ordinal numbers and dates",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 588.0,
+ "personnages_secondaires": {
+  "Pierre": "chauffeur-taxi-pied",
+  "Rose": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At the town hall in Namur. Pierre helps Rose, a newcomer, fill in a registration form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The twenty-oneth of May",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "ecrit": "the twenty-oneth of May",
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Ordinal numbers and dates.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: the twenty-first of May.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Ordinal numbers and dates",
+    "niveau": "A2",
+    "numero": 89
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Most ordinals add -th to the number: four, so fourth, six, so sixth, ten, so tenth, hundred, so hundredth. Short forms: 4th, 6th, 10th, 100th.",
+     "pose": "presente",
+     "duree": 10.7,
+     "ecrit": "Most ordinals add -th to the number: four → fourth, six → sixth, ten → tenth, hundred → hundredth. Short forms: 4th, 6th, 10th, 100th."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. First (1st), second (2nd), third (3rd), then -th (4th, 5th…), fifth, eighth, ninth, twelfth, twentieth, twenty-first (21st), thirty-second (32nd), years: nineteen ninety-nine, two thousand and five, twenty twenty-six, UK: the fifth of December, US: December fifth, on plus date, the 21st century, the 1990s.",
+     "pose": "explique",
+     "duree": 24.0,
+     "ecrit": "Look at the board. first (1st), second (2nd), third (3rd), then -th (4th, 5th…) · fifth, eighth, ninth, twelfth, twentieth · twenty-first (21st), thirty-second (32nd) · years: nineteen ninety-nine, two thousand and five, twenty twenty-six · UK: the fifth of December · US: December fifth · on + date · the 21st century · the 1990s."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "first (1st), second (2nd), third (3rd), then -th (4th, 5th…) · fifth, eighth, ninth, twelfth, twentieth · twenty-first (21st), thirty-second (32nd) · years: nineteen ninety-nine, two thousand and five, twenty twenty-six · UK: the fifth of December · US: December fifth · on + date · the 21st century · the 1990s",
+    "titre": "Forming ordinal numbers",
+    "aide_fr": "Former les nombres ordinaux"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "1st or 2nd or 3rd. 5th or 8th or 9th. 11th or 12th or 13th. 20th or 21st or 22nd. 30th or 31st.",
+     "pose": "montre",
+     "duree": 9.9,
+     "ecrit": "1st / 2nd / 3rd. 5th / 8th / 9th. 11th / 12th / 13th. 20th / 21st / 22nd. 30th / 31st."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Number",
+     "Ordinal",
+     "Short form"
+    ],
+    "lignes": [
+     [
+      "1 / 2 / 3",
+      "first / second / third",
+      "1st / 2nd / 3rd"
+     ],
+     [
+      "5 / 8 / 9",
+      "fifth / eighth / ninth",
+      "5th / 8th / 9th"
+     ],
+     [
+      "11 / 12 / 13",
+      "eleventh / twelfth / thirteenth",
+      "11th / 12th / 13th"
+     ],
+     [
+      "20 / 21 / 22",
+      "twentieth / twenty-first / twenty-second",
+      "20th / 21st / 22nd"
+     ],
+     [
+      "30 / 31",
+      "thirtieth / thirty-first",
+      "30th / 31st"
+     ],
+     [
+      "100 / 101",
+      "hundredth / hundred and first",
+      "100th / 101st"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Until 1999, say the year in two pairs: 1984 means nineteen eighty-four, 1905 means nineteen oh five, 1800 means eighteen hundred.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Until 1999, say the year in two pairs: 1984 = nineteen eighty-four, 1905 = nineteen oh five, 1800 = eighteen hundred."
+    },
+    {
+     "qui": "marvette",
+     "dit": "From 2000 to 2009: two thousand (2000), two thousand and five (2005, British) or two thousand five (American).",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Saying years",
+    "tableau": {
+     "entetes": [
+      "Year",
+      "How to say it"
+     ],
+     "lignes": [
+      [
+       "1999",
+       "nineteen ninety-nine"
+      ],
+      [
+       "1907",
+       "nineteen oh seven"
+      ],
+      [
+       "2000",
+       "two thousand"
+      ],
+      [
+       "2008",
+       "two thousand and eight"
+      ],
+      [
+       "2026",
+       "twenty twenty-six"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "British English: day, month, year. Write 5 December 2026 or 5/12/2026. Say “the fifth of December” or “December the fifth”.",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "American English: month, day, year. Write December 5, 2026 or 12/5/2026. Say “December fifth”. So 5/12 means 5 December in London but May 12 in New York! For international messages, write the month in letters.",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Dates: British and American",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Floors: the first floor, the second floor (in British English the ground floor is at street level; in American English the first floor is at street level).",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Centuries: the twenty-first century (2001 to 2100), the nineteenth century. Decades: the 1990s means the nineties (“the nineteen nineties”), the 2020s means the twenty-twenties.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Centuries: the twenty-first century (2001 to 2100), the nineteenth century. Decades: the 1990s = the nineties (“the nineteen nineties”), the 2020s = the twenty-twenties."
+    }
+   ],
+   "ecran": {
+    "titre": "Other uses: floors, centuries, decades, rankings",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Today is my thirty-first birthday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "31st means thirty-first.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "31st = thirty-first."
+    }
+   ],
+   "ecran": {
+    "phrase": "Today is my thirty-first birthday.",
+    "note": "31st = thirty-first."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This is the twelfth lesson.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Twelve, so twelfth.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "twelve → twelfth."
+    }
+   ],
+   "ecran": {
+    "phrase": "This is the twelfth lesson.",
+    "note": "twelve → twelfth."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She finished fifth in the race.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Five, so fifth.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "five → fifth."
+    }
+   ],
+   "ecran": {
+    "phrase": "She finished fifth in the race.",
+    "note": "five → fifth."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I was born in nineteen ninety-eight.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "1998: two pairs.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I was born in nineteen ninety-eight.",
+    "note": "1998: two pairs."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We moved to Canada in two thousand and nine.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "2009.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "We moved to Canada in two thousand and nine.",
+    "note": "2009."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The exam is in twenty twenty-seven.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "2027: two pairs.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The exam is in twenty twenty-seven.",
+    "note": "2027: two pairs."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The th at the end of ordinals rhymes with in think: fourth, tenth. Put the tongue between the teeth.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "The th at the end of ordinals is /θ/, like in think: fourth /fɔːθ/, tenth /tenθ/. Put the tongue between the teeth."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Fourth. Tenth.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The th at the end of ordinals is /θ/, like in think: fourth /fɔːθ/, tenth /tenθ/. Put the tongue between the teeth."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Fifth and twelfth have many consonants together: say them slowly first.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "fifth /fɪfθ/ and twelfth /twelfθ/ have many consonants together: say them slowly first."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "fifth /fɪfθ/ and twelfth /twelfθ/ have many consonants together: say them slowly first."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Eighth: the t and the th are both there, “eight-th”.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "eighth /eɪtθ/: the t and the th are both there, “eight-th”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Eight-th.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "eighth /eɪtθ/: the t and the th are both there, “eight-th”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In dates, the and of are weak: the fifth of May sounds like “thə fifth əv May”.",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In dates, the and of are weak: the fifth of May sounds like “thə fifth əv May”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Date. What's the date today?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "date. What's the date today?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Date means the day, month and year.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "date means the day, month and year."
+    }
+   ],
+   "ecran": {
+    "mot": "date",
+    "exemple": "What's the date today?",
+    "sens": "the day, month and year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Birthday. My birthday is on the ninth of May.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "birthday. My birthday is on the ninth of May."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Birthday means the day you were born, every year.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "birthday means the day you were born, every year."
+    }
+   ],
+   "ecran": {
+    "mot": "birthday",
+    "exemple": "My birthday is on the ninth of May.",
+    "sens": "the day you were born, every year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Century. This church is from the fifteenth century.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "century. This church is from the fifteenth century."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Century means a period of a hundred years.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "century means a period of a hundred years."
+    }
+   ],
+   "ecran": {
+    "mot": "century",
+    "exemple": "This church is from the fifteenth century.",
+    "sens": "a period of a hundred years"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Decade. Prices went up a lot in the last decade.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "decade. Prices went up a lot in the last decade."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Decade means a period of ten years.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "decade means a period of ten years."
+    }
+   ],
+   "ecran": {
+    "mot": "decade",
+    "exemple": "Prices went up a lot in the last decade.",
+    "sens": "a period of ten years"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Floor. The lift goes to the tenth floor.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "floor. The lift goes to the tenth floor."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Floor means a level of a building.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "floor means a level of a building."
+    }
+   ],
+   "ecran": {
+    "mot": "floor",
+    "exemple": "The lift goes to the tenth floor.",
+    "sens": "a level of a building"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Anniversary. It's our tenth wedding anniversary.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "anniversary. It's our tenth wedding anniversary."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Anniversary means the same date as an important event in the past.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "anniversary means the same date as an important event in the past."
+    }
+   ],
+   "ecran": {
+    "mot": "anniversary",
+    "exemple": "It's our tenth wedding anniversary.",
+    "sens": "the same date as an important event in the past"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Calendar. Write the date in your calendar.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "calendar. Write the date in your calendar."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Calendar means a list of the days and months of the year.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "calendar means a list of the days and months of the year."
+    }
+   ],
+   "ecran": {
+    "mot": "calendar",
+    "exemple": "Write the date in your calendar.",
+    "sens": "a list of the days and months of the year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Appointment. I have a doctor's appointment on the third.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "appointment. I have a doctor's appointment on the third."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Appointment means a fixed time to meet someone.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "appointment means a fixed time to meet someone."
+    }
+   ],
+   "ecran": {
+    "mot": "appointment",
+    "exemple": "I have a doctor's appointment on the third.",
+    "sens": "a fixed time to meet someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadline. The deadline is the thirtieth of June.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "deadline. The deadline is the thirtieth of June."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadline means the last day to finish something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "deadline means the last day to finish something."
+    }
+   ],
+   "ecran": {
+    "mot": "deadline",
+    "exemple": "The deadline is the thirtieth of June.",
+    "sens": "the last day to finish something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ordinal. “Fifth” is an ordinal number.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ordinal. “Fifth” is an ordinal number."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ordinal means a number that shows order (first, second…).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ordinal means a number that shows order (first, second…)."
+    }
+   ],
+   "ecran": {
+    "mot": "ordinal",
+    "exemple": "“Fifth” is an ordinal number.",
+    "sens": "a number that shows order (first, second…)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The twenty-oneth of May",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "the twenty-oneth of May"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the twenty-first of May.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "21, so twenty-first.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "21 → twenty-first."
+    }
+   ],
+   "ecran": {
+    "faux": "the twenty-oneth of May",
+    "juste": "the twenty-first of May",
+    "pourquoi": "21 → twenty-first.",
+    "aide_fr": "21 → twenty-first."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The fiveth floor",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the fiveth floor"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the fifth floor.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Five, so fifth.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "five → fifth."
+    }
+   ],
+   "ecran": {
+    "faux": "the fiveth floor",
+    "juste": "the fifth floor",
+    "pourquoi": "five → fifth.",
+    "aide_fr": "five → fifth."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My birthday is in 12 March.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My birthday is on 12 March.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On plus date.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "on + date."
+    }
+   ],
+   "ecran": {
+    "faux": "My birthday is in 12 March.",
+    "juste": "My birthday is on 12 March.",
+    "pourquoi": "on + date.",
+    "aide_fr": "on + date."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was born in 2001, the 3 June.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was born on 3 June 2001.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On plus day plus month plus year.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "on + day + month + year."
+    }
+   ],
+   "ecran": {
+    "faux": "I was born in 2001, the 3 June.",
+    "juste": "I was born on 3 June 2001.",
+    "pourquoi": "on + day + month + year.",
+    "aide_fr": "on + jour + mois + année."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The twentyth century",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the twentyth century"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the twentieth century.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Twenty, so twentieth.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "twenty → twentieth."
+    }
+   ],
+   "ecran": {
+    "faux": "the twentyth century",
+    "juste": "the twentieth century",
+    "pourquoi": "twenty → twentieth.",
+    "aide_fr": "twenty → twentieth."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the town hall in Namur. Pierre helps Rose, a newcomer, fill in a registration form.",
+   "personnages": {
+    "Pierre": "chauffeur-taxi-pied",
+    "Rose": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Pierre",
+     "dit": "Good morning. What's your date of birth, please?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "date of birth."
+    },
+    {
+     "qui": "Rose",
+     "dit": "The twenty-third of April, nineteen ninety-six.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "British date + year in two pairs."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Thank you. And when did you arrive in Belgium?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A question about a date."
+    },
+    {
+     "qui": "Rose",
+     "dit": "On the second of September, twenty twenty-five.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "on + date."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Is this your first time in Europe?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "first time."
+    },
+    {
+     "qui": "Rose",
+     "dit": "No, it's my third time. I studied in Lyon in twenty sixteen.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "third time; year in two pairs."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Great. Your appointment is on the fifth floor, on Monday the twelfth.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "floor; date."
+    },
+    {
+     "qui": "Rose",
+     "dit": "The fifth floor, Monday the twelfth. Thank you very much!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Repeating to check."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Pierre": "chauffeur-taxi-pied",
+    "Rose": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Good morning. What's your date of birth, please?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Rose",
+     "dit": "The twenty-third of April, nineteen ninety-six.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Thank you. And when did you arrive in Belgium?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Rose",
+     "dit": "On the second of September, twenty twenty-five.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in letters.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the ordinal number in letters.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "3",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “third”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "3",
+    "reponse": "third",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "5",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “fifth”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "5",
+    "reponse": "fifth",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "12",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “twelfth”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "12",
+    "reponse": "twelfth",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write how you say the year.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write how you say the year.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "1990",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “nineteen ninety”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "1990",
+    "reponse": "nineteen ninety",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write how you say the year.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "1806",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “eighteen oh six”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "1806",
+    "reponse": "eighteen oh six",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write how you say the year.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "2003",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “two thousand and three”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "2003",
+    "reponse": "two thousand and three",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "First, second, third, then -th: fourth, fifth, eighth, ninth, twelfth.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "first, second, third, then -th: fourth, fifth, eighth, ninth, twelfth."
+    },
+    {
+     "qui": "marvette",
+     "dit": "21st, 22nd, 23rd: twenty-first, twenty-second, twenty-third, twenty, so twentieth.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "21st, 22nd, 23rd: twenty-first, twenty-second, twenty-third · twenty → twentieth."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Years: nineteen ninety-nine, two thousand and five, twenty twenty-six.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "British: the fifth of December (5/12), American: December fifth (12/5).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "British: the fifth of December (5/12) · American: December fifth (12/5)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "first, second, third, then -th: fourth, fifth, eighth, ninth, twelfth.",
+     "21st, 22nd, 23rd: twenty-first, twenty-second, twenty-third · twenty → twentieth.",
+     "Years: nineteen ninety-nine, two thousand and five, twenty twenty-six.",
+     "British: the fifth of December (5/12) · American: December fifth (12/5)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-089/"
+}
