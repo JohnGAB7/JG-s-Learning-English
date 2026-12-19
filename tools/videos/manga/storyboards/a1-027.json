@@ -4,7 +4,7 @@
  "numero": 27,
  "titre": "The home and its rooms",
  "etat": "brouillon-genere",
- "duree_estimee_s": 485.0,
+ "duree_estimee_s": 652.0,
  "personnages_secondaires": {
   "Mr Peeters": "voisin-chemise-jaune-pied",
   "Yasmine": "cliente-pied"
@@ -365,6 +365,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Our flat has got two bedrooms and a small kitchen.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Have got to describe a home.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "have got to describe a home."
+    }
+   ],
+   "ecran": {
+    "phrase": "Our flat has got two bedrooms and a small kitchen.",
+    "note": "have got to describe a home."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There's a big sofa in the living room.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "There's plus one thing.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "There's + one thing."
+    }
+   ],
+   "ecran": {
+    "phrase": "There's a big sofa in the living room.",
+    "note": "There's + one thing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The plates are in the cupboard next to the fridge.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Preposition of place.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The plates are in the cupboard next to the fridge.",
+    "note": "Preposition of place."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -376,10 +441,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Cupboard. Kub-ed.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -398,10 +463,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Comfortable. Kumf-te-bl.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -420,14 +485,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Furniture. Ch.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“furniture” /ˈfɜːnɪtʃə/: stress on the first syllable, “ch” at the end."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In compound words, stress the first word: BEDroom, BATHroom, LIVing room.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Bedroom. Bathroom. Living room.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In compound words, stress the first word: BEDroom, BATHroom, LIVing room."
    }
   },
   {
@@ -551,6 +637,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Floor. We live on the second floor.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "floor. We live on the second floor."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Floor means a level of a building; the ground you walk on in a room.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "floor means a level of a building; the ground you walk on in a room."
+    }
+   ],
+   "ecran": {
+    "mot": "floor",
+    "exemple": "We live on the second floor.",
+    "sens": "a level of a building; the ground you walk on in a room"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Furniture. The furniture is modern.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "furniture. The furniture is modern."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Furniture means tables, chairs, beds and so on (uncountable).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "furniture means tables, chairs, beds and so on (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "furniture",
+    "exemple": "The furniture is modern.",
+    "sens": "tables, chairs, beds and so on (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Upstairs. The children are upstairs.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "upstairs. The children are upstairs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Upstairs means on a higher floor.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "upstairs means on a higher floor."
+    }
+   ],
+   "ecran": {
+    "mot": "upstairs",
+    "exemple": "The children are upstairs.",
+    "sens": "on a higher floor"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Garden. There are flowers in the garden.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "garden. There are flowers in the garden."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Garden means land next to a house with grass or flowers.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "garden means land next to a house with grass or flowers."
+    }
+   ],
+   "ecran": {
+    "mot": "garden",
+    "exemple": "There are flowers in the garden.",
+    "sens": "land next to a house with grass or flowers"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rent. The rent is high in Paris.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "rent. The rent is high in Paris."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rent means money you pay every month to live in a place.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "rent means money you pay every month to live in a place."
+    }
+   ],
+   "ecran": {
+    "mot": "rent",
+    "exemple": "The rent is high in Paris.",
+    "sens": "money you pay every month to live in a place"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -639,6 +845,67 @@
     "juste": "There's a lot of furniture.",
     "pourquoi": "“Furniture” is uncountable.",
     "aide_fr": "« Furniture » est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My flat is at the first floor.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My flat is on the first floor.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “on” with floors.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "My flat is at the first floor.",
+    "juste": "My flat is on the first floor.",
+    "pourquoi": "Use “on” with floors.",
+    "aide_fr": "Avec un étage : « on »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I sleep in my chamber.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I sleep in my bedroom.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The room for sleeping means a bedroom.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "The room for sleeping = a bedroom."
+    }
+   ],
+   "ecran": {
+    "faux": "I sleep in my chamber.",
+    "juste": "I sleep in my bedroom.",
+    "pourquoi": "The room for sleeping = a bedroom.",
+    "aide_fr": "Une chambre à coucher = a bedroom."
    }
   },
   {
@@ -836,6 +1103,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "In which room do you usually find this?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. In which room do you usually find this?",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "A bed",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "a bed",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the bedroom”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "a bed",
+    "reponse": "the bedroom",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "In which room do you usually find this?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A fridge",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "a fridge",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the kitchen”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "a fridge",
+    "reponse": "the kitchen",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "In which room do you usually find this?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A sofa",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "a sofa",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the living room”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "a sofa",
+    "reponse": "the living room",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -880,21 +1228,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -904,7 +1252,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-027/",
     "logo": true
    }
   }
@@ -912,8 +1259,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-027/"
 }

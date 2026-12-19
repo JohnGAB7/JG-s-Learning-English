@@ -4,7 +4,7 @@
  "numero": 24,
  "titre": "Describing a person",
  "etat": "brouillon-genere",
- "duree_estimee_s": 486.0,
+ "duree_estimee_s": 641.0,
  "personnages_secondaires": {
   "Marc": "chauffeur-taxi-pied",
   "Awa": "serveuse-pied"
@@ -341,6 +341,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's in her thirties.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "She is between 30 and 39.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "She's in her thirties.",
+    "note": "She is between 30 and 39."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He's got short curly black hair.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Order: length, shape, colour.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "He's got short curly black hair.",
+    "note": "Order: length, shape, colour."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My grandfather is bald and he has a white beard.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Bald means with no hair.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "bald = with no hair."
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandfather is bald and he has a white beard.",
+    "note": "bald = with no hair."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -352,10 +416,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Hair. Her. Air.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -374,10 +438,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Eyes. I's.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -396,14 +460,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Beard. Here'd. Bald. Bold.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“beard” /bɪəd/ sounds like “here'd”; “bald” /bɔːld/ sounds like “bold”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Moustache” is ⟦məˈstɑːʃ⟧ in British English, with the stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“moustache” is /məˈstɑːʃ/ in British English, with the stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Moustache.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“moustache” is /məˈstɑːʃ/ in British English, with the stress on the second syllable."
    }
   },
   {
@@ -527,6 +613,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Beard. My uncle has a grey beard.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "beard. My uncle has a grey beard."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Beard means hair on a man's chin and face.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "beard means hair on a man's chin and face."
+    }
+   ],
+   "ecran": {
+    "mot": "beard",
+    "exemple": "My uncle has a grey beard.",
+    "sens": "hair on a man's chin and face"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Glasses. I wear glasses for reading.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "glasses. I wear glasses for reading."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Glasses means two pieces of glass you wear to see better.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "glasses means two pieces of glass you wear to see better."
+    }
+   ],
+   "ecran": {
+    "mot": "glasses",
+    "exemple": "I wear glasses for reading.",
+    "sens": "two pieces of glass you wear to see better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Friendly. The neighbours are very friendly.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "friendly. The neighbours are very friendly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Friendly means nice and kind to other people.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "friendly means nice and kind to other people."
+    }
+   ],
+   "ecran": {
+    "mot": "friendly",
+    "exemple": "The neighbours are very friendly.",
+    "sens": "nice and kind to other people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shy. Don't be shy!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "shy. Don't be shy!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shy means nervous with people you don't know.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "shy means nervous with people you don't know."
+    }
+   ],
+   "ecran": {
+    "mot": "shy",
+    "exemple": "Don't be shy!",
+    "sens": "nervous with people you don't know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Funny. My cousin is really funny.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "funny. My cousin is really funny."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Funny means making people laugh.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "funny means making people laugh."
+    }
+   ],
+   "ecran": {
+    "mot": "funny",
+    "exemple": "My cousin is really funny.",
+    "sens": "making people laugh"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -615,6 +821,67 @@
     "juste": "What does your brother look like? — He's tall and slim.",
     "pourquoi": "“How is he?” asks about health; for appearance: “What does he look like?”.",
     "aide_fr": "« How is he? » demande la santé ; pour le physique : « What does he look like? »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She has the long hair.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has long hair.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No article before “hair” in a description.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "She has the long hair.",
+    "juste": "She has long hair.",
+    "pourquoi": "No article before “hair” in a description.",
+    "aide_fr": "Pas d’article devant « hair » dans une description."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He has long hair black.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He has long black hair.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjectives go before the noun: length plus colour plus hair.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Adjectives go before the noun: length + colour + hair."
+    }
+   ],
+   "ecran": {
+    "faux": "He has long hair black.",
+    "juste": "He has long black hair.",
+    "pourquoi": "Adjectives go before the noun: length + colour + hair.",
+    "aide_fr": "L’adjectif se place devant le nom : longueur + couleur + hair."
    }
   },
   {
@@ -805,6 +1072,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the opposite.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Tall (person)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "tall (person)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “short”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "tall (person)",
+    "reponse": "short",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Long (hair)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "long (hair)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “short”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "long (hair)",
+    "reponse": "short",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Curly (hair)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "curly (hair)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “straight”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "curly (hair)",
+    "reponse": "straight",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -851,21 +1199,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -875,7 +1223,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-024/",
     "logo": true
    }
   }
@@ -883,8 +1230,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-024/"
 }

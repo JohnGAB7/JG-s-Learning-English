@@ -4,7 +4,7 @@
  "numero": 25,
  "titre": "Colours and clothes",
  "etat": "brouillon-genere",
- "duree_estimee_s": 451.0,
+ "duree_estimee_s": 609.0,
  "personnages_secondaires": {
   "Ibrahim": "voisin-chemise-jaune-pied",
   "Sophie": "voisine-tresses-pied"
@@ -328,6 +328,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He's wearing a white shirt and a black tie.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Colour before each noun.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "He's wearing a white shirt and a black tie.",
+    "note": "Colour before each noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take a jumper. It's cold in the evening.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Jumper means sweater.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "jumper = sweater."
+    }
+   ],
+   "ecran": {
+    "phrase": "Take a jumper. It's cold in the evening.",
+    "note": "jumper = sweater."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My new jeans are too long.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Plural verb: are.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "My new jeans are too long.",
+    "note": "Plural verb: are."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -339,10 +403,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Colour. But.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -361,10 +425,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Clothes. Close.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -383,14 +447,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Shirt. Skirt. Bird.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“shirt” /ʃɜːt/ and “skirt” /skɜːt/ have the same long vowel /ɜː/, like in “bird”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Suit” rhymes with “boot”; you don't say the i.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“suit” /suːt/ rhymes with “boot”; you don't say the i."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Suit. Boot.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“suit” /suːt/ rhymes with “boot”; you don't say the i."
    }
   },
   {
@@ -514,6 +600,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shoes. I need new shoes.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "shoes. I need new shoes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shoes means things you wear on your feet.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "shoes means things you wear on your feet."
+    }
+   ],
+   "ecran": {
+    "mot": "shoes",
+    "exemple": "I need new shoes.",
+    "sens": "things you wear on your feet"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Coat. Put on your coat.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "coat. Put on your coat."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Coat means a long, warm piece of clothing you wear outside.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "coat means a long, warm piece of clothing you wear outside."
+    }
+   ],
+   "ecran": {
+    "mot": "coat",
+    "exemple": "Put on your coat.",
+    "sens": "a long, warm piece of clothing you wear outside"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wear. I wear glasses.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "wear. I wear glasses."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wear means have clothes or glasses on your body.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "wear means have clothes or glasses on your body."
+    }
+   ],
+   "ecran": {
+    "mot": "wear",
+    "exemple": "I wear glasses.",
+    "sens": "have clothes or glasses on your body"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Put on. Put on your hat, it's sunny.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "put on. Put on your hat, it's sunny."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Put on means start to wear clothes.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "put on means start to wear clothes."
+    }
+   ],
+   "ecran": {
+    "mot": "put on",
+    "exemple": "Put on your hat, it's sunny.",
+    "sens": "start to wear clothes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pair. I need a new pair of jeans.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "pair. I need a new pair of jeans."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pair means two things of the same kind used together.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "pair means two things of the same kind used together."
+    }
+   ],
+   "ecran": {
+    "mot": "pair",
+    "exemple": "I need a new pair of jeans.",
+    "sens": "two things of the same kind used together"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -603,6 +809,67 @@
     "juste": "My trousers are black.",
     "pourquoi": "Trousers, jeans, shorts: always plural.",
     "aide_fr": "Trousers, jeans, shorts : toujours au pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want a jean.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want a pair of jeans. Or I want some jeans.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I want a pair of jeans. / I want some jeans.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Count them with “a pair of”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I want a jean.",
+    "juste": "I want a pair of jeans. / I want some jeans.",
+    "pourquoi": "Count them with “a pair of”.",
+    "aide_fr": "On compte avec « a pair of »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I carry a suit to work.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wear a suit to work.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Clothes on your body: “wear”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I carry a suit to work.",
+    "juste": "I wear a suit to work.",
+    "pourquoi": "Clothes on your body: “wear”.",
+    "aide_fr": "Un vêtement sur soi : « wear »."
    }
   },
   {
@@ -796,6 +1063,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with is or are.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with is or are.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "My jeans … new.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My jeans ___ new.",
+    "reponse": "are",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with is or are.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This dress … beautiful.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This dress ___ beautiful.",
+    "reponse": "is",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with is or are.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your shoes … dirty.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Your shoes ___ dirty.",
+    "reponse": "are",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -841,21 +1186,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -865,7 +1210,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-025/",
     "logo": true
    }
   }
@@ -873,8 +1217,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-025/"
 }

@@ -4,7 +4,7 @@
  "numero": 28,
  "titre": "Can / can’t (ability, permission)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 483.0,
+ "duree_estimee_s": 652.0,
  "personnages_secondaires": {
   "Mrs Tremblay": "voisine-ainee-pied",
   "Moussa": "chauffeur-taxi-pied"
@@ -308,6 +308,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I can swim, but not very well.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "How well: not very well.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I can swim, but not very well.",
+    "note": "How well: not very well."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My grandmother can't use a computer at all.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not at all means zero.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "not at all = zero."
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandmother can't use a computer at all.",
+    "note": "not at all = zero."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can you play the piano? — Yes, a little.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A little means not much.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "a little = not much."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can you play the piano? — Yes, a little.",
+    "note": "a little = not much."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -319,10 +384,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Can. I can swim.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -341,10 +406,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Can't. Aunt. I CAN'T SWIM.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -363,14 +428,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Can. Yes, I CAN.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In a short answer, “can” is strong: “Yes, I CAN” /kæn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In American English, you hardly hear the t in “can't”; listen to the length and strength of the vowel.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Can't.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In American English, you hardly hear the t in “can't”; listen to the length and strength of the vowel."
    }
   },
   {
@@ -494,6 +580,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Borrow. Can I borrow your pen?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "borrow. Can I borrow your pen?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Borrow means take something and give it back later.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "borrow means take something and give it back later."
+    }
+   ],
+   "ecran": {
+    "mot": "borrow",
+    "exemple": "Can I borrow your pen?",
+    "sens": "take something and give it back later"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use. You can use my computer.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "use. You can use my computer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use means do something with a thing.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "use means do something with a thing."
+    }
+   ],
+   "ecran": {
+    "mot": "use",
+    "exemple": "You can use my computer.",
+    "sens": "do something with a thing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Park. You can't park here.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "park. You can't park here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Park means leave your car in a place.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "park means leave your car in a place."
+    }
+   ],
+   "ecran": {
+    "mot": "park",
+    "exemple": "You can't park here.",
+    "sens": "leave your car in a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Well. She can sing very well.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "well. She can sing very well."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Well means in a good way.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "well means in a good way."
+    }
+   ],
+   "ecran": {
+    "mot": "well",
+    "exemple": "She can sing very well.",
+    "sens": "in a good way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At all. I can't cook at all.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "at all. I can't cook at all."
+    },
+    {
+     "qui": "marvette",
+     "dit": "At all means in any way (used with a negative).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "at all means in any way (used with a negative)."
+    }
+   ],
+   "ecran": {
+    "mot": "at all",
+    "exemple": "I can't cook at all.",
+    "sens": "in any way (used with a negative)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -581,6 +787,67 @@
     "juste": "Can you help me?",
     "pourquoi": "No “do”: put can before the subject.",
     "aide_fr": "Pas de « do » : on inverse can et le sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't can come tomorrow.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I can't come tomorrow.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: can't or cannot.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Negative: can't / cannot."
+    }
+   ],
+   "ecran": {
+    "faux": "I don't can come tomorrow.",
+    "juste": "I can't come tomorrow.",
+    "pourquoi": "Negative: can't / cannot.",
+    "aide_fr": "Négation : can't / cannot."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I know swim.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I can swim.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For skills, use can.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I know swim.",
+    "juste": "I can swim.",
+    "pourquoi": "For skills, use can.",
+    "aide_fr": "« Savoir faire » se dit avec can."
    }
   },
   {
@@ -778,6 +1045,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the question with can and the short answer.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the question with can and the short answer.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "You or swim? (yes)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "you / swim? (yes)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Can you swim? — Yes, I can”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "you / swim? (yes)",
+    "reponse": "Can you swim? — Yes, I can.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question with can and the short answer.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She or cook? (no)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "she / cook? (no)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Can she cook? — No, she can't”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "she / cook? (no)",
+    "reponse": "Can she cook? — No, she can't.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question with can and the short answer.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They or speak French? (yes)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "they / speak French? (yes)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Can they speak French? — Yes, they can”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "they / speak French? (yes)",
+    "reponse": "Can they speak French? — Yes, they can.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -823,21 +1171,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -847,7 +1195,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-028/",
     "logo": true
    }
   }
@@ -855,8 +1202,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-028/"
 }

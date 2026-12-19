@@ -4,7 +4,7 @@
  "numero": 23,
  "titre": "Family",
  "etat": "brouillon-genere",
- "duree_estimee_s": 450.0,
+ "duree_estimee_s": 612.0,
  "personnages_secondaires": {
   "Kofi": "voisin-lunettes-pied",
   "Inès": "cliente-pied"
@@ -309,6 +309,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My grandparents live in a village near Bafoussam.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Grandparents means grandmother plus grandfather.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "grandparents = grandmother + grandfather."
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandparents live in a village near Bafoussam.",
+    "note": "grandparents = grandmother + grandfather."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got ten cousins!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cousin: male or female.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "cousin: male or female."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got ten cousins!",
+    "note": "cousin: male or female."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My mother-in-law makes the best ndolé.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "My husband's or wife's mother.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "My mother-in-law makes the best ndolé.",
+    "note": "My husband's or wife's mother."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -320,10 +385,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Mother. Brother. Other. But.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -342,10 +407,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Daughter. Granddaughter.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -364,14 +429,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Aunt. Ant.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“aunt” is /ɑːnt/ in British English and /ænt/ in American English (like “ant”, the insect)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Cousin” and “husband”: the s sounds like a z sound.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“cousin” /ˈkʌzn/ and “husband” /ˈhʌzbənd/: the s sounds like /z/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Cousin. Husband.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“cousin” /ˈkʌzn/ and “husband” /ˈhʌzbənd/: the s sounds like /z/."
    }
   },
   {
@@ -495,6 +582,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Single. Are you single or married?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "single. Are you single or married?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Single means not married, not in a relationship.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "single means not married, not in a relationship."
+    }
+   ],
+   "ecran": {
+    "mot": "single",
+    "exemple": "Are you single or married?",
+    "sens": "not married, not in a relationship"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Twin. Paul and Pierre are twins.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "twin. Paul and Pierre are twins."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Twin means one of two children born at the same time to the same mother.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "twin means one of two children born at the same time to the same mother."
+    }
+   ],
+   "ecran": {
+    "mot": "twin",
+    "exemple": "Paul and Pierre are twins.",
+    "sens": "one of two children born at the same time to the same mother"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Grandchild. She has six grandchildren.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "grandchild. She has six grandchildren."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Grandchild means the child of your son or daughter.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "grandchild means the child of your son or daughter."
+    }
+   ],
+   "ecran": {
+    "mot": "grandchild",
+    "exemple": "She has six grandchildren.",
+    "sens": "the child of your son or daughter"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In-laws. We visit my in-laws every Sunday.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "in-laws. We visit my in-laws every Sunday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In-laws means the family of your husband or wife.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "in-laws means the family of your husband or wife."
+    }
+   ],
+   "ecran": {
+    "mot": "in-laws",
+    "exemple": "We visit my in-laws every Sunday.",
+    "sens": "the family of your husband or wife"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cousin. My cousin lives in Lyon.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cousin. My cousin lives in Lyon."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cousin means the child of your aunt or uncle.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "cousin means the child of your aunt or uncle."
+    }
+   ],
+   "ecran": {
+    "mot": "cousin",
+    "exemple": "My cousin lives in Lyon.",
+    "sens": "the child of your aunt or uncle"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -584,6 +791,68 @@
     "juste": "She's my cousin.",
     "pourquoi": "“Cousin” is the same for male and female.",
     "aide_fr": "« Cousin » est le même mot au masculin et au féminin."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The brother of my mother",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "the brother of my mother"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: my mother's brother or my uncle.",
+     "pose": "montre",
+     "duree": 3.4,
+     "ecrit": "Oops! Say: my mother's brother / my uncle.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use the possessive ’s for family links.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "the brother of my mother",
+    "juste": "my mother's brother / my uncle",
+    "pourquoi": "Use the possessive ’s for family links.",
+    "aide_fr": "Pour un lien de famille, on utilise le génitif ’s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am only child.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm an only child.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need the article “an”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I am only child.",
+    "juste": "I'm an only child.",
+    "pourquoi": "You need the article “an”.",
+    "aide_fr": "Il faut l’article « an »."
    }
   },
   {
@@ -777,6 +1046,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with the right family word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right family word.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "My mother's mother is my ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “grandmother”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My mother's mother is my ___.",
+    "reponse": "grandmother",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right family word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My aunt's son is my ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “cousin”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My aunt's son is my ___.",
+    "reponse": "cousin",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right family word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My brother's daughter is my ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “niece”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My brother's daughter is my ___.",
+    "reponse": "niece",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -821,21 +1168,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -845,7 +1192,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-023/",
     "logo": true
    }
   }
@@ -853,8 +1199,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-023/"
 }

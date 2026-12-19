@@ -4,7 +4,7 @@
  "numero": 21,
  "titre": "Telling the time",
  "etat": "brouillon-genere",
- "duree_estimee_s": 486.0,
+ "duree_estimee_s": 638.0,
  "personnages_secondaires": {
   "Lucie": "infirmiere-pied",
   "Franck": "voisin-lunettes-pied"
@@ -377,6 +377,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's seven thirty.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "7:30.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "It's seven thirty.",
+    "note": "7:30."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's nine oh five.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "9:05 (oh means zero).",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "9:05 (oh = zero)."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's nine oh five.",
+    "note": "9:05 (oh = zero)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's eleven forty-five.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "11:45.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "It's eleven forty-five.",
+    "note": "11:45."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -388,10 +452,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: O'clock. Clock.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -410,10 +474,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Half. Calm. Walk.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -432,14 +496,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Quarter.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“quarter” /ˈkwɔːtə/: there is a w sound after the k (kwo-). In British English you don't say the final r."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress: thirTEEN (13) but THIRty (30), fifTEEN but FIFty. A mistake here can make you miss a train!",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Thirteen but thirty. Fifteen but fifty.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "Your turn. Repeat after me: Thirteen  but thirty. Fifteen but fifty.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress: thirTEEN (13) but THIRty (30), fifTEEN but FIFty. A mistake here can make you miss a train!"
    }
   },
   {
@@ -563,6 +649,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Early. We're early. The shop isn't open.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "early. We're early. The shop isn't open."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Early means before the usual or right time.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "early means before the usual or right time."
+    }
+   ],
+   "ecran": {
+    "mot": "early",
+    "exemple": "We're early. The shop isn't open.",
+    "sens": "before the usual or right time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Late. Sorry, I'm late!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "late. Sorry, I'm late!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Late means after the usual or right time.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "late means after the usual or right time."
+    }
+   ],
+   "ecran": {
+    "mot": "late",
+    "exemple": "Sorry, I'm late!",
+    "sens": "after the usual or right time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On time. The train is on time today.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "on time. The train is on time today."
+    },
+    {
+     "qui": "marvette",
+     "dit": "On time means at the right time, not late.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "on time means at the right time, not late."
+    }
+   ],
+   "ecran": {
+    "mot": "on time",
+    "exemple": "The train is on time today.",
+    "sens": "at the right time, not late"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Midday. We have lunch at midday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "midday. We have lunch at midday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Midday means 12 o'clock in the day.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "midday means 12 o'clock in the day."
+    }
+   ],
+   "ecran": {
+    "mot": "midday",
+    "exemple": "We have lunch at midday.",
+    "sens": "12 o'clock in the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Midnight. The party ends at midnight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "midnight. The party ends at midnight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Midnight means 12 o'clock at night.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "midnight means 12 o'clock at night."
+    }
+   ],
+   "ecran": {
+    "mot": "midnight",
+    "exemple": "The party ends at midnight.",
+    "sens": "12 o'clock at night"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -652,6 +858,67 @@
     "juste": "It's ten to eight.",
     "pourquoi": "Minutes first, then “to” + the next hour.",
     "aide_fr": "« Moins dix » = « ten to » : les minutes d’abord, puis l’heure."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's seven thirty o'clock.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's seven thirty.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “o'clock” only with exact hours, never with minutes.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "It's seven thirty o'clock.",
+    "juste": "It's seven thirty.",
+    "pourquoi": "Use “o'clock” only with exact hours, never with minutes.",
+    "aide_fr": "« O'clock » uniquement pour les heures pile, sans minutes."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "At what hour does it start?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What time does it start?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The question is “What time?”.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "The question is “What time…?”."
+    }
+   ],
+   "ecran": {
+    "faux": "At what hour does it start?",
+    "juste": "What time does it start?",
+    "pourquoi": "The question is “What time…?”.",
+    "aide_fr": "La question est « What time…? »."
    }
   },
   {
@@ -842,6 +1109,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the time like you read it on a screen.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the time like you read it on a screen.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "6:20",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's six twenty”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "6:20",
+    "reponse": "It's six twenty.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the time like you read it on a screen.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "9:45",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's nine forty-five”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "9:45",
+    "reponse": "It's nine forty-five.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the time like you read it on a screen.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "11:05",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's eleven oh five”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "11:05",
+    "reponse": "It's eleven oh five.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -886,21 +1231,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -910,7 +1255,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-021/",
     "logo": true
    }
   }
@@ -918,8 +1262,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-021/"
 }

@@ -4,7 +4,7 @@
  "numero": 29,
  "titre": "Wh- questions (what, where, who…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 484.0,
+ "duree_estimee_s": 665.0,
  "personnages_secondaires": {
   "Mirabelle": "serveuse-pied",
   "Emmanuel": "chauffeur-taxi-pied"
@@ -330,6 +330,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How old is your daughter? — She's six.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Age: How old plus be.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Age: How old + be."
+    }
+   ],
+   "ecran": {
+    "phrase": "How old is your daughter? — She's six.",
+    "note": "Age: How old + be."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How often do you go to the gym? — Twice a week.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Frequency.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "How often do you go to the gym? — Twice a week.",
+    "note": "Frequency."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How far is the airport? — About ten kilometres.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Distance.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "How far is the airport? — About ten kilometres.",
+    "note": "Distance."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -341,10 +405,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Wh.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -362,10 +426,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Where do you LIVE? ↘.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -384,14 +448,37 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Do you. Where do you live? What do you.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 6.0,
+     "ecrit": "Your turn. Repeat after me: Do you. Where do you live?. What do you.",
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In fast speech, “do you” gets short: “Where do you live?” ≈ /ˈweə dʒə ˈlɪv/; “What do you” ≈ /ˈwɒdʒə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Common short forms: what's, where's, who's, how's.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "Common short forms: what's /wɒts/, where's /weəz/, who's /huːz/, how's /haʊz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: What's. Where's. Who's. How's.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Common short forms: what's /wɒts/, where's /weəz/, who's /huːz/, how's /haʊz/."
    }
   },
   {
@@ -515,6 +602,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How. How do you spell your name?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "how. How do you spell your name?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "How means used to ask about the way to do something.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "how means used to ask about the way to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "how",
+    "exemple": "How do you spell your name?",
+    "sens": "used to ask about the way to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Which. Which bus goes to the airport?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "which. Which bus goes to the airport?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Which means used to ask about a choice from a small group.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "which means used to ask about a choice from a small group."
+    }
+   ],
+   "ecran": {
+    "mot": "which",
+    "exemple": "Which bus goes to the airport?",
+    "sens": "used to ask about a choice from a small group"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whose. Whose keys are these?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whose. Whose keys are these?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whose means used to ask who something belongs to.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "whose means used to ask who something belongs to."
+    }
+   ],
+   "ecran": {
+    "mot": "whose",
+    "exemple": "Whose keys are these?",
+    "sens": "used to ask who something belongs to"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How often. How often do you cook?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "how often. How often do you cook?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "How often means used to ask how many times something happens.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "how often means used to ask how many times something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "how often",
+    "exemple": "How often do you cook?",
+    "sens": "used to ask how many times something happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How far. How far is your office?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "how far. How far is your office?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "How far means used to ask about distance.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "how far means used to ask about distance."
+    }
+   ],
+   "ecran": {
+    "mot": "how far",
+    "exemple": "How far is your office?",
+    "sens": "used to ask about distance"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -603,6 +810,68 @@
     "juste": "How old are you?",
     "pourquoi": "Ask about age with “How old + be”.",
     "aide_fr": "L’âge se demande avec « How old + be »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "From where are you?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Where are you from?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The preposition stays at the end.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "From where are you?",
+    "juste": "Where are you from?",
+    "pourquoi": "The preposition stays at the end.",
+    "aide_fr": "La préposition reste à la fin."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How is called your brother?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What's your brother called? Or What's your brother's name?",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: What's your brother called? / What's your brother's name?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask about names with What's … called? Or What's … name?",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Ask about names with What's … called? / What's … name?"
+    }
+   ],
+   "ecran": {
+    "faux": "How is called your brother?",
+    "juste": "What's your brother called? / What's your brother's name?",
+    "pourquoi": "Ask about names with What's … called? / What's … name?",
+    "aide_fr": "« Comment s’appelle… » = What's … called? / What's … name?"
    }
   },
   {
@@ -807,6 +1076,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Put the words in the right order to make a question.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the words in the right order to make a question.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Live or where or you or do",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "live / where / you / do",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Where do you live?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "live / where / you / do",
+    "reponse": "Where do you live?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the words in the right order to make a question.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Does or what time or start or the film",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "does / what time / start / the film",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What time does the film start?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "does / what time / start / the film",
+    "reponse": "What time does the film start?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the words in the right order to make a question.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You or are or what or doing",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "you / are / what / doing",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What are you doing?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "you / are / what / doing",
+    "reponse": "What are you doing?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -852,21 +1202,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -876,7 +1226,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-029/",
     "logo": true
    }
   }
@@ -884,8 +1233,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-029/"
 }

@@ -4,7 +4,7 @@
  "numero": 22,
  "titre": "Days, months and dates",
  "etat": "brouillon-genere",
- "duree_estimee_s": 466.0,
+ "duree_estimee_s": 618.0,
  "personnages_secondaires": {
   "Ngono": "infirmiere-pied",
   "Paul": "serveur-cafe-pied"
@@ -429,6 +429,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My birthday is in June.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "In plus month.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "in + month."
+    }
+   ],
+   "ecran": {
+    "phrase": "My birthday is in June.",
+    "note": "in + month."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's very cold in Montreal in winter.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In plus season.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "in + season."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's very cold in Montreal in winter.",
+    "note": "in + season."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The leaves are red in autumn.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "American English: in the fall.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The leaves are red in autumn.",
+    "note": "American English: in the fall."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -440,10 +505,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Wednesday. Wenz-day.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -462,10 +527,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Tuesday. Tyoo. Thursday.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -484,14 +549,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Fifth. Twelfth.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "The -th of ordinals is /θ/: fourth, fifth, sixth. In “fifth” and “twelfth” you hear /fθ/: push the air out and keep the th."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “the fourteenth of November”, “the” and “of” are weak: ⟦ðə ˌfɔːˈtiːnθ əv nəʊˈvembə⟧.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "In “the fourteenth of November”, “the” and “of” are weak: /ðə ˌfɔːˈtiːnθ əv nəʊˈvembə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The fourteenth of November. The. Of.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “the fourteenth of November”, “the” and “of” are weak: /ðə ˌfɔːˈtiːnθ əv nəʊˈvembə/."
    }
   },
   {
@@ -615,6 +702,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Month. There are twelve months in a year.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "month. There are twelve months in a year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Month means one of the twelve parts of a year.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "month means one of the twelve parts of a year."
+    }
+   ],
+   "ecran": {
+    "mot": "month",
+    "exemple": "There are twelve months in a year.",
+    "sens": "one of the twelve parts of a year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Year. See you next year!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "year. See you next year!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Year means twelve months.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "year means twelve months."
+    }
+   ],
+   "ecran": {
+    "mot": "year",
+    "exemple": "See you next year!",
+    "sens": "twelve months"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Today. Today is Monday.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "today. Today is Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Today means this day.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "today means this day."
+    }
+   ],
+   "ecran": {
+    "mot": "today",
+    "exemple": "Today is Monday.",
+    "sens": "this day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tomorrow. The exam is tomorrow.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tomorrow. The exam is tomorrow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tomorrow means the day after today.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tomorrow means the day after today."
+    }
+   ],
+   "ecran": {
+    "mot": "tomorrow",
+    "exemple": "The exam is tomorrow.",
+    "sens": "the day after today"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yesterday. I was in Liège yesterday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "yesterday. I was in Liège yesterday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yesterday means the day before today.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "yesterday means the day before today."
+    }
+   ],
+   "ecran": {
+    "mot": "yesterday",
+    "exemple": "I was in Liège yesterday.",
+    "sens": "the day before today"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -704,6 +911,66 @@
     "juste": "in July",
     "pourquoi": "Use “in” before a month, a season or a year.",
     "aide_fr": "Devant un mois, une saison ou une année : « in »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We are the 14th.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's the 14th.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For the date, say “It's…”, never “We are…”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "We are the 14th.",
+    "juste": "It's the 14th.",
+    "pourquoi": "For the date, say “It's…”, never “We are…”.",
+    "aide_fr": "Pour la date, on dit « It's… », jamais « We are… »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My birthday is the 2 May. (said “the two May”)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My birthday is on the 2nd of May. (said “the second of May”).",
+     "pose": "montre",
+     "duree": 6.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say dates with ordinal numbers.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "My birthday is the 2 May. (said “the two May”)",
+    "juste": "My birthday is on the 2nd of May. (said “the second of May”)",
+    "pourquoi": "Say dates with ordinal numbers.",
+    "aide_fr": "À l’oral, la date se dit avec un ordinal."
    }
   },
   {
@@ -894,6 +1161,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the ordinal number in words.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "1st",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “first”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "1st",
+    "reponse": "first",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "2nd",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “second”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "2nd",
+    "reponse": "second",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "3rd",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “third”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "3rd",
+    "reponse": "third",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -939,21 +1284,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -963,7 +1308,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-022/",
     "logo": true
    }
   }
@@ -971,8 +1315,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-022/"
 }
