@@ -1,0 +1,919 @@
+{
+ "id": "a1-035",
+ "niveau": "A1",
+ "numero": 35,
+ "titre": "Adjectives: position and order",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 474.0,
+ "personnages_secondaires": {
+  "Agent": "responsable-pied",
+  "Moana": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At Brussels airport, Moana can't find her bag. She describes it to the man at the lost property office.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I've got a car red.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Adjectives: position and order.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've got a red car.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Adjectives: position and order",
+    "niveau": "A1",
+    "numero": 35
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An adjective goes before the noun: “a big house”, “an interesting book”. Never after the noun: “a red car”, not “a car red”.",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. (a or an) plus opinion plus size plus age plus shape plus colour plus origin plus material plus NOUN, be or look or feel plus adjective.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. (a / an) + opinion + size + age + shape + colour + origin + material + NOUN · be / look / feel + adjective."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "(a / an) + opinion + size + age + shape + colour + origin + material + NOUN · be / look / feel + adjective",
+    "titre": "Before the noun or after the verb",
+    "aide_fr": "Devant le nom ou après le verbe"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A tall man. Two tall women. Tall children. The important people. The red one.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "a tall man. two tall women. tall children. the important people. the red one."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Wrong",
+     "Right"
+    ],
+    "lignes": [
+     [
+      "a man tall",
+      "a tall man"
+     ],
+     [
+      "two talls women",
+      "two tall women"
+     ],
+     [
+      "talls children",
+      "tall children"
+     ],
+     [
+      "the persons importants",
+      "the important people"
+     ],
+     [
+      "the red (the dress)",
+      "the red one"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English adjectives have no plural and no female form: “a tall man, a tall woman, tall people.”",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "You can't use an adjective alone as a noun for one person or thing: add “one”, “man”, “woman”, “person”: “the new one”, “a rich man”. (“The rich” exists, but for a whole group.)",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Adjectives never change",
+    "tableau": {
+     "entetes": [
+      "Wrong",
+      "Right"
+     ],
+     "lignes": [
+      [
+       "a man tall",
+       "a tall man"
+      ],
+      [
+       "two talls women",
+       "two tall women"
+      ],
+      [
+       "talls children",
+       "tall children"
+      ],
+      [
+       "the persons importants",
+       "the important people"
+      ],
+      [
+       "the red (the dress)",
+       "the red one"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When there are several adjectives before a noun, English follows a fairly fixed order. Opinion (what you think) comes first, then facts: size, age, shape, colour, origin, material, and finally purpose, just before the noun.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In practice, we rarely use more than two or three adjectives. Remember: opinion, so size, so age, so colour, so origin, so material.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "In practice, we rarely use more than two or three adjectives. Remember: opinion → size → age → colour → origin → material."
+    },
+    {
+     "qui": "john",
+     "dit": "To remember: OSASCOMP (Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose).",
+     "pose": "reflechi",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "titre": "The order of several adjectives",
+    "tableau": {
+     "entetes": [
+      "1. Opinion",
+      "2. Size",
+      "3. Age",
+      "4. Shape",
+      "5. Colour",
+      "6. Origin",
+      "7. Material",
+      "Noun"
+     ],
+     "lignes": [
+      [
+       "a beautiful",
+       "",
+       "old",
+       "",
+       "",
+       "",
+       "wooden",
+       "table"
+      ],
+      [
+       "a lovely",
+       "small",
+       "",
+       "",
+       "",
+       "Italian",
+       "",
+       "restaurant"
+      ],
+      [
+       "",
+       "a big",
+       "",
+       "round",
+       "",
+       "",
+       "",
+       "plate"
+      ],
+      [
+       "",
+       "",
+       "an old",
+       "",
+       "red",
+       "",
+       "",
+       "car"
+      ],
+      [
+       "nice",
+       "",
+       "",
+       "",
+       "black",
+       "",
+       "leather",
+       "shoes"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some adjectives that start with “a-” go only after the verb: afraid, alone, asleep, awake, alive. Say “The baby is asleep”, not “an asleep baby”: say “a sleeping baby”.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "In British English, “ill” is also used mostly after the verb: “She's ill.” Before a noun, say “a sick child”.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Adjectives that go only after the verb",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English often puts a noun before another noun to describe it. The first noun works like an adjective and stays singular: “a shoe shop”, “a bus stop”, “a coffee cup”.",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The main word is the last one: “a coffee cup” is a cup; “a cup of coffee” is the coffee in the cup.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "A noun used like an adjective",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We live in a small flat.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before the noun.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We live in a small flat.",
+    "note": "Before the noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The flat is small but comfortable.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "After be.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "The flat is small but comfortable.",
+    "note": "After be."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You look happy today!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "After look.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "You look happy today!",
+    "note": "After look."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In adjective plus noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "In adjective + noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In adjective + noun, the main stress is on the noun: “a big HOUSE”, “a red CAR”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In noun plus noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "In noun + noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In noun + noun, the stress is on the first noun: “a COFFEE cup”, “a BUS stop”, “a SHOE shop”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“An” links to the next word: “an old car” means sounds like “a-nold car”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“an” links to the next word: “an old car” = /ən ˈəʊld kɑː/ ≈ “a-nold car”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“an” links to the next word: “an old car” = /ən ˈəʊld kɑː/ ≈ “a-nold car”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Beautiful. What a beautiful garden!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "beautiful. What a beautiful garden!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Beautiful means very nice to look at.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "beautiful means very nice to look at."
+    }
+   ],
+   "ecran": {
+    "mot": "beautiful",
+    "exemple": "What a beautiful garden!",
+    "sens": "very nice to look at"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ugly. That building is really ugly.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ugly. That building is really ugly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ugly means not nice to look at.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "ugly means not nice to look at."
+    }
+   ],
+   "ecran": {
+    "mot": "ugly",
+    "exemple": "That building is really ugly.",
+    "sens": "not nice to look at"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Huge. They live in a huge house.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "huge. They live in a huge house."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Huge means very, very big.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "huge means very, very big."
+    }
+   ],
+   "ecran": {
+    "mot": "huge",
+    "exemple": "They live in a huge house.",
+    "sens": "very, very big"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tiny. My kitchen is tiny.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tiny. My kitchen is tiny."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tiny means very, very small.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "tiny means very, very small."
+    }
+   ],
+   "ecran": {
+    "mot": "tiny",
+    "exemple": "My kitchen is tiny.",
+    "sens": "very, very small"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Modern. I like modern furniture.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "modern. I like modern furniture."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Modern means new and in the style of today.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "modern means new and in the style of today."
+    }
+   ],
+   "ecran": {
+    "mot": "modern",
+    "exemple": "I like modern furniture.",
+    "sens": "new and in the style of today"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I've got a car red.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've got a red car.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The adjective goes before the noun.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I've got a car red.",
+    "juste": "I've got a red car.",
+    "pourquoi": "The adjective goes before the noun.",
+    "aide_fr": "L’adjectif se place devant le nom."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They are reds cars.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They are red cars.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjectives never take an s.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "They are reds cars.",
+    "juste": "They are red cars.",
+    "pourquoi": "Adjectives never take an s.",
+    "aide_fr": "L’adjectif ne prend pas de s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A French old house",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "a French old house"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: an old French house.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age comes before origin.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "a French old house",
+    "juste": "an old French house",
+    "pourquoi": "Age comes before origin.",
+    "aide_fr": "L’âge vient avant l’origine."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At Brussels airport, Moana can't find her bag. She describes it to the man at the lost property office.",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Moana": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Agent",
+     "dit": "Good morning. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A polite offer of help."
+    },
+    {
+     "qui": "Moana",
+     "dit": "I can't find my bag. I think it's on the plane from Montreal.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "can't = not able."
+    },
+    {
+     "qui": "Agent",
+     "dit": "OK. What does it look like?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A question about appearance."
+    },
+    {
+     "qui": "Moana",
+     "dit": "It's a small black leather bag.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "size – colour – material."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Is it a backpack or a handbag?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Two kinds of bag."
+    },
+    {
+     "qui": "Moana",
+     "dit": "A handbag. It's got a long thin strap and a little silver key ring.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Two adjectives before each noun."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Let me check… Is this your bag?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Let me = I will."
+    },
+    {
+     "qui": "Moana",
+     "dit": "No, that's a big brown bag. Mine is black.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Adjective after be: is black."
+    },
+    {
+     "qui": "Agent",
+     "dit": "And this one?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "one = bag."
+    },
+    {
+     "qui": "Moana",
+     "dit": "Yes! That's it! Thank you so much!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "“That's it” = that is the right one."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Moana": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Agent",
+     "dit": "Good morning. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Moana",
+     "dit": "I can't find my bag. I think it's on the plane from Montreal.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Agent",
+     "dit": "OK. What does it look like?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Moana",
+     "dit": "It's a small black leather bag.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Add the adjective in brackets in the right place.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Add the adjective in brackets in the right place.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I've got a car. (new)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I've got a new car”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I've got a car. (new)",
+    "reponse": "I've got a new car.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Add the adjective in brackets in the right place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They are students. (French)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “They are French students”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "They are students. (French)",
+    "reponse": "They are French students.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Add the adjective in brackets in the right place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's a book. (interesting)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's an interesting book”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "It's a book. (interesting)",
+    "reponse": "It's an interesting book.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Adjective before the noun (a red car) or after be or look or feel or seem (The car is red).",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Adjective before the noun (a red car) or after be / look / feel / seem (The car is red)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjectives never change: no s, no female form (red cars, a tall woman).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Order: opinion – size – age – shape – colour – origin – material – noun (a beautiful old wooden table).",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Afraid, alone, asleep, awake, alive: only after the verb.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "afraid, alone, asleep, awake, alive: only after the verb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Adjective before the noun (a red car) or after be / look / feel / seem (The car is red).",
+     "Adjectives never change: no s, no female form (red cars, a tall woman).",
+     "Order: opinion – size – age – shape – colour – origin – material – noun (a beautiful old wooden table).",
+     "afraid, alone, asleep, awake, alive: only after the verb."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-035/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-035/"
+}

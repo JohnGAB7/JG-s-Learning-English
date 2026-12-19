@@ -1,0 +1,899 @@
+{
+ "id": "a1-039",
+ "niveau": "A1",
+ "numero": 39,
+ "titre": "Past of “to be” (was / were)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 465.0,
+ "personnages_secondaires": {
+  "Joël": "etudiant-pied",
+  "Rose": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Monday morning in an office in Douala. Joël asks his colleague Rose about her weekend.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am born in 1995.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Past of “to be” (was or were).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Almost! Today's lesson: Past of “to be” (was / were)."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I was born in 1995.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Past of “to be” (was / were)",
+    "niveau": "A1",
+    "numero": 39
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In the past, “to be” has only two forms: “was” with I, he, she, it, and “were” with you, we, they.",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I or he or she or it was, you or we or they were, wasn't or weren't, Was? Were?, I was born in….",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. I / he / she / it was · you / we / they were · wasn't / weren't · Was…? Were…? · I was born in…."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I / he / she / it was · you / we / they were · wasn't / weren't · Was…? Were…? · I was born in…",
+    "titre": "The forms",
+    "aide_fr": "Les formes"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wasn't. Weren't. Wasn't. Weren't. Weren't.",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "wasn't. weren't. wasn't. weren't. weren't."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Present",
+     "Past",
+     "Negative (short form)"
+    ],
+    "lignes": [
+     [
+      "I",
+      "am",
+      "was",
+      "wasn't"
+     ],
+     [
+      "you",
+      "are",
+      "were",
+      "weren't"
+     ],
+     [
+      "he / she / it",
+      "is",
+      "was",
+      "wasn't"
+     ],
+     [
+      "we",
+      "are",
+      "were",
+      "weren't"
+     ],
+     [
+      "they",
+      "are",
+      "were",
+      "weren't"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Negative: add “not”: was not, so wasn't, were not, so weren't. Never use “did” with “to be”.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Negative: add “not”: was not → wasn't, were not → weren't. Never use “did” with “to be”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question: put the verb before the subject: “Were you at work?”, “Was the film good?”. With a question word: “Where were you?”, “Why was she late?”",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Negatives, questions and short answers",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Example",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "Negative",
+       "She wasn't at the meeting.",
+       "was + not"
+      ],
+      [
+       "Question",
+       "Were they in Brussels?",
+       "verb before subject"
+      ],
+      [
+       "Short answer",
+       "Yes, they were. / No, they weren't.",
+       "don't repeat the rest"
+      ],
+      [
+       "Wh- question",
+       "Where were you last night?",
+       "question word first"
+      ],
+      [
+       "Asking for an opinion",
+       "How was your weekend? — It was great!",
+       "How was…?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Like in the present, “was or were” is for place, state, feelings, age, weather and description: “I was 18 in 2010”, “The hotel was very nice”.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Like in the present, “was / were” is for place, state, feelings, age, weather and description: “I was 18 in 2010”, “The hotel was very nice”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“How was?” is the perfect question to ask someone's opinion about a past event: “How was the party?”, “How was your trip?”.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "“How was…?” is the perfect question to ask someone's opinion about a past event: “How was the party?”, “How was your trip?”."
+    }
+   ],
+   "ecran": {
+    "titre": "Uses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, we always talk about birth in the past: “I was born in 1995”, “She was born in Bafoussam”. “I am born” is wrong.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Prepositions: “in” plus year, month or place (I was born in May or in Liège); “on” plus exact date (I was born on the 3rd of March).",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Prepositions: “in” + year, month or place (I was born in May / in Liège); “on” + exact date (I was born on the 3rd of March)."
+    }
+   ],
+   "ecran": {
+    "titre": "“I was born”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Yesterday”, “yesterday morning or afternoon or evening”, “last night”, “last week or month or year or Monday”, “in 2015”, “when I was a child”.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "“yesterday”, “yesterday morning / afternoon / evening”, “last night”, “last week / month / year / Monday”, “in 2015”, “when I was a child”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Ago” goes AFTER the period of time: “two days ago”, “ten years ago”. Use no preposition or article before “last” and “yesterday”: “last week”, not “the last week” or “in last week”.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Past time expressions",
+    "tableau": {
+     "entetes": [
+      "Expression",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "yesterday",
+       "the day before today"
+      ],
+      [
+       "the day before yesterday",
+       "two days before today"
+      ],
+      [
+       "last night",
+       "yesterday evening or night"
+      ],
+      [
+       "last week / last year",
+       "the week / year before this one"
+      ],
+      [
+       "three days ago",
+       "three days before now"
+      ],
+      [
+       "when I was a child",
+       "in my childhood"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was at home yesterday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Place in the past.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I was at home yesterday.",
+    "note": "Place in the past."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We were very happy.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Feelings in the past.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "We were very happy.",
+    "note": "Feelings in the past."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was cold last night.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weather in the past.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It was cold last night.",
+    "note": "Weather in the past."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In positive sentences, “was” and “were” are weak: “I was tired” means; “we were late” means.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "In positive sentences, “was” and “were” are weak: “I was tired” = /aɪ wəz ˈtaɪəd/; “we were late” = /wi wə ˈleɪt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In positive sentences, “was” and “were” are weak: “I was tired” = /aɪ wəz ˈtaɪəd/; “we were late” = /wi wə ˈleɪt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In short answers and when you stress them, they are strong: “Yes, I WAS” ⟦wɒz⟧, “Yes, they WERE”.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "In short answers and when you stress them, they are strong: “Yes, I WAS” /wɒz/, “Yes, they WERE” /wɜː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In short answers and when you stress them, they are strong: “Yes, I WAS” /wɒz/, “Yes, they WERE” /wɜː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Wasn't” and “weren't”: the final t is light, but you hear the n clearly.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/: the final t is light, but you hear the n clearly."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/: the final t is light, but you hear the n clearly."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yesterday. I was at the doctor's yesterday.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "yesterday. I was at the doctor's yesterday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yesterday means the day before today.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "yesterday means the day before today."
+    }
+   ],
+   "ecran": {
+    "mot": "yesterday",
+    "exemple": "I was at the doctor's yesterday.",
+    "sens": "the day before today"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Last. We were in Ghent last month.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "last. We were in Ghent last month."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Last means the one before this one.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "last means the one before this one."
+    }
+   ],
+   "ecran": {
+    "mot": "last",
+    "exemple": "We were in Ghent last month.",
+    "sens": "the one before this one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ago. She was here ten minutes ago.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "ago. She was here ten minutes ago."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ago means before now (after a period of time).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ago means before now (after a period of time)."
+    }
+   ],
+   "ecran": {
+    "mot": "ago",
+    "exemple": "She was here ten minutes ago.",
+    "sens": "before now (after a period of time)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Born. I was born in Douala.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "born. I was born in Douala."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Born means came into the world (I was born).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "born means came into the world (I was born)."
+    }
+   ],
+   "ecran": {
+    "mot": "born",
+    "exemple": "I was born in Douala.",
+    "sens": "came into the world (I was born)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weekend. How was your weekend?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "weekend. How was your weekend?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weekend means Saturday and Sunday.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "weekend means Saturday and Sunday."
+    }
+   ],
+   "ecran": {
+    "mot": "weekend",
+    "exemple": "How was your weekend?",
+    "sens": "Saturday and Sunday"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am born in 1995.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was born in 1995.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "We always talk about birth in the past.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "I am born in 1995.",
+    "juste": "I was born in 1995.",
+    "pourquoi": "We always talk about birth in the past.",
+    "aide_fr": "La naissance se dit toujours au passé."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You was late.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You were late.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With you, we, they: “were”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "You was late.",
+    "juste": "You were late.",
+    "pourquoi": "With you, we, they: “were”.",
+    "aide_fr": "Avec you, we, they : « were »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They wasn't at home.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They weren't at home.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "They plus weren't.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "they + weren't."
+    }
+   ],
+   "ecran": {
+    "faux": "They wasn't at home.",
+    "juste": "They weren't at home.",
+    "pourquoi": "they + weren't.",
+    "aide_fr": "they + weren't."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday morning in an office in Douala. Joël asks his colleague Rose about her weekend.",
+   "personnages": {
+    "Joël": "etudiant-pied",
+    "Rose": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Joël",
+     "dit": "Good morning, Rose! How was your weekend?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Asking for an opinion."
+    },
+    {
+     "qui": "Rose",
+     "dit": "It was great, thanks! I was in Limbe with my family.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "was + place."
+    },
+    {
+     "qui": "Joël",
+     "dit": "Lucky you! Was the weather good?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Question with was."
+    },
+    {
+     "qui": "Rose",
+     "dit": "Yes, it was sunny and the beach was beautiful. But there were a lot of people.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "there were + plural."
+    },
+    {
+     "qui": "Joël",
+     "dit": "Were your children happy?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Question with were."
+    },
+    {
+     "qui": "Rose",
+     "dit": "Oh yes, they were very happy. And you? Where were you on Saturday? You weren't at the football match.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "Wh- question; weren't."
+    },
+    {
+     "qui": "Joël",
+     "dit": "No, I wasn't. I was at home. I was ill.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Short answer."
+    },
+    {
+     "qui": "Rose",
+     "dit": "Oh no! Are you OK now?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Back to the present: are."
+    },
+    {
+     "qui": "Joël",
+     "dit": "Yes, I'm fine now, thanks.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Present: I'm."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Joël": "etudiant-pied",
+    "Rose": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Joël",
+     "dit": "Good morning, Rose! How was your weekend?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Rose",
+     "dit": "It was great, thanks! I was in Limbe with my family.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Joël",
+     "dit": "Lucky you! Was the weather good?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Rose",
+     "dit": "Yes, it was sunny and the beach was beautiful. But there were a lot of people.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with was or were.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I … tired yesterday.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ tired yesterday.",
+    "reponse": "was",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They … at the cinema.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They ___ at the cinema.",
+    "reponse": "were",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with was or were.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The weather … very hot.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The weather ___ very hot.",
+    "reponse": "was",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Was with I, he, she, it; were with you, we, they.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "was with I, he, she, it; were with you, we, they."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: wasn't or weren't; question: Was she? Were you?; never “did” with “be”.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Negative: wasn't / weren't; question: Was she…? Were you…?; never “did” with “be”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "How was your weekend? — It was great!; there was or there were.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "How was your weekend? — It was great!; there was / there were."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Birth in the past: I was born in 1995 or on the 3rd of March.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Birth in the past: I was born in 1995 / on the 3rd of March."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "was with I, he, she, it; were with you, we, they.",
+     "Negative: wasn't / weren't; question: Was she…? Were you…?; never “did” with “be”.",
+     "How was your weekend? — It was great!; there was / there were.",
+     "Birth in the past: I was born in 1995 / on the 3rd of March."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-039/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-039/"
+}
