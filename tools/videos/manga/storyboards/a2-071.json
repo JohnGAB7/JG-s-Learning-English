@@ -1,0 +1,862 @@
+{
+ "id": "a2-071",
+ "niveau": "A2",
+ "numero": 71,
+ "titre": "Prepositions of movement",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 508.0,
+ "personnages_secondaires": {
+  "Aïcha": "responsable-pied",
+  "Local": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Bruges, a tourist, Aïcha, asks a local man the way to the museum.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I go to home at six.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Prepositions of movement.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I go home at six.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Prepositions of movement",
+    "niveau": "A2",
+    "numero": 71
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To shows the destination: I go to work by bus. We flew to Toronto. From shows the starting point: She comes from Garoua. The train from Brussels is late.",
+     "pose": "presente",
+     "duree": 12.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Go to or come from, into ↔ out of, onto ↔ off, across (surface), through (space), along, past, over or under, up or down, around, verb of manner plus preposition (run into, swim across), go home (no to).",
+     "pose": "explique",
+     "duree": 22.7,
+     "ecrit": "Look at the board. go to / come from · into ↔ out of · onto ↔ off · across (surface) · through (space) · along · past · over / under · up / down · around · verb of manner + preposition (run into, swim across) · go home (no to)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "go to / come from · into ↔ out of · onto ↔ off · across (surface) · through (space) · along · past · over / under · up / down · around · verb of manner + preposition (run into, swim across) · go home (no to)",
+    "titre": "Going to, coming from: to, from, towards",
+    "aide_fr": "Aller vers, partir de : to, from, towards"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let's go to the beach. The bus from Douala arrives at six. The dog ran towards me. I went home early.",
+     "pose": "montre",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Preposition",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "to",
+      "destination",
+      "Let's go to the beach."
+     ],
+     [
+      "from",
+      "starting point",
+      "The bus from Douala arrives at six."
+     ],
+     [
+      "towards",
+      "in the direction of",
+      "The dog ran towards me."
+     ],
+     [
+      "Ø + home",
+      "to your house",
+      "I went home early."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Into means movement to the inside: She ran into the kitchen. Out of means movement to the outside: He jumped out of the car.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Into = movement to the inside: She ran into the kitchen. Out of = movement to the outside: He jumped out of the car."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Onto means movement to a surface: The cat jumped onto the table. Off means movement away from a surface: Take your feet off the sofa! The child fell off his bike.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Onto = movement to a surface: The cat jumped onto the table. Off = movement away from a surface: Take your feet off the sofa! The child fell off his bike."
+    }
+   ],
+   "ecran": {
+    "titre": "In and out: into, out of, onto, off",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Across means from one side to the other of a flat surface: walk across the road, swim across the river. Through means from one end to the other of a space with things all around: walk through the forest, drive through the tunnel.",
+     "pose": "explique",
+     "duree": 18.4,
+     "ecrit": "Across = from one side to the other of a flat surface: walk across the road, swim across the river. Through = from one end to the other of a space with things all around: walk through the forest, drive through the tunnel."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Along means following the side of something long: walk along the beach, along the river. Past means going by something without stopping: Go past the bank and turn left.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Along = following the side of something long: walk along the beach, along the river. Past = going by something without stopping: Go past the bank and turn left."
+    }
+   ],
+   "ecran": {
+    "titre": "Describing a route",
+    "tableau": {
+     "entetes": [
+      "Preposition",
+      "Picture",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "across",
+       "side to side (a surface)",
+       "Walk across the bridge."
+      ],
+      [
+       "through",
+       "inside, end to end",
+       "The train goes through a tunnel."
+      ],
+      [
+       "along",
+       "following a line",
+       "We walked along the river."
+      ],
+      [
+       "past",
+       "going by, not stopping",
+       "Go past the church."
+      ],
+      [
+       "over / under",
+       "above / below",
+       "The plane flew over the city."
+      ],
+      [
+       "around",
+       "in a circle",
+       "They ran around the lake."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Up means to a higher place: walk up the stairs, climb up the hill. Down means to a lower place: run down the stairs, ski down the mountain.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Up = to a higher place: walk up the stairs, climb up the hill. Down = to a lower place: run down the stairs, ski down the mountain."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Down is also very common for “along” a street, with no idea of a slope: Walk down this street and turn right.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Up and down",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Other languages often say: verb of direction plus manner (“cross the river swimming”). English says: verb of manner plus preposition of direction (swim across the river).",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Other languages often say: verb of direction + manner (“cross the river swimming”). English says: verb of manner + preposition of direction (swim across the river)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Examples: run into (enter fast), run out of (exit fast), walk across (cross on foot), drive up (go up by car).",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Verb of manner + preposition: an English habit",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We drove from Liège to Namur.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Start and destination.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We drove from Liège to Namur.",
+    "note": "Start and destination."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She walked towards the station.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Direction, maybe not arrival.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She walked towards the station.",
+    "note": "Direction, maybe not arrival."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What time did you get home?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "No to before home.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "What time did you get home?",
+    "note": "No to before home."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Prepositions are often weak: to, from. But at the end of a sentence they are strong: Where are you from?",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "Prepositions are often weak: to /tə/, from /frəm/. But at the end of a sentence they are strong: Where are you from? /frɒm/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Prepositions are often weak: to /tə/, from /frəm/. But at the end of a sentence they are strong: Where are you from? /frɒm/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Through: starts with the of “think”; don't confuse it with “true”.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "through /θruː/: starts with the /θ/ of “think”; don't confuse it with “true”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "through /θruː/: starts with the /θ/ of “think”; don't confuse it with “true”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Across: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "across /əˈkrɒs/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "across /əˈkrɒs/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Across. We walked across the bridge.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "across. We walked across the bridge."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Across means from one side to the other.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "across means from one side to the other."
+    }
+   ],
+   "ecran": {
+    "mot": "across",
+    "exemple": "We walked across the bridge.",
+    "sens": "from one side to the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Through. The road goes through the forest.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "through. The road goes through the forest."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Through means from one end to the other, inside a space.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "through means from one end to the other, inside a space."
+    }
+   ],
+   "ecran": {
+    "mot": "through",
+    "exemple": "The road goes through the forest.",
+    "sens": "from one end to the other, inside a space"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Along. Let's walk along the beach.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "along. Let's walk along the beach."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Along means following the side of something long.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "along means following the side of something long."
+    }
+   ],
+   "ecran": {
+    "mot": "along",
+    "exemple": "Let's walk along the beach.",
+    "sens": "following the side of something long"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Past. Go past the post office.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "past. Go past the post office."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past means going by something without stopping.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "past means going by something without stopping."
+    }
+   ],
+   "ecran": {
+    "mot": "past",
+    "exemple": "Go past the post office.",
+    "sens": "going by something without stopping"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Towards. He ran towards the exit.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "towards. He ran towards the exit."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Towards means in the direction of.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "towards means in the direction of."
+    }
+   ],
+   "ecran": {
+    "mot": "towards",
+    "exemple": "He ran towards the exit.",
+    "sens": "in the direction of"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I go to home at six.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I go home at six.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No to before home.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I go to home at six.",
+    "juste": "I go home at six.",
+    "pourquoi": "No to before home.",
+    "aide_fr": "Pas de to devant home."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She entered in the room.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She entered the room. Or She went into the room.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: She entered the room. / She went into the room.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enter takes no preposition.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "She entered in the room.",
+    "juste": "She entered the room. / She went into the room.",
+    "pourquoi": "Enter takes no preposition.",
+    "aide_fr": "Enter n'a pas de préposition."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We arrived to Paris at noon.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We arrived in Paris at noon.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Arrive in (city) or at (precise place).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "arrive in (city) / at (precise place)."
+    }
+   ],
+   "ecran": {
+    "faux": "We arrived to Paris at noon.",
+    "juste": "We arrived in Paris at noon.",
+    "pourquoi": "arrive in (city) / at (precise place).",
+    "aide_fr": "arrive in (ville) / at (lieu précis)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Bruges, a tourist, Aïcha, asks a local man the way to the museum.",
+   "personnages": {
+    "Aïcha": "responsable-pied",
+    "Local": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Aïcha",
+     "dit": "Excuse me, how do I get to the Groeninge Museum?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "get to = arrive at."
+    },
+    {
+     "qui": "Local",
+     "dit": "It's easy. Walk along this canal for about five minutes.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "along = following the canal."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Along the canal… OK.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Repeating to check."
+    },
+    {
+     "qui": "Local",
+     "dit": "Then go across the small bridge and walk past a big church.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "across; past."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Is the museum near the church?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A question."
+    },
+    {
+     "qui": "Local",
+     "dit": "Yes. Go through the garden behind the church, and the museum is on your left.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "through = a space."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Great. Can I go into the garden with my bike?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "into = to the inside."
+    },
+    {
+     "qui": "Local",
+     "dit": "No, you can't. You need to get off your bike and walk.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "get off a bike."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "No problem. Thank you very much!",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Thanking."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Aïcha": "responsable-pied",
+    "Local": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Excuse me, how do I get to the Groeninge Museum?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Local",
+     "dit": "It's easy. Walk along this canal for about five minutes.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Along the canal… OK.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Local",
+     "dit": "Then go across the small bridge and walk past a big church.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with into, out of, onto or off.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with into, out of, onto or off.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The boy jumped … the swimming pool.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “into”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The boy jumped ___ the swimming pool.",
+    "reponse": "into",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with into, out of, onto or off.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Please take your bag … the chair. I want to sit down.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “off”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Please take your bag ___ the chair. I want to sit down.",
+    "reponse": "off",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with into, out of, onto or off.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She took her keys … her bag.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “out of”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "She took her keys ___ her bag.",
+    "reponse": "out of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To means destination, from means start, towards means direction, go home (no to).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "to = destination · from = start · towards = direction · go home (no to)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Into ↔ out of (inside), onto ↔ off (surface), get into or out of a car, get on or off a bus.",
+     "pose": "presente",
+     "duree": 10.3,
+     "ecrit": "into ↔ out of (inside) · onto ↔ off (surface) · get into / out of a car, get on / off a bus."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Across (surface), through (space), along, past, over or under, up or down, around.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "across (surface) · through (space) · along · past · over / under · up / down · around."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb of manner plus preposition: run into, swim across, walk up.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Verb of manner + preposition: run into, swim across, walk up."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "to = destination · from = start · towards = direction · go home (no to).",
+     "into ↔ out of (inside) · onto ↔ off (surface) · get into / out of a car, get on / off a bus.",
+     "across (surface) · through (space) · along · past · over / under · up / down · around.",
+     "Verb of manner + preposition: run into, swim across, walk up."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-071/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-071/"
+}

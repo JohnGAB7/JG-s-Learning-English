@@ -1,0 +1,842 @@
+{
+ "id": "a2-063",
+ "niveau": "A2",
+ "numero": 63,
+ "titre": "Possessive pronouns (mine, yours…)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 467.0,
+ "personnages_secondaires": {
+  "Nora": "cliente-pied",
+  "Franck": "voisin-lunettes-pied",
+  "Laurelle": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "After a yoga class in Brussels, some people look for their things in the changing room.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "This is the mine.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Possessive pronouns (mine, yours…).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: This is mine.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Possessive pronouns (mine, yours…)",
+    "niveau": "A2",
+    "numero": 63
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A possessive adjective (lesson 14) goes BEFORE a noun: my car, your keys. A possessive pronoun stands ALONE, in place of possessive plus noun: This car is mine ( means my car).",
+     "pose": "presente",
+     "duree": 13.3,
+     "ecrit": "A possessive adjective (lesson 14) goes BEFORE a noun: my car, your keys. A possessive pronoun stands ALONE, in place of possessive + noun: This car is mine (= my car)."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. My, so mine, your, so yours, his, so his, her, so hers, our, so ours, their, so theirs (no article, no apostrophe), a friend of mine.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Look at the board. my → mine · your → yours · his → his · her → hers · our → ours · their → theirs (no article, no apostrophe) · a friend of mine."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "my → mine · your → yours · his → his · her → hers · our → ours · their → theirs (no article, no apostrophe) · a friend of mine",
+    "titre": "Possessive adjective or possessive pronoun?",
+    "aide_fr": "Adjectif possessif ou pronom possessif ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The bag is mine. Is it yours? It's his. It's hers. —.",
+     "pose": "montre",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Adjective + noun",
+     "Pronoun",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "I",
+      "my bag",
+      "mine",
+      "The bag is mine."
+     ],
+     [
+      "you",
+      "your bag",
+      "yours",
+      "Is it yours?"
+     ],
+     [
+      "he",
+      "his bag",
+      "his",
+      "It's his."
+     ],
+     [
+      "she",
+      "her bag",
+      "hers",
+      "It's hers."
+     ],
+     [
+      "it",
+      "its bag",
+      "(rare)",
+      "—"
+     ],
+     [
+      "we",
+      "our bag",
+      "ours",
+      "It's ours."
+     ],
+     [
+      "they",
+      "their bag",
+      "theirs",
+      "It's theirs."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't put “the” before a possessive pronoun: say “mine”, never “the mine” or “the yours”.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronouns ending in -s (yours, hers, ours, theirs) NEVER have an apostrophe. “Your's” and “her's” are common mistakes, even for native speakers.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "No article, no apostrophe",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To ask who something belongs to: “Whose is this?”, “Whose bag is this?”, “Whose are these?”. The natural answer uses a possessive pronoun or 's with no noun (lesson 15): It's mine. It's Anna's. They're my brother's.",
+     "pose": "explique",
+     "duree": 15.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The 's form works like a possessive pronoun: “It's Paul's” means it belongs to Paul.",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "The 's form works like a possessive pronoun: “It's Paul's” = it belongs to Paul."
+    }
+   ],
+   "ecran": {
+    "titre": "Whose…? — It's mine / It's Anna's",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To talk about one of your friends, say “a friend of mine” (or “one of my friends”). You can't say “a my friend”. The structure is: a or an or this or that plus noun plus of plus possessive pronoun (or 's).",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "To talk about one of your friends, say “a friend of mine” (or “one of my friends”). You can't say “a my friend”. The structure is: a / an / this / that + noun + of + possessive pronoun (or 's)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It works with many nouns: a colleague of hers, a cousin of ours, that car of yours (often informal or a little critical), a friend of Paul's.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "A friend of mine",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Possessive pronouns are very useful to compare or contrast two owners, because you don't repeat the noun: My job is boring, but yours is exciting.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "When we speak, we often stress them: It's not YOURS, it's MINE! With “too”: My phone is old. — Mine too!",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Comparing and contrasting",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is this your pen or mine?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mine means my pen.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "mine = my pen."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is this your pen or mine?",
+    "note": "mine = my pen."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your flat is bigger than ours.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Ours means our flat.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "ours = our flat."
+    }
+   ],
+   "ecran": {
+    "phrase": "Your flat is bigger than ours.",
+    "note": "ours = our flat."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My parents live in Lille. Where do yours live?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yours means your parents (plural verb).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "yours = your parents (plural verb)."
+    }
+   ],
+   "ecran": {
+    "phrase": "My parents live in Lille. Where do yours live?",
+    "note": "yours = your parents (plural verb)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Mine” rhymes with “fine”; “yours” sounds like “your” plus z.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“mine” /maɪn/ rhymes with “fine”; “yours” /jɔːz/ sounds like “your” + z."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“mine” /maɪn/ rhymes with “fine”; “yours” /jɔːz/ sounds like “your” + z."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Hers” ⟦hɜːz⟧, “ours” (like “hours”), “theirs” (like “there's”).",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“hers” /hɜːz/, “ours” /ˈaʊəz/ (like “hours”), “theirs” /ðeəz/ (like “there's”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“hers” /hɜːz/, “ours” /ˈaʊəz/ (like “hours”), “theirs” /ðeəz/ (like “there's”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Possessive pronouns are usually STRESSED, but possessive adjectives are often weak: It's MINE, but it's my bag.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "Possessive pronouns are usually STRESSED, but possessive adjectives are often weak: It's MINE /maɪn/, but it's my bag."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Possessive pronouns are usually STRESSED, but possessive adjectives are often weak: It's MINE /maɪn/, but it's my bag."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mine. That umbrella is mine.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "mine. That umbrella is mine."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mine means the one(s) that belong to me.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mine means the one(s) that belong to me."
+    }
+   ],
+   "ecran": {
+    "mot": "mine",
+    "exemple": "That umbrella is mine.",
+    "sens": "the one(s) that belong to me"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yours. Is this seat yours?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "yours. Is this seat yours?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yours means the one(s) that belong to you.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "yours means the one(s) that belong to you."
+    }
+   ],
+   "ecran": {
+    "mot": "yours",
+    "exemple": "Is this seat yours?",
+    "sens": "the one(s) that belong to you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hers. The idea was hers.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "hers. The idea was hers."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hers means the one(s) that belong to her.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "hers means the one(s) that belong to her."
+    }
+   ],
+   "ecran": {
+    "mot": "hers",
+    "exemple": "The idea was hers.",
+    "sens": "the one(s) that belong to her"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ours. This house is ours.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "ours. This house is ours."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ours means the one(s) that belong to us.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "ours means the one(s) that belong to us."
+    }
+   ],
+   "ecran": {
+    "mot": "ours",
+    "exemple": "This house is ours.",
+    "sens": "the one(s) that belong to us"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Theirs. The black car is theirs.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "theirs. The black car is theirs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Theirs means the one(s) that belong to them.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "theirs means the one(s) that belong to them."
+    }
+   ],
+   "ecran": {
+    "mot": "theirs",
+    "exemple": "The black car is theirs.",
+    "sens": "the one(s) that belong to them"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This is the mine.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This is mine.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No article before a possessive pronoun.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "This is the mine.",
+    "juste": "This is mine.",
+    "pourquoi": "No article before a possessive pronoun.",
+    "aide_fr": "Pas d'article devant un pronom possessif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Is this your's?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Is this yours?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No apostrophe in yours, hers, ours, theirs.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Is this your's?",
+    "juste": "Is this yours?",
+    "pourquoi": "No apostrophe in yours, hers, ours, theirs.",
+    "aide_fr": "Pas d'apostrophe dans yours, hers, ours, theirs."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This bag is my.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This bag is mine.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Alone, use the pronoun (mine), not the adjective (my).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "This bag is my.",
+    "juste": "This bag is mine.",
+    "pourquoi": "Alone, use the pronoun (mine), not the adjective (my).",
+    "aide_fr": "Seul, on utilise le pronom (mine), pas l'adjectif (my)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "After a yoga class in Brussels, some people look for their things in the changing room.",
+   "personnages": {
+    "Nora": "cliente-pied",
+    "Franck": "voisin-lunettes-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Nora",
+     "dit": "Whose water bottle is this? It's blue.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Whose + noun."
+    },
+    {
+     "qui": "Franck",
+     "dit": "It's not mine. Mine is green. Maybe it's Laurelle's.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "mine; Laurelle's."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Yes, it's mine, thanks! And is this towel yours, Franck?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "yours: no apostrophe."
+    },
+    {
+     "qui": "Franck",
+     "dit": "No, mine is in my bag. I think it's Sami's. He always forgets his things.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "mine / my bag: pronoun and adjective."
+    },
+    {
+     "qui": "Nora",
+     "dit": "Ha ha! Oh, and these shoes? Are they yours?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Plural: they + yours."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "No, they aren't. They're too big. They're probably the teacher's.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "the teacher's = the teacher's shoes."
+    },
+    {
+     "qui": "Franck",
+     "dit": "By the way, a friend of mine wants to join the class. Is there a place?",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "a friend of mine."
+    },
+    {
+     "qui": "Nora",
+     "dit": "Yes, tell your friend to come next Monday. Our group is small, not like theirs on Saturday!",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "our group / theirs."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Nora": "cliente-pied",
+    "Franck": "voisin-lunettes-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Nora",
+     "dit": "Whose water bottle is this? It's blue.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Franck",
+     "dit": "It's not mine. Mine is green. Maybe it's Laurelle's.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Yes, it's mine, thanks! And is this towel yours, Franck?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Franck",
+     "dit": "No, mine is in my bag. I think it's Sami's. He always forgets his things.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the possessive pronoun.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "My",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "my",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “mine”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "my",
+    "reponse": "mine",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "your",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “yours”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "your",
+    "reponse": "yours",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Her",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "her",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “hers”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "her",
+    "reponse": "hers",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Mine, yours, his, hers, ours, theirs replace possessive plus noun.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "mine, yours, his, hers, ours, theirs replace possessive + noun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "They never change, take no article and no apostrophe: This is mine (not “the mine”, not “your's”).",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a noun: my, your…; alone: mine, yours…",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whose is this? — It's mine or It's Anna's.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Whose is this? — It's mine / It's Anna's."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "mine, yours, his, hers, ours, theirs replace possessive + noun.",
+     "They never change, take no article and no apostrophe: This is mine (not “the mine”, not “your's”).",
+     "Before a noun: my, your…; alone: mine, yours…",
+     "Whose is this? — It's mine / It's Anna's."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-063/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-063/"
+}
