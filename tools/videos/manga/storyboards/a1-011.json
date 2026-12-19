@@ -1,0 +1,1215 @@
+{
+ "id": "a1-011",
+ "niveau": "A1",
+ "numero": 11,
+ "titre": "Articles: a, an, the",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 721.0,
+ "personnages_secondaires": {
+  "Yanis": "voisin-cles-pied",
+  "Laura": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two friends look for a restaurant in the evening in Brussels.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I like the dogs.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Articles: a, an, the.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I like dogs.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Articles: a, an, the",
+    "niveau": "A1",
+    "numero": 11
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A” and “an” have the same meaning. Use “an” before a word that starts with a vowel SOUND, and “a” before a consonant sound. The pronunciation is important, not the spelling.",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. A plus consonant sound, an plus vowel sound, the means specific or known or unique, Ø means general idea (plural, uncountable), meals, languages, sports, at home, by bus.",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "Look at the board. a + consonant sound · an + vowel sound · the = specific / known / unique · Ø = general idea (plural, uncountable), meals, languages, sports, at home, by bus."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "a + consonant sound · an + vowel sound · the = specific / known / unique · Ø = general idea (plural, uncountable), meals, languages, sports, at home, by bus",
+    "titre": "A or an? The sound decides",
+    "aide_fr": "A ou an ? C'est le son qui décide"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A book, a car, a house, a big apple. A university, a European city, a one-way ticket. An apple, an egg, an idea, an old man, an umbrella. An hour, an honest person, an heir. An MP, an X-ray, an FBI agent.",
+     "pose": "montre",
+     "duree": 18.0,
+     "ecrit": "a book, a car, a house, a big apple. a university, a European city, a one-way ticket. an apple, an egg, an idea, an old man, an umbrella. an hour, an honest person, an heir. an MP, an X-ray, an FBI agent."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Article",
+     "Before",
+     "Examples"
+    ],
+    "lignes": [
+     [
+      "a",
+      "a consonant sound",
+      "a book, a car, a house, a big apple"
+     ],
+     [
+      "a",
+      "u and eu sounding /juː/; o sounding /w/",
+      "a university, a European city, a one-way ticket"
+     ],
+     [
+      "an",
+      "a vowel sound",
+      "an apple, an egg, an idea, an old man, an umbrella"
+     ],
+     [
+      "an",
+      "a silent h",
+      "an hour, an honest person, an heir"
+     ],
+     [
+      "an",
+      "an abbreviation starting with a vowel sound",
+      "an MP, an X-ray, an FBI agent"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “a or an” only before a singular countable noun. It has no plural: in the plural, use nothing or “some” (lesson 31): a book, so books or some books.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Use “a / an” only before a singular countable noun. It has no plural: in the plural, use nothing or “some” (lesson 31): a book → books / some books."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uses: one thing or person among others, not specific; the first time you talk about it; a job or a type of person (necessary in English); the meaning “one”; frequency and price (twice a week, 3 euros a kilo); exclamations (What a beautiful day!).",
+     "pose": "explique",
+     "duree": 18.9
+    }
+   ],
+   "ecran": {
+    "titre": "When to use a / an",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“The” is the same for singular and plural, countable and uncountable nouns. It shows that we know which thing we mean.",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uses: something you mentioned before (first a, then the); something the rest of the sentence makes clear (the man in the blue shirt); something clear in the situation (Close the door, the kitchen); something unique (the sun, the moon, the world, the internet); some places and media (the cinema, the theatre, the radio); musical instruments (play the piano); family names in the plural (the Martins); seas, rivers and oceans (the Atlantic, the Seine); and countries with a plural or long name (the UK, the USA, the Netherlands).",
+     "pose": "explique",
+     "duree": 37.3
+    }
+   ],
+   "ecran": {
+    "titre": "When to use the",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To talk about something in general, English uses NO article with plural and uncountable nouns: I like cats (cats in general), Coffee is expensive, Life is beautiful. If you say “the cats”, you mean specific cats.",
+     "pose": "explique",
+     "duree": 15.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Also no article before: meals (have breakfast, at lunch), languages and school subjects (English is easy, I study history), sports (play football), most countries, cities and continents (France, Paris, Africa), days, months and holidays (on Monday, in June, at Christmas), and in fixed expressions: at home, at work, at school, in bed, go to school, go to bed, by bus, by car.",
+     "pose": "explique",
+     "duree": 26.6
+    },
+    {
+     "qui": "john",
+     "dit": "Compare: “I like music” (music in general) or “I like the music in this film” (the specific music of this film).",
+     "pose": "reflechi",
+     "duree": 9.0,
+     "ecrit": "Compare: “I like music” (music in general) / “I like the music in this film” (the specific music of this film)."
+    }
+   ],
+   "ecran": {
+    "titre": "No article: the big trap",
+    "tableau": {
+     "entetes": [
+      "Wrong",
+      "Right",
+      "Why"
+     ],
+     "lignes": [
+      [
+       "I like the music.",
+       "I like music.",
+       "general idea"
+      ],
+      [
+       "The children love the chocolate.",
+       "Children love chocolate.",
+       "general idea: plural + uncountable"
+      ],
+      [
+       "The English is useful.",
+       "English is useful.",
+       "language"
+      ],
+      [
+       "I have the lunch at noon.",
+       "I have lunch at noon.",
+       "meal"
+      ],
+      [
+       "He plays the tennis.",
+       "He plays tennis.",
+       "sport"
+      ],
+      [
+       "She's at the home / at the work.",
+       "She's at home / at work.",
+       "fixed expression"
+      ],
+      [
+       "I go to the work by the bus.",
+       "I go to work by bus.",
+       "fixed expressions"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To choose, ask two questions. 1) Is it specific, known to both people, or unique?, so the. 2) If not, is it a singular countable noun?, so a or an. If not (plural or uncountable, in general), so no article.",
+     "pose": "explique",
+     "duree": 17.1,
+     "ecrit": "To choose, ask two questions. 1) Is it specific, known to both people, or unique? → the. 2) If not, is it a singular countable noun? → a / an. If not (plural or uncountable, in general) → no article."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“The” sounds like ⟦ðə⟧ before a consonant sound (the book) and often ⟦ði⟧ before a vowel sound (the apple), but many speakers today say ⟦ðə⟧ everywhere.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "“The” sounds like /ðə/ before a consonant sound (the book) and often /ði/ before a vowel sound (the apple), but many speakers today say /ðə/ everywhere."
+    }
+   ],
+   "ecran": {
+    "titre": "Summary: a, the or nothing?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I need a pen.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Any pen.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I need a pen.",
+    "note": "Any pen."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's an engineer.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "A job: the article is necessary.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "She's an engineer.",
+    "note": "A job: the article is necessary."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We go to the gym three times a week.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A means in each.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "a = in each."
+    }
+   ],
+   "ecran": {
+    "phrase": "We go to the gym three times a week.",
+    "note": "a = in each."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What a nice surprise!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Exclamation.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What a nice surprise!",
+    "note": "Exclamation."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got a cat and a dog. The cat is black.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Second mention: the.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got a cat and a dog. The cat is black.",
+    "note": "Second mention: the."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The woman in the red coat is my aunt.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The sentence makes it specific.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The woman in the red coat is my aunt.",
+    "note": "The sentence makes it specific."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A” is almost always weak: ⟦ə⟧ (a book). The strong form is only for emphasis.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“a” is almost always weak: /ə/ (a book /ə bʊk/). The strong form /eɪ/ is only for emphasis."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“a” is almost always weak: /ə/ (a book /ə bʊk/). The strong form /eɪ/ is only for emphasis."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“An” joins the next word: an apple, an hour.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“an” joins the next word: an apple /ə ˈnæpl/, an hour /ə ˈnaʊə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: An.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“an” joins the next word: an apple /ə ˈnæpl/, an hour /ə ˈnaʊə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“The”: ⟦ðə⟧ before a consonant sound (the car), ⟦ði⟧ before a vowel sound (the end). Strong form for emphasis: “THE best”.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "“the”: /ðə/ before a consonant sound (the car), /ði/ before a vowel sound (the end). Strong form /ðiː/ for emphasis: “THE best”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The. THE best.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“the”: /ðə/ before a consonant sound (the car), /ði/ before a vowel sound (the end). Strong form /ðiː/ for emphasis: “THE best”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "The /ð/ sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The. Ze. De.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The /ð/ sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Umbrella. Take an umbrella. It's raining.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "umbrella. Take an umbrella. It's raining."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Umbrella means a thing that protects you from rain.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "umbrella means a thing that protects you from rain."
+    }
+   ],
+   "ecran": {
+    "mot": "umbrella",
+    "exemple": "Take an umbrella. It's raining.",
+    "sens": "a thing that protects you from rain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hour. The film is two hours long.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hour. The film is two hours long."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hour means 60 minutes.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "hour means 60 minutes."
+    }
+   ],
+   "ecran": {
+    "mot": "hour",
+    "exemple": "The film is two hours long.",
+    "sens": "60 minutes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "University. She studies at a university in Ghent.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "university. She studies at a university in Ghent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "University means a place for higher education.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "university means a place for higher education."
+    }
+   ],
+   "ecran": {
+    "mot": "university",
+    "exemple": "She studies at a university in Ghent.",
+    "sens": "a place for higher education"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Owner. The owner of the shop is my uncle.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "owner. The owner of the shop is my uncle."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Owner means a person who owns something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "owner means a person who owns something."
+    }
+   ],
+   "ecran": {
+    "mot": "owner",
+    "exemple": "The owner of the shop is my uncle.",
+    "sens": "a person who owns something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sun. The sun is shining.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "sun. The sun is shining."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sun means the star that gives us light and heat.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "sun means the star that gives us light and heat."
+    }
+   ],
+   "ecran": {
+    "mot": "sun",
+    "exemple": "The sun is shining.",
+    "sens": "the star that gives us light and heat"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "World. It's the biggest city in the world.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "world. It's the biggest city in the world."
+    },
+    {
+     "qui": "marvette",
+     "dit": "World means the Earth and all its countries.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "world means the Earth and all its countries."
+    }
+   ],
+   "ecran": {
+    "mot": "world",
+    "exemple": "It's the biggest city in the world.",
+    "sens": "the Earth and all its countries"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Breakfast. I have breakfast at seven.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "breakfast. I have breakfast at seven."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Breakfast means the first meal of the day.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "breakfast means the first meal of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "breakfast",
+    "exemple": "I have breakfast at seven.",
+    "sens": "the first meal of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lunch. What do you eat for lunch?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "lunch. What do you eat for lunch?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lunch means the meal in the middle of the day.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "lunch means the meal in the middle of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "lunch",
+    "exemple": "What do you eat for lunch?",
+    "sens": "the meal in the middle of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dinner. We have dinner at eight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "dinner. We have dinner at eight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dinner means the main meal in the evening.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "dinner means the main meal in the evening."
+    }
+   ],
+   "ecran": {
+    "mot": "dinner",
+    "exemple": "We have dinner at eight.",
+    "sens": "the main meal in the evening"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Piano. My son plays the piano.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "piano. My son plays the piano."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Piano means a big musical instrument with black and white keys.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "piano means a big musical instrument with black and white keys."
+    }
+   ],
+   "ecran": {
+    "mot": "piano",
+    "exemple": "My son plays the piano.",
+    "sens": "a big musical instrument with black and white keys"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I like the dogs.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I like dogs.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "General idea in the plural: no article.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I like the dogs.",
+    "juste": "I like dogs.",
+    "pourquoi": "General idea in the plural: no article.",
+    "aide_fr": "Généralité au pluriel : pas d'article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The life is beautiful.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Life is beautiful.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uncountable in general: no article.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "The life is beautiful.",
+    "juste": "Life is beautiful.",
+    "pourquoi": "Uncountable in general: no article.",
+    "aide_fr": "Indénombrable en général : pas d'article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is doctor.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She's a doctor.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A job in the singular: a or an is necessary.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "A job in the singular: a / an is necessary."
+    }
+   ],
+   "ecran": {
+    "faux": "She is doctor.",
+    "juste": "She's a doctor.",
+    "pourquoi": "A job in the singular: a / an is necessary.",
+    "aide_fr": "Métier au singulier : a / an obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A hour",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "a hour"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: an hour.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Silent h: vowel sound, so an.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Silent h: vowel sound → an."
+    }
+   ],
+   "ecran": {
+    "faux": "a hour",
+    "juste": "an hour",
+    "pourquoi": "Silent h: vowel sound → an.",
+    "aide_fr": "Le h est muet : son voyelle → an."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "An university",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "an university"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a university.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“University” starts with the sound ⟦j⟧, so a.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“university” starts with the sound /j/ → a."
+    }
+   ],
+   "ecran": {
+    "faux": "an university",
+    "juste": "a university",
+    "pourquoi": "“university” starts with the sound /j/ → a.",
+    "aide_fr": "« university » commence par le son /j/ → a."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two friends look for a restaurant in the evening in Brussels.",
+   "personnages": {
+    "Yanis": "voisin-cles-pied",
+    "Laura": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Yanis",
+     "dit": "I'm hungry. Is there a good restaurant near here?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "a: any good restaurant."
+    },
+    {
+     "qui": "Laura",
+     "dit": "Yes, there's an Italian restaurant and a Cameroonian restaurant on the next street.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "an before the vowel sound of Italian."
+    },
+    {
+     "qui": "Yanis",
+     "dit": "I love Cameroonian food! Is the Cameroonian restaurant expensive?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "food in general: no article; then the (second mention)."
+    },
+    {
+     "qui": "Laura",
+     "dit": "No, it isn't. And the owner is very friendly. She's a chef from Douala.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "a + job."
+    },
+    {
+     "qui": "Yanis",
+     "dit": "Great. What time does it close?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A timetable question."
+    },
+    {
+     "qui": "Laura",
+     "dit": "At eleven. We've got an hour and a half.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "an hour: silent h."
+    },
+    {
+     "qui": "Yanis",
+     "dit": "Perfect. I usually have dinner at home, so this is a nice change!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "No article: dinner, at home."
+    },
+    {
+     "qui": "Laura",
+     "dit": "Let's go by tram. The stop is just there.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "by tram: no article; the stop: clear in the situation."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Yanis": "voisin-cles-pied",
+    "Laura": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Yanis",
+     "dit": "I'm hungry. Is there a good restaurant near here?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Laura",
+     "dit": "Yes, there's an Italian restaurant and a Cameroonian restaurant on the next street.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Yanis",
+     "dit": "I love Cameroonian food! Is the Cameroonian restaurant expensive?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Laura",
+     "dit": "No, it isn't. And the owner is very friendly. She's a chef from Douala.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a or an.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a or an.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "… orange",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “an”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ orange",
+    "reponse": "an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a or an.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… hour",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “an”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ hour",
+    "reponse": "an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a or an.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… university",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ university",
+    "reponse": "a",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a, an, the or Ø (no article).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "My father is … architect.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “an”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My father is ___ architect.",
+    "reponse": "an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got a sister and a brother. … sister lives in Lille.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've got a sister and a brother. ___ sister lives in Lille.",
+    "reponse": "The",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… moon is very bright tonight.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ moon is very bright tonight.",
+    "reponse": "The",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A plus consonant sound, an plus vowel sound: a university, an hour.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "a + consonant sound, an + vowel sound: a university, an hour."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A or an: one of many, first mention, job (She's a nurse), frequency (twice a week).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "a / an: one of many, first mention, job (She's a nurse), frequency (twice a week)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The: already known, made specific, unique, instruments (play the piano).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "the: already known, made specific, unique, instruments (play the piano)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No article for general ideas: I like cats, Life is short, Coffee is good.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "a + consonant sound, an + vowel sound: a university, an hour.",
+     "a / an: one of many, first mention, job (She's a nurse), frequency (twice a week).",
+     "the: already known, made specific, unique, instruments (play the piano).",
+     "No article for general ideas: I like cats, Life is short, Coffee is good."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-011/"
+}

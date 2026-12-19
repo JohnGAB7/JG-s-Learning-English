@@ -1,0 +1,1261 @@
+{
+ "id": "a1-020",
+ "niveau": "A1",
+ "numero": 20,
+ "titre": "Numbers from 20 to 1,000",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 629.0,
+ "personnages_secondaires": {
+  "Agent": "responsable-pied",
+  "Client": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In an estate agent's office in Liège, a client asks about a flat.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Fourty",
+     "pose": "inquiete",
+     "duree": 0.4,
+     "ecrit": "fourty",
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Numbers from 20 to 1,000.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: forty.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Numbers from 20 to 1,000",
+    "niveau": "A1",
+    "numero": 20
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The tens end in -ty. Like the -teen numbers, some change: twenty (2), thirty (3), forty (4), fifty (5), eighty (8, only one t).",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Twenty, thirty, forty, fifty…, twenty-one (hyphen), two hundred and fifty (UK), a thousand, 1,000 (comma), 2.5 means two point five.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Look at the board. twenty, thirty, forty, fifty… · twenty-one (hyphen) · two hundred and fifty (UK) · a thousand · 1,000 (comma) · 2.5 = two point five."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "twenty, thirty, forty, fifty… · twenty-one (hyphen) · two hundred and fifty (UK) · a thousand · 1,000 (comma) · 2.5 = two point five",
+    "titre": "The tens",
+    "aide_fr": "Les dizaines"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Thir-, like thirteen. No u. Fif-, like fifteen.",
+     "pose": "montre",
+     "duree": 3.4,
+     "ecrit": " thir-, like thirteen. no u. fif-, like fifteen. "
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Digit",
+     "Word",
+     "Sound",
+     "Trap"
+    ],
+    "lignes": [
+     [
+      "20",
+      "twenty",
+      "/ˈtwenti/",
+      ""
+     ],
+     [
+      "30",
+      "thirty",
+      "/ˈθɜːti/",
+      "thir-, like thirteen"
+     ],
+     [
+      "40",
+      "forty",
+      "/ˈfɔːti/",
+      "no u"
+     ],
+     [
+      "50",
+      "fifty",
+      "/ˈfɪfti/",
+      "fif-, like fifteen"
+     ],
+     [
+      "60",
+      "sixty",
+      "/ˈsɪksti/",
+      ""
+     ],
+     [
+      "70",
+      "seventy",
+      "/ˈsevnti/",
+      ""
+     ],
+     [
+      "80",
+      "eighty",
+      "/ˈeɪti/",
+      "only one t"
+     ],
+     [
+      "90",
+      "ninety",
+      "/ˈnaɪnti/",
+      "keeps the e of nine"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "From 21 to 99, write the ten, a hyphen, then the unit: twenty-one, thirty-five, sixty-eight, ninety-nine. Never use “and” between the ten and the unit.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "-teen or -ty? When you speak, -teen numbers are stressed at the end (fifTEEN), and -ty numbers at the start (FIFty). The t in -ty is also lighter, and in American English it often sounds like a quick d ( ⟦ˈfɪfdi⟧). To be sure, you can say the digits: “one-five or five-oh?”.",
+     "pose": "explique",
+     "duree": 21.9,
+     "ecrit": "-teen or -ty? When you speak, -teen numbers are stressed at the end (fifTEEN), and -ty numbers at the start (FIFty). The t in -ty is also lighter, and in American English it often sounds like a quick d (/ˈfɪfdi/). To be sure, you can say the digits: “one-five or five-oh?”."
+    }
+   ],
+   "ecran": {
+    "titre": "Compound numbers: the hyphen",
+    "tableau": {
+     "entetes": [
+      "-teen (stress at the end)",
+      "-ty (stress at the start)"
+     ],
+     "lignes": [
+      [
+       "13 thirTEEN /θɜːˈtiːn/",
+       "30 THIRty /ˈθɜːti/"
+      ],
+      [
+       "14 fourTEEN /fɔːˈtiːn/",
+       "40 FORty /ˈfɔːti/"
+      ],
+      [
+       "15 fifTEEN /fɪfˈtiːn/",
+       "50 FIFty /ˈfɪfti/"
+      ],
+      [
+       "16 sixTEEN",
+       "60 SIXty"
+      ],
+      [
+       "18 eighTEEN",
+       "80 EIGHty"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "100 is “a hundred” or “one hundred” (more exact). After a number, “hundred” never takes -s: two hundred, five hundred (never “five hundreds”). The -s appears only in “hundreds of” (a very large number of): hundreds of people.",
+     "pose": "explique",
+     "duree": 16.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In British English, put “and” between the hundreds and the rest: 250 means two hundred and fifty; 105 means a hundred and five. In American English, “and” is often left out: two hundred fifty.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "In British English, put “and” between the hundreds and the rest: 250 = two hundred and fifty; 105 = a hundred and five. In American English, “and” is often left out: two hundred fifty."
+    }
+   ],
+   "ecran": {
+    "titre": "Hundreds and a thousand",
+    "tableau": {
+     "entetes": [
+      "Digit",
+      "British English",
+      "American English"
+     ],
+     "lignes": [
+      [
+       "100",
+       "a / one hundred",
+       "a / one hundred"
+      ],
+      [
+       "101",
+       "a hundred and one",
+       "one hundred (and) one"
+      ],
+      [
+       "250",
+       "two hundred and fifty",
+       "two hundred fifty"
+      ],
+      [
+       "999",
+       "nine hundred and ninety-nine",
+       "nine hundred ninety-nine"
+      ],
+      [
+       "1,000",
+       "a / one thousand",
+       "a / one thousand"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, a comma separates thousands: 1,000, 2,500. Some languages write 1 000 or 1.000. English uses a point for decimals: 2.5, said “two point five”. After the point, say each digit: 3.75 means three point seven five.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "In English, a comma separates thousands: 1,000, 2,500. Some languages write 1 000 or 1.000. English uses a point for decimals: 2.5, said “two point five”. After the point, say each digit: 3.75 = three point seven five."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Prices: £4.50 is “four pounds fifty”; €19.99 is “nineteen euros ninety-nine”; $1.20 is “a dollar twenty”. The symbol is written before the number, but said after it.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Comma and point",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Years up to 1999 are said in two pairs: 1985 means nineteen eighty-five; 1906 means nineteen oh six. Years 2000 to 2009 are “two thousand (and) plus number”: 2005 means two thousand and five (UK) or two thousand five (US). From 2010, people mostly use pairs: 2026 means twenty twenty-six (you also hear “two thousand and twenty-six”).",
+     "pose": "explique",
+     "duree": 24.4,
+     "ecrit": "Years up to 1999 are said in two pairs: 1985 = nineteen eighty-five; 1906 = nineteen oh six. Years 2000 to 2009 are “two thousand (and) + number”: 2005 = two thousand and five (UK) / two thousand five (US). From 2010, people mostly use pairs: 2026 = twenty twenty-six (you also hear “two thousand and twenty-six”)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For ages and quantities up to 1,000, use the rules above: She's ninety-one. Full dates with ordinal numbers are in lesson 22.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Years, as a bonus",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My father is sixty-two.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "My father is sixty-two.",
+    "note": "Age."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There are thirty-one days in May.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A hyphen, no and.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "There are thirty-one days in May.",
+    "note": "A hyphen, no and."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It costs forty-five euros.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Forty: no u.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "forty: no u."
+    }
+   ],
+   "ecran": {
+    "phrase": "It costs forty-five euros.",
+    "note": "forty: no u."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The hotel has three hundred rooms.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "No -s on hundred.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The hotel has three hundred rooms.",
+    "note": "No -s on hundred."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are hundreds of birds on the lake.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hundreds of means a very large number of.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "hundreds of = a very large number of."
+    }
+   ],
+   "ecran": {
+    "phrase": "There are hundreds of birds on the lake.",
+    "note": "hundreds of = a very large number of."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's more than a thousand kilometres from Paris to Rome.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "It's for a distance.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It's more than a thousand kilometres from Paris to Rome.",
+    "note": "It's for a distance."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ty is stressed at the start (FORty), -teen at the end (fourTEEN). This is how people hear the difference.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "-ty is stressed at the start (FORty /ˈfɔːti/), -teen at the end (fourTEEN /fɔːˈtiːn/). This is how people hear the difference."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "-ty is stressed at the start (FORty /ˈfɔːti/), -teen at the end (fourTEEN /fɔːˈtiːn/). This is how people hear the difference."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “two hundred and fifty”, “and” is very weak: ⟦ən⟧, so.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "In “two hundred and fifty”, “and” is very weak: /ən/ → /tuː ˈhʌndrəd ən ˈfɪfti/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Two hundred and fifty. And.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “two hundred and fifty”, “and” is very weak: /ən/ → /tuː ˈhʌndrəd ən ˈfɪfti/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Hundred”: two syllables, breathed h. “Thousand” starts with (tongue between the teeth, breathe out).",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“hundred” /ˈhʌndrəd/: two syllables, breathed h. “thousand” /ˈθaʊznd/ starts with /θ/ (tongue between the teeth, breathe out)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Hundred. Thousand.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“hundred” /ˈhʌndrəd/: two syllables, breathed h. “thousand” /ˈθaʊznd/ starts with /θ/ (tongue between the teeth, breathe out)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In American English, a t between two vowels often becomes a quick d: thirty, forty; “twenty” often sounds like ⟦ˈtweni⟧.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "In American English, a t between two vowels often becomes a quick d: thirty /ˈθɝːdi/, forty /ˈfɔːrdi/; “twenty” often sounds like /ˈtweni/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Twenty.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In American English, a t between two vowels often becomes a quick d: thirty /ˈθɝːdi/, forty /ˈfɔːrdi/; “twenty” often sounds like /ˈtweni/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hundred. There are a hundred people here.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hundred. There are a hundred people here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hundred means the number 100.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hundred means the number 100."
+    }
+   ],
+   "ecran": {
+    "mot": "hundred",
+    "exemple": "There are a hundred people here.",
+    "sens": "the number 100"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Thousand. It costs a thousand euros.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "thousand. It costs a thousand euros."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Thousand means the number 1,000.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "thousand means the number 1,000."
+    }
+   ],
+   "ecran": {
+    "mot": "thousand",
+    "exemple": "It costs a thousand euros.",
+    "sens": "the number 1,000"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Price. What's the price of this bike?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "price. What's the price of this bike?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Price means how much money something costs.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "price means how much money something costs."
+    }
+   ],
+   "ecran": {
+    "mot": "price",
+    "exemple": "What's the price of this bike?",
+    "sens": "how much money something costs"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cost. How much does it cost?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cost. How much does it cost?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cost means have a price.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "cost means have a price."
+    }
+   ],
+   "ecran": {
+    "mot": "cost",
+    "exemple": "How much does it cost?",
+    "sens": "have a price"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rent. The rent is six hundred euros a month.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "rent. The rent is six hundred euros a month."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rent means money you pay to live in a place.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "rent means money you pay to live in a place."
+    }
+   ],
+   "ecran": {
+    "mot": "rent",
+    "exemple": "The rent is six hundred euros a month.",
+    "sens": "money you pay to live in a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "About. It's about fifty kilometres.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "about. It's about fifty kilometres."
+    },
+    {
+     "qui": "marvette",
+     "dit": "About means not exactly; approximately.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "about means not exactly; approximately."
+    }
+   ],
+   "ecran": {
+    "mot": "about",
+    "exemple": "It's about fifty kilometres.",
+    "sens": "not exactly; approximately"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Total. The total is ninety-five euros.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "total. The total is ninety-five euros."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Total means the number when you add everything.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "total means the number when you add everything."
+    }
+   ],
+   "ecran": {
+    "mot": "total",
+    "exemple": "The total is ninety-five euros.",
+    "sens": "the number when you add everything"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Kilometre. It's thirty kilometres from here.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "kilometre. It's thirty kilometres from here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Kilometre means 1,000 metres (US: kilometer).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "kilometre means 1,000 metres (US: kilometer)."
+    }
+   ],
+   "ecran": {
+    "mot": "kilometre",
+    "exemple": "It's thirty kilometres from here.",
+    "sens": "1,000 metres (US: kilometer)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Metre. The room is five metres long.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "metre. The room is five metres long."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Metre means a unit of length, 100 centimetres (US: meter).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "metre means a unit of length, 100 centimetres (US: meter)."
+    }
+   ],
+   "ecran": {
+    "mot": "metre",
+    "exemple": "The room is five metres long.",
+    "sens": "a unit of length, 100 centimetres (US: meter)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point. Two point five.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "point. Two point five."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point means the sign (.) in a decimal number.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "point means the sign (.) in a decimal number."
+    }
+   ],
+   "ecran": {
+    "mot": "point",
+    "exemple": "Two point five.",
+    "sens": "the sign (.) in a decimal number"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Fourty",
+     "pose": "explique",
+     "duree": 0.4,
+     "ecrit": "fourty"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: forty.",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "40 has no u.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "fourty",
+    "juste": "forty",
+    "pourquoi": "40 has no u.",
+    "aide_fr": "40 s'écrit sans u."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Twenty one",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "twenty one"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: twenty-one.",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A hyphen between the ten and the unit.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "twenty one",
+    "juste": "twenty-one",
+    "pourquoi": "A hyphen between the ten and the unit.",
+    "aide_fr": "Trait d'union entre la dizaine et l'unité."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Twenty and one",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "twenty and one"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: twenty-one.",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “and” between the ten and the unit.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "twenty and one",
+    "juste": "twenty-one",
+    "pourquoi": "No “and” between the ten and the unit.",
+    "aide_fr": "Pas de « and » entre la dizaine et l'unité."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Three hundreds euros",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "three hundreds euros"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: three hundred euros.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No -s on hundred after a number.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "three hundreds euros",
+    "juste": "three hundred euros",
+    "pourquoi": "No -s on hundred after a number.",
+    "aide_fr": "Pas de -s à hundred après un nombre."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Two thousands",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "two thousands"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: two thousand.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No -s on thousand after a number.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "two thousands",
+    "juste": "two thousand",
+    "pourquoi": "No -s on thousand after a number.",
+    "aide_fr": "Pas de -s à thousand après un nombre."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In an estate agent's office in Liège, a client asks about a flat.",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Client": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Agent",
+     "dit": "This flat is on the fourth floor. It's eighty-five square metres.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "eighty-five: hyphen."
+    },
+    {
+     "qui": "Client",
+     "dit": "Sorry, eighty-five or ninety-five?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Checking a number."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Eighty-five: eight, five.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Saying the digits."
+    },
+    {
+     "qui": "Client",
+     "dit": "OK. And how much is the rent?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A question about price."
+    },
+    {
+     "qui": "Agent",
+     "dit": "It's seven hundred and fifty euros a month, plus sixty euros for charges.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "British “and” after hundred."
+    },
+    {
+     "qui": "Client",
+     "dit": "So, eight hundred and ten euros in total. Is the building old?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A sum."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Yes, it's from 1930: nineteen thirty. But the kitchen is new.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A year in two pairs."
+    },
+    {
+     "qui": "Client",
+     "dit": "And how far is it from the station?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A question about distance."
+    },
+    {
+     "qui": "Agent",
+     "dit": "About nine hundred metres. Fifteen minutes on foot, or five by bus.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "about = approximately."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Client": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Agent",
+     "dit": "This flat is on the fourth floor. It's eighty-five square metres.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Client",
+     "dit": "Sorry, eighty-five or ninety-five?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Agent",
+     "dit": "Eighty-five: eight, five.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    },
+    {
+     "qui": "Client",
+     "dit": "OK. And how much is the rent?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the number in letters.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "40",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “forty”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "40",
+    "reponse": "forty",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "73",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “seventy-three”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "73",
+    "reponse": "seventy-three",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in letters.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "98",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ninety-eight”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "98",
+    "reponse": "ninety-eight",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the number in digits. The capital letters show the stressed syllable.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "FifTEEN",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "fifTEEN",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “15”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "fifTEEN",
+    "reponse": "15",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "FIFty",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “50”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "FIFty",
+    "reponse": "50",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "EighTEEN",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "eighTEEN",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “18”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "eighTEEN",
+    "reponse": "18",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Twenty, thirty, forty (no u), fifty, sixty, seventy, eighty, ninety.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "twenty, thirty, forty (no u), fifty, sixty, seventy, eighty, ninety."
+    },
+    {
+     "qui": "marvette",
+     "dit": "21–99: hyphen, no and (twenty-one); hundreds: two hundred and fifty (UK).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hundred and thousand have no -s after a number; but hundreds of or thousands of.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "hundred and thousand have no -s after a number; but hundreds of / thousands of."
+    },
+    {
+     "qui": "marvette",
+     "dit": "1,000 (comma for thousands); 2.5 means two point five (point for decimals).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "1,000 (comma for thousands); 2.5 = two point five (point for decimals)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "twenty, thirty, forty (no u), fifty, sixty, seventy, eighty, ninety.",
+     "21–99: hyphen, no and (twenty-one); hundreds: two hundred and fifty (UK).",
+     "hundred and thousand have no -s after a number; but hundreds of / thousands of.",
+     "1,000 (comma for thousands); 2.5 = two point five (point for decimals)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-020/"
+}
