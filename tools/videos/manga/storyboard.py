@@ -61,6 +61,8 @@ def spoken(text: str) -> str:
             return " " + IPA_SAID[k] if k in IPA_SAID else f" ⟦{m.group(1)}⟧"   # the engine voices ⟦…⟧ as phonemes
         return ""
     t = IPA.sub(ipa, text).replace("≈", "sounds like")
+    t = re.sub(r"\b(?:sounds like|is pronounced|is)\s+⟦[^⟧]*⟧\s*[,:]?\s*(?:like|rhymes with)\s+", "rhymes with ", t)
+    t = re.sub(r"\b(?:sounds like|is pronounced|is)\s+⟦[^⟧]*⟧\s*[,:]\s*the word\s+", "sounds like the word ", t)
     t = t.replace("[", "").replace("]", "")
     t = re.sub(r"\s*→\s*", ", so ", t)
     t = re.sub(r"\s*=\s*", " means ", t)
@@ -74,6 +76,28 @@ def spoken(text: str) -> str:
     t = re.sub(r"\s*…\s*\?", "?", t)
     t = re.sub(r"([.!?]\s+[“\"‘]?)([a-z])", lambda m: m.group(1) + m.group(2).upper(), t)
     return re.sub(r"\s{2,}", " ", t).strip()
+
+
+def model_words(tip: str) -> list[str]:
+    """Words John says again, slowly, before the repeat pause (principal's review, 2026-12-14): the quoted words
+    of the tip, else the short list after the last colon (worked, stopped, watched)."""
+    clean = re.sub(r"/[^/]*/", "", tip)
+    out = [q.strip(" .,") for q in re.findall(r"[“\"]([^”\"]{1,30})[”\"]", clean)]
+    if not out and ":" in clean:
+        tail = clean.rsplit(":", 1)[1]
+        tail = re.sub(r"\([^)]*\)", "", tail).split(".")[0]
+        out = [w.strip() for w in re.split(r",| or | and ", tail) if 0 < len(w.split()) <= 3]
+        if any(re.match(r"(?i)(only|after|before|in|on|at|with|when|if)\b", w) or len(w) < 2 for w in out):
+            out = []
+    seen, res = set(), []
+    for w in out:
+        k = w.lower()
+        if re.search(r"[a-z][A-Z]|[A-Z]{2}[a-z]", w):      # stress in capitals (WORking, caNAdian): plain for the voice
+            w = w.lower()
+        if w and k not in seen and not re.search(r"[ɐ-ʯθðŋəː/|…]", w) and not re.match(r"(?i)(-|a short|a long)", w):
+            seen.add(k)
+            res.append(w[:1].upper() + w[1:])
+    return res[:5]
 
 
 def bare(x: str) -> str:
@@ -129,6 +153,17 @@ def cast_sprites(names) -> dict:
     return out
 
 
+def end_page() -> dict:
+    """Last page (JG, 2026-12-14): no link in the video. A question for the comments, where to find more
+    (full lesson, audio, exercises: link in the description), like, share, subscribe, then the signature."""
+    return {"type": "fin", "lignes": [
+        line("john", "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.", "explique"),
+        line("marvette", "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.", "presente"),
+        line("john", "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.", "pouce"),
+        line("marvette", SIGNATURE, "salue"),
+    ], "ecran": {"logo": True}}
+
+
 def examples(en: dict) -> list[list[str]]:
     out = []
     for s in en["sections"]:
@@ -137,7 +172,7 @@ def examples(en: dict) -> list[list[str]]:
         for s in en["sections"]:
             for row in s.get("tableau", {}).get("lignes", []):
                 out.append([row[-1], ""])
-    return out[:3]
+    return out[:6]
 
 
 def build(lid: str) -> dict:
@@ -178,24 +213,26 @@ def build(lid: str) -> dict:
             ls.append(line("john", sec["note"], "reflechi"))
         pages.append({"type": "partie", "lignes": ls, "ecran": {"titre": sec["titre"], "tableau": sec.get("tableau")}})
 
-    # 4. Three worked examples in context, one per panel, two voices
+    # 4. Up to six worked examples in context, one per panel, two voices (JG, 2026-12-14: longer, more examples)
     for i, (ex, note) in enumerate(examples(en)):
         who = "marvette" if i % 2 else "john"
         pages.append({"type": "exemple", "lignes": [line(who, ex, "explique")] + ([line("john" if who == "marvette" else "marvette", note, "presente")] if note else []),
                       "ecran": {"phrase": ex, "note": note}})
 
     # 5. Pronunciation: listen, then a pause so the viewer repeats too
-    for tip in en.get("prononciation", [])[:3]:
-        pages.append({"type": "prononciation", "lignes": [line("marvette", tip, "ecoute"), line("john", "Your turn. Repeat after me.", "explique", pause=3)],
+    for tip in en.get("prononciation", [])[:4]:
+        models = model_words(tip)
+        rep = "Your turn. Repeat after me: " + ". ".join(models) + "." if models else "Your turn. Repeat after me."
+        pages.append({"type": "prononciation", "lignes": [line("marvette", tip, "ecoute"), line("john", rep, "explique", pause=4)],
                       "ecran": {"conseil": tip}})
 
-    # 5b. Words of the lesson, in context (five words)
-    for w, ex, meaning in en.get("mots", [])[:5]:
+    # 5b. Words of the lesson, in context (all of them, up to ten)
+    for w, ex, meaning in en.get("mots", [])[:10]:
         pages.append({"type": "mot", "lignes": [line("john", f"{w}. {ex}", "explique"), line("marvette", f"{w} means {meaning}.", "presente")],
                       "ecran": {"mot": w, "exemple": ex, "sens": meaning}})
 
     # 6. Frequent mistakes: wrong sentence, OOPS! stamp, correction right below (never the mistake alone)
-    for (wrong, right, why), fr_err in zip(en["erreurs"][:3], fr["erreurs"][:3]):
+    for (wrong, right, why), fr_err in zip(en["erreurs"][:5], fr["erreurs"][:5]):
         pages.append({"type": "erreur", "lignes": [
             line("apprenante", wrong, "explique"),
             line("john", f"Oops! Say: {sentence(right)}", "montre", tampon="OOPS!"),
@@ -209,23 +246,19 @@ def build(lid: str) -> dict:
         pages.append({"type": "shadowing", "personnages": cast_sprites(cast), "lignes": [line("marvette", "Now listen again and say each line with them.", "ecoute")]
                       + [line(n, t, "neutre", pause=round(secs(t) + 1, 1)) for n, t, _ in dlg["lignes"][:4]]})
 
-    # 8. Your turn: two or three questions with a countdown, then the answer; full exercises on the site
-    ex0 = en["exercices"][0]
-    for k, (q, a) in enumerate(ex0["items"][:3]):
-        ask = ([line("marvette", f"Your turn. {sentence(ex0['consigne'])}", "presente")] if k == 0 else []) + \
-              [line("john", q.replace("___", "…"), "reflechi", pause=5)]
-        pages.append({"type": "a-toi", "consigne": ex0["consigne"], "lignes": ask + [line("marvette", f"The answer is “{bare(a)}”.", "pouce")],
-            "ecran": {"question": q, "reponse": a, "compte_a_rebours": 5}})
+    # 8. Your turn: two exercises of the lesson, three questions each, a countdown, then the answer
+    #    (no homework in the video: the other exercises stay on the site)
+    for exo in [x for x in en["exercices"] if len(x.get("items", [])) >= 2][:2]:
+        for k, (q, a) in enumerate(exo["items"][:3]):
+            ask = ([line("marvette", f"Your turn. {sentence(exo['consigne'])}", "presente")] if k == 0 else []) + \
+                  [line("john", q.replace("___", "…"), "reflechi", pause=5)]
+            pages.append({"type": "a-toi", "consigne": exo["consigne"], "lignes": ask + [line("marvette", f"The answer is “{bare(a)}”.", "pouce")],
+                "ecran": {"question": q, "reponse": a, "compte_a_rebours": 5}})
 
     # 9. Summary, question to the audience, call to action, signature and logo
     pages.append({"type": "a-retenir", "lignes": [line("marvette", t, "presente") for t in en["a_retenir"][:4]],
                   "ecran": {"bandeau": "REMEMBER", "points": en["a_retenir"][:4]}})
-    pages.append({"type": "fin", "lignes": [
-        line("john", f"Your turn: write one sentence with today's rule in the comments. We read your comments.", "explique"),
-        line("marvette", "The full exercises and a small homework are on the website. The link is in the description.", "presente"),
-        line("john", "If this helped you, like the video, share it and subscribe for the next lesson.", "pouce"),
-        line("marvette", SIGNATURE, "salue"),
-    ], "ecran": {"lien": url, "logo": True}})
+    pages.append(end_page())
 
     total = round(sum(l["duree"] + l.get("pause", 0) for p in pages for l in p["lignes"]) + 3 * len(pages), 0)
     short = [p for p in pages if p["type"] in ("accroche", "regle")] + [next(p for p in pages if p["type"] == "erreur")] + \
