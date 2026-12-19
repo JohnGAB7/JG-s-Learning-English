@@ -1,0 +1,888 @@
+{
+ "id": "a2-081",
+ "niveau": "A2",
+ "numero": 81,
+ "titre": "At the doctor’s",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 507.0,
+ "personnages_secondaires": {
+  "Doctor": "infirmiere-pied",
+  "Kofi": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Kofi, a Ghanaian student in Bristol, goes to see a GP because he doesn’t feel well.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have mal at the head.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: At the doctor’s.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I’ve got a headache.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "At the doctor’s",
+    "niveau": "A2",
+    "numero": 81
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "On the phone: “I’d like to make an appointment with Dr Patel, please.” (for a doctor, always “an appointment”, never “a rendez-vous”). They may ask: “Is it urgent?” or “Can you come in at ten tomorrow?”",
+     "pose": "presente",
+     "duree": 15.4,
+     "ecrit": "On the phone: “I’d like to make an appointment with Dr Patel, please.” (for a doctor, always “an appointment”, never “a rendez-vous”). They may ask: “Is it urgent?” / “Can you come in at ten tomorrow?”"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I’ve got a headache or a sore throat or a cold., My back hurts., I feel sick or dizzy., I’ve had it for three days., You should rest.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Look at the board. I’ve got a headache / a sore throat / a cold. · My back hurts. · I feel sick / dizzy. · I’ve had it for three days. · You should rest."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I’ve got a headache / a sore throat / a cold. · My back hurts. · I feel sick / dizzy. · I’ve had it for three days. · You should rest.",
+    "titre": "Making an appointment",
+    "aide_fr": "Prendre rendez-vous"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I’ve got a plus -ache. I’ve got a plus -ache. I’ve got a sore plus body part. My plus body part plus hurts. Plural: hurt.",
+     "pose": "montre",
+     "duree": 10.7,
+     "ecrit": "I’ve got a + -ache. I’ve got a + -ache. I’ve got a sore + body part. My + body part + hurts. plural: hurt."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Situation",
+     "English",
+     "Structure"
+    ],
+    "lignes": [
+     [
+      "pain in your head",
+      "I’ve got a headache.",
+      "I’ve got a + -ache"
+     ],
+     [
+      "pain in your stomach",
+      "I’ve got a stomach ache.",
+      "I’ve got a + -ache"
+     ],
+     [
+      "pain in your throat",
+      "I’ve got a sore throat.",
+      "I’ve got a sore + body part"
+     ],
+     [
+      "pain in your knee",
+      "My knee hurts.",
+      "My + body part + hurts"
+     ],
+     [
+      "pain in your feet",
+      "My feet hurt.",
+      "plural: hurt"
+     ],
+     [
+      "pain when you cough",
+      "It hurts when I cough.",
+      "It hurts when…"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three main structures. 1) “I’ve got a plus -ache word”: “I’ve got a headache”, “a stomach ache”, “a backache”, “earache”, “toothache” (in the UK, earache and toothache often have no “a”).",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Three main structures. 1) “I’ve got a + -ache word”: “I’ve got a headache”, “a stomach ache”, “a backache”, “earache”, “toothache” (in the UK, earache and toothache often have no “a”)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "2) “My plus body part plus hurts”: “My back hurts.” “My feet hurt.” (plural, so hurt). You can also say “My leg is sore.” or “I’ve got a sore throat.”",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "2) “My + body part + hurts”: “My back hurts.” “My feet hurt.” (plural → hurt). You can also say “My leg is sore.” / “I’ve got a sore throat.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Saying where it hurts",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "English",
+      "Structure"
+     ],
+     "lignes": [
+      [
+       "pain in your head",
+       "I’ve got a headache.",
+       "I’ve got a + -ache"
+      ],
+      [
+       "pain in your stomach",
+       "I’ve got a stomach ache.",
+       "I’ve got a + -ache"
+      ],
+      [
+       "pain in your throat",
+       "I’ve got a sore throat.",
+       "I’ve got a sore + body part"
+      ],
+      [
+       "pain in your knee",
+       "My knee hurts.",
+       "My + body part + hurts"
+      ],
+      [
+       "pain in your feet",
+       "My feet hurt.",
+       "plural: hurt"
+      ],
+      [
+       "pain when you cough",
+       "It hurts when I cough.",
+       "It hurts when…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With “I’ve got”: “I’ve got a cold”, “a cough”, “a temperature or a fever” (“a temperature” is common in the UK), “the flu”, “a rash” (red spots on the skin).",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "With “I’ve got”: “I’ve got a cold”, “a cough”, “a temperature / a fever” (“a temperature” is common in the UK), “the flu”, “a rash” (red spots on the skin)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With “I feel” plus adjective: “I feel sick” (UK: you want to vomit; US: “sick” means ill in general), “I feel dizzy” (the room seems to turn), “I feel tired”, “I don’t feel well”.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "With “I feel” + adjective: “I feel sick” (UK: you want to vomit; US: “sick” = ill in general), “I feel dizzy” (the room seems to turn), “I feel tired”, “I don’t feel well”."
+    }
+   ],
+   "ecran": {
+    "titre": "Describing symptoms",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Common questions: “What’s the matter?” or “What seems to be the problem?”, “How long have you had it?”, “Are you taking any medicine?”, “Are you allergic to anything?”",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Common questions: “What’s the matter?” / “What seems to be the problem?”, “How long have you had it?”, “Are you taking any medicine?”, “Are you allergic to anything?”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The examination: “Can you open your mouth?”, “I’m going to take your temperature or your blood pressure.”",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "The examination: “Can you open your mouth?”, “I’m going to take your temperature / your blood pressure.”"
+    }
+   ],
+   "ecran": {
+    "titre": "The doctor’s questions and advice",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The shop: “the chemist’s” or “the pharmacy” (UK), “the drugstore” or “the pharmacy” (US). The person: “the pharmacist” (or “the chemist” in the UK).",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Useful phrases: “Have you got anything for a cough?”, “I’ve got a prescription from my doctor.”, “How often should I take it?”",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "To wish someone a quick recovery: “Get well soon!” or “I hope you feel better soon.”",
+     "pose": "reflechi",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "At the pharmacy",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I’d like to make an appointment with the doctor, please. — Is tomorrow morning OK?",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Booking by phone.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I’d like to make an appointment with the doctor, please. — Is tomorrow morning OK?",
+    "note": "Booking by phone."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I need to see a dentist. I’ve got terrible toothache.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Toothache means pain in a tooth.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "toothache = pain in a tooth."
+    }
+   ],
+   "ecran": {
+    "phrase": "I need to see a dentist. I’ve got terrible toothache.",
+    "note": "toothache = pain in a tooth."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If it’s an emergency, call 999 in the UK or 911 in the US.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Emergency numbers.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "If it’s an emergency, call 999 in the UK or 911 in the US.",
+    "note": "Emergency numbers."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Ache” sounds like “make”: headache, stomach ache.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "“ache” /eɪk/ sounds like “make”: headache /ˈhedeɪk/, stomach ache /ˈstʌmək eɪk/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“ache” /eɪk/ sounds like “make”: headache /ˈhedeɪk/, stomach ache /ˈstʌmək eɪk/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Stomach”: the ch is k, “STUM-uk”.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“stomach” /ˈstʌmək/: the ch is /k/, “STUM-uk”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“stomach” /ˈstʌmək/: the ch is /k/, “STUM-uk”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Cough”: the gh is f, “koff”.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“cough” /kɒf/: the gh is /f/, “koff”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“cough” /kɒf/: the gh is /f/, “koff”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Appointment. I’ve got an appointment at half past nine.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "appointment. I’ve got an appointment at half past nine."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Appointment means a fixed time to see a doctor or someone at work.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "appointment means a fixed time to see a doctor or someone at work."
+    }
+   ],
+   "ecran": {
+    "mot": "appointment",
+    "exemple": "I’ve got an appointment at half past nine.",
+    "sens": "a fixed time to see a doctor or someone at work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Headache. I’ve got a terrible headache.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "headache. I’ve got a terrible headache."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Headache means a pain in your head.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "headache means a pain in your head."
+    }
+   ],
+   "ecran": {
+    "mot": "headache",
+    "exemple": "I’ve got a terrible headache.",
+    "sens": "a pain in your head"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hurt. My back hurts.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "hurt. My back hurts."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hurt means to give pain.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hurt means to give pain."
+    }
+   ],
+   "ecran": {
+    "mot": "hurt",
+    "exemple": "My back hurts.",
+    "sens": "to give pain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sore. I’ve got a sore throat.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "sore. I’ve got a sore throat."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sore means painful, often red.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "sore means painful, often red."
+    }
+   ],
+   "ecran": {
+    "mot": "sore",
+    "exemple": "I’ve got a sore throat.",
+    "sens": "painful, often red"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cough. He’s had a cough for a week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "cough. He’s had a cough for a week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cough means the noise you make to push air out of your throat.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "cough means the noise you make to push air out of your throat."
+    }
+   ],
+   "ecran": {
+    "mot": "cough",
+    "exemple": "He’s had a cough for a week.",
+    "sens": "the noise you make to push air out of your throat"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have mal at the head.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I’ve got a headache.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pain in your head means a headache.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Pain in your head = a headache."
+    }
+   ],
+   "ecran": {
+    "faux": "I have mal at the head.",
+    "juste": "I’ve got a headache.",
+    "pourquoi": "Pain in your head = a headache.",
+    "aide_fr": "Mal à la tête = a headache."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have pain at the arm.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My arm hurts.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “my” and the verb “hurt”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I have pain at the arm.",
+    "juste": "My arm hurts.",
+    "pourquoi": "Use “my” and the verb “hurt”.",
+    "aide_fr": "On emploie le possessif « my » et le verbe « hurt »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My feet hurts.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My feet hurt.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Feet” is plural: hurt without s.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“feet” is plural: hurt without s."
+    }
+   ],
+   "ecran": {
+    "faux": "My feet hurts.",
+    "juste": "My feet hurt.",
+    "pourquoi": "“feet” is plural: hurt without s.",
+    "aide_fr": "« feet » est pluriel : hurt sans s."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Kofi, a Ghanaian student in Bristol, goes to see a GP because he doesn’t feel well.",
+   "personnages": {
+    "Doctor": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Doctor",
+     "dit": "Good morning. What seems to be the problem?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A polite opening question."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "I don’t feel well. I’ve got a sore throat and a headache.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Two symptoms."
+    },
+    {
+     "qui": "Doctor",
+     "dit": "How long have you had these symptoms?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Present perfect question."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "For three days. And I’ve had a temperature since last night.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "for + period / since + starting point."
+    },
+    {
+     "qui": "Doctor",
+     "dit": "Are you allergic to anything?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "An important question."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "Yes, I’m allergic to penicillin.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "allergic to."
+    },
+    {
+     "qui": "Doctor",
+     "dit": "OK. Can you open your mouth? … It’s a throat infection. I’ll give you a prescription.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "The examination and the result."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "How often should I take the tablets?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "How often = how many times."
+    },
+    {
+     "qui": "Doctor",
+     "dit": "Three times a day, after meals. And you should stay at home for two days.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Instructions and advice."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "Thank you, doctor.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "“doctor” can be used to address the doctor."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Doctor": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Doctor",
+     "dit": "Good morning. What seems to be the problem?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Kofi",
+     "dit": "I don’t feel well. I’ve got a sore throat and a headache.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Doctor",
+     "dit": "How long have you had these symptoms?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Kofi",
+     "dit": "For three days. And I’ve had a temperature since last night.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with “I’ve got a”, “My … hurts” or “I feel”.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with “I’ve got a”, “My … hurts” or “I feel”.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "… headache.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I’ve got a headache”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "___ headache.",
+    "reponse": "I’ve got a headache.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with “I’ve got a”, “My … hurts” or “I feel”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(knee) ….",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “My knee hurts”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "(knee) ___.",
+    "reponse": "My knee hurts.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with “I’ve got a”, “My … hurts” or “I feel”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… dizzy.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I feel dizzy”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ dizzy.",
+    "reponse": "I feel dizzy.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An appointment; at the doctor’s; emergency means A&E (UK) or the ER (US).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "an appointment; at the doctor’s; emergency = A&E (UK) / the ER (US)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pain: I’ve got a headache or stomach ache or sore throat, My back hurts, It hurts when I…",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Pain: I’ve got a headache / stomach ache / sore throat · My back hurts · It hurts when I…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Symptoms: I’ve got a cold or a cough or a temperature, I feel sick or dizzy, I don’t feel well.",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "Symptoms: I’ve got a cold / a cough / a temperature · I feel sick / dizzy · I don’t feel well."
+    },
+    {
+     "qui": "marvette",
+     "dit": "How long: I’ve had a cough for three days or since Monday (present perfect).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "How long: I’ve had a cough for three days / since Monday (present perfect)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "an appointment; at the doctor’s; emergency = A&E (UK) / the ER (US).",
+     "Pain: I’ve got a headache / stomach ache / sore throat · My back hurts · It hurts when I…",
+     "Symptoms: I’ve got a cold / a cough / a temperature · I feel sick / dizzy · I don’t feel well.",
+     "How long: I’ve had a cough for three days / since Monday (present perfect)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-081/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-081/"
+}

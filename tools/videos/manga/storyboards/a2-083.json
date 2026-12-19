@@ -1,0 +1,896 @@
+{
+ "id": "a2-083",
+ "niveau": "A2",
+ "numero": 83,
+ "titre": "Work and jobs",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 518.0,
+ "personnages_secondaires": {
+  "Vanele": "infirmiere-pied",
+  "Césaire": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a wedding in Ottawa, Césaire (from Cameroon) meets Vanele, a Canadian guest.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am teacher.",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Work and jobs.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I am a teacher.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Work and jobs",
+    "niveau": "A2",
+    "numero": 83
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The natural question is “What do you do?” or “What do you do for a living?”. “What’s your job?” exists but is more direct.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. What do you do? — I’m a or an plus job., I work as a…, I work for plus company or in plus sector or at plus place., I’m responsible for…, I work full-time or part-time.",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "Look at the board. What do you do? — I’m a / an + job. · I work as a… · I work for + company / in + sector / at + place. · I’m responsible for… · I work full-time / part-time."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "What do you do? — I’m a / an + job. · I work as a… · I work for + company / in + sector / at + place. · I’m responsible for… · I work full-time / part-time.",
+    "titre": "Saying your job",
+    "aide_fr": "Dire son métier"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Looks after patients. Repairs cars. Gives legal advice. Grows food, keeps animals. Helps customers.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "looks after patients. repairs cars. gives legal advice. grows food, keeps animals. helps customers."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Job",
+     "Where?",
+     "What does he / she do?"
+    ],
+    "lignes": [
+     [
+      "a nurse",
+      "in a hospital",
+      "looks after patients"
+     ],
+     [
+      "a mechanic",
+      "in a garage",
+      "repairs cars"
+     ],
+     [
+      "a lawyer",
+      "in an office / at court",
+      "gives legal advice"
+     ],
+     [
+      "a farmer",
+      "on a farm",
+      "grows food, keeps animals"
+     ],
+     [
+      "a shop assistant (US: sales clerk)",
+      "in a shop",
+      "helps customers"
+     ],
+     [
+      "a software developer",
+      "in an office / at home",
+      "writes computer programs"
+     ],
+     [
+      "an electrician",
+      "in people’s homes",
+      "installs and repairs electrical systems"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many job words end in -er, -or, -ist or -ian: “teach, so teacher”, “act, so actor”, “science, so scientist”, “electric, so electrician”.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Many job words end in -er, -or, -ist or -ian: “teach → teacher”, “act → actor”, “science → scientist”, “electric → electrician”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Most job words are neutral in English: “a doctor”, “a teacher”, “a lawyer” are for men and women. Today people prefer “a police officer” (not policeman or policewoman), “a firefighter” (not fireman), “a flight attendant” (not steward or stewardess), and “an actor” for everyone.",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "Most job words are neutral in English: “a doctor”, “a teacher”, “a lawyer” are for men and women. Today people prefer “a police officer” (not policeman / policewoman), “a firefighter” (not fireman), “a flight attendant” (not steward / stewardess), and “an actor” for everyone."
+    }
+   ],
+   "ecran": {
+    "titre": "Common jobs",
+    "tableau": {
+     "entetes": [
+      "Job",
+      "Where?",
+      "What does he / she do?"
+     ],
+     "lignes": [
+      [
+       "a nurse",
+       "in a hospital",
+       "looks after patients"
+      ],
+      [
+       "a mechanic",
+       "in a garage",
+       "repairs cars"
+      ],
+      [
+       "a lawyer",
+       "in an office / at court",
+       "gives legal advice"
+      ],
+      [
+       "a farmer",
+       "on a farm",
+       "grows food, keeps animals"
+      ],
+      [
+       "a shop assistant (US: sales clerk)",
+       "in a shop",
+       "helps customers"
+      ],
+      [
+       "a software developer",
+       "in an office / at home",
+       "writes computer programs"
+      ],
+      [
+       "an electrician",
+       "in people’s homes",
+       "installs and repairs electrical systems"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Work for” plus company or boss: “I work for a bank.” “She works for Mr Diallo.”",
+     "pose": "explique",
+     "duree": 6.9,
+     "ecrit": "“work for” + company / boss: “I work for a bank.” “She works for Mr Diallo.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Work in” plus sector or general place: “I work in marketing or in tourism or in an office or in a hospital.” “work at” plus a specific place: “He works at the Hilton or at Brussels Airport.”",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "“work in” + sector or general place: “I work in marketing / in tourism / in an office / in a hospital.” “work at” + a specific place: “He works at the Hilton / at Brussels Airport.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Work for, in, at, on, as",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For habits, use the present simple: “I start at eight and finish at five.” “I deal with customers.” (I help and talk to them), “I’m responsible for the accounts.”, “I travel a lot for work.”",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a temporary situation, use the present continuous (lesson 9): “I’m working in Brussels this month.” “I’m training a new colleague at the moment.”",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Describing your work and hours",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vocabulary: “a job” (countable), “work” (uncountable: never “a work” for a job), “a career”, “a colleague” (a person you work with), “a boss or a manager”.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Vocabulary: “a job” (countable), “work” (uncountable: never “a work” for a job), “a career”, “a colleague” (a person you work with), “a boss / a manager”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The steps: “look for a job”, “apply for a job”, “send your CV” (US “résumé”), “have an interview”, “get the job”, “earn a salary” (money paid every year or month) or “wages” (money paid per hour or week).",
+     "pose": "explique",
+     "duree": 16.3
+    },
+    {
+     "qui": "john",
+     "dit": "Careful: “I have a lot of work” (uncountable), but “I have two jobs” (countable). And for the daily trip to work, say “commute”: “I commute to work by train.”",
+     "pose": "reflechi",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Looking for a job, changing jobs",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What do you do? — I’m an accountant.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "An before a vowel sound.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "an before a vowel sound."
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you do? — I’m an accountant.",
+    "note": "an before a vowel sound."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My sister works as a nurse in a big hospital.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Work as plus job.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "work as + job."
+    }
+   ],
+   "ecran": {
+    "phrase": "My sister works as a nurse in a big hospital.",
+    "note": "work as + job."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My father is retired. He was a taxi driver.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past job: was a…",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My father is retired. He was a taxi driver.",
+    "note": "Past job: was a…"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Engineer”: stress on the last syllable, “en-ji-NEER”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“engineer” /ˌendʒɪˈnɪə/: stress on the last syllable, “en-ji-NEER”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“engineer” /ˌendʒɪˈnɪə/: stress on the last syllable, “en-ji-NEER”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Accountant”: stress on “COUNT”.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "“accountant” /əˈkaʊntənt/: stress on “COUNT”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“accountant” /əˈkaʊntənt/: stress on “COUNT”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Colleague”: stress on the first syllable, “KOL-eeg”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“colleague” /ˈkɒliːɡ/: stress on the first syllable, “KOL-eeg”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“colleague” /ˈkɒliːɡ/: stress on the first syllable, “KOL-eeg”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Job. She’s got a new job in a bank.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "job. She’s got a new job in a bank."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Job means the regular work you are paid for.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "job means the regular work you are paid for."
+    }
+   ],
+   "ecran": {
+    "mot": "job",
+    "exemple": "She’s got a new job in a bank.",
+    "sens": "the regular work you are paid for"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Colleague. My colleagues are very friendly.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "colleague. My colleagues are very friendly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Colleague means a person you work with.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "colleague means a person you work with."
+    }
+   ],
+   "ecran": {
+    "mot": "colleague",
+    "exemple": "My colleagues are very friendly.",
+    "sens": "a person you work with"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Full-time. I work full-time, forty hours a week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "full-time. I work full-time, forty hours a week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Full-time means for all the normal working hours.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "full-time means for all the normal working hours."
+    }
+   ],
+   "ecran": {
+    "mot": "full-time",
+    "exemple": "I work full-time, forty hours a week.",
+    "sens": "for all the normal working hours"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Part-time. He’s got a part-time job at the weekend.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "part-time. He’s got a part-time job at the weekend."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Part-time means for only some of the normal working hours.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "part-time means for only some of the normal working hours."
+    }
+   ],
+   "ecran": {
+    "mot": "part-time",
+    "exemple": "He’s got a part-time job at the weekend.",
+    "sens": "for only some of the normal working hours"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shift. I’m on the night shift this week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "shift. I’m on the night shift this week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shift means a fixed period of work, e.g. At night.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "shift means a fixed period of work, e.g. at night."
+    }
+   ],
+   "ecran": {
+    "mot": "shift",
+    "exemple": "I’m on the night shift this week.",
+    "sens": "a fixed period of work, e.g. at night"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am teacher.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I am a teacher.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “a or an” before a job.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Use “a / an” before a job."
+    }
+   ],
+   "ecran": {
+    "faux": "I am teacher.",
+    "juste": "I am a teacher.",
+    "pourquoi": "Use “a / an” before a job.",
+    "aide_fr": "Article obligatoire devant un métier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What is your work?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What do you do?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The natural question about jobs.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "What is your work?",
+    "juste": "What do you do?",
+    "pourquoi": "The natural question about jobs.",
+    "aide_fr": "Question naturelle pour le métier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have found a work.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have found a job.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Work” is uncountable; use “a job”.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“work” is uncountable; use “a job”."
+    }
+   ],
+   "ecran": {
+    "faux": "I have found a work.",
+    "juste": "I have found a job.",
+    "pourquoi": "“work” is uncountable; use “a job”.",
+    "aide_fr": "« work » est indénombrable ; un emploi = a job."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a wedding in Ottawa, Césaire (from Cameroon) meets Vanele, a Canadian guest.",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Césaire": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Vanele",
+     "dit": "So, what do you do, Césaire?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The natural question."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "I’m an engineer. I work for a solar energy company.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "an + job; work for + company."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "That sounds interesting! What does your job involve?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "involve = what tasks are part of it."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "I design solar panels for schools and hospitals. I travel a lot for work.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Present simple: habits."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Do you like it?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A simple follow-up question."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Yes, I love it, but I work long hours. And you?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "long hours = many hours."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "I’m a nurse. I work at the General Hospital, but only part-time now.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "at + specific place."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Do you work night shifts?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "shifts."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Sometimes. And at the moment I’m studying to become a midwife.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Temporary: present continuous. A midwife helps women give birth."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Wow, good luck with that!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Encouraging."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Césaire": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Vanele",
+     "dit": "So, what do you do, Césaire?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Césaire",
+     "dit": "I’m an engineer. I work for a solar energy company.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Vanele",
+     "dit": "That sounds interesting! What does your job involve?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Césaire",
+     "dit": "I design solar panels for schools and hospitals. I travel a lot for work.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the description and give the job with “a” or “an”.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Read the description and give the job with “a” or “an”.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "This person repairs cars.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a mechanic”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "This person repairs cars.",
+    "reponse": "a mechanic",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the description and give the job with “a” or “an”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This person looks after patients in a hospital.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a nurse”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "This person looks after patients in a hospital.",
+    "reponse": "a nurse",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the description and give the job with “a” or “an”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This person works in a library.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a librarian”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "This person works in a library.",
+    "reponse": "a librarian",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What do you do? — I’m a nurse or an engineer. Always use “a or an” before a job.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "What do you do? — I’m a nurse / an engineer. Always use “a / an” before a job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Work for plus company, in plus sector or place, at plus specific place, as plus role, on plus project.",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "work for + company · in + sector / place · at + specific place · as + role · on + project."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“A job” is countable, “work” is uncountable: I’ve got a lot of work or a new job.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "“a job” is countable, “work” is uncountable: I’ve got a lot of work / a new job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Habits: present simple (I start at eight); temporary situations: present continuous (I’m working in Brussels this month).",
+     "pose": "presente",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "What do you do? — I’m a nurse / an engineer. Always use “a / an” before a job.",
+     "work for + company · in + sector / place · at + specific place · as + role · on + project.",
+     "“a job” is countable, “work” is uncountable: I’ve got a lot of work / a new job.",
+     "Habits: present simple (I start at eight); temporary situations: present continuous (I’m working in Brussels this month)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-083/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-083/"
+}

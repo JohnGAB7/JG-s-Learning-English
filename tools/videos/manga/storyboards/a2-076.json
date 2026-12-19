@@ -1,0 +1,922 @@
+{
+ "id": "a2-076",
+ "niveau": "A2",
+ "numero": 76,
+ "titre": "Talking about your weekend",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 513.0,
+ "personnages_secondaires": {
+  "Kwame": "voisin-cles-pied",
+  "Inès": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Monday morning at the coffee machine in a company in Lyon. Inès and Kwame talk about their weekend.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "What did you do the weekend?",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Talking about your weekend.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: What did you do at the weekend? Or What did you do last weekend?",
+     "pose": "pouce",
+     "duree": 10.7,
+     "ecrit": "By the end of this video, you can say it right: What did you do at the weekend? / What did you do last weekend?"
+    }
+   ],
+   "ecran": {
+    "titre": "Talking about your weekend",
+    "niveau": "A2",
+    "numero": 76
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The most common questions are “How was your weekend?”, “Did you have a good weekend?” and “What did you do at the weekend?” (US: “on the weekend”).",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. How was your weekend? — It was… I went or had or saw… What about you?, That sounds great!, What are you doing this weekend?",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. How was your weekend? — It was… I went / had / saw… What about you? · That sounds great! · What are you doing this weekend?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "How was your weekend? — It was… I went / had / saw… What about you? · That sounds great! · What are you doing this weekend?",
+    "titre": "Monday questions",
+    "aide_fr": "Les questions du lundi"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was great or lovely or quiet or busy or awful. Yes, thanks. Or Not really. I visited my grandparents in Bafoussam. Yes, we went to a concert. Or No, I stayed in. Not really. Nothing special.",
+     "pose": "montre",
+     "duree": 15.9,
+     "ecrit": "It was great / lovely / quiet / busy / awful. Yes, thanks. / Not really. I visited my grandparents in Bafoussam. Yes, we went to a concert. / No, I stayed in. Not really. Nothing special."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Question",
+     "Possible answer"
+    ],
+    "lignes": [
+     [
+      "How was your weekend?",
+      "It was great / lovely / quiet / busy / awful."
+     ],
+     [
+      "Did you have a good weekend?",
+      "Yes, thanks. / Not really."
+     ],
+     [
+      "What did you do?",
+      "I visited my grandparents in Bafoussam."
+     ],
+     [
+      "Did you go out?",
+      "Yes, we went to a concert. / No, I stayed in."
+     ],
+     [
+      "Did you do anything special?",
+      "Not really. Nothing special."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weekend activities use a lot of irregular verbs (lesson 42). Learn them in full phrases: “went shopping”, “had a barbecue”, “saw a film”.",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Careful: say “have a party” (not “make a party”) and “spend time” (not “pass time”).",
+     "pose": "reflechi",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Weekend verbs in the past simple",
+    "tableau": {
+     "entetes": [
+      "Base",
+      "Past simple",
+      "Weekend phrase"
+     ],
+     "lignes": [
+      [
+       "go",
+       "went",
+       "went to the market / went out / went swimming"
+      ],
+      [
+       "have",
+       "had",
+       "had a party / had a lie-in / had friends over"
+      ],
+      [
+       "see",
+       "saw",
+       "saw a film / saw my cousins"
+      ],
+      [
+       "meet",
+       "met",
+       "met some friends in town"
+      ],
+      [
+       "do",
+       "did",
+       "did the shopping / did some gardening"
+      ],
+      [
+       "spend",
+       "spent",
+       "spent the day at the beach"
+      ],
+      [
+       "eat",
+       "ate",
+       "ate out (in a restaurant)"
+      ],
+      [
+       "sleep",
+       "slept",
+       "slept until eleven"
+      ],
+      [
+       "take",
+       "took",
+       "took the children to the zoo"
+      ],
+      [
+       "stay / visit / watch / play",
+       "stayed / visited / watched / played",
+       "stayed in / visited my aunt / watched the match / played football"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say when: “on Saturday morning”, “on Sunday afternoon”, “in the evening”, “all weekend” (no “the”).",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Link the steps with the words from lesson 75: first, then, after that, in the end. For the background or an action that was interrupted, use the past continuous (lesson 43): “We were having lunch outside when it started to rain.”",
+     "pose": "explique",
+     "duree": 17.6
+    }
+   ],
+   "ecran": {
+    "titre": "Organising your story",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a conversation, you don't just listen: you react. English speakers use many short phrases to show interest.",
+     "pose": "explique",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "“That sounds…” plus adjective is very common: “That sounds fun or great or lovely or awful”. You can also ask a follow-up question: “Really? Where did you go?”",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "“That sounds…” + adjective is very common: “That sounds fun / great / lovely / awful”. You can also ask a follow-up question: “Really? Where did you go?”"
+    }
+   ],
+   "ecran": {
+    "titre": "Reacting to a story",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Reaction",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "good news",
+       "That sounds great! / How nice!",
+       "positive"
+      ],
+      [
+       "good luck",
+       "Lucky you!",
+       "a little jealous, in a friendly way"
+      ],
+      [
+       "bad news",
+       "Oh no! / That's a shame. / Poor you!",
+       "showing sympathy"
+      ],
+      [
+       "surprise",
+       "Really? / No way!",
+       "“No way!” is informal"
+      ],
+      [
+       "a quiet time",
+       "Sounds relaxing.",
+       "“That” is often dropped"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On Friday the question changes: “What are you doing this weekend?” or “Have you got any plans for the weekend?”. For an arrangement, use the present continuous (lesson 50); for an intention, “be going to” (lesson 45).",
+     "pose": "explique",
+     "duree": 15.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "To wish someone a good weekend: “Have a nice or good weekend!” — answer: “Thanks, you too!”",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "To wish someone a good weekend: “Have a nice / good weekend!” — answer: “Thanks, you too!”"
+    }
+   ],
+   "ecran": {
+    "titre": "And next weekend?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How was your weekend? — Really nice, thanks. I went hiking. How was yours?",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Answer plus detail plus question back.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Answer + detail + question back."
+    }
+   ],
+   "ecran": {
+    "phrase": "How was your weekend? — Really nice, thanks. I went hiking. How was yours?",
+    "note": "Answer + detail + question back."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Did you do anything special? — No, nothing special. I just relaxed.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "A quiet weekend.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Did you do anything special? — No, nothing special. I just relaxed.",
+    "note": "A quiet weekend."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On Saturday I had a lie-in and then I did the shopping.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Had a lie-in means stayed in bed late.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "had a lie-in = stayed in bed late."
+    }
+   ],
+   "ecran": {
+    "phrase": "On Saturday I had a lie-in and then I did the shopping.",
+    "note": "had a lie-in = stayed in bed late."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -ed of regular verbs: t (watched, relaxed), d (stayed, played), id only after t or d (visited, rested).",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "The -ed of regular verbs: /t/ (watched, relaxed), /d/ (stayed, played), /ɪd/ only after t or d (visited, rested)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The -ed of regular verbs: /t/ (watched, relaxed), /d/ (stayed, played), /ɪd/ only after t or d (visited, rested)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Did you” is linked in speech: ⟦ˈdɪdʒə⟧ (“didja”). “What did you do?” sounds like ⟦ˈwɒdɪdʒə ˈduː⟧.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“Did you” is linked in speech: /ˈdɪdʒə/ (“didja”). “What did you do?” ≈ /ˈwɒdɪdʒə ˈduː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“Did you” is linked in speech: /ˈdɪdʒə/ (“didja”). “What did you do?” ≈ /ˈwɒdɪdʒə ˈduː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Irregular verbs to say well: saw, bought, caught (same long vowel), ate (UK) or ⟦eɪt⟧, met.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "Irregular verbs to say well: saw /sɔː/, bought /bɔːt/, caught /kɔːt/ (same long vowel), ate /et/ (UK) or /eɪt/, met /met/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Irregular verbs to say well: saw /sɔː/, bought /bɔːt/, caught /kɔːt/ (same long vowel), ate /et/ (UK) or /eɪt/, met /met/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lie-in. I had a lie-in on Sunday.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "lie-in. I had a lie-in on Sunday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lie-in means a morning when you stay in bed later than usual (UK).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "lie-in means a morning when you stay in bed later than usual (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "lie-in",
+    "exemple": "I had a lie-in on Sunday.",
+    "sens": "a morning when you stay in bed later than usual (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Relax. I just relaxed at home.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "relax. I just relaxed at home."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Relax means rest and become calm.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "relax means rest and become calm."
+    }
+   ],
+   "ecran": {
+    "mot": "relax",
+    "exemple": "I just relaxed at home.",
+    "sens": "rest and become calm"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spend. We spent the day at the beach.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "spend. We spent the day at the beach."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spend means use time doing something; use money.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "spend means use time doing something; use money."
+    }
+   ],
+   "ecran": {
+    "mot": "spend",
+    "exemple": "We spent the day at the beach.",
+    "sens": "use time doing something; use money"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Go out. Did you go out on Saturday night?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "go out. Did you go out on Saturday night?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Go out means leave home to do something fun.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "go out means leave home to do something fun."
+    }
+   ],
+   "ecran": {
+    "mot": "go out",
+    "exemple": "Did you go out on Saturday night?",
+    "sens": "leave home to do something fun"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stay in. It was raining, so we stayed in.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "stay in. It was raining, so we stayed in."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stay in means stay at home.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "stay in means stay at home."
+    }
+   ],
+   "ecran": {
+    "mot": "stay in",
+    "exemple": "It was raining, so we stayed in.",
+    "sens": "stay at home"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What did you do the weekend?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What did you do at the weekend? Or What did you do last weekend?",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: What did you do at the weekend? / What did you do last weekend?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need a preposition (at, US on) or “last”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "What did you do the weekend?",
+    "juste": "What did you do at the weekend? / What did you do last weekend?",
+    "pourquoi": "You need a preposition (at, US on) or “last”.",
+    "aide_fr": "Il faut une préposition (at, US on) ou « last »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I goed to the beach.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I went to the beach.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Go” is irregular: went.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I goed to the beach.",
+    "juste": "I went to the beach.",
+    "pourquoi": "“Go” is irregular: went.",
+    "aide_fr": "« Go » est irrégulier : went."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you went out?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Did you go out?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “did”, use the base verb.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Did you went out?",
+    "juste": "Did you go out?",
+    "pourquoi": "After “did”, use the base verb.",
+    "aide_fr": "Après « did », verbe à la base."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday morning at the coffee machine in a company in Lyon. Inès and Kwame talk about their weekend.",
+   "personnages": {
+    "Kwame": "voisin-cles-pied",
+    "Inès": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Kwame",
+     "dit": "Morning, Inès! How was your weekend?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The classic question."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Lovely, thanks. My sister came from Brussels, so we went to Annecy.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "came, went: irregular verbs."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Lucky you! What did you do there?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Reaction + follow-up question."
+    },
+    {
+     "qui": "Inès",
+     "dit": "We walked around the lake and had lunch in the old town. Then we rented a boat.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "A sequence of actions."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "That sounds amazing.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "That sounds + adjective."
+    },
+    {
+     "qui": "Inès",
+     "dit": "It was! And you? Did you do anything special?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Asking the question back."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Not really. On Saturday I did the shopping and cleaned the flat.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A quiet weekend."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "On Sunday I watched the Africa Cup final with some friends.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "watched: regular verb."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Oh, was it a good match?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Follow-up question."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Fantastic! We were jumping and shouting all evening!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Past continuous for a long action."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Kwame": "voisin-cles-pied",
+    "Inès": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Morning, Inès! How was your weekend?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Inès",
+     "dit": "Lovely, thanks. My sister came from Brussels, so we went to Annecy.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Lucky you! What did you do there?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Inès",
+     "dit": "We walked around the lake and had lunch in the old town. Then we rented a boat.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the past simple.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Go",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "go",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “went”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "go",
+    "reponse": "went",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "have",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "have",
+    "reponse": "had",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the past simple.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spend",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "spend",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “spent”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "spend",
+    "reponse": "spent",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How was your weekend? Or Did you have a good weekend? Or What did you do at (US on) the weekend?",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "How was your weekend? / Did you have a good weekend? / What did you do at (US on) the weekend?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did plus base verb.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did + base verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have a party, spend time, all weekend, stay in, go out, have a lie-in.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "have a party, spend time, all weekend, stay in, go out, have a lie-in."
+    },
+    {
+     "qui": "marvette",
+     "dit": "React: That sounds great! Lucky you! Oh no! Really? — and ask back: What about you?",
+     "pose": "presente",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "How was your weekend? / Did you have a good weekend? / What did you do at (US on) the weekend?",
+     "Past simple: went, had, saw, met, did, spent, ate, slept; questions with did + base verb.",
+     "have a party, spend time, all weekend, stay in, go out, have a lie-in.",
+     "React: That sounds great! Lucky you! Oh no! Really? — and ask back: What about you?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-076/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-076/"
+}
