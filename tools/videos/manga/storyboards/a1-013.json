@@ -4,7 +4,7 @@
  "numero": 13,
  "titre": "This, that, these, those",
  "etat": "brouillon-genere",
- "duree_estimee_s": 486.0,
+ "duree_estimee_s": 639.0,
  "personnages_secondaires": {
   "Customer": "cliente-pied",
   "Seller": "serveur-cafe-pied"
@@ -263,6 +263,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who are those people over there?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Plural, far.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Who are those people over there?",
+    "note": "Plural, far."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What's this? — It's a mango.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronoun for a thing.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "What's this? — It's a mango.",
+    "note": "Pronoun for a thing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is that your car? — Yes, it is.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A thing further away.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Is that your car? — Yes, it is.",
+    "note": "A thing further away."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -274,10 +337,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: This. These.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -296,10 +359,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: That. Those. Nose.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -318,14 +381,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Voice on.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "All four words start with /ð/: tongue between the teeth, voice on."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Before a noun, these words are often stressed to point or contrast: I want THIS one, not THAT one.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Not THAT one.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Before a noun, these words are often stressed to point or contrast: I want THIS one, not THAT one."
    }
   },
   {
@@ -449,6 +533,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Price. What's the price of that bag?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "price. What's the price of that bag?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Price means how much money something costs.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "price means how much money something costs."
+    }
+   ],
+   "ecran": {
+    "mot": "price",
+    "exemple": "What's the price of that bag?",
+    "sens": "how much money something costs"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Heavy. This box is heavy.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "heavy. This box is heavy."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Heavy means difficult to carry.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "heavy means difficult to carry."
+    }
+   ],
+   "ecran": {
+    "mot": "heavy",
+    "exemple": "This box is heavy.",
+    "sens": "difficult to carry"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choose. Choose one of these.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "choose. Choose one of these."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Choose means decide which one you want.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "choose means decide which one you want."
+    }
+   ],
+   "ecran": {
+    "mot": "choose",
+    "exemple": "Choose one of these.",
+    "sens": "decide which one you want"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fabric. This fabric is soft.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "fabric. This fabric is soft."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fabric means material for making clothes.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "fabric means material for making clothes."
+    }
+   ],
+   "ecran": {
+    "mot": "fabric",
+    "exemple": "This fabric is soft.",
+    "sens": "material for making clothes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Delicious. These mangoes are delicious.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "delicious. These mangoes are delicious."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delicious means very good to eat.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "delicious means very good to eat."
+    }
+   ],
+   "ecran": {
+    "mot": "delicious",
+    "exemple": "These mangoes are delicious.",
+    "sens": "very good to eat"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -539,6 +743,66 @@
     "juste": "That shoe is nice. / Those shoes are nice.",
     "pourquoi": "Singular / plural agreement.",
     "aide_fr": "Accord singulier / pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I prefer this shoes.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I prefer these shoes.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plural noun: these, not this.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I prefer this shoes.",
+    "juste": "I prefer these shoes.",
+    "pourquoi": "Plural noun: these, not this.",
+    "aide_fr": "Nom pluriel : these, pas this."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This jeans is too big.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: These jeans are too big.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Jeans is always plural.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "This jeans is too big.",
+    "juste": "These jeans are too big.",
+    "pourquoi": "Jeans is always plural.",
+    "aide_fr": "Jeans est toujours au pluriel."
    }
   },
   {
@@ -730,6 +994,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the plural.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the sentence in the plural.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "This is my friend.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “These are my friends”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "This is my friend.",
+    "reponse": "These are my friends.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the plural.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That car is red.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Those cars are red”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "That car is red.",
+    "reponse": "Those cars are red.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the plural.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is this your key?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Are these your keys?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Is this your key?",
+    "reponse": "Are these your keys?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -775,21 +1117,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -799,7 +1141,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-013/",
     "logo": true
    }
   }
@@ -807,8 +1148,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-013/"
 }

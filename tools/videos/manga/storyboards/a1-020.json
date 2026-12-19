@@ -4,7 +4,7 @@
  "numero": 20,
  "titre": "Numbers from 20 to 1,000",
  "etat": "brouillon-genere",
- "duree_estimee_s": 473.0,
+ "duree_estimee_s": 629.0,
  "personnages_secondaires": {
   "Agent": "responsable-pied",
   "Client": "cliente-pied"
@@ -357,6 +357,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The hotel has three hundred rooms.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "No -s on hundred.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The hotel has three hundred rooms.",
+    "note": "No -s on hundred."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are hundreds of birds on the lake.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hundreds of means a very large number of.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "hundreds of = a very large number of."
+    }
+   ],
+   "ecran": {
+    "phrase": "There are hundreds of birds on the lake.",
+    "note": "hundreds of = a very large number of."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's more than a thousand kilometres from Paris to Rome.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "It's for a distance.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It's more than a thousand kilometres from Paris to Rome.",
+    "note": "It's for a distance."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -371,7 +435,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -390,10 +454,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Two hundred and fifty. And.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -412,14 +476,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Hundred. Thousand.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“hundred” /ˈhʌndrəd/: two syllables, breathed h. “thousand” /ˈθaʊznd/ starts with /θ/ (tongue between the teeth, breathe out)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In American English, a t between two vowels often becomes a quick d: thirty, forty; “twenty” often sounds like ⟦ˈtweni⟧.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "In American English, a t between two vowels often becomes a quick d: thirty /ˈθɝːdi/, forty /ˈfɔːrdi/; “twenty” often sounds like /ˈtweni/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Twenty.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In American English, a t between two vowels often becomes a quick d: thirty /ˈθɝːdi/, forty /ˈfɔːrdi/; “twenty” often sounds like /ˈtweni/."
    }
   },
   {
@@ -543,6 +629,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "About. It's about fifty kilometres.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "about. It's about fifty kilometres."
+    },
+    {
+     "qui": "marvette",
+     "dit": "About means not exactly; approximately.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "about means not exactly; approximately."
+    }
+   ],
+   "ecran": {
+    "mot": "about",
+    "exemple": "It's about fifty kilometres.",
+    "sens": "not exactly; approximately"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Total. The total is ninety-five euros.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "total. The total is ninety-five euros."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Total means the number when you add everything.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "total means the number when you add everything."
+    }
+   ],
+   "ecran": {
+    "mot": "total",
+    "exemple": "The total is ninety-five euros.",
+    "sens": "the number when you add everything"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Kilometre. It's thirty kilometres from here.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "kilometre. It's thirty kilometres from here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Kilometre means 1,000 metres (US: kilometer).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "kilometre means 1,000 metres (US: kilometer)."
+    }
+   ],
+   "ecran": {
+    "mot": "kilometre",
+    "exemple": "It's thirty kilometres from here.",
+    "sens": "1,000 metres (US: kilometer)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Metre. The room is five metres long.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "metre. The room is five metres long."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Metre means a unit of length, 100 centimetres (US: meter).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "metre means a unit of length, 100 centimetres (US: meter)."
+    }
+   ],
+   "ecran": {
+    "mot": "metre",
+    "exemple": "The room is five metres long.",
+    "sens": "a unit of length, 100 centimetres (US: meter)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point. Two point five.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "point. Two point five."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point means the sign (.) in a decimal number.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "point means the sign (.) in a decimal number."
+    }
+   ],
+   "ecran": {
+    "mot": "point",
+    "exemple": "Two point five.",
+    "sens": "the sign (.) in a decimal number"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -633,6 +839,68 @@
     "juste": "twenty-one",
     "pourquoi": "No “and” between the ten and the unit.",
     "aide_fr": "Pas de « and » entre la dizaine et l'unité."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Three hundreds euros",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "three hundreds euros"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: three hundred euros.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No -s on hundred after a number.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "three hundreds euros",
+    "juste": "three hundred euros",
+    "pourquoi": "No -s on hundred after a number.",
+    "aide_fr": "Pas de -s à hundred après un nombre."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Two thousands",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "two thousands"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: two thousand.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No -s on thousand after a number.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "two thousands",
+    "juste": "two thousand",
+    "pourquoi": "No -s on thousand after a number.",
+    "aide_fr": "Pas de -s à thousand après un nombre."
    }
   },
   {
@@ -830,6 +1098,86 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the number in digits. The capital letters show the stressed syllable.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "FifTEEN",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "fifTEEN",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “15”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "fifTEEN",
+    "reponse": "15",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "FIFty",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “50”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "FIFty",
+    "reponse": "50",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the number in digits. The capital letters show the stressed syllable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "EighTEEN",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "eighTEEN",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “18”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "eighTEEN",
+    "reponse": "18",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -875,21 +1223,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -899,7 +1247,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-020/",
     "logo": true
    }
   }
@@ -907,8 +1254,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-020/"
 }

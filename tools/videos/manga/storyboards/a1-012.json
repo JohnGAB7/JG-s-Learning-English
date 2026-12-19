@@ -4,7 +4,7 @@
  "numero": 12,
  "titre": "Plural nouns",
  "etat": "brouillon-genere",
- "duree_estimee_s": 479.0,
+ "duree_estimee_s": 620.0,
  "personnages_secondaires": {
   "Théo": "chauffeur-taxi-pied",
   "Nina": "voisine-tresses-pied"
@@ -360,6 +360,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Put the knives in the drawer.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Knife, so knives.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "knife → knives."
+    }
+   ],
+   "ecran": {
+    "phrase": "Put the knives in the drawer.",
+    "note": "knife → knives."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The leaves are yellow in October.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leaf, so leaves.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "leaf → leaves."
+    }
+   ],
+   "ecran": {
+    "phrase": "The leaves are yellow in October.",
+    "note": "leaf → leaves."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There are twenty people in the room.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Person, so people.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "person → people."
+    }
+   ],
+   "ecran": {
+    "phrase": "There are twenty people in the room.",
+    "note": "person → people."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -371,10 +437,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Cats. Books. Cups.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -393,10 +459,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Dogs. Days. Cars. Knives.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -418,11 +484,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "-es / -s sounds like /ɪz/ (one more syllable) after s, z, sh, ch, j, x sounds: buses /ˈbʌsɪz/, watches, boxes, pages /ˈpeɪdʒɪz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Woman” and “women”: the first syllable changes when you speak, not the second.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“woman” /ˈwʊmən/ and “women” /ˈwɪmɪn/: the first syllable changes when you speak, not the second."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Woman. Women.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“woman” /ˈwʊmən/ and “women” /ˈwɪmɪn/: the first syllable changes when you speak, not the second."
    }
   },
   {
@@ -546,6 +634,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Potato. I'd like some potatoes.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "potato. I'd like some potatoes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Potato means a vegetable that grows under the ground.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "potato means a vegetable that grows under the ground."
+    }
+   ],
+   "ecran": {
+    "mot": "potato",
+    "exemple": "I'd like some potatoes.",
+    "sens": "a vegetable that grows under the ground"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Box. Put the books in boxes.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "box. Put the books in boxes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Box means a container with flat sides.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "box means a container with flat sides."
+    }
+   ],
+   "ecran": {
+    "mot": "box",
+    "exemple": "Put the books in boxes.",
+    "sens": "a container with flat sides"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trousers. These trousers are too long.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "trousers. These trousers are too long."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trousers means clothes for your legs (always plural).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "trousers means clothes for your legs (always plural)."
+    }
+   ],
+   "ecran": {
+    "mot": "trousers",
+    "exemple": "These trousers are too long.",
+    "sens": "clothes for your legs (always plural)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Glasses. Where are my glasses?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "glasses. Where are my glasses?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Glasses means two lenses in a frame to help you see (always plural).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "glasses means two lenses in a frame to help you see (always plural)."
+    }
+   ],
+   "ecran": {
+    "mot": "glasses",
+    "exemple": "Where are my glasses?",
+    "sens": "two lenses in a frame to help you see (always plural)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Information. Thanks for the information.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "information. Thanks for the information."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Information means facts about something (uncountable).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "information means facts about something (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "information",
+    "exemple": "Thanks for the information.",
+    "sens": "facts about something (uncountable)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -637,6 +845,69 @@
     "juste": "cities",
     "pourquoi": "Consonant + y → ies.",
     "aide_fr": "Consonne + y → ies."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Knifes",
+     "pose": "explique",
+     "duree": 0.4,
+     "ecrit": "knifes"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: knives.",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "-fe, so -ves.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "-fe → -ves."
+    }
+   ],
+   "ecran": {
+    "faux": "knifes",
+    "juste": "knives",
+    "pourquoi": "-fe → -ves.",
+    "aide_fr": "-fe → -ves."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Informations, advices",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "informations, advices"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: information, advice.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uncountable: no plural.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "informations, advices",
+    "juste": "information, advice",
+    "pourquoi": "Uncountable: no plural.",
+    "aide_fr": "Indénombrables : pas de pluriel."
    }
   },
   {
@@ -830,6 +1101,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the plural.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the plural.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Man",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "man",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “men”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "man",
+    "reponse": "men",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the plural.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Child",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "child",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “children”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "child",
+    "reponse": "children",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the plural.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Person",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "person",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “people”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "person",
+    "reponse": "people",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -874,21 +1226,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -898,7 +1250,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-012/",
     "logo": true
    }
   }
@@ -906,8 +1257,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-012/"
 }

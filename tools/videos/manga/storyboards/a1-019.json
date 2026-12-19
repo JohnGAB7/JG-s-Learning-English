@@ -4,7 +4,7 @@
  "numero": 19,
  "titre": "The alphabet and spelling your name",
  "etat": "brouillon-genere",
- "duree_estimee_s": 521.0,
+ "duree_estimee_s": 685.0,
  "personnages_secondaires": {
   "Agent": "responsable-pied",
   "Hélène": "voisine-tresses-pied"
@@ -373,6 +373,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's Anne-Marie, with a hyphen.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "A name with a hyphen.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "It's Anne-Marie, with a hyphen.",
+    "note": "A name with a hyphen."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How do you spell your name? — K-A-M-G-A.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Asking and spelling.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "How do you spell your name? — K-A-M-G-A.",
+    "note": "Asking and spelling."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is that B for Bravo or P for Papa?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Checking a letter.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Is that B for Bravo or P for Papa?",
+    "note": "Checking a letter."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -384,10 +447,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A. I.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -406,10 +469,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Jam.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -428,14 +491,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Tch.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "H is /eɪtʃ/: don't forget the “tch” at the end. Some speakers say /heɪtʃ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "W has three syllables: DOU-ble-you, stress on the first.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "W /ˈdʌbəljuː/ has three syllables: DOU-ble-you, stress on the first."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: DOU-ble-you.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "W /ˈdʌbəljuː/ has three syllables: DOU-ble-you, stress on the first."
    }
   },
   {
@@ -559,6 +644,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dot. It's info dot jg at mail dot com.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "dot. It's info dot jg at mail dot com."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dot means the small point (.) in an address.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "dot means the small point (.) in an address."
+    }
+   ],
+   "ecran": {
+    "mot": "dot",
+    "exemple": "It's info dot jg at mail dot com.",
+    "sens": "the small point (.) in an address"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Email. What's your email address?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "email. What's your email address?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Email means a message sent by computer; your address for it.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "email means a message sent by computer; your address for it."
+    }
+   ],
+   "ecran": {
+    "mot": "email",
+    "exemple": "What's your email address?",
+    "sens": "a message sent by computer; your address for it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Address. Can you spell your address?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "address. Can you spell your address?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Address means the number, street and town where you live.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "address means the number, street and town where you live."
+    }
+   ],
+   "ecran": {
+    "mot": "address",
+    "exemple": "Can you spell your address?",
+    "sens": "the number, street and town where you live"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Surname. Could you spell your surname, please?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "surname. Could you spell your surname, please?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Surname means your family name.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "surname means your family name."
+    }
+   ],
+   "ecran": {
+    "mot": "surname",
+    "exemple": "Could you spell your surname, please?",
+    "sens": "your family name"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Again. Can you say that again?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "again. Can you say that again?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Again means one more time.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "again means one more time."
+    }
+   ],
+   "ecran": {
+    "mot": "again",
+    "exemple": "Can you say that again?",
+    "sens": "one more time"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -649,6 +854,68 @@
     "juste": "G = /dʒiː/",
     "pourquoi": "G sounds like “gee”.",
     "aide_fr": "G se dit « dji »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "J said like “gee”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: J means.",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: J = /dʒeɪ/.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "J sounds like “jay”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "J said like “gee”",
+    "juste": "J = /dʒeɪ/",
+    "pourquoi": "J sounds like “jay”.",
+    "aide_fr": "J se dit « djeï »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "W said “double v”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: W means double u.",
+     "pose": "montre",
+     "duree": 3.0,
+     "ecrit": "Oops! Say: W = double u /ˈdʌbljuː/.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In English, W is a “double u”.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "W said “double v”",
+    "juste": "W = double u /ˈdʌbljuː/",
+    "pourquoi": "In English, W is a “double u”.",
+    "aide_fr": "En anglais, W est un « double u »."
    }
   },
   {
@@ -850,6 +1117,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Find the letter that doesn't have the same sound as the others.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Find the letter that doesn't have the same sound as the others.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "A – H – K – E",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “E ( ⟦iː⟧; the others have)”.",
+     "pose": "pouce",
+     "duree": 3.9,
+     "ecrit": "The answer is “E (/iː/; the others have /eɪ/)”."
+    }
+   ],
+   "ecran": {
+    "question": "A – H – K – E",
+    "reponse": "E (/iː/; the others have /eɪ/)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Find the letter that doesn't have the same sound as the others.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "B – D – F – T",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F ( ⟦ef⟧; the others have)”.",
+     "pose": "pouce",
+     "duree": 3.9,
+     "ecrit": "The answer is “F (/ef/; the others have /iː/)”."
+    }
+   ],
+   "ecran": {
+    "question": "B – D – F – T",
+    "reponse": "F (/ef/; the others have /iː/)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Find the letter that doesn't have the same sound as the others.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I – Y – R",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R ( ⟦ɑː⟧; the others have)”.",
+     "pose": "pouce",
+     "duree": 3.9,
+     "ecrit": "The answer is “R (/ɑː/; the others have /aɪ/)”."
+    }
+   ],
+   "ecran": {
+    "question": "I – Y – R",
+    "reponse": "R (/ɑː/; the others have /aɪ/)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -895,21 +1243,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -919,7 +1267,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-019/",
     "logo": true
    }
   }
@@ -927,8 +1274,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-019/"
 }

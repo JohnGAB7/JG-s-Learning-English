@@ -4,7 +4,7 @@
  "numero": 15,
  "titre": "The possessive ’s (Paul’s car)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 511.0,
+ "duree_estimee_s": 668.0,
  "personnages_secondaires": {
   "Lina": "voisine-tresses-pied",
   "Jérémy": "etudiant-pied"
@@ -336,6 +336,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We're having dinner at Julie's tonight.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "At Julie's means at Julie's home.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "at Julie's = at Julie's home."
+    }
+   ],
+   "ecran": {
+    "phrase": "We're having dinner at Julie's tonight.",
+    "note": "at Julie's = at Julie's home."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got an appointment at the dentist's.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "At the dentist's means at the dentist's surgery.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "at the dentist's = at the dentist's surgery."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got an appointment at the dentist's.",
+    "note": "at the dentist's = at the dentist's surgery."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whose keys are these? — They're Omar's.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "No noun after Omar's.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Whose keys are these? — They're Omar's.",
+    "note": "No noun after Omar's."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -350,7 +415,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -369,10 +434,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Parents'. Parents.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -391,14 +456,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: James's. James'.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“James's” is /ˈdʒeɪmzɪz/, with an extra syllable; “James'” is usually /dʒeɪmz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Whose” and “who's” both sound like ⟦huːz⟧.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“Whose” and “who's” both sound like /huːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Whose. Who's.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Whose” and “who's” both sound like /huːz/."
    }
   },
   {
@@ -522,6 +609,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Grandmother. My grandmother's cooking is the best.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "grandmother. My grandmother's cooking is the best."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Grandmother means the mother of your mother or father.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "grandmother means the mother of your mother or father."
+    }
+   ],
+   "ecran": {
+    "mot": "grandmother",
+    "exemple": "My grandmother's cooking is the best.",
+    "sens": "the mother of your mother or father"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boss. Is that your boss's office?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "boss. Is that your boss's office?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boss means the person who manages you at work.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "boss means the person who manages you at work."
+    }
+   ],
+   "ecran": {
+    "mot": "boss",
+    "exemple": "Is that your boss's office?",
+    "sens": "the person who manages you at work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wedding. Tom and Lisa's wedding is in June.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "wedding. Tom and Lisa's wedding is in June."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wedding means the ceremony when two people get married.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "wedding means the ceremony when two people get married."
+    }
+   ],
+   "ecran": {
+    "mot": "wedding",
+    "exemple": "Tom and Lisa's wedding is in June.",
+    "sens": "the ceremony when two people get married"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dentist. I've got an appointment at the dentist's.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "dentist. I've got an appointment at the dentist's."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dentist means a doctor for your teeth.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "dentist means a doctor for your teeth."
+    }
+   ],
+   "ecran": {
+    "mot": "dentist",
+    "exemple": "I've got an appointment at the dentist's.",
+    "sens": "a doctor for your teeth"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Belong to. This bag belongs to Ana.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "belong to. This bag belongs to Ana."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Belong to means be the property of someone.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "belong to means be the property of someone."
+    }
+   ],
+   "ecran": {
+    "mot": "belong to",
+    "exemple": "This bag belongs to Ana.",
+    "sens": "be the property of someone"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -612,6 +819,69 @@
     "juste": "my parents' house",
     "pourquoi": "Plural with -s: apostrophe after the s.",
     "aide_fr": "Pluriel en -s : apostrophe après le s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The childrens' toys",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the childrens' toys"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the children's toys.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irregular plural: plus 's.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Irregular plural: + 's."
+    }
+   ],
+   "ecran": {
+    "faux": "the childrens' toys",
+    "juste": "the children's toys",
+    "pourquoi": "Irregular plural: + 's.",
+    "aide_fr": "Pluriel irrégulier : + 's."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The film's end",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the film's end"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the end of the film.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a thing, “of” is better.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "the film's end",
+    "juste": "the end of the film",
+    "pourquoi": "With a thing, “of” is better.",
+    "aide_fr": "Avec une chose, on préfère « of »."
    }
   },
   {
@@ -805,6 +1075,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Add the apostrophe in the right place.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Add the apostrophe in the right place.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "My sisters bag (one sister)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "my sisters bag (one sister)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “my sister's bag”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "my sisters bag (one sister)",
+    "reponse": "my sister's bag",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Add the apostrophe in the right place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My sisters bags (two sisters)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "my sisters bags (two sisters)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “my sisters' bags”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "my sisters bags (two sisters)",
+    "reponse": "my sisters' bags",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Add the apostrophe in the right place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The womens team",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "ecrit": "the womens team",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the women's team”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "the womens team",
+    "reponse": "the women's team",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -850,21 +1201,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -874,7 +1225,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-015/",
     "logo": true
    }
   }
@@ -882,8 +1232,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-015/"
 }

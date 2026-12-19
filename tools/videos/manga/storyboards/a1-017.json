@@ -4,7 +4,7 @@
  "numero": 17,
  "titre": "Prepositions of place (in, on, under…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 530.0,
+ "duree_estimee_s": 705.0,
  "personnages_secondaires": {
   "Eric": "voisin-lunettes-pied",
   "Sandra": "responsable-pied"
@@ -322,6 +322,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She lives in Liège, at 8 Rue Léopold.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "City, so in; address, so at.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "City → in; address → at."
+    }
+   ],
+   "ecran": {
+    "phrase": "She lives in Liège, at 8 Rue Léopold.",
+    "note": "City → in; address → at."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm on the train. I'm arriving at six.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Train, so on.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Train → on."
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm on the train. I'm arriving at six.",
+    "note": "Train → on."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's in a taxi.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Taxi, so in.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Taxi → in."
+    }
+   ],
+   "ecran": {
+    "phrase": "She's in a taxi.",
+    "note": "Taxi → in."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -333,10 +399,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: In. On.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -355,10 +421,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Between. Behind.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -377,14 +443,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Opposite.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“opposite” /ˈɒpəzɪt/: stress on the first syllable; the end is /zɪt/, not “-zite”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Next to” often sounds like ⟦ˈneks tə⟧: the t of next disappears before to.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“next to” often sounds like /ˈneks tə/: the t of next disappears before to."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Next to.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“next to” often sounds like /ˈneks tə/: the t of next disappears before to."
    }
   },
   {
@@ -508,6 +596,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Opposite. The hotel is opposite the station.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "opposite. The hotel is opposite the station."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Opposite means on the other side, facing.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "opposite means on the other side, facing."
+    }
+   ],
+   "ecran": {
+    "mot": "opposite",
+    "exemple": "The hotel is opposite the station.",
+    "sens": "on the other side, facing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Corner. There's a bakery on the corner.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "corner. There's a bakery on the corner."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Corner means the place where two streets or two walls meet.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "corner means the place where two streets or two walls meet."
+    }
+   ],
+   "ecran": {
+    "mot": "corner",
+    "exemple": "There's a bakery on the corner.",
+    "sens": "the place where two streets or two walls meet"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Floor. I live on the second floor.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "floor. I live on the second floor."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Floor means a level of a building; the ground in a room.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "floor means a level of a building; the ground in a room."
+    }
+   ],
+   "ecran": {
+    "mot": "floor",
+    "exemple": "I live on the second floor.",
+    "sens": "a level of a building; the ground in a room"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shelf. The books are on the shelf.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "shelf. The books are on the shelf."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shelf means a flat board on a wall for putting things on.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "shelf means a flat board on a wall for putting things on."
+    }
+   ],
+   "ecran": {
+    "mot": "shelf",
+    "exemple": "The books are on the shelf.",
+    "sens": "a flat board on a wall for putting things on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Drawer. The knives are in the drawer.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "drawer. The knives are in the drawer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Drawer means a box in a piece of furniture that slides out.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "drawer means a box in a piece of furniture that slides out."
+    }
+   ],
+   "ecran": {
+    "mot": "drawer",
+    "exemple": "The knives are in the drawer.",
+    "sens": "a box in a piece of furniture that slides out"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -595,6 +803,66 @@
     "juste": "She's at home.",
     "pourquoi": "Fixed expression with no article.",
     "aide_fr": "Expression fixe sans article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The man on the photo is my uncle.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The man in the photo is my uncle.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a photo: in.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The man on the photo is my uncle.",
+    "juste": "The man in the photo is my uncle.",
+    "pourquoi": "In a photo: in.",
+    "aide_fr": "Sur une photo : in."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The bank is near of the station.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The bank is near the station.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Near, with no of.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The bank is near of the station.",
+    "juste": "The bank is near the station.",
+    "pourquoi": "Near, with no of.",
+    "aide_fr": "Near, sans of."
    }
   },
   {
@@ -785,6 +1053,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with: under, next to, between, behind, in front of, opposite.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with: under, next to, between, behind, in front of, opposite.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "The cat is sleeping … the table (lower, covered).",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “under”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The cat is sleeping ___ the table (lower, covered).",
+    "reponse": "under",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: under, next to, between, behind, in front of, opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The bank is … the bakery and the post office (in the middle).",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “between”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The bank is ___ the bakery and the post office (in the middle).",
+    "reponse": "between",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: under, next to, between, behind, in front of, opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The car park is … the supermarket (at the back).",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “behind”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The car park is ___ the supermarket (at the back).",
+    "reponse": "behind",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -830,21 +1176,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -854,7 +1200,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-017/",
     "logo": true
    }
   }
@@ -862,8 +1207,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-017/"
 }

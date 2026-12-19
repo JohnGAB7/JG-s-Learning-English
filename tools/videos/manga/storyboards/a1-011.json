@@ -4,7 +4,7 @@
  "numero": 11,
  "titre": "Articles: a, an, the",
  "etat": "brouillon-genere",
- "duree_estimee_s": 559.0,
+ "duree_estimee_s": 721.0,
  "personnages_secondaires": {
   "Yanis": "voisin-cles-pied",
   "Laura": "responsable-pied"
@@ -321,6 +321,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What a nice surprise!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Exclamation.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What a nice surprise!",
+    "note": "Exclamation."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got a cat and a dog. The cat is black.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Second mention: the.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got a cat and a dog. The cat is black.",
+    "note": "Second mention: the."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The woman in the red coat is my aunt.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The sentence makes it specific.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The woman in the red coat is my aunt.",
+    "note": "The sentence makes it specific."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -332,10 +395,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -354,10 +417,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: An.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -376,14 +439,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: The. THE best.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“the”: /ðə/ before a consonant sound (the car), /ði/ before a vowel sound (the end). Strong form /ðiː/ for emphasis: “THE best”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "The /ð/ sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The. Ze. De.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The /ð/ sound in “the”: tongue between the teeth, voice on. Don't say “ze” or “de”."
    }
   },
   {
@@ -507,6 +592,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "World. It's the biggest city in the world.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "world. It's the biggest city in the world."
+    },
+    {
+     "qui": "marvette",
+     "dit": "World means the Earth and all its countries.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "world means the Earth and all its countries."
+    }
+   ],
+   "ecran": {
+    "mot": "world",
+    "exemple": "It's the biggest city in the world.",
+    "sens": "the Earth and all its countries"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Breakfast. I have breakfast at seven.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "breakfast. I have breakfast at seven."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Breakfast means the first meal of the day.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "breakfast means the first meal of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "breakfast",
+    "exemple": "I have breakfast at seven.",
+    "sens": "the first meal of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lunch. What do you eat for lunch?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "lunch. What do you eat for lunch?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lunch means the meal in the middle of the day.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "lunch means the meal in the middle of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "lunch",
+    "exemple": "What do you eat for lunch?",
+    "sens": "the meal in the middle of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dinner. We have dinner at eight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "dinner. We have dinner at eight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dinner means the main meal in the evening.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "dinner means the main meal in the evening."
+    }
+   ],
+   "ecran": {
+    "mot": "dinner",
+    "exemple": "We have dinner at eight.",
+    "sens": "the main meal in the evening"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Piano. My son plays the piano.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "piano. My son plays the piano."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Piano means a big musical instrument with black and white keys.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "piano means a big musical instrument with black and white keys."
+    }
+   ],
+   "ecran": {
+    "mot": "piano",
+    "exemple": "My son plays the piano.",
+    "sens": "a big musical instrument with black and white keys"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -595,6 +800,70 @@
     "juste": "She's a doctor.",
     "pourquoi": "A job in the singular: a / an is necessary.",
     "aide_fr": "Métier au singulier : a / an obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A hour",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "a hour"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: an hour.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Silent h: vowel sound, so an.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Silent h: vowel sound → an."
+    }
+   ],
+   "ecran": {
+    "faux": "a hour",
+    "juste": "an hour",
+    "pourquoi": "Silent h: vowel sound → an.",
+    "aide_fr": "Le h est muet : son voyelle → an."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "An university",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "an university"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a university.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“University” starts with the sound ⟦j⟧, so a.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“university” starts with the sound /j/ → a."
+    }
+   ],
+   "ecran": {
+    "faux": "an university",
+    "juste": "a university",
+    "pourquoi": "“university” starts with the sound /j/ → a.",
+    "aide_fr": "« university » commence par le son /j/ → a."
    }
   },
   {
@@ -785,6 +1054,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a, an, the or Ø (no article).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "My father is … architect.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “an”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My father is ___ architect.",
+    "reponse": "an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got a sister and a brother. … sister lives in Lille.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've got a sister and a brother. ___ sister lives in Lille.",
+    "reponse": "The",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an, the or Ø (no article).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… moon is very bright tonight.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ moon is very bright tonight.",
+    "reponse": "The",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -830,21 +1177,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -854,7 +1201,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-011/",
     "logo": true
    }
   }
@@ -862,8 +1208,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-011/"
 }

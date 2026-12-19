@@ -4,7 +4,7 @@
  "numero": 18,
  "titre": "Prepositions of time (at, on, in)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 507.0,
+ "duree_estimee_s": 665.0,
  "personnages_secondaires": {
   "Sarah": "voisine-tresses-pied",
   "Daniel": "voisin-lunettes-pied"
@@ -305,6 +305,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We go to the beach in summer.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Season, so in.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Season → in."
+    }
+   ],
+   "ecran": {
+    "phrase": "We go to the beach in summer.",
+    "note": "Season → in."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can't sleep at night.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "At night.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "at night."
+    }
+   ],
+   "ecran": {
+    "phrase": "I can't sleep at night.",
+    "note": "at night."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "See you on Saturday afternoon!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Day plus part of day, so on.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Day + part of day → on."
+    }
+   ],
+   "ecran": {
+    "phrase": "See you on Saturday afternoon!",
+    "note": "Day + part of day → on."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -316,10 +382,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: At.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -338,10 +404,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: On. In.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -360,14 +426,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Monday. Wednesday. Thursday.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Days of the week are stressed on the first syllable: MONday /ˈmʌndeɪ/, WEDnesday /ˈwenzdeɪ/ (the first d is silent), THURSday /ˈθɜːzdeɪ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Until”: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“until” /ənˈtɪl/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Until.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“until” /ənˈtɪl/: stress on the second syllable."
    }
   },
   {
@@ -491,6 +579,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Birthday. My birthday is on 12 August.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "birthday. My birthday is on 12 August."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Birthday means the day you were born, every year.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "birthday means the day you were born, every year."
+    }
+   ],
+   "ecran": {
+    "mot": "birthday",
+    "exemple": "My birthday is on 12 August.",
+    "sens": "the day you were born, every year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Season. Summer is my favourite season.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "season. Summer is my favourite season."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Season means spring, summer, autumn or winter.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "season means spring, summer, autumn or winter."
+    }
+   ],
+   "ecran": {
+    "mot": "season",
+    "exemple": "Summer is my favourite season.",
+    "sens": "spring, summer, autumn or winter"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Until. The shop is open until eight.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "until. The shop is open until eight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Until means up to a certain time.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "until means up to a certain time."
+    }
+   ],
+   "ecran": {
+    "mot": "until",
+    "exemple": "The shop is open until eight.",
+    "sens": "up to a certain time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Noon. Let's have lunch at noon.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "noon. Let's have lunch at noon."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Noon means 12 o'clock in the day.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "noon means 12 o'clock in the day."
+    }
+   ],
+   "ecran": {
+    "mot": "noon",
+    "exemple": "Let's have lunch at noon.",
+    "sens": "12 o'clock in the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Midnight. The party ends at midnight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "midnight. The party ends at midnight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Midnight means 12 o'clock at night.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "midnight means 12 o'clock at night."
+    }
+   ],
+   "ecran": {
+    "mot": "midnight",
+    "exemple": "The party ends at midnight.",
+    "sens": "12 o'clock at night"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -584,6 +792,69 @@
     "juste": "at 8 o'clock",
     "pourquoi": "Clock time → at.",
     "aide_fr": "Heure → at."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In the night",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "in the night"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: at night.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For night in general or a habit: at night. (In the night means during one particular night: I woke up in the night.)",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "For night in general or a habit: at night. (In the night = during one particular night: I woke up in the night.)"
+    }
+   ],
+   "ecran": {
+    "faux": "in the night",
+    "juste": "at night",
+    "pourquoi": "For night in general or a habit: at night. (In the night = during one particular night: I woke up in the night.)",
+    "aide_fr": "Pour la nuit en général ou une habitude : at night. (In the night = pendant une nuit précise : I woke up in the night.)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "On next week",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "on next week"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: next week.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No preposition before next, last, this, every.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "on next week",
+    "juste": "next week",
+    "pourquoi": "No preposition before next, last, this, every.",
+    "aide_fr": "Pas de préposition devant next, last, this, every."
    }
   },
   {
@@ -774,6 +1045,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with at, on, in or Ø (no preposition).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with at, on, in or Ø (no preposition).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I'm meeting Ana … Saturday morning.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “on”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm meeting Ana ___ Saturday morning.",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with at, on, in or Ø (no preposition).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're going to Kribi … next week.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Ø”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We're going to Kribi ___ next week.",
+    "reponse": "Ø",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with at, on, in or Ø (no preposition).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The train leaves … ten minutes.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The train leaves ___ ten minutes.",
+    "reponse": "in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -819,21 +1168,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -843,7 +1192,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-018/",
     "logo": true
    }
   }
@@ -851,8 +1199,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-018/"
 }
