@@ -1,0 +1,846 @@
+{
+ "id": "a1-010",
+ "niveau": "A1",
+ "numero": 10,
+ "titre": "Subject and object pronouns",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 484.0,
+ "personnages_secondaires": {
+  "Clara": "serveuse-pied",
+  "Mariam": "responsable-pied",
+  "Paul": "serveur-cafe-pied",
+  "Clara and Mariam": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two friends prepare a birthday party for their flatmate in their flat in Lyon.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I him know.",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Subject and object pronouns.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I know him.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Subject and object pronouns",
+    "niveau": "A1",
+    "numero": 10
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The subject pronoun does the action; it goes before the verb. The object pronoun receives the action; it goes after the verb or after a preposition (with, for, to, at…).",
+     "pose": "presente",
+     "duree": 12.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Subject plus verb plus object: I, you, he, she, it, we, they, so me, you, him, her, it, us, them.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Look at the board. Subject + verb + object: I · you · he · she · it · we · they → me · you · him · her · it · us · them."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Subject + verb + object: I · you · he · she · it · we · they → me · you · him · her · it · us · them",
+    "titre": "Subject and object: the table",
+    "aide_fr": "Sujet et complément : le tableau"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He knows me. I love you. I like him. Call her. I like it.",
+     "pose": "montre",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Object",
+     "Example 1",
+     "Example 2"
+    ],
+    "lignes": [
+     [
+      "I",
+      "me",
+      "I know him.",
+      "He knows me."
+     ],
+     [
+      "you",
+      "you",
+      "You're kind.",
+      "I love you."
+     ],
+     [
+      "he",
+      "him",
+      "He's nice.",
+      "I like him."
+     ],
+     [
+      "she",
+      "her",
+      "She's here.",
+      "Call her."
+     ],
+     [
+      "it",
+      "it",
+      "It's new.",
+      "I like it."
+     ],
+     [
+      "we",
+      "us",
+      "We're ready.",
+      "Wait for us!"
+     ],
+     [
+      "they",
+      "them",
+      "They're late.",
+      "Ask them."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In some languages the object pronoun goes before the verb. In English, it ALWAYS goes after the verb: I see her, He helps us. Never say “I her see”.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a preposition, use the object form too: with me, for her, to them, about us, between you and me. Don't say “with I” or “for she”.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Where the object pronoun goes",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, things have no gender: a table, a car, a city are all “it”. For a beautiful house, say “It's beautiful”.",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "For an animal you don't know, say “it”. For a pet you know, people often say “he” or “she”. For a person, don't say “it”: if you don't know if a baby is a boy or a girl, say “they” or “he or she”.",
+     "pose": "explique",
+     "duree": 18.9
+    }
+   ],
+   "ecran": {
+    "titre": "He, she, it or they?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After “to be”, in normal English, use the object form: “Who's there? — It's me.” “It is I” exists but is very formal and old-fashioned.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "To react, say “Me too” and “Me neither”, never “I too”. Don't repeat the subject with “me”: not “Me, I like tea”, but “I like tea” (stress I) or “Personally, I like tea”.",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Traps: It's me, Me too, my friend and I",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With verbs like give, send, show, tell and bring, there can be two objects: the thing and the person. With two nouns, you can say “Give Ana the book” or “Give the book to Ana”.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "When the thing is a pronoun (it, them), normally put the thing first, then “to” plus person: Give it to me. “Give me it” is heard in informal British English, but “Give it to me” is always safe.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "When the thing is a pronoun (it, them), normally put the thing first, then “to” + person: Give it to me. “Give me it” is heard in informal British English, but “Give it to me” is always safe."
+    }
+   ],
+   "ecran": {
+    "titre": "Two objects: “give it to me”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't understand him.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Object after the verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I don't understand him.",
+    "note": "Object after the verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can you help me?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Object after help.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Can you help me?",
+    "note": "Object after help."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This present is for you.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "After the preposition for.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "This present is for you.",
+    "note": "After the preposition for."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Object pronouns are often weak and unstressed: I like him (the h often disappears), Call her, Tell them.",
+     "pose": "ecoute",
+     "duree": 10.7,
+     "ecrit": "Object pronouns are often weak and unstressed: I like him /aɪ ˈlaɪk ɪm/ (the h often disappears), Call her /ˈkɔːl ə/, Tell them /ˈtel ðəm/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Object pronouns are often weak and unstressed: I like him /aɪ ˈlaɪk ɪm/ (the h often disappears), Call her /ˈkɔːl ə/, Tell them /ˈtel ðəm/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress them only for emphasis or contrast: I love HER, not HIM.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress them only for emphasis or contrast: I love HER, not HIM."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Them” starts with (tongue between the teeth, voice on). Don't say “dem” or “zem”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“them” /ðem/ starts with /ð/ (tongue between the teeth, voice on). Don't say “dem” or “zem”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“them” /ðem/ starts with /ð/ (tongue between the teeth, voice on). Don't say “dem” or “zem”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Help. Can you help me, please?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "help. Can you help me, please?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Help means make it easier for someone to do something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "help means make it easier for someone to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "help",
+    "exemple": "Can you help me, please?",
+    "sens": "make it easier for someone to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Call. Call me tonight.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "call. Call me tonight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Call means phone someone.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "call means phone someone."
+    }
+   ],
+   "ecran": {
+    "mot": "call",
+    "exemple": "Call me tonight.",
+    "sens": "phone someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ask. Ask her. She knows.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "ask. Ask her. She knows."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask means say a question to someone.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "ask means say a question to someone."
+    }
+   ],
+   "ecran": {
+    "mot": "ask",
+    "exemple": "Ask her. She knows.",
+    "sens": "say a question to someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tell. Tell them the news.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tell. Tell them the news."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell means give information to someone.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tell means give information to someone."
+    }
+   ],
+   "ecran": {
+    "mot": "tell",
+    "exemple": "Tell them the news.",
+    "sens": "give information to someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Send. Send it to me by email.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "send. Send it to me by email."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Send means make something go to someone.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "send means make something go to someone."
+    }
+   ],
+   "ecran": {
+    "mot": "send",
+    "exemple": "Send it to me by email.",
+    "sens": "make something go to someone"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I him know.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I know him.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The object pronoun goes after the verb.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I him know.",
+    "juste": "I know him.",
+    "pourquoi": "The object pronoun goes after the verb.",
+    "aide_fr": "Le pronom complément se place après le verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She helps we.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She helps us.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After the verb: object form (us).",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "She helps we.",
+    "juste": "She helps us.",
+    "pourquoi": "After the verb: object form (us).",
+    "aide_fr": "Après le verbe : forme complément (us)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This is for she.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This is for her.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a preposition: object form.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "This is for she.",
+    "juste": "This is for her.",
+    "pourquoi": "After a preposition: object form.",
+    "aide_fr": "Après une préposition : forme complément."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two friends prepare a birthday party for their flatmate in their flat in Lyon.",
+   "personnages": {
+    "Clara": "serveuse-pied",
+    "Mariam": "responsable-pied",
+    "Paul": "serveur-cafe-pied",
+    "Clara and Mariam": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Clara",
+     "dit": "Is the cake ready? Paul loves chocolate. I'm sure he'll love it.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "it = the cake."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Yes, it's in the fridge. Where are the candles? I can't find them.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "them = the candles."
+    },
+    {
+     "qui": "Clara",
+     "dit": "They're in my bag. Here, take them.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Subject they, object them."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Thanks. Are his parents coming?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Present continuous for a plan."
+    },
+    {
+     "qui": "Clara",
+     "dit": "Yes, they are. I'm meeting them at the station. And his sister is coming with us to the restaurant.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "them, us after a verb or preposition."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Great! I like her a lot.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "her = his sister."
+    },
+    {
+     "qui": "Clara",
+     "dit": "Me too. Shh! Someone's at the door. Is it him?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Me too; Is it him?"
+    },
+    {
+     "qui": "Paul",
+     "dit": "Hi, it's me! Why is it so dark in here?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "It's me."
+    },
+    {
+     "qui": "Clara and Mariam",
+     "dit": "Surprise! Happy birthday, Paul!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A birthday greeting."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Clara": "serveuse-pied",
+    "Mariam": "responsable-pied",
+    "Paul": "serveur-cafe-pied",
+    "Clara and Mariam": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Clara",
+     "dit": "Is the cake ready? Paul loves chocolate. I'm sure he'll love it.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Yes, it's in the fridge. Where are the candles? I can't find them.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Clara",
+     "dit": "They're in my bag. Here, take them.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Thanks. Are his parents coming?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the object pronoun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the object pronoun.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “me”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I",
+    "reponse": "me",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the object pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "he",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “him”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "he",
+    "reponse": "him",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the object pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "she",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “her”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "she",
+    "reponse": "her",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Subject or object: I-me, you-you, he-him, she-her, it-it, we-us, they-them.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Subject / object: I-me, you-you, he-him, she-her, it-it, we-us, they-them."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The object goes after the verb (I see her) or after a preposition (with us).",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A thing means it. A person whose gender you don't know means they ( plus are).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "A thing = it. A person whose gender you don't know = they (+ are)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It's me, Me too, my friend and I (subject) or my friend and me (object).",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "It's me · Me too · my friend and I (subject) / my friend and me (object)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Subject / object: I-me, you-you, he-him, she-her, it-it, we-us, they-them.",
+     "The object goes after the verb (I see her) or after a preposition (with us).",
+     "A thing = it. A person whose gender you don't know = they (+ are).",
+     "It's me · Me too · my friend and I (subject) / my friend and me (object)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-010/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-010/"
+}

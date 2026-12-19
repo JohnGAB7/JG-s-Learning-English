@@ -1,0 +1,907 @@
+{
+ "id": "a1-004",
+ "niveau": "A1",
+ "numero": 4,
+ "titre": "“To be”: negatives and questions",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 531.0,
+ "personnages_secondaires": {
+  "Nadia": "cliente-pied",
+  "Pierre": "chauffeur-taxi-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two colleagues talk on the phone before a meeting in Paris.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes, I'm.",
+     "pose": "inquiete",
+     "duree": 0.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: “To be”: negatives and questions.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Yes, I am.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "“To be”: negatives and questions",
+    "niveau": "A1",
+    "numero": 4
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To make “to be” negative, just add “not” after the verb: I am not, she is not, they are not. You don't need “do” with “to be”.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Negative: subject plus am or is or are plus not, Question: (Wh-) plus am or is or are plus subject?, Answer: Yes, I am. Or No, I'm not.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "Look at the board. Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Negative: subject + am / is / are + not · Question: (Wh-) + am / is / are + subject? · Answer: Yes, I am. / No, I'm not.",
+    "titre": "The negative",
+    "aide_fr": "La forme négative"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "—. You aren't. He isn't. We aren't. They aren't.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "—. you aren't. he isn't. we aren't. they aren't."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Full form",
+     "Short form 1",
+     "Short form 2"
+    ],
+    "lignes": [
+     [
+      "I",
+      "I am not",
+      "I'm not",
+      "—"
+     ],
+     [
+      "you",
+      "you are not",
+      "you're not",
+      "you aren't"
+     ],
+     [
+      "he / she / it",
+      "he is not",
+      "he's not",
+      "he isn't"
+     ],
+     [
+      "we",
+      "we are not",
+      "we're not",
+      "we aren't"
+     ],
+     [
+      "they",
+      "they are not",
+      "they're not",
+      "they aren't"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To ask a question with the answer yes or no, put the verb before the subject: You are French, so Are you French? You don't need “do”.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "To ask a question with the answer yes or no, put the verb before the subject: You are French → Are you French? You don't need “do”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“You are ready?” with a rising voice is possible only to show surprise. The normal question is “Are you ready?”.",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Negative questions (Aren't you hungry? Isn't it beautiful?) show surprise or expect “yes”. With I, say “Aren't I?”: Aren't I right?",
+     "pose": "reflechi",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Yes / no questions: change the order",
+    "tableau": {
+     "entetes": [
+      "Statement",
+      "Question",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "I am late.",
+       "Am I late?",
+       "am before I"
+      ],
+      [
+       "You are a student.",
+       "Are you a student?",
+       "are before you"
+      ],
+      [
+       "He is at work.",
+       "Is he at work?",
+       "is before he"
+      ],
+      [
+       "It is far.",
+       "Is it far?",
+       "is before it"
+      ],
+      [
+       "They are ready.",
+       "Are they ready?",
+       "are before they"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes or No plus pronoun plus verb. Use the same verb as in the question.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "In English, only “Yes” or “No” can sound unfriendly. Add a short answer: Yes / No + pronoun + verb. Use the same verb as in the question."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Important rule: never use a short form in a positive short answer. Say “Yes, I am”, “Yes, she is”, never “Yes, I'm” or “Yes, she's”. In negative answers, short forms are normal: No, I'm not. No, he isn't.",
+     "pose": "explique",
+     "duree": 16.3
+    },
+    {
+     "qui": "john",
+     "dit": "In the answer, use a pronoun, not the noun: Is your brother at home? — Yes, he is (not “Yes, my brother is”).",
+     "pose": "reflechi",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Short answers",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Yes",
+      "No"
+     ],
+     "lignes": [
+      [
+       "Are you tired?",
+       "Yes, I am.",
+       "No, I'm not."
+      ],
+      [
+       "Is he Belgian?",
+       "Yes, he is.",
+       "No, he isn't. / No, he's not."
+      ],
+      [
+       "Is it cold?",
+       "Yes, it is.",
+       "No, it isn't. / No, it's not."
+      ],
+      [
+       "Are we late?",
+       "Yes, we are. / Yes, you are.",
+       "No, we aren't. / No, you aren't."
+      ],
+      [
+       "Are they ready?",
+       "Yes, they are.",
+       "No, they aren't. / No, they're not."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For an open question, put the question word first, then the verb, then the subject: question word plus am or is or are plus subject? The main question words: what, where, who, how, how old, when, why.",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "For an open question, put the question word first, then the verb, then the subject: question word + am / is / are + subject? The main question words: what, where, who, how, how old, when, why."
+    },
+    {
+     "qui": "marvette",
+     "dit": "When we speak, “is” is often short after the question word: What's, Where's, Who's, How's. In writing, don't shorten “are” in these questions (write “Where are you?”). You will study Wh- questions in more detail in lesson 29.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Questions with a question word",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never mix “to be” and “do”: “Do you are?” and “I don't be…” are wrong. With “to be”, change the order or add not. That's all.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Never mix “to be” and “do”: “Do you are…?” and “I don't be…” are wrong. With “to be”, change the order or add not. That's all."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Some ideas use a verb in English, not “be” plus adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?",
+     "pose": "explique",
+     "duree": 21.9,
+     "ecrit": "Some ideas use a verb in English, not “be” + adjective. The most common one: “agree” is a verb, so say “I agree” and “Do you agree?”, never “I am agree” or “Are you agree?”. But “afraid” and “right” are adjectives, so they use be: Are you afraid? Are you right?"
+    }
+   ],
+   "ecran": {
+    "titre": "Traps: “to be” or “do”?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not tired.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The only short form with I.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm not tired.",
+    "note": "The only short form with I."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She isn't at home. Or She's not at home.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "She isn't at home. / She's not at home."
+    },
+    {
+     "qui": "john",
+     "dit": "Two correct short forms.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She isn't at home. / She's not at home.",
+    "note": "Two correct short forms."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We aren't from Paris. We're from Lille.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative, then the correct information.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "We aren't from Paris. We're from Lille.",
+    "note": "Negative, then the correct information."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Isn't” and “aren't”: the final t is light, sometimes almost silent before a consonant (She isn't here).",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "“isn't” /ˈɪznt/ and “aren't” /ɑːnt/: the final t is light, sometimes almost silent before a consonant (She isn't here)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“isn't” /ˈɪznt/ and “aren't” /ɑːnt/: the final t is light, sometimes almost silent before a consonant (She isn't here)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Yes or no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end.",
+     "pose": "ecoute",
+     "duree": 11.1,
+     "ecrit": "Yes / no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Yes / no question (Are you ready?): your voice goes up at the end. Wh- question (Where are you?): your voice goes down at the end."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In questions, “are” is weak: Are you or ⟦ɑː jə⟧ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: ⟦æm⟧.",
+     "pose": "ecoute",
+     "duree": 12.4,
+     "ecrit": "In questions, “are” is weak: Are you /ə juː/ or /ɑː jə/ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: /æm/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In questions, “are” is weak: Are you /ə juː/ or /ɑː jə/ in fast speech. In a short answer (Yes, I am), the verb is strong and stressed: /æm/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ready. Are you ready to start?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ready. Are you ready to start?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ready means prepared to do something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "ready means prepared to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "ready",
+    "exemple": "Are you ready to start?",
+    "sens": "prepared to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sure. Are you sure? — Yes, I am.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "sure. Are you sure? — Yes, I am."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sure means certain.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "sure means certain."
+    }
+   ],
+   "ecran": {
+    "mot": "sure",
+    "exemple": "Are you sure? — Yes, I am.",
+    "sens": "certain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Open. Is the bank open today?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "open. Is the bank open today?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Open means people can go in.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "open means people can go in."
+    }
+   ],
+   "ecran": {
+    "mot": "open",
+    "exemple": "Is the bank open today?",
+    "sens": "people can go in"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Closed. The museum isn't open; it's closed.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "closed. The museum isn't open; it's closed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Closed means not open.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "closed means not open."
+    }
+   ],
+   "ecran": {
+    "mot": "closed",
+    "exemple": "The museum isn't open; it's closed.",
+    "sens": "not open"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Far. Is the station far from here?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "far. Is the station far from here?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Far means a long way away.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "far means a long way away."
+    }
+   ],
+   "ecran": {
+    "mot": "far",
+    "exemple": "Is the station far from here?",
+    "sens": "a long way away"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Yes, I'm.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Yes, I am.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No short form in a positive short answer.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Yes, I'm.",
+    "juste": "Yes, I am.",
+    "pourquoi": "No short form in a positive short answer.",
+    "aide_fr": "Pas de contraction dans une réponse courte affirmative."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I amn't hungry.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm not hungry.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With I, the only short form is I'm not.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I amn't hungry.",
+    "juste": "I'm not hungry.",
+    "pourquoi": "With I, the only short form is I'm not.",
+    "aide_fr": "Avec I, une seule forme courte : I'm not."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you are ready?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Are you ready?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “do” with “to be”: change the order.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Do you are ready?",
+    "juste": "Are you ready?",
+    "pourquoi": "No “do” with “to be”: change the order.",
+    "aide_fr": "Avec « to be », pas de do : on inverse le sujet et le verbe."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two colleagues talk on the phone before a meeting in Paris.",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Pierre": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Nadia",
+     "dit": "Hi, Pierre. Where are you? Are you at the office?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A Wh- question, then a yes / no question."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "No, I'm not. I'm on the train. Am I late?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Short answer; question with I."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Negative short answer."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Yes, she is. But she isn't very well today.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "“Yes, she is”: no short form."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Oh no. What's the problem? Is she ill?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "What's = What is."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "No, she isn't ill. She's just tired.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Negative + correct information."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "OK. Are the documents ready?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Plural subject: are."
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Yes, they are. They're in my bag. See you soon!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Pronoun “they” in the answer."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Pierre": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Hi, Pierre. Where are you? Are you at the office?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Pierre",
+     "dit": "No, I'm not. I'm on the train. Am I late?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Nadia",
+     "dit": "No, you aren't. The meeting is at ten. Is Lisa with you?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Pierre",
+     "dit": "Yes, she is. But she isn't very well today.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the sentence in the negative (short form).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I am hungry.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm not hungry”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I am hungry.",
+    "reponse": "I'm not hungry.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She is at work.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She isn't at work. Or She's not at work”.",
+     "pose": "pouce",
+     "duree": 5.1,
+     "ecrit": "The answer is “She isn't at work. / She's not at work”."
+    }
+   ],
+   "ecran": {
+    "question": "She is at work.",
+    "reponse": "She isn't at work. / She's not at work.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They are Canadian.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “They aren't Canadian. Or They're not Canadian”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “They aren't Canadian. / They're not Canadian”."
+    }
+   ],
+   "ecran": {
+    "question": "They are Canadian.",
+    "reponse": "They aren't Canadian. / They're not Canadian.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Negative: am or is or are plus not, so I'm not, she isn't (she's not), they aren't (they're not).",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes or no question: change the order, so Are you ready? Is it far? Never “do” with “to be”.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short answer: Yes, I am or No, I'm not. No short form after Yes.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Short answer: Yes, I am / No, I'm not. No short form after Yes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Open question: Wh- plus be plus subject, so Where are you? What's your name?",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Open question: Wh- + be + subject → Where are you? What's your name?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Negative: am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not).",
+     "Yes / no question: change the order → Are you ready? Is it far? Never “do” with “to be”.",
+     "Short answer: Yes, I am / No, I'm not. No short form after Yes.",
+     "Open question: Wh- + be + subject → Where are you? What's your name?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-004/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-004/"
+}

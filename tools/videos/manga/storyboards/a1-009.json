@@ -1,0 +1,890 @@
+{
+ "id": "a1-009",
+ "niveau": "A1",
+ "numero": 9,
+ "titre": "Present simple or present continuous?",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 520.0,
+ "personnages_secondaires": {
+  "Jérémy": "etudiant-pied",
+  "Awa": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "On a train from Paris to Brussels, two travellers start talking.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'm knowing her very well.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Present simple or present continuous?",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Almost! Today's lesson: Present simple or present continuous?."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I know her very well.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Present simple or present continuous?",
+    "niveau": "A1",
+    "numero": 9
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The present simple looks at life in general: things that repeat, things that are true, things that last. The present continuous looks at the moment: what is happening now or what is temporary.",
+     "pose": "presente",
+     "duree": 14.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Habit, fact, permanent, state, so I work or I know, Now, temporary, change, so I'm working.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Look at the board. Habit, fact, permanent, state → I work / I know · Now, temporary, change → I'm working."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Habit, fact, permanent, state → I work / I know · Now, temporary, change → I'm working",
+    "titre": "The main rule in one table",
+    "aide_fr": "La règle de base en un tableau"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Action now: I'm walking to work now. Temporary situation: She's living with a friend this month. Change in progress: The water is getting hot. Arranged plan: I'm leaving tomorrow (lesson 50). Action verbs only.",
+     "pose": "montre",
+     "duree": 14.6,
+     "ecrit": "action now: I'm walking to work now. temporary situation: She's living with a friend this month. change in progress: The water is getting hot. arranged plan: I'm leaving tomorrow (lesson 50). action verbs only."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Present simple",
+     "Present continuous"
+    ],
+    "lignes": [
+     [
+      "habit: I walk to work.",
+      "action now: I'm walking to work now."
+     ],
+     [
+      "permanent situation: She lives in Douala.",
+      "temporary situation: She's living with a friend this month."
+     ],
+     [
+      "general truth: Water boils at 100 °C.",
+      "change in progress: The water is getting hot."
+     ],
+     [
+      "timetable: The train leaves at 8.",
+      "arranged plan: I'm leaving tomorrow (lesson 50)."
+     ],
+     [
+      "state verbs: I know, I want, I like.",
+      "action verbs only."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some words are strong clues for the choice. They are not absolute rules, but they help a lot.",
+     "pose": "explique",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present simple: always, usually, often, sometimes, never, every day or week, on Mondays, at the weekend, once a week, in general.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Present simple: always, usually, often, sometimes, never, every day / week, on Mondays, at the weekend, once a week, in general."
+    }
+   ],
+   "ecran": {
+    "titre": "Signal words",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These questions look similar, but their meaning is very different. “What do you do?” (present simple) asks about your job. “What are you doing?” (present continuous) asks about your activity at this moment.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the same way, “Where do you live?” asks about your permanent home, but “Where are you staying?” asks where you sleep during a trip.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "“What do you do?” or “What are you doing?”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "State verbs describe a thought, a feeling, a sense or possession, not an action. We normally use them in the present simple, even for this moment.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "This is a classic trap: you want to say something about now, so you think “now means -ing”. But “want” is a state verb: I want a coffee now.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "This is a classic trap: you want to say something about now, so you think “now = -ing”. But “want” is a state verb: I want a coffee now."
+    },
+    {
+     "qui": "john",
+     "dit": "You sometimes hear “I'm loving it” (an advertising slogan). It is informal and expressive: don't use it in your own sentences for now.",
+     "pose": "reflechi",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "State verbs",
+    "tableau": {
+     "entetes": [
+      "Group",
+      "Verbs",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "likes, feelings",
+       "like, love, hate, prefer, want, need",
+       "I need help now."
+      ],
+      [
+       "thinking, knowing",
+       "know, understand, believe, remember, forget, mean, think (= have an opinion)",
+       "Do you understand me?"
+      ],
+      [
+       "senses",
+       "see, hear, smell, taste (not on purpose)",
+       "I can't see anything. / I hear music."
+      ],
+      [
+       "possession",
+       "have (= own), own, belong",
+       "This bag belongs to Ana."
+      ],
+      [
+       "description",
+       "seem, look like, cost, weigh, contain",
+       "This phone costs 300 euros."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A few verbs are state verbs with one meaning and action verbs with another. With the action meaning, they can be in the present continuous.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "The most common is “think”. I think it's a good idea ( means my opinion, state) or I'm thinking about my holiday ( means using my mind now, action).",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "The most common is “think”. I think it's a good idea (= my opinion, state) / I'm thinking about my holiday (= using my mind now, action)."
+    }
+   ],
+   "ecran": {
+    "titre": "Verbs with two meanings",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "State meaning (present simple)",
+      "Action meaning (present continuous)"
+     ],
+     "lignes": [
+      [
+       "think",
+       "I think you're right. (opinion)",
+       "I'm thinking about it. (considering)"
+      ],
+      [
+       "have",
+       "She has two cars. (own)",
+       "She's having lunch. (eating)"
+      ],
+      [
+       "see",
+       "I see what you mean. (understand)",
+       "I'm seeing the doctor at five. (meeting)"
+      ],
+      [
+       "taste",
+       "This soup tastes good. (has a flavour)",
+       "He's tasting the soup. (trying it)"
+      ],
+      [
+       "look",
+       "You look tired. (seem)",
+       "I'm looking at the map. (using my eyes)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I usually drink tea, but today I'm drinking coffee.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Usually, so simple; today, so continuous.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "usually → simple; today → continuous."
+    }
+   ],
+   "ecran": {
+    "phrase": "I usually drink tea, but today I'm drinking coffee.",
+    "note": "usually → simple; today → continuous."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He works in Liège, but this week he's working in Namur.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Permanent vs temporary.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "permanent vs temporary."
+    }
+   ],
+   "ecran": {
+    "phrase": "He works in Liège, but this week he's working in Namur.",
+    "note": "permanent vs temporary."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Listen! The neighbours are arguing again.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Listen!, so continuous.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Listen! → continuous."
+    }
+   ],
+   "ecran": {
+    "phrase": "Listen! The neighbours are arguing again.",
+    "note": "Listen! → continuous."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In present continuous sentences, the auxiliary is short and joined: she's working, we're or ⟦wə⟧.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "In present continuous sentences, the auxiliary is short and joined: she's working /ʃiːz ˈwɜːkɪŋ/, we're /wɪə/ or /wə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In present continuous sentences, the auxiliary is short and joined: she's working /ʃiːz ˈwɜːkɪŋ/, we're /wɪə/ or /wə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't drop the -s of the present simple (she works) or the short form of the continuous (she's working). These sounds show the tense when you speak.",
+     "pose": "ecoute",
+     "duree": 12.0,
+     "ecrit": "Don't drop the -s of the present simple (she works /wɜːks/) or the short form of the continuous (she's working). These sounds show the tense when you speak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Don't drop the -s of the present simple (she works /wɜːks/) or the short form of the continuous (she's working). These sounds show the tense when you speak."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“What do you do?” often sounds like ⟦wɒt də jə ˈduː⟧, with stress on the last “do”. “What are you doing?”: stress on DO-ing.",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "“What do you do?” often sounds like /wɒt də jə ˈduː/, with stress on the last “do”. “What are you doing?”: stress on DO-ing."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“What do you do?” often sounds like /wɒt də jə ˈduː/, with stress on the last “do”. “What are you doing?”: stress on DO-ing."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Usually. I usually take the train.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "usually. I usually take the train."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Usually means in most cases.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "usually means in most cases."
+    }
+   ],
+   "ecran": {
+    "mot": "usually",
+    "exemple": "I usually take the train.",
+    "sens": "in most cases"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Currently. She's currently living in Ghent.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "currently. She's currently living in Ghent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Currently means now, at this time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "currently means now, at this time."
+    }
+   ],
+   "ecran": {
+    "mot": "currently",
+    "exemple": "She's currently living in Ghent.",
+    "sens": "now, at this time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These days. I'm very busy these days.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "these days. I'm very busy these days."
+    },
+    {
+     "qui": "marvette",
+     "dit": "These days means in this recent period.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "these days means in this recent period."
+    }
+   ],
+   "ecran": {
+    "mot": "these days",
+    "exemple": "I'm very busy these days.",
+    "sens": "in this recent period"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stay. Where are you staying?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "stay. Where are you staying?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stay means live in a place for a short time.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "stay means live in a place for a short time."
+    }
+   ],
+   "ecran": {
+    "mot": "stay",
+    "exemple": "Where are you staying?",
+    "sens": "live in a place for a short time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Know. Do you know the answer?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "know. Do you know the answer?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Know means have information in your mind.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "know means have information in your mind."
+    }
+   ],
+   "ecran": {
+    "mot": "know",
+    "exemple": "Do you know the answer?",
+    "sens": "have information in your mind"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm knowing her very well.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I know her very well.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Know” is a state verb: present simple.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I'm knowing her very well.",
+    "juste": "I know her very well.",
+    "pourquoi": "“Know” is a state verb: present simple.",
+    "aide_fr": "« Know » est un verbe d'état : présent simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Look! The bus comes.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Look! The bus is coming.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Action happening now (Look!), so present continuous.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Action happening now (Look!) → present continuous."
+    }
+   ],
+   "ecran": {
+    "faux": "Look! The bus comes.",
+    "juste": "Look! The bus is coming.",
+    "pourquoi": "Action happening now (Look!) → present continuous.",
+    "aide_fr": "Action en cours (Look!) → présent continu."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm going to the gym every Monday.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I go to the gym every Monday.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Habit (every Monday), so present simple.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Habit (every Monday) → present simple."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm going to the gym every Monday.",
+    "juste": "I go to the gym every Monday.",
+    "pourquoi": "Habit (every Monday) → present simple.",
+    "aide_fr": "Habitude (every Monday) → présent simple."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "On a train from Paris to Brussels, two travellers start talking.",
+   "personnages": {
+    "Jérémy": "etudiant-pied",
+    "Awa": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Jérémy",
+     "dit": "Excuse me, is this seat free? — Thanks. Are you going to Brussels too?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Action now: are you going."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Yes. I live in Paris, but I'm working in Brussels this month.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Permanent vs temporary."
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Oh, really? What do you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A question about her job."
+    },
+    {
+     "qui": "Awa",
+     "dit": "I'm a translator. I usually work at home, but now I'm helping a team at the European Parliament.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "usually → simple; now → continuous."
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Interesting! And what are you reading?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Activity now."
+    },
+    {
+     "qui": "Awa",
+     "dit": "A novel by a Cameroonian writer. I love it. Do you know Léonora Miano?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "State verbs: love, know."
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Yes, I know her books! I think they're excellent.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "think = opinion: present simple."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Oh look, we're arriving. The train is slowing down.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Happening now."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Jérémy": "etudiant-pied",
+    "Awa": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Excuse me, is this seat free? — Thanks. Are you going to Brussels too?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Awa",
+     "dit": "Yes. I live in Paris, but I'm working in Brussels this month.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Oh, really? What do you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Awa",
+     "dit": "I'm a translator. I usually work at home, but now I'm helping a team at the European Parliament.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I (go or am going) to work by bike every day.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "I (go / am going) to work by bike every day.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “go”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I (go / am going) to work by bike every day.",
+    "reponse": "go",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be quiet! The baby (sleeps or is sleeping).",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "Be quiet! The baby (sleeps / is sleeping).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is sleeping”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Be quiet! The baby (sleeps / is sleeping).",
+    "reponse": "is sleeping",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She (doesn't eat or isn't eating) meat. She's vegetarian.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "She (doesn't eat / isn't eating) meat. She's vegetarian.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “doesn't eat”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "She (doesn't eat / isn't eating) meat. She's vegetarian.",
+    "reponse": "doesn't eat",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Present simple: habits, facts, permanent situations, timetables, state verbs.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present continuous: actions now, temporary situations, changes in progress.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Signal words: every day, usually, never, so simple; now, at the moment, this week, Look!, so continuous.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Signal words: every day, usually, never → simple; now, at the moment, this week, Look! → continuous."
+    },
+    {
+     "qui": "marvette",
+     "dit": "State verbs (know, want, like, need, understand, belong): present simple, even now.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Present simple: habits, facts, permanent situations, timetables, state verbs.",
+     "Present continuous: actions now, temporary situations, changes in progress.",
+     "Signal words: every day, usually, never → simple; now, at the moment, this week, Look! → continuous.",
+     "State verbs (know, want, like, need, understand, belong): present simple, even now."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-009/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-009/"
+}
