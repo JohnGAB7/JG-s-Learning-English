@@ -1,0 +1,930 @@
+{
+ "id": "a1-026",
+ "niveau": "A1",
+ "numero": 26,
+ "titre": "Food and meals",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 449.0,
+ "personnages_secondaires": {
+  "Brice": "etudiant-pied",
+  "Hannah": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Douala, two colleagues, Brice and Hannah (from Canada), choose a restaurant for lunch.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I take my breakfast at 7.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Food and meals.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I have breakfast at 7.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Food and meals",
+    "niveau": "A1",
+    "numero": 26
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The three meals are “breakfast” (morning), “lunch” (midday) and “dinner” (evening). A little food between meals is “a snack”.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Have breakfast or lunch or dinner, What do you have for breakfast?, a glass of water, a piece of bread.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. have breakfast / lunch / dinner · What do you have for breakfast? · a glass of water, a piece of bread."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "have breakfast / lunch / dinner · What do you have for breakfast? · a glass of water, a piece of bread",
+    "titre": "The meals of the day",
+    "aide_fr": "Les repas de la journée"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yes (but “fruit” in general: no). Mostly yes. Eggs yes; meat no. No. No.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "yes (but “fruit” in general: no). mostly yes. eggs yes; meat no. no. no."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Group",
+     "Words",
+     "Countable?"
+    ],
+    "lignes": [
+     [
+      "Fruit",
+      "an apple · a banana · an orange · a mango · a pineapple · grapes",
+      "yes (but “fruit” in general: no)"
+     ],
+     [
+      "Vegetables",
+      "a tomato · a potato · an onion · a carrot · beans · salad",
+      "mostly yes"
+     ],
+     [
+      "Meat and fish",
+      "chicken · beef · pork · fish · eggs",
+      "eggs yes; meat no"
+     ],
+     [
+      "Basics",
+      "bread · rice · pasta · plantain · cassava",
+      "no"
+     ],
+     [
+      "Dairy",
+      "milk · cheese · butter · yoghurt",
+      "no"
+     ],
+     [
+      "Drinks",
+      "water · tea · coffee · juice · soft drinks",
+      "no (but “a coffee” in a café)"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Here are the most useful words in groups. Many foods (rice, bread, meat, cheese, water) are uncountable: they have no plural and don't take “a”.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Food and drink",
+    "tableau": {
+     "entetes": [
+      "Group",
+      "Words",
+      "Countable?"
+     ],
+     "lignes": [
+      [
+       "Fruit",
+       "an apple · a banana · an orange · a mango · a pineapple · grapes",
+       "yes (but “fruit” in general: no)"
+      ],
+      [
+       "Vegetables",
+       "a tomato · a potato · an onion · a carrot · beans · salad",
+       "mostly yes"
+      ],
+      [
+       "Meat and fish",
+       "chicken · beef · pork · fish · eggs",
+       "eggs yes; meat no"
+      ],
+      [
+       "Basics",
+       "bread · rice · pasta · plantain · cassava",
+       "no"
+      ],
+      [
+       "Dairy",
+       "milk · cheese · butter · yoghurt",
+       "no"
+      ],
+      [
+       "Drinks",
+       "water · tea · coffee · juice · soft drinks",
+       "no (but “a coffee” in a café)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some foods are countable: an apple, two apples, an egg. Others are uncountable: bread, rice, water, milk, meat, cheese, sugar. Don't say “a bread” or “two waters” (but in a café, “two coffees” means two cups of coffee).",
+     "pose": "explique",
+     "duree": 16.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "To talk in general, use the noun alone: “I like bread.” For an amount that is not exact, use “some” (lesson 31): “I'd like some water.”",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Counting things you can't count",
+    "tableau": {
+     "entetes": [
+      "Quantity word",
+      "Examples",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "a glass of",
+       "a glass of water / milk / juice",
+       "cold drinks"
+      ],
+      [
+       "a cup of",
+       "a cup of tea / coffee",
+       "hot drinks"
+      ],
+      [
+       "a bottle of",
+       "a bottle of water / oil",
+       "a closed container"
+      ],
+      [
+       "a piece of",
+       "a piece of bread / cake / cheese",
+       "a part of something"
+      ],
+      [
+       "a slice of",
+       "a slice of bread / pizza",
+       "a thin, flat piece"
+      ],
+      [
+       "a bowl of",
+       "a bowl of rice / soup",
+       "a deep round dish"
+      ],
+      [
+       "a kilo of",
+       "a kilo of rice / tomatoes",
+       "1,000 grams"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your tastes: “I like fish”, “I don't like coffee”, “My favourite food is ndolé”. Your diet: “I'm vegetarian” (I don't eat meat), “I don't eat pork”.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "To describe a dish: delicious, tasty (with a good taste), spicy or hot (with a lot of chilli), sweet (with sugar), salty (with salt), fresh (new, not old).",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "To describe a dish: delicious, tasty (with a good taste), spicy / hot (with a lot of chilli), sweet (with sugar), salty (with salt), fresh (new, not old)."
+    }
+   ],
+   "ecran": {
+    "titre": "Saying what you like and describing a dish",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some words look like words in other languages but have a different meaning, and some change between British and American English.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Confusing food words",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "Real meaning",
+      "Careful"
+     ],
+     "lignes": [
+      [
+       "raisins",
+       "dried grapes",
+       "fresh ones = grapes"
+      ],
+      [
+       "chips (UK)",
+       "long pieces of fried potato",
+       "US: fries; thin dry ones: crisps (UK), chips (US)"
+      ],
+      [
+       "biscuits (UK)",
+       "small, dry, sweet cakes",
+       "US: cookies"
+      ],
+      [
+       "entrée (US)",
+       "the main course",
+       "first course: starter (UK), appetizer (US)"
+      ],
+      [
+       "marmalade",
+       "jam made from oranges",
+       "other fruit: jam"
+      ],
+      [
+       "dessert /dɪˈzɜːt/",
+       "sweet food after a meal",
+       "desert /ˈdezət/ = a dry, sandy place"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have breakfast at half past six.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have plus meal, no article.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "have + meal, no article."
+    }
+   ],
+   "ecran": {
+    "phrase": "I have breakfast at half past six.",
+    "note": "have + meal, no article."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What do you have for lunch? — Usually rice and fish.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "For plus meal.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "for + meal."
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you have for lunch? — Usually rice and fish.",
+    "note": "for + meal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We have dinner with the family on Sundays.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A habit: present simple.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "We have dinner with the family on Sundays.",
+    "note": "A habit: present simple."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Vegetable” has three syllables: ⟦ˈvedʒtəbl⟧ (“vedj-te-bl”), not four.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“vegetable” has three syllables: /ˈvedʒtəbl/ (“vedj-te-bl”), not four."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“vegetable” has three syllables: /ˈvedʒtəbl/ (“vedj-te-bl”), not four."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Breakfast”: “brek-fest”, not “break-fast”.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "“breakfast” /ˈbrekfəst/: “brek-fest”, not “break-fast”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“breakfast” /ˈbrekfəst/: “brek-fest”, not “break-fast”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't mix up “chicken” (the bird, the meat) and “kitchen” (the room): the “ch” sound moves.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "Don't mix up “chicken” /ˈtʃɪkɪn/ (the bird, the meat) and “kitchen” /ˈkɪtʃɪn/ (the room): the “ch” sound moves."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Don't mix up “chicken” /ˈtʃɪkɪn/ (the bird, the meat) and “kitchen” /ˈkɪtʃɪn/ (the room): the “ch” sound moves."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Breakfast. I have breakfast at seven.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "breakfast. I have breakfast at seven."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Breakfast means the first meal of the day.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "breakfast means the first meal of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "breakfast",
+    "exemple": "I have breakfast at seven.",
+    "sens": "the first meal of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lunch. Let's have lunch together.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "lunch. Let's have lunch together."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lunch means the meal in the middle of the day.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "lunch means the meal in the middle of the day."
+    }
+   ],
+   "ecran": {
+    "mot": "lunch",
+    "exemple": "Let's have lunch together.",
+    "sens": "the meal in the middle of the day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dinner. Dinner is ready!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "dinner. Dinner is ready!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dinner means the main meal in the evening.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "dinner means the main meal in the evening."
+    }
+   ],
+   "ecran": {
+    "mot": "dinner",
+    "exemple": "Dinner is ready!",
+    "sens": "the main meal in the evening"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Snack. I have a snack at four o'clock.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "snack. I have a snack at four o'clock."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Snack means a little food between meals.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "snack means a little food between meals."
+    }
+   ],
+   "ecran": {
+    "mot": "snack",
+    "exemple": "I have a snack at four o'clock.",
+    "sens": "a little food between meals"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vegetable. Eat your vegetables!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "vegetable. Eat your vegetables!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Vegetable means a plant we eat, like a carrot or an onion.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "vegetable means a plant we eat, like a carrot or an onion."
+    }
+   ],
+   "ecran": {
+    "mot": "vegetable",
+    "exemple": "Eat your vegetables!",
+    "sens": "a plant we eat, like a carrot or an onion"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I take my breakfast at 7.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have breakfast at 7.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a meal: “have”, with no article.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I take my breakfast at 7.",
+    "juste": "I have breakfast at 7.",
+    "pourquoi": "For a meal: “have”, with no article.",
+    "aide_fr": "Pour un repas : « have », sans article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can I have a bread?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can I have some bread? Or Can I have a piece of bread?",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: Can I have some bread? / Can I have a piece of bread?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Bread” is uncountable.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "Can I have a bread?",
+    "juste": "Can I have some bread? / Can I have a piece of bread?",
+    "pourquoi": "“Bread” is uncountable.",
+    "aide_fr": "« Bread » est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I eat a rice every day.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I eat rice every day.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “a” before an uncountable noun.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I eat a rice every day.",
+    "juste": "I eat rice every day.",
+    "pourquoi": "No “a” before an uncountable noun.",
+    "aide_fr": "Pas de « a » devant un indénombrable."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Douala, two colleagues, Brice and Hannah (from Canada), choose a restaurant for lunch.",
+   "personnages": {
+    "Brice": "etudiant-pied",
+    "Hannah": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Brice",
+     "dit": "It's one o'clock. Let's have lunch!",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "have lunch: no article."
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Good idea. I'm hungry. What do people eat here for lunch?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "for + meal."
+    },
+    {
+     "qui": "Brice",
+     "dit": "Try ndolé. It's a dish with leaves, peanuts and meat or fish.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A dish from Cameroon."
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Is it spicy?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "spicy = with chilli."
+    },
+    {
+     "qui": "Brice",
+     "dit": "Not very. And you can have it with plantain or rice.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Uncountable: no “a”."
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Perfect. I love plantain. And to drink?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "“to drink” = for a drink."
+    },
+    {
+     "qui": "Brice",
+     "dit": "A bottle of water for me, and a fresh juice for you?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Quantity word: a bottle of."
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Yes, please. Mango juice! This is a delicious lunch.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "“a delicious lunch”: article because of the adjective."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Brice": "etudiant-pied",
+    "Hannah": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Brice",
+     "dit": "It's one o'clock. Let's have lunch!",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Good idea. I'm hungry. What do people eat here for lunch?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Brice",
+     "dit": "Try ndolé. It's a dish with leaves, peanuts and meat or fish.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Hannah",
+     "dit": "Is it spicy?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the name of the meal.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the name of the meal.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The meal in the morning",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “breakfast”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The meal in the morning",
+    "reponse": "breakfast",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the name of the meal.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The meal in the middle of the day",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “lunch”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The meal in the middle of the day",
+    "reponse": "lunch",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the name of the meal.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The main meal in the evening",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “dinner”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The main meal in the evening",
+    "reponse": "dinner",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have breakfast or lunch or dinner (not take, no article); What do you have for lunch?",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "have breakfast / lunch / dinner (not take, no article); What do you have for lunch?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bread, rice, water, milk, meat, cheese: uncountable, no “a”, no plural.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "bread, rice, water, milk, meat, cheese: uncountable, no “a”, no plural."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To count: a glass of, a cup of, a bottle of, a piece of, a slice of, a bowl of.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careful: grapes (fresh) vs raisins (dried); chips (UK) means fries (US); a cook means a person, a cooker means a machine.",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "Careful: grapes (fresh) vs raisins (dried); chips (UK) = fries (US); a cook = a person, a cooker = a machine."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "have breakfast / lunch / dinner (not take, no article); What do you have for lunch?",
+     "bread, rice, water, milk, meat, cheese: uncountable, no “a”, no plural.",
+     "To count: a glass of, a cup of, a bottle of, a piece of, a slice of, a bowl of.",
+     "Careful: grapes (fresh) vs raisins (dried); chips (UK) = fries (US); a cook = a person, a cooker = a machine."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-026/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-026/"
+}
