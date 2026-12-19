@@ -1,0 +1,854 @@
+{
+ "id": "a2-058",
+ "niveau": "A2",
+ "numero": 58,
+ "titre": "Much, many, a lot of, a few, a little",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 531.0,
+ "personnages_secondaires": {
+  "Lucie": "infirmiere-pied",
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two friends prepare dinner for eight people in their shared flat in Montréal.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have much friends.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Much, many, a lot of, a few, a little.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I have a lot of friends.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Much, many, a lot of, a few, a little",
+    "niveau": "A2",
+    "numero": 58
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A countable noun can be counted: one apple, two apples; it has a plural. An uncountable noun can't be counted directly: water, money, time, bread, information; it has no plural and takes a singular verb (lesson 59 looks at these nouns and their traps).",
+     "pose": "presente",
+     "duree": 18.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Many or a few plus plural, much or a little plus uncountable, a lot of plus both, much or many mostly in negatives and questions.",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "Look at the board. many / a few + plural · much / a little + uncountable · a lot of + both · much / many mostly in negatives and questions."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "many / a few + plural · much / a little + uncountable · a lot of + both · much / many mostly in negatives and questions",
+    "titre": "Countable or uncountable: the starting point",
+    "aide_fr": "Dénombrable ou indénombrable : le point de départ"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Much money or a lot of money. A little money. Little money. How much money? Too much money.",
+     "pose": "montre",
+     "duree": 7.7,
+     "ecrit": "much money / a lot of money. a little money. little money. How much money? too much money."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "",
+     "Plural countable (books)",
+     "Uncountable (money)"
+    ],
+    "lignes": [
+     [
+      "a large quantity",
+      "many books / a lot of books",
+      "much money / a lot of money"
+     ],
+     [
+      "a small quantity (positive)",
+      "a few books",
+      "a little money"
+     ],
+     [
+      "a small quantity (not enough)",
+      "few books",
+      "little money"
+     ],
+     [
+      "question",
+      "How many books?",
+      "How much money?"
+     ],
+     [
+      "more than you want",
+      "too many books",
+      "too much money"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In positive sentences, everyday English uses “a lot of” or “lots of” (more informal): I've got a lot of friends. She drinks lots of coffee. “Much” in a positive sentence sounds very formal or strange: don't say “I have much money”.",
+     "pose": "explique",
+     "duree": 17.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "In negatives and questions, “much” and “many” are natural: I haven't got much time. Are there many people? “A lot of” is also possible: Have you got a lot of work?",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "With no noun after it, say “a lot” (not “a lot of”): I like it a lot. Thanks a lot. “Much” alone is very common in negatives: I don't eat much.",
+     "pose": "reflechi",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Much / many or a lot of?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“A few” plus plural countable noun means a small number, but enough: I've got a few friends in Lyon. “A little” plus uncountable noun means a small amount: Can I have a little milk?",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "“A few” + plural countable noun means a small number, but enough: I've got a few friends in Lyon. “A little” + uncountable noun means a small amount: Can I have a little milk?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“A little” can also go before an adjective, or alone: I'm a little tired. In speaking, “a bit” is more common: I'm a bit tired, a bit of sugar.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "A few / a little: some, a small amount",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Without “a”, the meaning changes: “few” and “little” mean “not many, not much, not enough”, with a negative idea. Compare: I've got a few friends (some friends, that's OK) or I've got few friends (not many friends, that's sad).",
+     "pose": "explique",
+     "duree": 16.7,
+     "ecrit": "Without “a”, the meaning changes: “few” and “little” mean “not many, not much, not enough”, with a negative idea. Compare: I've got a few friends (some friends, that's OK) / I've got few friends (not many friends, that's sad)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "These forms are a little formal. In speaking, people often say “not many or not much”: I haven't got many friends. There isn't much hope.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "These forms are a little formal. In speaking, people often say “not many / not much”: I haven't got many friends. There isn't much hope."
+    }
+   ],
+   "ecran": {
+    "titre": "Few / little without “a”: a negative meaning",
+    "tableau": {
+     "entetes": [
+      "Sentence",
+      "Meaning",
+      "Feeling"
+     ],
+     "lignes": [
+      [
+       "We have a little time.",
+       "some time",
+       "positive: it's enough"
+      ],
+      [
+       "We have little time.",
+       "almost no time",
+       "negative: not enough"
+      ],
+      [
+       "A few people came.",
+       "some people",
+       "positive"
+      ],
+      [
+       "Few people came.",
+       "almost nobody",
+       "negative"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Plenty of” (more than enough) goes with both kinds of nouns: We've got plenty of time. There are plenty of chairs.",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Too much or too many” means more than is good or necessary: too much sugar, too many people. Don't confuse it with “very much”: I like it very much, where “much” is an adverb.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "“Too much / too many” = more than is good or necessary: too much sugar, too many people. Don't confuse it with “very much”: I like it very much, where “much” is an adverb."
+    }
+   ],
+   "ecran": {
+    "titre": "Other useful expressions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are a lot of tourists in Bruges in August.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive: a lot of.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "There are a lot of tourists in Bruges in August.",
+    "note": "Positive: a lot of."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We don't have much money this month.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Negative: much.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "We don't have much money this month.",
+    "note": "Negative: much."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Did you take many photos?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question: many.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Did you take many photos?",
+    "note": "Question: many."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A lot of” joins: ⟦ə ˈlɒt əv⟧, often ⟦əˈlɒdə⟧ in fast American English (“a lotta”).",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“a lot of” joins: /ə ˈlɒt əv/, often /əˈlɒdə/ in fast American English (“a lotta”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“a lot of” joins: /ə ˈlɒt əv/, often /əˈlɒdə/ in fast American English (“a lotta”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Much” and “many”: the a in many sounds like the e in “bed”.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“much” /mʌtʃ/ and “many” /ˈmeni/: the a in many sounds like the e in “bed”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“much” /mʌtʃ/ and “many” /ˈmeni/: the a in many sounds like the e in “bed”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A few”: the “a” is weak but you must say it, or the meaning becomes negative (few).",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "“a few” /ə ˈfjuː/: the “a” is weak but you must say it, or the meaning becomes negative (few)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“a few” /ə ˈfjuː/: the “a” is weak but you must say it, or the meaning becomes negative (few)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quantity. We need a small quantity of sugar.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "quantity. We need a small quantity of sugar."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quantity means how much there is of something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "quantity means how much there is of something."
+    }
+   ],
+   "ecran": {
+    "mot": "quantity",
+    "exemple": "We need a small quantity of sugar.",
+    "sens": "how much there is of something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plenty of. There's plenty of food.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "plenty of. There's plenty of food."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plenty of means more than enough.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "plenty of means more than enough."
+    }
+   ],
+   "ecran": {
+    "mot": "plenty of",
+    "exemple": "There's plenty of food.",
+    "sens": "more than enough"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Amount. A large amount of money.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "amount. A large amount of money."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Amount means how much there is (with uncountable nouns).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "amount means how much there is (with uncountable nouns)."
+    }
+   ],
+   "ecran": {
+    "mot": "amount",
+    "exemple": "A large amount of money.",
+    "sens": "how much there is (with uncountable nouns)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Number. A large number of people.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "number. A large number of people."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Number means how many there are (with countable nouns).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "number means how many there are (with countable nouns)."
+    }
+   ],
+   "ecran": {
+    "mot": "number",
+    "exemple": "A large number of people.",
+    "sens": "how many there are (with countable nouns)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Enough. Have we got enough chairs?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "enough. Have we got enough chairs?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enough means as much or as many as you need.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "enough means as much or as many as you need."
+    }
+   ],
+   "ecran": {
+    "mot": "enough",
+    "exemple": "Have we got enough chairs?",
+    "sens": "as much or as many as you need"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have much friends.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have a lot of friends.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Many for countable nouns; in positive sentences a lot of is more natural.",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "faux": "I have much friends.",
+    "juste": "I have a lot of friends.",
+    "pourquoi": "Many for countable nouns; in positive sentences a lot of is more natural.",
+    "aide_fr": "Many pour les dénombrables ; à l'affirmative, a lot of est plus naturel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How many money have you got?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How much money have you got?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Money is uncountable, so much.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Money is uncountable → much."
+    }
+   ],
+   "ecran": {
+    "faux": "How many money have you got?",
+    "juste": "How much money have you got?",
+    "pourquoi": "Money is uncountable → much.",
+    "aide_fr": "Money est indénombrable → much."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There isn't many traffic.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There isn't much traffic.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traffic is uncountable.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "There isn't many traffic.",
+    "juste": "There isn't much traffic.",
+    "pourquoi": "Traffic is uncountable.",
+    "aide_fr": "Traffic est indénombrable."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two friends prepare dinner for eight people in their shared flat in Montréal.",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Lucie",
+     "dit": "How many people are coming tonight?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "How many + plural."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Eight. So we need a lot of rice. How much rice have we got?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "How much + uncountable."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Not much. Only a little. And there are only a few tomatoes.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "a little rice, a few tomatoes."
+    },
+    {
+     "qui": "Omar",
+     "dit": "OK, I'll go to the shop. Do we need many drinks?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Question: many."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "No, we've got plenty of juice. But buy a few bottles of water.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "plenty of = more than enough."
+    },
+    {
+     "qui": "Omar",
+     "dit": "And bread? We haven't got much.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "much alone, in a negative."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Buy two baguettes. Don't buy too many sweets this time!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "too many + plural."
+    },
+    {
+     "qui": "Omar",
+     "dit": "Ha ha, OK. I've got very little money anyway.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "very little = almost no money."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Lucie",
+     "dit": "How many people are coming tonight?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Omar",
+     "dit": "Eight. So we need a lot of rice. How much rice have we got?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Not much. Only a little. And there are only a few tomatoes.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Omar",
+     "dit": "OK, I'll go to the shop. Do we need many drinks?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with much or many.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "How … sisters have you got?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “many”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How ___ sisters have you got?",
+    "reponse": "many",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I haven't got … time.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “much”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I haven't got ___ time.",
+    "reponse": "much",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Are there … shops in your town?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “many”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Are there ___ shops in your town?",
+    "reponse": "many",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Many or a few or few plus plural; much or a little or little plus uncountable; a lot of plus both.",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "many / a few / few + plural; much / a little / little + uncountable; a lot of + both."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive: a lot of; negatives and questions: much or many.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Positive: a lot of; negatives and questions: much / many."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A few or a little means some (positive); few or little means not enough (negative).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "a few / a little = some (positive); few / little = not enough (negative)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "How many plus plural? How much plus uncountable? How much is it? Means price.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "How many + plural? How much + uncountable? How much is it? = price."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "many / a few / few + plural; much / a little / little + uncountable; a lot of + both.",
+     "Positive: a lot of; negatives and questions: much / many.",
+     "a few / a little = some (positive); few / little = not enough (negative).",
+     "How many + plural? How much + uncountable? How much is it? = price."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-058/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-058/"
+}

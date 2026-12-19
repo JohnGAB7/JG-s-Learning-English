@@ -1,0 +1,839 @@
+{
+ "id": "a2-052",
+ "niveau": "A2",
+ "numero": 52,
+ "titre": "Ever / never",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 482.0,
+ "personnages_secondaires": {
+  "Sophie": "voisine-tresses-pied",
+  "Kwame": "voisin-cles-pied",
+  "Marie": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "During a lunch break in Montreal, some colleagues play “Have you ever…?”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Did you ever go to Paris?",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Ever or never.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Almost! Today's lesson: Ever / never."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Have you ever been to Paris?",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Ever / never",
+    "niveau": "A2",
+    "numero": 52
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Ever” means “at any time in your life until now”. Put it between have or has and the past participle: Have you ever plus past participle?",
+     "pose": "presente",
+     "duree": 11.1,
+     "ecrit": "“Ever” means “at any time in your life until now”. Put it between have / has and the past participle: Have you ever + past participle?"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Have or Has plus subject plus ever plus past participle?, subject plus have or has plus never plus past participle.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "Look at the board. Have / Has + subject + ever + past participle? · subject + have / has + never + past participle."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Have / Has + subject + ever + past participle? · subject + have / has + never + past participle",
+    "titre": "Have you ever…?: the experience question",
+    "aide_fr": "Have you ever…? : la question d'expérience"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No, I haven't. Or No, never. No, he's never ridden a horse. No, they've never met her.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "No, I haven't. / No, never. No, he's never ridden a horse. No, they've never met her."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Question",
+     "Positive answer",
+     "Negative answer"
+    ],
+    "lignes": [
+     [
+      "Have you ever eaten ndolé?",
+      "Yes, I have. I ate it in Douala last year.",
+      "No, I haven't. / No, never."
+     ],
+     [
+      "Has he ever ridden a horse?",
+      "Yes, he has. Twice!",
+      "No, he's never ridden a horse."
+     ],
+     [
+      "Have they ever met your boss?",
+      "Yes, they have.",
+      "No, they've never met her."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Answer with a short answer (Yes, I have. Or No, I haven't.), or with “No, never.” If the answer is yes, we often add details in the past simple (lesson 51).",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Answer with a short answer (Yes, I have. / No, I haven't.), or with “No, never.” If the answer is yes, we often add details in the past simple (lesson 51)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a full negative answer, “never” replaces “not”: I've never plus past participle. Never use never and not together (no double negative).",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "In a full negative answer, “never” replaces “not”: I've never + past participle. Never use never and not together (no double negative)."
+    }
+   ],
+   "ecran": {
+    "titre": "Answers",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Positive answer",
+      "Negative answer"
+     ],
+     "lignes": [
+      [
+       "Have you ever eaten ndolé?",
+       "Yes, I have. I ate it in Douala last year.",
+       "No, I haven't. / No, never."
+      ],
+      [
+       "Has he ever ridden a horse?",
+       "Yes, he has. Twice!",
+       "No, he's never ridden a horse."
+      ],
+      [
+       "Have they ever met your boss?",
+       "Yes, they have.",
+       "No, they've never met her."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Never” goes between have or has and the past participle: “I have never seen”, “She's never been”. It is already negative, so the verb stays positive.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "“Never” goes between have / has and the past participle: “I have never seen”, “She's never been”. It is already negative, so the verb stays positive."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“I haven't ever…” exists, but it is much less common; prefer “I've never…”. To stress that an experience is new, add “before” at the end: “I've never done this before”.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "Never: position and meaning",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Superlative plus noun plus I've ever plus past participle” describes an exceptional experience: “the best … I've ever …”.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "“Superlative + noun + I've ever + past participle” describes an exceptional experience: “the best … I've ever …”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“It's the first time plus I've plus past participle” says something is happening for the first time. English uses the present perfect here, not the present simple.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "“It's the first time + I've + past participle” says something is happening for the first time. English uses the present perfect here, not the present simple."
+    }
+   ],
+   "ecran": {
+    "titre": "Ever with a superlative and “the first time”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Never” is also used with the present simple for habits (I never drink coffee, lesson 7) and with the past simple for a finished period: “My father never learned to swim” (the period of his life we are talking about is over).",
+     "pose": "explique",
+     "duree": 18.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In American English, people often say “Did you ever?” where British English says “Have you ever?”. For now, use “Have you ever?” for life experience.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "In American English, people often say “Did you ever…?” where British English says “Have you ever…?”. For now, use “Have you ever…?” for life experience."
+    }
+   ],
+   "ecran": {
+    "titre": "Ever and never with other tenses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have you ever been to Canada?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "At any time in your life.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you ever been to Canada?",
+    "note": "At any time in your life."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Has she ever worked abroad?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Has plus she plus ever plus participle.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "has + she + ever + participle."
+    }
+   ],
+   "ecran": {
+    "phrase": "Has she ever worked abroad?",
+    "note": "has + she + ever + participle."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have your parents ever seen snow?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "A question about experience.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Have your parents ever seen snow?",
+    "note": "A question about experience."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Ever” is ⟦ˈevə⟧ (UK) or (US); “never” is ⟦ˈnevə⟧: a short e as in “pet”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“ever” is /ˈevə/ (UK) / /ˈevər/ (US); “never” is /ˈnevə/: a short e as in “pet”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“ever” is /ˈevə/ (UK) / /ˈevər/ (US); “never” is /ˈnevə/: a short e as in “pet”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “Have you ever?”, the words link: ⟦həv juː ˈevə⟧; “you ever” sounds almost like ⟦juˈwevə⟧.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "In “Have you ever…?”, the words link: /həv juː ˈevə/; “you ever” sounds almost like /juˈwevə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In “Have you ever…?”, the words link: /həv juː ˈevə/; “you ever” sounds almost like /juˈwevə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In negative sentences, stress “never”: I've NEVER been there.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "In negative sentences, stress “never”: I've NEVER been there."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ever. Have you ever met a famous person?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "ever. Have you ever met a famous person?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ever means at any time.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "ever means at any time."
+    }
+   ],
+   "ecran": {
+    "mot": "ever",
+    "exemple": "Have you ever met a famous person?",
+    "sens": "at any time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never. I've never seen the sea.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "never. I've never seen the sea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never means not at any time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "never means not at any time."
+    }
+   ],
+   "ecran": {
+    "mot": "never",
+    "exemple": "I've never seen the sea.",
+    "sens": "not at any time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Before. I've never done this before.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "before. I've never done this before."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before means at an earlier time; until now.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "before means at an earlier time; until now."
+    }
+   ],
+   "ecran": {
+    "mot": "before",
+    "exemple": "I've never done this before.",
+    "sens": "at an earlier time; until now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Try. Have you ever tried sushi?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "try. Have you ever tried sushi?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Try means to test something to see if you like it.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "try means to test something to see if you like it."
+    }
+   ],
+   "ecran": {
+    "mot": "try",
+    "exemple": "Have you ever tried sushi?",
+    "sens": "to test something to see if you like it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Once. I've been to Ghana once.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "once. I've been to Ghana once."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Once means one time.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "once means one time."
+    }
+   ],
+   "ecran": {
+    "mot": "once",
+    "exemple": "I've been to Ghana once.",
+    "sens": "one time"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you ever go to Paris?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Have you ever been to Paris?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For life experience (standard British English): present perfect.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Did you ever go to Paris?",
+    "juste": "Have you ever been to Paris?",
+    "pourquoi": "For life experience (standard British English): present perfect.",
+    "aide_fr": "Pour une expérience de vie (anglais britannique standard) : present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I haven't never seen it.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've never seen it.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No double negative: never is enough.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I haven't never seen it.",
+    "juste": "I've never seen it.",
+    "pourquoi": "No double negative: never is enough.",
+    "aide_fr": "Pas de double négation : never suffit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I've ever been to London.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've been to London.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ever is not used in a simple positive sentence.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ever is not used in a simple positive sentence."
+    }
+   ],
+   "ecran": {
+    "faux": "I've ever been to London.",
+    "juste": "I've been to London.",
+    "pourquoi": "ever is not used in a simple positive sentence.",
+    "aide_fr": "ever ne s'utilise pas dans une phrase affirmative simple."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "During a lunch break in Montreal, some colleagues play “Have you ever…?”.",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Kwame": "voisin-cles-pied",
+    "Marie": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "OK, my turn. Have you ever eaten poutine, Kwame?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "The experience question."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Yes, I have! I had it on my first day here. It's the best snack I've ever eaten.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Detail in the past simple; superlative + I've ever."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Ha! And have you ever been skiing?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "been + -ing activity: been skiing."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "No, never. I've never even seen a ski slope!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "No, never + I've never."
+    },
+    {
+     "qui": "Marie",
+     "dit": "Have you ever tried, Sophie?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Another ever question."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Yes, lots of times. I went to Mont-Tremblant last winter.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Finished time → past simple."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Can you teach me? It'll be the first time I've tried a winter sport!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "the first time + present perfect."
+    },
+    {
+     "qui": "Marie",
+     "dit": "Great idea. Let's all go next Saturday!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A suggestion."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Kwame": "voisin-cles-pied",
+    "Marie": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "OK, my turn. Have you ever eaten poutine, Kwame?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Yes, I have! I had it on my first day here. It's the best snack I've ever eaten.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Ha! And have you ever been skiing?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Kwame",
+     "dit": "No, never. I've never even seen a ski slope!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with ever or never.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with ever or never.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Have you … been to Ghana?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Have you ___ been to Ghana?",
+    "reponse": "ever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with ever or never.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've … eaten frogs' legs.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “never”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've ___ eaten frogs' legs.",
+    "reponse": "never",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with ever or never.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Has your brother … worked in a restaurant?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Has your brother ___ worked in a restaurant?",
+    "reponse": "ever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have you ever plus past participle? Means life experience (ever means at any time in your life).",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Have you ever + past participle? = life experience (ever = at any time in your life)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I've never plus past participle: never is already negative, no not.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "I've never + past participle: never is already negative, no not."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ever and never go between have or has and the participle.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "ever and never go between have / has and the participle."
+    },
+    {
+     "qui": "marvette",
+     "dit": "If yes, give the details (when, where) in the past simple.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Have you ever + past participle? = life experience (ever = at any time in your life).",
+     "I've never + past participle: never is already negative, no not.",
+     "ever and never go between have / has and the participle.",
+     "If yes, give the details (when, where) in the past simple."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-052/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-052/"
+}
