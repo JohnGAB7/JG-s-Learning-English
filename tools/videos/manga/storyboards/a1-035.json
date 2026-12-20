@@ -4,7 +4,7 @@
  "numero": 35,
  "titre": "Adjectives: position and order",
  "etat": "brouillon-genere",
- "duree_estimee_s": 474.0,
+ "duree_estimee_s": 640.0,
  "personnages_secondaires": {
   "Agent": "responsable-pied",
   "Moana": "serveuse-pied"
@@ -358,6 +358,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's an expensive restaurant.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "An plus vowel sound of “expensive”.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "an + vowel sound of “expensive”."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's an expensive restaurant.",
+    "note": "an + vowel sound of “expensive”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got two black cats.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Black” has no s.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "“black” has no s."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got two black cats.",
+    "note": "“black” has no s."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Which dress do you want? — The blue one.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "One means dress.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "one = dress."
+    }
+   ],
+   "ecran": {
+    "phrase": "Which dress do you want? — The blue one.",
+    "note": "one = dress."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -369,10 +435,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A big HOUSE. A red CAR.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -391,10 +457,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A COFFEE cup. A BUS stop. A SHOE shop.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 6.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -413,14 +479,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: An. An old car. A-nold car.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“an” links to the next word: “an old car” = /ən ˈəʊld kɑː/ ≈ “a-nold car”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Interesting” has three syllables: ⟦ˈɪntrəstɪŋ⟧ (“in-tres-ting”), stress at the start.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“interesting” has three syllables: /ˈɪntrəstɪŋ/ (“in-tres-ting”), stress at the start."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Interesting. In-tres-ting.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“interesting” has three syllables: /ˈɪntrəstɪŋ/ (“in-tres-ting”), stress at the start."
    }
   },
   {
@@ -544,6 +632,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Round. We've got a round table.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "round. We've got a round table."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Round means in the shape of a circle.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "round means in the shape of a circle."
+    }
+   ],
+   "ecran": {
+    "mot": "round",
+    "exemple": "We've got a round table.",
+    "sens": "in the shape of a circle"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wooden. A wooden chair",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "wooden. a wooden chair"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wooden means made of wood.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "wooden means made of wood."
+    }
+   ],
+   "ecran": {
+    "mot": "wooden",
+    "exemple": "a wooden chair",
+    "sens": "made of wood"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Leather. A leather jacket",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "leather. a leather jacket"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leather means animal skin used for shoes, bags and clothes.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "leather means animal skin used for shoes, bags and clothes."
+    }
+   ],
+   "ecran": {
+    "mot": "leather",
+    "exemple": "a leather jacket",
+    "sens": "animal skin used for shoes, bags and clothes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plastic. Don't use plastic bags.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "plastic. Don't use plastic bags."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plastic means a light material made in factories.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "plastic means a light material made in factories."
+    }
+   ],
+   "ecran": {
+    "mot": "plastic",
+    "exemple": "Don't use plastic bags.",
+    "sens": "a light material made in factories"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cotton. A white cotton shirt",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cotton. a white cotton shirt"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cotton means a soft material made from a plant.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "cotton means a soft material made from a plant."
+    }
+   ],
+   "ecran": {
+    "mot": "cotton",
+    "exemple": "a white cotton shirt",
+    "sens": "a soft material made from a plant"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -632,6 +840,68 @@
     "juste": "an old French house",
     "pourquoi": "Age comes before origin.",
     "aide_fr": "L’âge vient avant l’origine."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The persons importants",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the persons importants"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the important people.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective before the noun, no s; “people” is the plural of “person”.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "the persons importants",
+    "juste": "the important people",
+    "pourquoi": "Adjective before the noun, no s; “people” is the plural of “person”.",
+    "aide_fr": "Adjectif devant le nom, invariable ; « people » au pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A shoes shop",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "a shoes shop"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a shoe shop.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A noun used like an adjective stays singular.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "a shoes shop",
+    "juste": "a shoe shop",
+    "pourquoi": "A noun used like an adjective stays singular.",
+    "aide_fr": "Le nom utilisé comme adjectif reste au singulier."
    }
   },
   {
@@ -836,6 +1106,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Put the adjectives in the right order before the noun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the adjectives in the right order before the noun.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "A … bag (blue or small)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "a … bag (blue / small)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a small blue bag”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "a ___ bag (blue / small)",
+    "reponse": "a small blue bag",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the adjectives in the right order before the noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A … house (old or beautiful)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "a … house (old / beautiful)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a beautiful old house”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "a ___ house (old / beautiful)",
+    "reponse": "a beautiful old house",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the adjectives in the right order before the noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A … car (Italian or red)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "a … car (Italian / red)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a red Italian car”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "a ___ car (Italian / red)",
+    "reponse": "a red Italian car",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -880,21 +1231,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -904,7 +1255,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-035/",
     "logo": true
    }
   }
@@ -912,8 +1262,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-035/"
 }

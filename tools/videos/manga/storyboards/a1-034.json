@@ -4,7 +4,7 @@
  "numero": 34,
  "titre": "Would like (asking politely)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 490.0,
+ "duree_estimee_s": 673.0,
  "personnages_secondaires": {
   "Waiter": "serveur-cafe-pied",
   "Nadia": "cliente-pied",
@@ -293,6 +293,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you like some more rice? — No, thank you. I'm full.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Full means I have eaten enough.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "full = I have eaten enough."
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you like some more rice? — No, thank you. I'm full.",
+    "note": "full = I have eaten enough."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would you like to have dinner with us on Friday? — I'd love to!",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Accepting an invitation.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you like to have dinner with us on Friday? — I'd love to!",
+    "note": "Accepting an invitation."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you like to come to the cinema? — I'd love to, but I'm working.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Saying no politely.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you like to come to the cinema? — I'd love to, but I'm working.",
+    "note": "Saying no politely."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -304,10 +368,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Would. Wood.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -326,10 +390,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'd like. I like.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -348,14 +412,37 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Would you. Woodjoo.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“Would you” is linked: /ˈwʊdʒu/ or /ˈwʊdʒə/ (“woodjoo”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“To” is weak in “I'd like to go” ⟦tə⟧, but strong at the end of a sentence: “I'd love to!”.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "“to” is weak in “I'd like to go” /tə/, but strong at the end of a sentence: “I'd love to!” /tuː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: To. I'd like to go. I'd love to!",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "Your turn. Repeat after me: To. I'd like to go. I'd love to!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“to” is weak in “I'd like to go” /tə/, but strong at the end of a sentence: “I'd love to!” /tuː/."
    }
   },
   {
@@ -479,6 +566,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Main course. What would you like for your main course?",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "main course. What would you like for your main course?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Main course means the biggest dish of a meal.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "main course means the biggest dish of a meal."
+    }
+   ],
+   "ecran": {
+    "mot": "main course",
+    "exemple": "What would you like for your main course?",
+    "sens": "the biggest dish of a meal"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dessert. Would you like a dessert?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "dessert. Would you like a dessert?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dessert means sweet food at the end of a meal.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "dessert means sweet food at the end of a meal."
+    }
+   ],
+   "ecran": {
+    "mot": "dessert",
+    "exemple": "Would you like a dessert?",
+    "sens": "sweet food at the end of a meal"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Invite. I'd like to invite you to dinner.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "invite. I'd like to invite you to dinner."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Invite means ask someone to come to an event.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "invite means ask someone to come to an event."
+    }
+   ],
+   "ecran": {
+    "mot": "invite",
+    "exemple": "I'd like to invite you to dinner.",
+    "sens": "ask someone to come to an event"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Offer. Thank you for the offer.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "offer. Thank you for the offer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Offer means the act of asking if someone wants something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "offer means the act of asking if someone wants something."
+    }
+   ],
+   "ecran": {
+    "mot": "offer",
+    "exemple": "Thank you for the offer.",
+    "sens": "the act of asking if someone wants something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tip. We'd like to leave a tip.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "tip. We'd like to leave a tip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tip means extra money for the waiter.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tip means extra money for the waiter."
+    }
+   ],
+   "ecran": {
+    "mot": "tip",
+    "exemple": "We'd like to leave a tip.",
+    "sens": "extra money for the waiter"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -568,6 +775,67 @@
     "juste": "Would you like a coffee?",
     "pourquoi": "To offer: “Would you like…?”.",
     "aide_fr": "Pour offrir : « Would you like…? »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Would you like some tea? — Yes, I like.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Would you like some tea? — Yes, please.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To accept an offer: Yes, please.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Would you like some tea? — Yes, I like.",
+    "juste": "Would you like some tea? — Yes, please.",
+    "pourquoi": "To accept an offer: Yes, please.",
+    "aide_fr": "Pour accepter une offre : Yes, please."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'd like going to the beach.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like to go to the beach.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After would like: to plus verb, not -ing.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "After would like: to + verb, not -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I'd like going to the beach.",
+    "juste": "I'd like to go to the beach.",
+    "pourquoi": "After would like: to + verb, not -ing.",
+    "aide_fr": "Après would like : to + verbe, pas -ing."
    }
   },
   {
@@ -774,6 +1042,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with to or a.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with to or a.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'd like … visit Canada.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'd like ___ visit Canada.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with to or a.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would you like … sandwich?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Would you like ___ sandwich?",
+    "reponse": "a",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with to or a.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She'd like … new phone.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She'd like ___ new phone.",
+    "reponse": "a",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -819,21 +1165,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -843,7 +1189,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-034/",
     "logo": true
    }
   }
@@ -851,8 +1196,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-034/"
 }

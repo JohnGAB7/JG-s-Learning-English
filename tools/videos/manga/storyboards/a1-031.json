@@ -4,7 +4,7 @@
  "numero": 31,
  "titre": "Some and any",
  "etat": "brouillon-genere",
- "duree_estimee_s": 475.0,
+ "duree_estimee_s": 636.0,
  "personnages_secondaires": {
   "Aminata": "infirmiere-pied",
   "Sagnol": "serveur-cafe-pied"
@@ -288,6 +288,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There's an orange and some grapes on the table.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "An plus singular; some plus plural.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "an + singular; some + plural."
+    }
+   ],
+   "ecran": {
+    "phrase": "There's an orange and some grapes on the table.",
+    "note": "an + singular; some + plural."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I love chocolate. Can I have some?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "General: no word. An amount: some.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I love chocolate. Can I have some?",
+    "note": "General: no word. An amount: some."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you like some tea?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "An offer.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you like some tea?",
+    "note": "An offer."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -299,10 +363,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Some. Some water. Yes, I've got some.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.1,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -321,10 +385,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Any. Enny. Many.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -343,14 +407,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Any eggs. Some apples.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Link before a vowel: “any eggs” = /ˌeni ˈeɡz/; “some apples” = /səm ˈæplz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In an offer, the voice goes up at the end: “Would you like some TEA? ↗”.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Would you like some TEA? ↗.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In an offer, the voice goes up at the end: “Would you like some TEA? ↗”."
    }
   },
   {
@@ -474,6 +559,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Juice. Would you like some orange juice?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "juice. Would you like some orange juice?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Juice means a drink made from fruit.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "juice means a drink made from fruit."
+    }
+   ],
+   "ecran": {
+    "mot": "juice",
+    "exemple": "Would you like some orange juice?",
+    "sens": "a drink made from fruit"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Onion. I need some onions for the sauce.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "onion. I need some onions for the sauce."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Onion means a round vegetable with a strong taste.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "onion means a round vegetable with a strong taste."
+    }
+   ],
+   "ecran": {
+    "mot": "onion",
+    "exemple": "I need some onions for the sauce.",
+    "sens": "a round vegetable with a strong taste"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cheese. There isn't any cheese left.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cheese. There isn't any cheese left."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cheese means a food made from milk.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cheese means a food made from milk."
+    }
+   ],
+   "ecran": {
+    "mot": "cheese",
+    "exemple": "There isn't any cheese left.",
+    "sens": "a food made from milk"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Empty. The fridge is empty!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "empty. The fridge is empty!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Empty means with nothing inside.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "empty means with nothing inside."
+    }
+   ],
+   "ecran": {
+    "mot": "empty",
+    "exemple": "The fridge is empty!",
+    "sens": "with nothing inside"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Left. Is there any cake left?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "left. Is there any cake left?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Left means still there after the rest is used.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "left means still there after the rest is used."
+    }
+   ],
+   "ecran": {
+    "mot": "left",
+    "exemple": "Is there any cake left?",
+    "sens": "still there after the rest is used"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -562,6 +767,67 @@
     "juste": "I'd like some water. / I'd like a glass of water.",
     "pourquoi": "“Water” is uncountable.",
     "aide_fr": "« Water » est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't have no time.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't have any time. Or I have no time.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I don't have any time. / I have no time.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Only one negative in English.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I don't have no time.",
+    "juste": "I don't have any time. / I have no time.",
+    "pourquoi": "Only one negative in English.",
+    "aide_fr": "Une seule négation en anglais."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want some of bread.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want some bread.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “of” directly before the noun.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I want some of bread.",
+    "juste": "I want some bread.",
+    "pourquoi": "No “of” directly before the noun.",
+    "aide_fr": "Pas de « of » directement devant le nom."
    }
   },
   {
@@ -759,6 +1025,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with a, an or some.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a, an or some.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "… apple",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “an”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ apple",
+    "reponse": "an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an or some.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… water",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “some”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ water",
+    "reponse": "some",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a, an or some.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… bananas",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “some”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ bananas",
+    "reponse": "some",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -804,21 +1148,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -828,7 +1172,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-031/",
     "logo": true
    }
   }
@@ -836,8 +1179,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-031/"
 }

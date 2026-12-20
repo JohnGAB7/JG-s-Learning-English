@@ -4,7 +4,7 @@
  "numero": 37,
  "titre": "Asking for directions",
  "etat": "brouillon-genere",
- "duree_estimee_s": 485.0,
+ "duree_estimee_s": 665.0,
  "personnages_secondaires": {
   "Ama": "voisine-tresses-pied",
   "Luc": "etudiant-pied"
@@ -317,21 +317,85 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The pharmacy is opposite the post office.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "On the other side of the street.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "The pharmacy is opposite the post office.",
+    "note": "On the other side of the street."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The café is on the corner of Rue Royale and Rue Neuve.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Where two streets meet.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The café is on the corner of Rue Royale and Rue Neuve.",
+    "note": "Where two streets meet."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's between the bank and the supermarket.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Between A and B.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "between A and B."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's between the bank and the supermarket.",
+    "note": "between A and B."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Straight” is ⟦streɪt⟧, like “great”: don't say the gh.",
+     "dit": "“Straight” rhymes with “great”: don't say the gh.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“straight” is /streɪt/, like “great”: don't say the gh."
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Straight. Great.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -350,10 +414,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Opposite.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -372,14 +436,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Excuse me. Excuse.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“Excuse me” /ɪkˈskjuːz miː/: the s in “excuse” (verb) is /z/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “roundabout” and “crossroads”, the stress is at the start: ROUNDabout, CROSSroads.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Roundabout. Crossroads.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “roundabout” and “crossroads”, the stress is at the start: ROUNDabout, CROSSroads."
    }
   },
   {
@@ -503,6 +588,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Traffic lights. Stop at the traffic lights.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "traffic lights. Stop at the traffic lights."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traffic lights means red, yellow and green lights for cars.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "traffic lights means red, yellow and green lights for cars."
+    }
+   ],
+   "ecran": {
+    "mot": "traffic lights",
+    "exemple": "Stop at the traffic lights.",
+    "sens": "red, yellow and green lights for cars"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Roundabout. Take the first exit at the roundabout.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "roundabout. Take the first exit at the roundabout."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Roundabout means a round place where roads meet (US: traffic circle).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "roundabout means a round place where roads meet (US: traffic circle)."
+    }
+   ],
+   "ecran": {
+    "mot": "roundabout",
+    "exemple": "Take the first exit at the roundabout.",
+    "sens": "a round place where roads meet (US: traffic circle)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cross. Cross the road carefully.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cross. Cross the road carefully."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cross means go from one side to the other.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "cross means go from one side to the other."
+    }
+   ],
+   "ecran": {
+    "mot": "cross",
+    "exemple": "Cross the road carefully.",
+    "sens": "go from one side to the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Far. Is the station far?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "far. Is the station far?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Far means a long way away.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "far means a long way away."
+    }
+   ],
+   "ecran": {
+    "mot": "far",
+    "exemple": "Is the station far?",
+    "sens": "a long way away"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lost. Excuse me, I'm lost.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "lost. Excuse me, I'm lost."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lost means not knowing where you are.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "lost means not knowing where you are."
+    }
+   ],
+   "ecran": {
+    "mot": "lost",
+    "exemple": "Excuse me, I'm lost.",
+    "sens": "not knowing where you are"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -592,6 +797,68 @@
     "juste": "It's five minutes from here. / It's a five-minute walk.",
     "pourquoi": "No “at” before a distance.",
     "aide_fr": "Pas de « at » devant une distance."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's near from the station.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's near the station.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Near” with no “from” (but “far from”).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "“near” with no “from” (but “far from”)."
+    }
+   ],
+   "ecran": {
+    "faux": "It's near from the station.",
+    "juste": "It's near the station.",
+    "pourquoi": "“near” with no “from” (but “far from”).",
+    "aide_fr": "« near » sans « from » (mais « far from »)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's in front of the bank. (on the other side of the street)",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's opposite the bank.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the other side means opposite.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "On the other side = opposite."
+    }
+   ],
+   "ecran": {
+    "faux": "It's in front of the bank. (on the other side of the street)",
+    "juste": "It's opposite the bank.",
+    "pourquoi": "On the other side = opposite.",
+    "aide_fr": "En face, de l’autre côté = opposite."
    }
   },
   {
@@ -796,6 +1063,85 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write a polite question for each situation.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write a polite question for each situation.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "You are looking for the station.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Excuse me, how do I get to the station? Or Excuse me, where's the station?”.",
+     "pose": "pouce",
+     "duree": 7.7,
+     "ecrit": "The answer is “Excuse me, how do I get to the station? / Excuse me, where's the station?”."
+    }
+   ],
+   "ecran": {
+    "question": "You are looking for the station.",
+    "reponse": "Excuse me, how do I get to the station? / Excuse me, where's the station?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write a polite question for each situation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You want to know if there is a bank near here.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Excuse me, is there a bank near here?”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "You want to know if there is a bank near here.",
+    "reponse": "Excuse me, is there a bank near here?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write a polite question for each situation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You want to know if the museum is far.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Is the museum far from here?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "You want to know if the museum is far.",
+    "reponse": "Is the museum far from here?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -842,21 +1188,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -866,7 +1212,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-037/",
     "logo": true
    }
   }
@@ -874,8 +1219,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-037/"
 }

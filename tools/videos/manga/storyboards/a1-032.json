@@ -4,7 +4,7 @@
  "numero": 32,
  "titre": "The imperative (instructions)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 439.0,
+ "duree_estimee_s": 592.0,
  "personnages_secondaires": {
   "Grandma": "voisine-ainee-pied",
   "Laurelle": "serveuse-pied"
@@ -295,6 +295,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Watch out! The floor is wet.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A warning.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Watch out! The floor is wet.",
+    "note": "A warning."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Come in and sit down. Help yourself to some juice.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A welcome.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Come in and sit down. Help yourself to some juice.",
+    "note": "A welcome."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't worry, it's not a problem.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Advice.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't worry, it's not a problem.",
+    "note": "Advice."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -305,10 +368,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Sit DOWN. ↘. Come IN!",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "ecrit": "Your turn. Repeat after me: Sit DOWN. ↘. Come IN!.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -327,10 +391,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Don't. Don't worry.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -349,14 +413,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Let's. Let's go.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“Let's” /lets/ is one syllable; “Let's go” = /lets ˈɡəʊ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Please” ends with a sound, not.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“Please” /pliːz/ ends with a /z/ sound, not /s/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Please.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Please” /pliːz/ ends with a /z/ sound, not /s/."
    }
   },
   {
@@ -480,6 +566,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Careful. Be careful on the stairs.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "careful. Be careful on the stairs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careful means giving attention to avoid danger.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "careful means giving attention to avoid danger."
+    }
+   ],
+   "ecran": {
+    "mot": "careful",
+    "exemple": "Be careful on the stairs.",
+    "sens": "giving attention to avoid danger"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cut. Cut the bread, please.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cut. Cut the bread, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cut means make pieces with a knife.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cut means make pieces with a knife."
+    }
+   ],
+   "ecran": {
+    "mot": "cut",
+    "exemple": "Cut the bread, please.",
+    "sens": "make pieces with a knife"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Add. Add some salt.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "add. Add some salt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Add means put something with something else.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "add means put something with something else."
+    }
+   ],
+   "ecran": {
+    "mot": "add",
+    "exemple": "Add some salt.",
+    "sens": "put something with something else"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mix. Mix the flour and the eggs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "mix. Mix the flour and the eggs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mix means put things together and turn them.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mix means put things together and turn them."
+    }
+   ],
+   "ecran": {
+    "mot": "mix",
+    "exemple": "Mix the flour and the eggs.",
+    "sens": "put things together and turn them"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Worry. Don't worry!",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "worry. Don't worry!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worry means think about problems and feel nervous.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "worry means think about problems and feel nervous."
+    }
+   ],
+   "ecran": {
+    "mot": "worry",
+    "exemple": "Don't worry!",
+    "sens": "think about problems and feel nervous"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -568,6 +774,66 @@
     "juste": "Don't be late!",
     "pourquoi": "With an adjective: “Don't be”.",
     "aide_fr": "Avec un adjectif : « Don't be »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Don't to forget your passport.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't forget your passport.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “to” after “Don't”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Don't to forget your passport.",
+    "juste": "Don't forget your passport.",
+    "pourquoi": "No “to” after “Don't”.",
+    "aide_fr": "Pas de « to » après « Don't »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Let's to go to the park.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Let's go to the park.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “Let's”, use the base verb with no “to”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "Let's to go to the park.",
+    "juste": "Let's go to the park.",
+    "pourquoi": "After “Let's”, use the base verb with no “to”.",
+    "aide_fr": "Après « Let's », verbe à la base sans « to »."
    }
   },
   {
@@ -765,6 +1031,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with Be, Wash, Turn, Don't, Come or Do.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "… quiet! The baby is sleeping.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Be”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ quiet! The baby is sleeping.",
+    "reponse": "Be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… your hands before dinner.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Wash”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ your hands before dinner.",
+    "reponse": "Wash",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… left at the bank.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Turn”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ left at the bank.",
+    "reponse": "Turn",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -811,21 +1155,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -835,7 +1179,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-032/",
     "logo": true
    }
   }
@@ -843,8 +1186,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-032/"
 }

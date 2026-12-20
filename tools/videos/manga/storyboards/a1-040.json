@@ -4,7 +4,7 @@
  "numero": 40,
  "titre": "A1 review and check",
  "etat": "brouillon-genere",
- "duree_estimee_s": 579.0,
+ "duree_estimee_s": 728.0,
  "personnages_secondaires": {
   "Mrs Gagnon": "responsable-pied",
   "Ibrahima": "serveur-cafe-pied"
@@ -415,6 +415,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My brother never drinks coffee.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Adverb before the verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My brother never drinks coffee.",
+    "note": "Adverb before the verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Those shoes are my sister's.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Those plus plural; possessive ’s.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "those + plural; possessive ’s."
+    }
+   ],
+   "ecran": {
+    "phrase": "Those shoes are my sister's.",
+    "note": "those + plural; possessive ’s."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How many children have they got? — Three.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "How many plus plural.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "how many + plural."
+    }
+   ],
+   "ecran": {
+    "phrase": "How many children have they got? — Three.",
+    "note": "how many + plural."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -426,10 +491,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Yes. I CAN.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -451,7 +516,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -473,11 +538,34 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "th: /ð/ in this, the, they, mother; /θ/ in think, three, fourth. Tongue between the teeth."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress in numbers: thirTEEN or THIRty, fifTEEN or FIFty.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "Stress in numbers: thirTEEN / THIRty, fifTEEN / FIFty."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Thirteen fifty.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Your turn. Repeat after me: Thirteen  fifty.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress in numbers: thirTEEN / THIRty, fifTEEN / FIFty."
    }
   },
   {
@@ -601,6 +689,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Improve. My English is improving.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "improve. My English is improving."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Improve means get better.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "improve means get better."
+    }
+   ],
+   "ecran": {
+    "mot": "improve",
+    "exemple": "My English is improving.",
+    "sens": "get better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Level. I'm at A1 level.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "level. I'm at A1 level."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Level means how good you are at something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "level means how good you are at something."
+    }
+   ],
+   "ecran": {
+    "mot": "level",
+    "exemple": "I'm at A1 level.",
+    "sens": "how good you are at something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Test. The test is on Friday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "test. The test is on Friday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Test means questions to check what you know.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "test means questions to check what you know."
+    }
+   ],
+   "ecran": {
+    "mot": "test",
+    "exemple": "The test is on Friday.",
+    "sens": "questions to check what you know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confident. I feel more confident now.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "confident. I feel more confident now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confident means sure about yourself and your abilities.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "confident means sure about yourself and your abilities."
+    }
+   ],
+   "ecran": {
+    "mot": "confident",
+    "exemple": "I feel more confident now.",
+    "sens": "sure about yourself and your abilities"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Progress. You're making good progress.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "progress. You're making good progress."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Progress means the act of getting better (uncountable).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "progress means the act of getting better (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "progress",
+    "exemple": "You're making good progress.",
+    "sens": "the act of getting better (uncountable)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -689,6 +897,67 @@
     "juste": "Where do you live?",
     "pourquoi": "Auxiliary “do” in the question (lesson 29).",
     "aide_fr": "Auxiliaire « do » dans la question (leçon 29)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am agree.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Agree” is a verb: no “be”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I am agree.",
+    "juste": "I agree.",
+    "pourquoi": "“Agree” is a verb: no “be”.",
+    "aide_fr": "« Agree » est un verbe : pas de « be »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There is two books.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There are two books.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "There are plus plural (lesson 16).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "There are + plural (lesson 16)."
+    }
+   ],
+   "ecran": {
+    "faux": "There is two books.",
+    "juste": "There are two books.",
+    "pourquoi": "There are + plural (lesson 16).",
+    "aide_fr": "There are + pluriel (leçon 16)."
    }
   },
   {
@@ -896,6 +1165,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "… you speak French? — Yes, I can.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Can”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ you speak French? — Yes, I can.",
+    "reponse": "Can",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is … any milk in the fridge?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “there”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Is ___ any milk in the fridge?",
+    "reponse": "there",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This is Anna. … husband is a doctor.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Her”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This is Anna. ___ husband is a doctor.",
+    "reponse": "Her",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -942,21 +1289,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -966,7 +1313,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-040/",
     "logo": true
    }
   }
@@ -974,8 +1320,8 @@
  "short": [
   0,
   1,
-  19,
-  22
+  28,
+  33
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-040/"
 }

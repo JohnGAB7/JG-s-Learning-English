@@ -4,7 +4,7 @@
  "numero": 39,
  "titre": "Past of “to be” (was / were)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 465.0,
+ "duree_estimee_s": 625.0,
  "personnages_secondaires": {
   "Joël": "etudiant-pied",
   "Rose": "infirmiere-pied"
@@ -343,6 +343,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Was the exam difficult? — No, it wasn't.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Question and short answer.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Was the exam difficult? — No, it wasn't.",
+    "note": "Question and short answer."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why were you late? — Because the bus was late.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wh- question.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Why were you late? — Because the bus was late.",
+    "note": "Wh- question."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My grandfather was a teacher.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Job in the past.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandfather was a teacher.",
+    "note": "Job in the past."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -354,10 +417,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Was. Were. I was tired. We were late.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -376,10 +439,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Yes, I WAS. Yes, they WERE.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -398,14 +461,37 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Wasn't. Weren't.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“wasn't” /ˈwɒznt/ and “weren't” /wɜːnt/: the final t is light, but you hear the n clearly."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't confuse “were” and “where”: “Where were you?” means.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "Don't confuse “were” /wɜː/ and “where” /weə/: “Where were you?” = /ˈweə wə ju/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Were. Where. Where were you?",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "Your turn. Repeat after me: Were. Where. Where were you?.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Don't confuse “were” /wɜː/ and “where” /weə/: “Where were you?” = /ˈweə wə ju/."
    }
   },
   {
@@ -529,6 +615,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trip. The trip was long but fun.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "trip. The trip was long but fun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trip means a journey to a place and back.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "trip means a journey to a place and back."
+    }
+   ],
+   "ecran": {
+    "mot": "trip",
+    "exemple": "The trip was long but fun.",
+    "sens": "a journey to a place and back"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Holiday. Our holiday was fantastic.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "holiday. Our holiday was fantastic."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Holiday means time away from work or school (US: vacation).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "holiday means time away from work or school (US: vacation)."
+    }
+   ],
+   "ecran": {
+    "mot": "holiday",
+    "exemple": "Our holiday was fantastic.",
+    "sens": "time away from work or school (US: vacation)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Crowded. The train was very crowded.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "crowded. The train was very crowded."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Crowded means full of people.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "crowded means full of people."
+    }
+   ],
+   "ecran": {
+    "mot": "crowded",
+    "exemple": "The train was very crowded.",
+    "sens": "full of people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boring. The film was boring.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "boring. The film was boring."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boring means not interesting.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "boring means not interesting."
+    }
+   ],
+   "ecran": {
+    "mot": "boring",
+    "exemple": "The film was boring.",
+    "sens": "not interesting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ill. I was ill last week.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ill. I was ill last week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ill means not well, sick (UK; US: sick).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "ill means not well, sick (UK; US: sick)."
+    }
+   ],
+   "ecran": {
+    "mot": "ill",
+    "exemple": "I was ill last week.",
+    "sens": "not well, sick (UK; US: sick)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -617,6 +823,66 @@
     "juste": "They weren't at home.",
     "pourquoi": "they + weren't.",
     "aide_fr": "they + weren't."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you be at home?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Were you at home?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never “did” with “to be”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Did you be at home?",
+    "juste": "Were you at home?",
+    "pourquoi": "Never “did” with “to be”.",
+    "aide_fr": "Jamais « did » avec « to be »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Where you were?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Where were you?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question: verb before subject.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Where you were?",
+    "juste": "Where were you?",
+    "pourquoi": "Question: verb before subject.",
+    "aide_fr": "Question : le verbe avant le sujet."
    }
   },
   {
@@ -814,6 +1080,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the sentence in the negative (short form).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "She was at work.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She wasn't at work”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "She was at work.",
+    "reponse": "She wasn't at work.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We were late.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “We weren't late”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "We were late.",
+    "reponse": "We weren't late.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the sentence in the negative (short form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The film was interesting.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The film wasn't interesting”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "The film was interesting.",
+    "reponse": "The film wasn't interesting.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -860,21 +1204,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -884,7 +1228,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-039/",
     "logo": true
    }
   }
@@ -892,8 +1235,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-039/"
 }

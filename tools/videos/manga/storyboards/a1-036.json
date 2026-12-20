@@ -4,7 +4,7 @@
  "numero": 36,
  "titre": "Linking words: and, but, because",
  "etat": "brouillon-genere",
- "duree_estimee_s": 488.0,
+ "duree_estimee_s": 643.0,
  "personnages_secondaires": {
   "Koffi": "chauffeur-taxi-pied",
   "Mariam": "responsable-pied"
@@ -288,6 +288,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I like my job, but it's very tiring.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Positive plus negative.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Positive + negative."
+    }
+   ],
+   "ecran": {
+    "phrase": "I like my job, but it's very tiring.",
+    "note": "Positive + negative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The flat is small but bright.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two adjectives in contrast.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The flat is small but bright.",
+    "note": "Two adjectives in contrast."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He can speak English, but he can't write it.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Can plus can't.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "can + can't."
+    }
+   ],
+   "ecran": {
+    "phrase": "He can speak English, but he can't write it.",
+    "note": "can + can't."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -299,10 +364,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: And. Fish and chips. Rock and roll. Rock'n'roll.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -321,10 +386,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: But.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -343,14 +408,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Because.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“because” is /bɪˈkɒz/ (UK) or /bɪˈkʌz/ (US), with the stress on the second syllable. In fast speech: /kəz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a list, the voice goes up on each item and down on the last: “tomatoes ↗, onions ↗ and rice ↘”.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: “tomatoes ↗. Onions ↗. Rice ↘”.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In a list, the voice goes up on each item and down on the last: “tomatoes ↗, onions ↗ and rice ↘”."
    }
   },
   {
@@ -474,6 +560,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reason. What's the reason?",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "reason. What's the reason?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reason means why something happens.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "reason means why something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "reason",
+    "exemple": "What's the reason?",
+    "sens": "why something happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Also. She also speaks German.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "also. She also speaks German."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Also means as well (before the main verb).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "also means as well (before the main verb)."
+    }
+   ],
+   "ecran": {
+    "mot": "also",
+    "exemple": "She also speaks German.",
+    "sens": "as well (before the main verb)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Too. I'm hungry too.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "too. I'm hungry too."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too means as well (at the end of a sentence).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "too means as well (at the end of a sentence)."
+    }
+   ],
+   "ecran": {
+    "mot": "too",
+    "exemple": "I'm hungry too.",
+    "sens": "as well (at the end of a sentence)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Explain. Can you explain why?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "explain. Can you explain why?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain means make something clear.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "explain means make something clear."
+    }
+   ],
+   "ecran": {
+    "mot": "explain",
+    "exemple": "Can you explain why?",
+    "sens": "make something clear"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -562,6 +744,66 @@
     "juste": "I'm tired because I work a lot.",
     "pourquoi": "Before subject + verb: “because”.",
     "aide_fr": "Devant sujet + verbe : « because »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I like cats but I like dogs too.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I like cats and I like dogs too.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No contrast: “and”.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I like cats but I like dogs too.",
+    "juste": "I like cats and I like dogs too.",
+    "pourquoi": "No contrast: “and”.",
+    "aide_fr": "Pas d’opposition : « and »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you want tea and coffee? (a choice)",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Do you want tea or coffee?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a choice: “or”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Do you want tea and coffee? (a choice)",
+    "juste": "Do you want tea or coffee?",
+    "pourquoi": "For a choice: “or”.",
+    "aide_fr": "Pour un choix : « or »."
    }
   },
   {
@@ -752,6 +994,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with and or or.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with and or or.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Do you want rice … pasta? (a choice)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “or”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Do you want rice ___ pasta? (a choice)",
+    "reponse": "or",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with and or or.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't like tea … coffee.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “or”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I don't like tea ___ coffee.",
+    "reponse": "or",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with and or or.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I buy bread, eggs … milk.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “and”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I buy bread, eggs ___ milk.",
+    "reponse": "and",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -798,21 +1118,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -822,7 +1142,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-036/",
     "logo": true
    }
   }
@@ -830,8 +1149,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-036/"
 }

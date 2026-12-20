@@ -4,7 +4,7 @@
  "numero": 33,
  "titre": "Like / love / hate + -ing",
  "etat": "brouillon-genere",
- "duree_estimee_s": 473.0,
+ "duree_estimee_s": 633.0,
  "personnages_secondaires": {
   "Jake": "chauffeur-taxi-pied",
   "Samira": "serveuse-pied"
@@ -316,6 +316,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We hate getting up early.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Hate plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "hate + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "We hate getting up early.",
+    "note": "hate + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She can't stand cold weather.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can't stand plus noun.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "can't stand + noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "She can't stand cold weather.",
+    "note": "can't stand + noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I like swimming. Or I like to swim.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I like swimming. / I like to swim."
+    },
+    {
+     "qui": "john",
+     "dit": "Both are correct.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I like swimming. / I like to swim.",
+    "note": "Both are correct."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -327,10 +393,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Singing.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -349,10 +415,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Likes. Loves. Enjoys.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -371,14 +437,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Love. But.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“love” is /lʌv/: the vowel of “but”, not an o."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I don't mind”: the t often disappears and the n becomes m: ⟦aɪ dəʊm ˈmaɪnd⟧.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“I don't mind”: the t often disappears and the n becomes m: /aɪ dəʊm ˈmaɪnd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I don't mind.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“I don't mind”: the t often disappears and the n becomes m: /aɪ dəʊm ˈmaɪnd/."
    }
   },
   {
@@ -502,6 +590,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reading. Reading is my favourite hobby.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "reading. Reading is my favourite hobby."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reading means the activity of reading books and texts.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "reading means the activity of reading books and texts."
+    }
+   ],
+   "ecran": {
+    "mot": "reading",
+    "exemple": "Reading is my favourite hobby.",
+    "sens": "the activity of reading books and texts"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cooking. She loves cooking for her family.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "cooking. She loves cooking for her family."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cooking means the activity of making food.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cooking means the activity of making food."
+    }
+   ],
+   "ecran": {
+    "mot": "cooking",
+    "exemple": "She loves cooking for her family.",
+    "sens": "the activity of making food"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dancing. Do you like dancing?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "dancing. Do you like dancing?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dancing means moving your body to music.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "dancing means moving your body to music."
+    }
+   ],
+   "ecran": {
+    "mot": "dancing",
+    "exemple": "Do you like dancing?",
+    "sens": "moving your body to music"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hiking. We go hiking in the mountains.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hiking. We go hiking in the mountains."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hiking means walking a long way in the country.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "hiking means walking a long way in the country."
+    }
+   ],
+   "ecran": {
+    "mot": "hiking",
+    "exemple": "We go hiking in the mountains.",
+    "sens": "walking a long way in the country"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shopping. I can't stand shopping on Saturdays.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "shopping. I can't stand shopping on Saturdays."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shopping means the activity of buying things in shops.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "shopping means the activity of buying things in shops."
+    }
+   ],
+   "ecran": {
+    "mot": "shopping",
+    "exemple": "I can't stand shopping on Saturdays.",
+    "sens": "the activity of buying things in shops"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -591,6 +799,67 @@
     "juste": "I like dogs.",
     "pourquoi": "General meaning: no article.",
     "aide_fr": "Sens général : pas d’article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She like dancing.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She likes dancing.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present simple: s with he or she or it.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Present simple: s with he / she / it."
+    }
+   ],
+   "ecran": {
+    "faux": "She like dancing.",
+    "juste": "She likes dancing.",
+    "pourquoi": "Present simple: s with he / she / it.",
+    "aide_fr": "Présent simple : s à la 3e personne."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you like reading? — Yes, I like.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Do you like reading? — Yes, I do.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short answer with “do”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Do you like reading? — Yes, I like.",
+    "juste": "Do you like reading? — Yes, I do.",
+    "pourquoi": "Short answer with “do”.",
+    "aide_fr": "Réponse courte avec « do »."
    }
   },
   {
@@ -784,6 +1053,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in brackets in the right form.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "She … (like) cooking.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “likes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ (like) cooking.",
+    "reponse": "likes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't mind … (wait).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “waiting”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I don't mind ___ (wait).",
+    "reponse": "waiting",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Do you enjoy … (travel)?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “travelling (US: traveling)”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Do you enjoy ___ (travel)?",
+    "reponse": "travelling (US: traveling)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -829,21 +1176,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -853,7 +1200,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-033/",
     "logo": true
    }
   }
@@ -861,8 +1207,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-033/"
 }

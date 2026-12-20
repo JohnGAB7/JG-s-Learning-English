@@ -4,7 +4,7 @@
  "numero": 38,
  "titre": "Shopping",
  "etat": "brouillon-genere",
- "duree_estimee_s": 522.0,
+ "duree_estimee_s": 684.0,
  "personnages_secondaires": {
   "Assistant": "responsable-pied",
   "Fatima": "voisine-tresses-pied"
@@ -337,6 +337,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This jacket is too small. Have you got a large?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Too plus adjective.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "too + adjective."
+    }
+   ],
+   "ecran": {
+    "phrase": "This jacket is too small. Have you got a large?",
+    "note": "too + adjective."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That dress really suits you!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "It looks good on you.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "That dress really suits you!",
+    "note": "It looks good on you."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can I pay by card? — Yes, of course. Just tap here.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Tap means touch the machine with your card.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "tap = touch the machine with your card."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can I pay by card? — Yes, of course. Just tap here.",
+    "note": "tap = touch the machine with your card."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -348,10 +413,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Receipt. Ri-seet.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -370,10 +435,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Can I try it on? Kuh-nai-trai-yi-ton.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "ecrit": "Your turn. Repeat after me: Can I try it on?. Kuh-nai-trai-yi-ton.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -392,14 +458,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Chemist's. Ch.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“chemist's” /ˈkemɪsts/: “ch” sounds like /k/. The final -sts needs practice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Size” ends with; “fit” has a short i: don't confuse it with “feet”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“size” /saɪz/ ends with /z/; “fit” /fɪt/ has a short i: don't confuse it with “feet” /fiːt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Size. Fit. Feet.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“size” /saɪz/ ends with /z/; “fit” /fɪt/ has a short i: don't confuse it with “feet” /fiːt/."
    }
   },
   {
@@ -523,6 +611,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cash. Can I pay in cash?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cash. Can I pay in cash?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cash means money in coins and notes.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cash means money in coins and notes."
+    }
+   ],
+   "ecran": {
+    "mot": "cash",
+    "exemple": "Can I pay in cash?",
+    "sens": "money in coins and notes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Card. Do you take cards?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "card. Do you take cards?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Card means a bank card for paying.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "card means a bank card for paying."
+    }
+   ],
+   "ecran": {
+    "mot": "card",
+    "exemple": "Do you take cards?",
+    "sens": "a bank card for paying"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Change. Here's your change.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "change. Here's your change."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Change means the money you get back when you pay too much.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "change means the money you get back when you pay too much."
+    }
+   ],
+   "ecran": {
+    "mot": "change",
+    "exemple": "Here's your change.",
+    "sens": "the money you get back when you pay too much"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sale. Everything is in the sale.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "sale. Everything is in the sale."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sale means a time when prices are lower.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "sale means a time when prices are lower."
+    }
+   ],
+   "ecran": {
+    "mot": "sale",
+    "exemple": "Everything is in the sale.",
+    "sens": "a time when prices are lower"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Refund. Can I have a refund?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "refund. Can I have a refund?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Refund means money given back to you.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "refund means money given back to you."
+    }
+   ],
+   "ecran": {
+    "mot": "refund",
+    "exemple": "Can I have a refund?",
+    "sens": "money given back to you"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -612,6 +820,66 @@
     "juste": "I'm going to the shop.",
     "pourquoi": "A magazine is something you read.",
     "aide_fr": "Faux ami : magazine = revue ; magasin = shop / store."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can I pay with card?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can I pay by card?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say “by card” and “in cash”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Can I pay with card?",
+    "juste": "Can I pay by card?",
+    "pourquoi": "Say “by card” and “in cash”.",
+    "aide_fr": "On dit « by card » et « in cash »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm only watching.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm just looking.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fixed phrase: “I'm just looking”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'm only watching.",
+    "juste": "I'm just looking.",
+    "pourquoi": "Fixed phrase: “I'm just looking”.",
+    "aide_fr": "Formule fixe : « I'm just looking »."
    }
   },
   {
@@ -821,6 +1089,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Who says this: the customer or the shop assistant?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Who says this: the customer or the shop assistant?",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Can I help you?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “shop assistant”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Can I help you?",
+    "reponse": "shop assistant",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Who says this: the customer or the shop assistant?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm just looking.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “customer”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm just looking.",
+    "reponse": "customer",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Who says this: the customer or the shop assistant?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What size are you?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “shop assistant”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "What size are you?",
+    "reponse": "shop assistant",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -866,21 +1212,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -890,7 +1236,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-038/",
     "logo": true
    }
   }
@@ -898,8 +1243,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-038/"
 }
