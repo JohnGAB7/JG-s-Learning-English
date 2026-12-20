@@ -136,6 +136,10 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - Generated pages remain under `docs/` and must never be edited by hand. Never run a workflow or CI run. Standing approval (JG, 2026-11-15 22:34): once a site fix or improvement JG asked for is done and verified (build, validators, browser test), open the PR, merge it into master and verify it live, without asking again.
 - Merged into master by Claude on 2026-11-15 (JG: "rendre le studio opérationnel").
 
+## Publication pace and stock (JG, 2026-12-20, 08:16 Brussels; Actu-Basics DEC-115, all videos, all AIs)
+- English lessons: **two per day, one in the morning and one in the evening**, all week.
+- General rule: once the stock is enough, stop producing new videos; restart production for a channel only when its stock of ready videos (rendered, not published) falls to **10**. On 2026-12-20 the English stock (A1-006 to A1-010) is below 10, so English production continues. Count the stock before producing. Details: `tools/videos/CHARTE-VIDEOS.md` section 7.
+
 ## Merges (JG, 2026-12-14)
 - JG approves every merge in this project for both Claude accounts: once a pull request is ready (checks relevant to it pass, no conflict), Claude merges it without asking again. Publication on social networks stays JG's.
 
