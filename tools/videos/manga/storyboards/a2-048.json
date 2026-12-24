@@ -4,7 +4,7 @@
  "numero": 48,
  "titre": "“Too” and “enough”",
  "etat": "brouillon-genere",
- "duree_estimee_s": 466.0,
+ "duree_estimee_s": 630.0,
  "personnages_secondaires": {
   "Kevin": "serveur-cafe-pied",
   "Aïssatou": "voisine-tresses-pied"
@@ -329,6 +329,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He's too young to drive.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Too plus adjective plus to.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "too + adjective + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "He's too young to drive.",
+    "note": "too + adjective + to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's old enough to vote.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective plus enough plus to.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "adjective + enough + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "She's old enough to vote.",
+    "note": "adjective + enough + to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The text was too difficult for me to understand.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "For plus person plus to.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "for + person + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "The text was too difficult for me to understand.",
+    "note": "for + person + to."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -340,10 +406,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Too. Two. To.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -362,10 +428,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Enough.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -384,14 +450,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Enough to.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In “enough to”, the f and t come together with no vowel between: /ɪˈnʌf tə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To show annoyance, people often make “too” longer: “It's toooo hot!”.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Too. It's toooo hot!",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Your turn. Repeat after me: Too. It's toooo hot!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "To show annoyance, people often make “too” longer: “It's toooo hot!”."
    }
   },
   {
@@ -515,6 +603,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spicy. The soup is too spicy for the children.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "spicy. The soup is too spicy for the children."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spicy means with a hot, strong taste.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "spicy means with a hot, strong taste."
+    }
+   ],
+   "ecran": {
+    "mot": "spicy",
+    "exemple": "The soup is too spicy for the children.",
+    "sens": "with a hot, strong taste"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Afford. We can't afford a new car.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "afford. We can't afford a new car."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Afford means to have enough money to buy something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "afford means to have enough money to buy something."
+    }
+   ],
+   "ecran": {
+    "mot": "afford",
+    "exemple": "We can't afford a new car.",
+    "sens": "to have enough money to buy something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Space. There isn't enough space in the car.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "space. There isn't enough space in the car."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Space means an empty area you can use.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "space means an empty area you can use."
+    }
+   ],
+   "ecran": {
+    "mot": "space",
+    "exemple": "There isn't enough space in the car.",
+    "sens": "an empty area you can use"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Strong. He isn't strong enough to lift it.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "strong. He isn't strong enough to lift it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Strong means physically powerful.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "strong means physically powerful."
+    }
+   ],
+   "ecran": {
+    "mot": "strong",
+    "exemple": "He isn't strong enough to lift it.",
+    "sens": "physically powerful"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weak. She was too weak to walk.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "weak. She was too weak to walk."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weak means not strong.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "weak means not strong."
+    }
+   ],
+   "ecran": {
+    "mot": "weak",
+    "exemple": "She was too weak to walk.",
+    "sens": "not strong"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -605,6 +813,68 @@
     "juste": "There is too much traffic.",
     "pourquoi": "traffic is uncountable: too much.",
     "aide_fr": "traffic est indénombrable : too much."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's too much expensive.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's too expensive.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before an adjective: too alone.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "It's too much expensive.",
+    "juste": "It's too expensive.",
+    "pourquoi": "Before an adjective: too alone.",
+    "aide_fr": "Devant un adjectif : too seul."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The film was too good!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The film was very good! Or The film was really good!",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: The film was very good! / The film was really good!",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too shows a problem; for a compliment use very or really.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "too shows a problem; for a compliment use very / really."
+    }
+   ],
+   "ecran": {
+    "faux": "The film was too good!",
+    "juste": "The film was very good! / The film was really good!",
+    "pourquoi": "too shows a problem; for a compliment use very / really.",
+    "aide_fr": "too exprime un excès négatif ; pour un compliment : very / really."
    }
   },
   {
@@ -795,6 +1065,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with too much or too many.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with too much or too many.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "There are … cars in the city centre.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “too many”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "There are ___ cars in the city centre.",
+    "reponse": "too many",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with too much or too many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You put … salt in the soup.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “too much”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You put ___ salt in the soup.",
+    "reponse": "too much",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with too much or too many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She drinks … coffee.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “too much”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "She drinks ___ coffee.",
+    "reponse": "too much",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -841,21 +1189,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -865,7 +1213,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-048/",
     "logo": true
    }
   }
@@ -873,8 +1220,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-048/"
 }

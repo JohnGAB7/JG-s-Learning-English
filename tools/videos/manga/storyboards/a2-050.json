@@ -4,7 +4,7 @@
  "numero": 50,
  "titre": "Present continuous for future arrangements",
  "etat": "brouillon-genere",
- "duree_estimee_s": 491.0,
+ "duree_estimee_s": 663.0,
  "personnages_secondaires": {
   "Moussa": "chauffeur-taxi-pied",
   "Pierre": "voisin-lunettes-pied"
@@ -297,6 +297,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What are you doing this weekend?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A very common question about plans.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "What are you doing this weekend?",
+    "note": "A very common question about plans."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The train to Antwerp leaves at 7:15 tomorrow.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Timetable.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The train to Antwerp leaves at 7:15 tomorrow.",
+    "note": "Timetable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My English class starts next Monday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Official programme.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "My English class starts next Monday.",
+    "note": "Official programme."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -308,10 +371,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'm. She's. We're. They're.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -330,10 +393,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: What are you doing tonight? Are you.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.1,
+     "ecrit": "Your turn. Repeat after me: What are you doing tonight?. Are you.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -354,11 +418,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Stress the verb and the time word: I'm MEETing her on FRIday."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Tomorrow” is ⟦təˈmɒrəʊ⟧: stress on the second syllable; the first o is weak.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“tomorrow” is /təˈmɒrəʊ/: stress on the second syllable; the first o is weak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Tomorrow.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“tomorrow” is /təˈmɒrəʊ/: stress on the second syllable; the first o is weak."
    }
   },
   {
@@ -482,6 +568,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get married. They're getting married in May.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "get married. They're getting married in May."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get married means to become husband and wife.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "get married means to become husband and wife."
+    }
+   ],
+   "ecran": {
+    "mot": "get married",
+    "exemple": "They're getting married in May.",
+    "sens": "to become husband and wife"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Diary. Let me check my diary.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "diary. Let me check my diary."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Diary means a book or app for your appointments (US: calendar).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "diary means a book or app for your appointments (US: calendar)."
+    }
+   ],
+   "ecran": {
+    "mot": "diary",
+    "exemple": "Let me check my diary.",
+    "sens": "a book or app for your appointments (US: calendar)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Free. Are you free on Thursday?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "free. Are you free on Thursday?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Free means not busy; available.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "free means not busy; available."
+    }
+   ],
+   "ecran": {
+    "mot": "free",
+    "exemple": "Are you free on Thursday?",
+    "sens": "not busy; available"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Busy. I'm busy all next week.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "busy. I'm busy all next week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Busy means having a lot to do.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "busy means having a lot to do."
+    }
+   ],
+   "ecran": {
+    "mot": "busy",
+    "exemple": "I'm busy all next week.",
+    "sens": "having a lot to do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Schedule. What's your schedule for tomorrow?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "schedule. What's your schedule for tomorrow?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Schedule means a plan of times and activities.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "schedule means a plan of times and activities."
+    }
+   ],
+   "ecran": {
+    "mot": "schedule",
+    "exemple": "What's your schedule for tomorrow?",
+    "sens": "a plan of times and activities"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -571,6 +777,67 @@
     "juste": "It's going to rain tomorrow. / It will rain tomorrow.",
     "pourquoi": "No present continuous for predictions.",
     "aide_fr": "Pas de présent continu pour une prédiction."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The train is leaving at 7 tomorrow.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The train leaves at 7 tomorrow.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Official timetable: present simple (the continuous is possible but less common).",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "The train is leaving at 7 tomorrow.",
+    "juste": "The train leaves at 7 tomorrow.",
+    "pourquoi": "Official timetable: present simple (the continuous is possible but less common).",
+    "aide_fr": "Horaire officiel : présent simple (le présent continu est possible mais moins courant)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm being in Paris next week.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll be in Paris next week.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Be” does not go in the present continuous here.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "“be” does not go in the present continuous here."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm being in Paris next week.",
+    "juste": "I'll be in Paris next week.",
+    "pourquoi": "“be” does not go in the present continuous here.",
+    "aide_fr": "« be » ne se met pas au présent continu ici."
    }
   },
   {
@@ -761,6 +1028,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Put the verb in the present continuous to talk about these arrangements.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the present continuous to talk about these arrangements.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "On Monday I … (see) the doctor.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “'m seeing”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "On Monday I ___ (see) the doctor.",
+    "reponse": "'m seeing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the present continuous to talk about these arrangements.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On Tuesday we … (have) a meeting with the clients.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “'re having”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "On Tuesday we ___ (have) a meeting with the clients.",
+    "reponse": "'re having",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the present continuous to talk about these arrangements.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… you … (come) to the concert on Friday?",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Are … coming”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ you ___ (come) to the concert on Friday?",
+    "reponse": "Are … coming",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -805,21 +1150,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -829,7 +1174,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-050/",
     "logo": true
    }
   }
@@ -837,8 +1181,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-050/"
 }

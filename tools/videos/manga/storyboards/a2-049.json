@@ -4,7 +4,7 @@
  "numero": 49,
  "titre": "The future with “will”",
  "etat": "brouillon-genere",
- "duree_estimee_s": 461.0,
+ "duree_estimee_s": 627.0,
  "personnages_secondaires": {
   "Grace": "infirmiere-pied",
   "Marc": "chauffeur-taxi-pied"
@@ -295,6 +295,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The car won't start!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "A refusal: the car doesn't work.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "The car won't start!",
+    "note": "A refusal: the car doesn't work."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I think it will be a great party.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Opinion.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "I think it will be a great party.",
+    "note": "Opinion."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't worry, you'll pass your exam.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Prediction to reassure someone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't worry, you'll pass your exam.",
+    "note": "Prediction to reassure someone."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -306,10 +369,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'll. You'll. We'll. Dark.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -328,10 +391,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Won't.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -350,14 +413,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: It'll.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“it'll” is /ˈɪtl/, two syllables joined closely."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In short answers, “will” is strong and stressed: Yes, I WILL.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "In short answers, “will” is strong and stressed: Yes, I WILL /wɪl/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Will.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In short answers, “will” is strong and stressed: Yes, I WILL /wɪl/."
    }
   },
   {
@@ -481,6 +566,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Future. What will you do in the future?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "future. What will you do in the future?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Future means the time after now.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "future means the time after now."
+    }
+   ],
+   "ecran": {
+    "mot": "future",
+    "exemple": "What will you do in the future?",
+    "sens": "the time after now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sure. Are you sure he'll come?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "sure. Are you sure he'll come?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sure means certain.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "sure means certain."
+    }
+   ],
+   "ecran": {
+    "mot": "sure",
+    "exemple": "Are you sure he'll come?",
+    "sens": "certain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Maybe. Maybe I'll take the train.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "maybe. Maybe I'll take the train."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Maybe means perhaps; possibly.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "maybe means perhaps; possibly."
+    }
+   ],
+   "ecran": {
+    "mot": "maybe",
+    "exemple": "Maybe I'll take the train.",
+    "sens": "perhaps; possibly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Worry. Don't worry, it'll be OK.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "worry. Don't worry, it'll be OK."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worry means to think about problems and feel nervous.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "worry means to think about problems and feel nervous."
+    }
+   ],
+   "ecran": {
+    "mot": "worry",
+    "exemple": "Don't worry, it'll be OK.",
+    "sens": "to think about problems and feel nervous"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Guess. I guess they'll be late.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "guess. I guess they'll be late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Guess means to give an answer without being sure; to think something is probably true.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "guess means to give an answer without being sure; to think something is probably true."
+    }
+   ],
+   "ecran": {
+    "mot": "guess",
+    "exemple": "I guess they'll be late.",
+    "sens": "to give an answer without being sure; to think something is probably true"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -569,6 +774,66 @@
     "juste": "I won't go.",
     "pourquoi": "The negative short form is won't.",
     "aide_fr": "La forme négative contractée est won't."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The phone is ringing. — I'm going to answer it.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The phone is ringing. — I'll answer it.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Decision made now: will.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The phone is ringing. — I'm going to answer it.",
+    "juste": "The phone is ringing. — I'll answer it.",
+    "pourquoi": "Decision made now: will.",
+    "aide_fr": "Décision prise sur le moment : will."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Yes, I'll.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Yes, I will.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No short form in a positive short answer.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Yes, I'll.",
+    "juste": "Yes, I will.",
+    "pourquoi": "No short form in a positive short answer.",
+    "aide_fr": "Pas de contraction dans une réponse courte affirmative."
    }
   },
   {
@@ -759,6 +1024,86 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Answer with I'll / Shall I…? (a decision or an offer).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with I'll or Shall I? (a decision or an offer).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Your turn. Answer with I'll / Shall I…? (a decision or an offer)."
+    },
+    {
+     "qui": "john",
+     "dit": "I'm thirsty.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'll get you a glass of water. Or Shall I get you a glass of water?”.",
+     "pose": "pouce",
+     "duree": 8.1,
+     "ecrit": "The answer is “I'll get you a glass of water. / Shall I get you a glass of water?”."
+    }
+   ],
+   "ecran": {
+    "question": "I'm thirsty.",
+    "reponse": "I'll get you a glass of water. / Shall I get you a glass of water?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with I'll / Shall I…? (a decision or an offer).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This box is very heavy.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'll help you carry it”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "This box is very heavy.",
+    "reponse": "I'll help you carry it.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with I'll / Shall I…? (a decision or an offer).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't understand this word.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'll explain it to you”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I don't understand this word.",
+    "reponse": "I'll explain it to you.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -803,21 +1148,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -827,7 +1172,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-049/",
     "logo": true
    }
   }
@@ -835,8 +1179,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-049/"
 }

@@ -4,7 +4,7 @@
  "numero": 47,
  "titre": "Superlatives",
  "etat": "brouillon-genere",
- "duree_estimee_s": 445.0,
+ "duree_estimee_s": 606.0,
  "personnages_secondaires": {
   "Mirabelle": "serveuse-pied",
   "Sami": "etudiant-pied"
@@ -312,6 +312,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Health is the most important thing.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Important: long, so the most.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "important: long → the most."
+    }
+   ],
+   "ecran": {
+    "phrase": "Health is the most important thing.",
+    "note": "important: long → the most."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was the least interesting film of the festival.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The least means the opposite of the most.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "the least = the opposite of the most."
+    }
+   ],
+   "ecran": {
+    "phrase": "It was the least interesting film of the festival.",
+    "note": "the least = the opposite of the most."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He's the tallest boy in his class.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "In plus group.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "in + group."
+    }
+   ],
+   "ecran": {
+    "phrase": "He's the tallest boy in his class.",
+    "note": "in + group."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -323,10 +389,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Biggest. Nicest. Happiest.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -345,10 +411,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: The.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -367,14 +433,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Most.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“most” is /məʊst/ (UK) or /moʊst/ (US)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “the best”, the final t is light and often links to the next word: the best actor.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "In “the best”, the final t is light and often links to the next word: the best actor /ðə ˈbest ˈæktə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The best.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “the best”, the final t is light and often links to the next word: the best actor /ðə ˈbest ˈæktə/."
    }
   },
   {
@@ -498,6 +586,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Review. This hotel has the best reviews.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "review. This hotel has the best reviews."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Review means an opinion about a hotel, film, book, etc.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "review means an opinion about a hotel, film, book, etc.."
+    }
+   ],
+   "ecran": {
+    "mot": "review",
+    "exemple": "This hotel has the best reviews.",
+    "sens": "an opinion about a hotel, film, book, etc."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choice. This is the best choice for you.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "choice. This is the best choice for you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Choice means the thing you choose; the act of choosing.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "choice means the thing you choose; the act of choosing."
+    }
+   ],
+   "ecran": {
+    "mot": "choice",
+    "exemple": "This is the best choice for you.",
+    "sens": "the thing you choose; the act of choosing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ever. It's the best film I've ever seen.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "ever. It's the best film I've ever seen."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ever means at any time.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "ever means at any time."
+    }
+   ],
+   "ecran": {
+    "mot": "ever",
+    "exemple": "It's the best film I've ever seen.",
+    "sens": "at any time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "World. It's the biggest desert in the world.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "world. It's the biggest desert in the world."
+    },
+    {
+     "qui": "marvette",
+     "dit": "World means the earth and all the people and places on it.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "world means the earth and all the people and places on it."
+    }
+   ],
+   "ecran": {
+    "mot": "world",
+    "exemple": "It's the biggest desert in the world.",
+    "sens": "the earth and all the people and places on it"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -587,6 +771,68 @@
     "juste": "He's the best player in the team.",
     "pourquoi": "good → the best; and in + group.",
     "aide_fr": "good → the best ; et in + groupe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's the oldest building of the city.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's the oldest building in the city.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Place, so in, not of.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Place → in, not of."
+    }
+   ],
+   "ecran": {
+    "faux": "It's the oldest building of the city.",
+    "juste": "It's the oldest building in the city.",
+    "pourquoi": "Place → in, not of.",
+    "aide_fr": "Lieu → in, pas of."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "One of the best restaurant.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: One of the best restaurants.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "One of the … plus plural noun.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "One of the … + plural noun."
+    }
+   ],
+   "ecran": {
+    "faux": "One of the best restaurant.",
+    "juste": "One of the best restaurants.",
+    "pourquoi": "One of the … + plural noun.",
+    "aide_fr": "One of the … + nom pluriel."
    }
   },
   {
@@ -780,6 +1026,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with in or of.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with in or of.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It's the tallest building … Africa.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It's the tallest building ___ Africa.",
+    "reponse": "in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with in or of.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was the best day … the holiday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It was the best day ___ the holiday.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with in or of.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's the oldest … my four cousins.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She's the oldest ___ my four cousins.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -825,21 +1149,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -849,7 +1173,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-047/",
     "logo": true
    }
   }
@@ -857,8 +1180,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-047/"
 }

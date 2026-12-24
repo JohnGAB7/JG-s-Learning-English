@@ -4,7 +4,7 @@
  "numero": 46,
  "titre": "Comparatives",
  "etat": "brouillon-genere",
- "duree_estimee_s": 452.0,
+ "duree_estimee_s": 615.0,
  "personnages_secondaires": {
   "Sagnol": "serveur-cafe-pied",
   "Nadia": "cliente-pied"
@@ -305,6 +305,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The train is more comfortable than the bus.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Comfortable: long adjective.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "comfortable: long adjective."
+    }
+   ],
+   "ecran": {
+    "phrase": "The train is more comfortable than the bus.",
+    "note": "comfortable: long adjective."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This exercise is more difficult than the first one.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Difficult: 3 syllables.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "difficult: 3 syllables."
+    }
+   ],
+   "ecran": {
+    "phrase": "This exercise is more difficult than the first one.",
+    "note": "difficult: 3 syllables."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My brother is older than me.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Than plus object pronoun.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "than + object pronoun."
+    }
+   ],
+   "ecran": {
+    "phrase": "My brother is older than me.",
+    "note": "than + object pronoun."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -316,10 +382,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Bigger.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -338,10 +404,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Than.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -360,14 +426,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Than. Zan. Dan.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "The th in “than” is voiced /ð/, with your tongue between your teeth: not “zan” or “dan”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Better” is ⟦ˈbetə⟧ (UK); in American English the tt sounds like a quick d.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“better” is /ˈbetə/ (UK); in American English the tt sounds like a quick d /ˈbedər/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Better.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“better” is /ˈbetə/ (UK); in American English the tt sounds like a quick d /ˈbedər/."
    }
   },
   {
@@ -491,6 +579,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Safe. It's safer to take a taxi at night.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "safe. It's safer to take a taxi at night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Safe means not dangerous.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "safe means not dangerous."
+    }
+   ],
+   "ecran": {
+    "mot": "safe",
+    "exemple": "It's safer to take a taxi at night.",
+    "sens": "not dangerous"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Crowded. The metro is more crowded in the morning.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "crowded. The metro is more crowded in the morning."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Crowded means full of people.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "crowded means full of people."
+    }
+   ],
+   "ecran": {
+    "mot": "crowded",
+    "exemple": "The metro is more crowded in the morning.",
+    "sens": "full of people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Close. My office is closer to the station.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "close. My office is closer to the station."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Close means near (close to means near).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "close means near (close to = near)."
+    }
+   ],
+   "ecran": {
+    "mot": "close",
+    "exemple": "My office is closer to the station.",
+    "sens": "near (close to = near)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bright. This room is brighter than the kitchen.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "bright. This room is brighter than the kitchen."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bright means full of light; strong (colour).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "bright means full of light; strong (colour)."
+    }
+   ],
+   "ecran": {
+    "mot": "bright",
+    "exemple": "This room is brighter than the kitchen.",
+    "sens": "full of light; strong (colour)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Compare. Let's compare the prices.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "compare. Let's compare the prices."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare means to look at how things are similar or different.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "compare means to look at how things are similar or different."
+    }
+   ],
+   "ecran": {
+    "mot": "compare",
+    "exemple": "Let's compare the prices.",
+    "sens": "to look at how things are similar or different"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -580,6 +788,67 @@
     "juste": "My car is better than yours.",
     "pourquoi": "good → better (irregular).",
     "aide_fr": "good → better (irrégulier)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He is older that me.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is older than me.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In comparisons, use than, not that.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "He is older that me.",
+    "juste": "He is older than me.",
+    "pourquoi": "In comparisons, use than, not that.",
+    "aide_fr": "« que » de comparaison = than, pas that."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The weather is badder today.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The weather is worse today.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bad, so worse.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "bad → worse."
+    }
+   ],
+   "ecran": {
+    "faux": "The weather is badder today.",
+    "juste": "The weather is worse today.",
+    "pourquoi": "bad → worse.",
+    "aide_fr": "bad → worse."
    }
   },
   {
@@ -773,6 +1042,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with the comparative of the adjective and than.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the comparative of the adjective and than.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "A plane is … (fast) a train.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “faster than”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "A plane is ___ (fast) a train.",
+    "reponse": "faster than",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the comparative of the adjective and than.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Science is … (interesting) history for me.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “more interesting than”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Science is ___ (interesting) history for me.",
+    "reponse": "more interesting than",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the comparative of the adjective and than.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My new job is … (good) my old one.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “better than”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "My new job is ___ (good) my old one.",
+    "reponse": "better than",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -819,21 +1166,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -843,7 +1190,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-046/",
     "logo": true
    }
   }
@@ -851,8 +1197,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-046/"
 }
