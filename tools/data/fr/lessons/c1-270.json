@@ -1,0 +1,523 @@
+{
+ "n": 270,
+ "niveau": "C1",
+ "titre": "Le vocabulaire de l’actuariat et du risque",
+ "intro": "Prime, sinistre, provision, risque : le vocabulaire de l'assurance et de l'actuariat est plein de faux amis et de mots courants au sens technique. Cette leçon te donne les bases pour lire un article, suivre une réunion et expliquer un risque à un non-spécialiste.",
+ "objectifs": [
+  "Employer le vocabulaire de l'assurance.",
+  "Parler de probabilité et d'incertitude.",
+  "Décrire un modèle et ses hypothèses.",
+  "Expliquer un chiffre à un non-spécialiste."
+ ],
+ "sections": [
+  {
+   "titre": "L'assurance",
+   "texte": [
+    "L'assuré paie une prime ; si un sinistre survient, il fait une déclaration (claim) et l'assureur indemnise."
+   ],
+   "tableau": {
+    "entetes": [
+     "Anglais",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "a policy",
+      "un contrat d'assurance"
+     ],
+     [
+      "a policyholder",
+      "un assuré, un souscripteur"
+     ],
+     [
+      "a premium",
+      "une prime"
+     ],
+     [
+      "a claim",
+      "une déclaration de sinistre, une demande d'indemnisation"
+     ],
+     [
+      "cover (UK), coverage (US)",
+      "la couverture"
+     ],
+     [
+      "an excess (UK), a deductible (US)",
+      "une franchise"
+     ],
+     [
+      "to underwrite",
+      "souscrire, accepter un risque"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "She made a claim after the flood.",
+     "Elle a déclaré un sinistre après l'inondation."
+    ],
+    [
+     "The policy covers fire and theft, with a €300 excess.",
+     "Le contrat couvre l'incendie et le vol, avec une franchise de 300 €."
+    ]
+   ]
+  },
+  {
+   "titre": "Mesurer le risque",
+   "texte": [
+    "La fréquence dit combien de fois, la sévérité dit combien cela coûte. La perte attendue multiplie les deux."
+   ],
+   "tableau": {
+    "entetes": [
+     "Terme",
+     "Sens",
+     "Exemple"
+    ],
+    "lignes": [
+     [
+      "frequency",
+      "fréquence",
+      "5 claims per 100 policies a year"
+     ],
+     [
+      "severity",
+      "coût moyen d'un sinistre",
+      "€2,000 per claim"
+     ],
+     [
+      "expected loss",
+      "perte attendue",
+      "0.05 × 2,000 = €100 per policy"
+     ],
+     [
+      "volatility",
+      "variabilité",
+      "results vary widely"
+     ],
+     [
+      "tail risk",
+      "risque extrême",
+      "a once-in-a-century storm"
+     ],
+     [
+      "to pool risks",
+      "mutualiser les risques",
+      "thousands of policyholders"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "The expected loss is €100 per policy.",
+     "La perte attendue est de 100 € par contrat."
+    ],
+    [
+     "Insurance works by pooling risks.",
+     "L'assurance repose sur la mutualisation des risques."
+    ]
+   ]
+  },
+  {
+   "titre": "Dire l'incertitude",
+   "texte": [
+    "Likely, unlikely, probability, odds, chance : le registre va du quotidien au technique. Précise toujours la période."
+   ],
+   "tableau": {
+    "entetes": [
+     "Formule",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "There's a one in fifty chance of flooding each year.",
+      "2 % par an"
+     ],
+     [
+      "a 95% confidence interval",
+      "un intervalle de confiance à 95 %"
+     ],
+     [
+      "the probability of default",
+      "la probabilité de défaut"
+     ],
+     [
+      "in the worst-case scenario",
+      "dans le pire des cas"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "There's a one in fifty chance of flooding each year.",
+     "Il y a une chance sur cinquante d'inondation chaque année."
+    ],
+    [
+     "A one-in-a-hundred-year flood can happen two years running.",
+     "Une crue centennale peut se produire deux années de suite."
+    ]
+   ]
+  },
+  {
+   "titre": "Modèles et provisions",
+   "texte": [
+    "Un actuaire estime aujourd'hui des paiements futurs, incertains et parfois lointains."
+   ],
+   "tableau": {
+    "entetes": [
+     "Terme",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "an actuary",
+      "un actuaire"
+     ],
+     [
+      "an assumption",
+      "une hypothèse"
+     ],
+     [
+      "a reserve",
+      "une provision"
+     ],
+     [
+      "liabilities",
+      "les engagements, le passif"
+     ],
+     [
+      "to discount",
+      "actualiser"
+     ],
+     [
+      "a mortality table",
+      "une table de mortalité"
+     ],
+     [
+      "solvency",
+      "la solvabilité"
+     ],
+     [
+      "a stress test",
+      "un test de résistance"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "The model relies on three key assumptions.",
+     "Le modèle repose sur trois hypothèses clés."
+    ],
+    [
+     "Future payments are discounted at 3%.",
+     "Les paiements futurs sont actualisés à 3 %."
+    ]
+   ]
+  },
+  {
+   "titre": "Expliquer simplement",
+   "texte": [
+    "Remplace le terme par une image, puis donne le terme. Dis la limite du modèle."
+   ],
+   "tableau": {
+    "entetes": [
+     "Technique",
+     "Simple"
+    ],
+    "lignes": [
+     [
+      "We increased the reserves.",
+      "We've put more money aside for claims we expect to pay."
+     ],
+     [
+      "The portfolio is exposed to tail risk.",
+      "A very rare event could cost us a great deal."
+     ],
+     [
+      "The assumption is conservative.",
+      "We've chosen to be on the safe side."
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "All models are simplifications.",
+     "Tous les modèles sont des simplifications."
+    ],
+    [
+     "We've chosen to be on the safe side.",
+     "Nous avons choisi la prudence."
+    ]
+   ]
+  }
+ ],
+ "formule": "perte attendue = fréquence × coût moyen ; prime = perte attendue + frais + marge",
+ "prononciation": [
+  "actuary /ˈæktʃuəri/, actuarial /ˌæktʃuˈeəriəl/.",
+  "premium /ˈpriːmiəm/, liability /ˌlaɪəˈbɪləti/.",
+  "discount : le nom /ˈdɪskaʊnt/ ; le verbe se dit souvent /dɪsˈkaʊnt/.",
+  "0.05 se lit nought point nought five (UK) ou zero point zero five."
+ ],
+ "erreurs": [
+  [
+   "The prime of my insurance went up.",
+   "My insurance premium went up.",
+   "Prime = premium."
+  ],
+  [
+   "The sinister was declared on Monday.",
+   "The claim was made on Monday.",
+   "Sinister = inquiétant !"
+  ],
+  [
+   "The franchise is €300.",
+   "The excess is €300. / The deductible is €300.",
+   "Franchise = réseau commercial."
+  ],
+  [
+   "We must actualise the payments.",
+   "We must discount the payments.",
+   "Actualiser (finance) = discount."
+  ],
+  [
+   "the provision for claims are high",
+   "the reserve for claims is high",
+   "Accord, et terme usuel : reserve."
+  ],
+  [
+   "There is one risk on ten.",
+   "There is a one in ten risk.",
+   "One in ten."
+  ]
+ ],
+ "dialogue": {
+  "contexte": "À Bruxelles, Isaure, actuaire, explique un résultat à Mr Pemberton, directeur commercial.",
+  "lignes": [
+   [
+    "Mr Pemberton",
+    "Why must premiums go up? We had fewer claims last year.",
+    "Pourquoi les primes doivent-elles augmenter ? Nous avons eu moins de sinistres l'an dernier."
+   ],
+   [
+    "Isaure",
+    "Fewer, yes, but each one cost forty per cent more.",
+    "Moins, oui, mais chacun a coûté quarante pour cent de plus."
+   ],
+   [
+    "Mr Pemberton",
+    "So it's the average cost that worries you?",
+    "C'est donc le coût moyen qui vous inquiète ?"
+   ],
+   [
+    "Isaure",
+    "That, and the big storms. They're rare, but one could wipe out three years of profit.",
+    "Cela, et les grosses tempêtes. Elles sont rares, mais une seule pourrait effacer trois ans de bénéfices."
+   ],
+   [
+    "Mr Pemberton",
+    "How sure are you?",
+    "À quel point êtes-vous sûre ?"
+   ],
+   [
+    "Isaure",
+    "The model depends on its assumptions. I've tested three scenarios; in two of them, we need the increase.",
+    "Le modèle dépend de ses hypothèses. J'ai testé trois scénarios ; dans deux d'entre eux, il nous faut la hausse."
+   ],
+   [
+    "Mr Pemberton",
+    "And in the third?",
+    "Et dans le troisième ?"
+   ],
+   [
+    "Isaure",
+    "In the third, it never rains again.",
+    "Dans le troisième, il ne pleut plus jamais."
+   ]
+  ]
+ },
+ "mots": [
+  [
+   "premium",
+   "a monthly premium",
+   "prime (d'assurance)"
+  ],
+  [
+   "claim",
+   "file a claim",
+   "demande d'indemnisation"
+  ],
+  [
+   "policyholder",
+   "loyal policyholders",
+   "assuré"
+  ],
+  [
+   "excess",
+   "a €200 excess",
+   "franchise (UK)"
+  ],
+  [
+   "severity",
+   "the severity of claims",
+   "gravité, coût moyen"
+  ],
+  [
+   "assumption",
+   "a cautious assumption",
+   "hypothèse"
+  ],
+  [
+   "reserve",
+   "increase the reserves",
+   "provision, réserve"
+  ],
+  [
+   "liability",
+   "long-term liabilities",
+   "engagement, passif"
+  ],
+  [
+   "likelihood",
+   "the likelihood of a loss",
+   "probabilité"
+  ],
+  [
+   "solvency",
+   "check solvency",
+   "solvabilité"
+  ]
+ ],
+ "exercices": [
+  {
+   "titre": "1. Le bon terme",
+   "consigne": "Complète : premium, claim, excess, policy, actuary.",
+   "items": [
+    [
+     "I pay a monthly ___ of €40.",
+     "premium"
+    ],
+    [
+     "After the accident, he made a ___.",
+     "claim"
+    ],
+    [
+     "Read your ___ carefully before you sign.",
+     "policy"
+    ],
+    [
+     "The first €250 is the ___: you pay it yourself.",
+     "excess"
+    ],
+    [
+     "An ___ estimates future losses.",
+     "actuary"
+    ]
+   ]
+  },
+  {
+   "titre": "2. Calculer",
+   "consigne": "Écris le résultat en chiffres.",
+   "items": [
+    [
+     "4 claims per 100 policies, €1,500 each: expected loss per policy = € ___",
+     "60"
+    ],
+    [
+     "a one in twenty chance = ___ %",
+     "5"
+    ],
+    [
+     "frequency 0.1, severity €800: expected loss = € ___",
+     "80"
+    ]
+   ]
+  },
+  {
+   "titre": "3. Faux amis",
+   "consigne": "Choisis.",
+   "items": [
+    [
+     "Actualiser un paiement futur : (discount / actualise) a payment",
+     "discount"
+    ],
+    [
+     "La franchise d'un contrat : the (franchise / deductible)",
+     "deductible"
+    ],
+    [
+     "Une hypothèse de modèle : an (assumption / hypothecation)",
+     "assumption"
+    ],
+    [
+     "Un sinistre déclaré : a (sinister / claim)",
+     "claim"
+    ]
+   ]
+  },
+  {
+   "titre": "4. En langage simple",
+   "consigne": "Choisis la bonne traduction.",
+   "items": [
+    [
+     "“We pool risks.” (Many people share the cost of a few losses. / We swim together.)",
+     "Many people share the cost of a few losses."
+    ],
+    [
+     "“The estimate is conservative.” (It is cautious. / It is old-fashioned.)",
+     "It is cautious."
+    ],
+    [
+     "“This is a tail risk.” (It is rare but very costly. / It happens every week.)",
+     "It is rare but very costly."
+    ],
+    [
+     "“The company is solvent.” (It can meet its commitments. / It is dissolving.)",
+     "It can meet its commitments."
+    ]
+   ]
+  },
+  {
+   "titre": "5. Corriger",
+   "consigne": "Chaque phrase contient une erreur.",
+   "items": [
+    [
+     "There is one chance on six.",
+     "There is a one in six chance. / There is one chance in six."
+    ],
+    [
+     "The model relies of old data.",
+     "The model relies on old data."
+    ],
+    [
+     "Did you do a claim after the theft?",
+     "Did you make a claim after the theft? / Did you file a claim after the theft?"
+    ]
+   ]
+  },
+  {
+   "titre": "6. À toi",
+   "consigne": "Explique en 100 mots à un ami pourquoi une assurance voyage peut coûter plus cher à 70 ans qu'à 30 ans. Emploie au moins cinq mots de la leçon.",
+   "items": [
+    [
+     "Exemple de réponse",
+     "An insurer looks at two things: how often customers make a claim, and how much each claim costs. A traveller of seventy is, on average, more likely to need a doctor abroad, so the frequency is higher. The stay in hospital may also be longer, so the severity rises too. Multiply the two and you get the expected loss, which is the heart of the premium. That doesn't mean that your grandmother is ill; it is an average for thousands of policyholders, not a prediction about her. She could lower the price by accepting a larger excess, but she should check first what the policy really covers."
+    ]
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Premium = prime ; claim = sinistre déclaré ; excess = franchise.",
+  "Perte attendue = fréquence × coût moyen.",
+  "Discount = actualiser.",
+  "One in fifty, jamais one on fifty.",
+  "Dis toujours les hypothèses et la période."
+ ],
+ "liens": [
+  192,
+  209,
+  254,
+  271
+ ],
+ "refs": [
+  "bc-c1"
+ ]
+}

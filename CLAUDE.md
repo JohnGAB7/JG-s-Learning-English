@@ -93,7 +93,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Complete lessons and pace (JG, 2026-11-15)
 - Complete lessons live in `tools/data/{fr,en}/lessons/<level>-<NNN>.json` (spec: `tools/data/LESSON_SPEC.md`, check: `python3 tools/validate_lessons.py`). The build only uses a complete lesson when both fr and en pass the validator; otherwise the short version (if any) stays.
-- Complete on 2026-12-24: A1 1-40, A2 41-90, B1 91-150, B2 151-220, C1 221-266. C1 (267-290) is being written by the second Claude account (see COORDINATION.md of grandir-chaque-jour); the exact list is whatever is in `tools/data/fr/lessons/`.
+- Complete on 2026-12-24: A1 1-40, A2 41-90, B1 91-150, B2 151-220, C1 221-290: every lesson of the programme is written. The exact list is whatever is in `tools/data/fr/lessons/`.
 - Pace (JG, 2026-12-24, 01:36 and 01:37 Brussels, replaces "one lesson every 3.5 days"): complete all the lessons of the site, working continuously, in batches. Videos keep their own rhythm (see "Publication pace and stock").
 - Exercise answers are checked automatically (`tools/practice.js`): separate accepted answers with " / ", put remarks in brackets, join several blanks with "…", and write multiple choice as "(option A / option B)" inside the question.
 - Review: ChatGPT reviews the lessons in PR #4 (review/lecons → review/base, never merged). Integrate only well-founded corrections into master; JG decides disputed ones. ChatGPT also builds the Studios.
