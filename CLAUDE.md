@@ -146,7 +146,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - **Interactive exercises**: `tools/practice.js` reads the exercise list and the answer key of the page; the lesson JSON format does not change. Conventions in answers: ` / ` between accepted answers, a remark in brackets, ` … ` between several blanks, `—` for "no article", and "Exemple de réponse" / "Model answer" as the question of a free exercise. When an answer differs from the key, the learner compares and may count it as right. Best scores stay in the browser (`jg-exercises-v1`).
 - **Shorter pages**: levels, days and conversation universes are `<details data-fold>`; the News page keeps the last seven days plus five stories per country, older days are linked by month.
 - **Files limit**: Cloudflare Pages (free) refuses more than 20,000 files; `build.py` stops above 19,500.
-- **Newsletter sign-up**: set `NEWSLETTER_FORM` in `tools/build.py` to the public address of the Google form; the block stays hidden while it is empty.
+- **Newsletter sign-up**: `NEWSLETTER_FORM` in `tools/build.py` holds the public address of the Google form (given by JG, 2026-12-24); the block is on the home page, FR and EN.
 
 ## Merges (JG, 2026-12-14)
 - JG approves every merge in this project for both Claude accounts: once a pull request is ready (checks relevant to it pass, no conflict), Claude merges it without asking again. Publication on social networks stays JG's.
