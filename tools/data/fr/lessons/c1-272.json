@@ -1,0 +1,512 @@
+{
+ "n": 272,
+ "niveau": "C1",
+ "titre": "Le vocabulaire de la technologie et de l’IA",
+ "intro": "Algorithme, données d'entraînement, biais, cybersécurité : ces mots sont sortis des laboratoires pour entrer dans nos conversations. Pour débattre de l'intelligence artificielle, il faut des termes exacts et un peu de prudence.",
+ "objectifs": [
+  "Expliquer simplement comment fonctionne un système d'IA.",
+  "Employer le vocabulaire du numérique.",
+  "Discuter des bénéfices et des risques.",
+  "Éviter les images trompeuses."
+ ],
+ "sections": [
+  {
+   "titre": "Les bases",
+   "texte": [
+    "Un algorithme est une suite d'instructions. Dans l'apprentissage automatique, un programme repère des régularités dans des exemples au lieu de suivre des règles écrites une à une."
+   ],
+   "tableau": {
+    "entetes": [
+     "Terme",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "artificial intelligence (AI)",
+      "intelligence artificielle"
+     ],
+     [
+      "machine learning",
+      "apprentissage automatique"
+     ],
+     [
+      "training data",
+      "données d'entraînement"
+     ],
+     [
+      "a pattern",
+      "un motif, une régularité"
+     ],
+     [
+      "a chatbot",
+      "un agent conversationnel"
+     ],
+     [
+      "a prompt",
+      "une consigne, une requête"
+     ],
+     [
+      "output",
+      "le résultat produit"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "The system was trained on millions of photographs.",
+     "Le système a été entraîné sur des millions de photographies."
+    ],
+    [
+     "It looks for patterns in the data.",
+     "Il cherche des régularités dans les données."
+    ]
+   ]
+  },
+  {
+   "titre": "La vie numérique",
+   "texte": [
+    "Verbes du quotidien que l'on confond souvent."
+   ],
+   "tableau": {
+    "entetes": [
+     "Verbe",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "to back up",
+      "sauvegarder (une copie)"
+     ],
+     [
+      "to log in, to log out",
+      "se connecter, se déconnecter"
+     ],
+     [
+      "to upgrade",
+      "passer à une version supérieure"
+     ],
+     [
+      "to crash",
+      "planter"
+     ],
+     [
+      "to encrypt",
+      "chiffrer"
+     ],
+     [
+      "to troubleshoot",
+      "diagnostiquer une panne"
+     ],
+     [
+      "to go viral",
+      "devenir viral"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "Have you backed up your files?",
+     "As-tu sauvegardé tes fichiers ?"
+    ],
+    [
+     "My laptop crashed in the middle of the call.",
+     "Mon ordinateur a planté au milieu de l'appel."
+    ]
+   ]
+  },
+  {
+   "titre": "Risques et garanties",
+   "texte": [
+    "Parle de systèmes précis et d'effets précis."
+   ],
+   "tableau": {
+    "entetes": [
+     "Expression",
+     "Sens"
+    ],
+    "lignes": [
+     [
+      "bias",
+      "biais, partialité"
+     ],
+     [
+      "a data breach",
+      "une fuite de données"
+     ],
+     [
+      "privacy",
+      "la vie privée"
+     ],
+     [
+      "misinformation / disinformation",
+      "fausses informations (sans / avec intention)"
+     ],
+     [
+      "accountability",
+      "l'obligation de rendre des comptes"
+     ],
+     [
+      "human oversight",
+      "le contrôle humain"
+     ],
+     [
+      "to replace / to assist",
+      "remplacer / assister"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "Who is accountable when the system gets it wrong?",
+     "Qui est responsable quand le système se trompe ?"
+    ],
+    [
+     "If the data is biased, the results will be too.",
+     "Si les données sont biaisées, les résultats le seront aussi."
+    ]
+   ]
+  },
+  {
+   "titre": "Des mots qui trompent",
+   "texte": [
+    "La machine « comprend », « sait », « veut » : ces verbes prêtent une vie intérieure à un programme. Dans un texte précis, dis ce qu'il fait."
+   ],
+   "tableau": {
+    "entetes": [
+     "Image",
+     "Plus précis"
+    ],
+    "lignes": [
+     [
+      "The AI knows your tastes.",
+      "The system predicts what you may like."
+     ],
+     [
+      "The computer decided to refuse the loan.",
+      "The loan was refused on the basis of an automated score."
+     ],
+     [
+      "It read every book.",
+      "It was trained on a large collection of texts."
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "It generates plausible text, which is not always accurate.",
+     "Il produit un texte plausible, qui n'est pas toujours exact."
+    ]
+   ]
+  },
+  {
+   "titre": "Discuter avec nuance",
+   "texte": [
+    "Trois axes utiles : pour quelle tâche ? pour qui ? avec quel contrôle ?"
+   ],
+   "tableau": {
+    "entetes": [
+     "But",
+     "Formule"
+    ],
+    "lignes": [
+     [
+      "distinguer",
+      "It depends on what we use it for."
+     ],
+     [
+      "bénéfice",
+      "It frees people up for more interesting work."
+     ],
+     [
+      "réserve",
+      "My concern is that nobody checks the results."
+     ],
+     [
+      "équilibre",
+      "The question is not whether but how."
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "It frees nurses up to spend more time with patients.",
+     "Cela libère les infirmières, qui passent plus de temps avec les patients."
+    ]
+   ]
+  }
+ ],
+ "formule": "tâche + données + résultat + contrôle humain = débat clair",
+ "prononciation": [
+  "algorithm /ˈælɡərɪðəm/ : -rithm comme rhythm.",
+  "data /ˈdeɪtə/ (le plus courant) ou /ˈdɑːtə/.",
+  "privacy /ˈprɪvəsi/ (UK), /ˈpraɪvəsi/ (US) ; bias /ˈbaɪəs/."
+ ],
+ "erreurs": [
+  [
+   "the numeric world",
+   "the digital world",
+   "Numérique = digital."
+  ],
+  [
+   "I must save my computer. (= copie de sécurité)",
+   "I must back up my computer.",
+   "Save = enregistrer un fichier."
+  ],
+  [
+   "an intelligence artificial",
+   "an artificial intelligence system",
+   "Adjectif avant le nom."
+  ],
+  [
+   "an informatic problem",
+   "a computer problem / an IT problem",
+   "Informatique = computing, IT."
+  ],
+  [
+   "This software are slow.",
+   "This software is slow.",
+   "Software est indénombrable."
+  ],
+  [
+   "The data was formed. (= entraîner le modèle)",
+   "The model was trained on photos.",
+   "Entraîner = train."
+  ]
+ ],
+ "dialogue": {
+  "contexte": "À Lausanne, dans une bibliothèque, Loïc et Imani animent une rencontre sur l'IA.",
+  "lignes": [
+   [
+    "Loïc",
+    "A lady asked me whether the chatbot was lonely.",
+    "Une dame m'a demandé si le chatbot se sentait seul."
+   ],
+   [
+    "Imani",
+    "What did you tell her?",
+    "Qu'est-ce que tu lui as répondu ?"
+   ],
+   [
+    "Loïc",
+    "That it predicts words. It's trained on texts, and we write sad texts too.",
+    "Qu'il prédit des mots. Il est entraîné sur des textes, et nous en écrivons aussi de tristes."
+   ],
+   [
+    "Imani",
+    "Nicely put. And the man at the back, the one with his arms folded?",
+    "Bien dit. Et le monsieur du fond, les bras croisés ?"
+   ],
+   [
+    "Loïc",
+    "He's a translator. He's worried about his job.",
+    "Il est traducteur. Il s'inquiète pour son emploi."
+   ],
+   [
+    "Imani",
+    "Then let's not answer with slogans. Let's ask him what he does that a machine can't.",
+    "Alors ne répondons pas avec des slogans. Demandons-lui ce qu'il fait et qu'une machine ne sait pas faire."
+   ],
+   [
+    "Loïc",
+    "He might also tell us what he'd gladly hand over.",
+    "Il pourrait aussi nous dire ce qu'il lui céderait volontiers."
+   ],
+   [
+    "Imani",
+    "That's the best question of the evening.",
+    "C'est la meilleure question de la soirée."
+   ]
+  ]
+ },
+ "mots": [
+  [
+   "algorithm",
+   "a simple algorithm",
+   "algorithme"
+  ],
+  [
+   "training data",
+   "poor training data",
+   "données d'entraînement"
+  ],
+  [
+   "bias",
+   "reduce bias",
+   "biais"
+  ],
+  [
+   "breach",
+   "a data breach",
+   "fuite, violation"
+  ],
+  [
+   "accountable",
+   "hold someone accountable",
+   "responsable, tenu de rendre des comptes"
+  ],
+  [
+   "oversight",
+   "human oversight",
+   "contrôle, supervision"
+  ],
+  [
+   "encrypt",
+   "encrypt a file",
+   "chiffrer"
+  ],
+  [
+   "back up",
+   "back up your phone",
+   "sauvegarder"
+  ],
+  [
+   "accurate",
+   "an accurate answer",
+   "exact, précis"
+  ],
+  [
+   "go viral",
+   "The video went viral.",
+   "devenir viral"
+  ]
+ ],
+ "exercices": [
+  {
+   "titre": "1. Le bon verbe",
+   "consigne": "Choisis.",
+   "items": [
+    [
+     "Don't forget to (back up / save up) your photos.",
+     "back up"
+    ],
+    [
+     "The app (crashed / broke out) twice this morning.",
+     "crashed"
+    ],
+    [
+     "The model was (trained / formed) on medical images.",
+     "trained"
+    ],
+    [
+     "Please (log in / log on it) with your password.",
+     "log in"
+    ],
+    [
+     "The clip (went viral / became virus) overnight.",
+     "went viral"
+    ]
+   ]
+  },
+  {
+   "titre": "2. Plausible ou exact ?",
+   "consigne": "Choisis le mot juste.",
+   "items": [
+    [
+     "The answer sounds right but has not been checked: it is (plausible / accurate).",
+     "plausible"
+    ],
+    [
+     "The figure has been verified: it is (accurate / plausible).",
+     "accurate"
+    ],
+    [
+     "The results favour one group unfairly: they are (biased / based).",
+     "biased"
+    ],
+    [
+     "People check every decision: there is human (oversight / overseas).",
+     "oversight"
+    ]
+   ]
+  },
+  {
+   "titre": "3. Plus précis",
+   "consigne": "Choisis la formulation la plus exacte.",
+   "items": [
+    [
+     "(The system predicts what you may buy. / The system loves you.)",
+     "The system predicts what you may buy."
+    ],
+    [
+     "(It read everything ever written. / It was trained on a large collection of texts.)",
+     "It was trained on a large collection of texts."
+    ],
+    [
+     "(The program flagged the message as suspicious. / The program was afraid of the message.)",
+     "The program flagged the message as suspicious."
+    ]
+   ]
+  },
+  {
+   "titre": "4. Compléter",
+   "consigne": "Un seul mot.",
+   "items": [
+    [
+     "The company is accountable ___ its decisions.",
+     "for"
+    ],
+    [
+     "It frees people ___ for other tasks.",
+     "up"
+    ],
+    [
+     "The question is not whether ___ how.",
+     "but"
+    ],
+    [
+     "Millions of passwords were exposed in a data ___.",
+     "breach / leak"
+    ]
+   ]
+  },
+  {
+   "titre": "5. Corriger",
+   "consigne": "Chaque phrase contient une erreur.",
+   "items": [
+    [
+     "I have an informatic problem.",
+     "I have a computer problem. / I have an IT problem."
+    ],
+    [
+     "These softwares are expensive.",
+     "This software is expensive. / These programs are expensive."
+    ],
+    [
+     "We live in a numeric age.",
+     "We live in a digital age."
+    ],
+    [
+     "She works in the artificial intelligent.",
+     "She works in artificial intelligence."
+    ]
+   ]
+  },
+  {
+   "titre": "6. À toi",
+   "consigne": "Ton école veut utiliser l'IA pour corriger les rédactions. Écris 120 mots : un bénéfice, une réserve, une condition. Évite de prêter des sentiments à la machine.",
+   "items": [
+    [
+     "Exemple de réponse",
+     "Marking a hundred essays takes our teachers a whole weekend, so I understand the appeal. A system that points out spelling mistakes within seconds would free them up for what matters: talking to pupils about their ideas. My concern is that such a tool predicts a mark from the essays it was trained on. A pupil who writes in an unusual way might be punished for being original, and nobody would notice. I would therefore accept it on one condition: it should comment on language only, and a teacher should give every mark and be accountable for it. Let's try it with two classes for a term, compare the results and ask the pupils what they think. They may surprise us. That is rather the point of essays."
+    ]
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Train a model on data ; look for patterns.",
+  "Back up une copie, save un fichier.",
+  "Digital, jamais numeric ; IT, jamais informatic.",
+  "Plausible n'est pas accurate.",
+  "Dis ce que le système fait, pas ce qu'il « pense »."
+ ],
+ "liens": [
+  210,
+  250,
+  254,
+  271
+ ],
+ "refs": [
+  "bc-c1",
+  "cam-using"
+ ]
+}
