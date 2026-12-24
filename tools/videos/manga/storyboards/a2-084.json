@@ -4,7 +4,7 @@
  "numero": 84,
  "titre": "Studies",
  "etat": "brouillon-genere",
- "duree_estimee_s": 525.0,
+ "duree_estimee_s": 688.0,
  "personnages_secondaires": {
   "Franck": "voisin-lunettes-pied",
   "Aïcha": "responsable-pied"
@@ -316,6 +316,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Physics is my favourite subject.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "-ics plus singular verb.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "-ics + singular verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "Physics is my favourite subject.",
+    "note": "-ics + singular verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was good at maths but bad at drawing.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Good at or bad at.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "good at / bad at."
+    }
+   ],
+   "ecran": {
+    "phrase": "I was good at maths but bad at drawing.",
+    "note": "good at / bad at."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is computer science an option at your school?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "An option means a subject you can choose.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "an option = a subject you can choose."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is computer science an option at your school?",
+    "note": "an option = a subject you can choose."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -327,10 +393,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: University. You. A university. An.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -349,10 +415,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Biology. Bye-OL-uh-jee.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -371,14 +437,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Chemistry.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“chemistry” /ˈkemɪstri/: the ch is /k/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Degree”: stress on “GREE”.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "“degree” /dɪˈɡriː/: stress on “GREE”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Degree. GREE.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“degree” /dɪˈɡriː/: stress on “GREE”."
    }
   },
   {
@@ -502,6 +590,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Revise. I’m revising for my maths exam.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "revise. I’m revising for my maths exam."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Revise means study again before an exam (UK).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "revise means study again before an exam (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "revise",
+    "exemple": "I’m revising for my maths exam.",
+    "sens": "study again before an exam (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Degree. She’s got a degree in economics.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "degree. She’s got a degree in economics."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Degree means a university qualification.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "degree means a university qualification."
+    }
+   ],
+   "ecran": {
+    "mot": "degree",
+    "exemple": "She’s got a degree in economics.",
+    "sens": "a university qualification"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Graduate. He graduated from Laval University in 2023.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "graduate. He graduated from Laval University in 2023."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Graduate means finish a university degree or a person with a degree.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "graduate means finish a university degree / a person with a degree."
+    }
+   ],
+   "ecran": {
+    "mot": "graduate",
+    "exemple": "He graduated from Laval University in 2023.",
+    "sens": "finish a university degree / a person with a degree"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Scholarship. She won a scholarship to study in Canada.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "scholarship. She won a scholarship to study in Canada."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Scholarship means money given to a good student to pay for studies.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "scholarship means money given to a good student to pay for studies."
+    }
+   ],
+   "ecran": {
+    "mot": "scholarship",
+    "exemple": "She won a scholarship to study in Canada.",
+    "sens": "money given to a good student to pay for studies"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Course. I’m doing an English course online.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "course. I’m doing an English course online."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Course means a series of lessons.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "course means a series of lessons."
+    }
+   ],
+   "ecran": {
+    "mot": "course",
+    "exemple": "I’m doing an English course online.",
+    "sens": "a series of lessons"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -591,6 +799,68 @@
     "juste": "My English teacher at secondary school…",
     "pourquoi": "A professor teaches at university.",
     "aide_fr": "Professor = enseignant à l’université."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have a licence in law.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have a bachelor’s degree in law.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "University degree means bachelor’s degree.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "University degree = bachelor’s degree."
+    }
+   ],
+   "ecran": {
+    "faux": "I have a licence in law.",
+    "juste": "I have a bachelor’s degree in law.",
+    "pourquoi": "University degree = bachelor’s degree.",
+    "aide_fr": "Licence universitaire = bachelor’s degree."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My sister is in college, she's 13.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My sister is at secondary school, she's 13.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ages 11–18 means secondary school.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Ages 11–18 = secondary school."
+    }
+   ],
+   "ecran": {
+    "faux": "My sister is in college, she's 13.",
+    "juste": "My sister is at secondary school, she's 13.",
+    "pourquoi": "Ages 11–18 = secondary school.",
+    "aide_fr": "Collège = secondary school."
    }
   },
   {
@@ -795,6 +1065,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I’m good … maths.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “at”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I’m good ___ maths.",
+    "reponse": "at",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She’s doing a degree … law.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She’s doing a degree ___ law.",
+    "reponse": "in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My son goes … primary school.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My son goes ___ primary school.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -841,21 +1189,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -865,7 +1213,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-084/",
     "logo": true
    }
   }
@@ -873,8 +1220,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-084/"
 }

@@ -4,7 +4,7 @@
  "numero": 75,
  "titre": "Sequencing words: so, then, after that",
  "etat": "brouillon-genere",
- "duree_estimee_s": 497.0,
+ "duree_estimee_s": 670.0,
  "personnages_secondaires": {
   "Césaire": "voisin-chemise-jaune-pied",
   "Nora": "cliente-pied"
@@ -316,6 +316,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The shop was closed, so we went to the market.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Cause, so plus result.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Cause, so + result."
+    }
+   ],
+   "ecran": {
+    "phrase": "The shop was closed, so we went to the market.",
+    "note": "Cause, so + result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I didn't have any cash, so I paid by card.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cause, so plus result.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Cause, so + result."
+    }
+   ],
+   "ecran": {
+    "phrase": "I didn't have any cash, so I paid by card.",
+    "note": "Cause, so + result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After dinner, we played cards.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "After plus noun.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "after + noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "After dinner, we played cards.",
+    "note": "after + noun."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -327,10 +393,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Then. Than.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -349,10 +415,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Afterwards. Afterward.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -370,14 +436,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: So.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In speech, “So” is often long when you are thinking: “Sooo… what do we do now?”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make a small pause after a linking word at the start: “First, | we went…”, “After that, | we…”.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Make a small pause after a linking word at the start: “First, | we went…”, “After that, | we…”."
    }
   },
   {
@@ -501,6 +588,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Later. See you later!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "later. See you later!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Later means at a time after now.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "later means at a time after now."
+    }
+   ],
+   "ecran": {
+    "mot": "later",
+    "exemple": "See you later!",
+    "sens": "at a time after now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finally. Finally, the bus arrived.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "finally. Finally, the bus arrived."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finally means as the last step; after a long wait.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "finally means as the last step; after a long wait."
+    }
+   ],
+   "ecran": {
+    "mot": "finally",
+    "exemple": "Finally, the bus arrived.",
+    "sens": "as the last step; after a long wait"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the end. In the end, we stayed at home.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "in the end. In the end, we stayed at home."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the end means after everything; as a final result.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "in the end means after everything; as a final result."
+    }
+   ],
+   "ecran": {
+    "mot": "in the end",
+    "exemple": "In the end, we stayed at home.",
+    "sens": "after everything; as a final result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So. It was late, so I took a taxi.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "so. It was late, so I took a taxi."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So means used to show a result.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "so means used to show a result."
+    }
+   ],
+   "ecran": {
+    "mot": "so",
+    "exemple": "It was late, so I took a taxi.",
+    "sens": "used to show a result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Eventually. She eventually found a job.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "eventually. She eventually found a job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eventually means after a long time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "eventually means after a long time."
+    }
+   ],
+   "ecran": {
+    "mot": "eventually",
+    "exemple": "She eventually found a job.",
+    "sens": "after a long time"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -591,6 +798,69 @@
     "juste": "I was tired, so I went to bed.",
     "pourquoi": "Result = so; because = cause.",
     "aide_fr": "Conséquence = so ; because = cause."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "At the end, we decided to stay.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In the end, we decided to stay.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Final result after hesitation means in the end.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Final result after hesitation = in the end."
+    }
+   ],
+   "ecran": {
+    "faux": "At the end, we decided to stay.",
+    "juste": "In the end, we decided to stay.",
+    "pourquoi": "Final result after hesitation = in the end.",
+    "aide_fr": "Résultat final après hésitation = in the end."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I can eventually come tomorrow. (meaning maybe)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I can possibly come tomorrow. Or Maybe I can come tomorrow.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I can possibly come tomorrow. / Maybe I can come tomorrow.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eventually means after a long time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "eventually = after a long time."
+    }
+   ],
+   "ecran": {
+    "faux": "I can eventually come tomorrow. (meaning maybe)",
+    "juste": "I can possibly come tomorrow. / Maybe I can come tomorrow.",
+    "pourquoi": "eventually = after a long time.",
+    "aide_fr": "Faux ami : eventually = finalement."
    }
   },
   {
@@ -798,6 +1068,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with so or because.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I missed the bus, … I was late for work.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I missed the bus, ___ I was late for work.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was late for work … I missed the bus.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “because”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I was late for work ___ I missed the bus.",
+    "reponse": "because",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The restaurant was full, … we ate at home.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The restaurant was full, ___ we ate at home.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -844,21 +1192,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -868,7 +1216,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-075/",
     "logo": true
    }
   }
@@ -876,8 +1223,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-075/"
 }

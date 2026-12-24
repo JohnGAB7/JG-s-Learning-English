@@ -4,7 +4,7 @@
  "numero": 76,
  "titre": "Talking about your weekend",
  "etat": "brouillon-genere",
- "duree_estimee_s": 513.0,
+ "duree_estimee_s": 699.0,
  "personnages_secondaires": {
   "Kwame": "voisin-cles-pied",
   "Inès": "cliente-pied"
@@ -357,6 +357,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We spent Sunday at my in-laws' house.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Spend time somewhere.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "spend time somewhere."
+    }
+   ],
+   "ecran": {
+    "phrase": "We spent Sunday at my in-laws' house.",
+    "note": "spend time somewhere."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I met some friends and we ate out in a Lebanese restaurant.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ate out means ate in a restaurant.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "ate out = ate in a restaurant."
+    }
+   ],
+   "ecran": {
+    "phrase": "I met some friends and we ate out in a Lebanese restaurant.",
+    "note": "ate out = ate in a restaurant."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "On Saturday morning I went to the gym. In the afternoon I visited my sister.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Times of the day.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "On Saturday morning I went to the gym. In the afternoon I visited my sister.",
+    "note": "Times of the day."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -371,7 +436,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -390,10 +455,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Did you. Didja. What did you do?",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 5.1,
+     "ecrit": "Your turn. Repeat after me: Did you. Didja. What did you do?.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -412,14 +478,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Saw. Bought. Caught. Ate. Met.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Irregular verbs to say well: saw /sɔː/, bought /bɔːt/, caught /kɔːt/ (same long vowel), ate /et/ (UK) or /eɪt/, met /met/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“That sounds great!”: the voice falls on GREAT and shows enthusiasm; a flat voice can sound ironic.",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: That sounds great!",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "Your turn. Repeat after me: That sounds great!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“That sounds great!”: the voice falls on GREAT and shows enthusiasm; a flat voice can sound ironic."
    }
   },
   {
@@ -543,6 +631,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nothing special. What did you do? — Nothing special.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "nothing special. What did you do? — Nothing special."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nothing special means nothing different or interesting.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "nothing special means nothing different or interesting."
+    }
+   ],
+   "ecran": {
+    "mot": "nothing special",
+    "exemple": "What did you do? — Nothing special.",
+    "sens": "nothing different or interesting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Visit. I visited my grandmother.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "visit. I visited my grandmother."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Visit means go to see a person or a place.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "visit means go to see a person or a place."
+    }
+   ],
+   "ecran": {
+    "mot": "visit",
+    "exemple": "I visited my grandmother.",
+    "sens": "go to see a person or a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Catch up. I caught up with an old friend.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "catch up. I caught up with an old friend."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Catch up means talk to someone to learn their news; do things you didn't have time to do.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "catch up means talk to someone to learn their news; do things you didn't have time to do."
+    }
+   ],
+   "ecran": {
+    "mot": "catch up",
+    "exemple": "I caught up with an old friend.",
+    "sens": "talk to someone to learn their news; do things you didn't have time to do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exhausted. I was exhausted after the party.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "exhausted. I was exhausted after the party."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exhausted means very, very tired.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "exhausted means very, very tired."
+    }
+   ],
+   "ecran": {
+    "mot": "exhausted",
+    "exemple": "I was exhausted after the party.",
+    "sens": "very, very tired"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fun. The party was really fun.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "fun. The party was really fun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fun means enjoyable; pleasure.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "fun means enjoyable; pleasure."
+    }
+   ],
+   "ecran": {
+    "mot": "fun",
+    "exemple": "The party was really fun.",
+    "sens": "enjoyable; pleasure"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -631,6 +839,66 @@
     "juste": "Did you go out?",
     "pourquoi": "After “did”, use the base verb.",
     "aide_fr": "Après « did », verbe à la base."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have seen a film on Saturday.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I saw a film on Saturday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A finished time in the past: past simple, not present perfect.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "I have seen a film on Saturday.",
+    "juste": "I saw a film on Saturday.",
+    "pourquoi": "A finished time in the past: past simple, not present perfect.",
+    "aide_fr": "Moment passé précis : prétérit, pas present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I stayed at home all the weekend.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I stayed at home all weekend.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“All weekend”, with no “the”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I stayed at home all the weekend.",
+    "juste": "I stayed at home all weekend.",
+    "pourquoi": "“All weekend”, with no “the”.",
+    "aide_fr": "« All weekend », sans « the »."
    }
   },
   {
@@ -838,6 +1106,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the question in the past simple.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the question in the past simple.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "How or be or your weekend?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "how / be / your weekend?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “How was your weekend?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "how / be / your weekend?",
+    "reponse": "How was your weekend?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question in the past simple.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What or you or do or on Saturday?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "what / you / do / on Saturday?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What did you do on Saturday?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "what / you / do / on Saturday?",
+    "reponse": "What did you do on Saturday?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question in the past simple.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You or go out or on Friday night?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "you / go out / on Friday night?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Did you go out on Friday night?”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "you / go out / on Friday night?",
+    "reponse": "Did you go out on Friday night?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -883,21 +1232,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -907,7 +1256,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-076/",
     "logo": true
    }
   }
@@ -915,8 +1263,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-076/"
 }

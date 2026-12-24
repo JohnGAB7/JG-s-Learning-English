@@ -4,7 +4,7 @@
  "numero": 80,
  "titre": "At the hotel and travelling",
  "etat": "brouillon-genere",
- "duree_estimee_s": 546.0,
+ "duree_estimee_s": 724.0,
  "personnages_secondaires": {
   "Receptionist": "serveuse-pied",
   "Amina": "cliente-pied"
@@ -280,6 +280,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I’d like to check in, please. I’ve got a reservation under the name Nkomo.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Arriving at the hotel.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I’d like to check in, please. I’ve got a reservation under the name Nkomo.",
+    "note": "Arriving at the hotel."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What time is check-out? — Eleven o’clock.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check-out (noun) means the time you must leave.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "check-out (noun) = the time you must leave."
+    }
+   ],
+   "ecran": {
+    "phrase": "What time is check-out? — Eleven o’clock.",
+    "note": "check-out (noun) = the time you must leave."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could I have a wake-up call at six, please?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The hotel phones you to wake you up.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Could I have a wake-up call at six, please?",
+    "note": "The hotel phones you to wake you up."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -291,10 +355,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Hotel. Ho-TEL.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -306,17 +370,17 @@
    "lignes": [
     {
      "qui": "marvette",
-     "dit": "“Suite” (a big hotel room) is ⟦swiːt⟧, like “sweet”.",
+     "dit": "“Suite” (a big hotel room) rhymes with “sweet”.",
      "pose": "ecoute",
      "duree": 3.9,
      "ecrit": "“suite” (a big hotel room) is /swiːt/, like “sweet”."
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Suite. Sweet.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -335,14 +399,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Luggage. LUG-idge. Bridge.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“luggage” /ˈlʌɡɪdʒ/: “LUG-idge”, the end rhymes with “bridge”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Receipt”: the p is silent.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "“receipt” /rɪˈsiːt/: the p is silent."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Receipt.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“receipt” /rɪˈsiːt/: the p is silent."
    }
   },
   {
@@ -466,6 +552,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boarding pass. Keep your boarding pass with your passport.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "boarding pass. Keep your boarding pass with your passport."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boarding pass means the card you need to get on a plane.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "boarding pass means the card you need to get on a plane."
+    }
+   ],
+   "ecran": {
+    "mot": "boarding pass",
+    "exemple": "Keep your boarding pass with your passport.",
+    "sens": "the card you need to get on a plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Delayed. The train is delayed by twenty minutes.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "delayed. The train is delayed by twenty minutes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delayed means later than planned.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "delayed means later than planned."
+    }
+   ],
+   "ecran": {
+    "mot": "delayed",
+    "exemple": "The train is delayed by twenty minutes.",
+    "sens": "later than planned"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Platform. The train leaves from platform 6.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "platform. The train leaves from platform 6."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Platform means the place in a station where you get on a train.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "platform means the place in a station where you get on a train."
+    }
+   ],
+   "ecran": {
+    "mot": "platform",
+    "exemple": "The train leaves from platform 6.",
+    "sens": "the place in a station where you get on a train"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Return ticket. A return ticket is cheaper than two singles.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "return ticket. A return ticket is cheaper than two singles."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Return ticket means a ticket to go somewhere and come back (UK).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "return ticket means a ticket to go somewhere and come back (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "return ticket",
+    "exemple": "A return ticket is cheaper than two singles.",
+    "sens": "a ticket to go somewhere and come back (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trip. Have a good trip!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "trip. Have a good trip!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trip means a journey to a place and back.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "trip means a journey to a place and back."
+    }
+   ],
+   "ecran": {
+    "mot": "trip",
+    "exemple": "Have a good trip!",
+    "sens": "a journey to a place and back"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -555,6 +761,68 @@
     "juste": "Is breakfast included?",
     "pourquoi": "Use “included”.",
     "aide_fr": "Compris = included."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The shower doesn't function.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The shower doesn't work. Or The shower isn't working.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: The shower doesn't work. / The shower isn't working.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For machines, use “work”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The shower doesn't function.",
+    "juste": "The shower doesn't work. / The shower isn't working.",
+    "pourquoi": "For machines, use “work”.",
+    "aide_fr": "Pour un appareil, on dit « work »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Our flight has a delay of two hours.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Our flight is delayed by two hours. Or Our flight is two hours late.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: Our flight is delayed by two hours. / Our flight is two hours late.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The natural form is “be delayed”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Our flight has a delay of two hours.",
+    "juste": "Our flight is delayed by two hours. / Our flight is two hours late.",
+    "pourquoi": "The natural form is “be delayed”.",
+    "aide_fr": "Tournure naturelle : be delayed."
    }
   },
   {
@@ -759,6 +1027,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I’d like to … in, please. I’ve got a reservation.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “check”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I’d like to ___ in, please. I’ve got a reservation.",
+    "reponse": "check",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is breakfast … in the price?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “included”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Is breakfast ___ in the price?",
+    "reponse": "included",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How much is it … night?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “per”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How much is it ___ night?",
+    "reponse": "per",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -803,21 +1149,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -827,7 +1173,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-080/",
     "logo": true
    }
   }
@@ -835,8 +1180,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-080/"
 }

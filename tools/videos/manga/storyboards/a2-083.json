@@ -4,7 +4,7 @@
  "numero": 83,
  "titre": "Work and jobs",
  "etat": "brouillon-genere",
- "duree_estimee_s": 518.0,
+ "duree_estimee_s": 684.0,
  "personnages_secondaires": {
   "Vanele": "infirmiere-pied",
   "Césaire": "voisin-chemise-jaune-pied"
@@ -333,6 +333,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She’s a software developer. She writes apps for banks.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Job plus what she does.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Job + what she does."
+    }
+   ],
+   "ecran": {
+    "phrase": "She’s a software developer. She writes apps for banks.",
+    "note": "Job + what she does."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He’s a farmer. He grows cocoa and coffee.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Grow means produce plants.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "grow = produce plants."
+    }
+   ],
+   "ecran": {
+    "phrase": "He’s a farmer. He grows cocoa and coffee.",
+    "note": "grow = produce plants."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My cousin is a librarian at the university.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Librarian means library.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "librarian = library."
+    }
+   ],
+   "ecran": {
+    "phrase": "My cousin is a librarian at the university.",
+    "note": "librarian = library."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -344,10 +410,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Engineer. En-ji-NEER.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -366,10 +432,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Accountant. COUNT.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -388,14 +454,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Colleague. KOL-eeg.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“colleague” /ˈkɒliːɡ/: stress on the first syllable, “KOL-eeg”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Career”: stress on the second syllable, “kuh-REER”; don’t confuse it with “Korea”.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“career” /kəˈrɪə/: stress on the second syllable, “kuh-REER”; don’t confuse it with “Korea”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Career. Kuh-REER. Korea.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“career” /kəˈrɪə/: stress on the second syllable, “kuh-REER”; don’t confuse it with “Korea”."
    }
   },
   {
@@ -519,6 +607,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apply for. I want to apply for that job.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "apply for. I want to apply for that job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apply for means ask officially for a job, often in writing.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "apply for means ask officially for a job, often in writing."
+    }
+   ],
+   "ecran": {
+    "mot": "apply for",
+    "exemple": "I want to apply for that job.",
+    "sens": "ask officially for a job, often in writing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Interview. I’ve got a job interview on Monday.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "interview. I’ve got a job interview on Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interview means a meeting where an employer asks you questions.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "interview means a meeting where an employer asks you questions."
+    }
+   ],
+   "ecran": {
+    "mot": "interview",
+    "exemple": "I’ve got a job interview on Monday.",
+    "sens": "a meeting where an employer asks you questions"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Salary. The salary is good, but the hours are long.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "salary. The salary is good, but the hours are long."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Salary means money you are paid for your job every year or month.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "salary means money you are paid for your job every year or month."
+    }
+   ],
+   "ecran": {
+    "mot": "salary",
+    "exemple": "The salary is good, but the hours are long.",
+    "sens": "money you are paid for your job every year or month"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Retired. My grandmother is retired.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "retired. My grandmother is retired."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Retired means no longer working because of age.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "retired means no longer working because of age."
+    }
+   ],
+   "ecran": {
+    "mot": "retired",
+    "exemple": "My grandmother is retired.",
+    "sens": "no longer working because of age"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Self-employed. He’s self-employed: he’s a photographer.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "self-employed. He’s self-employed: he’s a photographer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Self-employed means working for yourself, not for a company.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "self-employed means working for yourself, not for a company."
+    }
+   ],
+   "ecran": {
+    "mot": "self-employed",
+    "exemple": "He’s self-employed: he’s a photographer.",
+    "sens": "working for yourself, not for a company"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -608,6 +816,67 @@
     "juste": "I have found a job.",
     "pourquoi": "“work” is uncountable; use “a job”.",
     "aide_fr": "« work » est indénombrable ; un emploi = a job."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I work in Orange.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I work for Orange.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Company: work for.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I work in Orange.",
+    "juste": "I work for Orange.",
+    "pourquoi": "Company: work for.",
+    "aide_fr": "Entreprise : work for."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm responsible of the team.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm responsible for the team.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Responsible for.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "responsible for."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm responsible of the team.",
+    "juste": "I'm responsible for the team.",
+    "pourquoi": "responsible for.",
+    "aide_fr": "responsible for."
    }
   },
   {
@@ -812,6 +1081,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with for, in, at, as or on.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with for, in, at, as or on.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I work … a big insurance company.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “for”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I work ___ a big insurance company.",
+    "reponse": "for",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with for, in, at, as or on.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She works … a waitress at the weekend.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “as”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She works ___ a waitress at the weekend.",
+    "reponse": "as",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with for, in, at, as or on.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He works … tourism.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He works ___ tourism.",
+    "reponse": "in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -857,21 +1204,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -881,7 +1228,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-083/",
     "logo": true
    }
   }
@@ -889,8 +1235,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-083/"
 }

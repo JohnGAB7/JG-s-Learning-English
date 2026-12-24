@@ -4,7 +4,7 @@
  "numero": 78,
  "titre": "Phoning and leaving a message",
  "etat": "brouillon-genere",
- "duree_estimee_s": 526.0,
+ "duree_estimee_s": 691.0,
  "personnages_secondaires": {
   "Receptionist": "serveuse-pied",
   "Brice": "etudiant-pied"
@@ -333,6 +333,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hold on, I'll put you through.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Connecting the caller.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Hold on, I'll put you through.",
+    "note": "Connecting the caller."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm sorry, Mr Diallo is in a meeting. Can I take a message?",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "The person is not free.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm sorry, Mr Diallo is in a meeting. Can I take a message?",
+    "note": "The person is not free."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Sorry, you're breaking up. Can I call you back?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A bad line.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry, you're breaking up. Can I call you back?",
+    "note": "A bad line."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -346,7 +409,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -365,10 +428,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Double. Oh oh double four. Double oh double four.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 6.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -387,14 +450,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'll. I'll call you back. Call.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“I'll” is short: /aɪl/; “I'll call you back” = /aɪl ˈkɔːl ju ˈbæk/. The l in “call” is dark, at the back of the mouth."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Spell with the English alphabet (lesson 19): careful with A, E, I, G, J, R, W.",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "Spell with the English alphabet (lesson 19): careful with A /eɪ/, E /iː/, I /aɪ/, G /dʒiː/, J /dʒeɪ/, R /ɑː/, W /ˈdʌbljuː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Spell with the English alphabet (lesson 19): careful with A /eɪ/, E /iː/, I /aɪ/, G /dʒiː/, J /dʒeɪ/, R /ɑː/, W /ˈdʌbljuː/."
    }
   },
   {
@@ -518,6 +603,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Available. He isn't available right now.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "available. He isn't available right now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Available means free to talk or meet.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "available means free to talk or meet."
+    }
+   ],
+   "ecran": {
+    "mot": "available",
+    "exemple": "He isn't available right now.",
+    "sens": "free to talk or meet"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Extension. Call extension 214.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "extension. Call extension 214."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Extension means a phone number inside a company.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "extension means a phone number inside a company."
+    }
+   ],
+   "ecran": {
+    "mot": "extension",
+    "exemple": "Call extension 214.",
+    "sens": "a phone number inside a company"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Line. The line is very bad.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "line. The line is very bad."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Line means the connection for a phone call.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "line means the connection for a phone call."
+    }
+   ],
+   "ecran": {
+    "mot": "line",
+    "exemple": "The line is very bad.",
+    "sens": "the connection for a phone call"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wrong number. Sorry, wrong number.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "wrong number. Sorry, wrong number."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wrong number means a number that is not the one you wanted.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "wrong number means a number that is not the one you wanted."
+    }
+   ],
+   "ecran": {
+    "mot": "wrong number",
+    "exemple": "Sorry, wrong number.",
+    "sens": "a number that is not the one you wanted"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Speak up. Could you speak up, please?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "speak up. Could you speak up, please?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speak up means speak more loudly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "speak up means speak more loudly."
+    }
+   ],
+   "ecran": {
+    "mot": "speak up",
+    "exemple": "Could you speak up, please?",
+    "sens": "speak more loudly"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -608,6 +813,67 @@
     "juste": "Hold on, I'll put you through to Mr Diallo.",
     "pourquoi": "Connect a caller = put through.",
     "aide_fr": "Passer quelqu’un = put through."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you recall me?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you call me back?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Phone again means call back.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Phone again = call back."
+    }
+   ],
+   "ecran": {
+    "faux": "Can you recall me?",
+    "juste": "Can you call me back?",
+    "pourquoi": "Phone again = call back.",
+    "aide_fr": "Rappeler = call back."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She's not there for the moment.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She's not available at the moment.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say “at the moment”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "She's not there for the moment.",
+    "juste": "She's not available at the moment.",
+    "pourquoi": "Say “at the moment”.",
+    "aide_fr": "« En ce moment » = at the moment."
    }
   },
   {
@@ -813,6 +1079,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Hello, … is Fatou Sow.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “this”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Hello, ___ is Fatou Sow.",
+    "reponse": "this",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could I … to the manager, please?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “speak”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Could I ___ to the manager, please?",
+    "reponse": "speak",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm calling … my order.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “about”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm calling ___ my order.",
+    "reponse": "about",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -858,21 +1202,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -882,7 +1226,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-078/",
     "logo": true
    }
   }
@@ -890,8 +1233,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-078/"
 }

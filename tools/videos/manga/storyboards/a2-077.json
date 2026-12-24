@@ -4,7 +4,7 @@
  "numero": 77,
  "titre": "Writing a simple email",
  "etat": "brouillon-genere",
- "duree_estimee_s": 498.0,
+ "duree_estimee_s": 655.0,
  "personnages_secondaires": {
   "Mirabelle": "serveuse-pied",
   "Ahmed": "voisin-lunettes-pied"
@@ -317,6 +317,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hi Léa, I hope you're well! Thanks for the photos.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Friendly opening.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Hi Léa, I hope you're well! Thanks for the photos.",
+    "note": "Friendly opening."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you send me the price list, please?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A polite request.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Could you send me the price list, please?",
+    "note": "A polite request."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've attached my CV.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "An attachment.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I've attached my CV.",
+    "note": "An attachment."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -328,10 +391,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Email. EE-mail.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -350,10 +413,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Attached.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -372,14 +435,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Ms. Mrs. Mr.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“Ms” is /mɪz/ or /məz/; “Mrs” /ˈmɪsɪz/; “Mr” /ˈmɪstə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Sincerely”: stress on the second syllable; “regards”.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“sincerely” /sɪnˈsɪəli/: stress on the second syllable; “regards” /rɪˈɡɑːdz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Sincerely. Regards.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“sincerely” /sɪnˈsɪəli/: stress on the second syllable; “regards” /rɪˈɡɑːdz/."
    }
   },
   {
@@ -503,6 +588,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Regards. Kind regards, Amina",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "regards. Kind regards, Amina"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Regards means good wishes (at the end of an email).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "regards means good wishes (at the end of an email)."
+    }
+   ],
+   "ecran": {
+    "mot": "regards",
+    "exemple": "Kind regards, Amina",
+    "sens": "good wishes (at the end of an email)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Inbox. My inbox is full.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "inbox. My inbox is full."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inbox means the place where new emails arrive.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "inbox means the place where new emails arrive."
+    }
+   ],
+   "ecran": {
+    "mot": "inbox",
+    "exemple": "My inbox is full.",
+    "sens": "the place where new emails arrive"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sincerely. Yours sincerely, Paul Martin",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "sincerely. Yours sincerely, Paul Martin"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sincerely means used at the end of a formal letter.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "sincerely means used at the end of a formal letter."
+    }
+   ],
+   "ecran": {
+    "mot": "sincerely",
+    "exemple": "Yours sincerely, Paul Martin",
+    "sens": "used at the end of a formal letter"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look forward to. I look forward to meeting you.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "look forward to. I look forward to meeting you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look forward to means feel happy about something that will happen ( plus -ing).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "look forward to means feel happy about something that will happen (+ -ing)."
+    }
+   ],
+   "ecran": {
+    "mot": "look forward to",
+    "exemple": "I look forward to meeting you.",
+    "sens": "feel happy about something that will happen (+ -ing)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In advance. Thanks in advance.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "in advance. Thanks in advance."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In advance means before something happens.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "in advance means before something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "in advance",
+    "exemple": "Thanks in advance.",
+    "sens": "before something happens"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -591,6 +796,69 @@
     "juste": "I look forward to hearing from you.",
     "pourquoi": "The polite closing phrase.",
     "aide_fr": "Formule de conclusion polie."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I look forward to hear from you.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I look forward to hearing from you.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Look forward to” plus -ing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "“Look forward to” + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I look forward to hear from you.",
+    "juste": "I look forward to hearing from you.",
+    "pourquoi": "“Look forward to” + -ing.",
+    "aide_fr": "« Look forward to » + -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Dear Madam Smith,",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Dear Ms Smith.",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: Dear Ms Smith,.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a name: Ms or Mrs or Mr plus family name.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "With a name: Ms / Mrs / Mr + family name."
+    }
+   ],
+   "ecran": {
+    "faux": "Dear Madam Smith,",
+    "juste": "Dear Ms Smith,",
+    "pourquoi": "With a name: Ms / Mrs / Mr + family name.",
+    "aide_fr": "Avec un nom : Ms / Mrs / Mr + nom de famille."
    }
   },
   {
@@ -795,6 +1063,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'm … to ask about your prices.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “writing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm ___ to ask about your prices.",
+    "reponse": "writing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've … my CV.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “attached”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've ___ my CV.",
+    "reponse": "attached",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I look forward to … from you.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “hearing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I look forward to ___ from you.",
+    "reponse": "hearing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -841,21 +1187,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -865,7 +1211,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-077/",
     "logo": true
    }
   }
@@ -873,8 +1218,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-077/"
 }

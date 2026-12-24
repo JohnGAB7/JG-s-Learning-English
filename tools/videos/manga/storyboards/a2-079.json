@@ -4,7 +4,7 @@
  "numero": 79,
  "titre": "At the restaurant",
  "etat": "brouillon-genere",
- "duree_estimee_s": 510.0,
+ "duree_estimee_s": 670.0,
  "personnages_secondaires": {
   "Waiter": "serveur-cafe-pied",
   "Grace": "infirmiere-pied",
@@ -288,6 +288,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What do you recommend? — The fish is excellent today.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Asking for advice.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you recommend? — The fish is excellent today.",
+    "note": "Asking for advice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm allergic to nuts. Is there any peanut in this sauce?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "An allergy.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm allergic to nuts. Is there any peanut in this sauce?",
+    "note": "An allergy."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm vegetarian. Have you got any dishes without meat?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A diet.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm vegetarian. Have you got any dishes without meat?",
+    "note": "A diet."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -299,10 +362,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'll have. I'll 'ave the fish.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -321,10 +384,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Menu. MEN-yoo.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -343,14 +406,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Dessert. Desert.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“dessert” /dɪˈzɜːt/ (stress at the end, with /z/) ≠ “desert” /ˈdezət/ (a dry, sandy place)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Steak” rhymes with “make”, not with “week”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“steak” /steɪk/ rhymes with “make”, not with “week”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Steak. Make. Week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“steak” /steɪk/ rhymes with “make”, not with “week”."
    }
   },
   {
@@ -474,6 +559,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rare. I'd like my steak rare.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "rare. I'd like my steak rare."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rare means cooked only a little, red inside.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "rare means cooked only a little, red inside."
+    }
+   ],
+   "ecran": {
+    "mot": "rare",
+    "exemple": "I'd like my steak rare.",
+    "sens": "cooked only a little, red inside"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recommend. What do you recommend?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "recommend. What do you recommend?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend means say that something is good.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "recommend means say that something is good."
+    }
+   ],
+   "ecran": {
+    "mot": "recommend",
+    "exemple": "What do you recommend?",
+    "sens": "say that something is good"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Allergic. My son is allergic to eggs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "allergic. My son is allergic to eggs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allergic means becoming ill when you eat or touch something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "allergic means becoming ill when you eat or touch something."
+    }
+   ],
+   "ecran": {
+    "mot": "allergic",
+    "exemple": "My son is allergic to eggs.",
+    "sens": "becoming ill when you eat or touch something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bill. Could we have the bill, please?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "bill. Could we have the bill, please?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bill means a paper that shows how much to pay (US: check).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "bill means a paper that shows how much to pay (US: check)."
+    }
+   ],
+   "ecran": {
+    "mot": "bill",
+    "exemple": "Could we have the bill, please?",
+    "sens": "a paper that shows how much to pay (US: check)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tip. We left a 15% tip.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tip. We left a 15% tip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tip means extra money for the waiter.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tip means extra money for the waiter."
+    }
+   ],
+   "ecran": {
+    "mot": "tip",
+    "exemple": "We left a 15% tip.",
+    "sens": "extra money for the waiter"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -565,6 +770,68 @@
     "juste": "There are four of us. / A table for four, please.",
     "pourquoi": "Don't say “We are + number”.",
     "aide_fr": "On ne dit pas « We are + nombre »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm allergic of nuts.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm allergic to nuts.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allergic to.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "allergic to."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm allergic of nuts.",
+    "juste": "I'm allergic to nuts.",
+    "pourquoi": "allergic to.",
+    "aide_fr": "allergic to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want my steak bloody.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like my steak rare, please.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Red inside means rare.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Red inside = rare."
+    }
+   ],
+   "ecran": {
+    "faux": "I want my steak bloody.",
+    "juste": "I'd like my steak rare, please.",
+    "pourquoi": "Red inside = rare.",
+    "aide_fr": "Saignant = rare."
    }
   },
   {
@@ -771,6 +1038,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'd like to … a table for two.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “book”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'd like to ___ a table for two.",
+    "reponse": "book",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For my …, I'll have the soup. (the first dish, UK)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “starter”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "For my ___, I'll have the soup. (the first dish, UK)",
+    "reponse": "starter",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm allergic … peanuts.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm allergic ___ peanuts.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -817,21 +1162,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -841,7 +1186,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-079/",
     "logo": true
    }
   }
@@ -849,8 +1193,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-079/"
 }

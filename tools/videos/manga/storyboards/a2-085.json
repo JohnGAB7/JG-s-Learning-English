@@ -4,7 +4,7 @@
  "numero": 85,
  "titre": "Transport",
  "etat": "brouillon-genere",
- "duree_estimee_s": 563.0,
+ "duree_estimee_s": 739.0,
  "personnages_secondaires": {
   "Bruno": "voisin-chemise-jaune-pied",
   "Jasmine": "infirmiere-pied"
@@ -289,6 +289,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Get on the number 12 bus and get off at the station.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Bus: get on or get off.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Bus: get on / get off."
+    }
+   ],
+   "ecran": {
+    "phrase": "Get on the number 12 bus and get off at the station.",
+    "note": "Bus: get on / get off."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hurry up or we’ll miss the train!",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Miss means be too late for.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "miss = be too late for."
+    }
+   ],
+   "ecran": {
+    "phrase": "Hurry up or we’ll miss the train!",
+    "note": "miss = be too late for."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She got out of the car and locked it.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Car: get out of.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She got out of the car and locked it.",
+    "note": "Car: get out of."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -300,10 +365,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Bus. Buses.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -322,10 +387,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Vehicle. VEE-uh-kl.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -344,14 +409,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Journey. JUR-nee. Bird.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“journey” /ˈdʒɜːni/: “JUR-nee”, with the vowel of “bird”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Subway”: stress on “SUB”.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "“subway” /ˈsʌbweɪ/: stress on “SUB”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Subway. SUB.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“subway” /ˈsʌbweɪ/: stress on “SUB”."
    }
   },
   {
@@ -475,6 +562,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fare. Bus fares are cheaper with a pass.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "fare. Bus fares are cheaper with a pass."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fare means the money you pay for a journey.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "fare means the money you pay for a journey."
+    }
+   ],
+   "ecran": {
+    "mot": "fare",
+    "exemple": "Bus fares are cheaper with a pass.",
+    "sens": "the money you pay for a journey"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Timetable. Check the timetable before you leave.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "timetable. Check the timetable before you leave."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Timetable means a list of times of buses or trains (UK).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "timetable means a list of times of buses or trains (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "timetable",
+    "exemple": "Check the timetable before you leave.",
+    "sens": "a list of times of buses or trains (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Traffic jam. There’s a traffic jam on the motorway.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "traffic jam. There’s a traffic jam on the motorway."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traffic jam means a long line of cars that can’t move.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "traffic jam means a long line of cars that can’t move."
+    }
+   ],
+   "ecran": {
+    "mot": "traffic jam",
+    "exemple": "There’s a traffic jam on the motorway.",
+    "sens": "a long line of cars that can’t move"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Commute. My commute takes an hour every morning.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "commute. My commute takes an hour every morning."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Commute means the journey between home and work or make that journey.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "commute means the journey between home and work / make that journey."
+    }
+   ],
+   "ecran": {
+    "mot": "commute",
+    "exemple": "My commute takes an hour every morning.",
+    "sens": "the journey between home and work / make that journey"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lift. Can you give me a lift to the airport?",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "lift. Can you give me a lift to the airport?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lift means a free journey in someone’s car (UK).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "lift means a free journey in someone’s car (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "lift",
+    "exemple": "Can you give me a lift to the airport?",
+    "sens": "a free journey in someone’s car (UK)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -566,6 +773,68 @@
     "juste": "I came in my car. / I drove.",
     "pourquoi": "With a possessive: in my car.",
     "aide_fr": "Avec possessif : in my car."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I went down the bus at the station.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I got off the bus at the station.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leave a bus means get off.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Leave a bus = get off."
+    }
+   ],
+   "ecran": {
+    "faux": "I went down the bus at the station.",
+    "juste": "I got off the bus at the station.",
+    "pourquoi": "Leave a bus = get off.",
+    "aide_fr": "Descendre d’un bus = get off."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm waiting the bus.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm waiting for the bus.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wait for.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "wait for."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm waiting the bus.",
+    "juste": "I'm waiting for the bus.",
+    "pourquoi": "wait for.",
+    "aide_fr": "wait for."
    }
   },
   {
@@ -770,6 +1039,86 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with the right phrasal verb (in the correct form).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right phrasal verb (in the correct form).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "The bus is here. Let’s ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "The bus is here. Let’s … .",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “get on”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The bus is here. Let’s ___ .",
+    "reponse": "get on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right phrasal verb (in the correct form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… the train at Brussels-Midi.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Get off”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "___ the train at Brussels-Midi.",
+    "reponse": "Get off",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right phrasal verb (in the correct form).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He opened the door and … the taxi. (entered, past)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “got into or got in”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “got into / got in”."
+    }
+   ],
+   "ecran": {
+    "question": "He opened the door and ___ the taxi. (entered, past)",
+    "reponse": "got into / got in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -815,21 +1164,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -839,7 +1188,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-085/",
     "logo": true
    }
   }
@@ -847,8 +1195,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-085/"
 }

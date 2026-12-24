@@ -4,7 +4,7 @@
  "numero": 82,
  "titre": "The weather",
  "etat": "brouillon-genere",
- "duree_estimee_s": 459.0,
+ "duree_estimee_s": 613.0,
  "personnages_secondaires": {
   "Mrs Reid": "responsable-pied",
   "Laurelle": "serveuse-pied"
@@ -325,6 +325,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Take an umbrella, it’s raining.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Now: It’s raining.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Take an umbrella, it’s raining.",
+    "note": "Now: It’s raining."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It’s very windy on the beach today.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "It’s plus adjective.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "It’s + adjective."
+    }
+   ],
+   "ecran": {
+    "phrase": "It’s very windy on the beach today.",
+    "note": "It’s + adjective."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It often snows in Quebec in January.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Habit: present simple.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "It often snows in Quebec in January.",
+    "note": "Habit: present simple."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -336,10 +400,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Weather. Whether. The.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -358,10 +422,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Weather. Water. WEH-thuh. WAW-tuh.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -380,14 +444,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Cloudy. KLOW-dee. Now.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“cloudy” /ˈklaʊdi/: “KLOW-dee”, with the vowel of “now”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Degrees”: stress on “GREEZ”, final s is a z sound.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“degrees” /dɪˈɡriːz/: stress on “GREEZ”, final s is /z/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Degrees. GREEZ.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“degrees” /dɪˈɡriːz/: stress on “GREEZ”, final s is /z/."
    }
   },
   {
@@ -511,6 +597,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Freezing. It’s freezing outside, wear a coat.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "freezing. It’s freezing outside, wear a coat."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Freezing means very cold.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "freezing means very cold."
+    }
+   ],
+   "ecran": {
+    "mot": "freezing",
+    "exemple": "It’s freezing outside, wear a coat.",
+    "sens": "very cold"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Warm. It’s a warm evening.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "warm. It’s a warm evening."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Warm means pleasantly hot.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "warm means pleasantly hot."
+    }
+   ],
+   "ecran": {
+    "mot": "warm",
+    "exemple": "It’s a warm evening.",
+    "sens": "pleasantly hot"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Forecast. Have you seen the weather forecast?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "forecast. Have you seen the weather forecast?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Forecast means what experts say the weather will be.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "forecast means what experts say the weather will be."
+    }
+   ],
+   "ecran": {
+    "mot": "forecast",
+    "exemple": "Have you seen the weather forecast?",
+    "sens": "what experts say the weather will be"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Umbrella. Don’t forget your umbrella.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "umbrella. Don’t forget your umbrella."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Umbrella means a thing you hold over your head in the rain.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "umbrella means a thing you hold over your head in the rain."
+    }
+   ],
+   "ecran": {
+    "mot": "umbrella",
+    "exemple": "Don’t forget your umbrella.",
+    "sens": "a thing you hold over your head in the rain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Soaked. I walked home in the rain and I’m soaked.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "soaked. I walked home in the rain and I’m soaked."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Soaked means very wet.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "soaked means very wet."
+    }
+   ],
+   "ecran": {
+    "mot": "soaked",
+    "exemple": "I walked home in the rain and I’m soaked.",
+    "sens": "very wet"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -601,6 +807,66 @@
     "juste": "What’s the weather like?",
     "pourquoi": "With “like”, start with “What”.",
     "aide_fr": "Avec « like », la question commence par « What »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It’s rainy now, take an umbrella.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It’s raining now, take an umbrella.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Now: It’s raining (verb).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "It’s rainy now, take an umbrella.",
+    "juste": "It’s raining now, take an umbrella.",
+    "pourquoi": "Now: It’s raining (verb).",
+    "aide_fr": "En ce moment : It’s raining (verbe)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have cold.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I’m cold.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “be cold”.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I have cold.",
+    "juste": "I’m cold.",
+    "pourquoi": "Use “be cold”.",
+    "aide_fr": "Avoir froid = be cold."
    }
   },
   {
@@ -801,6 +1067,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Take your umbrella. It’s (rainy or raining).",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "Take your umbrella. It’s (rainy / raining).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “raining”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Take your umbrella. It’s (rainy / raining).",
+    "reponse": "raining",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It’s very (snowing or snowy) in the mountains in winter. It snows a lot.",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "It’s very (snowing / snowy) in the mountains in winter. It snows a lot.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “snowy”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It’s very (snowing / snowy) in the mountains in winter. It snows a lot.",
+    "reponse": "snowy",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look outside! It’s (snowing or snowy)!",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "Look outside! It’s (snowing / snowy)!",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “snowing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Look outside! It’s (snowing / snowy)!",
+    "reponse": "snowing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -845,21 +1192,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -869,7 +1216,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-082/",
     "logo": true
    }
   }
@@ -877,8 +1223,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-082/"
 }
