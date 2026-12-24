@@ -5,8 +5,9 @@
     python3 tools/videos/manga/render_manga.py a1-001 --sheet-only -> tools/videos/out/<id>-pages.png (no voice, layout check)
 
 Storyboard: tools/videos/manga/storyboards/<id>.json (storyboard.py). Sprites: assets/personnages/manga/.
-Voice: Kokoro, English only, voice per character from casting.json (JGLE_KOKORO_DIR = folder with
-kokoro-v1.0.onnx and voices-v1.0.bin). Renders run on GitHub Actions only (render-videos.yml, engine=manga).
+Voice: English only, voice per character from casting.json: Kokoro (JGLE_KOKORO_DIR = folder with
+kokoro-v1.0.onnx and voices-v1.0.bin), or Chatterbox for John and Marvette ("chatterbox:<reference voice>",
+JGLE_CHATTERBOX_PYTHON = Python of its own environment, server chatterbox_server.py). Renders run on GitHub Actions only (render-videos.yml, engine=manga).
 Page layout: a big content panel (chalkboard, table, sentence, OOPS! stamp, countdown) and a character panel
 with the speaker and a speech bubble; dialogue pages use the whole width for the two characters.
 """
@@ -164,14 +165,34 @@ def variants(name: str) -> list[str]:
     return [v for v in ("parle", "a", "cligne") if (SPRITES / f"{name}--{v}.png").is_file()]
 
 
+# Voice loudness per video frame (0 = silence, 1 = loud), smoothed over three frames, and the current frame time:
+# the mouth opens with the syllables instead of a fixed rhythm (JG, 2026-12-15).
+_ENV = None
+_TT = 0.0
+
+
+def voice_envelope(wav: np.ndarray, n: int) -> np.ndarray:
+    hop = SR / FPS
+    env = np.array([math.sqrt(float(np.mean(np.square(wav[int(i * hop): int((i + 1) * hop)])))) if int(i * hop) < len(wav) else 0.0
+                    for i in range(n)], np.float32)
+    voiced = env[env > 0.01]
+    ref = float(np.percentile(voiced, 90)) if len(voiced) else 1.0
+    env = np.clip(env / max(ref, 1e-4), 0, 1)
+    return np.convolve(env, np.ones(3, np.float32) / 3, mode="same")
+
+
 def alive(name: str, height: int, t: float, talking: bool, flip: bool = False) -> Image.Image:
     """The character lives: while talking the mouth opens and closes (about 9 changes per second) and between
     lines the eyes blink every 3.7 s, when the drawing has its variants (JG, 2026-12-14: the mouths must move)."""
     vs = variants(name)
     state = ""
     if talking and ("parle" in vs or "a" in vs):
-        seq = [("parle", "a", "parle", "")[(sum(map(ord, name)) * 7 + i * 3) % 4] for i in range(64)]
-        state = seq[int(t * 9) % 64]
+        if _ENV is not None:                     # mouth follows the voice (JG, 2026-12-15: mouths moved oddly)
+            e = float(_ENV[min(len(_ENV) - 1, max(0, int(_TT * FPS)))])
+            state = "" if e < 0.18 else ("parle" if e < 0.55 or "a" not in vs else "a")
+        else:                                    # layout preview without voice
+            seq = [("parle", "a", "parle", "")[(sum(map(ord, name)) * 7 + i * 3) % 4] for i in range(64)]
+            state = seq[int(t * 9) % 64]
         state = state if (state in vs or not state) else ("parle" if "parle" in vs else "")
     elif "cligne" in vs and (t + 0.9) % 3.7 < 0.14:
         state = "cligne"
@@ -261,11 +282,82 @@ def display_name(who: str) -> str:
 _kokoro = None
 
 
-def tts(text: str, voice: str) -> np.ndarray:
+# Chatterbox voices (JG, 2026-12-14, 15:41): John = Chatterbox with the am_fenrir timbre, Marvette = exactly the
+# English voice of Actu-Basics (Chatterbox, af_heart timbre, same reference text and settings as its tts.yaml).
+# casting.json writes them "chatterbox:<kokoro voice of the reference>". The timbre comes from a 10-second reference
+# read by Kokoro (not versioned, rebuilt identically). Lines with phonetic symbols (⟦…⟧) stay on Kokoro with the
+# reference voice, because Chatterbox cannot read phonemes. Each clip is cached (the Short reuses the long video's).
+CB_REFERENCE = ("Paris. How many people live there? The national statistics institute publishes three answers. "
+                "Two point one million. Eleven million. Thirteen point three million. Same institute, same year, same city. "
+                "And yet, from the first to the last, we multiply by more than six. So, who got it wrong? Make a guess. "
+                "Nobody. All three numbers are right. They simply don't answer the same question.")
+CB_CACHE = VIDEOS / "out" / "voix-cache"
+_cb = None
+
+
+def _kokoro_engine():
     global _kokoro
     if _kokoro is None:
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
+    return _kokoro
+
+
+def _cb_reference(ref_voice: str) -> Path:
+    CB_CACHE.mkdir(parents=True, exist_ok=True)
+    path = CB_CACHE / f"reference-{ref_voice}.wav"
+    if not path.exists():
+        a, sr = _kokoro_engine().create(CB_REFERENCE, voice=ref_voice, speed=1.0, lang="en-us")
+        write_wav(path, a[: int(10 * sr)], sr)
+    return path
+
+
+def write_wav(path: Path, a: np.ndarray, sr: int) -> None:
+    import wave
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+def chatterbox(text: str, ref_voice: str) -> np.ndarray:
+    import hashlib
+    import wave
+    global _cb
+    key = hashlib.sha256(json.dumps([text, ref_voice, CB_REFERENCE, "v3", 0.6, 0.5, 7]).encode()).hexdigest()[:16]
+    dest = CB_CACHE / f"cb-{key}.wav"
+    if not dest.exists():
+        ref = _cb_reference(ref_voice)
+        if _cb is None:
+            py = os.environ.get("JGLE_CHATTERBOX_PYTHON")
+            if not py:
+                raise SystemExit("Chatterbox voice needed: set JGLE_CHATTERBOX_PYTHON (render-videos.yml installs it)")
+            _cb = subprocess.Popen([py, str(HERE / "chatterbox_server.py")], stdin=subprocess.PIPE,
+                                   stdout=subprocess.PIPE, text=True)
+            if not json.loads(_cb.stdout.readline() or "{}").get("ok"):
+                raise SystemExit("Chatterbox server did not start")
+        _cb.stdin.write(json.dumps({"texte": text, "reference": str(ref), "destination": str(dest)}) + "\n")
+        _cb.stdin.flush()
+        r = json.loads(_cb.stdout.readline() or "{}")
+        if not r.get("ok"):
+            raise SystemExit(f"Chatterbox failed on {text!r}: {r.get('error')}")
+    with wave.open(str(dest), "rb") as w:
+        sr, a = w.getframerate(), np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32767
+    if sr != SR:
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-",
+                            "-f", "f32le", "-ar", str(SR), "-ac", "1", "-"], input=a.tobytes(), capture_output=True, check=True)
+        a = np.frombuffer(r.stdout, np.float32).copy()
+    return a
+
+
+def tts(text: str, voice: str) -> np.ndarray:
+    if voice.startswith("chatterbox:"):
+        voice = voice.split(":", 1)[1]
+        if "⟦" not in text:
+            t = re.sub(r"[“”«»]", '"', text).replace("’", "'")
+            return slow(chatterbox(t, voice), _debit)
+    _kokoro_engine()
     t = re.sub(r"[“”«»]", '"', text).replace("’", "'")
     if "⟦" in t:                       # ⟦aɪm⟧: phonetic symbols are voiced as raw phonemes, the rest is phonemized
         ph = [p.strip() if i % 2 else _kokoro.tokenizer.phonemize(p.strip(), "en-us") for i, p in enumerate(re.split(r"⟦([^⟧]*)⟧", t)) if p.strip()]
@@ -400,12 +492,20 @@ def draw_content(im, d, page, t, lt, li, meta):
         if tab:
             heads, rows = tab["entetes"], tab["lignes"][:7]
             n = len(heads)
-            cw = (x1 - x0 - 100) / n
+            # column widths follow the longest text of each column (JG feedback 23/12: overlapping
+            # headers in A1-009, tiny text in A1-008 when one column holds long sentences)
+            wts = [max(12, min(40, max([len(str(heads[j]))] + [len(str(r[j])) for r in rows if j < len(r)]))) ** 0.8 for j in range(n)]
+            tw = x1 - x0 - 100
+            cws = [tw * w / sum(wts) for w in wts]
+            cxs = [x0 + 50 + sum(cws[:j]) for j in range(n)]
             yy = y0 + 160
-            for j, h in enumerate(heads):
-                d.text((x0 + 50 + j * cw, yy), h, font=font("sans_b", 30), fill=C["teal2"])
-            trace_path(d, [(x0 + 40, yy + 46), (x1 - 40, yy + 46)], (t - lt[0][0]) / 0.8, C["teal"], 4)
-            yy += 56
+            hl = [fit(str(h), "sans_b", 30, int(cws[j] - 16), 2) for j, h in enumerate(heads)]
+            hh = 46 if all(len(x[1]) < 2 for x in hl) else 76       # two-line headers push the rule down
+            for j, (fh, lh, sh) in enumerate(hl):
+                for k, txt in enumerate(lh):
+                    d.text((cxs[j], yy + k * int(sh * 1.05)), txt, font=fh, fill=C["teal2"])
+            trace_path(d, [(x0 + 40, yy + hh), (x1 - 40, yy + hh)], (t - lt[0][0]) / 0.8, C["teal"], 4)
+            yy += hh + 10
             span = max(1.0, lt[-1][1] - lt[0][0])
             for i, r in enumerate(rows):
                 ap = ease((t - lt[0][0] - i * span / (len(rows) + 1)) / 0.4)
@@ -415,11 +515,13 @@ def draw_content(im, d, page, t, lt, li, meta):
                     d.rectangle((x0 + 40, yy - 8, x1 - 40, yy + 66), fill=C["mint"])
                 for j, cell in enumerate(r):
                     col = C["ink"] if j != 1 else C["teal"]
-                    f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cw - 16), 2)
+                    if j >= n:
+                        break
+                    f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cws[j] - 16), 2)
                     if len(ls) == 2:          # two lines: smaller so both fit in the row
-                        f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 28, int(cw - 16), 2)
+                        f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 28, int(cws[j] - 16), 2)
                     for k, txt in enumerate(ls):
-                        d.text((x0 + 50 + j * cw, yy - (10 if len(ls) == 2 else 0) + k * int(fs * 1.1) + (1 - ap) * 20), txt, font=f, fill=col)
+                        d.text((cxs[j], yy - (10 if len(ls) == 2 else 0) + k * int(fs * 1.1) + (1 - ap) * 20), txt, font=f, fill=col)
                 yy += 84
         else:
             cur = page["lignes"][li]
@@ -727,6 +829,29 @@ def camera(im: Image.Image, t: float, dur: float) -> Image.Image:
 
 
 # --------------------------------------------------------------------------- subtitles
+SW, SH, SHORT_MAX = 1080, 1920, 170.0
+
+
+def vertical(page, t, lt, meta, g, mapping, caption: str) -> Image.Image:
+    """9:16 Short (JG, 2026-12-14): no logo, no YouTube mention, the brand name only small; the 16:9 page in the
+    middle, the lesson title above, the spoken line in big letters below, "Full lesson: link in bio" at the end."""
+    im = Image.new("RGBA", (SW, SH), C["paper"])
+    d = ImageDraw.Draw(im)
+    text_block(d, (60, 150), meta["titre"], "serif_b", 76, C["teal"], SW - 120, max_lines=3, spacing=1.15, align="center")
+    d.text((SW // 2, 110), f"English {meta['niveau']}", font=font("sans_b", 36), fill=C["teal2"], anchor="mm")
+    if page["type"] == "fin-short":
+        text_block(d, (60, 760), "Full lesson, exercises and more: link in bio", "serif_b", 72, C["ink"], SW - 120, max_lines=4, align="center")
+        text_block(d, (60, 1180), "Follow for more English lessons!", "sans_b", 54, C["teal"], SW - 120, max_lines=2, align="center")
+    else:
+        f = frame(page, t, lt, meta, g, mapping).convert("RGBA").resize((SW, int(SW * H / W)), Image.LANCZOS)
+        im.alpha_composite(f, (0, 520))
+        if caption:
+            text_block(d, (60, 520 + f.height + 80), caption, "sans_b", 58, C["ink"], SW - 120, max_lines=6, spacing=1.25, align="center")
+    d.text((SW // 2, SH - 120), "JG's Learning English", font=font("sans", 28), fill=C["teal2"], anchor="mm")
+    d.rectangle((0, SH - 12, int(SW * g), SH), fill=C["gold"])
+    return im
+
+
 def srt_time(t: float) -> str:
     ms = int(round(t * 1000))
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
@@ -737,6 +862,12 @@ def main() -> None:
     key = sys.argv[1]
     sheet = "--sheet-only" in sys.argv
     sb = json.loads((HERE / "storyboards" / f"{key}.json").read_text(encoding="utf-8"))
+    short = "--short" in sys.argv
+    if short:                                      # TikTok / YouTube Shorts (JG, 2026-12-14, 12:14): pages marked Short
+        sb["pages"] = [p for i, p in enumerate(sb["pages"]) if i in set(sb.get("short", []))]
+        key_out = f"{key}-short"
+    else:
+        key_out = key
     if not sheet:
         missing = [f for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin") if not (VOICES / f).is_file()]
         if missing:
@@ -769,45 +900,67 @@ def main() -> None:
         audio.append(np.zeros(int(GAP_PAGE * SR), np.float32))
         t += GAP_PAGE
         timeline.append((page, start, t, lt))
+        if short and t > SHORT_MAX:
+            break
+    if short:                                      # closing card: the full lesson, link in bio (no logo, no YouTube)
+        dur = 3.0
+        timeline.append(({"type": "fin-short", "lignes": []}, t, t + dur, [(0.0, dur)]))
+        audio.append(np.zeros(int(dur * SR), np.float32))
+        t += dur
     total = t
 
     if sheet:                                      # one thumbnail per page, at the end of its last line
+        if short:
+            thumbs = [vertical(p, lt[-1][1] - 0.01, lt, meta, (s + lt[-1][1]) / total, mapping, next((x for a, b, x in subs if s <= a < e), "")).convert("RGB").resize((270, 480)) for p, s, e, lt in timeline]
+            sh = Image.new("RGB", (len(thumbs) * 280 + 10, 500), "#888")
+            for i, th in enumerate(thumbs):
+                sh.paste(th, (10 + i * 280, 10))
+            sh.save(out / f"{key_out}-pages.png")
+            print(f"{key_out}: {len(thumbs)} pages, about {total:.0f} s -> {out / (key_out + '-pages.png')}")
+            return
         thumbs = [frame(p, lt[-1][1] - 0.01, lt, meta, (s + lt[-1][1]) / total, mapping).convert("RGB").resize((480, 270)) for p, s, e, lt in timeline]
         cols = 5
         rows = math.ceil(len(thumbs) / cols)
         sh = Image.new("RGB", (cols * 490 + 10, rows * 280 + 10), "#888")
         for i, th in enumerate(thumbs):
             sh.paste(th, (10 + i % cols * 490, 10 + i // cols * 280))
-        sh.save(out / f"{key}-pages.png")
-        print(f"{key}: {len(thumbs)} pages, about {total / 60:.1f} min -> {out / (key + '-pages.png')}")
+        sh.save(out / f"{key_out}-pages.png")
+        print(f"{key}: {len(thumbs)} pages, about {total / 60:.1f} min -> {out / (key_out + '-pages.png')}")
         return
 
     wav = np.concatenate(audio)
     wav = (np.clip(wav / max(1e-6, np.abs(wav).max()) * 0.9, -1, 1) * 32767).astype(np.int16)
     import wave
-    with wave.open(str(out / f"{key}.wav"), "wb") as w:
+    with wave.open(str(out / f"{key_out}.wav"), "wb") as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR), w.writeframes(wav.tobytes())
-    with open(out / f"{key}.srt", "w", encoding="utf-8") as f:
+    with open(out / f"{key_out}.srt", "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(subs, 1):
             f.write(f"{i}\n{srt_time(a)} --> {srt_time(b)}\n{txt}\n\n")
 
     # 2. frames piped to ffmpeg, then the voice is muxed in
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-i", str(out / f"{key}.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                           "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", str(out / f"{key}.mp4")], stdin=subprocess.PIPE)
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{SW}x{SH}" if short else f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-i", str(out / f"{key_out}.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                           "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-shortest", str(out / f"{key_out}.mp4")], stdin=subprocess.PIPE)
     n = int(total * FPS)
+    global _ENV, _TT
+    _ENV = voice_envelope(wav.astype(np.float32) / 32767, n)
     k = 0
     for i in range(n):
         tt = i / FPS
+        _TT = tt
         while k < len(timeline) - 1 and tt >= timeline[k][2]:
             k += 1
         page, s, e, lt = timeline[k]
-        ff.stdin.write(frame(page, tt - s, lt, meta, tt / total, mapping).convert("RGB").tobytes())
+        if short:
+            cap = next((txt for a, b, txt in subs if a <= tt <= b), "")
+            ff.stdin.write(vertical(page, tt - s, lt, meta, tt / total, mapping, cap).convert("RGB").tobytes())
+        else:
+            ff.stdin.write(frame(page, tt - s, lt, meta, tt / total, mapping).convert("RGB").tobytes())
     ff.stdin.close()
     if ff.wait():
         raise SystemExit("ffmpeg failed")
-    (out / f"{key}.wav").unlink()
-    print(f"{key}: {total / 60:.1f} min -> {out / (key + '.mp4')}")
+    (out / f"{key_out}.wav").unlink()
+    print(f"{key}: {total / 60:.1f} min -> {out / (key_out + '.mp4')}")
 
 
 if __name__ == "__main__":
