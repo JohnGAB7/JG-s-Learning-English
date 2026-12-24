@@ -21,6 +21,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from multiprocessing import Pool
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -46,19 +47,30 @@ def voice_for(text: str) -> str:
     return ALL[_h(text) % len(ALL)]
 
 
+WOMEN = set("Ama Amina Aminata Amélie Anna Awa Aya Aïcha Aïssatou Bintou Chloé Claire Clara Clarisse Clémence Divine Elena Esther Fatima Fatou Grace Grandma Grâce Hannah Hélène "
+            "Ingrid Inès Jasmine Joanne Joëlle Julie Kemi Laura Laure Leïla Lina Linda Lucie Léa Mariam Marie Martine Mathilde Maya Mia Mireille Moana Nadia Nadine Nadège Nathalie "
+            "Ngono Nina Nora Priya Rachel Rose Sabrina Samira Sandra Sandrine Sarah Sofia Sophie Valérie Wanjiru Yasmina Yasmine Zoé Élodie Émilie Mama Mme Mrs Ms Miss Mum".split())
+MEN = set("Adama Ahmed Ali Ben Brice Bruno Daniel David Didier Emmanuel Eric Gabriel Hugo Ibrahim Ibrahima Jake Jean-Paul Jonathan Joseph Joël Julien Jérôme Karim Kevin Koffi Kofi Kwame Kévin "
+          "Liam Luc Lucas Malik Marc Marco Martin Maxime Moussa Nicolas Olivier Omar Ousmane Patrick Paul Pierre Pieter Rachid Ryan Sami Samuel Serge Thomas Théo Tom Tunde Victor Yanis Youssef Étienne "
+          "M. Mr Dad Grandpa".split())
+
+
 def cast(speakers: list[str], key: str) -> dict[str, str]:
-    """Speaker -> voice for a dialogue: alternate gender AND accent (US / UK), varied from one dialogue to the next."""
+    """Speaker -> voice for a dialogue: the voice follows the first name when it is known, otherwise genders
+    alternate; accents (US / UK) alternate and two speakers never share a voice while one is free."""
     us_f, uk_f, us_m, uk_m = ("af_heart", "af_bella"), ("bf_emma",), ("am_michael", "am_fenrir"), ("bm_george",)
     h = _h(key)
     first_us, first_female = h % 2 == 0, (h >> 1) % 2 == 0
     out = {}
     for name in speakers:
         if name not in out:
-            i = len(out)
+            i, first = len(out), name.split()[0]
             us = first_us if i % 2 == 0 else not first_us
-            female = first_female if i % 2 == 0 else not first_female
-            pool = (us_f if us else uk_f) if female else (us_m if us else uk_m)
-            out[name] = pool[(h >> 2) % len(pool)] if i < 2 else pool[(h + i) % len(pool)]
+            female = first in WOMEN or (first not in MEN and (first_female if i % 2 == 0 else not first_female))
+            near, far = ((us_f, uk_f) if us else (uk_f, us_f)) if female else ((us_m, uk_m) if us else (uk_m, us_m))
+            k = (h >> 2) % len(near)
+            pool = [*near[k:], *near[:k], *far]
+            out[name] = next((v for v in pool if v not in out.values()), pool[0])
     return out
 
 
@@ -83,6 +95,12 @@ def plan(tag: str) -> list[tuple[str, str, str, float]]:
     else:
         turns = [(a.get("data-speak-voice") or voice_for(a["data-speak-text"]), a["data-speak-text"])]
     return [(clip_id(s, v, speed), v, s, speed) for v, t in turns for s in sentences(t)]
+
+
+def recorded(text: str) -> str:
+    """Clip ids of a sentence read by its default voice, or "" while one is missing (review cards)."""
+    ids = [clip_id(s, voice_for(text)) for s in sentences(text)]
+    return " ".join(ids) if ids and all((CLIPS / f"{i}.mp3").is_file() for i in ids) else ""
 
 
 def wire(docs: Path = DOCS) -> int:
@@ -122,23 +140,41 @@ def main() -> int:
     if not todo:
         print("OK: every clip exists")
         return 0
-    from kokoro_onnx import Kokoro
-    import wave
-    import numpy as np
-    k = Kokoro(str(VOICES / "kokoro-v1.0.onnx"), str(VOICES / "voices-v1.0.bin"))
     CLIPS.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory() as tmp:
-        for i, (voice, s, speed) in todo.items():
-            audio, sr = k.create(s, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
-            wav = Path(tmp) / f"{i}.wav"
-            with wave.open(str(wav), "wb") as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
-                w.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
-                            "-ac", "1", "-b:a", "64k", str(CLIPS / f"{i}.mp3")], check=True)
-            print(i, voice, speed, s)
+    jobs = os.cpu_count() or 1
+    with Pool(jobs, initializer=_start) as pool:
+        for k, _ in enumerate(pool.imap_unordered(_record, [(i, *v) for i, v in todo.items()], chunksize=4), 1):
+            if k % 100 == 0 or k == len(todo):
+                print(f"{k} / {len(todo)}", flush=True)
     print(f"OK: {len(todo)} clip(s) generated")
     return 0
+
+
+def _start():
+    """One Kokoro model per process, one thread each: faster than one process using every core."""
+    global KOKORO
+    import onnxruntime
+    from kokoro_onnx import Kokoro
+    opts = onnxruntime.SessionOptions()
+    opts.intra_op_num_threads = 1
+    KOKORO = Kokoro.from_session(onnxruntime.InferenceSession(str(VOICES / "kokoro-v1.0.onnx"), opts, providers=["CPUExecutionProvider"]), str(VOICES / "voices-v1.0.bin"))
+
+
+def _record(job):
+    import wave
+    import numpy as np
+    i, voice, s, speed = job
+    audio, sr = KOKORO.create(s, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
+    with tempfile.TemporaryDirectory() as tmp:
+        wav, mp3 = Path(tmp) / "a.wav", Path(tmp) / "a.mp3"
+        with wave.open(str(wav), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            w.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
+        # 32 kbit/s mono is clear for speech and light on mobile data (about 10 KB per sentence)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(wav), "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                        "-ac", "1", "-b:a", "32k", str(mp3)], check=True)
+        shutil.move(mp3, CLIPS / f"{i}.mp3")  # a clip only appears once it is complete
+    return i
 
 
 if __name__ == "__main__":

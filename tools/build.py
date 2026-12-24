@@ -20,12 +20,15 @@ from pathlib import Path
 from urllib.parse import quote
 
 import site_audio  # noqa: E402
+from spoken import spoken  # noqa: E402
 import validate_lessons  # noqa: E402
 from speaking import build_catalogue, validate_catalogue  # noqa: E402
 from studios import ACTIVITIES, validate_activities  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT.parent / "docs"
+# Public address of the "Grandir chaque jour" sign-up form; the sign-up block is shown only when it is set.
+NEWSLETTER_FORM = ""
 CONTACT = "jgsteam.official@gmail.com"  # project address created by JG (2026-11-16) for the channels and the site
 SITE = "JG's Learning English"
 LANG = "fr"
@@ -221,31 +224,68 @@ def hero_page(crumbs, eyebrow, h1, lead, depth):
     return f'<section class="page-hero"><div class="container"><div class="breadcrumb">{cr}</div><span class="eyebrow">{eyebrow}</span><h1>{h1}</h1><p>{lead}</p></div></section>'
 
 
-VIDEOS = {k: v for k, v in json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
+# lesson id -> {"id": YouTube id, "from": ISO date-time of publication, optional}
+VIDEOS = {k: v if isinstance(v, dict) else {"id": v} for k, v in json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def listen(text, voice="", label=""):
+    """Small round button that reads one English sentence (recorded clip when it exists, browser voice otherwise)."""
+    say = spoken(text)
+    if not say:
+        return ""
+    v = f' data-speak-voice="{voice}"' if voice else ""
+    return f'<button class="phrase-audio" type="button" data-speak-text="{e(say)}"{v} aria-label="{label or t("Listen to this sentence", "Écouter cette phrase")}">▶</button> '
+
+
+def word_say(word, sentence):
+    """The word, then its example (just the example for patterns such as "as … as possible")."""
+    say = spoken(sentence)
+    return f"{word[0].upper() + word[1:]}. {say}" if re.fullmatch(r"[A-Za-z' ’-]+", word) else say
 
 
 def video_slots(soon_text=None, lesson=None):
     soon_text = soon_text or t("Video coming soon", "Vidéo bientôt disponible")
     yt = VIDEOS.get(lesson or "")
+    player = ""
     if yt:
         title = t("Video lesson", "Leçon en vidéo")
-        return (f'<section class="video-section" data-ws="listening" aria-label="{title}"><h2>{title}</h2>'
+        player = (f'<section class="video-section" data-ws="listening" aria-label="{title}"><h2>{title}</h2>'
                 f'<figure class="video-slot video-slot-yt video-slot-main"><div class="video-frame video-frame-16x9">'
-                f'<iframe src="https://www.youtube.com/embed/{yt}?rel=0" title="{title} — YouTube" loading="lazy" '
+                f'<iframe src="https://www.youtube.com/embed/{yt["id"]}?rel=0" title="{title} — YouTube" loading="lazy" '
                 f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
                 f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
                 f'<figcaption class="video-caption">{t("In English, with English subtitles. French notes appear on screen.", "En anglais, avec sous-titres anglais. Les notes en français apparaissent à l’écran.")} '
-                f'<a href="https://www.youtube.com/watch?v={yt}" target="_blank" rel="noopener">{t("Watch on YouTube ↗", "Voir sur YouTube ↗")}</a></figcaption></figure></section>')
-    return (f'<section class="video-section" data-ws="listening" aria-label="{t("Videos", "Vidéos")}"><h2>{t("Videos", "Vidéos")}</h2><div class="video-grid">'
+                f'<a href="https://www.youtube.com/watch?v={yt["id"]}" target="_blank" rel="noopener">{t("Watch on YouTube ↗", "Voir sur YouTube ↗")}</a></figcaption></figure></section>')
+        if not yt.get("from"):
+            return player
+    # A scheduled video: the "coming soon" slot is replaced by the player, in the browser, once the date has passed.
+    later = f' data-video-from="{yt["from"]}"' if yt else ""
+    return (f'<section class="video-section" data-ws="listening" aria-label="{t("Videos", "Vidéos")}"{later}><h2>{t("Videos", "Vidéos")}</h2><div class="video-grid">'
             f'<figure class="video-slot video-slot-yt"><figcaption class="video-caption">YouTube · {t("explanation", "explication")}</figcaption><div class="video-frame video-frame-16x9 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
             f'<figure class="video-slot video-slot-tt"><figcaption class="video-caption">{t("Short format · to imitate", "Format court · à imiter")}</figcaption><div class="video-frame video-frame-9x16 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
-            f'</div><p class="muted"><small>{t("Videos will appear here as soon as they are published.", "Les vidéos apparaîtront ici dès leur publication.")}</small></p></section>')
+            f'</div><p class="muted"><small>{t("Videos will appear here as soon as they are published.", "Les vidéos apparaîtront ici dès leur publication.")}</small></p>{f"<template>{player}</template>" if player else ""}</section>')
+
+
+def video_badge(n):
+    yt, soon, ready = VIDEOS.get(lid(n)), t("Video coming soon", "Vidéo bientôt"), t("Video lesson", "Leçon en vidéo")
+    if yt and not yt.get("from"):
+        return f'<span class="badge lesson-video">{ready}</span>'
+    later = f' data-video-from="{yt["from"]}" data-video-badge="{ready}"' if yt else ""
+    return f'<span class="badge lesson-upcoming"{later}>{soon}</span>'
+
+
+def newsletter():
+    if not NEWSLETTER_FORM:
+        return ""
+    return (f'<section class="section-tight"><div class="container"><div class="quote-panel newsletter"><div><span class="eyebrow">Grandir chaque jour</span><h2>{t("A little English in your inbox.", "Un peu d’anglais dans ta boîte mail.")}</h2>'
+            f'<p>{t("The free newsletter (in French): verified news, a concept from your field and an English point with its exercise, at the pace you choose. Reply STOP to leave.", "La newsletter gratuite : des actualités vérifiées, un concept de ton domaine et une notion d’anglais avec son exercice, au rythme que tu choisis. Réponds STOP pour la quitter.")}</p></div>'
+            f'<a class="button button-primary" href="{e(NEWSLETTER_FORM)}" target="_blank" rel="noopener">{t("Sign up", "S’inscrire")} ↗</a></div></div></section>')
 
 
 def lesson_card(n, up):
     return (f'<article class="card lesson-card" data-lesson data-category="{n["niveau"].lower()}" data-keywords="{e(" ".join(w for w, _, _ in n["mots"]))}">'
             f'<div class="card-top"><span class="lesson-code">{n["niveau"]} · {n["n"]:03d}</span></div><h3>{e(n["titre"])}</h3><p>{e(n["intro"])}</p>'
-            f'<div class="card-badges"><span class="badge badge-level">{n["niveau"]} · {EN[n["niveau"]]}</span><span class="badge badge-state badge-state-lesson">{t("Lesson available", "Leçon disponible")}</span><span class="badge lesson-upcoming">{t("Video coming soon", "Vidéo bientôt")}</span></div>'
+            f'<div class="card-badges"><span class="badge badge-level">{n["niveau"]} · {EN[n["niveau"]]}</span><span class="badge badge-state badge-state-lesson">{t("Lesson available", "Leçon disponible")}</span>{video_badge(n)}</div>'
             f'<div class="card-bottom"><a class="text-link" href="{up}lessons/{lid(n)}/">{t("Open the lesson", "Ouvrir la leçon")} →</a></div></article>')
 
 
@@ -306,7 +346,7 @@ def build_home():
 <section class="section feature-section"><div class="container"><div class="feature-panel"><div class="feature-copy"><span class="eyebrow">{t("Featured", "À la une")} · B1 · {une["n"]}</span><span class="feature-kicker">{t("Imagine, dream, advise", "Imaginer, rêver, conseiller")}</span><h2>{e(une["titre"])}</h2><p>{e(une["intro"])} {t("“If I were you…”, “What would you do if…”: you hear this structure everywhere, in job interviews and among friends.", "« If I were you… », « What would you do if… » : on entend cette structure partout, en entretien comme entre amis.")}</p><div class="feature-meta"><span>{t("Rule and examples", "Règle et exemples")}</span><span>{t("5 words to hear", "5 mots à écouter")}</span><span>{t("Exercise with answers", "Exercice corrigé")}</span></div><a class="button button-primary" href="lessons/{lid(une)}/">{t("Explore the lesson", "Découvrir la leçon")} <span aria-hidden="true">→</span></a></div>
 <div class="feature-visual" aria-hidden="true"><div class="feature-visual-top"><span>SECOND CONDITIONAL</span><span>B1</span></div><div class="feature-sentence"><p><b>If</b> I <em>had</em> more time,</p><p>I <em>would</em> learn Spanish.</p><small>If + past simple → would + {t("base verb", "base verbale")}</small></div><div class="feature-visual-foot"><strong>If I were you…</strong><span>{t("giving advice", "donner un conseil")}</span></div></div></div></div></section>
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Speak English in Real Life</span><h2>{t("Talk about everyday life.", "Parler de la vie de tous les jours.")}</h2></div><p>{home_speak_intro}</p></div><div class="grid-3">{themes}</div><p style="margin-top:22px"><a class="button button-outline" href="speak/">{home_speak_link} →</a></p></div></section>
-<section class="section-tight"><div class="container"><div class="quote-panel"><div><span class="eyebrow">{e(SITE)}</span><h2>{t("One lesson at a time.", "Une leçon à la fois.")}</h2><p>{t("You don't need to know everything to start. One lesson, a little regularity and the wish to speak are enough.", "Pas besoin de tout savoir pour commencer. Une leçon, un peu de régularité et l’envie de parler suffisent.")}</p></div><a class="button button-primary" href="about/">{t("About the project", "À propos du projet")} →</a></div></div></section>"""
+<section class="section-tight"><div class="container"><div class="quote-panel"><div><span class="eyebrow">{e(SITE)}</span><h2>{t("One lesson at a time.", "Une leçon à la fois.")}</h2><p>{t("You don't need to know everything to start. One lesson, a little regularity and the wish to speak are enough.", "Pas besoin de tout savoir pour commencer. Une leçon, un peu de régularité et l’envie de parler suffisent.")}</p></div><a class="button button-primary" href="about/">{t("About the project", "À propos du projet")} →</a></div></div></section>{newsletter()}"""
     write("index.html", page(f"{SITE} — {t('Learn English. Speak your life.', 'Apprends l’anglais. Parle de ta vie.')}", body, 0, ""))
     write("search-index.json", json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
 
@@ -322,7 +362,8 @@ def build_path():
         blocs = "".join(f'<article class="card"{f" data-ws={chr(34)}{w}{chr(34)}" if w else ""}><h3>{e(x0)}</h3><p>{e(x)}</p>{ws_chip(w) if w else ""}</article>' for x0, w, x in d["blocs"])
         chips = "".join(f'<a href="../lessons/{lid(n)}/">{n["n"]} · {e(n["titre"])}</a>' for n in mine)
         levels.append(f'<section class="section level-block" id="{c.lower()}"><div class="container"><div class="section-head"><div><span class="eyebrow">{c} · {t("CEFR", "CECRL")} · {EN[c]} · {t("lessons", "leçons")} {lo} {t("to", "à")} {hi}</span><h2>{e(d["titre"])}</h2></div><p>{e(d["objectif"])}</p></div>'
-                      f'<div class="grid-3">{blocs}</div><div class="level-lessons"><p><strong>{t("Lessons online", "Leçons en ligne")} ({len(mine)} {t("of", "sur")} {hi - lo + 1})</strong></p><div class="module-lessons">{chips}</div>'
+                      f'<details class="fold" data-fold{" open" if c == "A1" else ""}><summary>{t(f"What you learn in {c}", f"Ce que tu apprends en {c}")}</summary><div class="grid-3">{blocs}</div></details>'
+                      f'<div class="level-lessons"><details class="fold" data-fold><summary>{t("Lessons online", "Leçons en ligne")} ({len(mine)} {t("of", "sur")} {hi - lo + 1})</summary><div class="module-lessons">{chips}</div></details>'
                       f'<a class="button button-outline" href="../lessons/#{c.lower()}">{t(f"All {c} lessons", f"Toutes les leçons {c}")} →</a></div></div></section>')
     body = (hero_page([t("Path", "Parcours")], t("The complete path", "Le parcours complet"), t("Build your English, step by step.", "Construis ton anglais, étape par étape."),
                       t("A programme that develops every skill: understanding, reading, writing, pronouncing, interacting and expressing yourself precisely. Each level has its own goals and lessons, numbered from 1 to 290.",
@@ -411,7 +452,7 @@ def build_speak():
                 f'<div class="topic-levels"><span class="eyebrow">{t("CEFR progression", "Progression CECRL")}</span>{level_html}</div></article>'
             )
         groups.append(
-            f'<section class="section" id="{category["id"]}"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Conversation universe", "Univers de conversation")}</span><h2>{e(category["title"])}</h2></div><p>{e(category["description"])}</p></div><div class="grid-2">{"".join(cards)}</div></div></section>'
+            f'<section class="section" id="{category["id"]}"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Conversation universe", "Univers de conversation")}</span><h2>{e(category["title"])}</h2></div><p>{e(category["description"])}</p></div><details class="fold" data-fold{" open" if not groups else ""}><summary>{t(f"Show the {len(cards)} topics", f"Voir les {len(cards)} sujets")}</summary><div class="grid-2">{"".join(cards)}</div></details></div></section>'
         )
     progression = [
         ("A1", t("Essential words and model sentences; short guided answers.", "Mots essentiels et phrases modèles ; réponses courtes et guidées.")),
@@ -443,7 +484,7 @@ def build_library():
         cards = "".join(lesson_card(n, "../") for n in mine)
         soon = "".join(f'<li><span class="lesson-code">{c} · {k:03d}</span> {e(PROGRAMME[k])}</li>' for k in todo)
         secs.append(f'<section class="module-section" id="{c.lower()}" data-module-section="{c}" data-category="{c.lower()}"><div class="module-head"><div class="module-head-text"><span class="eyebrow">{t("Level", "Niveau")} {c} · {t("lessons", "leçons")} {lo} {t("to", "à")} {hi}</span><h2>{c} · {EN[c]}</h2><p>{e(l["themes"])}</p></div><span class="module-count" data-visible-count>{len(mine)} {t("lessons", "leçons")}</span></div>'
-                    f'<div class="grid-3 module-grid">{cards}</div><details class="soon-list"><summary>{t(f"{c} programme: the {len(todo)} other lessons coming soon", f"Programme {c} : les {len(todo)} autres leçons à venir")}</summary><ol class="soon-ol">{soon}</ol></details></section>')
+                    f'<details class="fold" data-fold{" open" if c == "A1" else ""}><summary>{t(f"Show the {len(mine)} {c} lessons", f"Voir les {len(mine)} leçons {c}")}</summary><div class="grid-3 module-grid">{cards}</div></details><details class="soon-list"><summary>{t(f"{c} programme: the {len(todo)} other lessons coming soon", f"Programme {c} : les {len(todo)} autres leçons à venir")}</summary><ol class="soon-ol">{soon}</ol></details></section>')
     opts = "".join(f'<option value="{l["code"].lower()}">{l["code"]} · {EN[l["code"]]}</option>' for l in NIVEAUX)
     body = (hero_page([t("Lessons", "Leçons")], t("Library", "Bibliothèque"), t("Find a lesson, pick up where you like.", "Trouve une leçon, reprends où tu veux."),
                       t(f"The programme has 290 lessons, from A1 to C1. {len(NOTIONS)} are online; the others arrive week by week, with the same numbers as in the “Grandir chaque jour” newsletter.",
@@ -490,7 +531,7 @@ def build_lesson_rich(i, n):
         if s_.get("tableau"):
             secs += table(s_["tableau"])
         if s_.get("exemples"):
-            secs += '<ul class="examples">' + "".join(f'<li><strong lang="en">{e(a)}</strong><br><span class="example-note">{e(b)}</span></li>' for a, b in s_["exemples"]) + "</ul>"
+            secs += '<ul class="examples">' + "".join(f'<li>{listen(a)}<strong lang="en">{e(a)}</strong><br><span class="example-note">{e(b)}</span></li>' for a, b in s_["exemples"]) + "</ul>"
         if s_.get("note"):
             secs += f'<div class="notice">{e(s_["note"])}</div>'
     obj = "".join(f"<li>{e(o)}</li>" for o in n["objectifs"])
@@ -499,10 +540,15 @@ def build_lesson_rich(i, n):
     nua = "".join(f'<tr><td lang="en">{e(a)}</td><td class="right" lang="en">{e(b)}</td><td>{e(w)}</td></tr>' for a, b, w in n.get("nuances") or [])
     nua_html = (f'<h3>{t("Usage nuances: correct, but different", "Nuances d’usage : correct, mais différent")}</h3><div class="table-wrap"><table class="mistakes nuances"><thead><tr><th>{t("Correct", "Correct")}</th><th>{t("Often better", "Souvent préférable")}</th><th>{t("Difference", "Différence")}</th></tr></thead><tbody>{nua}</tbody></table></div>') if nua else ""
     dl = n["dialogue"]
-    dia = "".join(f'<div class="dialogue-line"><span class="dialogue-who">{e(who)}</span><p><strong lang="en">{e(line)}</strong><br><span class="example-note">{e(tr)}</span></p></div>' for who, line, tr in dl["lignes"])
+    cast = site_audio.cast([who for who, _, _ in dl["lignes"]], lid(n))
+    dia = "".join(f'<div class="dialogue-line"><span class="dialogue-who">{e(who)}</span><p>{listen(line, cast[who], t("Listen to this line", "Écouter cette réplique"))}<strong lang="en">{e(line)}</strong><br><span class="example-note">{e(tr)}</span></p></div>' for who, line, tr in dl["lignes"])
+    turns = [[cast[who], spoken(line)] for who, line, _ in dl["lignes"] if spoken(line)]
+    speech = f'data-speak-text="{e(" ".join(x for _, x in turns))}" data-speak-turns="{e(json.dumps(turns, ensure_ascii=False))}"'
+    dia_play = (f'<div class="dialogue-play"><button class="button button-primary" type="button" {speech}>▶ {t("Listen to the dialogue", "Écouter le dialogue")}</button> '
+                f'<button class="button button-outline" type="button" {speech} data-speak-mode="repeat">{t("Listen and repeat", "Écouter et répéter")}</button></div>')
     traps = dict(n.get("mots_pieges") or [])
     mots = "".join(f'<tr><td><a class="text-link" lang="en" href="{cambridge(w)}" target="_blank" rel="noopener" title="{t("Listen on Cambridge Dictionary", "Écouter sur le Cambridge Dictionary")}">{e(w)} 🔊</a>'
-                   + (f'<br><span class="word-trap">⚠ {e(traps[w])}</span>' if w in traps else "") + f'</td><td lang="en">{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
+                   + (f'<br><span class="word-trap">⚠ {e(traps[w])}</span>' if w in traps else "") + f'</td><td lang="en">{listen(word_say(w, s), label=t("Listen to the word and its example", "Écouter le mot et son exemple"))}{e(s)}</td><td>{e(d)}</td></tr>' for w, s, d in n["mots"])
     warm = "".join(f"<li>{e(q)}</li>" for q in n.get("echauffement") or [])
     warm_html = (f'<div class="warmup" data-ws="speaking"><h2>{t("Warm-up: talk about you", "Pour commencer : parle de toi")}</h2><p class="muted">{t("Answer out loud in English, in short sentences, before you read the lesson.", "Réponds à voix haute en anglais, en phrases courtes, avant de lire la leçon.")}</p><ol>{warm}</ol></div>') if warm else ""
     ms = n.get("mission")
@@ -538,17 +584,17 @@ def build_lesson_rich(i, n):
             f'<h2>{t("The formula", "La formule")}</h2><div class="formula" lang="en">{e(n["formule"])}</div>'
             f'<h2>{t("Pronunciation", "Prononciation")}</h2><p class="ws-label" data-ws="pronunciation">{e(WS["pronunciation"])}</p><ul>{pron}</ul>'
             f'<h2>{t("Common mistakes", "Les erreurs fréquentes")}</h2><div class="table-wrap"><table class="mistakes"><thead><tr><th>{t("Don’t say", "À éviter")}</th><th>{t("Say", "À dire")}</th><th>{t("Why", "Pourquoi")}</th></tr></thead><tbody>{err}</tbody></table></div>{nua_html}'
-            f'<h2>{t("In a conversation", "En situation")}</h2><p class="ws-label" data-ws="listening">{e(WS["listening"])}</p><p class="muted">{e(dl["contexte"])}</p><div class="dialogue" data-ws="listening">{dia}</div>'
-            f'<h2>{t("Words to remember", "Les mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Click a word to hear its British and American pronunciation.", "Clique sur un mot pour entendre sa prononciation britannique et américaine.")}</p>'
+            f'<h2>{t("In a conversation", "En situation")}</h2><p class="ws-label" data-ws="listening">{e(WS["listening"])}</p><p class="muted">{e(dl["contexte"])}</p>{dia_play}<div class="dialogue" data-ws="listening">{dia}</div>'
+            f'<h2>{t("Words to remember", "Les mots à retenir")}</h2><p class="ws-label" data-ws="vocabulary">{e(WS["vocabulary"])}</p><p class="muted">{t("Press ▶ to hear the word and its example. Click the word for its British and American pronunciation.", "Appuie sur ▶ pour entendre le mot et son exemple. Clique sur le mot pour sa prononciation britannique et américaine.")}</p>'
             f'<div class="table-wrap"><table class="words" data-ws="vocabulary"><thead><tr><th>{t("Word", "Mot")}</th><th>{t("In context", "En contexte")}</th><th>{t("Meaning", "Sens")}</th></tr></thead><tbody>{mots}</tbody></table></div>'
             f'<h2>{t("Exercises", "Exercices")}</h2><p class="ws-label" data-ws="writing">{e(WS["writing"])}</p><p>{t("From easy to harder. Answer without looking at the lesson, then check each exercise.", "Du plus simple au plus difficile. Réponds sans regarder la leçon, puis vérifie chaque exercice.")}</p>{exos}{mission_html}{can_html}'
             f'<aside class="lesson-takeaway" aria-label="{t("Key points", "À retenir")}"><strong>{t("Key points", "À retenir")}</strong><ul>{keep}</ul></aside>{hw_html}'
             f'<h2>{t("Go further", "Pour aller plus loin")}</h2><p><strong>{t("Related lessons", "Leçons liées")}</strong></p><ul>{rel}</ul><p><strong>{t("Check it in the references", "Vérifier dans les références")}</strong></p><ul>{refs}</ul>'
             f'{done_block(n)}{lesson_nav(i)}</article>'
             f'<aside class="lesson-aside"><span class="tag">{t("Complete lesson", "Leçon complète")}</span><h3>{t("At a glance", "En bref")}</h3><p><strong>{t("Lesson", "Leçon")}</strong><br>{c} · {n["n"]:03d}</p>'
-            f'<nav data-lesson-toc aria-label="{t("In this lesson", "Dans cette leçon")}" class="lesson-toc"><p><strong>{t("In this lesson", "Dans cette leçon")}</strong></p></nav>'
+            f'<details class="toc-fold" data-toc-fold open><summary>{t("In this lesson", "Dans cette leçon")}</summary><nav data-lesson-toc aria-label="{t("In this lesson", "Dans cette leçon")}" class="lesson-toc"></nav></details>'
             f'<p><strong>{t("Method", "Méthode")}</strong><br>{t("Read, listen, do the exercises without looking, check. Come back in 3 days, then in 7.", "Lis, écoute, fais les exercices sans regarder, vérifie. Reviens dans 3 jours, puis dans 7.")}</p>'
-            f'<button class="button button-dark" type="button" data-print>{t("Print the lesson", "Imprimer la leçon")}</button><a class="button button-outline" href="../../review/">{t("Review the words", "Réviser les mots")}</a><a class="button button-outline" href="../index.html#{c.lower()}">{t(f"All {c} lessons", f"Toutes les leçons {c}")}</a></aside></div></section>')
+            f'<button class="button button-dark" type="button" data-print>{t("Print the lesson", "Imprimer la leçon")}</button><a class="button button-outline" href="../../review/?lesson={lid(n)}">{t("Review the words", "Réviser les mots")}</a><a class="button button-outline" href="../index.html#{c.lower()}">{t(f"All {c} lessons", f"Toutes les leçons {c}")}</a></aside></div></section>')
     write(f"lessons/{lid(n)}/index.html", page(f"{c} · {n['n']} — {n['titre']} — {SITE}", body, 2, f"lessons/{lid(n)}/", "lessons/", n["intro"]))
 
 
@@ -789,15 +835,25 @@ def build_studios():
     write("studios/index.html", page(f"{t('Practice Studios', 'Studios d’entraînement')} — {SITE}", body, 1, "studios/", "studios/"))
 
 def build_review():
-    cards = [{"en": w, "ex": s, "def": d, "n": n["n"], "lvl": n["niveau"], "url": f"../lessons/{lid(n)}/"} for n in NOTIONS for w, s, d in n["mots"]]
-    data = json.dumps(cards, ensure_ascii=False).replace("</", "<\\/")
+    cards = []
+    for n in NOTIONS:
+        for w, s, d in n["mots"]:
+            say = word_say(w, s)
+            card = {"en": w, "ex": s, "def": d, "n": n["n"], "lvl": n["niveau"], "l": lid(n), "url": f"../lessons/{lid(n)}/", "say": say}
+            clips = site_audio.recorded(say)
+            cards.append({**card, "a": clips} if clips else card)
+    data = json.dumps(cards, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     opts = "".join(f'<option value="{l["code"]}">{l["code"]}</option>' for l in NIVEAUX)
+    fig = lambda key, label: f'<div class="space-stat"><span class="space-num" data-fc-{key}>0</span><span class="space-label">{label}</span></div>'
     body = (hero_page([t("Review", "Réviser")], "Memory &amp; Review", t("Review a little, remember a lot.", "Réviser un peu, retenir beaucoup."),
-                      t(f"The {len(cards)} words from the lessons, as cards to flip: look at the word, say its meaning out loud, then flip the card. The words you miss come back more often.",
-                        f"Les {len(cards)} mots des leçons, en cartes à retourner : regarde le mot, dis son sens à voix haute, puis retourne la carte. Les mots ratés reviennent plus souvent."), 1)
-            + f'<section class="section"><div class="container"><div class="catalog-tools"><select class="filter-select" data-review-level aria-label="{t("Level", "Niveau")}"><option value="all">{t("All levels", "Tous les niveaux")}</option>{opts}</select><select class="filter-select" data-review-dir aria-label="{t("Direction", "Sens")}"><option value="en">{t("Word → meaning", "Anglais → français")}</option><option value="def">{t("Meaning → word", "Français → anglais")}</option></select></div>'
-            + f'<div class="flashcard" data-ws="memory" data-flashcard tabindex="0" role="button" aria-label="{t("Flip the card", "Retourner la carte")}"><span class="fc-meta" data-fc-meta></span><p class="fc-front" data-fc-front></p><div class="fc-back" data-fc-back hidden></div></div>'
-            + f'<div class="fc-actions"><button class="button button-outline" type="button" data-fc-flip>{t("Flip", "Retourner")}</button><button class="button button-outline" type="button" data-fc-again>{t("Again", "À revoir")}</button><button class="button button-primary" type="button" data-fc-know>{t("I know it", "Je sais")}</button></div><p class="muted" data-fc-score></p></div></section>'
+                      t(f"The {len(cards)} words from the lessons, as cards to flip. A word you know comes back after 3 days, then 7, then 30. A word you miss comes back in the same session.",
+                        f"Les {len(cards)} mots des leçons, en cartes à retourner. Un mot su revient après 3 jours, puis 7, puis 30. Un mot raté revient dans la même séance."), 1)
+            + f'<section class="section"><div class="container"><div class="space-grid fc-figures">{fig("due", t("to review today", "à revoir aujourd’hui"))}{fig("new", t("new words", "mots nouveaux"))}{fig("learnt", t("words learnt", "mots acquis"))}</div>'
+            + f'<div class="catalog-tools"><select class="filter-select" data-review-level aria-label="{t("Words to review", "Mots à réviser")}"><option value="all">{t("All levels", "Tous les niveaux")}</option><option value="done">{t("My finished lessons", "Mes leçons terminées")}</option>{opts}</select><select class="filter-select" data-review-dir aria-label="{t("Direction", "Sens")}"><option value="en">{t("Word → meaning", "Anglais → français")}</option><option value="def">{t("Meaning → word", "Français → anglais")}</option></select></div>'
+            + f'<div data-fc-panel><div class="flashcard" data-ws="memory" data-flashcard tabindex="0" role="button" aria-label="{t("Flip the card", "Retourner la carte")}"><span class="fc-meta" data-fc-meta></span><p class="fc-front" data-fc-front></p><div class="fc-back" data-fc-back hidden></div></div>'
+            + f'<div class="fc-actions"><button class="button button-outline" type="button" data-fc-speak data-speak-text="">▶ {t("Listen", "Écouter")}</button><button class="button button-outline" type="button" data-fc-flip>{t("Flip", "Retourner")}</button><button class="button button-outline" type="button" data-fc-again>{t("Again", "À revoir")}</button><button class="button button-primary" type="button" data-fc-know>{t("I know it", "Je sais")}</button></div><p class="muted" data-fc-score role="status"></p></div>'
+            + f'<div class="fc-end" data-fc-end hidden><p data-fc-endtext role="status"></p><button class="button button-primary" type="button" data-fc-more>{t("Learn 10 more words", "Apprendre 10 mots de plus")}</button></div>'
+            + f'<p class="muted"><small>{t("Ten new words a day are suggested. Your cards are saved in this browser.", "Dix mots nouveaux par jour sont proposés. Tes cartes sont enregistrées dans ce navigateur.")}</small></p></div></section>'
             + f'<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Go further", "Aller plus loin")}</span><h2>{t("Free and reliable tools.", "Des outils gratuits et fiables.")}</h2></div><p>{t("To go beyond the lessons without spending money.", "Pour aller au-delà des leçons sans dépenser d’argent.")}</p></div><div class="grid-3">'
             + f'<article class="card"><div class="card-top"><span class="icon-tile">◎</span><span class="tag">{t("Level", "Niveau")}</span></div><h3>{t("Test your level", "Tester son niveau")}</h3><p>{t("The free EF SET test places you from A1 to C2 in about fifty minutes.", "Le test gratuit EF SET te situe de A1 à C2 en une cinquantaine de minutes.")}</p><a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">efset.org ↗</a></article>'
             + f'<article class="card" data-ws="pronunciation"><div class="card-top"><span class="icon-tile">🔊</span><span class="tag">{t("Pronunciation", "Prononciation")}</span></div><h3>{t("Hear a word", "Écouter un mot")}</h3><p>{t("The Cambridge Dictionary gives the British and American audio for every word.", "Le Cambridge Dictionary donne l’audio britannique et américain de chaque mot.")}</p><a class="text-link" href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">dictionary.cambridge.org ↗</a></article>'
@@ -838,20 +894,40 @@ def build_news():
             assert all(it.get(key) for key in learning_keys), f"Incomplete news learning card: {it.get('titre', 'untitled')}"
     tabs = f'<button class="tab" type="button" role="tab" data-tab="all" aria-selected="true">{t("All", "Tout")}</button>' + "".join(f'<button class="tab" type="button" role="tab" data-tab="{k}" aria-selected="false">{e(v)}</button>' for k, v in PAYS.items())
     days = sorted({it["date"] for it in items}, reverse=True)
-    def section(sel, depth):
-        return (f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="{t("Choose a region", "Choisir une région")}">{tabs}</div><p class="empty-state" data-news-empty hidden>{t("No news for this country yet: it will come with the next editions.", "Pas encore d’actualité pour ce pays : elles arriveront avec les prochaines éditions.")}</p><div class="grid-2">{"".join(news_card(it) for it in sel)}</div>'
-                + f'<p class="muted" style="margin-top:22px"><small>{t("Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.", "Les titres sont de courts résumés ; détails, chiffres et contexte sont dans l’article source. Tu choisis toi-même la région : aucune géolocalisation.")}</small></p>'
-                + f'<p><strong>{t("By day:", "Par jour :")}</strong> ' + " · ".join(f'<a class="text-link" href="{"../" * (depth - 1)}{d}/">{date_en(d)}</a>' for d in days) + "</p></div></section>")
+    note = (f'<p class="muted" style="margin-top:22px"><small>{t("Headlines are short summaries; details, figures and context are in the source article. You choose the region yourself: there is no geolocation.", "Les titres sont de courts résumés ; détails, chiffres et contexte sont dans l’article source. Tu choisis toi-même la région : aucune géolocalisation.")}</small></p>')
+
+    def archive(depth):
+        """Links to every day, folded by month (the current month is open)."""
+        months = {}
+        for d in days:
+            months.setdefault(d[:7], []).append(d)
+        out = ""
+        for k, (m, ds) in enumerate(months.items()):
+            y, mm = m.split("-")
+            links = " · ".join(f'<a class="text-link" href="{"../" * (depth - 1)}{d}/">{date_en(d)}</a>' for d in ds)
+            out += f'<details class="soon-list"{" open" if k == 0 else ""}><summary>{(MOIS if LANG == "fr" else MONTHS)[int(mm) - 1].capitalize()} {y} · {plural(len(ds), "day", "jour")}</summary><p>{links}</p></details>'
+        return f'<h2>{t("All the days", "Tous les jours")}</h2>{out}'
+
+    def section(cards, depth):
+        return (f'<section class="section"><div class="container"><div class="tabs" role="tablist" aria-label="{t("Choose a region", "Choisir une région")}">{tabs}</div><p class="empty-state" data-news-empty hidden>{t("No recent news for this country. Older news is in the days below.", "Pas d’actualité récente pour ce pays. Les plus anciennes sont dans les jours ci-dessous.")}</p>{cards}{note}{archive(depth)}</div></section>')
+
+    # The page keeps the last seven days, one fold per day, plus the latest five stories of every country.
+    recent = days[:7]
+    shown = [it for it in items if it["date"] in recent]
+    older = [it for k in PAYS for it in [x for x in items if x["pays"] == k][:5] if it["date"] not in recent]
+    latest = "".join(f'<details class="news-day" data-news-day{" open" if k == 0 else ""}><summary>{date_en(d)} <span class="muted">· {plural(sum(1 for x in shown if x["date"] == d), "story", "actualité") if LANG == "fr" or sum(1 for x in shown if x["date"] == d) == 1 else str(sum(1 for x in shown if x["date"] == d)) + " stories"}</span></summary><div class="grid-2">{"".join(news_card(x) for x in shown if x["date"] == d)}</div></details>' for k, d in enumerate(recent))
+    if older:
+        latest += f'<div class="news-day" data-news-older hidden><h2>{t("Earlier", "Plus tôt")}</h2><div class="grid-2">{"".join(news_card(x) for x in sorted(older, key=lambda x: x["date"], reverse=True))}</div></div>'
     body = (hero_page([t("News", "Actualités")], t("The world, in context", "Le monde, en contexte"), t("The world, and your country.", "Le monde, et ton pays."),
                       t("Important stories from the newsletter, each dated and linked to its source. Choose a tab: “World” for international news, or your country. Your choice is remembered on this device.",
                         "Les grandes actualités de la newsletter, chacune datée et reliée à sa source. Choisis un onglet : « Monde » pour l’international, ou ton pays. Ton choix est retenu sur cet appareil."), 1)
-            + section(items, 1))
+            + section(latest, 1))
     write("news/index.html", page(f"{t('World and country news', 'Actualités du monde et par pays')} — {SITE}", body, 1, "news/", "news/"))
     for d in days:
         sel = [it for it in items if it["date"] == d]
         body = (f'<section class="page-hero"><div class="container"><div class="breadcrumb"><a href="../../index.html">{t("Home", "Accueil")}</a> / <a href="../index.html">{t("News", "Actualités")}</a> / {date_en(d)}</div>'
                 f'<span class="eyebrow">{t("News of the day", "Les actualités du jour")}</span><h1>{date_en(d)}</h1><p>{t("The stories of this edition, each linked to its source.", "Les actualités de cette édition, chacune reliée à sa source.")}</p></div></section>'
-                + section(sel, 2))
+                + section(f'<div class="grid-2">{"".join(news_card(it) for it in sel)}</div>', 2))
         write(f"news/{d}/index.html", page(f"{t('News', 'Actualités')} · {date_en(d)} — {SITE}", body, 2, f"news/{d}/", "news/"))
 
 
@@ -862,7 +938,7 @@ def build_about():
             + '<section class="section"><div class="container"><div class="pillars">'
             + f'<div class="pillar"><span class="pillar-number">01</span><h2>{t("A guided path", "Un parcours guidé")}</h2><p>{t("The content follows the Common European Framework of Reference (CEFR), from A1 to C1, and keeps the numbers of the lessons already sent.", "Le contenu suit le Cadre européen commun de référence (CECRL), de A1 à C1, et garde les numéros des leçons déjà envoyées.")}</p></div>'
             + f'<div class="pillar"><span class="pillar-number">02</span><h2>{t("Your language, your choice", "Ta langue, ton choix")}</h2><p>{t("This English version explains everything in English. The French version (FR button) explains the same lessons in French.", "Les explications sont en français, les exemples en anglais. Le bouton EN donne la version entièrement en anglais, pour l’immersion totale.")}</p></div>'
-            + f'<div class="pillar"><span class="pillar-number">03</span><h2>{t("Remember for the long term", "Retenir sur la durée")}</h2><p>{t("The review cards use active recall and a local difficulty score; scheduled reminders are not currently implemented.", "Les cartes utilisent le rappel actif et un score local de difficulté ; les rappels programmés ne sont pas encore implémentés.")}</p></div>'
+            + f'<div class="pillar"><span class="pillar-number">03</span><h2>{t("Remember for the long term", "Retenir sur la durée")}</h2><p>{t("The review cards come back after 3, 7 and 30 days: that is how a word stays in your memory.", "Les cartes de révision reviennent après 3, 7 et 30 jours : c’est ainsi qu’un mot reste en mémoire.")}</p></div>'
             + f'</div><div class="narrow lesson-content" style="margin-top:56px"><h2>{t("Our commitments", "Nos engagements")}</h2><ul>'
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
@@ -931,8 +1007,9 @@ def build_space():
             + stat("lessons", t("lessons finished", "leçons terminées"), len(NOTIONS))
             + stat("studios", t("Practice Studio activities", "activités des Ateliers"), n_studio)
             + stat("speak", t("Speak English units", "unités Speak English"), n_speak)
-            + stat("review", t("words with a review score", "mots avec un score de révision"))
-            + stat("review-hard", t("words to review first", "mots à revoir en priorité"))
+            + stat("exercises", t("exercise answers right", "réponses justes aux exercices"))
+            + stat("review", t("words learnt with the cards", "mots acquis avec les cartes"))
+            + stat("review-hard", t("words to review today", "mots à revoir aujourd’hui"))
             + stat("drafts", t("writing drafts saved", "brouillons d’écriture"))
             + '</div>'
             + f'<h2>{t("Progress by level", "Progression par niveau")}</h2><div class="space-levels">{"".join(levels)}</div>'
@@ -955,7 +1032,7 @@ def build_assets():
         write(f"assets/css/{f}", clean(remap((th / f).read_text(encoding="utf-8"))))
     write("assets/css/palette.css", (ROOT / "palette.css").read_text(encoding="utf-8"))
     write("assets/css/jg.css", (ROOT / "extra.css").read_text(encoding="utf-8"))
-    write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8"))
+    write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "practice.js").read_text(encoding="utf-8") + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8"))
     write("assets/js/account.js", (ROOT / "account.js").read_text(encoding="utf-8"))
     for img in sorted((ROOT / "brand").iterdir()):
         write(f"assets/img/{img.name}", img.read_bytes())
@@ -1012,6 +1089,8 @@ def main():
     build_language("en")
     build_legacy_redirects()
     print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
+    files = sum(1 for p in DOCS.rglob("*") if p.is_file())
+    assert files < 19500, f"{files} files in docs/: Cloudflare Pages (free plan) refuses more than 20,000"
     leftovers = [str(p) for p in DOCS.rglob("*") if p.suffix in (".css", ".js", ".html") and re.search(r"actu.?basics", p.read_text(encoding="utf-8"), re.I)]
     assert not leftovers, f"old brand name still in: {leftovers}"
 
