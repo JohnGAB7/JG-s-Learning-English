@@ -28,7 +28,7 @@ from studios import ACTIVITIES, validate_activities  # noqa: E402
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT.parent / "docs"
 # Public address of the "Grandir chaque jour" sign-up form; the sign-up block is shown only when it is set.
-NEWSLETTER_FORM = ""
+NEWSLETTER_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSfAcCZj0F3uXBQmFRVnf9lwqkfKmOMqKVgUzBlkwYft3cn1_Q/viewform"
 CONTACT = "jgsteam.official@gmail.com"  # project address created by JG (2026-11-16) for the channels and the site
 SITE = "JG's Learning English"
 LANG = "fr"
