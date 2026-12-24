@@ -73,10 +73,15 @@ Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, s
 - Chaque vidéo reste un brouillon tant que JG ne l'a pas validée. La publication est faite par JG.
 - Ordre : storyboards écrits par lots (section 9), relus par le compte principal, puis rendus ; les pilotes A1-001 et A2-041 sont validés par JG avant les autres rendus ; épisode 1 de « Sans tuteur » après les pilotes.
 
+- **Publication (JG, 15/12/2026, 19 h 11 et 19 h 13)** : plan et fiche de publication pour YouTube, TikTok, Instagram et Facebook dans `/mnt/project-files/videos-manga/PLAN-PUBLICATION.md` (copie : `plans/publication-videos-manga.md` du dépôt grandir-chaque-jour), mis à jour par Claude à chaque vidéo validée (calendrier, titres, descriptions, légendes, commentaire épinglé). On repart de zéro : rien de l'ancien format n'est considéré comme publié, A1-001 est la première vidéo de la chaîne. Rythme proposé : longue A2 le lundi et longue A1 le jeudi à 18 h (YouTube, Facebook), Short le lendemain à 18 h (YouTube Shorts, TikTok, Instagram, Facebook). La publication reste faite par JG.
+
+- **Deux leçons par jour et stock (JG, 20/12/2026, 8 h 16 ; DEC-115 d'Actu-Basics, valable pour toutes les vidéos et toutes les IA)** : les vidéos d'anglais passent à **deux par jour, une le matin et une le soir**, toute la semaine (le rythme d'une par jour venait d'un stock insuffisant). Règle générale : quand le stock suffit, la production de nouvelles vidéos s'arrête ; elle ne reprend que lorsque le stock de vidéos prêtes (rendues, non publiées) de la chaîne descend à **10**. Le 20/12, le stock d'anglais prêt (A1-006 à A1-010) est sous 10 : la production d'anglais continue. Avant de produire, compter le stock.
+
 ## 8. Coordination entre les comptes (JG, 14/12/2026)
 
 - Tout plan ou document rédigé par un compte est aussi enregistré en Markdown dans `plans/` du dépôt grandir-chaque-jour (les documents Claude d'un compte sont invisibles pour l'autre).
 - Toute décision de JG sur les vidéos est reportée ici, datée, et notée dans `REPRISE.md`.
+- Publication par le robot (JG, 19/12/2026) : les vidéos produites (longues, Shorts, sous-titres, textes de publication) sont transmises par dépôt au robot de publication d'Actu-Basics : branche de la session dans JohnGAB7/Actu-Basics, dossier `lot/` (`en-<id>.mp4.partNNN` en parts de 90 Mo, `en-<id>-short.mp4`, `.srt`). La coordination se fait sur l'issue #102 de ce dépôt et sur l'issue #88 d'Actu-Basics ; la file du robot (A1 d'abord, une vidéo par jour à 18 h) fait foi pour les dates.
 
 ## 9. Partage du travail entre les deux comptes (JG, 14/12/2026, 11 h 04 ; remplace le partage par niveau de 11 h)
 
