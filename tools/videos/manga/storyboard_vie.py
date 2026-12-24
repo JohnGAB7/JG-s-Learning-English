@@ -153,10 +153,45 @@ def build(block: str) -> list[dict]:
     return out
 
 
+def build_phrases(block: str) -> list[dict]:
+    """"Say it your way" (JG, 2026-12-24, 23:46): scenes and phrases to reuse, no grammar. One storyboard per
+    situation, plus an opening (00) and the end (last)."""
+    m = load(block)
+    b = m.BLOC
+    out = [storyboard(b, f"{b['id']}-00", b["titre"], [
+        {"type": "accroche", "decor": "", "lignes": [L(x) for x in m.INTRO],
+         "ecran": {"titre": b["titre"], "niveau": b["niveau"], "numero": b["numero"]}}], {})]
+    for n, s in enumerate(m.SITUATIONS, 1):
+        pages = [title_page(n, s["titre"], s["decor"]),
+                 {"type": "dialogue", "decor": s["decor"], "personnages": s["personnages"], "lignes": [L(x) for x in s["scene"]]}]
+        dit = [("marvette", "Make it yours. Here are the phrases from the scene, with other ideas.", "presente")]
+        for i, (pattern, versions) in enumerate(s["modeles"]):
+            dit.append(("john" if i % 2 == 0 else "marvette", versions, "explique"))
+        pages.append(table_page("MAKE IT YOURS", ["Phrase", "Examples"], s["modeles"], dit))
+        rep = [line("marvette", "Listen and repeat.", "ecoute")]
+        rep += [line(who, say, "neutre", pause=round(sbm.secs(say) + 1.5, 1)) for who, say, _ in s["scene"]]
+        pages.append({"type": "shadowing", "personnages": s["personnages"], "lignes": rep})
+        for k, (q, parts) in enumerate(s["a_toi"]):
+            full, a = q, " … ".join(parts)
+            for x in parts:
+                full = full.replace("___", x, 1)
+            ask = ([line("marvette", "Your turn. Say it about your own life.", "presente")] if k == 0 else []) + \
+                  [line("john", q.replace("___", "…"), "reflechi", pause=7)]
+            pages.append({"type": "a-toi", "consigne": "Say it about your own life.",
+                          "lignes": ask + [line("marvette", f"For example: {full}", "pouce")],
+                          "ecran": {"question": q, "reponse": a, "compte_a_rebours": 7}})
+        cast = {k: v for k, v in s["personnages"].items() if v}
+        out.append(storyboard(b, f"{b['id']}-{n:02d}", f"{b['titre']} · {s['titre']}", pages, cast))
+    end = sbm.end_page()
+    end["lignes"][0] = line("john", "Now it's your turn: write one of today's phrases about your own life in the comments. We read every comment.", "explique")
+    out.append(storyboard(b, f"{b['id']}-{len(m.SITUATIONS) + 1:02d}", b["titre"], [end], {}))
+    return out
+
+
 def main(args: list[str]) -> None:
     sbm.OUT.mkdir(exist_ok=True)
     for block in args or ["present"]:
-        sbs = build(block)
+        sbs = build_phrases(block) if block.startswith("phrases") else build(block)
         md = []
         for sb in sbs:
             (sbm.OUT / f"{sb['id']}.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
