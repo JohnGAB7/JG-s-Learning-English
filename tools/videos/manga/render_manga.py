@@ -492,12 +492,20 @@ def draw_content(im, d, page, t, lt, li, meta):
         if tab:
             heads, rows = tab["entetes"], tab["lignes"][:7]
             n = len(heads)
-            cw = (x1 - x0 - 100) / n
+            # column widths follow the longest text of each column (JG feedback 23/12: overlapping
+            # headers in A1-009, tiny text in A1-008 when one column holds long sentences)
+            wts = [max(12, min(40, max([len(str(heads[j]))] + [len(str(r[j])) for r in rows if j < len(r)]))) ** 0.8 for j in range(n)]
+            tw = x1 - x0 - 100
+            cws = [tw * w / sum(wts) for w in wts]
+            cxs = [x0 + 50 + sum(cws[:j]) for j in range(n)]
             yy = y0 + 160
-            for j, h in enumerate(heads):
-                d.text((x0 + 50 + j * cw, yy), h, font=font("sans_b", 30), fill=C["teal2"])
-            trace_path(d, [(x0 + 40, yy + 46), (x1 - 40, yy + 46)], (t - lt[0][0]) / 0.8, C["teal"], 4)
-            yy += 56
+            hl = [fit(str(h), "sans_b", 30, int(cws[j] - 16), 2) for j, h in enumerate(heads)]
+            hh = 46 if all(len(x[1]) < 2 for x in hl) else 76       # two-line headers push the rule down
+            for j, (fh, lh, sh) in enumerate(hl):
+                for k, txt in enumerate(lh):
+                    d.text((cxs[j], yy + k * int(sh * 1.05)), txt, font=fh, fill=C["teal2"])
+            trace_path(d, [(x0 + 40, yy + hh), (x1 - 40, yy + hh)], (t - lt[0][0]) / 0.8, C["teal"], 4)
+            yy += hh + 10
             span = max(1.0, lt[-1][1] - lt[0][0])
             for i, r in enumerate(rows):
                 ap = ease((t - lt[0][0] - i * span / (len(rows) + 1)) / 0.4)
@@ -507,11 +515,13 @@ def draw_content(im, d, page, t, lt, li, meta):
                     d.rectangle((x0 + 40, yy - 8, x1 - 40, yy + 66), fill=C["mint"])
                 for j, cell in enumerate(r):
                     col = C["ink"] if j != 1 else C["teal"]
-                    f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cw - 16), 2)
+                    if j >= n:
+                        break
+                    f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 34, int(cws[j] - 16), 2)
                     if len(ls) == 2:          # two lines: smaller so both fit in the row
-                        f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 28, int(cw - 16), 2)
+                        f, ls, fs = fit(str(cell), "sans_b" if j in (1, 2) else "sans", 28, int(cws[j] - 16), 2)
                     for k, txt in enumerate(ls):
-                        d.text((x0 + 50 + j * cw, yy - (10 if len(ls) == 2 else 0) + k * int(fs * 1.1) + (1 - ap) * 20), txt, font=f, fill=col)
+                        d.text((cxs[j], yy - (10 if len(ls) == 2 else 0) + k * int(fs * 1.1) + (1 - ap) * 20), txt, font=f, fill=col)
                 yy += 84
         else:
             cur = page["lignes"][li]
