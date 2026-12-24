@@ -1,0 +1,258 @@
+{
+ "id": "vie-present-08",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Sport and free time",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 116.0,
+ "personnages_secondaires": {
+  "Bruno": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 8. Sport and free time. Watching a football match.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 8 · SPORT AND FREE TIME"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Watching a football match",
+   "personnages": {
+    "john": "",
+    "Bruno": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Bruno",
+     "dit": "Do you like football?",
+     "pose": "neutre",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "I love watching it, but I don't play anymore. I go swimming twice a week.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Look! Number nine gets the ball, he passes to Leo, Leo shoots, and he scores!",
+     "pose": "neutre",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Goal! What a match! They're playing really well tonight.",
+     "pose": "rire",
+     "duree": 3.9
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Here comes the second half. Do you want a drink?",
+     "pose": "neutre",
+     "duree": 4.3
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I love watching it. Love or like plus the i-n-g form.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "I love watching it. Love / like + -ing."
+    },
+    {
+     "qui": "john",
+     "dit": "I go swimming twice a week. Habit, how often.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "He passes, Leo shoots, he scores! Sports commentary: fast actions.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "They're playing well tonight. Now, only tonight.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Here comes the second half. Here comes plus subject.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Here comes the second half. Here comes + subject."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I love watching it.",
+       "love / like + -ing"
+      ],
+      [
+       "I go swimming twice a week.",
+       "habit, how often"
+      ],
+      [
+       "He passes, Leo shoots, he scores!",
+       "sports commentary: fast actions"
+      ],
+      [
+       "They're playing well tonight.",
+       "now, only tonight"
+      ],
+      [
+       "Here comes the second half.",
+       "here comes + subject"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To talk about hobbies: I like, I love, I enjoy, plus the the i-n-g form form. I go swimming, I go running.",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "To talk about hobbies: I like, I love, I enjoy, plus the -ing form. I go swimming, I go running."
+    },
+    {
+     "qui": "john",
+     "dit": "And sports commentators use the present simple for quick, complete actions: he passes, he shoots, he scores!",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I like / love / enjoy swimming. Commentary: he passes, he shoots, he scores!",
+    "titre": "Hobbies and commentary",
+    "aide_fr": "Like, love, enjoy + -ing pour parler de ses goûts."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I like to swimming.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I like swimming.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Like plus the i-n-g form, or like plus to plus base verb, never to plus the i-n-g form.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Like + -ing, or like + to + base verb, never to + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I like to swimming.",
+    "juste": "I like swimming.",
+    "pourquoi": "Like + -ing, or like + to + base verb, never to + -ing.",
+    "aide_fr": "Like + -ing (ou like to swim), jamais « to swimming »."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "She … (go) running every Sunday.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “goes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ (go) running every Sunday.",
+    "reponse": "goes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look! They … (win)!",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are winning”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Look! They ___ (win)!",
+    "reponse": "are winning",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

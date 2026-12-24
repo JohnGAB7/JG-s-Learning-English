@@ -1,0 +1,294 @@
+{
+ "id": "vie-present-03",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · At work",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 140.0,
+ "personnages_secondaires": {
+  "Mrs Gagnon": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 3. At work. First day at the office.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 3 · AT WORK"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "First day at the office",
+   "personnages": {
+    "john": "",
+    "Mrs Gagnon": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "Welcome! So, what do you do exactly?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'm an analyst. I work with data and I write reports for the sales team.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "Great. And what are you working on at the moment?",
+     "pose": "neutre",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I'm preparing a big report on customer satisfaction this month.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "Perfect. The team meeting starts at nine every Monday. Does that suit you?",
+     "pose": "neutre",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Yes, it does. Monday mornings work for me.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "What do you do? Means What is your job?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "What do you do? = What is your job?."
+    },
+    {
+     "qui": "john",
+     "dit": "I work with data. Permanent situation.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "What are you working on? Project in progress.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'm preparing a report this month. Temporary, for a while.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The meeting starts at nine. Timetable, schedule.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "What do you do?",
+       "= What is your job?"
+      ],
+      [
+       "I work with data.",
+       "permanent situation"
+      ],
+      [
+       "What are you working on?",
+       "project in progress"
+      ],
+      [
+       "I'm preparing a report this month.",
+       "temporary, for a while"
+      ],
+      [
+       "The meeting starts at nine.",
+       "timetable, schedule"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What do you do? Asks about your job. What are you doing? Asks about this moment.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "What do you do? asks about your job. What are you doing? asks about this moment."
+    },
+    {
+     "qui": "john",
+     "dit": "For your permanent job, use the present simple. For a project or a situation that only lasts for a while, use the present continuous.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "What do you do? = your job. I work in sales. I'm working in Liège this month.",
+    "titre": "Permanent or temporary?",
+    "aide_fr": "« What do you do? » demande le métier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She doesn't works on Fridays.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She doesn't work on Fridays.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After does or doesn't, the verb has no s ending.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "After does or doesn't, the verb has no -s ending."
+    }
+   ],
+   "ecran": {
+    "faux": "She doesn't works on Fridays.",
+    "juste": "She doesn't work on Fridays.",
+    "pourquoi": "After does or doesn't, the verb has no -s ending.",
+    "aide_fr": "Après does / doesn't, le verbe est à la base verbale, sans -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What do you do? — I'm writing an email.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What do you do? — I'm an engineer.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "What do you do? Asks about your job.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "What do you do? asks about your job."
+    }
+   ],
+   "ecran": {
+    "faux": "What do you do? — I'm writing an email.",
+    "juste": "What do you do? — I'm an engineer.",
+    "pourquoi": "What do you do? asks about your job.",
+    "aide_fr": "« What do you do? » = quel est ton métier ?"
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer or complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer or complete.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I usually work in Brussels, but this month I … (work) in Liège.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am working”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I usually work in Brussels, but this month I ___ (work) in Liège.",
+    "reponse": "am working",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer or complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… she … (speak) Spanish at work?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Does … speak”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ she ___ (speak) Spanish at work?",
+    "reponse": "Does … speak",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

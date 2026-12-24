@@ -1,0 +1,296 @@
+{
+ "id": "vie-present-06",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Health",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 142.0,
+ "personnages_secondaires": {
+  "Doctor": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 6. Health. At the doctor's.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 6 · HEALTH"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the doctor's",
+   "personnages": {
+    "john": "",
+    "Doctor": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Doctor",
+     "dit": "Good morning. How are you feeling today?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Not great. I feel tired, and my back hurts.",
+     "pose": "gene",
+     "duree": 3.9
+    },
+    {
+     "qui": "Doctor",
+     "dit": "How long have you had this pain?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I've had it since Monday. And I've been coughing for three days.",
+     "pose": "gene",
+     "duree": 5.1
+    },
+    {
+     "qui": "Doctor",
+     "dit": "Do you smoke?",
+     "pose": "neutre",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "No, I don't. I never smoke.",
+     "pose": "explique",
+     "duree": 2.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "How are you feeling? Or I feel tired. Feel: both forms are fine.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "How are you feeling? / I feel tired. Feel: both forms are fine."
+    },
+    {
+     "qui": "john",
+     "dit": "My back hurts. Or My back is hurting. Hurt: both forms are fine.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "My back hurts. / My back is hurting. Hurt: both forms are fine."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I've had it since Monday. “Depuis”: present perfect.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I've had it since Monday. “depuis”: present perfect."
+    },
+    {
+     "qui": "john",
+     "dit": "I've been coughing for three days. “Depuis” plus action: perfect continuous.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "I've been coughing for three days. “depuis” + action: perfect continuous."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do you smoke? Habit.",
+     "pose": "explique",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "How are you feeling? / I feel tired.",
+       "feel: both forms are fine"
+      ],
+      [
+       "My back hurts. / My back is hurting.",
+       "hurt: both forms are fine"
+      ],
+      [
+       "I've had it since Monday.",
+       "“depuis”: present perfect"
+      ],
+      [
+       "I've been coughing for three days.",
+       "“depuis” + action: perfect continuous"
+      ],
+      [
+       "Do you smoke?",
+       "habit"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Here's the biggest trap for French speakers. When something started in the past and continues now, French uses the present with depuis. English uses the present perfect.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "I've had this pain since Monday. I've been coughing for three days. For with a duration, since with a starting point.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Depuis → present perfect: I've had this pain since Monday… for three days.",
+    "titre": "The “depuis” trap",
+    "aide_fr": "« Depuis » + présent = present perfect en anglais."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have this cough since Monday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've had this cough since Monday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Started in the past and still true: present perfect.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I have this cough since Monday.",
+    "juste": "I've had this cough since Monday.",
+    "pourquoi": "Started in the past and still true: present perfect.",
+    "aide_fr": "« Depuis » + présent → present perfect en anglais."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I live here for five years.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've lived here for five years.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a situation that continues up to now, use the present perfect.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "I live here for five years.",
+    "juste": "I've lived here for five years.",
+    "pourquoi": "For a situation that continues up to now, use the present perfect.",
+    "aide_fr": "Une situation qui dure jusqu'à maintenant : present perfect."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the present perfect.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the present perfect.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I have a fever. It started yesterday., so I … a fever since yesterday.",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "I have a fever. It started yesterday. → I … a fever since yesterday.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have had”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I have a fever. It started yesterday. → I ___ a fever since yesterday.",
+    "reponse": "have had",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the present perfect.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She is waiting. She started twenty minutes ago., so She … for twenty minutes.",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "She is waiting. She started twenty minutes ago. → She … for twenty minutes.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “has been waiting”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "She is waiting. She started twenty minutes ago. → She ___ for twenty minutes.",
+    "reponse": "has been waiting",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

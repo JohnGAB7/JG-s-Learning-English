@@ -1,0 +1,255 @@
+{
+ "id": "vie-present-07",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Food and cooking",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 119.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 7. Food and cooking. Cooking at home.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 7 · FOOD AND COOKING"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Cooking at home",
+   "personnages": {
+    "john": "",
+    "apprenante": ""
+   },
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First, you cut the onions. Then you add the tomatoes and you cook them for ten minutes.",
+     "pose": "montre",
+     "duree": 7.3
+    },
+    {
+     "qui": "apprenante",
+     "dit": "What are you doing now?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I'm tasting the sauce. Mmm, it tastes great!",
+     "pose": "rire",
+     "duree": 3.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "It smells amazing too. What's in it?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Garlic, ginger and a little chilli. Water boils at a hundred degrees, so wait for the bubbles before you add the rice.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "First, you cut the onions. Instructions, recipes.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'm tasting the sauce. Taste means action now.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I'm tasting the sauce. Taste = action now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It tastes great. Taste means quality: state.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "It tastes great. Taste = quality: state."
+    },
+    {
+     "qui": "john",
+     "dit": "It smells amazing. Smell means quality: state.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "It smells amazing. Smell = quality: state."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Water boils at 100 °C. General truth.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "First, you cut the onions.",
+       "instructions, recipes"
+      ],
+      [
+       "I'm tasting the sauce.",
+       "taste = action now"
+      ],
+      [
+       "It tastes great.",
+       "taste = quality: state"
+      ],
+      [
+       "It smells amazing.",
+       "smell = quality: state"
+      ],
+      [
+       "Water boils at 100 °C.",
+       "general truth"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Taste, smell and look describe a quality: it tastes great, it smells amazing. That's a state, so present simple.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "When you do it on purpose, it's an action: I'm tasting the sauce. And for what you see or hear by chance, use can: I can see the bubbles.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "It tastes good. (state) I'm tasting it. (action) I can see you.",
+    "titre": "Senses: state or action?",
+    "aide_fr": "Le goût, l'odeur : présent simple. Goûter, sentir : -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This soup is tasting good.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This soup tastes good.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Taste as a quality is a state verb.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "This soup is tasting good.",
+    "juste": "This soup tastes good.",
+    "pourquoi": "Taste as a quality is a state verb.",
+    "aide_fr": "Taste au sens « avoir un goût » : présent simple."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Mmm, this cake … (smell) wonderful!",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “smells”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Mmm, this cake ___ (smell) wonderful!",
+    "reponse": "smells",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't disturb him, he … (cook).",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is cooking”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Don't disturb him, he ___ (cook).",
+    "reponse": "is cooking",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

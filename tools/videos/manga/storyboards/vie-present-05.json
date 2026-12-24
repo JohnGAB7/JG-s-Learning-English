@@ -1,0 +1,280 @@
+{
+ "id": "vie-present-05",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Travel",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 127.0,
+ "personnages_secondaires": {
+  "Marc": "chauffeur-taxi-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 5. Travel. In a taxi, to the station.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 5 · TRAVEL"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a taxi, to the station",
+   "personnages": {
+    "apprenante": "",
+    "Marc": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marc",
+     "dit": "Where are you going today?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "To the station, please. My train leaves at six fifteen.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Marc",
+     "dit": "No problem. Are you going on holiday?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes! I'm flying to Montreal on Friday, and I'm visiting Toronto next week.",
+     "pose": "rire",
+     "duree": 5.6
+    },
+    {
+     "qui": "Marc",
+     "dit": "Lucky you! So, we go straight on, then we turn left at the lights, and the station is on the right.",
+     "pose": "neutre",
+     "duree": 9.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Perfect. Thank you!",
+     "pose": "pouce",
+     "duree": 1.3
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "My train leaves at 6:15. Timetable: present simple.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'm flying to Montreal on Friday. Arrangement: present continuous.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Where are you going? Now, on the way.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "We go straight on, then we turn left. Directions, steps.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "My train leaves at 6:15.",
+       "timetable: present simple"
+      ],
+      [
+       "I'm flying to Montreal on Friday.",
+       "arrangement: present continuous"
+      ],
+      [
+       "Where are you going?",
+       "now, on the way"
+      ],
+      [
+       "We go straight on, then we turn left.",
+       "directions, steps"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Timetables and official schedules use the present simple, even for the future: the train leaves at six fifteen tomorrow.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Personal arrangements, already organised, use the present continuous with a time: I'm flying to Montreal on Friday.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Timetable: the train leaves at 6:15. Arrangement: I'm flying on Friday.",
+    "titre": "The present for the future",
+    "aide_fr": "Horaire : présent simple. Rendez-vous fixé : présent continu."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The plane will leave at nine.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The plane leaves at nine.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A timetable uses the present simple.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The plane will leave at nine.",
+    "juste": "The plane leaves at nine.",
+    "pourquoi": "A timetable uses the present simple.",
+    "aide_fr": "Un horaire officiel se dit au présent simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I meet my friend tonight, it's organised.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm meeting my friend tonight.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A fixed arrangement uses the present continuous.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I meet my friend tonight, it's organised.",
+    "juste": "I'm meeting my friend tonight.",
+    "pourquoi": "A fixed arrangement uses the present continuous.",
+    "aide_fr": "Un rendez-vous fixé se dit au présent continu."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Timetable or arrangement?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Timetable or arrangement?",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "The museum … (open) at ten tomorrow.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “opens”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The museum ___ (open) at ten tomorrow.",
+    "reponse": "opens",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Timetable or arrangement?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We … (have) dinner with Leo on Saturday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are having”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "We ___ (have) dinner with Leo on Saturday.",
+    "reponse": "are having",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

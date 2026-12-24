@@ -1,0 +1,294 @@
+{
+ "id": "vie-present-04",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Shopping and money",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 133.0,
+ "personnages_secondaires": {
+  "Thomas": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 4. Shopping and money. In a clothes shop.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 4 · SHOPPING AND MONEY"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a clothes shop",
+   "personnages": {
+    "apprenante": "",
+    "Thomas": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Thomas",
+     "dit": "Hello! Can I help you?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes, please. I'm looking for a warm jacket.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "Thomas",
+     "dit": "This one is very popular. It costs ninety euros.",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "apprenante",
+     "dit": "It looks nice. How much does the blue one cost?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Thomas",
+     "dit": "Seventy. And we accept cards, of course.",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Great. I need it for my trip, so I'll take the blue one.",
+     "pose": "pouce",
+     "duree": 5.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm looking for a jacket. Action in progress.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "It costs ninety euros. Fact: price.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "How much does it cost? Question: does plus base verb.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "How much does it cost? Question: does + base verb."
+    },
+    {
+     "qui": "john",
+     "dit": "It looks nice. Look means seem: state verb.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "It looks nice. Look = seem: state verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I need it. Need: state verb.",
+     "pose": "explique",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'm looking for a jacket.",
+       "action in progress"
+      ],
+      [
+       "It costs ninety euros.",
+       "fact: price"
+      ],
+      [
+       "How much does it cost?",
+       "question: does + base verb"
+      ],
+      [
+       "It looks nice.",
+       "look = seem: state verb"
+      ],
+      [
+       "I need it.",
+       "need: state verb"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Questions need do or does: How much does it cost? Do you accept cards?",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Two exceptions. When who or what is the subject, there's no do: Who sells this? And in an indirect question, the order stays normal: Do you know how much it costs?",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "How much does it cost? Who sells this? (no do) Do you know how much it costs?",
+    "titre": "Questions in the present",
+    "aide_fr": "Do / does dans la question, sauf si who est le sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How much it costs?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How much does it cost?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A question in the present simple needs do or does.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "How much it costs?",
+    "juste": "How much does it cost?",
+    "pourquoi": "A question in the present simple needs do or does.",
+    "aide_fr": "Une question au présent simple a besoin de do / does."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you know where does the shop open?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Do you know when the shop opens?",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In an indirect question, no does, and normal word order.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "Do you know where does the shop open?",
+    "juste": "Do you know when the shop opens?",
+    "pourquoi": "In an indirect question, no does, and normal word order.",
+    "aide_fr": "Question indirecte : pas de does, ordre sujet + verbe."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Make the question.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Make the question.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "(the shoes or cost) How much?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "(the shoes / cost) How much …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “do the shoes cost”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "(the shoes / cost) How much ___?",
+    "reponse": "do the shoes cost",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Make the question.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(sell or bread) Who … here?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "(sell / bread) Who … here?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “sells bread”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "(sell / bread) Who ___ here?",
+    "reponse": "sells bread",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}
