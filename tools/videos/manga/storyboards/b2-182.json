@@ -1,0 +1,1218 @@
+{
+ "id": "b2-182",
+ "niveau": "B2",
+ "numero": 182,
+ "titre": "Few / a few, little / a little",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 586.0,
+ "personnages_secondaires": {
+  "Joséphine": "responsable-pied",
+  "Bram": "chauffeur-taxi-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Antwerp, Bram and his neighbour Joséphine are preparing the street party.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have few friends here, so I'm never bored.",
+     "pose": "inquiete",
+     "duree": 3.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Few or a few, little or a little.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Almost! Today's lesson: Few / a few, little / a little."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I have a few friends here, so I'm never bored.",
+     "pose": "pouce",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Few / a few, little / a little",
+    "niveau": "B2",
+    "numero": 182
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Question 1: can you count the noun? YES, so few or a few (friends, days). NO, so little or a little (time, money, hope). Question 2: is the message positive (“some”), so with A; or negative (“almost none”), so without A.",
+     "pose": "presente",
+     "duree": 17.6,
+     "ecrit": "Question 1: can you count the noun? YES → few / a few (friends, days). NO → little / a little (time, money, hope). Question 2: is the message positive (“some”) → with A; or negative (“almost none”) → without A."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Countable: a few ( plus ) or few (−) or fewer, uncountable: a little ( plus ) or little (−) or less.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Look at the board. countable: a few (+) / few (−) / fewer · uncountable: a little (+) / little (−) / less."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "countable: a few (+) / few (−) / fewer · uncountable: a little (+) / little (−) / less",
+    "titre": "Two questions are enough",
+    "aide_fr": "Deux questions suffisent"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A little money. Little money.",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "a little money. little money."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Idea",
+     "Countable (plural)",
+     "Uncountable"
+    ],
+    "lignes": [
+     [
+      "positive: some",
+      "a few friends",
+      "a little money"
+     ],
+     [
+      "negative: almost none",
+      "few friends",
+      "little money"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The real quantity can be the same! With three friends, an optimist says I have a few friends, a pessimist I have few friends. Few and little without an article are rather formal; in speech we prefer not many, not much or very few, very little.",
+     "pose": "explique",
+     "duree": 19.7
+    }
+   ],
+   "ecran": {
+    "titre": "Attitude, not quantity",
+    "tableau": {
+     "entetes": [
+      "Formal",
+      "Spoken"
+     ],
+     "lignes": [
+      [
+       "He has few enemies.",
+       "He doesn't have many enemies."
+      ],
+      [
+       "We have little time.",
+       "We don't have much time."
+      ],
+      [
+       "Few came.",
+       "Not many people came. / Hardly anyone came."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "FEWER is the comparative of few (countable plural); LESS is the comparative of little (uncountable). In speech many native speakers say “less people”, but fewer is expected in careful writing. Use less with measurements: less than ten kilometres, less than £20, less than two hours.",
+     "pose": "explique",
+     "duree": 19.3
+    }
+   ],
+   "ecran": {
+    "titre": "Fewer and less",
+    "tableau": {
+     "entetes": [
+      "Noun",
+      "Comparative",
+      "Superlative"
+     ],
+     "lignes": [
+      [
+       "cars, mistakes, visitors",
+       "fewer",
+       "the fewest"
+      ],
+      [
+       "traffic, noise, money",
+       "less",
+       "the least"
+      ],
+      [
+       "10 kilometres, two hours, £20",
+       "less than",
+       "—"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Careful: quite a few means MANY, not “rather few”. Only a few and just a little become limiting again.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Useful shades of meaning",
+    "tableau": {
+     "entetes": [
+      "Expression",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "quite a few people",
+       "a fairly large number"
+      ],
+      [
+       "only a few people",
+       "a small number, no more"
+      ],
+      [
+       "just a little sugar",
+       "a small amount"
+      ],
+      [
+       "hardly any money",
+       "almost no money"
+      ],
+      [
+       "a great deal of time",
+       "very much time (formal)"
+      ],
+      [
+       "every few days",
+       "once every two or three days"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Before the, these, my, them: (a) few OF, (a) little OF. These words can also replace a noun. And a little can modify an adjective or a comparative: a little tired, a little better.",
+     "pose": "explique",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "titre": "With of, alone, or before an adjective",
+    "tableau": {
+     "entetes": [
+      "Use",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "with of",
+       "A few of them stayed."
+      ],
+      [
+       "alone",
+       "“Any milk?” “Just a little.”"
+      ],
+      [
+       "before a comparative",
+       "I feel a little better."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have a few ideas. Would you like to hear them?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive: some ideas.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I have a few ideas. Would you like to hear them?",
+    "note": "Positive: some ideas."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Few people know this place.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Negative: almost nobody.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Few people know this place.",
+    "note": "Negative: almost nobody."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There is little hope of finding them alive.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uncountable and negative.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "There is little hope of finding them alive.",
+    "note": "Uncountable and negative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We've got a little time left, so let's have a coffee.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Enough time: positive.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We've got a little time left, so let's have a coffee.",
+    "note": "Enough time: positive."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We have very little time left, so hurry!",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not enough: negative.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We have very little time left, so hurry!",
+    "note": "Not enough: negative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Fewer students are choosing German this year.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Students: countable.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "students: countable."
+    }
+   ],
+   "ecran": {
+    "phrase": "Fewer students are choosing German this year.",
+    "note": "students: countable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Few: f plus you; do not confuse it with full.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "few /fjuː/: f + you; do not confuse it with full /fʊl/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "few /fjuː/: f + you; do not confuse it with full /fʊl/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a few, a is weak: listen carefully, because it changes everything.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "In a few, a is weak /ə/: listen carefully, because it changes everything."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Listen carefully.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In a few, a is weak /ə/: listen carefully, because it changes everything."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Quite a few: said in one go, with the stress on few.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "quite a few: said in one go /ˌkwaɪtə ˈfjuː/, with the stress on few."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "quite a few: said in one go /ˌkwaɪtə ˈfjuː/, with the stress on few."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Little: British; in American English the t sounds like a quick d.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "little: British /ˈlɪtl/; in American English the t sounds like a quick d."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "little: British /ˈlɪtl/; in American English the t sounds like a quick d."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Few. Few shops open on Sunday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "few. Few shops open on Sunday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Few means not many.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "few means not many."
+    }
+   ],
+   "ecran": {
+    "mot": "few",
+    "exemple": "Few shops open on Sunday.",
+    "sens": "not many"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A few. I'll be back in a few minutes.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "a few. I'll be back in a few minutes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A few means some, a small number.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "a few means some, a small number."
+    }
+   ],
+   "ecran": {
+    "mot": "a few",
+    "exemple": "I'll be back in a few minutes.",
+    "sens": "some, a small number"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Little. There's little chance of rain.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "little. There's little chance of rain."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Little means not much.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "little means not much."
+    }
+   ],
+   "ecran": {
+    "mot": "little",
+    "exemple": "There's little chance of rain.",
+    "sens": "not much"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A little. Add a little salt.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "a little. Add a little salt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A little means some, a small amount.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "a little means some, a small amount."
+    }
+   ],
+   "ecran": {
+    "mot": "a little",
+    "exemple": "Add a little salt.",
+    "sens": "some, a small amount"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quite a few. Quite a few guests were late.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "quite a few. Quite a few guests were late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quite a few means a fairly large number.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "quite a few means a fairly large number."
+    }
+   ],
+   "ecran": {
+    "mot": "quite a few",
+    "exemple": "Quite a few guests were late.",
+    "sens": "a fairly large number"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hardly any. There's hardly any bread.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "hardly any. There's hardly any bread."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hardly any means almost no.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hardly any means almost no."
+    }
+   ],
+   "ecran": {
+    "mot": "hardly any",
+    "exemple": "There's hardly any bread.",
+    "sens": "almost no"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A great deal of. It takes a great deal of effort.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "a great deal of. It takes a great deal of effort."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A great deal of means very much.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "a great deal of means very much."
+    }
+   ],
+   "ecran": {
+    "mot": "a great deal of",
+    "exemple": "It takes a great deal of effort.",
+    "sens": "very much"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fewer. Fewer people smoke now.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "fewer. Fewer people smoke now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fewer means a smaller number of.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "fewer means a smaller number of."
+    }
+   ],
+   "ecran": {
+    "mot": "fewer",
+    "exemple": "Fewer people smoke now.",
+    "sens": "a smaller number of"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plenty of. We've got plenty of time.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "plenty of. We've got plenty of time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plenty of means more than enough.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "plenty of means more than enough."
+    }
+   ],
+   "ecran": {
+    "mot": "plenty of",
+    "exemple": "We've got plenty of time.",
+    "sens": "more than enough"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Scarce. Water is scarce here.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "scarce. Water is scarce here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Scarce means not enough to meet the need.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "scarce means not enough to meet the need."
+    }
+   ],
+   "ecran": {
+    "mot": "scarce",
+    "exemple": "Water is scarce here.",
+    "sens": "not enough to meet the need"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have few friends here, so I'm never bored.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have a few friends here, so I'm never bored.",
+     "pose": "montre",
+     "duree": 5.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive meaning: a few.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I have few friends here, so I'm never bored.",
+    "juste": "I have a few friends here, so I'm never bored.",
+    "pourquoi": "Positive meaning: a few.",
+    "aide_fr": "Sens positif : a few."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There is few milk left.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There is little milk left. Or There isn't much milk left.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: There is little milk left. / There isn't much milk left.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Milk is uncountable.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "There is few milk left.",
+    "juste": "There is little milk left. / There isn't much milk left.",
+    "pourquoi": "Milk is uncountable.",
+    "aide_fr": "Milk est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Give me a few time.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Give me a little time.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Time is uncountable here.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Give me a few time.",
+    "juste": "Give me a little time.",
+    "pourquoi": "Time is uncountable here.",
+    "aide_fr": "Time (la durée) est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I make less mistakes now.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I make fewer mistakes now.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careful English: fewer plus plural.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Careful English: fewer + plural."
+    }
+   ],
+   "ecran": {
+    "faux": "I make less mistakes now.",
+    "juste": "I make fewer mistakes now.",
+    "pourquoi": "Careful English: fewer + plural.",
+    "aide_fr": "Écrit soigné : fewer + pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Few of people came.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Few people came. Or Few of the people came.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: Few people came. / Few of the people came.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Of only before the, my, them…",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Few of people came.",
+    "juste": "Few people came. / Few of the people came.",
+    "pourquoi": "Of only before the, my, them…",
+    "aide_fr": "Of seulement devant the, my, them…"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Antwerp, Bram and his neighbour Joséphine are preparing the street party.",
+   "personnages": {
+    "Joséphine": "responsable-pied",
+    "Bram": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Joséphine",
+     "dit": "How many people have replied so far?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "how many + countable."
+    },
+    {
+     "qui": "Bram",
+     "dit": "Quite a few, actually: forty-three!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "quite a few = many."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Great! And how much money is left?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "how much + uncountable."
+    },
+    {
+     "qui": "Bram",
+     "dit": "Very little, I'm afraid. We spent a great deal on the tents.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "little without a: negative."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Then we'll need fewer drinks and a little imagination.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "fewer + plural; a little + uncountable."
+    },
+    {
+     "qui": "Bram",
+     "dit": "A few neighbours have offered to cook.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "a few: positive."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Perfect. Few parties are as good as the ones where everyone cooks.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "few: rare."
+    },
+    {
+     "qui": "Bram",
+     "dit": "Let's just hope there's less rain than last year!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "less + uncountable."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Joséphine": "responsable-pied",
+    "Bram": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "How many people have replied so far?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Bram",
+     "dit": "Quite a few, actually: forty-three!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Great! And how much money is left?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Bram",
+     "dit": "Very little, I'm afraid. We spent a great deal on the tents.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the noun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose according to the noun.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "(a few or a little) coins",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "(a few / a little) coins",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a few”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "(a few / a little) coins",
+    "reponse": "a few",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(a few or a little) patience",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "(a few / a little) patience",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a little”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "(a few / a little) patience",
+    "reponse": "a little",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the noun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(few or little) information",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "(few / little) information",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “little”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(few / little) information",
+    "reponse": "little",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with few, a few, little or a little.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with few, a few, little or a little.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "He's lonely: he has … friends.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “few”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He's lonely: he has ___ friends.",
+    "reponse": "few",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with few, a few, little or a little.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't worry, we still have … time.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a little”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Don't worry, we still have ___ time.",
+    "reponse": "a little",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with few, a few, little or a little.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The exam was terrible: … students passed.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “few”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The exam was terrible: ___ students passed.",
+    "reponse": "few",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Countable: few; uncountable: little.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a means positive (“some”); without a means negative (“almost none”).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "With a = positive (“some”); without a = negative (“almost none”)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fewer plus plural; less plus uncountable or measurement.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Fewer + plural; less + uncountable or measurement."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quite a few means many!",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Quite a few = many!"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Countable: few; uncountable: little.",
+     "With a = positive (“some”); without a = negative (“almost none”).",
+     "Fewer + plural; less + uncountable or measurement.",
+     "Quite a few = many!"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-182/"
+}

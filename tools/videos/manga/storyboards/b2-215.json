@@ -1,0 +1,1219 @@
+{
+ "id": "b2-215",
+ "niveau": "B2",
+ "numero": 215,
+ "titre": "Sentence stress and emphasis",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 544.0,
+ "personnages_secondaires": {
+  "Craig": "etudiant-pied",
+  "Marguerite": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Nice, Marguerite orders chairs by phone; Craig takes the order in Leeds.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I CAN come. (neutral statement)",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Sentence stress and emphasis.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I can COME.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Sentence stress and emphasis",
+    "niveau": "B2",
+    "numero": 215
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Words that carry meaning (nouns, verbs, adjectives, adverbs, negatives, question words) are stressed. Small words (articles, prepositions, auxiliaries, pronouns) are reduced. English keeps time on the strong words.",
+     "pose": "presente",
+     "duree": 12.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Content word means strong, grammar word means weak, main stress means last content word, unless it is known or there is contrast.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. content word = strong · grammar word = weak · main stress = last content word, unless it is known or there is contrast."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "content word = strong · grammar word = weak · main stress = last content word, unless it is known or there is contrast",
+    "titre": "Strong words, weak words",
+    "aide_fr": "Mots pleins, mots faibles"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "GOing, SHOP. SPEAK, GREEK (can means ). CAN'T, SPEAK, GREEK. WHAT, WANT, DINner.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "GOing, SHOP. SPEAK, GREEK (can = /kən/). CAN'T, SPEAK, GREEK. WHAT, WANT, DINner."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Sentence",
+     "Stressed words"
+    ],
+    "lignes": [
+     [
+      "I'm going to the shop.",
+      "GOing, SHOP"
+     ],
+     [
+      "She can speak Greek.",
+      "SPEAK, GREEK (can = /kən/)"
+     ],
+     [
+      "She can't speak Greek.",
+      "CAN'T, SPEAK, GREEK"
+     ],
+     [
+      "What do you want for dinner?",
+      "WHAT, WANT, DINner"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a neutral sentence one word is stronger than the others: usually the last content word. That is where the voice changes pitch.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Main stress at the end",
+    "tableau": {
+     "entetes": [
+      "Neutral sentence",
+      "Main stress"
+     ],
+     "lignes": [
+      [
+       "We're having dinner with Paul.",
+       "PAUL"
+      ],
+      [
+       "I've lost my keys.",
+       "KEYS"
+      ],
+      [
+       "He works in a hospital.",
+       "HOSpital"
+      ],
+      [
+       "I'll call you tomorrow.",
+       "toMORrow"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When a word has already been said, it loses its stress, which moves to the new word. That is why an answer rarely stresses what was in the question.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "New information",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Answer"
+     ],
+     "lignes": [
+      [
+       "Do you want a red pen?",
+       "No, a BLUE pen."
+      ],
+      [
+       "Is he a teacher?",
+       "He's a MUsic teacher."
+      ],
+      [
+       "Who ate the cake?",
+       "JANE ate it."
+      ],
+      [
+       "Did she phone you?",
+       "No, I phoned HER."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Where some languages add words, English can simply stress a word. The stress says “this, not something else”.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Correcting and contrasting",
+    "tableau": {
+     "entetes": [
+      "Stress on",
+      "Hidden meaning"
+     ],
+     "lignes": [
+      [
+       "I didn't say he stole it.",
+       "someone else said it"
+      ],
+      [
+       "I didn't SAY he stole it.",
+       "I only thought or suggested it"
+      ],
+      [
+       "I didn't say HE stole it.",
+       "it was another person"
+      ],
+      [
+       "I didn't say he STOLE it.",
+       "perhaps he borrowed it"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For stronger emphasis, combine stress with do, a cleft sentence or an adverb.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Stress and grammar",
+    "tableau": {
+     "entetes": [
+      "Device",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "do / does / did",
+       "I DO like it!"
+      ],
+      [
+       "full auxiliary",
+       "We HAVE paid!"
+      ],
+      [
+       "it is… who / that",
+       "It was ANna who called."
+      ],
+      [
+       "what… is",
+       "What I NEED is a holiday."
+      ],
+      [
+       "adverb",
+       "I'm SO tired. / It's MUCH better."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "CATS chase MICE. Or The CATS have been CHAsing the MICE.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "CATS chase MICE. / The CATS have been CHAsing the MICE."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same number of beats, almost the same length.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "CATS chase MICE. / The CATS have been CHAsing the MICE.",
+    "note": "Same number of beats, almost the same length."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She can SWIM, but she CAN'T DIVE.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Can is weak, can't is strong.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "can is weak, can't is strong."
+    }
+   ],
+   "ecran": {
+    "phrase": "She can SWIM, but she CAN'T DIVE.",
+    "note": "can is weak, can't is strong."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've left my phone at HOME.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neutral: the last content word.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I've left my phone at HOME.",
+    "note": "Neutral: the last content word."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Do you like coffee?” “I LOVE coffee.”",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Coffee is old information, so no stress.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "coffee is old information, so no stress."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Do you like coffee?” “I LOVE coffee.”",
+    "note": "coffee is old information, so no stress."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A: I've got a new bike. B: What KIND of bike?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bike is known; kind is new.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "bike is known; kind is new."
+    }
+   ],
+   "ecran": {
+    "phrase": "A: I've got a new bike. B: What KIND of bike?",
+    "note": "bike is known; kind is new."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The meeting's on TUESday, not THURSday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Two contrasting stresses.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The meeting's on TUESday, not THURSday.",
+    "note": "Two contrasting stresses."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Exaggerate first: clap on the stressed words, then keep only the voice.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Exaggerate first: clap on the stressed words, then keep only the voice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A stressed syllable is longer, higher and clearer, not only louder.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A stressed syllable is longer, higher and clearer, not only louder."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Weak vowels often become: a cup of tea.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "Weak vowels often become /ə/: a cup of tea /ə ˈkʌp əv ˈtiː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Weak vowels often become /ə/: a cup of tea /ə ˈkʌp əv ˈtiː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can, can't: if you stress can, people hear can't!",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "can /kən/, can't /kɑːnt/: if you stress can, people hear can't!"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: People hear can't!",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "Your turn. Repeat after me: People hear can't!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "can /kən/, can't /kɑːnt/: if you stress can, people hear can't!"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stress. Put the stress on the first word.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "stress. Put the stress on the first word."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stress means extra force on a syllable or word.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "stress means extra force on a syllable or word."
+    }
+   ],
+   "ecran": {
+    "mot": "stress",
+    "exemple": "Put the stress on the first word.",
+    "sens": "extra force on a syllable or word"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Emphasis. He spoke with great emphasis.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "emphasis. He spoke with great emphasis."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Emphasis means special importance given to something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "emphasis means special importance given to something."
+    }
+   ],
+   "ecran": {
+    "mot": "emphasis",
+    "exemple": "He spoke with great emphasis.",
+    "sens": "special importance given to something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pitch. Her pitch goes up.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "pitch. Her pitch goes up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pitch means how high or low a sound is.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "pitch means how high or low a sound is."
+    }
+   ],
+   "ecran": {
+    "mot": "pitch",
+    "exemple": "Her pitch goes up.",
+    "sens": "how high or low a sound is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Syllable. “Table” has two syllables.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "syllable. “Table” has two syllables."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Syllable means a part of a word with one vowel sound.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "syllable means a part of a word with one vowel sound."
+    }
+   ],
+   "ecran": {
+    "mot": "syllable",
+    "exemple": "“Table” has two syllables.",
+    "sens": "a part of a word with one vowel sound"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weak form. “To” has a weak form.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "weak form. “To” has a weak form."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weak form means the unstressed pronunciation of a word.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "weak form means the unstressed pronunciation of a word."
+    }
+   ],
+   "ecran": {
+    "mot": "weak form",
+    "exemple": "“To” has a weak form.",
+    "sens": "the unstressed pronunciation of a word"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Contrast. Stress shows contrast.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "contrast. Stress shows contrast."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Contrast means a clear difference.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "contrast means a clear difference."
+    }
+   ],
+   "ecran": {
+    "mot": "contrast",
+    "exemple": "Stress shows contrast.",
+    "sens": "a clear difference"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stand out. The key word stands out.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stand out. The key word stands out."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stand out means to be easy to notice.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "stand out means to be easy to notice."
+    }
+   ],
+   "ecran": {
+    "mot": "stand out",
+    "exemple": "The key word stands out.",
+    "sens": "to be easy to notice"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Read back. Read the number back, please.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "read back. Read the number back, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Read back means to repeat aloud what was written.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "read back means to repeat aloud what was written."
+    }
+   ],
+   "ecran": {
+    "mot": "read back",
+    "exemple": "Read the number back, please.",
+    "sens": "to repeat aloud what was written"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Beat. English has a strong beat.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "beat. English has a strong beat."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Beat means a regular rhythm.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "beat means a regular rhythm."
+    }
+   ],
+   "ecran": {
+    "mot": "beat",
+    "exemple": "English has a strong beat.",
+    "sens": "a regular rhythm"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hint. She gave me a hint.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "hint. She gave me a hint."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hint means an indirect suggestion.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hint means an indirect suggestion."
+    }
+   ],
+   "ecran": {
+    "mot": "hint",
+    "exemple": "She gave me a hint.",
+    "sens": "an indirect suggestion"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I CAN come. (neutral statement)",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I can COME.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Strong can suggests a correction or contrast.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I CAN come. (neutral statement)",
+    "juste": "I can COME.",
+    "pourquoi": "Strong can suggests a correction or contrast.",
+    "aide_fr": "Can fort suggère une correction ou un contraste."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“Red pen or blue pen?” “A blue PEN.”",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “Red pen or blue pen?” “A BLUE pen.”.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The new information is blue.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "“Red pen or blue pen?” “A blue PEN.”",
+    "juste": "“Red pen or blue pen?” “A BLUE pen.”",
+    "pourquoi": "The new information is blue.",
+    "aide_fr": "L'information nouvelle est blue."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Stressing every word: I – WANT – TO – GO – HOME.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want to go HOME.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "If you stress everything, nothing stands out.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Stressing every word: I – WANT – TO – GO – HOME.",
+    "juste": "I want to go HOME.",
+    "pourquoi": "If you stress everything, nothing stands out.",
+    "aide_fr": "Tout accentuer, c'est ne rien mettre en valeur."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It is me who have called.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was ME who called. Or I called.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: It was ME who called. / I called.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cleft: was, then a past verb; or simply stress I.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "It is me who have called.",
+    "juste": "It was ME who called. / I called.",
+    "pourquoi": "Cleft: was, then a past verb; or simply stress I.",
+    "aide_fr": "Clivée : was, puis verbe au passé ; ou simplement accentuer I."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I do likes it.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I DO like it.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After do, the base form.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I do likes it.",
+    "juste": "I DO like it.",
+    "pourquoi": "After do, the base form.",
+    "aide_fr": "Après do, base verbale."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Nice, Marguerite orders chairs by phone; Craig takes the order in Leeds.",
+   "personnages": {
+    "Craig": "etudiant-pied",
+    "Marguerite": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Craig",
+     "dit": "So that's thirty black chairs.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Neutral reading back."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "No, thirTEEN black chairs.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Correcting the number."
+    },
+    {
+     "qui": "Craig",
+     "dit": "Sorry! Thirteen black TABLES…",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Another mistake."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "Not tables, CHAIRS!",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Stress on the corrected word."
+    },
+    {
+     "qui": "Craig",
+     "dit": "Of course. And you'd like them on Monday?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Checking."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "BY Monday. I need them for a wedding on Sunday the NINTH.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Even a preposition can be stressed for contrast."
+    },
+    {
+     "qui": "Craig",
+     "dit": "I DO apologise. It's a very bad line.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "do for emphasis."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "Don't worry. Could you read the WHOLE order back to me?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "An excellent idea."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Craig": "etudiant-pied",
+    "Marguerite": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Craig",
+     "dit": "So that's thirty black chairs.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "No, thirTEEN black chairs.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Craig",
+     "dit": "Sorry! Thirteen black TABLES…",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "Not tables, CHAIRS!",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Neutral sentence: write the most stressed word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Neutral sentence: write the most stressed word.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I've bought some bread.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “bread”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've bought some bread.",
+    "reponse": "bread",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Neutral sentence: write the most stressed word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They live in Canada.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Canada”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They live in Canada.",
+    "reponse": "Canada",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Neutral sentence: write the most stressed word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're waiting for a taxi.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “taxi”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We're waiting for a taxi.",
+    "reponse": "taxi",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which word in the answer is stressed?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Which word in the answer is stressed?",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "“Is that your car?” “No, it's my brother's car.”",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “brother's”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Is that your car?” “No, it's my brother's car.”",
+    "reponse": "brother's",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which word in the answer is stressed?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Did you buy two tickets?” “No, three tickets.”",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “three”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Did you buy two tickets?” “No, three tickets.”",
+    "reponse": "three",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which word in the answer is stressed?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Who made this soup?” “I made it.”",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Who made this soup?” “I made it.”",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Strong content words, weak little words.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neutral sentence: stress the last content word.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Known information: no stress.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move the stress to correct: TUESday, not THURSday.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Strong content words, weak little words.",
+     "Neutral sentence: stress the last content word.",
+     "Known information: no stress.",
+     "Move the stress to correct: TUESday, not THURSday."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-215/"
+}

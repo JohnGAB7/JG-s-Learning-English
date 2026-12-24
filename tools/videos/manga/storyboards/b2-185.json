@@ -1,0 +1,1229 @@
+{
+ "id": "b2-185",
+ "niveau": "B2",
+ "numero": 185,
+ "titre": "Impersonal structures (It is said, There seems to be)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 591.0,
+ "personnages_secondaires": {
+  "Marius": "etudiant-pied",
+  "Isobel": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Lausanne, Marius, an intern, reviews a press release with the editor, Isobel.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "In France, one eats late. (in conversation)",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Impersonal structures (It is said, There seems to be).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: In France, people eat late. Or In France, they eat late.",
+     "pose": "pouce",
+     "duree": 9.4,
+     "ecrit": "By the end of this video, you can say it right: In France, people eat late. / In France, they eat late."
+    }
+   ],
+   "ecran": {
+    "titre": "Impersonal structures (It is said, There seems to be)",
+    "niveau": "B2",
+    "numero": 185
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "YOU means everyone, including me (general truth, instructions). THEY or PEOPLE means others, the authorities, not me. WE means us, the people of my country or group.",
+     "pose": "presente",
+     "duree": 11.6,
+     "ecrit": "YOU = everyone, including me (general truth, instructions). THEY / PEOPLE = others, the authorities, not me. WE = us, the people of my country or group."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Conversation: you or they or people, neutral: passive, report, press: it is thought that… or he is thought to…, very formal: one.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Look at the board. conversation: you / they / people · neutral: passive · report, press: it is thought that… / he is thought to… · very formal: one."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "conversation: you / they / people · neutral: passive · report, press: it is thought that… / he is thought to… · very formal: one",
+    "titre": "You, they, people, we",
+    "aide_fr": "You, they, people, we"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Everyone. The authorities. Others in general. Us, the Irish. An unknown person.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "everyone. the authorities. others in general. us, the Irish. an unknown person."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Sentence",
+     "Who?"
+    ],
+    "lignes": [
+     [
+      "You can't smoke in here.",
+      "everyone"
+     ],
+     [
+      "They're building a new bridge.",
+      "the authorities"
+     ],
+     [
+      "People say he's rich.",
+      "others in general"
+     ],
+     [
+      "We drink a lot of tea in Ireland.",
+      "us, the Irish"
+     ],
+     [
+      "Someone has parked in my space.",
+      "an unknown person"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "ONE exists as a general pronoun, but it sounds stiff in conversation. You will read it in essays; in speech, prefer you. Possessive: one's.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "One: formal and rare",
+    "tableau": {
+     "entetes": [
+      "Formal",
+      "Everyday"
+     ],
+     "lignes": [
+      [
+       "One should think before one speaks.",
+       "You should think before you speak."
+      ],
+      [
+       "One must do one's duty.",
+       "You have to do your duty."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the person who acts is unimportant, unknown or best left unsaid, English chooses the passive.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The passive",
+    "tableau": {
+     "entetes": [
+      "Active",
+      "Passive"
+     ],
+     "lignes": [
+      [
+       "They speak English here.",
+       "English is spoken here."
+      ],
+      [
+       "Someone has stolen my bike.",
+       "My bike has been stolen."
+      ],
+      [
+       "They told us to wait.",
+       "We were told to wait."
+      ],
+      [
+       "They offered me a job.",
+       "I was offered a job."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To report an opinion without taking responsibility for it, the press and reports use two patterns, with say, think, believe, expect, report, know, estimate.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "It is said that / he is said to",
+    "tableau": {
+     "entetes": [
+      "It + passive + that",
+      "Subject + passive + to"
+     ],
+     "lignes": [
+      [
+       "It is said that he lives abroad.",
+       "He is said to live abroad."
+      ],
+      [
+       "It is thought that she left in May.",
+       "She is thought to have left in May."
+      ],
+      [
+       "It is expected that prices will rise.",
+       "Prices are expected to rise."
+      ],
+      [
+       "It is estimated that 300 people were present.",
+       "300 people are estimated to have been present."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On a sign, in rules or in a report, several patterns avoid you.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Too many passives hide who is responsible. In an honest report, say who did what when it matters.",
+     "pose": "reflechi",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Neutral rules and instructions",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "it is + adj. + to",
+       "It is forbidden to feed the animals."
+      ],
+      [
+       "noun + be required / requested to",
+       "Visitors are requested to wear a badge."
+      ],
+      [
+       "noun + must be + participle",
+       "Bags must be left at reception."
+      ],
+      [
+       "there is no + -ing",
+       "There is no going back."
+      ],
+      [
+       "need + -ing",
+       "The roof needs repairing."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You never know.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "You means everyone.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "you = everyone."
+    }
+   ],
+   "ecran": {
+    "phrase": "You never know.",
+    "note": "you = everyone."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They've raised taxes again.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "They means the government.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "they = the government."
+    }
+   ],
+   "ecran": {
+    "phrase": "They've raised taxes again.",
+    "note": "they = the government."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One cannot help admiring her.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Literary or formal.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "One cannot help admiring her.",
+    "note": "Literary or formal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We were given an hour to finish.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "The person becomes the subject.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "We were given an hour to finish.",
+    "note": "The person becomes the subject."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mistakes were made.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A famous way of hiding who made them!",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Mistakes were made.",
+    "note": "A famous way of hiding who made them!"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The painting is believed to be a fake.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Subject plus is believed plus to.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Subject + is believed + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "The painting is believed to be a fake.",
+    "note": "Subject + is believed + to."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "General you is weak: ⟦jə⟧: You never know.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "General you is weak: /jə/: You never know /jə ˈnevə ˈnəʊ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: You never know.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "General you is weak: /jə/: You never know /jə ˈnevə ˈnəʊ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Said rhymes with bed.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "said /sed/ rhymes with bed."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "said /sed/ rhymes with bed."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In is said to, only said is stressed: he's SAID to be RICH.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In is said to, only said is stressed: he's SAID to be RICH."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To have been: have is reduced.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "to have been /tə əv ˈbiːn/: have is reduced."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Have is reduced.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "to have been /tə əv ˈbiːn/: have is reduced."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be said to. He is said to be very rich.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "be said to. He is said to be very rich."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be said to means people say that someone is something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "be said to means people say that someone is something."
+    }
+   ],
+   "ecran": {
+    "mot": "be said to",
+    "exemple": "He is said to be very rich.",
+    "sens": "people say that someone is something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be thought to. It's thought to be lost.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "be thought to. It's thought to be lost."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be thought to means people think that.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "be thought to means people think that."
+    }
+   ],
+   "ecran": {
+    "mot": "be thought to",
+    "exemple": "It's thought to be lost.",
+    "sens": "people think that"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be expected to. Rain is expected to continue.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "be expected to. Rain is expected to continue."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be expected to means people think it will happen.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "be expected to means people think it will happen."
+    }
+   ],
+   "ecran": {
+    "mot": "be expected to",
+    "exemple": "Rain is expected to continue.",
+    "sens": "people think it will happen"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Estimate. It is estimated that 40 people came.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "estimate. It is estimated that 40 people came."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Estimate means to guess a number carefully.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "estimate means to guess a number carefully."
+    }
+   ],
+   "ecran": {
+    "mot": "estimate",
+    "exemple": "It is estimated that 40 people came.",
+    "sens": "to guess a number carefully"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Required. Visitors are required to sign in.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "required. Visitors are required to sign in."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Required means made to do something by a rule.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "required means made to do something by a rule."
+    }
+   ],
+   "ecran": {
+    "mot": "required",
+    "exemple": "Visitors are required to sign in.",
+    "sens": "made to do something by a rule"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be advised to. You are advised to book early.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "be advised to. You are advised to book early."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be advised to means it is recommended.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "be advised to means it is recommended."
+    }
+   ],
+   "ecran": {
+    "mot": "be advised to",
+    "exemple": "You are advised to book early.",
+    "sens": "it is recommended"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One's. It's hard to change one's habits.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "one's. It's hard to change one's habits."
+    },
+    {
+     "qui": "marvette",
+     "dit": "One's means belonging to people in general (formal).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "one's means belonging to people in general (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "one's",
+    "exemple": "It's hard to change one's habits.",
+    "sens": "belonging to people in general (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Press release. They sent a press release.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "press release. They sent a press release."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Press release means an official statement for journalists.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "press release means an official statement for journalists."
+    }
+   ],
+   "ecran": {
+    "mot": "press release",
+    "exemple": "They sent a press release.",
+    "sens": "an official statement for journalists"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fake. The document is a fake.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "fake. The document is a fake."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fake means a copy made to deceive.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "fake means a copy made to deceive."
+    }
+   ],
+   "ecran": {
+    "mot": "fake",
+    "exemple": "The document is a fake.",
+    "sens": "a copy made to deceive"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Resign. The minister has resigned.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "resign. The minister has resigned."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Resign means to leave your job by choice.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "resign means to leave your job by choice."
+    }
+   ],
+   "ecran": {
+    "mot": "resign",
+    "exemple": "The minister has resigned.",
+    "sens": "to leave your job by choice"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In France, one eats late. (in conversation)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In France, people eat late. Or In France, they eat late.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: In France, people eat late. / In France, they eat late.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "One is too formal in conversation.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "In France, one eats late. (in conversation)",
+    "juste": "In France, people eat late. / In France, they eat late.",
+    "pourquoi": "One is too formal in conversation.",
+    "aide_fr": "One est trop formel dans la conversation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It is said me that…",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I am told that… or I have been told that….",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I am told that… / I have been told that….",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say cannot take the person in this way.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "It is said me that…",
+    "juste": "I am told that… / I have been told that…",
+    "pourquoi": "Say cannot take the person in this way.",
+    "aide_fr": "Say n'accepte pas la personne ainsi."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He is said to live in Rome in the 1990s. (not now)",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is said to have lived in Rome in the 1990s.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past fact: to have plus participle.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Past fact: to have + participle."
+    }
+   ],
+   "ecran": {
+    "faux": "He is said to live in Rome in the 1990s. (not now)",
+    "juste": "He is said to have lived in Rome in the 1990s.",
+    "pourquoi": "Past fact: to have + participle.",
+    "aide_fr": "Fait passé : to have + participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "To me was offered a job.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was offered a job.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The person becomes the subject.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "To me was offered a job.",
+    "juste": "I was offered a job.",
+    "pourquoi": "The person becomes the subject.",
+    "aide_fr": "La personne devient le sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "People is worried.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: People are worried.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "People is plural.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "People is worried.",
+    "juste": "People are worried.",
+    "pourquoi": "People is plural.",
+    "aide_fr": "People est pluriel."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Lausanne, Marius, an intern, reviews a press release with the editor, Isobel.",
+   "personnages": {
+    "Marius": "etudiant-pied",
+    "Isobel": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marius",
+     "dit": "I wrote: “People say the director will leave in June.”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Conversational style."
+    },
+    {
+     "qui": "Isobel",
+     "dit": "Too informal. “The director is expected to leave in June.”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Subject + passive + to."
+    },
+    {
+     "qui": "Marius",
+     "dit": "Can I write “One thinks that…”?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Too stiff and unusual with think."
+    },
+    {
+     "qui": "Isobel",
+     "dit": "Nobody writes that. Use “It is thought that”.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "The impersonal passive."
+    },
+    {
+     "qui": "Marius",
+     "dit": "And for the meeting: “They told us to wait two hours”?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "they = the organisers."
+    },
+    {
+     "qui": "Isobel",
+     "dit": "“Journalists were asked to wait for two hours.” Say who waited.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "The passive with a clear subject."
+    },
+    {
+     "qui": "Marius",
+     "dit": "Shouldn't we say who made the mistake about the room?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A question of honesty."
+    },
+    {
+     "qui": "Isobel",
+     "dit": "Absolutely. You can hide the author with a passive, but you shouldn't always do it!",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "you = everyone."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Marius": "etudiant-pied",
+    "Isobel": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Marius",
+     "dit": "I wrote: “People say the director will leave in June.”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Isobel",
+     "dit": "Too informal. “The director is expected to leave in June.”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Marius",
+     "dit": "Can I write “One thinks that…”?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Isobel",
+     "dit": "Nobody writes that. Use “It is thought that”.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "(You or They) have closed the road again.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "(You / They) have closed the road again.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “They”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(You / They) have closed the road again.",
+    "reponse": "They",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In Japan (you or they) drive on the left. (said by someone from another country)",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "In Japan (you / they) drive on the left. (said by someone from another country)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “they”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "In Japan (you / they) drive on the left. (said by someone from another country)",
+    "reponse": "they",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(You or They) can see the sea from this window.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "(You / They) can see the sea from this window.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “You”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(You / They) can see the sea from this window.",
+    "reponse": "You",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform without saying who does it.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Transform without saying who does it.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "They speak Dutch in Flanders.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Dutch is spoken in Flanders”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "They speak Dutch in Flanders.",
+    "reponse": "Dutch is spoken in Flanders.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform without saying who does it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Someone has broken the window.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The window has been broken”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "Someone has broken the window.",
+    "reponse": "The window has been broken.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform without saying who does it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They told me to come back later.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I was told to come back later”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "They told me to come back later.",
+    "reponse": "I was told to come back later.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You means everyone; they means others or the authorities; we means my group.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "You = everyone; they = others or the authorities; we = my group."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The person becomes the subject: I was told.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "He is said TO live or TO HAVE lived (past).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "He is said TO live / TO HAVE lived (past)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "One is formal and rare.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "You = everyone; they = others or the authorities; we = my group.",
+     "The person becomes the subject: I was told.",
+     "He is said TO live / TO HAVE lived (past).",
+     "One is formal and rare."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-185/"
+}

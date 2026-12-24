@@ -1,0 +1,1203 @@
+{
+ "id": "b2-198",
+ "niveau": "B2",
+ "numero": 198,
+ "titre": "Writing a cover letter",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 582.0,
+ "personnages_secondaires": {
+  "Bronwen": "voisine-tresses-pied",
+  "Thierry": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Reims, Thierry shows his letter to his friend Bronwen, a Welsh recruiter.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I permit myself to write you.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing a cover letter.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I am writing to apply for….",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Writing a cover letter",
+    "niveau": "B2",
+    "numero": 198
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "If you know the name: Dear Ms Osei, so Yours sincerely. If you do not: Dear Hiring Manager, or Dear Sir or Madam (older), so Yours faithfully (British). In an email: Kind regards.",
+     "pose": "presente",
+     "duree": 14.1,
+     "ecrit": "If you know the name: Dear Ms Osei → Yours sincerely. If you do not: Dear Hiring Manager, or Dear Sir or Madam (older) → Yours faithfully (British). In an email: Kind regards."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. 1: job, 2: two pieces of evidence, 3: why you, 4: next step, so Dear Ms X … Yours sincerely.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Look at the board. 1: job · 2: two pieces of evidence · 3: why you · 4: next step → Dear Ms X … Yours sincerely."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "1: job · 2: two pieces of evidence · 3: why you · 4: next step → Dear Ms X … Yours sincerely",
+    "titre": "Layout and set phrases",
+    "aide_fr": "La mise en page et les formules"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yours sincerely. Yours faithfully, or Kind regards. Yours faithfully.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Yours sincerely,. Yours faithfully, / Kind regards,. Yours faithfully,."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Opening",
+     "Closing"
+    ],
+    "lignes": [
+     [
+      "Dear Ms Osei,",
+      "Yours sincerely,"
+     ],
+     [
+      "Dear Hiring Manager,",
+      "Yours faithfully, / Kind regards,"
+     ],
+     [
+      "Dear Sir or Madam,",
+      "Yours faithfully,"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Each paragraph has one job. The second is the heart: two pieces of evidence chosen to match the advert.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Four paragraphs",
+    "tableau": {
+     "entetes": [
+      "Paragraph",
+      "Content"
+     ],
+     "lignes": [
+      [
+       "1. why I am writing",
+       "job, where you saw it, one strong sentence"
+      ],
+      [
+       "2. what I offer",
+       "two skills + two pieces of evidence"
+      ],
+      [
+       "3. why you",
+       "what attracts you to THIS organisation"
+      ],
+      [
+       "4. next step",
+       "availability, thanks"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Replace be, have, do with verbs that show a result. Cut “I think” and “I feel”.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Action verbs",
+    "tableau": {
+     "entetes": [
+      "Weak",
+      "Strong"
+     ],
+     "lignes": [
+      [
+       "I was in charge of a project.",
+       "I led a project that…"
+      ],
+      [
+       "I did the training of staff.",
+       "I trained twelve new staff."
+      ],
+      [
+       "I helped to make sales better.",
+       "I increased sales by 15%."
+      ],
+      [
+       "I have good contact with people.",
+       "I build strong relationships with clients."
+      ],
+      [
+       "I made a new system.",
+       "I designed and introduced a new system."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Underline three key words in the advert and answer each one, using the same terms. A letter sent to ten companies without changes is easy to spot.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Answering the advert",
+    "tableau": {
+     "entetes": [
+      "The advert asks for",
+      "The letter answers"
+     ],
+     "lignes": [
+      [
+       "excellent communication skills",
+       "I present our results to clients every month."
+      ],
+      [
+       "ability to work to deadlines",
+       "I have never missed a publication date in three years."
+      ],
+      [
+       "experience with databases",
+       "I have managed a database of 4,000 members since 2021."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keep it simple: no long polite formula. Proofread for contractions, tense mistakes and missing capitals (I, English, Monday, Marketing Manager in a title).",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Closing and proofreading",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "availability",
+       "I am available for an interview at your convenience."
+      ],
+      [
+       "next step",
+       "I would welcome the opportunity to discuss my application."
+      ],
+      [
+       "thanks",
+       "Thank you for considering my application."
+      ],
+      [
+       "end",
+       "I look forward to hearing from you."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I am writing to apply for the position of laboratory technician.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "A classic first sentence.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I am writing to apply for the position of laboratory technician.",
+    "note": "A classic first sentence."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Please find my CV attached.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Short and correct.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Please find my CV attached.",
+    "note": "Short and correct."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In my current role, I coordinate a team of eight volunteers.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence with a number.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "In my current role, I coordinate a team of eight volunteers.",
+    "note": "Evidence with a number."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I was particularly impressed by your work with rural schools.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Shows real interest.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I was particularly impressed by your work with rural schools.",
+    "note": "Shows real interest."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I designed a booking system that saved four hours a week.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb plus result.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Verb + result."
+    }
+   ],
+   "ecran": {
+    "phrase": "I designed a booking system that saved four hours a week.",
+    "note": "Verb + result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I successfully negotiated a contract with three suppliers.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "One adverb is enough.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I successfully negotiated a contract with three suppliers.",
+    "note": "One adverb is enough."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Ms is ⟦mɪz⟧, with a z, unlike Miss and Mrs.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "Ms is /mɪz/, with a z, unlike Miss /mɪs/ and Mrs /ˈmɪsɪz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Ms is /mɪz/, with a z, unlike Miss /mɪs/ and Mrs /ˈmɪsɪz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Résumé (American) is ⟦ˈrezəmeɪ⟧; CV is ⟦ˌsiː ˈviː⟧.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "résumé (American) is /ˈrezəmeɪ/; CV is /ˌsiː ˈviː/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "résumé (American) is /ˈrezəmeɪ/; CV is /ˌsiː ˈviː/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Read your letter aloud: where you run out of breath, the sentence is too long.",
+     "pose": "ecoute",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Read your letter aloud: where you run out of breath, the sentence is too long."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cover letter. Attach a cover letter.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cover letter. Attach a cover letter."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cover letter means a letter sent with a CV.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "cover letter means a letter sent with a CV."
+    }
+   ],
+   "ecran": {
+    "mot": "cover letter",
+    "exemple": "Attach a cover letter.",
+    "sens": "a letter sent with a CV"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apply for. I am applying for the post.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "apply for. I am applying for the post."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apply for means to ask officially for a job.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "apply for means to ask officially for a job."
+    }
+   ],
+   "ecran": {
+    "mot": "apply for",
+    "exemple": "I am applying for the post.",
+    "sens": "to ask officially for a job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Post. The post is based in Leeds.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "post. The post is based in Leeds."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Post means a job (formal).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "post means a job (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "post",
+    "exemple": "The post is based in Leeds.",
+    "sens": "a job (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Requirement. You meet all the requirements.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "requirement. You meet all the requirements."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Requirement means something that is needed.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "requirement means something that is needed."
+    }
+   ],
+   "ecran": {
+    "mot": "requirement",
+    "exemple": "You meet all the requirements.",
+    "sens": "something that is needed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lead. I led a team of five.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "lead. I led a team of five."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lead means to be in charge of.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "lead means to be in charge of."
+    }
+   ],
+   "ecran": {
+    "mot": "lead",
+    "exemple": "I led a team of five.",
+    "sens": "to be in charge of"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Contribute to. I hope to contribute to your success.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "contribute to. I hope to contribute to your success."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Contribute to means to help something succeed.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "contribute to means to help something succeed."
+    }
+   ],
+   "ecran": {
+    "mot": "contribute to",
+    "exemple": "I hope to contribute to your success.",
+    "sens": "to help something succeed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Convenience. At your convenience.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "convenience. At your convenience."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Convenience means at a time that suits you.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "convenience means at a time that suits you."
+    }
+   ],
+   "ecran": {
+    "mot": "convenience",
+    "exemple": "At your convenience.",
+    "sens": "at a time that suits you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Advert. I saw your advert online.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "advert. I saw your advert online."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Advert means a public notice about a job or product.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "advert means a public notice about a job or product."
+    }
+   ],
+   "ecran": {
+    "mot": "advert",
+    "exemple": "I saw your advert online.",
+    "sens": "a public notice about a job or product"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Attach. I have attached my CV.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "attach. I have attached my CV."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Attach means to send a document with an email.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "attach means to send a document with an email."
+    }
+   ],
+   "ecran": {
+    "mot": "attach",
+    "exemple": "I have attached my CV.",
+    "sens": "to send a document with an email"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Proofread. Proofread your letter twice.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "proofread. Proofread your letter twice."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Proofread means to check a text for mistakes.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "proofread means to check a text for mistakes."
+    }
+   ],
+   "ecran": {
+    "mot": "proofread",
+    "exemple": "Proofread your letter twice.",
+    "sens": "to check a text for mistakes"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I permit myself to write you.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I am writing to apply for….",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "This is a word-for-word translation of a French formula.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I permit myself to write you.",
+    "juste": "I am writing to apply for…",
+    "pourquoi": "This is a word-for-word translation of a French formula.",
+    "aide_fr": "« Je me permets de » ne se traduit pas."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am actually employed by a bank.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I am currently employed by a bank.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Actually means in fact.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Actually = in fact."
+    }
+   ],
+   "ecran": {
+    "faux": "I am actually employed by a bank.",
+    "juste": "I am currently employed by a bank.",
+    "pourquoi": "Actually = in fact.",
+    "aide_fr": "Actually = en fait."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'd like to join your team because I'm the best.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My experience in customer care would allow me to contribute to your team.",
+     "pose": "montre",
+     "duree": 6.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence, not boasting; no contractions.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'd like to join your team because I'm the best.",
+    "juste": "My experience in customer care would allow me to contribute to your team.",
+    "pourquoi": "Evidence, not boasting; no contractions.",
+    "aide_fr": "Preuves plutôt que vantardise ; pas de contraction."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Dear Mr Paul, (Paul means first name)",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Dear Mr Paul, (Paul = first name)"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Dear Mr Mbarga.",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "Oops! Say: Dear Mr Mbarga,.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mr plus surname.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Mr + surname."
+    }
+   ],
+   "ecran": {
+    "faux": "Dear Mr Paul, (Paul = first name)",
+    "juste": "Dear Mr Mbarga,",
+    "pourquoi": "Mr + surname.",
+    "aide_fr": "Mr + nom de famille."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I dispose of a driving licence.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have a driving licence. Or I hold a driving licence.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I have a driving licence. / I hold a driving licence.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dispose of means get rid of.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Dispose of = get rid of."
+    }
+   ],
+   "ecran": {
+    "faux": "I dispose of a driving licence.",
+    "juste": "I have a driving licence. / I hold a driving licence.",
+    "pourquoi": "Dispose of = get rid of.",
+    "aide_fr": "Dispose of = se débarrasser de."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Reims, Thierry shows his letter to his friend Bronwen, a Welsh recruiter.",
+   "personnages": {
+    "Bronwen": "voisine-tresses-pied",
+    "Thierry": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Bronwen",
+     "dit": "The first line is a bit heavy: “I permit myself to contact you”.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "A French formula."
+    },
+    {
+     "qui": "Thierry",
+     "dit": "How would you start?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Asking for advice."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "“I am writing to apply for the post of hotel receptionist.” Simple.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "The standard opening."
+    },
+    {
+     "qui": "Thierry",
+     "dit": "And here: “I have a good contact with the clients”?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Another literal translation."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "Prove it. What did you actually do?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "actually = in reality."
+    },
+    {
+     "qui": "Thierry",
+     "dit": "I dealt with sixty guests a day, in three languages.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Evidence!"
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "That's what the letter needs! Now, why this hotel?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "The third paragraph."
+    },
+    {
+     "qui": "Thierry",
+     "dit": "Because they train their staff and use local products.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A specific reason."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "Perfect. End with “Yours sincerely”, since you know the manager's name.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Name known → sincerely."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Bronwen": "voisine-tresses-pied",
+    "Thierry": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "The first line is a bit heavy: “I permit myself to contact you”.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Thierry",
+     "dit": "How would you start?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "“I am writing to apply for the post of hotel receptionist.” Simple.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Thierry",
+     "dit": "And here: “I have a good contact with the clients”?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Dear Ms Adjei, (Yours sincerely or Yours faithfully)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "Dear Ms Adjei, (Yours sincerely / Yours faithfully)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Yours sincerely”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Dear Ms Adjei, (Yours sincerely / Yours faithfully)",
+    "reponse": "Yours sincerely",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dear Sir or Madam, (Yours sincerely or Yours faithfully)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "Dear Sir or Madam, (Yours sincerely / Yours faithfully)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Yours faithfully”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Dear Sir or Madam, (Yours sincerely / Yours faithfully)",
+    "reponse": "Yours faithfully",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You know the name: Claire Dubois. (Dear Ms Dubois or Dear Ms Claire)",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "You know the name: Claire Dubois. (Dear Ms Dubois / Dear Ms Claire)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Dear Ms Dubois”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "You know the name: Claire Dubois. (Dear Ms Dubois / Dear Ms Claire)",
+    "reponse": "Dear Ms Dubois",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the paragraph number: 1 (why I am writing), 2 (what I offer), 3 (why you) or 4 (next step).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the paragraph number: 1 (why I am writing), 2 (what I offer), 3 (why you) or 4 (next step).",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "I am available for an interview from Monday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “4”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I am available for an interview from Monday.",
+    "reponse": "4",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the paragraph number: 1 (why I am writing), 2 (what I offer), 3 (why you) or 4 (next step).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your commitment to recycling is what attracts me most.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “3”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Your commitment to recycling is what attracts me most.",
+    "reponse": "3",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the paragraph number: 1 (why I am writing), 2 (what I offer), 3 (why you) or 4 (next step).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I am writing to apply for the post of chef.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “1”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I am writing to apply for the post of chef.",
+    "reponse": "1",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "One page, four paragraphs, one question: why you, here?",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Name known: Yours sincerely; unknown: Yours faithfully.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Action verb plus result with a figure.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Action verb + result with a figure."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No literal translation: currently, have, look forward to hearing.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "One page, four paragraphs, one question: why you, here?",
+     "Name known: Yours sincerely; unknown: Yours faithfully.",
+     "Action verb + result with a figure.",
+     "No literal translation: currently, have, look forward to hearing."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-198/"
+}

@@ -1,0 +1,1236 @@
+{
+ "id": "b2-194",
+ "niveau": "B2",
+ "numero": 194,
+ "titre": "Arguing in a debate",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 585.0,
+ "personnages_secondaires": {
+  "Naïma": "cliente-pied",
+  "Ruben": "chauffeur-taxi-pied",
+  "Tessa": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "On student radio in Louvain-la-Neuve, Naïma hosts a debate between Ruben and Tessa.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'm not agree.",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Arguing in a debate.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I don't agree. Or I disagree.",
+     "pose": "pouce",
+     "duree": 7.3,
+     "ecrit": "By the end of this video, you can say it right: I don't agree. / I disagree."
+    }
+   ],
+   "ecran": {
+    "titre": "Arguing in a debate",
+    "niveau": "B2",
+    "numero": 194
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Vary your phrases instead of repeating I think. Choose according to how sure you are.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Point plus reason plus example; that's a fair point, but…; what about?",
+     "pose": "explique",
+     "duree": 6.9,
+     "ecrit": "Look at the board. point + reason + example; that's a fair point, but…; what about…?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "point + reason + example; that's a fair point, but…; what about…?",
+    "titre": "Taking a position",
+    "aide_fr": "Prendre position"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I firmly believe that… or I'm convinced that…. In my view,… or As far as I'm concerned,…. I tend to think that… or It seems to me that…. I'm in two minds about this.",
+     "pose": "montre",
+     "duree": 14.6,
+     "ecrit": "I firmly believe that… / I'm convinced that…. In my view,… / As far as I'm concerned,…. I tend to think that… / It seems to me that…. I'm in two minds about this."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Strength",
+     "Phrases"
+    ],
+    "lignes": [
+     [
+      "strong",
+      "I firmly believe that… / I'm convinced that…"
+     ],
+     [
+      "medium",
+      "In my view,… / As far as I'm concerned,…"
+     ],
+     [
+      "careful",
+      "I tend to think that… / It seems to me that…"
+     ],
+     [
+      "undecided",
+      "I'm in two minds about this."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A solid argument follows the PRE rule: Point, Reason, Example. A statement without a reason is only an opinion.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Building an argument",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "Point",
+       "Cities should ban cars from the centre."
+      ],
+      [
+       "Reason",
+       "The main reason is that air pollution harms health."
+      ],
+      [
+       "Example",
+       "Take my own street: since it was closed to cars, children play outside again."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Admitting what is true in the other side makes your answer stronger. The typical formula: I see your point, BUT… A direct “No, you're wrong” sounds aggressive.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Conceding, then disagreeing",
+    "tableau": {
+     "entetes": [
+      "Function",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "concede",
+       "That's a fair point, but… / You may be right that…, but…"
+      ],
+      [
+       "polite disagreement",
+       "I'm not sure I agree. / I see it differently."
+      ],
+      [
+       "clear disagreement",
+       "I'm afraid I can't agree with that."
+      ],
+      [
+       "refute",
+       "That doesn't necessarily follow. / The evidence suggests otherwise."
+      ],
+      [
+       "agreement",
+       "Absolutely. / I couldn't agree more."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a lively debate you must know how to come in, keep your turn and pass it on without being rude.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Managing the discussion",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "interrupt",
+       "Sorry to interrupt, but… / Can I just come in here?"
+      ],
+      [
+       "keep your turn",
+       "If I could just finish my point… / Let me finish, please."
+      ],
+      [
+       "ask for a view",
+       "What's your take on this?"
+      ],
+      [
+       "ask for clarity",
+       "What exactly do you mean by “fair”?"
+      ],
+      [
+       "return to the subject",
+       "That's not really the point. / Let's get back to…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Being able to name a weakness helps you answer calmly.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Spotting bad arguments",
+    "tableau": {
+     "entetes": [
+      "Weakness",
+      "Possible answer"
+     ],
+     "lignes": [
+      [
+       "generalisation",
+       "That's one case. You can't generalise from it."
+      ],
+      [
+       "personal attack",
+       "Let's stick to the argument, please."
+      ],
+      [
+       "false choice",
+       "Surely there's a third option."
+      ],
+      [
+       "doubtful cause",
+       "One thing followed the other, but did it cause it?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "As far as I'm concerned, homework should be optional.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Personal but polite.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "As far as I'm concerned, homework should be optional.",
+    "note": "Personal but polite."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Let me explain why. For one thing, it saves time; for another, it's safer.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "For one thing… for another…",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "for one thing… for another…"
+    }
+   ],
+   "ecran": {
+    "phrase": "Let me explain why. For one thing, it saves time; for another, it's safer.",
+    "note": "for one thing… for another…"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take the example of Ghent.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Introduces a concrete case.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Take the example of Ghent.",
+    "note": "Introduces a concrete case."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I couldn't agree more!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Careful: this is total AGREEMENT.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I couldn't agree more!",
+    "note": "Careful: this is total AGREEMENT."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You may be right about the cost, but what about safety?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Concession plus new question.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Concession + new question."
+    }
+   ],
+   "ecran": {
+    "phrase": "You may be right about the cost, but what about safety?",
+    "note": "Concession + new question."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Where is the evidence for that?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A strong but correct question.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Where is the evidence for that?",
+    "note": "A strong but correct question."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “I see your point, but…” the voice stays up before but: the listener knows you are not finished.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “I see your point, but…” the voice stays up before but: the listener knows you are not finished."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Argue, argument.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "argue /ˈɑːɡjuː/, argument /ˈɑːɡjumənt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "argue /ˈɑːɡjuː/, argument /ˈɑːɡjumənt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress the contrast: I agree with the AIM, but not with the METHod.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress the contrast: I agree with the AIM, but not with the METHod."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Evidence: stress at the beginning.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "evidence /ˈevɪdəns/: stress at the beginning."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "evidence /ˈevɪdəns/: stress at the beginning."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Firmly believe. I firmly believe in equality.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "firmly believe. I firmly believe in equality."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Firmly believe means to be very sure of an opinion.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "firmly believe means to be very sure of an opinion."
+    }
+   ],
+   "ecran": {
+    "mot": "firmly believe",
+    "exemple": "I firmly believe in equality.",
+    "sens": "to be very sure of an opinion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Evidence. There's no evidence for this.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "evidence. There's no evidence for this."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence means facts that show something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "evidence means facts that show something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "evidence",
+    "exemple": "There's no evidence for this.",
+    "sens": "facts that show something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A fair point. You've made a fair point.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "a fair point. You've made a fair point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A fair point means a reasonable idea.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "a fair point means a reasonable idea."
+    }
+   ],
+   "ecran": {
+    "mot": "a fair point",
+    "exemple": "You've made a fair point.",
+    "sens": "a reasonable idea"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be in two minds. I'm in two minds about it.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "be in two minds. I'm in two minds about it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be in two minds means to be unable to decide.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "be in two minds means to be unable to decide."
+    }
+   ],
+   "ecran": {
+    "mot": "be in two minds",
+    "exemple": "I'm in two minds about it.",
+    "sens": "to be unable to decide"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ban. They want to ban plastic.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ban. They want to ban plastic."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ban means to say officially that something is not allowed.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "ban means to say officially that something is not allowed."
+    }
+   ],
+   "ecran": {
+    "mot": "ban",
+    "exemple": "They want to ban plastic.",
+    "sens": "to say officially that something is not allowed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stick to. Let's stick to the facts.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stick to. Let's stick to the facts."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stick to means to continue with, not change.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "stick to means to continue with, not change."
+    }
+   ],
+   "ecran": {
+    "mot": "stick to",
+    "exemple": "Let's stick to the facts.",
+    "sens": "to continue with, not change"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Generalise. Don't generalise.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "generalise. Don't generalise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Generalise means to say that something is always true from a few cases.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "generalise means to say that something is always true from a few cases."
+    }
+   ],
+   "ecran": {
+    "mot": "generalise",
+    "exemple": "Don't generalise.",
+    "sens": "to say that something is always true from a few cases"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mistaken. I think you're mistaken.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "mistaken. I think you're mistaken."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mistaken means wrong (polite).",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "mistaken means wrong (polite)."
+    }
+   ],
+   "ecran": {
+    "mot": "mistaken",
+    "exemple": "I think you're mistaken.",
+    "sens": "wrong (polite)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Convincing. That's a convincing argument.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "convincing. That's a convincing argument."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Convincing means making you believe something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "convincing means making you believe something."
+    }
+   ],
+   "ecran": {
+    "mot": "convincing",
+    "exemple": "That's a convincing argument.",
+    "sens": "making you believe something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Compromise. We reached a compromise.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "compromise. We reached a compromise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compromise means an agreement where each side gives up something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "compromise means an agreement where each side gives up something."
+    }
+   ],
+   "ecran": {
+    "mot": "compromise",
+    "exemple": "We reached a compromise.",
+    "sens": "an agreement where each side gives up something"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm not agree.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't agree. Or I disagree.",
+     "pose": "montre",
+     "duree": 3.4,
+     "ecrit": "Oops! Say: I don't agree. / I disagree.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I'm not agree.",
+    "juste": "I don't agree. / I disagree.",
+    "pourquoi": "Agree is a verb.",
+    "aide_fr": "Agree est un verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "According to me, it's unfair.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In my opinion, it's unfair. Or In my view, it's unfair.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: In my opinion, it's unfair. / In my view, it's unfair.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "According to plus another person or source.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "According to + another person or source."
+    }
+   ],
+   "ecran": {
+    "faux": "According to me, it's unfair.",
+    "juste": "In my opinion, it's unfair. / In my view, it's unfair.",
+    "pourquoi": "According to + another person or source.",
+    "aide_fr": "According to + une autre personne ou source."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's an evidence that pollution kills.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's obvious that pollution kills. Or There is evidence that pollution kills.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: It's obvious that pollution kills. / There is evidence that pollution kills.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence means proof, uncountable.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Evidence = proof, uncountable."
+    }
+   ],
+   "ecran": {
+    "faux": "It's an evidence that pollution kills.",
+    "juste": "It's obvious that pollution kills. / There is evidence that pollution kills.",
+    "pourquoi": "Evidence = proof, uncountable.",
+    "aide_fr": "Evidence = des preuves, indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You have wrong.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You're wrong. Or I think you're mistaken.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: You're wrong. / I think you're mistaken.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be wrong; and prefer a softer phrase.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "You have wrong.",
+    "juste": "You're wrong. / I think you're mistaken.",
+    "pourquoi": "Be wrong; and prefer a softer phrase.",
+    "aide_fr": "Be wrong ; et préfère une formule douce."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We had an argument about the climate; it was a very friendly one. ( means discussion)",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "We had an argument about the climate; it was a very friendly one. (= discussion)"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We had a debate about the climate; it was very friendly.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have an argument means quarrel.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Have an argument = quarrel."
+    }
+   ],
+   "ecran": {
+    "faux": "We had an argument about the climate; it was a very friendly one. (= discussion)",
+    "juste": "We had a debate about the climate; it was very friendly.",
+    "pourquoi": "Have an argument = quarrel.",
+    "aide_fr": "Have an argument = se disputer."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "On student radio in Louvain-la-Neuve, Naïma hosts a debate between Ruben and Tessa.",
+   "personnages": {
+    "Naïma": "cliente-pied",
+    "Ruben": "chauffeur-taxi-pied",
+    "Tessa": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Naïma",
+     "dit": "Should universities ban phones in lectures? Ruben, what's your take?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Asking for an opinion."
+    },
+    {
+     "qui": "Ruben",
+     "dit": "I firmly believe they should. The main reason is that nobody listens any more.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Point + reason."
+    },
+    {
+     "qui": "Tessa",
+     "dit": "That's a fair point, but adults should be free to choose.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Concession, then her idea."
+    },
+    {
+     "qui": "Ruben",
+     "dit": "Free, yes, but one phone disturbs ten people. Take last Monday's lecture…",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "He introduces an example."
+    },
+    {
+     "qui": "Tessa",
+     "dit": "Sorry to interrupt, but you can't generalise from one lecture.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Interrupt politely, name the weakness."
+    },
+    {
+     "qui": "Ruben",
+     "dit": "If I could just finish my point: half the room was watching a match!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Keeping his turn."
+    },
+    {
+     "qui": "Naïma",
+     "dit": "Surely there's a middle way?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "The host looks for balance."
+    },
+    {
+     "qui": "Tessa",
+     "dit": "Yes: phones on silent, laptops allowed.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A compromise."
+    },
+    {
+     "qui": "Ruben",
+     "dit": "I couldn't agree more. That surprises me!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Total agreement."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Naïma": "cliente-pied",
+    "Ruben": "chauffeur-taxi-pied",
+    "Tessa": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Naïma",
+     "dit": "Should universities ban phones in lectures? Ruben, what's your take?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Ruben",
+     "dit": "I firmly believe they should. The main reason is that nobody listens any more.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Tessa",
+     "dit": "That's a fair point, but adults should be free to choose.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Ruben",
+     "dit": "Free, yes, but one phone disturbs ten people. Take last Monday's lecture…",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agree), D (disagree) or I (interrupt).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write A (agree), D (disagree) or I (interrupt).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I couldn't agree more.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “A”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I couldn't agree more.",
+    "reponse": "A",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agree), D (disagree) or I (interrupt).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I see it differently.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “D”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I see it differently.",
+    "reponse": "D",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agree), D (disagree) or I (interrupt).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can I just come in here?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Can I just come in here?",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word per gap.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "As … as I'm concerned, it's a mistake.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “far”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "As ___ as I'm concerned, it's a mistake.",
+    "reponse": "far",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm in two … about this law.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “minds”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm in two ___ about this law.",
+    "reponse": "minds",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That's a … point, but it's expensive.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “fair or good or valid”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “fair / good / valid”."
+    }
+   ],
+   "ecran": {
+    "question": "That's a ___ point, but it's expensive.",
+    "reponse": "fair / good / valid",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Point, reason, example.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Concede first: That's a fair point, but…",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In my opinion, never “according to me”; I agree, never “I'm agree”.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I couldn't agree more means total agreement.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "I couldn't agree more = total agreement."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Point, reason, example.",
+     "Concede first: That's a fair point, but…",
+     "In my opinion, never “according to me”; I agree, never “I'm agree”.",
+     "I couldn't agree more = total agreement."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-194/"
+}

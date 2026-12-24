@@ -1,0 +1,1238 @@
+{
+ "id": "b2-192",
+ "niveau": "B2",
+ "numero": 192,
+ "titre": "Commenting on a chart",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 565.0,
+ "personnages_secondaires": {
+  "Babette": "voisine-ainee-pied",
+  "Neil": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In an imaginary bookshop in Tournai, Babette comments on a sales graph with Neil.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The graphic shows the sales.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Commenting on a chart.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: The graph shows the sales. Or The chart shows sales.",
+     "pose": "pouce",
+     "duree": 9.0,
+     "ecrit": "By the end of this video, you can say it right: The graph shows the sales. / The chart shows sales."
+    }
+   ],
+   "ecran": {
+    "titre": "Commenting on a chart",
+    "niveau": "B2",
+    "numero": 192
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "First say what the chart shows, the period and the unit. Everyone must know what to look at before you comment.",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Introduce (This chart shows…), so describe (rose sharply, peaked at…), so interpret (This may be due to…).",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Look at the board. introduce (This chart shows…) → describe (rose sharply, peaked at…) → interpret (This may be due to…)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "introduce (This chart shows…) → describe (rose sharply, peaked at…) → interpret (This may be due to…)",
+    "titre": "Introducing the chart",
+    "aide_fr": "Présenter le graphique"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A line graph. A bar chart. A pie chart. A table. The horizontal axis, the vertical axis.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "a line graph. a bar chart. a pie chart. a table. the horizontal axis, the vertical axis."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Type",
+     "Name"
+    ],
+    "lignes": [
+     [
+      "showing change over time with a line",
+      "a line graph"
+     ],
+     [
+      "comparing groups with bars",
+      "a bar chart"
+     ],
+     [
+      "showing parts of a whole in a circle",
+      "a pie chart"
+     ],
+     [
+      "rows and columns of figures",
+      "a table"
+     ],
+     [
+      "the two lines at the edges",
+      "the horizontal axis, the vertical axis"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Know the past forms: rise – rose – risen, fall – fell – fallen, grow – grew – grown.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Verbs of change",
+    "tableau": {
+     "entetes": [
+      "Movement",
+      "Verbs"
+     ],
+     "lignes": [
+      [
+       "up",
+       "rise, increase, grow, climb, soar (very fast)"
+      ],
+      [
+       "down",
+       "fall, decrease, decline, drop, plummet (very fast)"
+      ],
+      [
+       "no change",
+       "remain stable, level off (stop changing)"
+      ],
+      [
+       "up and down",
+       "fluctuate"
+      ],
+      [
+       "highest point",
+       "reach a peak, peak at"
+      ],
+      [
+       "lowest point",
+       "hit a low, bottom out"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Two patterns: verb plus adverb (fell sharply) or there was plus a plus adjective plus noun plus in (a sharp fall in). Use both.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Two patterns: verb + adverb (fell sharply) or there was + a + adjective + noun + in (a sharp fall in). Use both."
+    }
+   ],
+   "ecran": {
+    "titre": "Adverbs and adjectives",
+    "tableau": {
+     "entetes": [
+      "Idea",
+      "Adverb",
+      "Adjective"
+     ],
+     "lignes": [
+      [
+       "very big",
+       "dramatically, sharply",
+       "dramatic, sharp"
+      ],
+      [
+       "big",
+       "significantly, considerably",
+       "significant, considerable"
+      ],
+      [
+       "regular",
+       "steadily, gradually",
+       "steady, gradual"
+      ],
+      [
+       "small",
+       "slightly, marginally",
+       "slight, marginal"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finished period: past simple. Up to now: present perfect. Before a point in the past: past perfect. Forecast: will, be expected to.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "The right tense",
+    "tableau": {
+     "entetes": [
+      "Period",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "in 2019",
+       "Exports fell in 2019."
+      ],
+      [
+       "since 2020",
+       "Exports have grown since 2020."
+      ],
+      [
+       "by 2015",
+       "By 2015, exports had doubled."
+      ],
+      [
+       "by 2030",
+       "Exports are expected to reach 50 tonnes by 2030."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A line shows WHAT, rarely WHY. Two lines that rise together do not prove that one causes the other. Use may, could, suggest, is likely to, this could be due to.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Interpreting with care",
+    "tableau": {
+     "entetes": [
+      "Too sure",
+      "Careful"
+     ],
+     "lignes": [
+      [
+       "This proves that advertising works.",
+       "This suggests that advertising may have helped."
+      ],
+      [
+       "Sales fell because of the rain.",
+       "The fall could be partly due to the bad weather."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This line graph shows the number of visitors between 2015 and 2025.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Show, not “represent” all the time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "show, not “represent” all the time."
+    }
+   ],
+   "ecran": {
+    "phrase": "This line graph shows the number of visitors between 2015 and 2025.",
+    "note": "show, not “represent” all the time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The vertical axis gives the price in euros.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Say the unit.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The vertical axis gives the price in euros.",
+    "note": "Say the unit."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sales peaked at 900 in July, then levelled off.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Peak AT a level.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "peak AT a level."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sales peaked at 900 in July, then levelled off.",
+    "note": "peak AT a level."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There was a slight decrease in rainfall.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Noun plus in.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "noun + in."
+    }
+   ],
+   "ecran": {
+    "phrase": "There was a slight decrease in rainfall.",
+    "note": "noun + in."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Prices rose steadily throughout the year.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb plus adverb.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "verb + adverb."
+    }
+   ],
+   "ecran": {
+    "phrase": "Prices rose steadily throughout the year.",
+    "note": "verb + adverb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Since January, the number of members has doubled.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Since, so present perfect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "since → present perfect."
+    }
+   ],
+   "ecran": {
+    "phrase": "Since January, the number of members has doubled.",
+    "note": "since → present perfect."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Increase and decrease: noun stressed at the start, verb at the end.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "increase and decrease: noun stressed at the start, verb at the end."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "increase and decrease: noun stressed at the start, verb at the end."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Gradually: stress at the beginning.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "gradually /ˈɡrædʒuəli/: stress at the beginning."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "gradually /ˈɡrædʒuəli/: stress at the beginning."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Axis, plural axes.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "axis /ˈæksɪs/, plural axes /ˈæksiːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "axis /ˈæksɪs/, plural axes /ˈæksiːz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Pause after “As you can see,” and look at the audience, not at the screen.",
+     "pose": "ecoute",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: As you can see.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Pause after “As you can see,” and look at the audience, not at the screen."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trend. The trend is positive.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "trend. The trend is positive."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trend means the general direction of change.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "trend means the general direction of change."
+    }
+   ],
+   "ecran": {
+    "mot": "trend",
+    "exemple": "The trend is positive.",
+    "sens": "the general direction of change"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Peak. Sales peaked in May.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "peak. Sales peaked in May."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Peak means to reach the highest point.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "peak means to reach the highest point."
+    }
+   ],
+   "ecran": {
+    "mot": "peak",
+    "exemple": "Sales peaked in May.",
+    "sens": "to reach the highest point"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Level off. Growth is levelling off.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "level off. Growth is levelling off."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Level off means to stop rising or falling.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "level off means to stop rising or falling."
+    }
+   ],
+   "ecran": {
+    "mot": "level off",
+    "exemple": "Growth is levelling off.",
+    "sens": "to stop rising or falling"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plummet. Prices plummeted overnight.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "plummet. Prices plummeted overnight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plummet means to fall very fast.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "plummet means to fall very fast."
+    }
+   ],
+   "ecran": {
+    "mot": "plummet",
+    "exemple": "Prices plummeted overnight.",
+    "sens": "to fall very fast"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Soar. Demand soared.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "soar. Demand soared."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Soar means to rise very fast.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "soar means to rise very fast."
+    }
+   ],
+   "ecran": {
+    "mot": "soar",
+    "exemple": "Demand soared.",
+    "sens": "to rise very fast"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Steadily. Numbers grew steadily.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "steadily. Numbers grew steadily."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Steadily means at a regular rate.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "steadily means at a regular rate."
+    }
+   ],
+   "ecran": {
+    "mot": "steadily",
+    "exemple": "Numbers grew steadily.",
+    "sens": "at a regular rate"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fluctuate. The rate fluctuates daily.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "fluctuate. The rate fluctuates daily."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fluctuate means to keep going up and down.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "fluctuate means to keep going up and down."
+    }
+   ],
+   "ecran": {
+    "mot": "fluctuate",
+    "exemple": "The rate fluctuates daily.",
+    "sens": "to keep going up and down"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recover. The economy is recovering.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "recover. The economy is recovering."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recover means to return to a good level.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "recover means to return to a good level."
+    }
+   ],
+   "ecran": {
+    "mot": "recover",
+    "exemple": "The economy is recovering.",
+    "sens": "to return to a good level"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stand out. One result stands out.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "stand out. One result stands out."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stand out means to be very easy to notice.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "stand out means to be very easy to notice."
+    }
+   ],
+   "ecran": {
+    "mot": "stand out",
+    "exemple": "One result stands out.",
+    "sens": "to be very easy to notice"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Forecast. The forecast is good.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "forecast. The forecast is good."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Forecast means a statement about what will probably happen.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "forecast means a statement about what will probably happen."
+    }
+   ],
+   "ecran": {
+    "mot": "forecast",
+    "exemple": "The forecast is good.",
+    "sens": "a statement about what will probably happen"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The graphic shows the sales.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The graph shows the sales. Or The chart shows sales.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: The graph shows the sales. / The chart shows sales.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A graphic is a picture; a diagram of figures is a graph or chart.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "faux": "The graphic shows the sales.",
+    "juste": "The graph shows the sales. / The chart shows sales.",
+    "pourquoi": "A graphic is a picture; a diagram of figures is a graph or chart.",
+    "aide_fr": "Graphic = image, dessin ; graphique = graph, chart."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Sales raised in May.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Sales rose in May.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rise has no object; raise needs an object.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Sales raised in May.",
+    "juste": "Sales rose in May.",
+    "pourquoi": "Rise has no object; raise needs an object.",
+    "aide_fr": "Rise sans complément ; raise exige un complément."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Sales knew an increase.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Sales increased. Or Sales saw an increase.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: Sales increased. / Sales saw an increase.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Know is not used in this way.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Sales knew an increase.",
+    "juste": "Sales increased. / Sales saw an increase.",
+    "pourquoi": "Know is not used in this way.",
+    "aide_fr": "« Connaître une hausse » ne se traduit pas mot à mot."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There was a sharp fall of sales.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There was a sharp fall in sales.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fall IN sales; a fall OF 10%.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "There was a sharp fall of sales.",
+    "juste": "There was a sharp fall in sales.",
+    "pourquoi": "Fall IN sales; a fall OF 10%.",
+    "aide_fr": "Fall IN sales ; a fall OF 10 %."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Prices have risen in 2018.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Prices rose in 2018.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finished date: past simple.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Prices have risen in 2018.",
+    "juste": "Prices rose in 2018.",
+    "pourquoi": "Finished date: past simple.",
+    "aide_fr": "Date terminée : prétérit."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In an imaginary bookshop in Tournai, Babette comments on a sales graph with Neil.",
+   "personnages": {
+    "Babette": "voisine-ainee-pied",
+    "Neil": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Babette",
+     "dit": "This line graph shows our monthly sales over the past year.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Introduction: what, when."
+    },
+    {
+     "qui": "Neil",
+     "dit": "What stands out for you?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "stand out = be easy to notice."
+    },
+    {
+     "qui": "Babette",
+     "dit": "Sales rose steadily until June, when they peaked at 1,200 books.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "rise + adverb; peak at."
+    },
+    {
+     "qui": "Neil",
+     "dit": "And then they plummeted!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A very strong verb."
+    },
+    {
+     "qui": "Babette",
+     "dit": "They fell sharply in July, but they've recovered since September.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Past simple, then present perfect."
+    },
+    {
+     "qui": "Neil",
+     "dit": "Was it because of the new shopping centre?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A possible cause."
+    },
+    {
+     "qui": "Babette",
+     "dit": "It could be, but summer is always quiet. We'd need last year's figures to compare.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Careful interpretation."
+    },
+    {
+     "qui": "Neil",
+     "dit": "Good point. And December is expected to be our best month.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "be expected to = forecast."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Babette": "voisine-ainee-pied",
+    "Neil": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Babette",
+     "dit": "This line graph shows our monthly sales over the past year.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Neil",
+     "dit": "What stands out for you?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Babette",
+     "dit": "Sales rose steadily until June, when they peaked at 1,200 books.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Neil",
+     "dit": "And then they plummeted!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Match the movement with the verb.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Match the movement with the verb.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Go up very fast (soar or decline)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "go up very fast (soar / decline)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “soar”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "go up very fast (soar / decline)",
+    "reponse": "soar",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Match the movement with the verb.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stop changing (level off or fluctuate)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "stop changing (level off / fluctuate)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “level off”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "stop changing (level off / fluctuate)",
+    "reponse": "level off",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Match the movement with the verb.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fall very fast (plummet or climb)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "fall very fast (plummet / climb)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “plummet”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "fall very fast (plummet / climb)",
+    "reponse": "plummet",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Transform.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Sales fell slightly., so There was a … in sales.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "Sales fell slightly. → There was a … in sales.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “slight fall”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Sales fell slightly. → There was a ___ in sales.",
+    "reponse": "slight fall",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The population grew rapidly., so There was a … in the population.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "The population grew rapidly. → There was a … in the population.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “rapid growth or rapid increase”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “rapid growth / rapid increase”."
+    }
+   ],
+   "ecran": {
+    "question": "The population grew rapidly. → There was a ___ in the population.",
+    "reponse": "rapid growth / rapid increase",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Costs increased sharply., so There was a … in costs.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "Costs increased sharply. → There was a … in costs.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “sharp increase”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Costs increased sharply. → There was a ___ in costs.",
+    "reponse": "sharp increase",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Introduce, describe, interpret.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rise – rose – risen, no object; raise plus object.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Rise – rose – risen, no object; raise + object."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fell sharply means a sharp fall IN.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Fell sharply = a sharp fall IN."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finished date: past simple; since: present perfect; by 2030: will or be expected to.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Finished date: past simple; since: present perfect; by 2030: will / be expected to."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Introduce, describe, interpret.",
+     "Rise – rose – risen, no object; raise + object.",
+     "Fell sharply = a sharp fall IN.",
+     "Finished date: past simple; since: present perfect; by 2030: will / be expected to."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-192/"
+}

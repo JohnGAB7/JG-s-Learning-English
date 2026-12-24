@@ -1,0 +1,1233 @@
+{
+ "id": "b2-197",
+ "niveau": "B2",
+ "numero": 197,
+ "titre": "Succeeding in a job interview",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 630.0,
+ "personnages_secondaires": {
+  "Ms Boyd": "voisine-ainee-pied",
+  "Gaëlle": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Halifax, Gaëlle has an interview for a coordinator's job in a museum.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I work here since 2020.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Succeeding in a job interview.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've been working here since 2020. Or I've worked here since 2020.",
+     "pose": "pouce",
+     "duree": 9.9,
+     "ecrit": "By the end of this video, you can say it right: I've been working here since 2020. / I've worked here since 2020."
+    }
+   ],
+   "ecran": {
+    "titre": "Succeeding in a job interview",
+    "niveau": "B2",
+    "numero": 197
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This is not your whole life. Follow present – past – future: what you do, what led you there, why this job. One minute is enough.",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Present – past – future to introduce yourself; Situation – Task – Action – Result to give evidence.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. present – past – future to introduce yourself; Situation – Task – Action – Result to give evidence."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "present – past – future to introduce yourself; Situation – Task – Action – Result to give evidence",
+    "titre": "“Tell me about yourself”",
+    "aide_fr": "« Tell me about yourself »"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm currently working as an accountant in a small firm. Before that, I spent three years in a bank. I'm now looking for a role with more responsibility.",
+     "pose": "montre",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Step",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "present",
+      "I'm currently working as an accountant in a small firm."
+     ],
+     [
+      "past",
+      "Before that, I spent three years in a bank."
+     ],
+     [
+      "future",
+      "I'm now looking for a role with more responsibility."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The most visible mistake in interviews concerns tenses. Situation still true: present perfect plus for or since. Finished job: past simple.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "The most visible mistake in interviews concerns tenses. Situation still true: present perfect + for / since. Finished job: past simple."
+    }
+   ],
+   "ecran": {
+    "titre": "The right tense",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "present job",
+       "I've been a nurse since 2019."
+      ],
+      [
+       "finished job",
+       "I worked in Lille from 2015 to 2018."
+      ],
+      [
+       "life experience",
+       "I've managed teams of up to ten people."
+      ],
+      [
+       "dated success",
+       "Last year I trained four new colleagues."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For “Tell me about a time when…”, tell a short, true story: Situation, Task, Action (what YOU did), Result (with a figure if possible). Say I, not only we.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "The STAR method",
+    "tableau": {
+     "entetes": [
+      "Letter",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "S",
+       "Our main supplier closed two weeks before Christmas."
+      ],
+      [
+       "T",
+       "I had to find a new one very quickly."
+      ],
+      [
+       "A",
+       "I called fifteen companies and negotiated a trial order."
+      ],
+      [
+       "R",
+       "We delivered every order on time and saved 8% on costs."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A strength plus evidence. A real but manageable weakness plus what you do to improve. Avoid “I'm a perfectionist”, which has become a cliché.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "A strength + evidence. A real but manageable weakness + what you do to improve. Avoid “I'm a perfectionist”, which has become a cliché."
+    }
+   ],
+   "ecran": {
+    "titre": "Strengths, weaknesses, motivation",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Typical answer"
+     ],
+     "lignes": [
+      [
+       "What are your strengths?",
+       "I'm good at explaining complex things simply. For example,…"
+      ],
+      [
+       "What is your main weakness?",
+       "I used to find it hard to delegate, so now I plan tasks with my team every Monday."
+      ],
+      [
+       "Why do you want this job?",
+       "What attracts me is the chance to work with international clients."
+      ],
+      [
+       "Why did you leave?",
+       "I had learnt a lot, but there was no room to grow."
+      ],
+      [
+       "Where do you see yourself in five years?",
+       "I'd like to be leading a small team."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Do you have any questions for us?”: answering no suggests you are not interested. Prepare three questions about the work, not about holidays.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Your questions and the ending",
+    "tableau": {
+     "entetes": [
+      "Moment",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "understand the job",
+       "What does a typical day look like?"
+      ],
+      [
+       "team",
+       "How is the team organised?"
+      ],
+      [
+       "success",
+       "What would success look like after six months?"
+      ],
+      [
+       "next",
+       "What are the next steps?"
+      ],
+      [
+       "if you did not understand",
+       "Could you repeat the question, please?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've been working in logistics for five years.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present perfect continuous: still true.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I've been working in logistics for five years.",
+    "note": "Present perfect continuous: still true."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm now looking for a new challenge.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A classic; add a concrete reason.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm now looking for a new challenge.",
+    "note": "A classic; add a concrete reason."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I worked there for two years, then I moved to Lyon.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For plus past simple: finished.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "for + past simple: finished."
+    }
+   ],
+   "ecran": {
+    "phrase": "I worked there for two years, then I moved to Lyon.",
+    "note": "for + past simple: finished."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "As a result, complaints fell by a third.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A result with a figure.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "As a result, complaints fell by a third.",
+    "note": "A result with a figure."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was responsible for training the new staff.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Responsible for plus -ing.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "responsible for + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "I was responsible for training the new staff.",
+    "note": "responsible for + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What attracts me most is your training programme.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Shows you have done research.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What attracts me most is your training programme.",
+    "note": "Shows you have done research."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Practise the pronunciation of your job and company: these are the words you will certainly need.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Practise the pronunciation of your job and company: these are the words you will certainly need."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Colleague, experience, develop.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "colleague /ˈkɒliːɡ/, experience /ɪkˈspɪəriəns/, develop /dɪˈveləp/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "colleague /ˈkɒliːɡ/, experience /ɪkˈspɪəriəns/, develop /dɪˈveləp/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've worked and I worked: make the v heard, because it changes the meaning.",
+     "pose": "ecoute",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "I've worked and I worked: make the v heard, because it changes the meaning."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A pause to think is normal: “That's a good question. Let me think.”",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A pause to think is normal: “That's a good question. Let me think.”"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Currently. I'm currently studying law.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "currently. I'm currently studying law."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Currently means now, at the moment.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "currently means now, at the moment."
+    }
+   ],
+   "ecran": {
+    "mot": "currently",
+    "exemple": "I'm currently studying law.",
+    "sens": "now, at the moment"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Strength. My main strength is patience.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "strength. My main strength is patience."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Strength means something you do well.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "strength means something you do well."
+    }
+   ],
+   "ecran": {
+    "mot": "strength",
+    "exemple": "My main strength is patience.",
+    "sens": "something you do well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weakness. Everyone has weaknesses.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "weakness. Everyone has weaknesses."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weakness means something you do less well.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "weakness means something you do less well."
+    }
+   ],
+   "ecran": {
+    "mot": "weakness",
+    "exemple": "Everyone has weaknesses.",
+    "sens": "something you do less well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Challenge. I'm ready for a new challenge.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "challenge. I'm ready for a new challenge."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Challenge means something new and difficult.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "challenge means something new and difficult."
+    }
+   ],
+   "ecran": {
+    "mot": "challenge",
+    "exemple": "I'm ready for a new challenge.",
+    "sens": "something new and difficult"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Achieve. What have you achieved?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "achieve. What have you achieved?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Achieve means to succeed in doing.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "achieve means to succeed in doing."
+    }
+   ],
+   "ecran": {
+    "mot": "achieve",
+    "exemple": "What have you achieved?",
+    "sens": "to succeed in doing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Training. I received excellent training.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "training. I received excellent training."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Training means learning the skills for a job.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "training means learning the skills for a job."
+    }
+   ],
+   "ecran": {
+    "mot": "training",
+    "exemple": "I received excellent training.",
+    "sens": "learning the skills for a job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Delegate. Good managers delegate.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "delegate. Good managers delegate."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delegate means to give tasks to others.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "delegate means to give tasks to others."
+    }
+   ],
+   "ecran": {
+    "mot": "delegate",
+    "exemple": "Good managers delegate.",
+    "sens": "to give tasks to others"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reliable. I'm reliable and punctual.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "reliable. I'm reliable and punctual."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reliable means that you can trust.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "reliable means that you can trust."
+    }
+   ],
+   "ecran": {
+    "mot": "reliable",
+    "exemple": "I'm reliable and punctual.",
+    "sens": "that you can trust"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Skill. Teamwork is a useful skill.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "skill. Teamwork is a useful skill."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Skill means an ability to do something well.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "skill means an ability to do something well."
+    }
+   ],
+   "ecran": {
+    "mot": "skill",
+    "exemple": "Teamwork is a useful skill.",
+    "sens": "an ability to do something well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Applicant. There were forty applicants.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "applicant. There were forty applicants."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Applicant means a person who applies for a job.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "applicant means a person who applies for a job."
+    }
+   ],
+   "ecran": {
+    "mot": "applicant",
+    "exemple": "There were forty applicants.",
+    "sens": "a person who applies for a job"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I work here since 2020.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've been working here since 2020. Or I've worked here since 2020.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: I've been working here since 2020. / I've worked here since 2020.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Still true plus since: present perfect.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Still true + since: present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "I work here since 2020.",
+    "juste": "I've been working here since 2020. / I've worked here since 2020.",
+    "pourquoi": "Still true + since: present perfect.",
+    "aide_fr": "Encore vrai + since : present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have worked in Paris in 2016.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I worked in Paris in 2016.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finished date: past simple.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I have worked in Paris in 2016.",
+    "juste": "I worked in Paris in 2016.",
+    "pourquoi": "Finished date: past simple.",
+    "aide_fr": "Date terminée : prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am having ten years of experience.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have ten years' experience. Or I have ten years of experience.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: I have ten years' experience. / I have ten years of experience.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have (possess) without -ing.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I am having ten years of experience.",
+    "juste": "I have ten years' experience. / I have ten years of experience.",
+    "pourquoi": "Have (possess) without -ing.",
+    "aide_fr": "Have (posséder) sans -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I did my formation in Namur.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I did my training in Namur. Or I trained in Namur.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I did my training in Namur. / I trained in Namur.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Learning a job means training.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Learning a job = training."
+    }
+   ],
+   "ecran": {
+    "faux": "I did my formation in Namur.",
+    "juste": "I did my training in Namur. / I trained in Namur.",
+    "pourquoi": "Learning a job = training.",
+    "aide_fr": "Formation professionnelle = training."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I followed studies of law.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I studied law.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Study plus subject.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Study + subject."
+    }
+   ],
+   "ecran": {
+    "faux": "I followed studies of law.",
+    "juste": "I studied law.",
+    "pourquoi": "Study + subject.",
+    "aide_fr": "Study + matière."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Halifax, Gaëlle has an interview for a coordinator's job in a museum.",
+   "personnages": {
+    "Ms Boyd": "voisine-ainee-pied",
+    "Gaëlle": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ms Boyd",
+     "dit": "So, Gaëlle, tell me about yourself.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Expect this first."
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "I'm currently a tour guide in Quebec City. Before that, I studied art history. I'm now looking for a role with more planning.",
+     "pose": "neutre",
+     "duree": 9.9,
+     "note": "Present, past, future."
+    },
+    {
+     "qui": "Ms Boyd",
+     "dit": "Can you tell me about a time when you solved a problem?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A STAR question."
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "Last winter, two guides fell ill on the same day. I had to find a solution for ninety visitors.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "Situation and task."
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "I split the group in three, and asked two volunteers to help. Nobody had to wait more than ten minutes.",
+     "pose": "neutre",
+     "duree": 8.6,
+     "note": "Action and result."
+    },
+    {
+     "qui": "Ms Boyd",
+     "dit": "Impressive. And what would you like to improve?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A gentle way to ask about weaknesses."
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "I used to accept too many tasks. Now I check my priorities with my manager first.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "A real weakness + a solution."
+    },
+    {
+     "qui": "Ms Boyd",
+     "dit": "Do you have any questions for us?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Always say yes."
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "Yes. What would success look like after six months?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "An excellent question."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ms Boyd": "voisine-ainee-pied",
+    "Gaëlle": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ms Boyd",
+     "dit": "So, Gaëlle, tell me about yourself.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "I'm currently a tour guide in Quebec City. Before that, I studied art history. I'm now looking for a role with more planning.",
+     "pose": "neutre",
+     "duree": 9.9,
+     "pause": 10.9
+    },
+    {
+     "qui": "Ms Boyd",
+     "dit": "Can you tell me about a time when you solved a problem?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Gaëlle",
+     "dit": "Last winter, two guides fell ill on the same day. I had to find a solution for ninety visitors.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "pause": 9.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the right tense.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I … here since March. (work)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have worked or have been working or 've worked or 've been working”.",
+     "pose": "pouce",
+     "duree": 6.9,
+     "ecrit": "The answer is “have worked / have been working / 've worked / 've been working”."
+    }
+   ],
+   "ecran": {
+    "question": "I ___ here since March. (work)",
+    "reponse": "have worked / have been working / 've worked / 've been working",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … in a hotel from 2012 to 2014. (work)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “worked”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ in a hotel from 2012 to 2014. (work)",
+    "reponse": "worked",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … three languages so far. (learn)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have learnt or have learned or 've learnt or 've learned”.",
+     "pose": "pouce",
+     "duree": 6.0,
+     "ecrit": "The answer is “have learnt / have learned / 've learnt / 've learned”."
+    }
+   ],
+   "ecran": {
+    "question": "I ___ three languages so far. (learn)",
+    "reponse": "have learnt / have learned / 've learnt / 've learned",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write S, T, A or R.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Customer satisfaction rose by 20 per cent.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Customer satisfaction rose by 20 per cent.",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The computer system broke down on a Saturday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The computer system broke down on a Saturday.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I had to inform two hundred clients.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “T”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I had to inform two hundred clients.",
+    "reponse": "T",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Introduce yourself: present, past, future, in one minute.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "STAR: situation, task, action (I), result with a figure.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "For or since plus present perfect if still true.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "For / since + present perfect if still true."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A real weakness plus what you do to improve.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "A real weakness + what you do to improve."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Introduce yourself: present, past, future, in one minute.",
+     "STAR: situation, task, action (I), result with a figure.",
+     "For / since + present perfect if still true.",
+     "A real weakness + what you do to improve."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-197/"
+}

@@ -1,0 +1,1219 @@
+{
+ "id": "b2-151",
+ "niveau": "B2",
+ "numero": 151,
+ "titre": "The passive voice",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 774.0,
+ "personnages_secondaires": {
+  "Sophie": "voisine-tresses-pied",
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Monday morning at a small start-up in Montreal. Sophie arrives and finds her colleague Daniel at reception.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am born in 1995.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The passive voice.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I was born in 1995.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The passive voice",
+    "niveau": "B2",
+    "numero": 151
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Every passive has the same structure: the verb “be” carries the tense, and the main verb is a past participle (the third form: written, taken, built; -ed for regular verbs).",
+     "pose": "presente",
+     "duree": 12.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Subject plus be (in the right tense) plus past participle ( plus by plus agent, only when useful).",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Look at the board. subject + be (in the right tense) + past participle (+ by + agent, only when useful)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "subject + be (in the right tense) + past participle (+ by + agent, only when useful)",
+    "titre": "Form: be + past participle",
+    "aide_fr": "La forme : be + participe passé"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The offices are cleaned every day. The road is being repaired. My phone was stolen. She was being interviewed. The flight has been cancelled.",
+     "pose": "montre",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Tense",
+     "Active",
+     "Passive"
+    ],
+    "lignes": [
+     [
+      "Present simple",
+      "They clean the offices every day.",
+      "The offices are cleaned every day."
+     ],
+     [
+      "Present continuous",
+      "They are repairing the road.",
+      "The road is being repaired."
+     ],
+     [
+      "Past simple",
+      "Someone stole my phone.",
+      "My phone was stolen."
+     ],
+     [
+      "Past continuous",
+      "They were interviewing her.",
+      "She was being interviewed."
+     ],
+     [
+      "Present perfect",
+      "They have cancelled the flight.",
+      "The flight has been cancelled."
+     ],
+     [
+      "Future with will",
+      "They will announce the results.",
+      "The results will be announced."
+     ],
+     [
+      "Be going to",
+      "They are going to close the factory.",
+      "The factory is going to be closed."
+     ],
+     [
+      "Modal",
+      "You must sign the form.",
+      "The form must be signed."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use the passive when the doer (the agent) is unknown, obvious or unimportant. What matters is what happens.",
+     "pose": "explique",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "The passive also helps to organise information. English likes to start a sentence with known information (the topic) and to finish with new information. The passive lets you keep the same subject from one sentence to the next.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Why choose the passive?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Most passive sentences do not mention the agent. Add “by plus agent” only when it gives new or important information.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Most passive sentences do not mention the agent. Add “by + agent” only when it gives new or important information."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sentences like “The letter was written by someone” or “English is spoken by people in Canada” add nothing, so leave the agent out.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "With or without “by”?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Verbs like give, send, offer, show, lend, pay, promise, award and teach have two objects, so they can have two passives. The more natural one usually starts with the person: “I was given a laptop.”",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "The other one starts with the thing and keeps “to”: “A laptop was given to me.” It is correct but less common, unless the thing is the topic of the sentence.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Verbs with two objects",
+    "tableau": {
+     "entetes": [
+      "Active",
+      "Passive: person as subject",
+      "Passive: thing as subject"
+     ],
+     "lignes": [
+      [
+       "They offered Ama a job.",
+       "Ama was offered a job.",
+       "A job was offered to Ama."
+      ],
+      [
+       "The bank sent me a new card.",
+       "I was sent a new card.",
+       "A new card was sent to me."
+      ],
+      [
+       "They explained the procedure to us.",
+       "Not possible: *We were explained…",
+       "The procedure was explained to us."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With a verb plus preposition or particle (look after, laugh at, deal with, put off, turn down), the preposition stays with the verb in the passive, even at the end of the sentence.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "With a verb + preposition or particle (look after, laugh at, deal with, put off, turn down), the preposition stays with the verb in the passive, even at the end of the sentence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Be born” is always passive, and we use the past for a fact about birth: “I was born in Liège in 1994.” “I am born” is wrong.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Prepositional verbs, “be born” and intransitive verbs",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In questions and negatives, the auxiliary moves or takes “not”: “Was the parcel delivered?”, “The decision hasn't been made yet”, “When will the results be published?”",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "In speech, “get” often replaces “be” for a sudden event, often unpleasant or unexpected: get hurt, get fired, get stolen, get paid, get invited. “He got injured during the match.” The get-passive is informal and is not used with state verbs (we say “She is known”, not “She gets known” for a permanent state).",
+     "pose": "explique",
+     "duree": 23.1
+    }
+   ],
+   "ecran": {
+    "titre": "Questions, negatives and the “get” passive",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My car was stolen last night.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Unknown agent: we don't know who stole it.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "My car was stolen last night.",
+    "note": "Unknown agent: we don't know who stole it."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The suspect was arrested at the airport.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Obvious agent: the police.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The suspect was arrested at the airport.",
+    "note": "Obvious agent: the police."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rice is grown in many parts of Cameroon.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Unimportant agent: the topic is rice.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Rice is grown in many parts of Cameroon.",
+    "note": "Unimportant agent: the topic is rice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The Eiffel Tower was completed in 1889. It was designed by Gustave Eiffel's company.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Same subject in both sentences; the new information comes at the end.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The Eiffel Tower was completed in 1889. It was designed by Gustave Eiffel's company.",
+    "note": "Same subject in both sentences; the new information comes at the end."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Visitors are requested not to touch the paintings.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Official notice, formal register.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Visitors are requested not to touch the paintings.",
+    "note": "Official notice, formal register."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Things Fall Apart was written by Chinua Achebe.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The writer is the key information, so “by” is useful.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Things Fall Apart was written by Chinua Achebe.",
+    "note": "The writer is the key information, so “by” is useful."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Inside a sentence, “was” and “were” are weak: ⟦wəz⟧ and ⟦wə⟧. “It was stolen” sounds like ⟦ɪt wəz ˈstəʊlən⟧.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "Inside a sentence, “was” and “were” are weak: /wəz/ and /wə/. “It was stolen” sounds like /ɪt wəz ˈstəʊlən/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Was. Were. It was stolen.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Inside a sentence, “was” and “were” are weak: /wəz/ and /wə/. “It was stolen” sounds like /ɪt wəz ˈstəʊlən/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In fast British speech, “been” is often reduced to: “It's been done”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "In fast British speech, “been” is often reduced to /bɪn/: “It's been done” /ɪts bɪn ˈdʌn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Been. It's been done.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In fast British speech, “been” is often reduced to /bɪn/: “It's been done” /ɪts bɪn ˈdʌn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The main stress falls on the past participle, which carries the meaning: “The flight's been CANcelled.”",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The flight's been cancelled.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The main stress falls on the past participle, which carries the meaning: “The flight's been CANcelled.”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Watch the -ed endings: t after a voiceless sound (asked, fixed), d after a voiced sound (cleaned, delivered), id after t or d (invited, decided).",
+     "pose": "ecoute",
+     "duree": 10.7,
+     "ecrit": "Watch the -ed endings: /t/ after a voiceless sound (asked, fixed), /d/ after a voiced sound (cleaned, delivered), /ɪd/ after t or d (invited, decided)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Watch the -ed endings: /t/ after a voiceless sound (asked, fixed), /d/ after a voiced sound (cleaned, delivered), /ɪd/ after t or d (invited, decided)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Steal. My wallet was stolen on the bus.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "steal. My wallet was stolen on the bus."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Steal means to take something that is not yours (steal – stole – stolen).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "steal means to take something that is not yours (steal – stole – stolen)."
+    }
+   ],
+   "ecran": {
+    "mot": "steal",
+    "exemple": "My wallet was stolen on the bus.",
+    "sens": "to take something that is not yours (steal – stole – stolen)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Break into. Their house was broken into last year.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "break into. Their house was broken into last year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Break into means to enter a building illegally, usually to steal.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "break into means to enter a building illegally, usually to steal."
+    }
+   ],
+   "ecran": {
+    "mot": "break into",
+    "exemple": "Their house was broken into last year.",
+    "sens": "to enter a building illegally, usually to steal"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Arrest. Two men were arrested near the station.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "arrest. Two men were arrested near the station."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Arrest means (of the police) to take someone away because they may have committed a crime.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "arrest means (of the police) to take someone away because they may have committed a crime."
+    }
+   ],
+   "ecran": {
+    "mot": "arrest",
+    "exemple": "Two men were arrested near the station.",
+    "sens": "(of the police) to take someone away because they may have committed a crime"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Injure. Nobody was injured in the fire.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "injure. Nobody was injured in the fire."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Injure means to hurt someone, for example in an accident.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "injure means to hurt someone, for example in an accident."
+    }
+   ],
+   "ecran": {
+    "mot": "injure",
+    "exemple": "Nobody was injured in the fire.",
+    "sens": "to hurt someone, for example in an accident"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cancel. The concert has been cancelled.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cancel. The concert has been cancelled."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cancel means to decide that a planned event will not happen.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "cancel means to decide that a planned event will not happen."
+    }
+   ],
+   "ecran": {
+    "mot": "cancel",
+    "exemple": "The concert has been cancelled.",
+    "sens": "to decide that a planned event will not happen"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Postpone. The meeting was postponed until Friday.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "postpone. The meeting was postponed until Friday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Postpone means to move an event to a later time.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "postpone means to move an event to a later time."
+    }
+   ],
+   "ecran": {
+    "mot": "postpone",
+    "exemple": "The meeting was postponed until Friday.",
+    "sens": "to move an event to a later time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Found. The company was founded in 1998.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "found. The company was founded in 1998."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Found means to start an organisation (found – founded – founded; not the past of find).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "found means to start an organisation (found – founded – founded; not the past of find)."
+    }
+   ],
+   "ecran": {
+    "mot": "found",
+    "exemple": "The company was founded in 1998.",
+    "sens": "to start an organisation (found – founded – founded; not the past of find)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Award. She was awarded a scholarship.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "award. She was awarded a scholarship."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Award means to officially give someone a prize or money.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "award means to officially give someone a prize or money."
+    }
+   ],
+   "ecran": {
+    "mot": "award",
+    "exemple": "She was awarded a scholarship.",
+    "sens": "to officially give someone a prize or money"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Launch. The new app will be launched in May.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "launch. The new app will be launched in May."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Launch means to start or introduce a new product or project.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "launch means to start or introduce a new product or project."
+    }
+   ],
+   "ecran": {
+    "mot": "launch",
+    "exemple": "The new app will be launched in May.",
+    "sens": "to start or introduce a new product or project"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Back up. All files are backed up every night.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "back up. All files are backed up every night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Back up means to make a copy of computer data.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "back up means to make a copy of computer data."
+    }
+   ],
+   "ecran": {
+    "mot": "back up",
+    "exemple": "All files are backed up every night.",
+    "sens": "to make a copy of computer data"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am born in 1995.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was born in 1995.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a date of birth, “be born” is always in the past.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "I am born in 1995.",
+    "juste": "I was born in 1995.",
+    "pourquoi": "For a date of birth, “be born” is always in the past.",
+    "aide_fr": "Pour une date de naissance, « be born » est toujours au passé."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The accident was happened at night.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The accident happened at night.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Happen” has no object, so it is never passive.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "“happen” has no object, so it is never passive."
+    }
+   ],
+   "ecran": {
+    "faux": "The accident was happened at night.",
+    "juste": "The accident happened at night.",
+    "pourquoi": "“happen” has no object, so it is never passive.",
+    "aide_fr": "happen n'a pas de complément d'objet : il ne se met jamais au passif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The new hospital is building.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The new hospital is being built.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Action in progress in the passive: is being plus past participle.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Action in progress in the passive: is being + past participle."
+    }
+   ],
+   "ecran": {
+    "faux": "The new hospital is building.",
+    "juste": "The new hospital is being built.",
+    "pourquoi": "Action in progress in the passive: is being + past participle.",
+    "aide_fr": "Action en cours au passif : is being + participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was explained the problem.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The problem was explained to me.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Explain” cannot have the person as the passive subject.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "“explain” cannot have the person as the passive subject."
+    }
+   ],
+   "ecran": {
+    "faux": "I was explained the problem.",
+    "juste": "The problem was explained to me.",
+    "pourquoi": "“explain” cannot have the person as the passive subject.",
+    "aide_fr": "explain ne permet pas de mettre la personne en sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "English is spoken by people in many countries.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: English is spoken in many countries.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“By people” gives no information, so leave it out.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "“by people” gives no information, so leave it out."
+    }
+   ],
+   "ecran": {
+    "faux": "English is spoken by people in many countries.",
+    "juste": "English is spoken in many countries.",
+    "pourquoi": "“by people” gives no information, so leave it out.",
+    "aide_fr": "« by people » n'apporte aucune information : on l'omet."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday morning at a small start-up in Montreal. Sophie arrives and finds her colleague Daniel at reception.",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "Why are the police here? What happened?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "“happened”: active, never passive."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "The office was broken into over the weekend. Three laptops were stolen.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Past simple passive; agent unknown."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Oh no! Was anything else taken?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Passive question: was + subject + participle."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Not as far as we know. The back door was forced open, and the alarm was switched off.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Phrasal verb: switch off → be switched off."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "And our client files? Were they on those laptops?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A simple past question with “be”."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Don't worry, everything is backed up every night. The data is being restored right now.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Present simple passive (routine) and present continuous passive (now)."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Have the clients been told?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Present perfect passive question."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Not yet. An email will be sent this afternoon, once the police report has been written.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Future passive and present perfect passive after “once”."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Why are the police here? What happened?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Daniel",
+     "dit": "The office was broken into over the weekend. Three laptops were stolen.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Oh no! Was anything else taken?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Not as far as we know. The back door was forced open, and the alarm was switched off.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active or passive. If it is passive, name the tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say if the sentence is active or passive. If it is passive, name the tense.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "The results are being checked.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Passive, present continuous (is or are being plus past participle)”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “Passive, present continuous (is / are being + past participle)”."
+    }
+   ],
+   "ecran": {
+    "question": "The results are being checked.",
+    "reponse": "Passive, present continuous (is / are being + past participle).",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active or passive. If it is passive, name the tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They have opened a new branch in Douala.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Active (present perfect)”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "They have opened a new branch in Douala.",
+    "reponse": "Active (present perfect).",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active or passive. If it is passive, name the tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The windows were cleaned yesterday.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Passive, past simple”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The windows were cleaned yesterday.",
+    "reponse": "Passive, past simple.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the passive, in the right tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in brackets into the passive, in the right tense.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Coffee … (grow) in the west of Cameroon.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is grown”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Coffee ___ (grow) in the west of Cameroon.",
+    "reponse": "is grown",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the passive, in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The museum … (build) in 1905.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was built”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The museum ___ (build) in 1905.",
+    "reponse": "was built",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the passive, in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry, the room isn't ready. It … (clean) at the moment.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is being cleaned”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Sorry, the room isn't ready. It ___ (clean) at the moment.",
+    "reponse": "is being cleaned",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Passive means be in the right tense plus past participle: is done, was done, is being done, has been done, will be done.",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "Passive = be in the right tense + past participle: is done, was done, is being done, has been done, will be done."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use it when the agent is unknown, obvious or unimportant, and to keep the same topic; add “by” only when the agent is useful information.",
+     "pose": "presente",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two-object verbs: “I was given or offered or sent…”; but “It was explained to me”.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Two-object verbs: “I was given / offered / sent…”; but “It was explained to me”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The preposition stays: be looked after, be dealt with. Say “I was born”; happen, arrive and die are never passive.",
+     "pose": "presente",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Passive = be in the right tense + past participle: is done, was done, is being done, has been done, will be done.",
+     "Use it when the agent is unknown, obvious or unimportant, and to keep the same topic; add “by” only when the agent is useful information.",
+     "Two-object verbs: “I was given / offered / sent…”; but “It was explained to me”.",
+     "The preposition stays: be looked after, be dealt with. Say “I was born”; happen, arrive and die are never passive."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-151/"
+}

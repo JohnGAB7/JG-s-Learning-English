@@ -1,0 +1,1208 @@
+{
+ "id": "b2-162",
+ "niveau": "B2",
+ "numero": 162,
+ "titre": "Participle clauses",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 760.0,
+ "personnages_secondaires": {
+  "Étienne": "etudiant-pied",
+  "Kemi": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A guided tour of Old Quebec. The guide, Étienne, is showing the city to Kemi, a tourist from Lagos.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Walking to work, the rain started.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Participle clauses.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Walking to work, I was caught in the rain. Or While I was walking to work, it started to rain.",
+     "pose": "pouce",
+     "duree": 13.3,
+     "ecrit": "By the end of this video, you can say it right: Walking to work, I was caught in the rain. / While I was walking to work, it started to rain."
+    }
+   ],
+   "ecran": {
+    "titre": "Participle clauses",
+    "niveau": "B2",
+    "numero": 162
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A participle clause has no subject and no full verb. It replaces a clause with because, when, after, which… and makes the sentence shorter.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. -ing (active), past participle (passive), Having plus past participle (earlier), Not plus participle — same subject as the main clause.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Look at the board. -ing (active) · past participle (passive) · Having + past participle (earlier) · Not + participle — same subject as the main clause."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "-ing (active) · past participle (passive) · Having + past participle (earlier) · Not + participle — same subject as the main clause",
+    "titre": "The principle: one shared subject",
+    "aide_fr": "Le principe : un sujet commun"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Feeling tired, I went to bed early. Built in 1880, the bridge is still in use. Having finished the report, he went home. Having been warned, we took umbrellas. Not knowing the way, we asked for help.",
+     "pose": "montre",
+     "duree": 15.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "-ing",
+      "active, same time or reason",
+      "Feeling tired, I went to bed early."
+     ],
+     [
+      "past participle",
+      "passive",
+      "Built in 1880, the bridge is still in use."
+     ],
+     [
+      "Having + past participle",
+      "active, earlier action",
+      "Having finished the report, he went home."
+     ],
+     [
+      "Having been + past participle",
+      "passive, earlier action",
+      "Having been warned, we took umbrellas."
+     ],
+     [
+      "Not + participle",
+      "negative",
+      "Not knowing the way, we asked for help."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It shows an active action by the subject and, depending on the context: an action at the same time (while), an action immediately followed by another, a reason (as, because) or a result after a comma (which caused…).",
+     "pose": "explique",
+     "duree": 16.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a result, the participle clause comes at the end: “The storm hit the coast, destroying hundreds of houses.”",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "The present participle (-ing)",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The past participle alone has a passive meaning: the subject receives the action. “Built in 1880, the bridge…” means The bridge, which was built in 1880, …",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "The past participle alone has a passive meaning: the subject receives the action. “Built in 1880, the bridge…” = The bridge, which was built in 1880, …"
+    },
+    {
+     "qui": "marvette",
+     "dit": "It can also express a condition or a reason: “Used correctly, this tool can save you hours” (if it is used correctly). “Shocked by the news, she sat down” (because she was shocked).",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "The past participle: passive meaning",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Having plus past participle” shows clearly that the first action finished before the second (after doing…). It often expresses a reason too.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "“Having + past participle” shows clearly that the first action finished before the second (after doing…). It often expresses a reason too."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the passive: “Having been plus past participle”. “Having been told the news, he called his mother.”",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "In the passive: “Having been + past participle”. “Having been told the news, he called his mother.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Having + past participle: the earlier action",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A relative clause can often be reduced: remove the relative pronoun and the auxiliary. Use the present participle for an active meaning and the past participle for a passive meaning.",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Note: the -ing form does not only replace a continuous form. “People living near the airport” means people who live (not only “who are living”) near the airport.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Note: the -ing form does not only replace a continuous form. “People living near the airport” = people who live (not only “who are living”) near the airport."
+    }
+   ],
+   "ecran": {
+    "titre": "Reduced relative clauses",
+    "tableau": {
+     "entetes": [
+      "Full relative clause",
+      "Reduced relative clause"
+     ],
+     "lignes": [
+      [
+       "The woman who is sitting next to me is from Kigali.",
+       "The woman sitting next to me is from Kigali."
+      ],
+      [
+       "People who live near the airport complain about the noise.",
+       "People living near the airport complain about the noise."
+      ],
+      [
+       "The cars that are parked outside belong to the hotel.",
+       "The cars parked outside belong to the hotel."
+      ],
+      [
+       "Most goods that are sold here are made locally.",
+       "Most goods sold here are made locally."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You can keep a conjunction before the participle clause to make the meaning precise: after or before or since or while or when plus -ing; when or once or if or unless or until plus past participle. “After finishing work, I went to the gym.” “Once opened, the jar must be kept in the fridge.”",
+     "pose": "explique",
+     "duree": 23.6,
+     "ecrit": "You can keep a conjunction before the participle clause to make the meaning precise: after / before / since / while / when + -ing; when / once / if / unless / until + past participle. “After finishing work, I went to the gym.” “Once opened, the jar must be kept in the fridge.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The negative goes before the participle: “Not knowing what to do…”, “Not having received an answer…”. Never “Knowing not…”.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Conjunctions, negatives and dangling participles",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Opening the door, she saw a huge parcel on the floor.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost at the same time.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Opening the door, she saw a huge parcel on the floor.",
+    "note": "Almost at the same time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Knowing that he was tired, I didn't call him.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Reason: because I knew.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Knowing that he was tired, I didn't call him.",
+    "note": "Reason: because I knew."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The train broke down near Charleroi, causing long delays.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Result.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The train broke down near Charleroi, causing long delays.",
+    "note": "Result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Smiling, the teacher handed back our tests.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Manner: how she did it.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Smiling, the teacher handed back our tests.",
+    "note": "Manner: how she did it."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Written in 1958, Things Fall Apart is still widely read.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Which was written in 1958.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Written in 1958, Things Fall Apart is still widely read.",
+    "note": "Which was written in 1958."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Located near the river, the hotel has beautiful views.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Which is located near the river.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Located near the river, the hotel has beautiful views.",
+    "note": "Which is located near the river."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A participle clause at the start of a sentence ends with a slight rise and a pause (the comma): “Feeling tired ↗, | I went to bed ↘”.",
+     "pose": "ecoute",
+     "duree": 12.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: “Feeling tired ↗.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A participle clause at the start of a sentence ends with a slight rise and a pause (the comma): “Feeling tired ↗, | I went to bed ↘”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“-ing” is ⟦ɪŋ⟧: one nasal sound, with no audible at the end. Avoid in formal style.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“-ing” is /ɪŋ/: one nasal sound, with no audible /g/ at the end. Avoid /ɪn/ in formal style."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“-ing” is /ɪŋ/: one nasal sound, with no audible /g/ at the end. Avoid /ɪn/ in formal style."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Having” is stressed on the first syllable and is never reduced.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“Having” /ˈhævɪŋ/ is stressed on the first syllable and is never reduced."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Having.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Having” /ˈhævɪŋ/ is stressed on the first syllable and is never reduced."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed participles: t, d or id: located, surrounded, parked.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "-ed participles: /t/, /d/ or /ɪd/: located /ləʊˈkeɪtɪd/, surrounded /səˈraʊndɪd/, parked /pɑːkt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Located. Surrounded. Parked.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "-ed participles: /t/, /d/ or /ɪd/: located /ləʊˈkeɪtɪd/, surrounded /səˈraʊndɪd/, parked /pɑːkt/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Located. The hotel is located near the station.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "located. The hotel is located near the station."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Located means in a particular place.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "located means in a particular place."
+    }
+   ],
+   "ecran": {
+    "mot": "located",
+    "exemple": "The hotel is located near the station.",
+    "sens": "in a particular place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Surrounded. The village is surrounded by hills.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "surrounded. The village is surrounded by hills."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Surrounded means with things all around it.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "surrounded means with things all around it."
+    }
+   ],
+   "ecran": {
+    "mot": "surrounded",
+    "exemple": "The village is surrounded by hills.",
+    "sens": "with things all around it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Overlook. Our room overlooks the sea.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "overlook. Our room overlooks the sea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Overlook means to have a view of a place from above.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "overlook means to have a view of a place from above."
+    }
+   ],
+   "ecran": {
+    "mot": "overlook",
+    "exemple": "Our room overlooks the sea.",
+    "sens": "to have a view of a place from above"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Landmark. The Atomium is a famous Brussels landmark.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "landmark. The Atomium is a famous Brussels landmark."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Landmark means a famous building or place that is easy to recognise.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "landmark means a famous building or place that is easy to recognise."
+    }
+   ],
+   "ecran": {
+    "mot": "landmark",
+    "exemple": "The Atomium is a famous Brussels landmark.",
+    "sens": "a famous building or place that is easy to recognise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Heritage. The old town is a World Heritage Site.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "heritage. The old town is a World Heritage Site."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Heritage means the history, buildings and traditions of a place.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "heritage means the history, buildings and traditions of a place."
+    }
+   ],
+   "ecran": {
+    "mot": "heritage",
+    "exemple": "The old town is a World Heritage Site.",
+    "sens": "the history, buildings and traditions of a place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wander. We wandered around the old streets.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "wander. We wandered around the old streets."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wander means to walk slowly with no special purpose.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "wander means to walk slowly with no special purpose."
+    }
+   ],
+   "ecran": {
+    "mot": "wander",
+    "exemple": "We wandered around the old streets.",
+    "sens": "to walk slowly with no special purpose"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Settler. The first settlers arrived in 1608.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "settler. The first settlers arrived in 1608."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Settler means a person who goes to live in a new place.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "settler means a person who goes to live in a new place."
+    }
+   ],
+   "ecran": {
+    "mot": "settler",
+    "exemple": "The first settlers arrived in 1608.",
+    "sens": "a person who goes to live in a new place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fortified. It was a fortified city.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "fortified. It was a fortified city."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fortified means protected by walls.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "fortified means protected by walls."
+    }
+   ],
+   "ecran": {
+    "mot": "fortified",
+    "exemple": "It was a fortified city.",
+    "sens": "protected by walls"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stroll. Let's take a stroll along the river.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "stroll. Let's take a stroll along the river."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stroll means a slow, relaxed walk; to walk slowly.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "stroll means a slow, relaxed walk; to walk slowly."
+    }
+   ],
+   "ecran": {
+    "mot": "stroll",
+    "exemple": "Let's take a stroll along the river.",
+    "sens": "a slow, relaxed walk; to walk slowly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Approximately. The tour takes approximately two hours.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "approximately. The tour takes approximately two hours."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Approximately means about; not exactly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "approximately means about; not exactly."
+    }
+   ],
+   "ecran": {
+    "mot": "approximately",
+    "exemple": "The tour takes approximately two hours.",
+    "sens": "about; not exactly"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Walking to work, the rain started.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Walking to work, I was caught in the rain. Or While I was walking to work, it started to rain.",
+     "pose": "montre",
+     "duree": 9.4,
+     "ecrit": "Oops! Say: Walking to work, I was caught in the rain. / While I was walking to work, it started to rain.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The subject of the participle clause must be the subject of the main clause.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "faux": "Walking to work, the rain started.",
+    "juste": "Walking to work, I was caught in the rain. / While I was walking to work, it started to rain.",
+    "pourquoi": "The subject of the participle clause must be the subject of the main clause.",
+    "aide_fr": "Le sujet de la participiale doit être celui de la principale."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Arrived at the hotel, we had a shower.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Having arrived at the hotel (When we arrived at the hotel), we had a shower.",
+     "pose": "montre",
+     "duree": 7.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Arrive” has no passive: no past participle alone.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“arrive” has no passive: no past participle alone."
+    }
+   ],
+   "ecran": {
+    "faux": "Arrived at the hotel, we had a shower.",
+    "juste": "Having arrived at the hotel (When we arrived at the hotel), we had a shower.",
+    "pourquoi": "“arrive” has no passive: no past participle alone.",
+    "aide_fr": "« arrive » n'a pas de passif : pas de participe passé seul."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "After finish my homework, I watched TV.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: After finishing my homework, I watched TV.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a preposition or conjunction: -ing.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "After a preposition / conjunction: -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "After finish my homework, I watched TV.",
+    "juste": "After finishing my homework, I watched TV.",
+    "pourquoi": "After a preposition / conjunction: -ing.",
+    "aide_fr": "Après une préposition / conjonction : -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Knowing not the answer, she stayed silent.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Not knowing the answer, she stayed silent.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Not” goes before the participle.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Knowing not the answer, she stayed silent.",
+    "juste": "Not knowing the answer, she stayed silent.",
+    "pourquoi": "“Not” goes before the participle.",
+    "aide_fr": "« Not » devant le participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Having finish the report, she went home.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Having finished the report, she went home.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Having plus past participle.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Having + past participle."
+    }
+   ],
+   "ecran": {
+    "faux": "Having finish the report, she went home.",
+    "juste": "Having finished the report, she went home.",
+    "pourquoi": "Having + past participle.",
+    "aide_fr": "Having + participe passé."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A guided tour of Old Quebec. The guide, Étienne, is showing the city to Kemi, a tourist from Lagos.",
+   "personnages": {
+    "Étienne": "etudiant-pied",
+    "Kemi": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Étienne",
+     "dit": "Founded in 1608, Quebec City is one of the oldest cities in North America.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Past participle: passive meaning."
+    },
+    {
+     "qui": "Kemi",
+     "dit": "Is that why it has walls all around it?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A simple question."
+    },
+    {
+     "qui": "Étienne",
+     "dit": "Exactly. Surrounded by stone walls, the old town was easy to defend.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Past participle: reason."
+    },
+    {
+     "qui": "Kemi",
+     "dit": "And that huge building on the hill?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A simple question."
+    },
+    {
+     "qui": "Étienne",
+     "dit": "That's the Château Frontenac. Built as a hotel in 1893, it overlooks the St Lawrence River.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Past participle clause."
+    },
+    {
+     "qui": "Kemi",
+     "dit": "It's beautiful. Having seen so many photos, I feel as if I already know it.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Having + past participle: earlier action, reason."
+    },
+    {
+     "qui": "Étienne",
+     "dit": "Most people visiting the city say that. Walking down these streets, you really feel the history.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Reduced relative; -ing clause with the same subject."
+    },
+    {
+     "qui": "Kemi",
+     "dit": "Not knowing much French, I was worried, but everyone has been so kind.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Negative participle clause: reason."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Étienne": "etudiant-pied",
+    "Kemi": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Étienne",
+     "dit": "Founded in 1608, Quebec City is one of the oldest cities in North America.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Kemi",
+     "dit": "Is that why it has walls all around it?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Étienne",
+     "dit": "Exactly. Surrounded by stone walls, the old town was easy to defend.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Kemi",
+     "dit": "And that huge building on the hill?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Explain the meaning of the participle clause (reason, passive, earlier action, result).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Explain the meaning of the participle clause (reason, passive, earlier action, result).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Feeling tired, I went to bed early.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Reason: because I felt tired”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "Feeling tired, I went to bed early.",
+    "reponse": "Reason: because I felt tired.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Explain the meaning of the participle clause (reason, passive, earlier action, result).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Built in 1910, the station is a historic monument.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Passive: the station, which was built in 1910”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "Built in 1910, the station is a historic monument.",
+    "reponse": "Passive: the station, which was built in 1910.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Explain the meaning of the participle clause (reason, passive, earlier action, result).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Having finished dinner, we went for a walk.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Earlier action: after we had finished dinner”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "Having finished dinner, we went for a walk.",
+    "reponse": "Earlier action: after we had finished dinner.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct participle form of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct participle form of the verb in brackets.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "… (not or know) the way, we asked a police officer.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "… (not / know) the way, we asked a police officer.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Not knowing”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "___ (not / know) the way, we asked a police officer.",
+    "reponse": "Not knowing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct participle form of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… (write) in 1958, the novel is still popular today.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Written”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ (write) in 1958, the novel is still popular today.",
+    "reponse": "Written",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct participle form of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… (finish) her degree, she moved to Toronto.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Having finished”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "___ (finish) her degree, she moved to Toronto.",
+    "reponse": "Having finished",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Participle clause means a reduced clause with no subject and no full verb, mainly in writing.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Participle clause = a reduced clause with no subject and no full verb, mainly in writing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "-ing means active (same time, reason, result); past participle means passive; Having plus past participle means earlier action.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "-ing = active (same time, reason, result); past participle = passive; Having + past participle = earlier action."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reduced relatives: people living here (who live), cars parked outside (that are parked).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: Not knowing…, Not having heard…; conjunctions are possible: after finishing, once opened.",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Participle clause = a reduced clause with no subject and no full verb, mainly in writing.",
+     "-ing = active (same time, reason, result); past participle = passive; Having + past participle = earlier action.",
+     "Reduced relatives: people living here (who live), cars parked outside (that are parked).",
+     "Negative: Not knowing…, Not having heard…; conjunctions are possible: after finishing, once opened."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-162/"
+}

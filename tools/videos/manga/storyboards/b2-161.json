@@ -1,0 +1,1227 @@
+{
+ "id": "b2-161",
+ "niveau": "B2",
+ "numero": 161,
+ "titre": "Cleft sentences (What I need is…, It was … that)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 717.0,
+ "personnages_secondaires": {
+  "Sabrina": "cliente-pied",
+  "Jonathan": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Ottawa, Jonathan and Sabrina have a friendly argument after finding their restaurant closed on their wedding anniversary.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "What I need, it's a holiday.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Cleft sentences (What I need is…, It was … that).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: What I need is a holiday.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Cleft sentences (What I need is…, It was … that)",
+    "niveau": "B2",
+    "numero": 161
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A cleft sentence divides one idea into two clauses so that one element stands out: you correct a mistake, contrast two things or build up to the important information.",
+     "pose": "presente",
+     "duree": 12.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. It is or was plus element plus that or who …, What plus subject plus verb plus is or was plus element.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Look at the board. It is / was + element + that / who … · What + subject + verb + is / was + element."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "It is / was + element + that / who … · What + subject + verb + is / was + element",
+    "titre": "What is a cleft sentence for?",
+    "aide_fr": "À quoi sert une phrase clivée ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was Awa who won the prize. It was my keys that I lost (not my wallet). It was in Brussels that we met. It was because of the noise that she left. It's the delay that worries me.",
+     "pose": "montre",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Neutral sentence",
+     "Highlighted element",
+     "Cleft sentence"
+    ],
+    "lignes": [
+     [
+      "Awa won the prize.",
+      "the subject",
+      "It was Awa who won the prize."
+     ],
+     [
+      "I lost my keys.",
+      "the object",
+      "It was my keys that I lost (not my wallet)."
+     ],
+     [
+      "We met in Brussels.",
+      "the place",
+      "It was in Brussels that we met."
+     ],
+     [
+      "She left because of the noise.",
+      "the reason",
+      "It was because of the noise that she left."
+     ],
+     [
+      "The delay worries me.",
+      "the subject (present)",
+      "It's the delay that worries me."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Structure: It plus be plus highlighted element plus that or who plus rest of the sentence. Use “who” for a person (“that” is also possible) and “that” for everything else. Avoid “which” here.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "Structure: It + be + highlighted element + that / who + rest of the sentence. Use “who” for a person (“that” is also possible) and “that” for everything else. Avoid “which” here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "You can highlight a subject, an object or a circumstance (place, time, reason), but not the verb itself.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "It-clefts: It is / was + element + that / who",
+    "tableau": {
+     "entetes": [
+      "Neutral sentence",
+      "Highlighted element",
+      "Cleft sentence"
+     ],
+     "lignes": [
+      [
+       "Awa won the prize.",
+       "the subject",
+       "It was Awa who won the prize."
+      ],
+      [
+       "I lost my keys.",
+       "the object",
+       "It was my keys that I lost (not my wallet)."
+      ],
+      [
+       "We met in Brussels.",
+       "the place",
+       "It was in Brussels that we met."
+      ],
+      [
+       "She left because of the noise.",
+       "the reason",
+       "It was because of the noise that she left."
+      ],
+      [
+       "The delay worries me.",
+       "the subject (present)",
+       "It's the delay that worries me."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Structure: What plus subject plus verb plus be plus highlighted element. “What” means “the thing that”. The important information comes at the end, after “is or was”.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Structure: What + subject + verb + be + highlighted element. “What” means “the thing that”. The important information comes at the end, after “is / was”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To highlight an action, use “do”: “What I did was (to) call the police.” After “was”, use the base form, with or without “to”.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "What-clefts: What + clause + be + element",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Other words can replace “What”: All ( means the only thing), The thing (that), The reason (why), The place (where), The person (who), The day (when), The only thing.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Other words can replace “What”: All (= the only thing), The thing (that), The reason (why), The place (where), The person (who), The day (when), The only thing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“All I want is…” is very common and means “I only want…”: “All I want is some peace and quiet.”",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Common variants",
+    "tableau": {
+     "entetes": [
+      "Beginning",
+      "Example",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "All…",
+       "All I want is to sleep.",
+       "I only want to sleep."
+      ],
+      [
+       "The thing (that)…",
+       "The thing I love about Montreal is the festivals.",
+       "What I love…"
+      ],
+      [
+       "The reason (why)…",
+       "The reason why I left is that I was bored.",
+       "I left because…"
+      ],
+      [
+       "The place where…",
+       "The place where we met was a café in Liège.",
+       "We met in…"
+      ],
+      [
+       "The person who…",
+       "The person who helped me most was my aunt.",
+       "My aunt helped me most."
+      ],
+      [
+       "The only thing…",
+       "The only thing I regret is not learning sooner.",
+       "My one regret."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After a what-cleft, “be” is usually singular, even when the element is plural: “What we need is more teachers.” (“are” is possible but less common.)",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "No comma and no extra “it”: “What I need is a coffee”, never “What I need, it's a coffee”.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Agreement, punctuation and errors to avoid",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was Marie who sent the email, not Paul.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Highlighting the subject, contrast.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It was Marie who sent the email, not Paul.",
+    "note": "Highlighting the subject, contrast."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What surprised me was his reaction.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Delaying the key information to make it stand out.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "What surprised me was his reaction.",
+    "note": "Delaying the key information to make it stand out."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "MARIE sent it.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In speech, stress is often enough.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "MARIE sent it.",
+    "note": "In speech, stress is often enough."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What I need is a long holiday.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "The key information comes last.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What I need is a long holiday.",
+    "note": "The key information comes last."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What worries me is the cost.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "What plus verb (as subject).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "What + verb (as subject)."
+    }
+   ],
+   "ecran": {
+    "phrase": "What worries me is the cost.",
+    "note": "What + verb (as subject)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What I did was (to) call the bank immediately.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Highlighting an action.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "What I did was (to) call the bank immediately.",
+    "note": "Highlighting an action."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The main stress falls on the highlighted element: “It was AWA who won”, “What I need is a HOLiday”.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It was AWA who won. What i need is a holiday.",
+     "pose": "explique",
+     "duree": 6.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The main stress falls on the highlighted element: “It was AWA who won”, “What I need is a HOLiday”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In an it-cleft, “It was” and “that” are weak: ⟦ɪt wəz ˈɑːwə ðət ˈwʌn⟧.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "In an it-cleft, “It was” and “that” are weak: /ɪt wəz ˈɑːwə ðət ˈwʌn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It was. That.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In an it-cleft, “It was” and “that” are weak: /ɪt wəz ˈɑːwə ðət ˈwʌn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a what-cleft, the first part often has a rising or level tone, then the voice falls on the element: “What I need ↗ is a holiday ↘”.",
+     "pose": "ecoute",
+     "duree": 12.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: What I need ↗ is a holiday ↘.",
+     "pose": "explique",
+     "duree": 5.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In a what-cleft, the first part often has a rising or level tone, then the voice falls on the element: “What I need ↗ is a holiday ↘”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“What I did was call…”: a short pause after “was” can build suspense.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Was.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“What I did was call…”: a short pause after “was” can build suspense."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Focus. The focus of the sentence is the price.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "focus. The focus of the sentence is the price."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Focus means the main point of attention.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "focus means the main point of attention."
+    }
+   ],
+   "ecran": {
+    "mot": "focus",
+    "exemple": "The focus of the sentence is the price.",
+    "sens": "the main point of attention"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Emphasise. She emphasised the need for patience.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "emphasise. She emphasised the need for patience."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Emphasise means to show that something is important (US: emphasize).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "emphasise means to show that something is important (US: emphasize)."
+    }
+   ],
+   "ecran": {
+    "mot": "emphasise",
+    "exemple": "She emphasised the need for patience.",
+    "sens": "to show that something is important (US: emphasize)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Highlight. The report highlights three problems.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "highlight. The report highlights three problems."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Highlight means to draw attention to something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "highlight means to draw attention to something."
+    }
+   ],
+   "ecran": {
+    "mot": "highlight",
+    "exemple": "The report highlights three problems.",
+    "sens": "to draw attention to something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point. That's exactly my point.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "point. That's exactly my point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point means the main idea in an argument.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "point means the main idea in an argument."
+    }
+   ],
+   "ecran": {
+    "mot": "point",
+    "exemple": "That's exactly my point.",
+    "sens": "the main idea in an argument"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Matter. What matters is that you're safe.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "matter. What matters is that you're safe."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Matter means to be important.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "matter means to be important."
+    }
+   ],
+   "ecran": {
+    "mot": "matter",
+    "exemple": "What matters is that you're safe.",
+    "sens": "to be important"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Annoy. What annoys me is the noise.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "annoy. What annoys me is the noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Annoy means to make someone a little angry.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "annoy means to make someone a little angry."
+    }
+   ],
+   "ecran": {
+    "mot": "annoy",
+    "exemple": "What annoys me is the noise.",
+    "sens": "to make someone a little angry"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reason. The reason why I called is that I need help.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "reason. The reason why I called is that I need help."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reason means why something happens.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "reason means why something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "reason",
+    "exemple": "The reason why I called is that I need help.",
+    "sens": "why something happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Misunderstanding. It was just a misunderstanding.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "misunderstanding. It was just a misunderstanding."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Misunderstanding means a situation where people don't understand each other correctly.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "misunderstanding means a situation where people don't understand each other correctly."
+    }
+   ],
+   "ecran": {
+    "mot": "misunderstanding",
+    "exemple": "It was just a misunderstanding.",
+    "sens": "a situation where people don't understand each other correctly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Clarify. Let me clarify what I meant.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "clarify. Let me clarify what I meant."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Clarify means to make something clearer.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "clarify means to make something clearer."
+    }
+   ],
+   "ecran": {
+    "mot": "clarify",
+    "exemple": "Let me clarify what I meant.",
+    "sens": "to make something clearer"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look forward to. I was really looking forward to the trip.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "look forward to. I was really looking forward to the trip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look forward to means to feel happy about something that will happen.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "look forward to means to feel happy about something that will happen."
+    }
+   ],
+   "ecran": {
+    "mot": "look forward to",
+    "exemple": "I was really looking forward to the trip.",
+    "sens": "to feel happy about something that will happen"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What I need, it's a holiday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What I need is a holiday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No comma and no extra “it”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "What I need, it's a holiday.",
+    "juste": "What I need is a holiday.",
+    "pourquoi": "No comma and no extra “it”.",
+    "aide_fr": "Pas de virgule ni de « it » : calque de « ce dont j'ai besoin, c'est »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's in 2015 that I moved to Douala.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was in 2015 that I moved to Douala.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past event: “It was”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "It's in 2015 that I moved to Douala.",
+    "juste": "It was in 2015 that I moved to Douala.",
+    "pourquoi": "Past event: “It was”.",
+    "aide_fr": "Événement passé : « It was »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was my sister which told me.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was my sister who (that) told me.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a person: who or that.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It was my sister which told me.",
+    "juste": "It was my sister who (that) told me.",
+    "pourquoi": "For a person: who or that.",
+    "aide_fr": "Pour une personne : who ou that."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What I did was I called the police.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What I did was (to) call the police.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “What I did was”: base form.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "What I did was I called the police.",
+    "juste": "What I did was (to) call the police.",
+    "pourquoi": "After “What I did was”: base form.",
+    "aide_fr": "Après « What I did was » : base verbale."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The thing what annoys me is the noise.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The thing that annoys me (What annoys me) is the noise.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't combine “the thing” and “what”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The thing what annoys me is the noise.",
+    "juste": "The thing that annoys me (What annoys me) is the noise.",
+    "pourquoi": "Don't combine “the thing” and “what”.",
+    "aide_fr": "On ne combine pas « the thing » et « what »."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Ottawa, Jonathan and Sabrina have a friendly argument after finding their restaurant closed on their wedding anniversary.",
+   "personnages": {
+    "Sabrina": "cliente-pied",
+    "Jonathan": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sabrina",
+     "dit": "I can't believe it. You forgot to book the table!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "An accusation."
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "Wait. It wasn't me who was supposed to book. It was you!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Negative it-cleft to correct."
+    },
+    {
+     "qui": "Sabrina",
+     "dit": "No. What I said was that I would choose the restaurant, not book it.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "What-cleft to clarify."
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "OK, maybe. But what really annoys me is that they close on Mondays and nobody told us.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "What + verb as subject."
+    },
+    {
+     "qui": "Sabrina",
+     "dit": "It's not that I'm angry. It's just that I was really looking forward to it.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "It's not that…, it's just that…"
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "I know. So what I suggest is this: we buy some poutine and eat it by the canal.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "What I suggest is this: introduces a proposal."
+    },
+    {
+     "qui": "Sabrina",
+     "dit": "Poutine on our anniversary? Well, that's what we ate on our first date…",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Reversed cleft: that's what…"
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "Exactly. All I want is to spend the evening with you.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "All I want is…"
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sabrina": "cliente-pied",
+    "Jonathan": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sabrina",
+     "dit": "I can't believe it. You forgot to book the table!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "Wait. It wasn't me who was supposed to book. It was you!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Sabrina",
+     "dit": "No. What I said was that I would choose the restaurant, not book it.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Jonathan",
+     "dit": "OK, maybe. But what really annoys me is that they close on Mondays and nobody told us.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which element does the sentence highlight?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Which element does the sentence highlight?",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "What I need is a long holiday.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a long holiday”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "What I need is a long holiday.",
+    "reponse": "a long holiday",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which element does the sentence highlight?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was in Brussels that we met.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in Brussels (the place)”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "It was in Brussels that we met.",
+    "reponse": "in Brussels (the place)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which element does the sentence highlight?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "All I want is some peace and quiet.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “some peace and quiet”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "All I want is some peace and quiet.",
+    "reponse": "some peace and quiet",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word: it, what, that, who or is.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word: it, what, that, who or is.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "… was my brother who told me the news.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ was my brother who told me the news.",
+    "reponse": "It",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word: it, what, that, who or is.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… I like most about Montreal is the festivals.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ I like most about Montreal is the festivals.",
+    "reponse": "What",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word: it, what, that, who or is.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was in 2019 … she started her company.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “that”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It was in 2019 ___ she started her company.",
+    "reponse": "that",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It is or was plus element plus that or who…: highlights a subject, object or circumstance.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "It is / was + element + that / who…: highlights a subject, object or circumstance."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past tense, so “It was”: It was in 2010 that…",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Past tense → “It was”: It was in 2010 that…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "What plus subject plus verb plus is plus element: What I need is…, What I did was (to) call…, What happened was that…",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "What + subject + verb + is + element: What I need is…, What I did was (to) call…, What happened was that…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Variants: All I want is…, The thing (that)…, The reason why… is that…, That's what…",
+     "pose": "presente",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "It is / was + element + that / who…: highlights a subject, object or circumstance.",
+     "Past tense → “It was”: It was in 2010 that…",
+     "What + subject + verb + is + element: What I need is…, What I did was (to) call…, What happened was that…",
+     "Variants: All I want is…, The thing (that)…, The reason why… is that…, That's what…"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-161/"
+}

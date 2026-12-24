@@ -1,0 +1,1236 @@
+{
+ "id": "b2-193",
+ "niveau": "B2",
+ "numero": 193,
+ "titre": "Giving a presentation",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 610.0,
+ "personnages_secondaires": {
+  "Clément": "voisin-chemise-jaune-pied",
+  "Student": "voisine-tresses-pied",
+  "Teacher": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Sherbrooke, Clément finishes his presentation on composting in front of an English class.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I will do a presentation.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Giving a presentation.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'm going to give a presentation.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Giving a presentation",
+    "niveau": "B2",
+    "numero": 193
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In one minute: greet, hook, give the topic and the benefit, announce the plan. A question, a figure or a short story is a better hook than “My name is… and today I will talk about…”.",
+     "pose": "presente",
+     "duree": 15.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Hook plus topic plus plan, so signposted parts, so summary plus final message, so questions.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Look at the board. hook + topic + plan → signposted parts → summary + final message → questions."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "hook + topic + plan → signposted parts → summary + final message → questions",
+    "titre": "The opening",
+    "aide_fr": "L'ouverture"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How many of you have ever? Or Imagine that…. Today I'd like to show you how…. I've divided my talk into three parts. First,…. This will take about ten minutes. Feel free to ask questions at the end.",
+     "pose": "montre",
+     "duree": 16.3,
+     "ecrit": "How many of you have ever…? / Imagine that…. Today I'd like to show you how…. I've divided my talk into three parts. First,…. This will take about ten minutes. Feel free to ask questions at the end."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Step",
+     "Phrases"
+    ],
+    "lignes": [
+     [
+      "hook",
+      "How many of you have ever…? / Imagine that…"
+     ],
+     [
+      "topic",
+      "Today I'd like to show you how…"
+     ],
+     [
+      "plan",
+      "I've divided my talk into three parts. First,…"
+     ],
+     [
+      "length",
+      "This will take about ten minutes."
+     ],
+     [
+      "questions",
+      "Feel free to ask questions at the end."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A listener cannot go back like a reader. Always say where you are.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Signposting",
+    "tableau": {
+     "entetes": [
+      "Function",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "begin",
+       "Let's start with…"
+      ],
+      [
+       "next part",
+       "That brings me to my next point. / Let's move on to…"
+      ],
+      [
+       "give detail",
+       "Let me go into more detail."
+      ],
+      [
+       "illustrate",
+       "Let me give you an example."
+      ],
+      [
+       "go back",
+       "As I mentioned earlier,…"
+      ],
+      [
+       "step aside",
+       "Just a quick digression:…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never read your slide aloud. Give the idea, then let people look. Little text, one idea per slide.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Talking about a slide",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "show",
+       "As you can see from this chart,…"
+      ],
+      [
+       "point out",
+       "I'd like to draw your attention to…"
+      ],
+      [
+       "explain",
+       "What this means is that…"
+      ],
+      [
+       "stress",
+       "The key point here is…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sum up in three points, give a final message, say thank you. With questions: listen, rephrase (it gives you time), answer briefly. If you don't know, say so and promise an answer.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "The ending and questions",
+    "tableau": {
+     "entetes": [
+      "Moment",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "sum up",
+       "To sum up,… / Let me recap the main points."
+      ],
+      [
+       "finish",
+       "I'd like to leave you with one thought."
+      ],
+      [
+       "invite",
+       "I'd be happy to take any questions."
+      ],
+      [
+       "gain time",
+       "That's a good question. If I understand correctly,…"
+      ],
+      [
+       "not know",
+       "I don't have that figure with me, but I'll get back to you."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keep two or three rescue phrases ready. An audience forgives anyone who stays calm.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "When things go wrong",
+    "tableau": {
+     "entetes": [
+      "Problem",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "memory gap",
+       "Let me just check my notes."
+      ],
+      [
+       "mistake",
+       "Sorry, let me rephrase that."
+      ],
+      [
+       "equipment",
+       "While we wait for the projector, let me tell you…"
+      ],
+      [
+       "no time",
+       "I'm running out of time, so I'll skip to the conclusion."
+      ],
+      [
+       "sound",
+       "Can everyone hear me at the back?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By the end of this talk, you'll know how to cut your energy bill.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "The benefit for the listener.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "By the end of this talk, you'll know how to cut your energy bill.",
+    "note": "The benefit for the listener."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've divided my talk into three parts.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Tells listeners what to expect.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I've divided my talk into three parts.",
+    "note": "Tells listeners what to expect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So that's the problem. Now let's look at the solution.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Close one part, open the next.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "So that's the problem. Now let's look at the solution.",
+    "note": "Close one part, open the next."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That brings me to my last point.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Listeners know the end is near.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "That brings me to my last point.",
+    "note": "Listeners know the end is near."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What this means for you is lower prices.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always link to the audience.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What this means for you is lower prices.",
+    "note": "Always link to the audience."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Does that answer your question?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Checks politely before moving on.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Does that answer your question?",
+    "note": "Checks politely before moving on."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A two-second pause after a key idea is better than “er”.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Er.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A two-second pause after a key idea is better than “er”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress the words that carry meaning: I'd like to START with a QUEStion.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress the words that carry meaning: I'd like to START with a QUEStion."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your voice falls at the end of a statement; if it always rises, you sound unsure.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Your voice falls at the end of a statement; if it always rises, you sound unsure."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Determine, develop, comment: check the stress of your key words beforehand.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "determine /dɪˈtɜːmɪn/, develop /dɪˈveləp/, comment /ˈkɒment/: check the stress of your key words beforehand."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "determine /dɪˈtɜːmɪn/, develop /dɪˈveləp/, comment /ˈkɒment/: check the stress of your key words beforehand."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Audience. The audience clapped.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "audience. The audience clapped."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Audience means the people watching or listening.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "audience means the people watching or listening."
+    }
+   ],
+   "ecran": {
+    "mot": "audience",
+    "exemple": "The audience clapped.",
+    "sens": "the people watching or listening"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slide. Next slide, please.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "slide. Next slide, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slide means one page of a presentation.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "slide means one page of a presentation."
+    }
+   ],
+   "ecran": {
+    "mot": "slide",
+    "exemple": "Next slide, please.",
+    "sens": "one page of a presentation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Move on to. Let's move on to costs.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "move on to. Let's move on to costs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move on to means to start a new subject.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "move on to means to start a new subject."
+    }
+   ],
+   "ecran": {
+    "mot": "move on to",
+    "exemple": "Let's move on to costs.",
+    "sens": "to start a new subject"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Draw attention to. I'd like to draw your attention to this.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "draw attention to. I'd like to draw your attention to this."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Draw attention to means to make people notice.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "draw attention to means to make people notice."
+    }
+   ],
+   "ecran": {
+    "mot": "draw attention to",
+    "exemple": "I'd like to draw your attention to this.",
+    "sens": "to make people notice"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sum up. To sum up, it works.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "sum up. To sum up, it works."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sum up means to give the main points at the end.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "sum up means to give the main points at the end."
+    }
+   ],
+   "ecran": {
+    "mot": "sum up",
+    "exemple": "To sum up, it works.",
+    "sens": "to give the main points at the end"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recap. Let me recap.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "recap. Let me recap."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recap means to repeat the main points.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "recap means to repeat the main points."
+    }
+   ],
+   "ecran": {
+    "mot": "recap",
+    "exemple": "Let me recap.",
+    "sens": "to repeat the main points"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bear with me. Bear with me a second.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "bear with me. Bear with me a second."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bear with me means please be patient.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "bear with me means please be patient."
+    }
+   ],
+   "ecran": {
+    "mot": "bear with me",
+    "exemple": "Bear with me a second.",
+    "sens": "please be patient"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get back to. I'll get back to you tomorrow.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "get back to. I'll get back to you tomorrow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get back to means to reply later.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "get back to means to reply later."
+    }
+   ],
+   "ecran": {
+    "mot": "get back to",
+    "exemple": "I'll get back to you tomorrow.",
+    "sens": "to reply later"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Handout. There's a handout on your chair.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "handout. There's a handout on your chair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Handout means a paper given to the audience.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "handout means a paper given to the audience."
+    }
+   ],
+   "ecran": {
+    "mot": "handout",
+    "exemple": "There's a handout on your chair.",
+    "sens": "a paper given to the audience"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confident. She's a confident speaker.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "confident. She's a confident speaker."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confident means sure of your own ability.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "confident means sure of your own ability."
+    }
+   ],
+   "ecran": {
+    "mot": "confident",
+    "exemple": "She's a confident speaker.",
+    "sens": "sure of your own ability"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will do a presentation.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm going to give a presentation.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Give (or make) a presentation.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I will do a presentation.",
+    "juste": "I'm going to give a presentation.",
+    "pourquoi": "Give (or make) a presentation.",
+    "aide_fr": "Give (ou make) a presentation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will present you our project.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll present our project to you. Or I'd like to tell you about our project.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: I'll present our project to you. / I'd like to tell you about our project.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present something TO someone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I will present you our project.",
+    "juste": "I'll present our project to you. / I'd like to tell you about our project.",
+    "pourquoi": "Present something TO someone.",
+    "aide_fr": "Present something TO someone."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In this slide, you can see…",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: On this slide, you can see….",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On a slide (but in a picture).",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "In this slide, you can see…",
+    "juste": "On this slide, you can see…",
+    "pourquoi": "On a slide (but in a picture).",
+    "aide_fr": "On a slide, on a page (mais in a picture)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Actually, we have 50 employees. ( means now)",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Actually, we have 50 employees. (= now)"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: At the moment, we have 50 employees. Or We currently have 50 employees.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: At the moment, we have 50 employees. / We currently have 50 employees.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Actually means in fact.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Actually = in fact."
+    }
+   ],
+   "ecran": {
+    "faux": "Actually, we have 50 employees. (= now)",
+    "juste": "At the moment, we have 50 employees. / We currently have 50 employees.",
+    "pourquoi": "Actually = in fact.",
+    "aide_fr": "Actually = en fait."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have finished. Thanks for your attention, have you questions?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Thank you for listening. Do you have any questions?",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do you have?; thank you for listening is more natural.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Do you have…?; thank you for listening is more natural."
+    }
+   ],
+   "ecran": {
+    "faux": "I have finished. Thanks for your attention, have you questions?",
+    "juste": "Thank you for listening. Do you have any questions?",
+    "pourquoi": "Do you have…?; thank you for listening is more natural.",
+    "aide_fr": "Do you have…? ; thank you for listening est plus naturel."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Sherbrooke, Clément finishes his presentation on composting in front of an English class.",
+   "personnages": {
+    "Clément": "voisin-chemise-jaune-pied",
+    "Student": "voisine-tresses-pied",
+    "Teacher": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Clément",
+     "dit": "So, to sum up: it's cheap, it's easy and it cuts your waste by a third.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "A summary in three points."
+    },
+    {
+     "qui": "Clément",
+     "dit": "I'd be happy to take any questions.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A classic invitation."
+    },
+    {
+     "qui": "Student",
+     "dit": "Doesn't it smell bad in summer?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A negative question: worry."
+    },
+    {
+     "qui": "Clément",
+     "dit": "That's a good question. You're asking about the smell when it's hot, right?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "He rephrases to gain time."
+    },
+    {
+     "qui": "Clément",
+     "dit": "If you mix wet and dry waste, there's hardly any smell. Does that answer your question?",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Short answer + check."
+    },
+    {
+     "qui": "Student",
+     "dit": "Yes, thanks. And how much does the city save each year?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A question about figures."
+    },
+    {
+     "qui": "Clément",
+     "dit": "I don't have that figure with me, but I'll get back to you by email.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Honest and professional."
+    },
+    {
+     "qui": "Teacher",
+     "dit": "Thank you, Clément. That was clear and very well structured.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Positive feedback."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Clément": "voisin-chemise-jaune-pied",
+    "Student": "voisine-tresses-pied",
+    "Teacher": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Clément",
+     "dit": "So, to sum up: it's cheap, it's easy and it cuts your waste by a third.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Clément",
+     "dit": "I'd be happy to take any questions.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Student",
+     "dit": "Doesn't it smell bad in summer?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Clément",
+     "dit": "That's a good question. You're asking about the smell when it's hot, right?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "When do you say it? Write O (opening), M (middle) or C (conclusion).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. When do you say it? Write O (opening), M (middle) or C (conclusion).",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "That brings me to my second point.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “M”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "That brings me to my second point.",
+    "reponse": "M",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "When do you say it? Write O (opening), M (middle) or C (conclusion).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've divided my talk into three parts.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “O”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've divided my talk into three parts.",
+    "reponse": "O",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "When do you say it? Write O (opening), M (middle) or C (conclusion).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To sum up, there are two options.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “C”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "To sum up, there are two options.",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word per gap.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Let's move … to the next slide.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “on”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Let's move ___ to the next slide.",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'd like to draw your … to this figure.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “attention”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'd like to draw your ___ to this figure.",
+    "reponse": "attention",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word per gap.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Feel … to interrupt me.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “free”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Feel ___ to interrupt me.",
+    "reponse": "free",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hook, topic, benefit, plan: one minute.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always say where you are: That brings me to…",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Give a presentation; present something TO someone; ON a slide.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rephrase the question, answer briefly, be honest.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Hook, topic, benefit, plan: one minute.",
+     "Always say where you are: That brings me to…",
+     "Give a presentation; present something TO someone; ON a slide.",
+     "Rephrase the question, answer briefly, be honest."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-193/"
+}

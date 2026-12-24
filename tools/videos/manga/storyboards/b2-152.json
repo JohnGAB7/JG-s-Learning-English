@@ -1,0 +1,1219 @@
+{
+ "id": "b2-152",
+ "niveau": "B2",
+ "numero": 152,
+ "titre": "The passive with reporting verbs",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 746.0,
+ "personnages_secondaires": {
+  "Pieter": "voisin-lunettes-pied",
+  "Lucie": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "He is said that he is very rich.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The passive with reporting verbs.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: He is said to be very rich. Or It is said that he is very rich.",
+     "pose": "pouce",
+     "duree": 11.6,
+     "ecrit": "By the end of this video, you can say it right: He is said to be very rich. / It is said that he is very rich."
+    }
+   ],
+   "ecran": {
+    "titre": "The passive with reporting verbs",
+    "niveau": "B2",
+    "numero": 152
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Reporting verbs tell us what people say or think: say, think, believe, expect, report, consider, know, understand, estimate, claim, allege, suppose, rumour.",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. It is said that plus clause ↔ Subject plus is said plus to do or to be doing or to have done.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. It is said that + clause  ↔  Subject + is said + to do / to be doing / to have done."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "It is said that + clause  ↔  Subject + is said + to do / to be doing / to have done",
+    "titre": "The verbs and what they do",
+    "aide_fr": "Les verbes concernés et leur rôle"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An established fact. Media information, not always checked. A general opinion. A prediction (future). An approximate number.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "an established fact. media information, not always checked. a general opinion. a prediction (future). an approximate number."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Verb",
+     "Meaning",
+     "How certain the information is"
+    ],
+    "lignes": [
+     [
+      "know",
+      "be sure of a fact",
+      "an established fact"
+     ],
+     [
+      "report",
+      "give news",
+      "media information, not always checked"
+     ],
+     [
+      "believe / think",
+      "have an opinion",
+      "a general opinion"
+     ],
+     [
+      "expect",
+      "think something will happen",
+      "a prediction (future)"
+     ],
+     [
+      "estimate",
+      "calculate roughly",
+      "an approximate number"
+     ],
+     [
+      "claim / allege",
+      "say without proof",
+      "a disputed or unproven statement"
+     ],
+     [
+      "rumour",
+      "people are saying",
+      "just a rumour"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The simplest pattern is: It plus be plus past participle plus that plus a full clause. “It” is an empty subject.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "The simplest pattern is: It + be + past participle + that + a full clause. “It” is an empty subject."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The verb in the “that” clause keeps its normal tense: “It is believed that the fire started in the kitchen.”",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Pattern 1: It is said that + clause",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You can also make the person or thing you are talking about the subject: subject plus be plus past participle plus to-infinitive. This is the more elegant pattern and the most common one in the press.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "You can also make the person or thing you are talking about the subject: subject + be + past participle + to-infinitive. This is the more elegant pattern and the most common one in the press."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The form of the infinitive shows the time relation between the reporting (“people say…”) and the action that is reported.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Pattern 2: subject + be said + to-infinitive",
+    "tableau": {
+     "entetes": [
+      "Time of the reported action",
+      "Infinitive",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "same time (state, habit)",
+       "to + base form",
+       "He is said to live in Lagos."
+      ],
+      [
+       "in progress now",
+       "to be + -ing",
+       "The two leaders are reported to be meeting right now."
+      ],
+      [
+       "earlier (finished action)",
+       "to have + past participle",
+       "The suspect is believed to have left the country."
+      ],
+      [
+       "earlier, with duration",
+       "to have been + -ing",
+       "She is thought to have been working there for years."
+      ],
+      [
+       "future (mainly with expect)",
+       "to + base form",
+       "The minister is expected to resign."
+      ],
+      [
+       "passive, same time",
+       "to be + past participle",
+       "The painting is thought to be kept in a private collection."
+      ],
+      [
+       "passive, earlier",
+       "to have been + past participle",
+       "Two people are known to have been injured."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If the opinion itself is in the past, the reporting verb is in the past simple: “It was thought that the Earth was flat”, so “The Earth was thought to be flat.” The infinitive follows the same logic: an earlier action needs to have plus past participle.",
+     "pose": "explique",
+     "duree": 20.1,
+     "ecrit": "If the opinion itself is in the past, the reporting verb is in the past simple: “It was thought that the Earth was flat” → “The Earth was thought to be flat.” The infinitive follows the same logic: an earlier action needs to have + past participle."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With “there is or there are”, keep “there” as the subject: “There are thought to be about 300 species of birds in the park.” “There is said to be a hidden room in the house.”",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "With “there is / there are”, keep “there” as the subject: “There are thought to be about 300 species of birds in the park.” “There is said to be a hidden room in the house.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Past reports and “There is said to be”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some languages use a conditional form for unconfirmed news. English does not use “would” for this. Use the passive with a reporting verb, or an adverb.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The adverbs reportedly (according to the media), allegedly (according to an accusation), apparently (from what I have heard) and supposedly (people say so, but I doubt it) do the same job with a normal verb.",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Other ways to report: adverbs and informal phrases",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is said that the castle is haunted.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A general belief.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "It is said that the castle is haunted.",
+    "note": "A general belief."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It is believed that the thieves escaped through the roof.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The clause keeps the past simple.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "It is believed that the thieves escaped through the roof.",
+    "note": "The clause keeps the past simple."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is expected that interest rates will rise.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A prediction.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "It is expected that interest rates will rise.",
+    "note": "A prediction."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It has been reported that several flights were delayed.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The reporting verb can be in other tenses.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "It has been reported that several flights were delayed.",
+    "note": "The reporting verb can be in other tenses."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The ship was believed to have sunk near the coast.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A past opinion about an even earlier event.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The ship was believed to have sunk near the coast.",
+    "note": "A past opinion about an even earlier event."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "At the time, the drug was considered to be safe.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "People considered it safe then.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "At the time, the drug was considered to be safe.",
+    "note": "People considered it safe then."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Said” is ⟦sed⟧, never like “say”.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“said” is /sed/, never /seɪd/ like “say”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Said. Say.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“said” is /sed/, never /seɪd/ like “say”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Thought” is ⟦θɔːt⟧: voiceless “th” with the tongue between the teeth, then a long vowel.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“thought” is /θɔːt/: voiceless “th” with the tongue between the teeth, then a long vowel."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Thought. Th.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“thought” is /θɔːt/: voiceless “th” with the tongue between the teeth, then a long vowel."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“To have” is reduced in “to have left”: ⟦tə həv ˈleft⟧, or ⟦təv ˈleft⟧ in fast speech. The stress is on the past participle.",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "“to have” is reduced in “to have left”: /tə həv ˈleft/, or /təv ˈleft/ in fast speech. The stress is on the past participle."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: To have. To have left.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“to have” is reduced in “to have left”: /tə həv ˈleft/, or /təv ˈleft/ in fast speech. The stress is on the past participle."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Alleged” is ⟦əˈledʒd⟧ (two syllables) but “allegedly” is ⟦əˈledʒɪdli⟧ (four syllables): the -edly ending is pronounced an extra syllable, id. The same goes for “reportedly” and “supposedly”.",
+     "pose": "ecoute",
+     "duree": 11.1,
+     "ecrit": "“alleged” is /əˈledʒd/ (two syllables) but “allegedly” is /əˈledʒɪdli/ (four syllables): the -edly ending is pronounced /ɪd/. The same goes for “reportedly” /rɪˈpɔːtɪdli/ and “supposedly” /səˈpəʊzɪdli/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Alleged. Allegedly. Reportedly. Supposedly.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“alleged” is /əˈledʒd/ (two syllables) but “allegedly” is /əˈledʒɪdli/ (four syllables): the -edly ending is pronounced /ɪd/. The same goes for “reportedly” /rɪˈpɔːtɪdli/ and “supposedly” /səˈpəʊzɪdli/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reportedly. The singer has reportedly cancelled her tour.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "reportedly. The singer has reportedly cancelled her tour."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reportedly means according to what people or the media say.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "reportedly means according to what people or the media say."
+    }
+   ],
+   "ecran": {
+    "mot": "reportedly",
+    "exemple": "The singer has reportedly cancelled her tour.",
+    "sens": "according to what people or the media say"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Allegedly. He allegedly accepted money from the company.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "allegedly. He allegedly accepted money from the company."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allegedly means according to an accusation that is not proven.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "allegedly means according to an accusation that is not proven."
+    }
+   ],
+   "ecran": {
+    "mot": "allegedly",
+    "exemple": "He allegedly accepted money from the company.",
+    "sens": "according to an accusation that is not proven"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apparently. Apparently, the shop is closing.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "apparently. Apparently, the shop is closing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apparently means based on what you have heard.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "apparently means based on what you have heard."
+    }
+   ],
+   "ecran": {
+    "mot": "apparently",
+    "exemple": "Apparently, the shop is closing.",
+    "sens": "based on what you have heard"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rumour. There's a rumour that she's leaving.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "rumour. There's a rumour that she's leaving."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rumour means a story that may not be true (US: rumor).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "rumour means a story that may not be true (US: rumor)."
+    }
+   ],
+   "ecran": {
+    "mot": "rumour",
+    "exemple": "There's a rumour that she's leaving.",
+    "sens": "a story that may not be true (US: rumor)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Allege. It is alleged that the documents were false.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "allege. It is alleged that the documents were false."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allege means to say someone did something wrong, without proof.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "allege means to say someone did something wrong, without proof."
+    }
+   ],
+   "ecran": {
+    "mot": "allege",
+    "exemple": "It is alleged that the documents were false.",
+    "sens": "to say someone did something wrong, without proof"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Estimate. The damage is estimated at two million euros.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "estimate. The damage is estimated at two million euros."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Estimate means to guess a number or amount roughly.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "estimate means to guess a number or amount roughly."
+    }
+   ],
+   "ecran": {
+    "mot": "estimate",
+    "exemple": "The damage is estimated at two million euros.",
+    "sens": "to guess a number or amount roughly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Source. According to a reliable source, the deal is done.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "source. According to a reliable source, the deal is done."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Source means a person or document that gives information.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "source means a person or document that gives information."
+    }
+   ],
+   "ecran": {
+    "mot": "source",
+    "exemple": "According to a reliable source, the deal is done.",
+    "sens": "a person or document that gives information"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Widely. She is widely considered the best player.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "widely. She is widely considered the best player."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Widely means by many people.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "widely means by many people."
+    }
+   ],
+   "ecran": {
+    "mot": "widely",
+    "exemple": "She is widely considered the best player.",
+    "sens": "by many people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confirm. The news has not been confirmed.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "confirm. The news has not been confirmed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confirm means to say that something is definitely true.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "confirm means to say that something is definitely true."
+    }
+   ],
+   "ecran": {
+    "mot": "confirm",
+    "exemple": "The news has not been confirmed.",
+    "sens": "to say that something is definitely true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deny. The company denies the claims.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "deny. The company denies the claims."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deny means to say that something is not true.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "deny means to say that something is not true."
+    }
+   ],
+   "ecran": {
+    "mot": "deny",
+    "exemple": "The company denies the claims.",
+    "sens": "to say that something is not true"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He is said that he is very rich.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is said to be very rich. Or It is said that he is very rich.",
+     "pose": "montre",
+     "duree": 7.7,
+     "ecrit": "Oops! Say: He is said to be very rich. / It is said that he is very rich.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't mix the two patterns.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "He is said that he is very rich.",
+    "juste": "He is said to be very rich. / It is said that he is very rich.",
+    "pourquoi": "Don't mix the two patterns.",
+    "aide_fr": "On ne mélange pas les deux structures."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It is said him to be very rich.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is said to be very rich.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With the infinitive, the person becomes the subject.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "It is said him to be very rich.",
+    "juste": "He is said to be very rich.",
+    "pourquoi": "With the infinitive, the person becomes the subject.",
+    "aide_fr": "Avec l'infinitif, la personne devient le sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The suspect is believed to leave the country last week.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The suspect is believed to have left the country last week.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "An earlier action needs to have plus past participle.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "An earlier action needs to have + past participle."
+    }
+   ],
+   "ecran": {
+    "faux": "The suspect is believed to leave the country last week.",
+    "juste": "The suspect is believed to have left the country last week.",
+    "pourquoi": "An earlier action needs to have + past participle.",
+    "aide_fr": "Action antérieure : to have + participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The minister is expected resigning today.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The minister is expected to resign today.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reporting verbs in the passive are followed by a to-infinitive.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "The minister is expected resigning today.",
+    "juste": "The minister is expected to resign today.",
+    "pourquoi": "Reporting verbs in the passive are followed by a to-infinitive.",
+    "aide_fr": "Le verbe de rapport est suivi de to + infinitif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It says that the mayor is corrupt.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It is said that the mayor is corrupt.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“It says” refers to a text (the article says…); for a general report, use the passive.",
+     "pose": "presente",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "faux": "It says that the mayor is corrupt.",
+    "juste": "It is said that the mayor is corrupt.",
+    "pourquoi": "“It says” refers to a text (the article says…); for a general report, use the passive.",
+    "aide_fr": "« It says » renvoie à un texte (l'article dit…) ; pour « on dit », il faut le passif."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "The newsroom of an online newspaper in Brussels. Lucie, a journalist, checks an article with her editor, Pieter.",
+   "personnages": {
+    "Pieter": "voisin-lunettes-pied",
+    "Lucie": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Pieter",
+     "dit": "Your headline says the coach has resigned. Is that confirmed?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "He wants a confirmed fact."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "to have + past participle: an earlier action."
+    },
+    {
+     "qui": "Pieter",
+     "dit": "Then we can't write it as a fact. Say he is reported to have resigned.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Reporting verb to avoid stating it as true."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Fine. And the club is expected to make a statement this afternoon.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "expect + to-infinitive: future."
+    },
+    {
+     "qui": "Pieter",
+     "dit": "Good. What about the players? Do we know how they feel?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A normal question."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Some of them are said to be furious. There are also rumoured to be problems with the owner.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "“There are rumoured to be”: there stays as the subject."
+    },
+    {
+     "qui": "Pieter",
+     "dit": "Rumoured by whom? Be careful with that one.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "He asks for the source."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Two sources. But I'll write that it is alleged, not that it is known.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Different verbs show different levels of certainty."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Pieter": "voisin-lunettes-pied",
+    "Lucie": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Pieter",
+     "dit": "Your headline says the coach has resigned. Is that confirmed?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Not officially. But he's widely believed to have handed in his letter yesterday.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Pieter",
+     "dit": "Then we can't write it as a fact. Say he is reported to have resigned.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Fine. And the club is expected to make a statement this afternoon.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct option.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct option.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "The director is said (to be or being) very demanding.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "The director is said (to be / being) very demanding.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to be”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The director is said (to be / being) very demanding.",
+    "reponse": "to be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct option.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is believed (that or to) the plane landed safely.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "It is believed (that / to) the plane landed safely.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “that”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It is believed (that / to) the plane landed safely.",
+    "reponse": "that",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct option.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The thief is thought (to enter or to have entered) through a window last night.",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "The thief is thought (to enter / to have entered) through a window last night.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to have entered”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The thief is thought (to enter / to have entered) through a window last night.",
+    "reponse": "to have entered",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of the infinitive of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right form of the infinitive of the verb in brackets.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "The singer is thought … (live) in Lagos now.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to live”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The singer is thought ___ (live) in Lagos now.",
+    "reponse": "to live",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of the infinitive of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The fire is believed … (start) in the kitchen.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to have started”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The fire is believed ___ (start) in the kitchen.",
+    "reponse": "to have started",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form of the infinitive of the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The two leaders are reported … (discuss) the crisis at this moment.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to be discussing”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The two leaders are reported ___ (discuss) the crisis at this moment.",
+    "reponse": "to be discussing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Two patterns: It is said that plus clause or Subject plus is said plus to-infinitive.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Two patterns: It is said that + clause / Subject + is said + to-infinitive."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The infinitive shows the time: to do (same time or future), to be doing (in progress), to have done (earlier), to have been done (passive, earlier).",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "There is or are said to be…; past opinion: was thought to…",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "There is / are said to be…; past opinion: was thought to…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For unconfirmed news, use this passive or reportedly or allegedly, never “would”.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "For unconfirmed news, use this passive or reportedly / allegedly, never “would”."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Two patterns: It is said that + clause / Subject + is said + to-infinitive.",
+     "The infinitive shows the time: to do (same time or future), to be doing (in progress), to have done (earlier), to have been done (passive, earlier).",
+     "There is / are said to be…; past opinion: was thought to…",
+     "For unconfirmed news, use this passive or reportedly / allegedly, never “would”."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-152/"
+}

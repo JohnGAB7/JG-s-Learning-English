@@ -1,0 +1,1225 @@
+{
+ "id": "b2-199",
+ "niveau": "B2",
+ "numero": 199,
+ "titre": "Writing a report",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 587.0,
+ "personnages_secondaires": {
+  "Ellis": "serveur-cafe-pied",
+  "Corinne": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a media library in Fribourg, Corinne and Ellis are checking their report.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The aim of this report is assess the project.",
+     "pose": "inquiete",
+     "duree": 3.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing a report.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: The aim of this report is to assess the project.",
+     "pose": "pouce",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Writing a report",
+    "niveau": "B2",
+    "numero": 199
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A report is not an essay: it has headings, short paragraphs and sometimes lists. A long report starts with an executive summary.",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Introduction (aim, method), so Findings (facts), so Conclusion (meaning), so Recommendations (should or recommend plus -ing).",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Look at the board. Introduction (aim, method) → Findings (facts) → Conclusion (meaning) → Recommendations (should / recommend + -ing)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Introduction (aim, method) → Findings (facts) → Conclusion (meaning) → Recommendations (should / recommend + -ing)",
+    "titre": "The structure",
+    "aide_fr": "La structure"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What is the report about? Why, for whom, how? What did we find? What does it mean? What should be done?",
+     "pose": "montre",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Section",
+     "Question"
+    ],
+    "lignes": [
+     [
+      "Title",
+      "What is the report about?"
+     ],
+     [
+      "Introduction",
+      "Why, for whom, how?"
+     ],
+     [
+      "Findings",
+      "What did we find?"
+     ],
+     [
+      "Conclusion",
+      "What does it mean?"
+     ],
+     [
+      "Recommendations",
+      "What should be done?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Two or three sentences: the aim, the method, the period.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "The introduction",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "aim",
+       "The aim of this report is to assess… / This report examines…"
+      ],
+      [
+       "who asked",
+       "It was requested by the town council."
+      ],
+      [
+       "method",
+       "It is based on interviews with thirty members."
+      ],
+      [
+       "limits",
+       "The report does not cover costs."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Give the facts, without judging, from the most to the least important. Use proportions and report opinions with neutral verbs: say, report, feel, point out.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "The findings",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "finding",
+       "It was found that… / The survey showed that…"
+      ],
+      [
+       "proportion",
+       "The majority of respondents… / Only a minority…"
+      ],
+      [
+       "opinion",
+       "Several members reported that…"
+      ],
+      [
+       "disagreement",
+       "Opinions were divided on…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No new ideas in the conclusion. Recommendations are concrete, numbered, and use should, recommend plus -ing or recommend that.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "No new ideas in the conclusion. Recommendations are concrete, numbered, and use should, recommend + -ing or recommend that."
+    }
+   ],
+   "ecran": {
+    "titre": "Conclusion and recommendations",
+    "tableau": {
+     "entetes": [
+      "Strength",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "strong",
+       "It is essential that the roof be repaired."
+      ],
+      [
+       "normal",
+       "It is recommended that the canteen open earlier."
+      ],
+      [
+       "normal",
+       "We recommend extending the opening hours."
+      ],
+      [
+       "careful",
+       "The council might consider offering discounts."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neutral, precise, with no contractions or exclamation marks. Prefer figures to adjectives, and caution to certainty.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The tone of a report",
+    "tableau": {
+     "entetes": [
+      "Too personal",
+      "Neutral"
+     ],
+     "lignes": [
+      [
+       "I think the room is horrible.",
+       "The room was considered unsuitable by most users."
+      ],
+      [
+       "Everybody hates the new system!",
+       "The new system is unpopular with many staff."
+      ],
+      [
+       "They should really do something.",
+       "Action is needed before the winter."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Report on the use of the staff canteen",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A factual title: Report on plus noun.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "A factual title: Report on + noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "Report on the use of the staff canteen",
+    "note": "A factual title: Report on + noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Findings and opinions should be kept separate.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A golden rule.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Findings and opinions should be kept separate.",
+    "note": "A golden rule."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This report examines the reasons for the fall in membership.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Report as the subject: neutral.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "This report examines the reasons for the fall in membership.",
+    "note": "Report as the subject: neutral."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The information was collected in May by means of a questionnaire.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Passive plus by means of.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "passive + by means of."
+    }
+   ],
+   "ecran": {
+    "phrase": "The information was collected in May by means of a questionnaire.",
+    "note": "passive + by means of."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Over two thirds of respondents found the menu too limited.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Respondent means person who answers a survey.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "respondent = person who answers a survey."
+    }
+   ],
+   "ecran": {
+    "phrase": "Over two thirds of respondents found the menu too limited.",
+    "note": "respondent = person who answers a survey."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Opinions were divided on the opening hours.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Neutral and useful.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "neutral and useful."
+    }
+   ],
+   "ecran": {
+    "phrase": "Opinions were divided on the opening hours.",
+    "note": "neutral and useful."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Findings: ⟦aɪ⟧ as in find.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "findings /ˈfaɪndɪŋz/: /aɪ/ as in find."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: As in find.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "findings /ˈfaɪndɪŋz/: /aɪ/ as in find."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Recommendation: stress on da.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "recommendation /ˌrekəmenˈdeɪʃn/: stress on da."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on da.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "recommendation /ˌrekəmenˈdeɪʃn/: stress on da."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Assess, access: opposite stress.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "assess /əˈses/, access /ˈækses/: opposite stress."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Opposite stress.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "assess /əˈses/, access /ˈækses/: opposite stress."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Questionnaire: the w is heard.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "questionnaire /ˌkwestʃəˈneə/: the w is heard."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "questionnaire /ˌkwestʃəˈneə/: the w is heard."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Findings. The findings were surprising.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "findings. The findings were surprising."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Findings means what you learn from a study.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "findings means what you learn from a study."
+    }
+   ],
+   "ecran": {
+    "mot": "findings",
+    "exemple": "The findings were surprising.",
+    "sens": "what you learn from a study"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Assess. We need to assess the risk.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "assess. We need to assess the risk."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Assess means to judge how good, bad or big something is.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "assess means to judge how good, bad or big something is."
+    }
+   ],
+   "ecran": {
+    "mot": "assess",
+    "exemple": "We need to assess the risk.",
+    "sens": "to judge how good, bad or big something is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Respondent. Most respondents agreed.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "respondent. Most respondents agreed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Respondent means a person who answers a survey.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "respondent means a person who answers a survey."
+    }
+   ],
+   "ecran": {
+    "mot": "respondent",
+    "exemple": "Most respondents agreed.",
+    "sens": "a person who answers a survey"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Majority. The majority voted yes.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "majority. The majority voted yes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Majority means more than half.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "majority means more than half."
+    }
+   ],
+   "ecran": {
+    "mot": "majority",
+    "exemple": "The majority voted yes.",
+    "sens": "more than half"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By means of. It was closed by means of a key.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "by means of. It was closed by means of a key."
+    },
+    {
+     "qui": "marvette",
+     "dit": "By means of means using.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "by means of means using."
+    }
+   ],
+   "ecran": {
+    "mot": "by means of",
+    "exemple": "It was closed by means of a key.",
+    "sens": "using"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suitable. The room is not suitable.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "suitable. The room is not suitable."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suitable means right for a purpose.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "suitable means right for a purpose."
+    }
+   ],
+   "ecran": {
+    "mot": "suitable",
+    "exemple": "The room is not suitable.",
+    "sens": "right for a purpose"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be based on. The report is based on facts.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "be based on. The report is based on facts."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be based on means to use as a starting point.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "be based on means to use as a starting point."
+    }
+   ],
+   "ecran": {
+    "mot": "be based on",
+    "exemple": "The report is based on facts.",
+    "sens": "to use as a starting point"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Consider. You might consider moving.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "consider. You might consider moving."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Consider means to think about doing.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "consider means to think about doing."
+    }
+   ],
+   "ecran": {
+    "mot": "consider",
+    "exemple": "You might consider moving.",
+    "sens": "to think about doing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Heading. Use clear headings.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "heading. Use clear headings."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Heading means words at the top of a part of a text.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "heading means words at the top of a part of a text."
+    }
+   ],
+   "ecran": {
+    "mot": "heading",
+    "exemple": "Use clear headings.",
+    "sens": "words at the top of a part of a text"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Executive summary. Read the executive summary.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "executive summary. Read the executive summary."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Executive summary means a short summary at the start of a report.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "executive summary means a short summary at the start of a report."
+    }
+   ],
+   "ecran": {
+    "mot": "executive summary",
+    "exemple": "Read the executive summary.",
+    "sens": "a short summary at the start of a report"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The aim of this report is assess the project.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The aim of this report is to assess the project.",
+     "pose": "montre",
+     "duree": 5.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The aim is TO plus verb.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "The aim is TO + verb."
+    }
+   ],
+   "ecran": {
+    "faux": "The aim of this report is assess the project.",
+    "juste": "The aim of this report is to assess the project.",
+    "pourquoi": "The aim is TO + verb.",
+    "aide_fr": "The aim is TO + verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We recommend to open earlier.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We recommend opening earlier. Or We recommend that the shop open earlier.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: We recommend opening earlier. / We recommend that the shop open earlier.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend plus -ing or that.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Recommend + -ing or that."
+    }
+   ],
+   "ecran": {
+    "faux": "We recommend to open earlier.",
+    "juste": "We recommend opening earlier. / We recommend that the shop open earlier.",
+    "pourquoi": "Recommend + -ing or that.",
+    "aide_fr": "Recommend + -ing ou that."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The 60% of people are satisfied.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: 60% of people are satisfied.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No the.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "The 60% of people are satisfied.",
+    "juste": "60% of people are satisfied.",
+    "pourquoi": "No the.",
+    "aide_fr": "Pas de the."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It exists three problems.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There are three problems.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Existence: there is or are.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Existence: there is / are."
+    }
+   ],
+   "ecran": {
+    "faux": "It exists three problems.",
+    "juste": "There are three problems.",
+    "pourquoi": "Existence: there is / are.",
+    "aide_fr": "Existence : there is / are."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We have realised a survey.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We have carried out a survey. Or We carried out a survey.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: We have carried out a survey. / We carried out a survey.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Realise means become aware.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Realise = become aware."
+    }
+   ],
+   "ecran": {
+    "faux": "We have realised a survey.",
+    "juste": "We have carried out a survey. / We carried out a survey.",
+    "pourquoi": "Realise = become aware.",
+    "aide_fr": "Realise = se rendre compte."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a media library in Fribourg, Corinne and Ellis are checking their report.",
+   "personnages": {
+    "Ellis": "serveur-cafe-pied",
+    "Corinne": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ellis",
+     "dit": "The findings are clear, but you start with your opinion.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A structural problem."
+    },
+    {
+     "qui": "Corinne",
+     "dit": "You mean “The reading room is too noisy”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "She checks."
+    },
+    {
+     "qui": "Ellis",
+     "dit": "Yes. Say who said so: “Nearly half of the respondents reported noise problems.”",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Fact instead of opinion."
+    },
+    {
+     "qui": "Corinne",
+     "dit": "Good. And the recommendation: “We recommend to create a quiet room”?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A grammar mistake."
+    },
+    {
+     "qui": "Ellis",
+     "dit": "“Recommend creating”, or “It is recommended that a quiet room be created”.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Two correct forms."
+    },
+    {
+     "qui": "Corinne",
+     "dit": "The second sounds very formal.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Register."
+    },
+    {
+     "qui": "Ellis",
+     "dit": "It's for the council, so formal is fine. How much would it cost?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Think of the reader."
+    },
+    {
+     "qui": "Corinne",
+     "dit": "We don't know yet. I'll say so in the introduction: “This report does not cover costs.”",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Honest limits."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ellis": "serveur-cafe-pied",
+    "Corinne": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ellis",
+     "dit": "The findings are clear, but you start with your opinion.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Corinne",
+     "dit": "You mean “The reading room is too noisy”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Ellis",
+     "dit": "Yes. Say who said so: “Nearly half of the respondents reported noise problems.”",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Corinne",
+     "dit": "Good. And the recommendation: “We recommend to create a quiet room”?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write I (introduction), F (findings), C (conclusion) or R (recommendations).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write I (introduction), F (findings), C (conclusion) or R (recommendations).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "The aim of this report is to examine parking problems.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The aim of this report is to examine parking problems.",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write I (introduction), F (findings), C (conclusion) or R (recommendations).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Eight out of ten drivers waited more than ten minutes.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Eight out of ten drivers waited more than ten minutes.",
+    "reponse": "F",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write I (introduction), F (findings), C (conclusion) or R (recommendations).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The council should build a second car park.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The council should build a second car park.",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the version that suits a report.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the version that suits a report.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "(The food's awful. Or Most users were dissatisfied with the food.)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "(The food's awful. / Most users were dissatisfied with the food.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Most users were dissatisfied with the food”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "(The food's awful. / Most users were dissatisfied with the food.)",
+    "reponse": "Most users were dissatisfied with the food.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the version that suits a report.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Several staff reported headaches. Or Everyone's sick of it!)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "(Several staff reported headaches. / Everyone's sick of it!)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Several staff reported headaches”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "(Several staff reported headaches. / Everyone's sick of it!)",
+    "reponse": "Several staff reported headaches.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the version that suits a report.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(We've got to fix it now! Or Repairs are needed urgently.)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "(We've got to fix it now! / Repairs are needed urgently.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Repairs are needed urgently”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "(We've got to fix it now! / Repairs are needed urgently.)",
+    "reponse": "Repairs are needed urgently.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Introduction, findings, conclusion, recommendations.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Facts first, opinion later and elsewhere.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend plus -ing, or recommend that plus verb.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Recommend + -ing, or recommend that + verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Carry out a survey; information is always singular.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Introduction, findings, conclusion, recommendations.",
+     "Facts first, opinion later and elsewhere.",
+     "Recommend + -ing, or recommend that + verb.",
+     "Carry out a survey; information is always singular."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-199/"
+}

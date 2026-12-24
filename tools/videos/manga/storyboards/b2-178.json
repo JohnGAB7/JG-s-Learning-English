@@ -1,0 +1,1231 @@
+{
+ "id": "b2-178",
+ "niveau": "B2",
+ "numero": 178,
+ "titre": "Compound nouns",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 641.0,
+ "personnages_secondaires": {
+  "Adèle": "voisine-tresses-pied",
+  "Agent": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At Montreal airport, Adèle asks an agent for help.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "A shoes shop",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "ecrit": "a shoes shop",
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Compound nouns.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: a shoe shop.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Compound nouns",
+    "niveau": "B2",
+    "numero": 178
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The LAST noun says what the thing is; the first says what type. A race horse is a horse; a horse race is a race. To understand a long chain, start at the end.",
+     "pose": "presente",
+     "duree": 14.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Type (singular) plus main noun: a shoe shop, a two-week holiday, so plural: shoe shops, two-week holidays.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Look at the board. type (singular) + main noun: a shoe shop, a two-week holiday → plural: shoe shops, two-week holidays."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "type (singular) + main noun: a shoe shop, a two-week holiday → plural: shoe shops, two-week holidays",
+    "titre": "The main noun comes last",
+    "aide_fr": "Le nom principal est à la fin"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A cup for coffee (perhaps empty). A cup with coffee in it. A station for buses. A bus that serves the station. A campaign about safety on roads.",
+     "pose": "montre",
+     "duree": 12.0,
+     "ecrit": "a cup for coffee (perhaps empty). a cup with coffee in it. a station for buses. a bus that serves the station. a campaign about safety on roads."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Compound",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "a coffee cup",
+      "a cup for coffee (perhaps empty)"
+     ],
+     [
+      "a cup of coffee",
+      "a cup with coffee in it"
+     ],
+     [
+      "a bus station",
+      "a station for buses"
+     ],
+     [
+      "a station bus",
+      "a bus that serves the station"
+     ],
+     [
+      "a road safety campaign",
+      "a campaign about safety on roads"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The first noun works like an adjective: it stays singular even when the meaning is plural: a shoe shop, a ten-page report, a five-year-old child. The plural goes at the end: shoe shops.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exceptions: nouns that are always plural or fixed uses (a clothes shop, a sports car, a savings account, a customs officer, an arms dealer).",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "The first noun is (nearly) always singular",
+    "tableau": {
+     "entetes": [
+      "Meaning",
+      "Compound"
+     ],
+     "lignes": [
+      [
+       "a wall made of bricks",
+       "a brick wall"
+      ],
+      [
+       "a holiday of two weeks",
+       "a two-week holiday"
+      ],
+      [
+       "a girl who is ten years old",
+       "a ten-year-old girl"
+      ],
+      [
+       "a shop that sells clothes",
+       "a clothes shop"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There is no reliable rule: the dictionary decides. Tendency: very common words are written together (bedroom, notebook, website); others stay separate (bus stop, credit card); the hyphen is used mainly in groups BEFORE a noun and in forms with a particle or in-law.",
+     "pose": "explique",
+     "duree": 18.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plural of sister-in-law: sisters-in-law; of passer-by: passers-by. The s goes on the main noun.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "One word, two words or a hyphen?",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "one word",
+       "toothbrush, earthquake, deadline, software"
+      ],
+      [
+       "two words",
+       "bus stop, credit card, climate change"
+      ],
+      [
+       "hyphen",
+       "a well-known author, a check-in desk, my sister-in-law"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "NOUN plus NOUN for a type or function (a car key). 'S for a person, animal or group that has something (my sister's car), and for time (today's news, a week's holiday). OF for a part, something abstract or contents (the end of the street, the price of success).",
+     "pose": "explique",
+     "duree": 21.0,
+     "ecrit": "NOUN + NOUN for a type or function (a car key). 'S for a person, animal or group that has something (my sister's car), and for time (today's news, a week's holiday). OF for a part, something abstract or contents (the end of the street, the price of success)."
+    }
+   ],
+   "ecran": {
+    "titre": "Noun + noun, 's or of?",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example",
+      "Idea"
+     ],
+     "lignes": [
+      [
+       "noun + noun",
+       "a children's book / a history book",
+       "a type"
+      ],
+      [
+       "'s",
+       "my child's book",
+       "possession"
+      ],
+      [
+       "of",
+       "the cover of the book",
+       "a part"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Headlines and jargon pile up nouns: “hospital staff shortage crisis talks”. To read them, start at the end: talks ← about the crisis ← caused by a shortage ← of staff ← in hospitals. When you write, stop at three nouns: after that, use a preposition.",
+     "pose": "explique",
+     "duree": 19.7
+    }
+   ],
+   "ecran": {
+    "titre": "Long chains",
+    "tableau": {
+     "entetes": [
+      "Too dense",
+      "Clearer"
+     ],
+     "lignes": [
+      [
+       "a staff training budget increase request",
+       "a request to increase the budget for staff training"
+      ],
+      [
+       "the river water quality report",
+       "the report on river water quality"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We need a customer satisfaction survey.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Survey ← satisfaction ← customer.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "survey ← satisfaction ← customer."
+    }
+   ],
+   "ecran": {
+    "phrase": "We need a customer satisfaction survey.",
+    "note": "survey ← satisfaction ← customer."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There are three coffee cups on the table, all empty.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The object, not the drink.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "There are three coffee cups on the table, all empty.",
+    "note": "The object, not the drink."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's a four-hour drive to Kribi.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Number plus singular noun, hyphen.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "number + singular noun, hyphen."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's a four-hour drive to Kribi.",
+    "note": "number + singular noun, hyphen."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Several passers-by stopped to help.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "S on passer.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "s on passer."
+    }
+   ],
+   "ecran": {
+    "phrase": "Several passers-by stopped to help.",
+    "note": "s on passer."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's a well-known author; in fact, she is well known everywhere.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hyphen before the noun, none after be.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "She's a well-known author; in fact, she is well known everywhere.",
+    "note": "Hyphen before the noun, none after be."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The roof of the house was damaged.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Of for a part; “the house roof” is possible, “the house's roof” is less common.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "of for a part; “the house roof” is possible, “the house's roof” is less common."
+    }
+   ],
+   "ecran": {
+    "phrase": "The roof of the house was damaged.",
+    "note": "of for a part; “the house roof” is possible, “the house's roof” is less common."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a compound noun, the main stress is usually on the FIRST part: a BUS stop, a CREdit card.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A BUS stop. A credit card.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In a compound noun, the main stress is usually on the FIRST part: a BUS stop, a CREdit card."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Compare: a GREENhouse (a glass building for plants) and a green HOUSE (a house that is green).",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A greenhouse. A green HOUSE.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Compare: a GREENhouse (a glass building for plants) and a green HOUSE (a house that is green)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "When the first noun gives the material or place, the stress is often on the second: a brick WALL, the kitchen TAble.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A brick WALL. The kitchen table.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "When the first noun gives the material or place, the stress is often on the second: a brick WALL, the kitchen TAble."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Clothes: one syllable, often said like the verb close.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "clothes /kləʊðz/: one syllable, often said like the verb close."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: One syllable.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "clothes /kləʊðz/: one syllable, often said like the verb close."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Customer service. Customer service is closed.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "customer service. Customer service is closed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Customer service means help given to customers.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "customer service means help given to customers."
+    }
+   ],
+   "ecran": {
+    "mot": "customer service",
+    "exemple": "Customer service is closed.",
+    "sens": "help given to customers"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shortage. There's a staff shortage.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "shortage. There's a staff shortage."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shortage means not enough of something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "shortage means not enough of something."
+    }
+   ],
+   "ecran": {
+    "mot": "shortage",
+    "exemple": "There's a staff shortage.",
+    "sens": "not enough of something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Passer-by. A passer-by called the police.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "passer-by. A passer-by called the police."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Passer-by means a person walking past.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "passer-by means a person walking past."
+    }
+   ],
+   "ecran": {
+    "mot": "passer-by",
+    "exemple": "A passer-by called the police.",
+    "sens": "a person walking past"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Brother-in-law. My brother-in-law is Greek.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "brother-in-law. My brother-in-law is Greek."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Brother-in-law means the brother of your husband or wife, or your sister's husband.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "brother-in-law means the brother of your husband or wife, or your sister's husband."
+    }
+   ],
+   "ecran": {
+    "mot": "brother-in-law",
+    "exemple": "My brother-in-law is Greek.",
+    "sens": "the brother of your husband or wife, or your sister's husband"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boarding pass. Show your boarding pass.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "boarding pass. Show your boarding pass."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boarding pass means a card you need to get on a plane.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "boarding pass means a card you need to get on a plane."
+    }
+   ],
+   "ecran": {
+    "mot": "boarding pass",
+    "exemple": "Show your boarding pass.",
+    "sens": "a card you need to get on a plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Savings account. Open a savings account.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "savings account. Open a savings account."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Savings account means a bank account for money you keep.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "savings account means a bank account for money you keep."
+    }
+   ],
+   "ecran": {
+    "mot": "savings account",
+    "exemple": "Open a savings account.",
+    "sens": "a bank account for money you keep"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Greenhouse. Tomatoes grow in the greenhouse.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "greenhouse. Tomatoes grow in the greenhouse."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Greenhouse means a glass building for plants.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "greenhouse means a glass building for plants."
+    }
+   ],
+   "ecran": {
+    "mot": "greenhouse",
+    "exemple": "Tomatoes grow in the greenhouse.",
+    "sens": "a glass building for plants"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Earthquake. The earthquake lasted ten seconds.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "earthquake. The earthquake lasted ten seconds."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Earthquake means a sudden strong movement of the ground.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "earthquake means a sudden strong movement of the ground."
+    }
+   ],
+   "ecran": {
+    "mot": "earthquake",
+    "exemple": "The earthquake lasted ten seconds.",
+    "sens": "a sudden strong movement of the ground"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Road safety. Road safety is improving.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "road safety. Road safety is improving."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Road safety means protection from accidents on roads.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "road safety means protection from accidents on roads."
+    }
+   ],
+   "ecran": {
+    "mot": "road safety",
+    "exemple": "Road safety is improving.",
+    "sens": "protection from accidents on roads"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadline. The deadline is Friday.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "deadline. The deadline is Friday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadline means the latest time for finishing.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "deadline means the latest time for finishing."
+    }
+   ],
+   "ecran": {
+    "mot": "deadline",
+    "exemple": "The deadline is Friday.",
+    "sens": "the latest time for finishing"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A shoes shop",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "a shoes shop"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a shoe shop.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The first noun stays singular.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "a shoes shop",
+    "juste": "a shoe shop",
+    "pourquoi": "The first noun stays singular.",
+    "aide_fr": "Le premier nom reste au singulier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A three-weeks holiday",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "a three-weeks holiday"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a three-week holiday.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Number plus singular noun with a hyphen.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Number + singular noun with a hyphen."
+    }
+   ],
+   "ecran": {
+    "faux": "a three-weeks holiday",
+    "juste": "a three-week holiday",
+    "pourquoi": "Number + singular noun with a hyphen.",
+    "aide_fr": "Nombre + nom singulier avec trait d'union."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The key car",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "the key car"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the car key.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The main noun comes last.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "the key car",
+    "juste": "the car key",
+    "pourquoi": "The main noun comes last.",
+    "aide_fr": "Le nom principal vient à la fin."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I drank a coffee cup.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I drank a cup of coffee.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A coffee cup is the object.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I drank a coffee cup.",
+    "juste": "I drank a cup of coffee.",
+    "pourquoi": "A coffee cup is the object.",
+    "aide_fr": "Coffee cup = l'objet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My mother-in-laws",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "my mother-in-laws"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: my mothers-in-law.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The s goes on the main noun.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "my mother-in-laws",
+    "juste": "my mothers-in-law",
+    "pourquoi": "The s goes on the main noun.",
+    "aide_fr": "Le s va au nom principal."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At Montreal airport, Adèle asks an agent for help.",
+   "personnages": {
+    "Adèle": "voisine-tresses-pied",
+    "Agent": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Adèle",
+     "dit": "Excuse me, where's the lost luggage office?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Office comes last."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Next to the car rental desk, opposite the taxi rank.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Two compounds."
+    },
+    {
+     "qui": "Adèle",
+     "dit": "Thank you. I've lost a small travel bag with a phone charger in it.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "travel bag; phone charger."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Was it on the Brussels flight?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "City + flight."
+    },
+    {
+     "qui": "Adèle",
+     "dit": "Yes, an eight-hour flight, and nobody told us anything.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "eight-hour, no s."
+    },
+    {
+     "qui": "Agent",
+     "dit": "I'm sorry. Do you have your boarding pass and your baggage receipt?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "-ing noun + noun."
+    },
+    {
+     "qui": "Adèle",
+     "dit": "Here they are. My daughter's medicine is in the bag.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "'s for a person."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Then I'll call the customer service team straight away.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Three nouns in a row."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Adèle": "voisine-tresses-pied",
+    "Agent": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Adèle",
+     "dit": "Excuse me, where's the lost luggage office?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Agent",
+     "dit": "Next to the car rental desk, opposite the taxi rank.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Adèle",
+     "dit": "Thank you. I've lost a small travel bag with a phone charger in it.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Agent",
+     "dit": "Was it on the Brussels flight?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "A horse race (a horse or a race)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "a horse race (a horse / a race)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a race”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "a horse race (a horse / a race)",
+    "reponse": "a race",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A milk bottle (the milk or the bottle)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "a milk bottle (the milk / the bottle)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the bottle”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "a milk bottle (the milk / the bottle)",
+    "reponse": "the bottle",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Chocolate milk (milk or chocolate)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "chocolate milk (milk / chocolate)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “milk”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "chocolate milk (milk / chocolate)",
+    "reponse": "milk",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Transform.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "A shop that sells books, so a …",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "a shop that sells books → a …",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “bookshop or book shop”.",
+     "pose": "pouce",
+     "duree": 3.0,
+     "ecrit": "The answer is “bookshop / book shop”."
+    }
+   ],
+   "ecran": {
+    "question": "a shop that sells books → a ___",
+    "reponse": "bookshop / book shop",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A journey of three hours, so a … journey",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "a journey of three hours → a … journey",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “three-hour”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "a journey of three hours → a ___ journey",
+    "reponse": "three-hour",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Transform.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A girl who is six years old, so a … girl",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "a girl who is six years old → a … girl",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “six-year-old”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "a girl who is six years old → a ___ girl",
+    "reponse": "six-year-old",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The main noun is at the end: start there.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The first noun stays singular: a shoe shop, a two-week holiday.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exceptions: clothes, sports, savings, customs.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Coffee cup means the object; cup of coffee means the contents.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Coffee cup = the object; cup of coffee = the contents."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "The main noun is at the end: start there.",
+     "The first noun stays singular: a shoe shop, a two-week holiday.",
+     "Exceptions: clothes, sports, savings, customs.",
+     "Coffee cup = the object; cup of coffee = the contents."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-178/"
+}

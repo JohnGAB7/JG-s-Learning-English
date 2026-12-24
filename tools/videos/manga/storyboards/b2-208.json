@@ -1,0 +1,1233 @@
+{
+ "id": "b2-208",
+ "niveau": "B2",
+ "numero": 208,
+ "titre": "Diplomatic language",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 579.0,
+ "personnages_secondaires": {
+  "Mrs Drummond": "voisine-tresses-pied",
+  "Baptiste": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Rouen, Baptiste shows a poster design to a Scottish client, Mrs Drummond.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "You are wrong. (in a meeting)",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Diplomatic language.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'm not sure that's quite right.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Diplomatic language",
+    "niveau": "B2",
+    "numero": 208
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Combine two tools, rarely more: too many softeners make the message unclear.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Cushion (I'm afraid…) plus modal (might, could) plus quantifier (slight, a little) plus suggestion (What we could do is…).",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Look at the board. cushion (I'm afraid…) + modal (might, could) + quantifier (slight, a little) + suggestion (What we could do is…)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "cushion (I'm afraid…) + modal (might, could) + quantifier (slight, a little) + suggestion (What we could do is…)",
+    "titre": "Softening tools",
+    "aide_fr": "Les outils de l'adoucissement"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This could be a problem. I wanted to ask you… or I was wondering if…. There seems to be a slight mistake. It isn't very good. Wouldn't it be better to wait?",
+     "pose": "montre",
+     "duree": 13.7,
+     "ecrit": "This could be a problem. I wanted to ask you… / I was wondering if…. There seems to be a slight mistake. It isn't very good. Wouldn't it be better to wait?"
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Tool",
+     "Direct",
+     "Softened"
+    ],
+    "lignes": [
+     [
+      "modal",
+      "This is a problem.",
+      "This could be a problem."
+     ],
+     [
+      "polite past",
+      "I want to ask you…",
+      "I wanted to ask you… / I was wondering if…"
+     ],
+     [
+      "quantifier",
+      "There's a mistake.",
+      "There seems to be a slight mistake."
+     ],
+     [
+      "negative + positive",
+      "It's bad.",
+      "It isn't very good."
+     ],
+     [
+      "question",
+      "We must wait.",
+      "Wouldn't it be better to wait?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A “cushion” warns the other person: I'm afraid, unfortunately, to be honest, with respect. Careful: “with all due respect” often comes before serious criticism.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Introducing bad news",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "I'm afraid…",
+       "I'm afraid we can't accept this."
+      ],
+      [
+       "Unfortunately…",
+       "Unfortunately, the figures don't add up."
+      ],
+      [
+       "I'm sorry, but…",
+       "I'm sorry, but I see it differently."
+      ],
+      [
+       "To be honest…",
+       "To be honest, I'm not entirely convinced."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A useful rule: precise fact plus effect plus suggestion. Talk about the work (“the report”), not the person (“you”).",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "A useful rule: precise fact + effect + suggestion. Talk about the work (“the report”), not the person (“you”)."
+    }
+   ],
+   "ecran": {
+    "titre": "Criticising work",
+    "tableau": {
+     "entetes": [
+      "Blunt",
+      "Diplomatic"
+     ],
+     "lignes": [
+      [
+       "Your report is confusing.",
+       "I found the second part a little hard to follow."
+      ],
+      [
+       "You forgot the costs.",
+       "The costs don't seem to be included."
+      ],
+      [
+       "It's too long.",
+       "It might be worth cutting the introduction."
+      ],
+      [
+       "Redo it.",
+       "Could we have another look at the ending?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Acknowledge first, then state the limit, then open a door.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Refusing and disagreeing",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "acknowledge",
+       "I can see why you'd suggest that."
+      ],
+      [
+       "limit",
+       "However, it wouldn't be possible before June."
+      ],
+      [
+       "open a door",
+       "What we could do is start with one office."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Behind a soft sentence there is sometimes real disagreement. These readings are common, not automatic: tone and context decide.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Decoding British English",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Often means"
+     ],
+     "lignes": [
+      [
+       "That's an interesting idea.",
+       "I'm not convinced."
+      ],
+      [
+       "I have a few minor comments.",
+       "There is quite a lot to redo."
+      ],
+      [
+       "I'll bear it in mind.",
+       "I will probably do nothing about it."
+      ],
+      [
+       "Not bad at all!",
+       "Very good!"
+      ],
+      [
+       "We must have lunch some time.",
+       "A friendly phrase, not an invitation."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was wondering if you could move the deadline.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past form, present request.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I was wondering if you could move the deadline.",
+    "note": "Past form, present request."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There seems to be a small problem with the invoice.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Seems plus small.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "seems + small."
+    }
+   ],
+   "ecran": {
+    "phrase": "There seems to be a small problem with the invoice.",
+    "note": "seems + small."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm afraid I can't give you an answer today.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm afraid means polite regret, not fear.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "I'm afraid = polite regret, not fear."
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm afraid I can't give you an answer today.",
+    "note": "I'm afraid = polite regret, not fear."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Unfortunately, the figures don't quite add up.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Not quite means a soft negative.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "not quite = a soft negative."
+    }
+   ],
+   "ecran": {
+    "phrase": "Unfortunately, the figures don't quite add up.",
+    "note": "not quite = a soft negative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It might be worth adding a summary.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Might be worth plus -ing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "might be worth + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "It might be worth adding a summary.",
+    "note": "might be worth + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could we have another look at the title?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "We shares the responsibility.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "we shares the responsibility."
+    }
+   ],
+   "ecran": {
+    "phrase": "Could we have another look at the title?",
+    "note": "we shares the responsibility."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tone carries diplomacy: a voice that falls then rises (↘↗) leaves the door open: It's a good iDEa↘↗, but…",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Tone carries diplomacy: a voice that falls then rises (↘↗) leaves the door open: It's a good iDEa↘↗, but…"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Wondering (asking yourself) and wandering (walking without direction).",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "wondering /ˈwʌndərɪŋ/ (asking yourself) and wandering /ˈwɒndərɪŋ/ (walking without direction)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "wondering /ˈwʌndərɪŋ/ (asking yourself) and wandering /ˈwɒndərɪŋ/ (walking without direction)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Slightly: silent gh.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "slightly /ˈslaɪtli/: silent gh."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Silent gh.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "slightly /ˈslaɪtli/: silent gh."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I'm afraid” said too sharply is no longer polite: smile, people can hear it.",
+     "pose": "ecoute",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I'm afraid.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“I'm afraid” said too sharply is no longer polite: smile, people can hear it."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tactful. Try to be tactful.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tactful. Try to be tactful."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tactful means careful not to upset people.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tactful means careful not to upset people."
+    }
+   ],
+   "ecran": {
+    "mot": "tactful",
+    "exemple": "Try to be tactful.",
+    "sens": "careful not to upset people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Concern. I have some concerns.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "concern. I have some concerns."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Concern means a worry.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "concern means a worry."
+    }
+   ],
+   "ecran": {
+    "mot": "concern",
+    "exemple": "I have some concerns.",
+    "sens": "a worry"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slight. There's a slight delay.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "slight. There's a slight delay."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slight means small.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "slight means small."
+    }
+   ],
+   "ecran": {
+    "mot": "slight",
+    "exemple": "There's a slight delay.",
+    "sens": "small"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Entirely. I'm not entirely sure.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "entirely. I'm not entirely sure."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Entirely means completely.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "entirely means completely."
+    }
+   ],
+   "ecran": {
+    "mot": "entirely",
+    "exemple": "I'm not entirely sure.",
+    "sens": "completely"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wonder. I was wondering if you were free.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "wonder. I was wondering if you were free."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wonder means to ask yourself; a polite way to ask.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "wonder means to ask yourself; a polite way to ask."
+    }
+   ],
+   "ecran": {
+    "mot": "wonder",
+    "exemple": "I was wondering if you were free.",
+    "sens": "to ask yourself; a polite way to ask"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bear in mind. Please bear this in mind.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "bear in mind. Please bear this in mind."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bear in mind means to remember and consider.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "bear in mind means to remember and consider."
+    }
+   ],
+   "ecran": {
+    "mot": "bear in mind",
+    "exemple": "Please bear this in mind.",
+    "sens": "to remember and consider"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Blunt. He was rather blunt.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "blunt. He was rather blunt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Blunt means saying exactly what you think without being polite.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "blunt means saying exactly what you think without being polite."
+    }
+   ],
+   "ecran": {
+    "mot": "blunt",
+    "exemple": "He was rather blunt.",
+    "sens": "saying exactly what you think without being polite"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be worth. It's worth asking.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "be worth. It's worth asking."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be worth means to be useful to do.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "be worth means to be useful to do."
+    }
+   ],
+   "ecran": {
+    "mot": "be worth",
+    "exemple": "It's worth asking.",
+    "sens": "to be useful to do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Acknowledge. He acknowledged the problem.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "acknowledge. He acknowledged the problem."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Acknowledge means to accept that something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "acknowledge means to accept that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "acknowledge",
+    "exemple": "He acknowledged the problem.",
+    "sens": "to accept that something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Approach. I like your approach.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "approach. I like your approach."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Approach means a way of doing something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "approach means a way of doing something."
+    }
+   ],
+   "ecran": {
+    "mot": "approach",
+    "exemple": "I like your approach.",
+    "sens": "a way of doing something"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You are wrong. (in a meeting)",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm not sure that's quite right.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too direct in a professional setting.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "You are wrong. (in a meeting)",
+    "juste": "I'm not sure that's quite right.",
+    "pourquoi": "Too direct in a professional setting.",
+    "aide_fr": "Trop direct dans un cadre professionnel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was wondering if can you help me.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was wondering if you could help me.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Indirect question: subject plus could.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Indirect question: subject + could."
+    }
+   ],
+   "ecran": {
+    "faux": "I was wondering if can you help me.",
+    "juste": "I was wondering if you could help me.",
+    "pourquoi": "Indirect question: subject + could.",
+    "aide_fr": "Question indirecte : sujet + could."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It would be worth to check.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It would be worth checking.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worth plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Worth + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "It would be worth to check.",
+    "juste": "It would be worth checking.",
+    "pourquoi": "Worth + -ing.",
+    "aide_fr": "Worth + -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm afraid of telling you that we refuse.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm afraid we have to refuse.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm afraid (that) plus clause means polite regret.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "I'm afraid (that) + clause = polite regret."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm afraid of telling you that we refuse.",
+    "juste": "I'm afraid we have to refuse.",
+    "pourquoi": "I'm afraid (that) + clause = polite regret.",
+    "aide_fr": "I'm afraid (that) + phrase = regret poli."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Maybe perhaps it could possibly be a little bit wrong.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This might be slightly wrong.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too many softeners: the message is lost.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Maybe perhaps it could possibly be a little bit wrong.",
+    "juste": "This might be slightly wrong.",
+    "pourquoi": "Too many softeners: the message is lost.",
+    "aide_fr": "Trop d'adoucissants : message perdu."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Rouen, Baptiste shows a poster design to a Scottish client, Mrs Drummond.",
+   "personnages": {
+    "Mrs Drummond": "voisine-tresses-pied",
+    "Baptiste": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mrs Drummond",
+     "dit": "Well, that's certainly very… colourful.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Not really a compliment!"
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "You don't seem entirely convinced.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "He decodes and checks."
+    },
+    {
+     "qui": "Mrs Drummond",
+     "dit": "It's an interesting approach. I was just wondering if the text could be a little easier to read.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Real message: the text is hard to read."
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "I see. Would it help if we used fewer colours?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "He turns criticism into a solution."
+    },
+    {
+     "qui": "Mrs Drummond",
+     "dit": "It might, yes. And there seems to be a slight problem with the date.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "“Slight”: the date is wrong!"
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "Oh no, it says 2016! I'm so sorry.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A direct apology."
+    },
+    {
+     "qui": "Mrs Drummond",
+     "dit": "Not to worry. Could we have another look at it on Thursday?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Real meaning: redo it by Thursday."
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "Of course. You'll have a clearer version by then.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "by then = before Thursday."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mrs Drummond": "voisine-tresses-pied",
+    "Baptiste": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mrs Drummond",
+     "dit": "Well, that's certainly very… colourful.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "You don't seem entirely convinced.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Mrs Drummond",
+     "dit": "It's an interesting approach. I was just wondering if the text could be a little easier to read.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    },
+    {
+     "qui": "Baptiste",
+     "dit": "I see. Would it help if we used fewer colours?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the diplomatic version.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the diplomatic version.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "(This is wrong. Or This might not be quite right.)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "(This is wrong. / This might not be quite right.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “This might not be quite right”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "(This is wrong. / This might not be quite right.)",
+    "reponse": "This might not be quite right.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the diplomatic version.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(I was wondering if you had a minute. Or I need you now.)",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "(I was wondering if you had a minute. / I need you now.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I was wondering if you had a minute”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "(I was wondering if you had a minute. / I need you now.)",
+    "reponse": "I was wondering if you had a minute.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the diplomatic version.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(We don't want your offer. Or I'm afraid the offer doesn't quite meet our needs.)",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "(We don't want your offer. / I'm afraid the offer doesn't quite meet our needs.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm afraid the offer doesn't quite meet our needs”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "(We don't want your offer. / I'm afraid the offer doesn't quite meet our needs.)",
+    "reponse": "I'm afraid the offer doesn't quite meet our needs.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word only.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I'm … we can't accept this price.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “afraid”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm ___ we can't accept this price.",
+    "reponse": "afraid",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There … to be a mistake in the bill.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “seems or appears”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “seems / appears”."
+    }
+   ],
+   "ecran": {
+    "question": "There ___ to be a mistake in the bill.",
+    "reponse": "seems / appears",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It might be worth … a lawyer. (ask)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “asking”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It might be worth ___ a lawyer. (ask)",
+    "reponse": "asking",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Cushion plus modal plus small word plus suggestion.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Cushion + modal + small word + suggestion."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I was wondering if you could…: polite past.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Criticise the work, not the person.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two softeners are enough.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Cushion + modal + small word + suggestion.",
+     "I was wondering if you could…: polite past.",
+     "Criticise the work, not the person.",
+     "Two softeners are enough."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-208/"
+}

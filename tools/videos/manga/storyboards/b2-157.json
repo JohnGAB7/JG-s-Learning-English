@@ -1,0 +1,1310 @@
+{
+ "id": "b2-157",
+ "niveau": "B2",
+ "numero": 157,
+ "titre": "Inversion after negative expressions",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 763.0,
+ "personnages_secondaires": {
+  "Mrs Mbarga": "responsable-pied",
+  "Serge": "voisin-lunettes-pied",
+  "Laure": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Douala, at a farewell party, Mrs Mbarga, a director who is retiring, gives a speech. Afterwards, two employees, Serge and Laure, talk about it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Never I have seen such a mess.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Inversion after negative expressions.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Never have I seen such a mess.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Inversion after negative expressions",
+    "niveau": "B2",
+    "numero": 157
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a normal sentence, the negative adverb goes near the verb: “I have never seen such a mess.” For emphasis, you can put it at the start of the sentence. Then you need question order: auxiliary plus subject plus verb. “Never have I seen such a mess.”",
+     "pose": "presente",
+     "duree": 20.1,
+     "ecrit": "In a normal sentence, the negative adverb goes near the verb: “I have never seen such a mess.” For emphasis, you can put it at the start of the sentence. Then you need question order: auxiliary + subject + verb. “Never have I seen such a mess.”"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Negative or restrictive expression first plus auxiliary plus subject plus verb (Never have I… or Rarely does she… or Not until X did we…).",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. Negative / restrictive expression first + auxiliary + subject + verb (Never have I… / Rarely does she… / Not until X did we…)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Negative / restrictive expression first + auxiliary + subject + verb (Never have I… / Rarely does she… / Not until X did we…)",
+    "titre": "The principle",
+    "aide_fr": "Le principe"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never before had the city been so quiet. Seldom do we receive such kind letters. Hardly ever does he take a day off. Little did she know what was waiting for her. At no time was the public in danger.",
+     "pose": "montre",
+     "duree": 17.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Expression",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Never (before)",
+      "not at any time (before)",
+      "Never before had the city been so quiet."
+     ],
+     [
+      "Rarely / Seldom",
+      "not often",
+      "Seldom do we receive such kind letters."
+     ],
+     [
+      "Hardly ever",
+      "almost never",
+      "Hardly ever does he take a day off."
+     ],
+     [
+      "Little",
+      "not at all (with know, realise, imagine, suspect)",
+      "Little did she know what was waiting for her."
+     ],
+     [
+      "At no time",
+      "never, not at any moment",
+      "At no time was the public in danger."
+     ],
+     [
+      "Under no circumstances / On no account",
+      "never, whatever happens",
+      "On no account should you sign this."
+     ],
+     [
+      "In no way",
+      "not at all",
+      "In no way is this your fault."
+     ],
+     [
+      "Nowhere",
+      "in no place",
+      "Nowhere else will you find such good coffee."
+     ],
+     [
+      "Not once",
+      "not a single time",
+      "Not once did he say thank you."
+     ],
+     [
+      "Only then / Only later",
+      "not until that moment / later",
+      "Only then did I understand."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They are negative adverbs or phrases (never, at no time, under no circumstances), adverbs of very low frequency (rarely, seldom, hardly ever), or restrictive phrases starting with “only” or “not”.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "Expressions that trigger inversion",
+    "tableau": {
+     "entetes": [
+      "Expression",
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "Never (before)",
+       "not at any time (before)",
+       "Never before had the city been so quiet."
+      ],
+      [
+       "Rarely / Seldom",
+       "not often",
+       "Seldom do we receive such kind letters."
+      ],
+      [
+       "Hardly ever",
+       "almost never",
+       "Hardly ever does he take a day off."
+      ],
+      [
+       "Little",
+       "not at all (with know, realise, imagine, suspect)",
+       "Little did she know what was waiting for her."
+      ],
+      [
+       "At no time",
+       "never, not at any moment",
+       "At no time was the public in danger."
+      ],
+      [
+       "Under no circumstances / On no account",
+       "never, whatever happens",
+       "On no account should you sign this."
+      ],
+      [
+       "In no way",
+       "not at all",
+       "In no way is this your fault."
+      ],
+      [
+       "Nowhere",
+       "in no place",
+       "Nowhere else will you find such good coffee."
+      ],
+      [
+       "Not once",
+       "not a single time",
+       "Not once did he say thank you."
+      ],
+      [
+       "Only then / Only later",
+       "not until that moment / later",
+       "Only then did I understand."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Follow the rules for questions: if there is already an auxiliary (be, have, a modal), it moves before the subject. If not, add do or does or did and use the base form of the verb.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Follow the rules for questions: if there is already an auxiliary (be, have, a modal), it moves before the subject. If not, add do / does / did and use the base form of the verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "When “be” is the main verb, “be” itself moves: “Rarely is he late.”",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Choosing the auxiliary",
+    "tableau": {
+     "entetes": [
+      "Tense",
+      "Neutral sentence",
+      "Inversion"
+     ],
+     "lignes": [
+      [
+       "Present simple",
+       "He seldom calls me.",
+       "Seldom does he call me."
+      ],
+      [
+       "Past simple",
+       "I didn't once see her smile.",
+       "Not once did I see her smile."
+      ],
+      [
+       "Be",
+       "He is rarely late.",
+       "Rarely is he late."
+      ],
+      [
+       "Present perfect",
+       "I have never been so tired.",
+       "Never have I been so tired."
+      ],
+      [
+       "Modal",
+       "You should not open it in any circumstances.",
+       "Under no circumstances should you open it."
+      ],
+      [
+       "Future",
+       "You won't find a better price anywhere.",
+       "Nowhere will you find a better price."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With “Not until…” and “Only plus a time or method expression”, the inversion happens in the main clause, not in the clause after “until or when or after”.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "With “Not until…” and “Only + a time or method expression”, the inversion happens in the main clause, not in the clause after “until / when / after”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So the time clause keeps normal word order: “Not until I got home did I realise I had lost my wallet.” (not “did I get home”).",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Not until, only when, only after, only by",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Not only… but (also)…”: invert the first part only. “Not only did she write the report, but she also presented it.”",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "“No sooner… than” and “Hardly or Scarcely or Barely… when” say that one thing happened immediately after another. They are almost always used with the past perfect in the first part and the past simple in the second.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "“No sooner… than” and “Hardly / Scarcely / Barely… when” say that one thing happened immediately after another. They are almost always used with the past perfect in the first part and the past simple in the second."
+    }
+   ],
+   "ecran": {
+    "titre": "Two-part structures",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Inversion is a choice of style. In an ordinary email or conversation, the neutral version sounds more natural: “I've never seen anything like it.” Used too often, inversion sounds pompous.",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "It is very effective in a speech, at the end of an essay, in an official notice (“On no account should passengers leave their luggage unattended”), or for a humorous effect.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Register and neutral alternatives",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have never felt so proud., so Never have I felt so proud.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "I have never felt so proud. → Never have I felt so proud."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neutral, so emphatic.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Neutral → emphatic."
+    }
+   ],
+   "ecran": {
+    "phrase": "I have never felt so proud. → Never have I felt so proud.",
+    "note": "Neutral → emphatic."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She rarely makes mistakes., so Rarely does she make mistakes.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "She rarely makes mistakes. → Rarely does she make mistakes."
+    },
+    {
+     "qui": "john",
+     "dit": "No auxiliary: add “does”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She rarely makes mistakes. → Rarely does she make mistakes.",
+    "note": "No auxiliary: add “does”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We had seldom seen such enthusiasm., so Seldom had we seen such enthusiasm.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "We had seldom seen such enthusiasm. → Seldom had we seen such enthusiasm."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past perfect: “had” comes first.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "We had seldom seen such enthusiasm. → Seldom had we seen such enthusiasm.",
+    "note": "Past perfect: “had” comes first."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Not until the end of the film did we understand the title.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "We only understood at the end.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Not until the end of the film did we understand the title.",
+    "note": "We only understood at the end."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Only when the rain stopped did we leave the shelter.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inversion in the main clause only.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Only when the rain stopped did we leave the shelter.",
+    "note": "Inversion in the main clause only."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Only after three interviews was she offered the job.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Passive: “was” comes first.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Only after three interviews was she offered the job.",
+    "note": "Passive: “was” comes first."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The main stress falls on the negative expression at the start: “NEVer have I…”, “NOT ONCE did he…”. It carries the emphasis.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The main stress falls on the negative expression at the start: “NEVer have I…”, “NOT ONCE did he…”. It carries the emphasis."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The inverted auxiliary is usually weak: “Never have I seen” ⟦ˈnevə həv aɪ ˈsiːn⟧, “Rarely does she”.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "The inverted auxiliary is usually weak: “Never have I seen” /ˈnevə həv aɪ ˈsiːn/, “Rarely does she” /ˈreəli dəz ʃi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Never have I seen. Rarely does she.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The inverted auxiliary is usually weak: “Never have I seen” /ˈnevə həv aɪ ˈsiːn/, “Rarely does she” /ˈreəli dəz ʃi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "No comma and no pause after the expression: it forms one block with the auxiliary and the subject.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The subject.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "No comma and no pause after the expression: it forms one block with the auxiliary and the subject."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Seldom” ⟦ˈseldəm⟧, “scarcely” ⟦ˈskeəsli⟧, “circumstances” or ⟦ˈsɜːkəmstɑːnsɪz⟧.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“seldom” /ˈseldəm/, “scarcely” /ˈskeəsli/, “circumstances” /ˈsɜːkəmstænsɪz/ or /ˈsɜːkəmstɑːnsɪz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Seldom. Scarcely. Circumstances.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“seldom” /ˈseldəm/, “scarcely” /ˈskeəsli/, “circumstances” /ˈsɜːkəmstænsɪz/ or /ˈsɜːkəmstɑːnsɪz/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Seldom. We seldom go to the cinema these days.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "seldom. We seldom go to the cinema these days."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Seldom means not often (formal).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "seldom means not often (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "seldom",
+    "exemple": "We seldom go to the cinema these days.",
+    "sens": "not often (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rarely. Rarely have I tasted such good food.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "rarely. Rarely have I tasted such good food."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rarely means not often.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "rarely means not often."
+    }
+   ],
+   "ecran": {
+    "mot": "rarely",
+    "exemple": "Rarely have I tasted such good food.",
+    "sens": "not often"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Scarcely. Scarcely had we arrived when it began to snow.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "scarcely. Scarcely had we arrived when it began to snow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Scarcely means only just; almost not.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "scarcely means only just; almost not."
+    }
+   ],
+   "ecran": {
+    "mot": "scarcely",
+    "exemple": "Scarcely had we arrived when it began to snow.",
+    "sens": "only just; almost not"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Barely. I could barely hear her.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "barely. I could barely hear her."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Barely means only just; almost not.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "barely means only just; almost not."
+    }
+   ],
+   "ecran": {
+    "mot": "barely",
+    "exemple": "I could barely hear her.",
+    "sens": "only just; almost not"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Circumstances. Under no circumstances should you share your password.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "circumstances. Under no circumstances should you share your password."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Circumstances means the facts or conditions of a situation.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "circumstances means the facts or conditions of a situation."
+    }
+   ],
+   "ecran": {
+    "mot": "circumstances",
+    "exemple": "Under no circumstances should you share your password.",
+    "sens": "the facts or conditions of a situation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On no account. On no account must you open this door.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "on no account. On no account must you open this door."
+    },
+    {
+     "qui": "marvette",
+     "dit": "On no account means never, for any reason.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "on no account means never, for any reason."
+    }
+   ],
+   "ecran": {
+    "mot": "on no account",
+    "exemple": "On no account must you open this door.",
+    "sens": "never, for any reason"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Realise. Only later did I realise my mistake.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "realise. Only later did I realise my mistake."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Realise means to understand something suddenly (US: realize).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "realise means to understand something suddenly (US: realize)."
+    }
+   ],
+   "ecran": {
+    "mot": "realise",
+    "exemple": "Only later did I realise my mistake.",
+    "sens": "to understand something suddenly (US: realize)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No sooner. No sooner had he left than she called.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "no sooner. No sooner had he left than she called."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No sooner means immediately after (used with than).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "no sooner means immediately after (used with than)."
+    }
+   ],
+   "ecran": {
+    "mot": "no sooner",
+    "exemple": "No sooner had he left than she called.",
+    "sens": "immediately after (used with than)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Emphasis. Inversion adds emphasis to a sentence.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "emphasis. Inversion adds emphasis to a sentence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Emphasis means special importance given to something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "emphasis means special importance given to something."
+    }
+   ],
+   "ecran": {
+    "mot": "emphasis",
+    "exemple": "Inversion adds emphasis to a sentence.",
+    "sens": "special importance given to something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Formal. Inversion is typical of formal writing.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "formal. Inversion is typical of formal writing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Formal means serious and correct in style, used in official situations.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "formal means serious and correct in style, used in official situations."
+    }
+   ],
+   "ecran": {
+    "mot": "formal",
+    "exemple": "Inversion is typical of formal writing.",
+    "sens": "serious and correct in style, used in official situations"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Never I have seen such a mess.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Never have I seen such a mess.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “never” at the start: auxiliary plus subject.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "After “never” at the start: auxiliary + subject."
+    }
+   ],
+   "ecran": {
+    "faux": "Never I have seen such a mess.",
+    "juste": "Never have I seen such a mess.",
+    "pourquoi": "After “never” at the start: auxiliary + subject.",
+    "aide_fr": "Après « never » en tête : auxiliaire + sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Rarely he goes out.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Rarely does he go out.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With no auxiliary, add does and use the base form.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "Rarely he goes out.",
+    "juste": "Rarely does he go out.",
+    "pourquoi": "With no auxiliary, add does and use the base form.",
+    "aide_fr": "Sans auxiliaire, on ajoute does, et le verbe revient à la base."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Not only she speaks Arabic, but she also speaks Wolof.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Not only does she speak Arabic, but she also speaks Wolof.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Invert the first part.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Not only she speaks Arabic, but she also speaks Wolof.",
+    "juste": "Not only does she speak Arabic, but she also speaks Wolof.",
+    "pourquoi": "Invert the first part.",
+    "aide_fr": "Inversion dans la première partie."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "No sooner had I arrived when the show began.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: No sooner had I arrived than the show began.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No sooner… than; hardly… when.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "no sooner… than; hardly… when."
+    }
+   ],
+   "ecran": {
+    "faux": "No sooner had I arrived when the show began.",
+    "juste": "No sooner had I arrived than the show began.",
+    "pourquoi": "no sooner… than; hardly… when.",
+    "aide_fr": "no sooner… than ; hardly… when."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Not until I got home I realised.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Not until I got home did I realise.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Invert the main clause.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Not until I got home I realised.",
+    "juste": "Not until I got home did I realise.",
+    "pourquoi": "Invert the main clause.",
+    "aide_fr": "Inversion dans la proposition principale."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Douala, at a farewell party, Mrs Mbarga, a director who is retiring, gives a speech. Afterwards, two employees, Serge and Laure, talk about it.",
+   "personnages": {
+    "Mrs Mbarga": "responsable-pied",
+    "Serge": "voisin-lunettes-pied",
+    "Laure": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "When I joined this company in 1992, little did I know that I would stay for thirty years.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Little did I know = I had no idea."
+    },
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "Not only have you been wonderful colleagues, but you have also become my second family.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Not only + inversion… but also."
+    },
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "Never have I worked with people so generous. Thank you, all of you.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Formal, emotional style."
+    },
+    {
+     "qui": "Serge",
+     "dit": "What a speech! Hardly had she started when people began to cry.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Hardly had… when: immediately after."
+    },
+    {
+     "qui": "Laure",
+     "dit": "I know. Only when she mentioned the 1998 floods did I realise how much she had done for us.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "Inversion in the main clause only."
+    },
+    {
+     "qui": "Serge",
+     "dit": "She never complained, did she? Not once did I hear her raise her voice.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Not once + did + subject."
+    },
+    {
+     "qui": "Laure",
+     "dit": "True. Seldom do you find a boss like that.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Seldom + do + you."
+    },
+    {
+     "qui": "Serge",
+     "dit": "And under no circumstances will I let the new director change her coffee machine!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Humorous use of a formal structure."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mrs Mbarga": "responsable-pied",
+    "Serge": "voisin-lunettes-pied",
+    "Laure": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "When I joined this company in 1992, little did I know that I would stay for thirty years.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    },
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "Not only have you been wonderful colleagues, but you have also become my second family.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Mrs Mbarga",
+     "dit": "Never have I worked with people so generous. Thank you, all of you.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Serge",
+     "dit": "What a speech! Hardly had she started when people began to cry.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct word order.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct word order.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Never (I have or have I) eaten such spicy food.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "Never (I have / have I) eaten such spicy food.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have I”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Never (I have / have I) eaten such spicy food.",
+    "reponse": "have I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct word order.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rarely (does she or she does) arrive late.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "Rarely (does she / she does) arrive late.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “does she”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Rarely (does she / she does) arrive late.",
+    "reponse": "does she",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct word order.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Not until I saw the photos (I understood or did I understand).",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Not until I saw the photos (I understood / did I understand).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “did I understand”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Not until I saw the photos (I understood / did I understand).",
+    "reponse": "did I understand",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the auxiliary + subject + the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the auxiliary plus subject plus the verb in brackets.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Your turn. Complete with the auxiliary + subject + the verb in brackets."
+    },
+    {
+     "qui": "john",
+     "dit": "Rarely … (she or complain) about her job.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "Rarely … (she / complain) about her job.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “does she complain”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Rarely ___ (she / complain) about her job.",
+    "reponse": "does she complain",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the auxiliary + subject + the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never … (I or see) such a beautiful sunset.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "Never … (I / see) such a beautiful sunset.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have I seen”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Never ___ (I / see) such a beautiful sunset.",
+    "reponse": "have I seen",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the auxiliary + subject + the verb in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Under no circumstances … (you or should or open) this door.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "Under no circumstances … (you / should / open) this door.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “should you open”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Under no circumstances ___ (you / should / open) this door.",
+    "reponse": "should you open",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Negative or restrictive expression at the start, so auxiliary plus subject (question order).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Negative or restrictive expression at the start → auxiliary + subject (question order)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With no auxiliary, add do or does or did: Rarely does she…, Not once did he…",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "With no auxiliary, add do / does / did: Rarely does she…, Not once did he…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not until or Only when or Only after: the inversion is in the main clause.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Not until / Only when / Only after: the inversion is in the main clause."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No sooner… than; Hardly or Scarcely… when, with the past perfect in the first part.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "No sooner… than; Hardly / Scarcely… when, with the past perfect in the first part."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Negative or restrictive expression at the start → auxiliary + subject (question order).",
+     "With no auxiliary, add do / does / did: Rarely does she…, Not once did he…",
+     "Not until / Only when / Only after: the inversion is in the main clause.",
+     "No sooner… than; Hardly / Scarcely… when, with the past perfect in the first part."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-157/"
+}

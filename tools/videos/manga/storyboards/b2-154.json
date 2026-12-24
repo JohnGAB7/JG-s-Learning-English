@@ -1,0 +1,1306 @@
+{
+ "id": "b2-154",
+ "niveau": "B2",
+ "numero": 154,
+ "titre": "Reported speech",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 752.0,
+ "personnages_secondaires": {
+  "Sophie": "voisine-tresses-pied",
+  "Inès": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Lyon, Inès tells her flatmate Sophie about her phone interview with a Canadian company.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She said me that she was busy.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Reported speech.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She told me (that) she was busy.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Reported speech",
+    "niveau": "B2",
+    "numero": 154
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Say” and “tell” have similar meanings, but different patterns. “Tell” is always followed by the person you speak to: tell somebody (that)… “Say” is used without the person, or with “to”: say (to somebody) (that)…",
+     "pose": "presente",
+     "duree": 15.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Said (that) or told plus person (that) plus tense moved back; asked plus if or wh- plus subject plus verb; told or asked plus person plus (not) to plus infinitive.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "Look at the board. said (that) / told + person (that) + tense moved back; asked + if / wh- + subject + verb; told / asked + person + (not) to + infinitive."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "said (that) / told + person (that) + tense moved back; asked + if / wh- + subject + verb; told / asked + person + (not) to + infinitive",
+    "titre": "Say or tell?",
+    "aide_fr": "Say ou tell ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He said he lived in Lille. She said she was working. He said he had finished. She said she had seen her. He said he would call me.",
+     "pose": "montre",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Direct speech",
+     "Reported speech",
+     "Reported example"
+    ],
+    "lignes": [
+     [
+      "present simple: “I live in Lille.”",
+      "past simple",
+      "He said he lived in Lille."
+     ],
+     [
+      "present continuous: “I'm working.”",
+      "past continuous",
+      "She said she was working."
+     ],
+     [
+      "present perfect: “I've finished.”",
+      "past perfect",
+      "He said he had finished."
+     ],
+     [
+      "past simple: “I saw her.”",
+      "past perfect (or past simple)",
+      "She said she had seen her."
+     ],
+     [
+      "will: “I'll call you.”",
+      "would",
+      "He said he would call me."
+     ],
+     [
+      "can: “I can swim.”",
+      "could",
+      "She said she could swim."
+     ],
+     [
+      "may: “It may rain.”",
+      "might",
+      "He said it might rain."
+     ],
+     [
+      "must: “I must go.”",
+      "had to / must",
+      "She said she had to go."
+     ],
+     [
+      "would, could, should, might, past perfect",
+      "no change",
+      "He said he would love to come."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the reporting verb is in the past (said, told, asked), we usually move the tense one step back into the past, because the words were spoken before the moment we report them.",
+     "pose": "explique",
+     "duree": 14.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The past perfect and would, could, should, might and ought to do not change: they cannot go further back.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Backshift: moving the tense back",
+    "tableau": {
+     "entetes": [
+      "Direct speech",
+      "Reported speech",
+      "Reported example"
+     ],
+     "lignes": [
+      [
+       "present simple: “I live in Lille.”",
+       "past simple",
+       "He said he lived in Lille."
+      ],
+      [
+       "present continuous: “I'm working.”",
+       "past continuous",
+       "She said she was working."
+      ],
+      [
+       "present perfect: “I've finished.”",
+       "past perfect",
+       "He said he had finished."
+      ],
+      [
+       "past simple: “I saw her.”",
+       "past perfect (or past simple)",
+       "She said she had seen her."
+      ],
+      [
+       "will: “I'll call you.”",
+       "would",
+       "He said he would call me."
+      ],
+      [
+       "can: “I can swim.”",
+       "could",
+       "She said she could swim."
+      ],
+      [
+       "may: “It may rain.”",
+       "might",
+       "He said it might rain."
+      ],
+      [
+       "must: “I must go.”",
+       "had to / must",
+       "She said she had to go."
+      ],
+      [
+       "would, could, should, might, past perfect",
+       "no change",
+       "He said he would love to come."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If the reporting verb is in the present, the present perfect or the future, nothing changes: “She says she's tired”, “He's told me he's leaving”.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "If what was said is still true when you report it (a general truth, a situation that continues), backshift is optional: “He said he lives in Lille” (he still does). Backshift if the situation has changed, or if you want to keep a distance.",
+     "pose": "explique",
+     "duree": 18.9
+    }
+   ],
+   "ecran": {
+    "titre": "When not to change the tense",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pronouns and possessives change according to who is speaking: “I'll help you,” said Marie, so Marie said she would help me.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Pronouns and possessives change according to who is speaking: “I'll help you,” said Marie → Marie said she would help me."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Time and place words change only if the time or the place has changed. If you report something on the same day, “today” stays “today”.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Pronouns, time and place",
+    "tableau": {
+     "entetes": [
+      "Direct speech",
+      "Reported speech (different time / place)"
+     ],
+     "lignes": [
+      [
+       "now",
+       "then, at that time"
+      ],
+      [
+       "today / tonight",
+       "that day / that night"
+      ],
+      [
+       "yesterday",
+       "the day before, the previous day"
+      ],
+      [
+       "tomorrow",
+       "the next day, the following day"
+      ],
+      [
+       "last week",
+       "the week before, the previous week"
+      ],
+      [
+       "next month",
+       "the following month, the month after"
+      ],
+      [
+       "two years ago",
+       "two years before, two years earlier"
+      ],
+      [
+       "here",
+       "there"
+      ],
+      [
+       "this / these",
+       "that / those (or the)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A reported question is not a question any more: use statement word order (subject plus verb), remove do or does or did and the question mark.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "A reported question is not a question any more: use statement word order (subject + verb), remove do / does / did and the question mark."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes or no questions: if or whether. Wh- questions: keep the question word (where, why, how much…).",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Yes / no questions: if or whether. Wh- questions: keep the question word (where, why, how much…)."
+    }
+   ],
+   "ecran": {
+    "titre": "Reporting questions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For an order: tell plus person plus to-infinitive. For a polite request: ask plus person plus to-infinitive.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "For an order: tell + person + to-infinitive. For a polite request: ask + person + to-infinitive."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the negative, “not” goes before “to”: “He told me not to worry.” Avoid “He told me to not worry” in careful writing, and never say “He told me don't worry”.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Reporting orders and requests",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She said (that) she was tired.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say plus clause.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "say + clause."
+    }
+   ],
+   "ecran": {
+    "phrase": "She said (that) she was tired.",
+    "note": "say + clause."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She told me (that) she was tired.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Tell plus person plus clause.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "tell + person + clause."
+    }
+   ],
+   "ecran": {
+    "phrase": "She told me (that) she was tired.",
+    "note": "tell + person + clause."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He said to me that he was sorry.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say to plus person: correct but less common.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "say to + person: correct but less common."
+    }
+   ],
+   "ecran": {
+    "phrase": "He said to me that he was sorry.",
+    "note": "say to + person: correct but less common."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He told us a funny story.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Tell a story: fixed expression.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "tell a story: fixed expression."
+    }
+   ],
+   "ecran": {
+    "phrase": "He told us a funny story.",
+    "note": "tell a story: fixed expression."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ama says she can't come tonight.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reporting verb in the present: no change.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Ama says she can't come tonight.",
+    "note": "Reporting verb in the present: no change."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Our teacher said the Earth goes round the Sun.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "General truth: “goes” is possible.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Our teacher said the Earth goes round the Sun.",
+    "note": "General truth: “goes” is possible."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Said” is ⟦sed⟧ and “says” is ⟦sez⟧, not.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“said” is /sed/ and “says” is /sez/, not /seɪz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Said. Says.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“said” is /sed/ and “says” is /sez/, not /seɪz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“That” is weak, ⟦ðət⟧, and often left out in speech: “She said she'd come”.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“that” is weak, /ðət/, and often left out in speech: “She said she'd come” /ʃi sed ʃiːd ˈkʌm/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: That. She said she'd come.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“that” is weak, /ðət/, and often left out in speech: “She said she'd come” /ʃi sed ʃiːd ˈkʌm/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The contraction 'd (would or had) is very common: “He said he'd finished” ( means had), “He said he'd call” ( means would). The next verb tells you which: a past participle, so had; a base form, so would.",
+     "pose": "ecoute",
+     "duree": 15.9,
+     "ecrit": "The contraction 'd (would / had) is very common: “He said he'd finished” (= had), “He said he'd call” (= would). The next verb tells you which: a past participle → had; a base form → would."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: He said he'd finished. He said he'd call.",
+     "pose": "explique",
+     "duree": 5.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The contraction 'd (would / had) is very common: “He said he'd finished” (= had), “He said he'd call” (= would). The next verb tells you which: a past participle → had; a base form → would."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A reported question has the falling intonation of a statement: “She asked where I lived ↘”, with no rise at the end.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: She asked where I lived ↘.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A reported question has the falling intonation of a statement: “She asked where I lived ↘”, with no rise at the end."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Message. Can I leave a message for Mr Ndongo?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "message. Can I leave a message for Mr Ndongo?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Message means information you send or leave for someone.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "message means information you send or leave for someone."
+    }
+   ],
+   "ecran": {
+    "mot": "message",
+    "exemple": "Can I leave a message for Mr Ndongo?",
+    "sens": "information you send or leave for someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mention. She mentioned that she was moving.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "mention. She mentioned that she was moving."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mention means to talk about something briefly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mention means to talk about something briefly."
+    }
+   ],
+   "ecran": {
+    "mot": "mention",
+    "exemple": "She mentioned that she was moving.",
+    "sens": "to talk about something briefly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reply. He replied that he was too busy.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "reply. He replied that he was too busy."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reply means to answer.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "reply means to answer."
+    }
+   ],
+   "ecran": {
+    "mot": "reply",
+    "exemple": "He replied that he was too busy.",
+    "sens": "to answer"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Repeat. Could you repeat what she said?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "repeat. Could you repeat what she said?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Repeat means to say something again.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "repeat means to say something again."
+    }
+   ],
+   "ecran": {
+    "mot": "repeat",
+    "exemple": "Could you repeat what she said?",
+    "sens": "to say something again"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whether. I asked whether the shop was open.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "whether. I asked whether the shop was open."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whether means if (in an indirect question).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "whether means if (in an indirect question)."
+    }
+   ],
+   "ecran": {
+    "mot": "whether",
+    "exemple": "I asked whether the shop was open.",
+    "sens": "if (in an indirect question)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Previous. He said he had called the previous day.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "previous. He said he had called the previous day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Previous means happening before.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "previous means happening before."
+    }
+   ],
+   "ecran": {
+    "mot": "previous",
+    "exemple": "He said he had called the previous day.",
+    "sens": "happening before"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Following. They promised to come the following week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "following. They promised to come the following week."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Following means next, coming after.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "following means next, coming after."
+    }
+   ],
+   "ecran": {
+    "mot": "following",
+    "exemple": "They promised to come the following week.",
+    "sens": "next, coming after"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quote. Can I quote you on that?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "quote. Can I quote you on that?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quote means to repeat someone's exact words.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "quote means to repeat someone's exact words."
+    }
+   ],
+   "ecran": {
+    "mot": "quote",
+    "exemple": "Can I quote you on that?",
+    "sens": "to repeat someone's exact words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Word for word. She repeated the conversation word for word.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "word for word. She repeated the conversation word for word."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Word for word means using exactly the same words.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "word for word means using exactly the same words."
+    }
+   ],
+   "ecran": {
+    "mot": "word for word",
+    "exemple": "She repeated the conversation word for word.",
+    "sens": "using exactly the same words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Gossip. Don't believe all the office gossip.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "gossip. Don't believe all the office gossip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Gossip means talk about other people's private lives, often unkind or untrue.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "gossip means talk about other people's private lives, often unkind or untrue."
+    }
+   ],
+   "ecran": {
+    "mot": "gossip",
+    "exemple": "Don't believe all the office gossip.",
+    "sens": "talk about other people's private lives, often unkind or untrue"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She said me that she was busy.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She told me (that) she was busy.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Say” cannot take the person directly; use “tell me” or “said to me”.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "“say” cannot take the person directly; use “tell me” or “said to me”."
+    }
+   ],
+   "ecran": {
+    "faux": "She said me that she was busy.",
+    "juste": "She told me (that) she was busy.",
+    "pourquoi": "“say” cannot take the person directly; use “tell me” or “said to me”.",
+    "aide_fr": "« say » ne prend pas directement la personne ; il faut « tell me » ou « said to me »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She told that she was busy.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She said that she was busy.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Tell” must be followed by the person.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "“tell” must be followed by the person."
+    }
+   ],
+   "ecran": {
+    "faux": "She told that she was busy.",
+    "juste": "She said that she was busy.",
+    "pourquoi": "“tell” must be followed by the person.",
+    "aide_fr": "« tell » doit être suivi de la personne."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He asked me where did I work.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He asked me where I worked.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reported question: subject plus verb, no “did”.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Reported question: subject + verb, no “did”."
+    }
+   ],
+   "ecran": {
+    "faux": "He asked me where did I work.",
+    "juste": "He asked me where I worked.",
+    "pourquoi": "Reported question: subject + verb, no “did”.",
+    "aide_fr": "Dans une question rapportée : ordre sujet + verbe, pas de « did »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She asked if was I ready.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She asked if I was ready.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No inversion after if or whether.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "No inversion after if / whether."
+    }
+   ],
+   "ecran": {
+    "faux": "She asked if was I ready.",
+    "juste": "She asked if I was ready.",
+    "pourquoi": "No inversion after if / whether.",
+    "aide_fr": "Pas d'inversion après if / whether."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He told me don't touch it.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He told me not to touch it.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative order: not to plus base form.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Negative order: not to + base form."
+    }
+   ],
+   "ecran": {
+    "faux": "He told me don't touch it.",
+    "juste": "He told me not to touch it.",
+    "pourquoi": "Negative order: not to + base form.",
+    "aide_fr": "Ordre négatif : not to + base verbale."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Lyon, Inès tells her flatmate Sophie about her phone interview with a Canadian company.",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Inès": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "So? What did they say?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A direct question."
+    },
+    {
+     "qui": "Inès",
+     "dit": "The recruiter said she had read my CV and that she was very impressed.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Backshift: “I've read” → had read; “I'm” → was."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "That's great! Did she ask you anything difficult?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A direct question."
+    },
+    {
+     "qui": "Inès",
+     "dit": "She asked me why I wanted to leave France and whether I had ever worked in English.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "Two reported questions: wh- and whether."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "And what did you tell her?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "tell + person."
+    },
+    {
+     "qui": "Inès",
+     "dit": "I told her I'd spent a year in Ottawa and that I loved the job market there.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "'d = had; here → there."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "So when will you know?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A direct question."
+    },
+    {
+     "qui": "Inès",
+     "dit": "She said they would call me back the following week, and she told me not to worry about the visa.",
+     "pose": "neutre",
+     "duree": 8.6,
+     "note": "will → would; next week → the following week; negative order."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Inès": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "So? What did they say?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Inès",
+     "dit": "The recruiter said she had read my CV and that she was very impressed.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Sophie",
+     "dit": "That's great! Did she ask you anything difficult?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Inès",
+     "dit": "She asked me why I wanted to leave France and whether I had ever worked in English.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the verb form in reported speech (the reporting verb is “said”).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the verb form in reported speech (the reporting verb is “said”).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "“I work in a bank.”, so He said he … in a bank.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "“I work in a bank.” → He said he … in a bank.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “worked”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“I work in a bank.” → He said he ___ in a bank.",
+    "reponse": "worked",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the verb form in reported speech (the reporting verb is “said”).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I'm leaving.”, so She said she ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "“I'm leaving.” → She said she ….",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was leaving”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“I'm leaving.” → She said she ___.",
+    "reponse": "was leaving",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the verb form in reported speech (the reporting verb is “said”).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“We've finished.”, so They said they ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "“We've finished.” → They said they ….",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had finished”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“We've finished.” → They said they ___.",
+    "reponse": "had finished",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put into reported speech. You are reporting several days later, in a different place.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put into reported speech. You are reporting several days later, in a different place.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "“I can't come to the party,” said Marc.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Marc said (that) he couldn't come to the party”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "“I can't come to the party,” said Marc.",
+    "reponse": "Marc said (that) he couldn't come to the party.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put into reported speech. You are reporting several days later, in a different place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“We're moving to Montreal next month,” they told me.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “They told me (that) they were moving to Montreal the following month”.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "question": "“We're moving to Montreal next month,” they told me.",
+    "reponse": "They told me (that) they were moving to Montreal the following month.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put into reported speech. You are reporting several days later, in a different place.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I saw your sister yesterday,” Awa said.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Awa said (that) she had seen my sister the day before (the previous day)”.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "question": "“I saw your sister yesterday,” Awa said.",
+    "reponse": "Awa said (that) she had seen my sister the day before (the previous day).",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say (that)… or tell plus person (that)…: “She told me”, never “She said me”.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "say (that)… / tell + person (that)…: “She told me”, never “She said me”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a past reporting verb, move the tense one step back; would, could, should, might and the past perfect don't change.",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "No change if the reporting verb is in the present; optional change if the information is still true.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reported questions: if or whether or a question word plus subject plus verb, with no do or did and no question mark.",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "Reported questions: if / whether or a question word + subject + verb, with no do / did and no question mark."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "say (that)… / tell + person (that)…: “She told me”, never “She said me”.",
+     "After a past reporting verb, move the tense one step back; would, could, should, might and the past perfect don't change.",
+     "No change if the reporting verb is in the present; optional change if the information is still true.",
+     "Reported questions: if / whether or a question word + subject + verb, with no do / did and no question mark."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-154/"
+}

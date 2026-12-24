@@ -1,0 +1,1244 @@
+{
+ "id": "b2-214",
+ "niveau": "B2",
+ "numero": 214,
+ "titre": "Understanding different accents",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 628.0,
+ "personnages_secondaires": {
+  "Declan": "voisin-cles-pied",
+  "Blandine": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Dublin, Blandine, an intern, takes a taxi with Declan.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "What? I don't understand nothing.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Understanding different accents.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Sorry, I didn't catch that.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Understanding different accents",
+    "niveau": "B2",
+    "numero": 214
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An ACCENT is a way of pronouncing; a DIALECT also has its own words and grammar. Everyone has an accent, including newsreaders. No accent is “good” or “bad”: the aim is to understand and be understood.",
+     "pose": "presente",
+     "duree": 15.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Listen, so notice r, t, a, so get used to one accent at a time, so ask, rephrase.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. listen → notice r, t, a → get used to one accent at a time → ask, rephrase."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "listen → notice r, t, a → get used to one accent at a time → ask, rephrase",
+    "titre": "An accent is not a mistake",
+    "aide_fr": "Un accent n'est pas une faute"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Someone who learnt the language as a child. The accent of one area. Easy or hard to notice. To start speaking like the people around you. Not to pronounce it.",
+     "pose": "montre",
+     "duree": 12.9,
+     "ecrit": "someone who learnt the language as a child. the accent of one area. easy / hard to notice. to start speaking like the people around you. not to pronounce it."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Term",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "a native speaker",
+      "someone who learnt the language as a child"
+     ],
+     [
+      "a regional accent",
+      "the accent of one area"
+     ],
+     [
+      "a strong / slight accent",
+      "easy / hard to notice"
+     ],
+     [
+      "to pick up an accent",
+      "to start speaking like the people around you"
+     ],
+     [
+      "to drop a sound",
+      "not to pronounce it"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In most of England, Wales, Australia and South Africa, r is pronounced only before a vowel: car. In the United States (generally), Canada, Ireland and Scotland it is always pronounced: car.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "In most of England, Wales, Australia and South Africa, r is pronounced only before a vowel: car /kɑː/. In the United States (generally), Canada, Ireland and Scotland it is always pronounced: car /kɑːr/."
+    }
+   ],
+   "ecran": {
+    "titre": "The r: the great divide",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "Without final r",
+      "With r"
+     ],
+     "lignes": [
+      [
+       "car",
+       "/kɑː/",
+       "/kɑːr/"
+      ],
+      [
+       "hard",
+       "/hɑːd/",
+       "/hɑːrd/"
+      ],
+      [
+       "farm",
+       "/fɑːm/",
+       "/fɑːrm/"
+      ],
+      [
+       "four o'clock",
+       "linking r",
+       "r everywhere"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The t between vowels becomes a quick d in American and Canadian English (water, city). In London and many British cities it is often replaced by a glottal stop: bottle, so bo'le. The a in bath, dance, ask is long in the south of England, short in the north and in America.",
+     "pose": "explique",
+     "duree": 22.3,
+     "ecrit": "The t between vowels becomes a quick d in American and Canadian English (water, city). In London and many British cities it is often replaced by a glottal stop: bottle → bo'le. The a in bath, dance, ask is long in the south of England, short in the north and in America."
+    },
+    {
+     "qui": "john",
+     "dit": "In the north of England, cup and bus are often said with the vowel of put.",
+     "pose": "reflechi",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The t and the a",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "South of England",
+      "North America"
+     ],
+     "lignes": [
+      [
+       "water",
+       "/ˈwɔːtə/",
+       "/ˈwɑːdər/ (t sounds like d)"
+      ],
+      [
+       "bath",
+       "/bɑːθ/",
+       "/bæθ/"
+      ],
+      [
+       "hot",
+       "/hɒt/",
+       "/hɑːt/"
+      ],
+      [
+       "tomato",
+       "/təˈmɑːtəʊ/",
+       "/təˈmeɪtoʊ/"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English is spoken with very different rhythms in India, Nigeria, Ghana, Cameroon, Singapore, Jamaica. Many of these accents give each syllable more equal weight, which often helps speakers of French. These are tendencies: accents also vary inside each country.",
+     "pose": "explique",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "titre": "World English",
+    "tableau": {
+     "entetes": [
+      "Country or region",
+      "Feature often heard"
+     ],
+     "lignes": [
+      [
+       "Scotland",
+       "tapped or rolled r, short clear vowels"
+      ],
+      [
+       "Ireland",
+       "r pronounced; th sometimes close to t or d"
+      ],
+      [
+       "Australia",
+       "day sounds close to “die” to other ears; rising voice at the end"
+      ],
+      [
+       "India",
+       "t and d pronounced further back"
+      ],
+      [
+       "West Africa",
+       "more equal syllables, full vowels"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When you don't understand, don't say “What?”. Ask the person to repeat, slow down or rephrase, and say what you did understand. At home: ten minutes a day of the same accent, with a transcript, for two weeks.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Strategies",
+    "tableau": {
+     "entetes": [
+      "Problem",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "too fast",
+       "Could you say that a little more slowly, please?"
+      ],
+      [
+       "one word missed",
+       "Sorry, I didn't catch the last word."
+      ],
+      [
+       "check",
+       "Did you say fifteen or fifty?"
+      ],
+      [
+       "rephrase",
+       "Do you mean that the shop is closed?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She speaks with a slight Welsh accent.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speak WITH an accent.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "speak WITH an accent."
+    }
+   ],
+   "ecran": {
+    "phrase": "She speaks with a slight Welsh accent.",
+    "note": "speak WITH an accent."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I had trouble understanding him at first.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Have trouble plus -ing.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "have trouble + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "I had trouble understanding him at first.",
+    "note": "have trouble + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Where did you park the car?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say it twice: with and without the r's.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Where did you park the car?",
+    "note": "Say it twice: with and without the r's."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can I have a glass of water?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Glass and water both change from accent to accent.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "glass and water both change from accent to accent."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can I have a glass of water?",
+    "note": "glass and water both change from accent to accent."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Her Ghanaian accent is very easy for me to follow.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Follow means understand.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "follow = understand."
+    }
+   ],
+   "ecran": {
+    "phrase": "Her Ghanaian accent is very easy for me to follow.",
+    "note": "follow = understand."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Accents vary a lot within the same country.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Avoid stereotypes.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Accents vary a lot within the same country.",
+    "note": "Avoid stereotypes."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Choose one model accent for speaking, and listen to several for understanding.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Choose one model accent for speaking, and listen to several for understanding."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Better: ⟦ˈbetə⟧ (south of England), ⟦ˈbedər⟧ (America, t sounds like d), ⟦ˈbeʔə⟧ (informal London).",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "better: /ˈbetə/ (south of England), /ˈbedər/ (America, t ≈ d), /ˈbeʔə/ (informal London)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "better: /ˈbetə/ (south of England), /ˈbedər/ (America, t ≈ d), /ˈbeʔə/ (informal London)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Be consistent: mixing an American r with a London a will not stop people understanding you, but it sounds unusual.",
+     "pose": "ecoute",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Be consistent: mixing an American r with a London a will not stop people understanding you, but it sounds unusual."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Accent: the first c is k, the second.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "accent /ˈæksent/: the first c is /k/, the second /s/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The second.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "accent /ˈæksent/: the first c is /k/, the second /s/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Accent. He has a slight accent.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "accent. He has a slight accent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Accent means a way of pronouncing words.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "accent means a way of pronouncing words."
+    }
+   ],
+   "ecran": {
+    "mot": "accent",
+    "exemple": "He has a slight accent.",
+    "sens": "a way of pronouncing words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Native speaker. You don't need to sound like a native speaker.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "native speaker. You don't need to sound like a native speaker."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Native speaker means someone who learnt a language as a child.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "native speaker means someone who learnt a language as a child."
+    }
+   ],
+   "ecran": {
+    "mot": "native speaker",
+    "exemple": "You don't need to sound like a native speaker.",
+    "sens": "someone who learnt a language as a child"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Catch. I didn't catch your name.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "catch. I didn't catch your name."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Catch means to hear and understand.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "catch means to hear and understand."
+    }
+   ],
+   "ecran": {
+    "mot": "catch",
+    "exemple": "I didn't catch your name.",
+    "sens": "to hear and understand"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get used to. You'll get used to it.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "get used to. You'll get used to it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get used to means to become familiar with.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "get used to means to become familiar with."
+    }
+   ],
+   "ecran": {
+    "mot": "get used to",
+    "exemple": "You'll get used to it.",
+    "sens": "to become familiar with"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rephrase. Could you rephrase that?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "rephrase. Could you rephrase that?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rephrase means to say in another way.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "rephrase means to say in another way."
+    }
+   ],
+   "ecran": {
+    "mot": "rephrase",
+    "exemple": "Could you rephrase that?",
+    "sens": "to say in another way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Transcript. Read the transcript afterwards.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "transcript. Read the transcript afterwards."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Transcript means the written text of a recording.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "transcript means the written text of a recording."
+    }
+   ],
+   "ecran": {
+    "mot": "transcript",
+    "exemple": "Read the transcript afterwards.",
+    "sens": "the written text of a recording"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exposure. Regular exposure helps.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "exposure. Regular exposure helps."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exposure means being in contact with something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "exposure means being in contact with something."
+    }
+   ],
+   "ecran": {
+    "mot": "exposure",
+    "exemple": "Regular exposure helps.",
+    "sens": "being in contact with something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slight. She has a slight cold.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "slight. She has a slight cold."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slight means small.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "slight means small."
+    }
+   ],
+   "ecran": {
+    "mot": "slight",
+    "exemple": "She has a slight cold.",
+    "sens": "small"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vary. Accents vary from town to town.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "vary. Accents vary from town to town."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Vary means to be different.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "vary means to be different."
+    }
+   ],
+   "ecran": {
+    "mot": "vary",
+    "exemple": "Accents vary from town to town.",
+    "sens": "to be different"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Drop. They drop the h in “house”.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "drop. They drop the h in “house”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Drop means not to pronounce.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "drop means not to pronounce."
+    }
+   ],
+   "ecran": {
+    "mot": "drop",
+    "exemple": "They drop the h in “house”.",
+    "sens": "not to pronounce"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What? I don't understand nothing.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Sorry, I didn't catch that.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "More polite, and no double negative.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "What? I don't understand nothing.",
+    "juste": "Sorry, I didn't catch that.",
+    "pourquoi": "More polite, and no double negative.",
+    "aide_fr": "Plus poli, et sans double négation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He speaks with an accent very strong.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He speaks with a very strong accent.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective before the noun.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He speaks with an accent very strong.",
+    "juste": "He speaks with a very strong accent.",
+    "pourquoi": "Adjective before the noun.",
+    "aide_fr": "L'adjectif avant le nom."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have difficulties to understand Scottish people.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have difficulty understanding Scottish people. Or I have trouble understanding Scottish people.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: I have difficulty understanding Scottish people. / I have trouble understanding Scottish people.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have difficulty plus -ing.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Have difficulty + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I have difficulties to understand Scottish people.",
+    "juste": "I have difficulty understanding Scottish people. / I have trouble understanding Scottish people.",
+    "pourquoi": "Have difficulty + -ing.",
+    "aide_fr": "Have difficulty + -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She has no accent. (about a speaker from London)",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has a London accent.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Everyone has an accent.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "She has no accent. (about a speaker from London)",
+    "juste": "She has a London accent.",
+    "pourquoi": "Everyone has an accent.",
+    "aide_fr": "Tout le monde a un accent."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you speak more slow?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you speak more slowly?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adverb: slowly.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "Can you speak more slow?",
+    "juste": "Can you speak more slowly?",
+    "pourquoi": "Adverb: slowly.",
+    "aide_fr": "Adverbe : slowly."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Dublin, Blandine, an intern, takes a taxi with Declan.",
+   "personnages": {
+    "Declan": "voisin-cles-pied",
+    "Blandine": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Declan",
+     "dit": "How're you getting on? Where to?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "How are you getting on? = an Irish greeting."
+    },
+    {
+     "qui": "Blandine",
+     "dit": "To Parnell Street, please. Sorry, I'm still getting used to the accent!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "get used to."
+    },
+    {
+     "qui": "Declan",
+     "dit": "Ah, sure, you're grand! It'll be about forty minutes with the traffic.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "grand = fine (Irish)."
+    },
+    {
+     "qui": "Blandine",
+     "dit": "Sorry, did you say fourteen or forty?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Checking a number."
+    },
+    {
+     "qui": "Declan",
+     "dit": "Four-zero! There's a match on tonight.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "He helps by saying the digits."
+    },
+    {
+     "qui": "Blandine",
+     "dit": "I see. I love the way you pronounce the r.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A friendly comment."
+    },
+    {
+     "qui": "Declan",
+     "dit": "And I like yours! Where are you from?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Everyone has an accent."
+    },
+    {
+     "qui": "Blandine",
+     "dit": "From Nantes. Could you tell me about the city, a little slowly?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A great listening lesson!"
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Declan": "voisin-cles-pied",
+    "Blandine": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Declan",
+     "dit": "How're you getting on? Where to?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Blandine",
+     "dit": "To Parnell Street, please. Sorry, I'm still getting used to the accent!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Declan",
+     "dit": "Ah, sure, you're grand! It'll be about forty minutes with the traffic.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Blandine",
+     "dit": "Sorry, did you say fourteen or forty?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "In these accents, is the final r of car usually pronounced? Write Y (yes) or N (no).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. In these accents, is the final r of car usually pronounced? Write Y (yes) or N (no).",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "London",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “N”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "London",
+    "reponse": "N",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "In these accents, is the final r of car usually pronounced? Write Y (yes) or N (no).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Scotland",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Y”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Scotland",
+    "reponse": "Y",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "In these accents, is the final r of car usually pronounced? Write Y (yes) or N (no).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Canada",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Y”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Canada",
+    "reponse": "Y",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most polite and useful sentence.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the most polite and useful sentence.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "You did not hear the time. (Did you say six thirty? Or What?)",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "You did not hear the time. (Did you say six thirty? / What?)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Did you say six thirty?”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "You did not hear the time. (Did you say six thirty? / What?)",
+    "reponse": "Did you say six thirty?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most polite and useful sentence.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is too fast. (Could you say that more slowly, please? Or Speak normally!)",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "It is too fast. (Could you say that more slowly, please? / Speak normally!)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Could you say that more slowly, please?”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "It is too fast. (Could you say that more slowly, please? / Speak normally!)",
+    "reponse": "Could you say that more slowly, please?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most polite and useful sentence.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You think you have understood. (Do you mean the road is closed? Or OK, OK.)",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "You think you have understood. (Do you mean the road is closed? / OK, OK.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Do you mean the road is closed?”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "You think you have understood. (Do you mean the road is closed? / OK, OK.)",
+    "reponse": "Do you mean the road is closed?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Everyone has an accent; aim for clarity.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "R pronounced everywhere: North America, Ireland, Scotland.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "The t changes a lot: water, better, bottle.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sorry, I didn't quite catch that.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Everyone has an accent; aim for clarity.",
+     "R pronounced everywhere: North America, Ireland, Scotland.",
+     "The t changes a lot: water, better, bottle.",
+     "Sorry, I didn't quite catch that."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-214/"
+}

@@ -1,0 +1,1211 @@
+{
+ "id": "b2-200",
+ "niveau": "B2",
+ "numero": 200,
+ "titre": "Writing minutes",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 574.0,
+ "personnages_secondaires": {
+  "Eunice": "infirmiere-pied",
+  "Patrick": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Nivelles, Eunice is taking the minutes of the drama club for the first time; Patrick helps her.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The minutes is on the table.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing minutes.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: The minutes are on the table.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Writing minutes",
+    "niveau": "B2",
+    "numero": 200
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Minutes is always plural in this sense: The minutes ARE ready. You take the minutes during the meeting, write them up afterwards, circulate them and approve them at the next meeting.",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Item, so short summary (past simple, reported speech), so decision (it was agreed that), so ACTION: name plus to plus verb plus by plus date.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Look at the board. item → short summary (past simple, reported speech) → decision (it was agreed that) → ACTION: name + to + verb + by + date."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "item → short summary (past simple, reported speech) → decision (it was agreed that) → ACTION: name + to + verb + by + date",
+    "titre": "The format",
+    "aide_fr": "La forme"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Name, date, place. Those there or those who could not come. Approved or corrected. Discussion, decision, action. Extra points.",
+     "pose": "montre",
+     "duree": 8.1,
+     "ecrit": "name, date, place. those there / those who could not come. approved or corrected. discussion, decision, action. extra points."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Part",
+     "Content"
+    ],
+    "lignes": [
+     [
+      "Heading",
+      "name, date, place"
+     ],
+     [
+      "Present / Apologies",
+      "those there / those who could not come"
+     ],
+     [
+      "Minutes of the last meeting",
+      "approved or corrected"
+     ],
+     [
+      "Items 1, 2, 3…",
+      "discussion, decision, action"
+     ],
+     [
+      "Any other business",
+      "extra points"
+     ],
+     [
+      "Date of next meeting",
+      "when you will meet again"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One precise verb replaces a long quotation. The tense moves back one step: “We will move”, so She said that they would move.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "One precise verb replaces a long quotation. The tense moves back one step: “We will move” → She said that they would move."
+    }
+   ],
+   "ecran": {
+    "titre": "Reporting with the right verb",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "Pattern"
+     ],
+     "lignes": [
+      [
+       "report, explain, point out, confirm",
+       "+ that"
+      ],
+      [
+       "suggest, propose, recommend",
+       "+ -ing / + that"
+      ],
+      [
+       "agree, offer, promise, refuse",
+       "+ to"
+      ],
+      [
+       "ask, remind, invite",
+       "+ person + to"
+      ],
+      [
+       "raise (a question), express (concern)",
+       "+ noun"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The passive and it was agreed show that the decision is collective. For every action: a name, a verb, a date.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Decisions and actions",
+    "tableau": {
+     "entetes": [
+      "Type",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "decision",
+       "It was agreed that the fee would rise to €20."
+      ],
+      [
+       "vote",
+       "The motion was carried by six votes to two."
+      ],
+      [
+       "delay",
+       "The item was postponed until the next meeting."
+      ],
+      [
+       "action",
+       "ACTION: Lena to contact the bank by 4 June."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No judgement, no jokes, no reported attacks. Keep the idea, drop the emotion.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Neutral, short, faithful",
+    "tableau": {
+     "entetes": [
+      "What was said",
+      "What you write"
+     ],
+     "lignes": [
+      [
+       "“This is a total waste of money!”",
+       "Mr Hall questioned the cost of the project."
+      ],
+      [
+       "“Fine, I'll do it, as usual…”",
+       "Ms Petit agreed to prepare the invitations."
+      ],
+      [
+       "“We talked for an hour about the logo.”",
+       "The logo was discussed at length."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Prepare a template with the agenda before the meeting. During it, note only key words and initials; write it up within twenty-four hours.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Taking notes",
+    "tableau": {
+     "entetes": [
+      "Quick note",
+      "Final sentence"
+     ],
+     "lignes": [
+      [
+       "MB: hall booked → June?",
+       "Ms Brun pointed out that the hall was booked and suggested June."
+      ],
+      [
+       "OK €300",
+       "A budget of €300 was approved."
+      ],
+      [
+       "LK poster – 10/5",
+       "ACTION: Leo to design the poster by 10 May."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The minutes of the last meeting were approved.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A standard sentence.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The minutes of the last meeting were approved.",
+    "note": "A standard sentence."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Apologies were received from Dr Lund.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "How absences are recorded.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Apologies were received from Dr Lund.",
+    "note": "How absences are recorded."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mr Diallo pointed out that the hall was already booked.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point out plus that; tense shift.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "point out + that; tense shift."
+    }
+   ],
+   "ecran": {
+    "phrase": "Mr Diallo pointed out that the hall was already booked.",
+    "note": "point out + that; tense shift."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Ms Reid expressed concern about the cost.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Neutral, no quotation.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "neutral, no quotation."
+    }
+   ],
+   "ecran": {
+    "phrase": "Ms Reid expressed concern about the cost.",
+    "note": "neutral, no quotation."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "ACTION: Omar to send the quote by Friday.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Name plus to plus verb: a common short form.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "name + to + verb: a common short form."
+    }
+   ],
+   "ecran": {
+    "phrase": "ACTION: Omar to send the quote by Friday.",
+    "note": "name + to + verb: a common short form."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It was decided to cancel the trip.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It was decided to or that.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "It was decided to / that."
+    }
+   ],
+   "ecran": {
+    "phrase": "It was decided to cancel the trip.",
+    "note": "It was decided to / that."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Minutes: two syllables, u means.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "minutes /ˈmɪnɪts/: two syllables, u = /ɪ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Two syllables. U means.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Your turn. Repeat after me: Two syllables. U =.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "minutes /ˈmɪnɪts/: two syllables, u = /ɪ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Agreed, asked, suggested: three sounds for -ed.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "agreed /əˈɡriːd/, asked /ɑːskt/, suggested /səˈdʒestɪd/: three sounds for -ed."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "agreed /əˈɡriːd/, asked /ɑːskt/, suggested /səˈdʒestɪd/: three sounds for -ed."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Apologies: stress on po.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "apologies /əˈpɒlədʒiz/: stress on po."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on po.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "apologies /əˈpɒlədʒiz/: stress on po."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Minutes. I'll circulate the minutes tonight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "minutes. I'll circulate the minutes tonight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Minutes means the written record of a meeting.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "minutes means the written record of a meeting."
+    }
+   ],
+   "ecran": {
+    "mot": "minutes",
+    "exemple": "I'll circulate the minutes tonight.",
+    "sens": "the written record of a meeting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take the minutes. Who is taking the minutes?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "take the minutes. Who is taking the minutes?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take the minutes means to write down what is decided.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "take the minutes means to write down what is decided."
+    }
+   ],
+   "ecran": {
+    "mot": "take the minutes",
+    "exemple": "Who is taking the minutes?",
+    "sens": "to write down what is decided"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Write up. I'll write up my notes tomorrow.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "write up. I'll write up my notes tomorrow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Write up means to make a full text from notes.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "write up means to make a full text from notes."
+    }
+   ],
+   "ecran": {
+    "mot": "write up",
+    "exemple": "I'll write up my notes tomorrow.",
+    "sens": "to make a full text from notes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Approve. The budget was approved.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "approve. The budget was approved."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Approve means to accept officially.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "approve means to accept officially."
+    }
+   ],
+   "ecran": {
+    "mot": "approve",
+    "exemple": "The budget was approved.",
+    "sens": "to accept officially"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point out. She pointed out a risk.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "point out. She pointed out a risk."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point out means to tell people about a fact.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "point out means to tell people about a fact."
+    }
+   ],
+   "ecran": {
+    "mot": "point out",
+    "exemple": "She pointed out a risk.",
+    "sens": "to tell people about a fact"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Express concern. Parents expressed concern.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "express concern. Parents expressed concern."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Express concern means to say that you are worried.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "express concern means to say that you are worried."
+    }
+   ],
+   "ecran": {
+    "mot": "express concern",
+    "exemple": "Parents expressed concern.",
+    "sens": "to say that you are worried"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At length. We discussed it at length.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "at length. We discussed it at length."
+    },
+    {
+     "qui": "marvette",
+     "dit": "At length means for a long time.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "at length means for a long time."
+    }
+   ],
+   "ecran": {
+    "mot": "at length",
+    "exemple": "We discussed it at length.",
+    "sens": "for a long time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reject. The plan was rejected.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "reject. The plan was rejected."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reject means to refuse to accept.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "reject means to refuse to accept."
+    }
+   ],
+   "ecran": {
+    "mot": "reject",
+    "exemple": "The plan was rejected.",
+    "sens": "to refuse to accept"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Motion. The motion was carried.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "motion. The motion was carried."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Motion means a formal suggestion that people vote on.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "motion means a formal suggestion that people vote on."
+    }
+   ],
+   "ecran": {
+    "mot": "motion",
+    "exemple": "The motion was carried.",
+    "sens": "a formal suggestion that people vote on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Circulate. Please circulate this text.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "circulate. Please circulate this text."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Circulate means to send to a group of people.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "circulate means to send to a group of people."
+    }
+   ],
+   "ecran": {
+    "mot": "circulate",
+    "exemple": "Please circulate this text.",
+    "sens": "to send to a group of people"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The minutes is on the table.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The minutes are on the table.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always plural.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "The minutes is on the table.",
+    "juste": "The minutes are on the table.",
+    "pourquoi": "Always plural.",
+    "aide_fr": "Toujours pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She proposed to Paul to come back in May.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She suggested that Paul come back in May. Or She asked Paul to come back in May.",
+     "pose": "montre",
+     "duree": 8.1,
+     "ecrit": "Oops! Say: She suggested that Paul come back in May. / She asked Paul to come back in May.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suggest that plus subject plus verb.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Suggest that + subject + verb."
+    }
+   ],
+   "ecran": {
+    "faux": "She proposed to Paul to come back in May.",
+    "juste": "She suggested that Paul come back in May. / She asked Paul to come back in May.",
+    "pourquoi": "Suggest that + subject + verb.",
+    "aide_fr": "Suggest that + sujet + verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He said that he will call the bank. (past report)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He said that he would call the bank.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Will, so would.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Will → would."
+    }
+   ],
+   "ecran": {
+    "faux": "He said that he will call the bank. (past report)",
+    "juste": "He said that he would call the bank.",
+    "pourquoi": "Will → would.",
+    "aide_fr": "Will → would."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was agree to wait.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was agreed to wait.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Passive: past participle.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "It was agree to wait.",
+    "juste": "It was agreed to wait.",
+    "pourquoi": "Passive: past participle.",
+    "aide_fr": "Passif : participe passé."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Mrs Roy informed that the lift was broken.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Mrs Roy informed the group that the lift was broken. Or Mrs Roy reported that the lift was broken.",
+     "pose": "montre",
+     "duree": 9.0,
+     "ecrit": "Oops! Say: Mrs Roy informed the group that the lift was broken. / Mrs Roy reported that the lift was broken.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inform needs a person.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Mrs Roy informed that the lift was broken.",
+    "juste": "Mrs Roy informed the group that the lift was broken. / Mrs Roy reported that the lift was broken.",
+    "pourquoi": "Inform needs a person.",
+    "aide_fr": "Inform exige une personne."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Nivelles, Eunice is taking the minutes of the drama club for the first time; Patrick helps her.",
+   "personnages": {
+    "Eunice": "infirmiere-pied",
+    "Patrick": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Eunice",
+     "dit": "Help! They talked for an hour. Do I write everything?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A common fear."
+    },
+    {
+     "qui": "Patrick",
+     "dit": "No, only the decisions, the reasons and the actions.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "The three essentials."
+    },
+    {
+     "qui": "Eunice",
+     "dit": "Didier said the costumes were “horribly ugly”.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "An emotional comment."
+    },
+    {
+     "qui": "Patrick",
+     "dit": "Write: “Mr Collard expressed concern about the costumes.”",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Keep the idea, drop the emotion."
+    },
+    {
+     "qui": "Eunice",
+     "dit": "And then Mia said, “I'll make new ones”.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Direct speech."
+    },
+    {
+     "qui": "Patrick",
+     "dit": "“Ms Laurent offered to make new costumes.” By when?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "offer to; and the date?"
+    },
+    {
+     "qui": "Eunice",
+     "dit": "She didn't say.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Missing information."
+    },
+    {
+     "qui": "Patrick",
+     "dit": "Then ask her, or nobody will remember. “ACTION: Mia to make six costumes by 1 April.”",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Name + verb + date."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Eunice": "infirmiere-pied",
+    "Patrick": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Eunice",
+     "dit": "Help! They talked for an hour. Do I write everything?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Patrick",
+     "dit": "No, only the decisions, the reasons and the actions.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Eunice",
+     "dit": "Didier said the costumes were “horribly ugly”.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Patrick",
+     "dit": "Write: “Mr Collard expressed concern about the costumes.”",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "“I'll book the hall.”, so He (offered or suggested) to book the hall.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "“I'll book the hall.” → He (offered / suggested) to book the hall.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “offered”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“I'll book the hall.” → He (offered / suggested) to book the hall.",
+    "reponse": "offered",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Why don't we meet online?”, so She (suggested or refused) meeting online.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "“Why don't we meet online?” → She (suggested / refused) meeting online.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “suggested”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Why don't we meet online?” → She (suggested / refused) meeting online.",
+    "reponse": "suggested",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“No, I won't pay.”, so He (refused or reminded) to pay.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "“No, I won't pay.” → He (refused / reminded) to pay.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “refused”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“No, I won't pay.” → He (refused / reminded) to pay.",
+    "reponse": "refused",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right tense.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "“The shop is closed.”, so He reported that the shop … closed.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "“The shop is closed.” → He reported that the shop … closed.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“The shop is closed.” → He reported that the shop ___ closed.",
+    "reponse": "was",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“We have sold fifty tickets.”, so She said that they … fifty tickets.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "“We have sold fifty tickets.” → She said that they … fifty tickets.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had sold”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“We have sold fifty tickets.” → She said that they ___ fifty tickets.",
+    "reponse": "had sold",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“The trip will cost €90.”, so He explained that the trip … €90.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "“The trip will cost €90.” → He explained that the trip … €90.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “would cost”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“The trip will cost €90.” → He explained that the trip ___ €90.",
+    "reponse": "would cost",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The minutes ARE…: always plural.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Precise verb plus tense shift: she said that they would.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Precise verb + tense shift: she said that they would."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It was agreed that… for decisions.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "ACTION: name plus to plus verb plus by plus date.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "ACTION: name + to + verb + by + date."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "The minutes ARE…: always plural.",
+     "Precise verb + tense shift: she said that they would.",
+     "It was agreed that… for decisions.",
+     "ACTION: name + to + verb + by + date."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-200/"
+}

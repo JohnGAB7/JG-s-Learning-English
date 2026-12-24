@@ -1,0 +1,1233 @@
+{
+ "id": "b2-188",
+ "niveau": "B2",
+ "numero": 188,
+ "titre": "-ever words (whatever, whoever)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 560.0,
+ "personnages_secondaires": {
+  "Lucie": "infirmiere-pied",
+  "Mateo": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a youth hostel in Prague, Lucie and Mateo plan their last day.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "However he is tired, he works.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: -ever words (whatever, whoever).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: However tired he is, he works.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "-ever words (whatever, whoever)",
+    "niveau": "B2",
+    "numero": 188
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Each word keeps the basic meaning of the question word, plus the idea of “no limit”.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Whatever or whoever or whichever or whenever or wherever plus subject plus verb; however plus adjective plus subject plus verb.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. whatever / whoever / whichever / whenever / wherever + subject + verb; however + adjective + subject + verb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "whatever / whoever / whichever / whenever / wherever + subject + verb; however + adjective + subject + verb",
+    "titre": "The six words",
+    "aide_fr": "Les six mots"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Eat whatever you want. Whoever broke it must pay. Take whichever you prefer. Call me whenever you need. He sleeps wherever he can.",
+     "pose": "montre",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "whatever",
+      "anything that; no matter what",
+      "Eat whatever you want."
+     ],
+     [
+      "whoever",
+      "the person who; no matter who",
+      "Whoever broke it must pay."
+     ],
+     [
+      "whichever",
+      "any one of a limited set",
+      "Take whichever you prefer."
+     ],
+     [
+      "whenever",
+      "every time; at any time",
+      "Call me whenever you need."
+     ],
+     [
+      "wherever",
+      "in any place; no matter where",
+      "He sleeps wherever he can."
+     ],
+     [
+      "however",
+      "no matter how",
+      "However hard I try, I fail."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The -ever clause is the subject or object: you cannot remove it. No comma.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Use 1: part of the sentence",
+    "tableau": {
+     "entetes": [
+      "Role",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "subject",
+       "Whoever told you that was wrong."
+      ],
+      [
+       "object",
+       "I'll do whatever it takes."
+      ],
+      [
+       "time",
+       "Whenever I see her, she smiles."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The clause is a comment separated by a comma; it means no matter what or who or how. The verb stays in the present (sometimes with may in writing).",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "The clause is a comment separated by a comma; it means no matter what / who / how. The verb stays in the present (sometimes with may in writing)."
+    }
+   ],
+   "ecran": {
+    "titre": "Use 2: “it doesn't matter”",
+    "tableau": {
+     "entetes": [
+      "-ever",
+      "No matter"
+     ],
+     "lignes": [
+      [
+       "Whatever happens, stay calm.",
+       "No matter what happens, stay calm."
+      ],
+      [
+       "Whoever calls, don't open the door.",
+       "No matter who calls, don't open the door."
+      ],
+      [
+       "Whichever road you take, there's traffic.",
+       "No matter which road you take, there's traffic."
+      ],
+      [
+       "Wherever you go, I'll find you.",
+       "No matter where you go, I'll find you."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The adjective comes immediately after however. Do not confuse it with however means but, which is followed by a comma.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "The adjective comes immediately after however. Do not confuse it with however = but, which is followed by a comma."
+    }
+   ],
+   "ecran": {
+    "titre": "However + adjective or adverb",
+    "tableau": {
+     "entetes": [
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "no matter how",
+       "However rich he is, he isn't happy."
+      ],
+      [
+       "no matter how many",
+       "However many times I explain, he forgets."
+      ],
+      [
+       "in any way",
+       "Do it however you like."
+      ],
+      [
+       "but",
+       "He is rich. However, he isn't happy."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Whatever” alone can be neutral (as you like) or quite rude (I don't care), depending on tone. “Or whatever” ends a vague list. “Whatsoever” strengthens a negative. And “What ever?” in two words shows surprise.",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "“Whatever” alone can be neutral (as you like) or quite rude (I don't care), depending on tone. “Or whatever” ends a vague list. “Whatsoever” strengthens a negative. And “What ever…?” in two words shows surprise."
+    }
+   ],
+   "ecran": {
+    "titre": "Spoken uses",
+    "tableau": {
+     "entetes": [
+      "Sentence",
+      "Tone"
+     ],
+     "lignes": [
+      [
+       "“Tea or coffee?” “Whatever's easier.”",
+       "polite"
+      ],
+      [
+       "“You're late.” “Whatever.”",
+       "rude"
+      ],
+      [
+       "Bring juice, water or whatever.",
+       "informal"
+      ],
+      [
+       "I have no doubt whatsoever.",
+       "formal, emphatic"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You can sit wherever you like.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Any place.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "any place."
+    }
+   ],
+   "ecran": {
+    "phrase": "You can sit wherever you like.",
+    "note": "any place."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She gets lost whenever she drives in Paris.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Whenever means every time.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "whenever = every time."
+    }
+   ],
+   "ecran": {
+    "phrase": "She gets lost whenever she drives in Paris.",
+    "note": "whenever = every time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Give the ticket to whoever arrives first.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whoever is the subject of arrives.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "whoever is the subject of arrives."
+    }
+   ],
+   "ecran": {
+    "phrase": "Give the ticket to whoever arrives first.",
+    "note": "whoever is the subject of arrives."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whatever the reason may be, he should have called.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "May: more formal.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "may: more formal."
+    }
+   ],
+   "ecran": {
+    "phrase": "Whatever the reason may be, he should have called.",
+    "note": "may: more formal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whatever you decide, I'll support you.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present after whatever, future in the main clause.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Whatever you decide, I'll support you.",
+    "note": "Present after whatever, future in the main clause."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whichever train you take, you'll arrive before noon.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A limited number of trains.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Whichever train you take, you'll arrive before noon.",
+    "note": "A limited number of trains."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The stress is always on EV: whatEVer, whoEVer.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "The stress is always on EV: whatEVer /wɒtˈevə/, whoEVer /huːˈevə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Whatever. Whoever.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The stress is always on EV: whatEVer /wɒtˈevə/, whoEVer /huːˈevə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Wherever: the r is heard before ever.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "wherever /weərˈevə/: the r is heard before ever."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "wherever /weərˈevə/: the r is heard before ever."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After “Whatever happens,” the voice rises a little, then falls at the end of the sentence.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Whatever happens.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "After “Whatever happens,” the voice rises a little, then falls at the end of the sentence."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "However meaning “but” is followed by a pause; however plus adjective is not.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "however meaning “but” is followed by a pause; however + adjective is not."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: But.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "however meaning “but” is followed by a pause; however + adjective is not."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whatever. Do whatever you want.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whatever. Do whatever you want."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whatever means anything; no matter what.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "whatever means anything; no matter what."
+    }
+   ],
+   "ecran": {
+    "mot": "whatever",
+    "exemple": "Do whatever you want.",
+    "sens": "anything; no matter what"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whoever. Whoever you are, welcome!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whoever. Whoever you are, welcome!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whoever means any person who; no matter who.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "whoever means any person who; no matter who."
+    }
+   ],
+   "ecran": {
+    "mot": "whoever",
+    "exemple": "Whoever you are, welcome!",
+    "sens": "any person who; no matter who"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whichever. Take whichever bus comes first.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "whichever. Take whichever bus comes first."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whichever means any one from a limited group.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "whichever means any one from a limited group."
+    }
+   ],
+   "ecran": {
+    "mot": "whichever",
+    "exemple": "Take whichever bus comes first.",
+    "sens": "any one from a limited group"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whenever. Come whenever you like.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whenever. Come whenever you like."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whenever means at any time; every time.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "whenever means at any time; every time."
+    }
+   ],
+   "ecran": {
+    "mot": "whenever",
+    "exemple": "Come whenever you like.",
+    "sens": "at any time; every time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wherever. I'll go wherever you go.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "wherever. I'll go wherever you go."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wherever means in any place; no matter where.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "wherever means in any place; no matter where."
+    }
+   ],
+   "ecran": {
+    "mot": "wherever",
+    "exemple": "I'll go wherever you go.",
+    "sens": "in any place; no matter where"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "However. However hard it is, try.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "however. However hard it is, try."
+    },
+    {
+     "qui": "marvette",
+     "dit": "However means no matter how.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "however means no matter how."
+    }
+   ],
+   "ecran": {
+    "mot": "however",
+    "exemple": "However hard it is, try.",
+    "sens": "no matter how"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No matter. No matter what he says, wait.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "no matter. No matter what he says, wait."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No matter means it is not important what, who, how….",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "no matter means it is not important what, who, how…."
+    }
+   ],
+   "ecran": {
+    "mot": "no matter",
+    "exemple": "No matter what he says, wait.",
+    "sens": "it is not important what, who, how…"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whatsoever. There's no risk whatsoever.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whatsoever. There's no risk whatsoever."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whatsoever means at all (after a negative).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "whatsoever means at all (after a negative)."
+    }
+   ],
+   "ecran": {
+    "mot": "whatsoever",
+    "exemple": "There's no risk whatsoever.",
+    "sens": "at all (after a negative)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suit. Does Monday suit you?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "suit. Does Monday suit you?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suit means be convenient for.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "suit means be convenient for."
+    }
+   ],
+   "ecran": {
+    "mot": "suit",
+    "exemple": "Does Monday suit you?",
+    "sens": "be convenient for"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whatever it takes. We'll do whatever it takes.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "whatever it takes. We'll do whatever it takes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whatever it takes means everything that is necessary.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "whatever it takes means everything that is necessary."
+    }
+   ],
+   "ecran": {
+    "mot": "whatever it takes",
+    "exemple": "We'll do whatever it takes.",
+    "sens": "everything that is necessary"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "However he is tired, he works.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: However tired he is, he works.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The adjective comes right after however.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "However he is tired, he works.",
+    "juste": "However tired he is, he works.",
+    "pourquoi": "The adjective comes right after however.",
+    "aide_fr": "L'adjectif suit however."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Whatever you will say, I'll go.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Whatever you say, I'll go.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present in the -ever clause.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Whatever you will say, I'll go.",
+    "juste": "Whatever you say, I'll go.",
+    "pourquoi": "Present in the -ever clause.",
+    "aide_fr": "Présent dans la proposition en -ever."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Who ever arrives first cooks.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Whoever arrives first cooks.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "One word.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "Who ever arrives first cooks.",
+    "juste": "Whoever arrives first cooks.",
+    "pourquoi": "One word.",
+    "aide_fr": "Un seul mot."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "No matter you do, he complains.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: No matter what you do, he complains. Or Whatever you do, he complains.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: No matter what you do, he complains. / Whatever you do, he complains.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No matter needs a question word.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "No matter you do, he complains.",
+    "juste": "No matter what you do, he complains. / Whatever you do, he complains.",
+    "pourquoi": "No matter needs a question word.",
+    "aide_fr": "No matter exige un mot interrogatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Take whatever of the two rooms you want.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Take whichever of the two rooms you want.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Limited choice: whichever.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "Take whatever of the two rooms you want.",
+    "juste": "Take whichever of the two rooms you want.",
+    "pourquoi": "Limited choice: whichever.",
+    "aide_fr": "Choix limité : whichever."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a youth hostel in Prague, Lucie and Mateo plan their last day.",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Mateo": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Lucie",
+     "dit": "We can go wherever you like tomorrow.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "wherever = any place."
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Whatever we do, let's avoid the main square.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "no matter what."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Agreed. Whenever I go there, I lose my phone.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "every time."
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Museum or river trip? Choose whichever you prefer.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Two options: whichever."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "The river, however cold it is.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "however + adjective."
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Fine. Whoever wakes up first makes the coffee.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "whoever = the person who."
+    },
+    {
+     "qui": "Lucie",
+     "dit": "That's always me, however late I go to bed!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "however + adverb."
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Whatever! I made it once, in Vienna.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A joking “whatever”."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Lucie": "infirmiere-pied",
+    "Mateo": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Lucie",
+     "dit": "We can go wherever you like tomorrow.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Whatever we do, let's avoid the main square.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Lucie",
+     "dit": "Agreed. Whenever I go there, I lose my phone.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Mateo",
+     "dit": "Museum or river trip? Choose whichever you prefer.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with whatever, whoever, whenever, wherever or however.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with whatever, whoever, whenever, wherever or however.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "… parked here will get a fine.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Whoever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ parked here will get a fine.",
+    "reponse": "Whoever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with whatever, whoever, whenever, wherever or however.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I think of her … I hear this song.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “whenever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I think of her ___ I hear this song.",
+    "reponse": "whenever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with whatever, whoever, whenever, wherever or however.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… difficult it is, don't give up.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “However”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ difficult it is, don't give up.",
+    "reponse": "However",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "There are two exits; use (whichever or whatever) is closer.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "There are two exits; use (whichever / whatever) is closer.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “whichever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "There are two exits; use (whichever / whatever) is closer.",
+    "reponse": "whichever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cook (whichever or whatever) you feel like.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "Cook (whichever / whatever) you feel like.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “whatever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Cook (whichever / whatever) you feel like.",
+    "reponse": "whatever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Whichever or Whatever) happens, call me.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "(Whichever / Whatever) happens, call me.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Whatever”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(Whichever / Whatever) happens, call me.",
+    "reponse": "Whatever",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ever means no limit: any or no matter.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "-ever = no limit: any / no matter."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present tense, even for the future.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "However plus adjective plus subject plus verb, with no comma.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "However + adjective + subject + verb, with no comma."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whichever for a limited choice.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "-ever = no limit: any / no matter.",
+     "Present tense, even for the future.",
+     "However + adjective + subject + verb, with no comma.",
+     "Whichever for a limited choice."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-188/"
+}

@@ -1,0 +1,1239 @@
+{
+ "id": "b2-191",
+ "niveau": "B2",
+ "numero": 191,
+ "titre": "Presenting figures",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 607.0,
+ "personnages_secondaires": {
+  "Estelle": "responsable-pied",
+  "Graham": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At the head office of a cocoa cooperative in Yaoundé, Estelle rehearses her presentation with Graham.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Three millions people",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "ecrit": "three millions people",
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Presenting figures.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: three million people.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Presenting figures",
+    "niveau": "B2",
+    "numero": 191
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In English, the COMMA separates thousands and the POINT marks decimals. After hundred, British English adds and. Hundred, thousand and million stay singular after an exact number.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Comma means thousands, point means decimals, rise BY 5 or TO 105, a rise OF 5% IN prices, percentage points ≠ per cent.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Look at the board. comma = thousands, point = decimals · rise BY 5 / TO 105 · a rise OF 5% IN prices · percentage points ≠ per cent."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "comma = thousands, point = decimals · rise BY 5 / TO 105 · a rise OF 5% IN prices · percentage points ≠ per cent",
+    "titre": "Reading numbers",
+    "aide_fr": "Lire les nombres"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One thousand two hundred and fifty. Three point seven five. Nought point four (UK) or zero point four (US). Two million three hundred thousand or two point three million. Six point two billion.",
+     "pose": "montre",
+     "duree": 14.1,
+     "ecrit": "one thousand two hundred and fifty. three point seven five. nought point four (UK) / zero point four (US). two million three hundred thousand / two point three million. six point two billion."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Written",
+     "Read"
+    ],
+    "lignes": [
+     [
+      "1,250",
+      "one thousand two hundred and fifty"
+     ],
+     [
+      "3.75",
+      "three point seven five"
+     ],
+     [
+      "0.4",
+      "nought point four (UK) / zero point four (US)"
+     ],
+     [
+      "2,300,000",
+      "two million three hundred thousand / two point three million"
+     ],
+     [
+      "6.2bn",
+      "six point two billion"
+     ],
+     [
+      "1/3, 3/4",
+      "a third, three quarters"
+     ],
+     [
+      "10²",
+      "ten squared"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The verb agrees with the noun after of: 60% of the money WAS spent; 60% of the students WERE absent. For a proportion, one in five is often clearer than 20%.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Percentages, fractions and proportions",
+    "tableau": {
+     "entetes": [
+      "Figure",
+      "Natural wording"
+     ],
+     "lignes": [
+      [
+       "50%",
+       "half (of) the members"
+      ],
+      [
+       "25%",
+       "a quarter of / one in four"
+      ],
+      [
+       "67%",
+       "two thirds of / about two in three"
+      ],
+      [
+       "9%",
+       "fewer than one in ten"
+      ],
+      [
+       "82%",
+       "more than four in five / the vast majority"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In speech, people remember a rounded figure. Show whether it is above or below the real value.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Rounding and approximating",
+    "tableau": {
+     "entetes": [
+      "Real value: 4,870",
+      "Wording"
+     ],
+     "lignes": [
+      [
+       "below a limit",
+       "just under / nearly 5,000"
+      ],
+      [
+       "near",
+       "around / roughly / approximately 4,900"
+      ],
+      [
+       "above a limit",
+       "well over 4,000 / more than 4,800"
+      ],
+      [
+       "range",
+       "between 4,800 and 4,900"
+      ],
+      [
+       "maximum",
+       "up to 5,000"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rise BY means the difference; rise TO means the level reached; a rise OF 5% IN sales. Going from 10% to 15% is a rise of 5 percentage POINTS but of 50 PER CENT in relative terms: confusing them is a serious mistake.",
+     "pose": "explique",
+     "duree": 18.4,
+     "ecrit": "Rise BY = the difference; rise TO = the level reached; a rise OF 5% IN sales. Going from 10% to 15% is a rise of 5 percentage POINTS but of 50 PER CENT in relative terms: confusing them is a serious mistake."
+    }
+   ],
+   "ecran": {
+    "titre": "Rises, falls and percentage points",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Sentence"
+     ],
+     "lignes": [
+      [
+       "200 → 220",
+       "Sales rose by 10 per cent, to 220 units."
+      ],
+      [
+       "10% → 15%",
+       "The rate rose by five percentage points."
+      ],
+      [
+       "×2",
+       "The number doubled."
+      ],
+      [
+       "×3",
+       "The number tripled / increased threefold."
+      ],
+      [
+       "÷2",
+       "The number halved / fell by half."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three techniques: compare (twice as many as last year), give it per person or per day (that's €3 a day each), turn it into a picture (enough to fill ten buses). Always name the source and the date.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Making the figure speak",
+    "tableau": {
+     "entetes": [
+      "Bare figure",
+      "Speaking figure"
+     ],
+     "lignes": [
+      [
+       "We waste 73 kilos of paper a year.",
+       "That's 200 grams a day."
+      ],
+      [
+       "520 people applied for 10 jobs.",
+       "That's 52 candidates for each job."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The town has 48,600 inhabitants.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Forty-eight thousand six hundred.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "forty-eight thousand six hundred."
+    }
+   ],
+   "ecran": {
+    "phrase": "The town has 48,600 inhabitants.",
+    "note": "forty-eight thousand six hundred."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The bridge is 3.75 metres wide.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Three point seven five.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "three point seven five."
+    }
+   ],
+   "ecran": {
+    "phrase": "The bridge is 3.75 metres wide.",
+    "note": "three point seven five."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One in four households owns a dog.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "One in four plus singular verb is the careful choice.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "one in four + singular verb is the careful choice."
+    }
+   ],
+   "ecran": {
+    "phrase": "One in four households owns a dog.",
+    "note": "one in four + singular verb is the careful choice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Two thirds of the budget is spent on salaries.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Budget is singular, so is.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "budget is singular, so is."
+    }
+   ],
+   "ecran": {
+    "phrase": "Two thirds of the budget is spent on salaries.",
+    "note": "budget is singular, so is."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Roughly a third of our clients come from abroad.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Roughly means more or less.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "roughly = more or less."
+    }
+   ],
+   "ecran": {
+    "phrase": "Roughly a third of our clients come from abroad.",
+    "note": "roughly = more or less."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The unemployment rate fell from 8% to 6%, a drop of two percentage points.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "From… to…",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "from… to…"
+    }
+   ],
+   "ecran": {
+    "phrase": "The unemployment rate fell from 8% to 6%, a drop of two percentage points.",
+    "note": "from… to…"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Thirteen (stress at the end) and thirty (stress at the start): the most expensive confusion of all!",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "thirteen /ˌθɜːˈtiːn/ (stress at the end) and thirty /ˈθɜːti/ (stress at the start): the most expensive confusion of all!"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "thirteen /ˌθɜːˈtiːn/ (stress at the end) and thirty /ˈθɜːti/ (stress at the start): the most expensive confusion of all!"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After the point, say the digits one by one: 3.14 means three point one four.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "After the point, say the digits one by one: 3.14 = three point one four."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "After the point, say the digits one by one: 3.14 = three point one four."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hundred and means: and is weak.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "hundred and = /ˈhʌndrəd ən/: and is weak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Is weak.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "hundred and = /ˈhʌndrəd ən/: and is weak."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Per cent and percentage: stress on sent.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "per cent /pəˈsent/ and percentage /pəˈsentɪdʒ/: stress on sent."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on sent.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "per cent /pəˈsent/ and percentage /pəˈsentɪdʒ/: stress on sent."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Figure. The figures are encouraging.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "figure. The figures are encouraging."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Figure means a number, especially an official one.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "figure means a number, especially an official one."
+    }
+   ],
+   "ecran": {
+    "mot": "figure",
+    "exemple": "The figures are encouraging.",
+    "sens": "a number, especially an official one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Roughly. It costs roughly £50.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "roughly. It costs roughly £50."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Roughly means approximately.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "roughly means approximately."
+    }
+   ],
+   "ecran": {
+    "mot": "roughly",
+    "exemple": "It costs roughly £50.",
+    "sens": "approximately"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Billion. The plan costs two billion euros.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "billion. The plan costs two billion euros."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Billion means 1,000,000,000.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "billion means 1,000,000,000."
+    }
+   ],
+   "ecran": {
+    "mot": "billion",
+    "exemple": "The plan costs two billion euros.",
+    "sens": "1,000,000,000"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Percentage point. It fell by one percentage point.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "percentage point. It fell by one percentage point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Percentage point means the difference between two percentages.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "percentage point means the difference between two percentages."
+    }
+   ],
+   "ecran": {
+    "mot": "percentage point",
+    "exemple": "It fell by one percentage point.",
+    "sens": "the difference between two percentages"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Double. Prices have doubled.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "double. Prices have doubled."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Double means to become twice as big.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "double means to become twice as big."
+    }
+   ],
+   "ecran": {
+    "mot": "double",
+    "exemple": "Prices have doubled.",
+    "sens": "to become twice as big"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Halve. We halved our costs.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "halve. We halved our costs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Halve means to reduce to 50 per cent.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "halve means to reduce to 50 per cent."
+    }
+   ],
+   "ecran": {
+    "mot": "halve",
+    "exemple": "We halved our costs.",
+    "sens": "to reduce to 50 per cent"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The vast majority. The vast majority agree.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "the vast majority. The vast majority agree."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The vast majority means almost all.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "the vast majority means almost all."
+    }
+   ],
+   "ecran": {
+    "mot": "the vast majority",
+    "exemple": "The vast majority agree.",
+    "sens": "almost all"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Make up. Women make up 60% of the staff.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "make up. Women make up 60% of the staff."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make up means to form a part of a whole.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "make up means to form a part of a whole."
+    }
+   ],
+   "ecran": {
+    "mot": "make up",
+    "exemple": "Women make up 60% of the staff.",
+    "sens": "to form a part of a whole"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Per capita. Income per capita has risen.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "per capita. Income per capita has risen."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Per capita means for each person.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "per capita means for each person."
+    }
+   ],
+   "ecran": {
+    "mot": "per capita",
+    "exemple": "Income per capita has risen.",
+    "sens": "for each person"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Put in perspective. This puts it in perspective.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "put in perspective. This puts it in perspective."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Put in perspective means to help people judge how important something is.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "put in perspective means to help people judge how important something is."
+    }
+   ],
+   "ecran": {
+    "mot": "put in perspective",
+    "exemple": "This puts it in perspective.",
+    "sens": "to help people judge how important something is"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Three millions people",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "three millions people"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: three million people.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No s after an exact number (but millions of people).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "three millions people",
+    "juste": "three million people",
+    "pourquoi": "No s after an exact number (but millions of people).",
+    "aide_fr": "Pas de s après un nombre précis (mais millions of people)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The price is 2,50 euros.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The price is 2.50 euros.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Decimals: a point.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "The price is 2,50 euros.",
+    "juste": "The price is 2.50 euros.",
+    "pourquoi": "Decimals: a point.",
+    "aide_fr": "Décimales : un point."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Prices rose of 5%.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Prices rose by 5%.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb: BY; noun: a rise OF 5%.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Prices rose of 5%.",
+    "juste": "Prices rose by 5%.",
+    "pourquoi": "Verb: BY; noun: a rise OF 5%.",
+    "aide_fr": "Verbe : BY ; nom : a rise OF 5 %."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The 40% of the students failed.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: 40% of the students failed. Or Forty per cent of the students failed.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: 40% of the students failed. / Forty per cent of the students failed.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No the before a simple percentage.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The 40% of the students failed.",
+    "juste": "40% of the students failed. / Forty per cent of the students failed.",
+    "pourquoi": "No the before a simple percentage.",
+    "aide_fr": "Pas de the devant un pourcentage simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The rate went from 4% to 8%: it rose by 4%.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It rose by four percentage points. Or It doubled.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: It rose by four percentage points. / It doubled.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Points and per cent are different.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The rate went from 4% to 8%: it rose by 4%.",
+    "juste": "It rose by four percentage points. / It doubled.",
+    "pourquoi": "Points and per cent are different.",
+    "aide_fr": "Points et pour cent ne sont pas la même chose."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the head office of a cocoa cooperative in Yaoundé, Estelle rehearses her presentation with Graham.",
+   "personnages": {
+    "Estelle": "responsable-pied",
+    "Graham": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Estelle",
+     "dit": "“In 2025 we had one thousand two hundred and forty members.” Is that clear?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "An exact figure."
+    },
+    {
+     "qui": "Graham",
+     "dit": "Clear, but hard to remember. Say “over twelve hundred”.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Rounding for listeners."
+    },
+    {
+     "qui": "Estelle",
+     "dit": "Good idea. And production rose from 400 to 500 tonnes, so by 100%?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "A mistake!"
+    },
+    {
+     "qui": "Graham",
+     "dit": "Careful: it rose by 100 tonnes, which is 25 per cent.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "by + difference."
+    },
+    {
+     "qui": "Estelle",
+     "dit": "Of course! And women now make up two thirds of the board.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "make up = represent."
+    },
+    {
+     "qui": "Graham",
+     "dit": "Excellent. What was the figure five years ago?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Asking for a comparison."
+    },
+    {
+     "qui": "Estelle",
+     "dit": "One in ten.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Simple and strong."
+    },
+    {
+     "qui": "Graham",
+     "dit": "Then that's your headline: “from one in ten to two in three”!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "The comparison tells the story."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Estelle": "responsable-pied",
+    "Graham": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Estelle",
+     "dit": "“In 2025 we had one thousand two hundred and forty members.” Is that clear?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Graham",
+     "dit": "Clear, but hard to remember. Say “over twelve hundred”.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Estelle",
+     "dit": "Good idea. And production rose from 400 to 500 tonnes, so by 100%?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Graham",
+     "dit": "Careful: it rose by 100 tonnes, which is 25 per cent.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write in words (British English).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write in words (British English).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "3.6",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “three point six”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "3.6",
+    "reponse": "three point six",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write in words (British English).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "415",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “four hundred and fifteen”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "415",
+    "reponse": "four hundred and fifteen",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write in words (British English).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "2/3",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “two thirds”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "2/3",
+    "reponse": "two thirds",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Rents rose … 4%, from €500 to €520.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “by”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Rents rose ___ 4%, from €500 to €520.",
+    "reponse": "by",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The temperature fell … minus ten that night.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The temperature fell ___ minus ten that night.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There was an increase … 20% last year.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "There was an increase ___ 20% last year.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Comma means thousands; point means decimals.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Comma = thousands; point = decimals."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two million people, with no s.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rise by (difference), rise to (level), a rise of 5% in prices.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Percentage points and per cent: never confuse them.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Comma = thousands; point = decimals.",
+     "Two million people, with no s.",
+     "Rise by (difference), rise to (level), a rise of 5% in prices.",
+     "Percentage points and per cent: never confuse them."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b2-191/"
+}
