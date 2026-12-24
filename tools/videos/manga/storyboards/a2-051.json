@@ -4,7 +4,7 @@
  "numero": 51,
  "titre": "The present perfect: a first look",
  "etat": "brouillon-genere",
- "duree_estimee_s": 481.0,
+ "duree_estimee_s": 634.0,
  "personnages_secondaires": {
   "Clémence": "responsable-pied",
   "Olivier": "voisin-cles-pied"
@@ -368,6 +368,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've lost my keys. I can't open the door.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Result: I can't get in.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I've lost my keys. I can't open the door.",
+    "note": "Result: I can't get in."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look! It has stopped raining.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Result: it isn't raining now.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Look! It has stopped raining.",
+    "note": "Result: it isn't raining now."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He's broken his leg, so he can't play.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Result: he can't play now.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "He's broken his leg, so he can't play.",
+    "note": "Result: he can't play now."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -379,10 +442,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I've. We've. She's.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -401,10 +464,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Have.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -423,14 +486,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Haven't. Hasn't.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“haven't” /ˈhævnt/ and “hasn't” /ˈhæznt/ are never weak."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Been” is ⟦biːn⟧ (UK) or ⟦bɪn⟧ (US); “gone” (UK) or (US); “done” rhymes with “sun”.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“been” is /biːn/ (UK) or /bɪn/ (US); “gone” /ɡɒn/ (UK) / /ɡɔːn/ (US); “done” /dʌn/ rhymes with “sun”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Been. Gone. Sun.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“been” is /biːn/ (UK) or /bɪn/ (US); “gone” /ɡɒn/ (UK) / /ɡɔːn/ (US); “done” /dʌn/ rhymes with “sun”."
    }
   },
   {
@@ -554,6 +639,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lately. I haven't slept well lately.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "lately. I haven't slept well lately."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lately means in the last few days or weeks.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "lately means in the last few days or weeks."
+    }
+   ],
+   "ecran": {
+    "mot": "lately",
+    "exemple": "I haven't slept well lately.",
+    "sens": "in the last few days or weeks"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Break. He's broken his arm.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "break. He's broken his arm."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Break means to damage something so it is in pieces (break – broke – broken).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "break means to damage something so it is in pieces (break – broke – broken)."
+    }
+   ],
+   "ecran": {
+    "mot": "break",
+    "exemple": "He's broken his arm.",
+    "sens": "to damage something so it is in pieces (break – broke – broken)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finish. Have you finished your homework?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "finish. Have you finished your homework?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finish means to complete something.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "finish means to complete something."
+    }
+   ],
+   "ecran": {
+    "mot": "finish",
+    "exemple": "Have you finished your homework?",
+    "sens": "to complete something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Abroad. Have you ever lived abroad?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "abroad. Have you ever lived abroad?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Abroad means in or to another country.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "abroad means in or to another country."
+    }
+   ],
+   "ecran": {
+    "mot": "abroad",
+    "exemple": "Have you ever lived abroad?",
+    "sens": "in or to another country"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -643,6 +824,67 @@
     "juste": "I have been to London.",
     "pourquoi": "After have: past participle (gone / been), not the past simple.",
     "aide_fr": "Après have : participe passé (gone / been), pas le prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Have you eat?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Have you eaten?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eat, so ate, so eaten: you need the participle.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "eat → ate → eaten: you need the participle."
+    }
+   ],
+   "ecran": {
+    "faux": "Have you eat?",
+    "juste": "Have you eaten?",
+    "pourquoi": "eat → ate → eaten: you need the participle.",
+    "aide_fr": "eat → ate → eaten : participe obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When have you arrived?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When did you arrive?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "When asks about the time: past simple.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "When have you arrived?",
+    "juste": "When did you arrive?",
+    "pourquoi": "When asks about the time: past simple.",
+    "aide_fr": "When = question sur le moment : prétérit."
    }
   },
   {
@@ -836,6 +1078,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with have, has, haven't or hasn't.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with have, has, haven't or hasn't.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "My brother … lost his wallet.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “has”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My brother ___ lost his wallet.",
+    "reponse": "has",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with have, has, haven't or hasn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… you finished your lunch?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Have”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ you finished your lunch?",
+    "reponse": "Have",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with have, has, haven't or hasn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We … seen that film. (negative)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “haven't”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We ___ seen that film. (negative)",
+    "reponse": "haven't",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -880,21 +1200,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -904,7 +1224,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-051/",
     "logo": true
    }
   }
@@ -912,8 +1231,8 @@
  "short": [
   0,
   1,
-  19,
-  22
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-051/"
 }

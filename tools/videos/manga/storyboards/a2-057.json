@@ -4,7 +4,7 @@
  "numero": 57,
  "titre": "Could / would you…? (polite requests)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 519.0,
+ "duree_estimee_s": 699.0,
  "personnages_secondaires": {
   "Receptionist": "serveuse-pied",
   "Mr Ndiaye": "voisin-lunettes-pied"
@@ -300,6 +300,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you mind opening the door? — No, not at all.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "“No” here means I'm happy to do it.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“No” here = I'm happy to do it."
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you mind opening the door? — No, not at all.",
+    "note": "“No” here = I'm happy to do it."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would you mind speaking more slowly?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mind plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "mind + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you mind speaking more slowly?",
+    "note": "mind + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Would you mind if I sat here? — Of course not. Go ahead.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Asking permission with mind if.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Would you mind if I sat here? — Of course not. Go ahead.",
+    "note": "Asking permission with mind if."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -311,10 +376,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Could you. Would you.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -333,10 +398,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Could. Would. Wood.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -357,11 +422,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Intonation makes you polite: a voice that rises gently at the end sounds polite; a flat or falling voice can sound like an order."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Please” is ⟦pliːz⟧, with a z sound at the end; it is often stressed at the end of the sentence.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "“please” is /pliːz/, with a z sound at the end; it is often stressed at the end of the sentence."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Please.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“please” is /pliːz/, with a z sound at the end; it is often stressed at the end of the sentence."
    }
   },
   {
@@ -485,6 +572,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spell. Could you spell your name?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "spell. Could you spell your name?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spell means to say the letters of a word in order.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "spell means to say the letters of a word in order."
+    }
+   ],
+   "ecran": {
+    "mot": "spell",
+    "exemple": "Could you spell your name?",
+    "sens": "to say the letters of a word in order"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Certainly. Certainly, madam.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "certainly. Certainly, madam."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Certainly means yes, of course (formal).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "certainly means yes, of course (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "certainly",
+    "exemple": "Certainly, madam.",
+    "sens": "yes, of course (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Afraid. I'm afraid I can't help you.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "afraid. I'm afraid I can't help you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Afraid means sorry to say (I'm afraid…); frightened.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "afraid means sorry to say (I'm afraid…); frightened."
+    }
+   ],
+   "ecran": {
+    "mot": "afraid",
+    "exemple": "I'm afraid I can't help you.",
+    "sens": "sorry to say (I'm afraid…); frightened"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Polite. It's more polite to say “could you”.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "polite. It's more polite to say “could you”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Polite means showing good manners and respect.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "polite means showing good manners and respect."
+    }
+   ],
+   "ecran": {
+    "mot": "polite",
+    "exemple": "It's more polite to say “could you”.",
+    "sens": "showing good manners and respect"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Request. I have a small request.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "request. I have a small request."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Request means the act of asking for something politely.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "request means the act of asking for something politely."
+    }
+   ],
+   "ecran": {
+    "mot": "request",
+    "exemple": "I have a small request.",
+    "sens": "the act of asking for something politely"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -575,6 +782,68 @@
     "juste": "Would you mind helping me? — No, not at all! / Of course not!",
     "pourquoi": "To agree to “Would you mind…?”, answer with a negative.",
     "aide_fr": "Pour accepter « Would you mind…? », on répond par une négation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you give me the bill?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Could I have the bill, please?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "More polite and natural in a restaurant: Could I have?",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "More polite and natural in a restaurant: Could I have…?"
+    }
+   ],
+   "ecran": {
+    "faux": "Can you give me the bill?",
+    "juste": "Could I have the bill, please?",
+    "pourquoi": "More polite and natural in a restaurant: Could I have…?",
+    "aide_fr": "Plus poli et plus naturel au restaurant : Could I have…?"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Please, could you repeat?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Could you repeat that, please?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Please usually goes at the end or after you; repeat usually needs an object (that).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "please usually goes at the end or after you; repeat usually needs an object (that)."
+    }
+   ],
+   "ecran": {
+    "faux": "Please, could you repeat?",
+    "juste": "Could you repeat that, please?",
+    "pourquoi": "please usually goes at the end or after you; repeat usually needs an object (that).",
+    "aide_fr": "please se met plutôt en fin de phrase ou après you ; repeat a souvent un complément (that)."
    }
   },
   {
@@ -775,6 +1044,85 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Change the request to Would you mind…?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Change the request to Would you mind?",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Your turn. Change the request to Would you mind…?"
+    },
+    {
+     "qui": "john",
+     "dit": "Could you close the door?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Would you mind closing the door?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "Could you close the door?",
+    "reponse": "Would you mind closing the door?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Change the request to Would you mind…?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you speak more slowly?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Would you mind speaking more slowly?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "Could you speak more slowly?",
+    "reponse": "Would you mind speaking more slowly?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Change the request to Would you mind…?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you send me the file?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Would you mind sending me the file?”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "Could you send me the file?",
+    "reponse": "Would you mind sending me the file?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -821,21 +1169,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -845,7 +1193,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-057/",
     "logo": true
    }
   }
@@ -853,8 +1200,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-057/"
 }

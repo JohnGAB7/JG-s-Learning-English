@@ -4,7 +4,7 @@
  "numero": 56,
  "titre": "Should (giving advice)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 498.0,
+ "duree_estimee_s": 674.0,
  "personnages_secondaires": {
   "Inès": "cliente-pied",
   "Mariam": "responsable-pied"
@@ -298,6 +298,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Maybe we should take a taxi.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A gentle suggestion.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Maybe we should take a taxi.",
+    "note": "A gentle suggestion."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Should I bring something to the party?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes or no question.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Yes / no question."
+    }
+   ],
+   "ecran": {
+    "phrase": "Should I bring something to the party?",
+    "note": "Yes / no question."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Which course should I choose?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Wh- question.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Which course should I choose?",
+    "note": "Wh- question."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -309,10 +373,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Should. Book.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -331,10 +395,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Shouldn't.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -353,14 +417,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Could. Would. Should.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“could”, “would” and “should” all rhyme: /kʊd/, /wʊd/, /ʃʊd/ (the l is never pronounced)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To make advice softer, the voice goes down and then up a little: “Maybe you should ↘ call her ↗”.",
+     "pose": "ecoute",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Maybe you should ↘ call her ↗.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "To make advice softer, the voice goes down and then up a little: “Maybe you should ↘ call her ↗”."
    }
   },
   {
@@ -484,6 +569,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Healthy. You should eat healthy food.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "healthy. You should eat healthy food."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Healthy means good for your body; not ill.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "healthy means good for your body; not ill."
+    }
+   ],
+   "ecran": {
+    "mot": "healthy",
+    "exemple": "You should eat healthy food.",
+    "sens": "good for your body; not ill"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stress. He's under a lot of stress.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stress. He's under a lot of stress."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stress means a feeling of worry because of problems or work.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "stress means a feeling of worry because of problems or work."
+    }
+   ],
+   "ecran": {
+    "mot": "stress",
+    "exemple": "He's under a lot of stress.",
+    "sens": "a feeling of worry because of problems or work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Problem. I have a problem with my landlord.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "problem. I have a problem with my landlord."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Problem means a difficult situation.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "problem means a difficult situation."
+    }
+   ],
+   "ecran": {
+    "mot": "problem",
+    "exemple": "I have a problem with my landlord.",
+    "sens": "a difficult situation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apologise. You should apologise to her.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "apologise. You should apologise to her."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apologise means to say sorry (US: apologize).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "apologise means to say sorry (US: apologize)."
+    }
+   ],
+   "ecran": {
+    "mot": "apologise",
+    "exemple": "You should apologise to her.",
+    "sens": "to say sorry (US: apologize)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Opinion. In my opinion, you should accept.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "opinion. In my opinion, you should accept."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Opinion means what you think about something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "opinion means what you think about something."
+    }
+   ],
+   "ecran": {
+    "mot": "opinion",
+    "exemple": "In my opinion, you should accept.",
+    "sens": "what you think about something"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -573,6 +778,66 @@
     "juste": "Should I call her?",
     "pourquoi": "Question: Should + subject, no do.",
     "aide_fr": "Question : Should + sujet, sans do."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What do you think should I do?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What do you think I should do?",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “do you think”, use statement order.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "What do you think should I do?",
+    "juste": "What do you think I should do?",
+    "pourquoi": "After “do you think”, use statement order.",
+    "aide_fr": "Après « do you think », ordre affirmatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You must try to relax a bit.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You should try to relax a bit.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Just advice, not an obligation: should.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "You must try to relax a bit.",
+    "juste": "You should try to relax a bit.",
+    "pourquoi": "Just advice, not an obligation: should.",
+    "aide_fr": "Simple conseil, pas obligation : should."
    }
   },
   {
@@ -763,6 +1028,86 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Give advice with You should / You shouldn't.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give advice with You should or You shouldn't.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Your turn. Give advice with You should / You shouldn't."
+    },
+    {
+     "qui": "john",
+     "dit": "I've got a terrible headache.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “You should take an aspirin and rest. Or You shouldn't look at your screen”.",
+     "pose": "pouce",
+     "duree": 7.3,
+     "ecrit": "The answer is “You should take an aspirin and rest. / You shouldn't look at your screen”."
+    }
+   ],
+   "ecran": {
+    "question": "I've got a terrible headache.",
+    "reponse": "You should take an aspirin and rest. / You shouldn't look at your screen.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give advice with You should / You shouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I always arrive late at work.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “You should get up earlier”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I always arrive late at work.",
+    "reponse": "You should get up earlier.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give advice with You should / You shouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My English isn't improving.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “You should practise every day and watch films in English”.",
+     "pose": "pouce",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "question": "My English isn't improving.",
+    "reponse": "You should practise every day and watch films in English.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -809,21 +1154,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -833,7 +1178,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-056/",
     "logo": true
    }
   }
@@ -841,8 +1185,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-056/"
 }

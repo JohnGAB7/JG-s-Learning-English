@@ -4,7 +4,7 @@
  "numero": 55,
  "titre": "Mustn’t or don’t have to?",
  "etat": "brouillon-genere",
- "duree_estimee_s": 445.0,
+ "duree_estimee_s": 622.0,
  "personnages_secondaires": {
   "Guard": "chauffeur-taxi-pied",
   "Linda": "cliente-pied",
@@ -266,6 +266,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You don't have to touch the screen — it works with your voice.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Not necessary.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "You don't have to touch the screen — it works with your voice.",
+    "note": "Not necessary."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We don't have to get up early tomorrow. It's Sunday!",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "No obligation: we can sleep.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "We don't have to get up early tomorrow. It's Sunday!",
+    "note": "No obligation: we can sleep."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You can't park here. It's for buses.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A rule.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "You can't park here. It's for buses.",
+    "note": "A rule."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -277,10 +340,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Mustn't. Must-ent.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -299,10 +362,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Don't have to. Doesn't have to.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.7,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -321,14 +384,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Needn't.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“needn't” is /ˈniːdnt/, two syllables."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For a prohibition, stress “mustn't”: You MUSTN'T do that. For no obligation, the stress is often on “have”: You don't HAVE to.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Mustn't. Have.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "For a prohibition, stress “mustn't”: You MUSTN'T do that. For no obligation, the stress is often on “have”: You don't HAVE to."
    }
   },
   {
@@ -452,6 +536,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Warning. There's a warning on the door.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "warning. There's a warning on the door."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Warning means words that tell you about a danger.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "warning means words that tell you about a danger."
+    }
+   ],
+   "ecran": {
+    "mot": "warning",
+    "exemple": "There's a warning on the door.",
+    "sens": "words that tell you about a danger"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Entrance. Leave your bag at the entrance.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "entrance. Leave your bag at the entrance."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Entrance means the door or place where you go in.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "entrance means the door or place where you go in."
+    }
+   ],
+   "ecran": {
+    "mot": "entrance",
+    "exemple": "Leave your bag at the entrance.",
+    "sens": "the door or place where you go in"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Touch. Please don't touch the screen.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "touch. Please don't touch the screen."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Touch means to put your hand on something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "touch means to put your hand on something."
+    }
+   ],
+   "ecran": {
+    "mot": "touch",
+    "exemple": "Please don't touch the screen.",
+    "sens": "to put your hand on something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Park. You can't park in front of the gate.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "park. You can't park in front of the gate."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Park means to leave a car in a place for a time.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "park means to leave a car in a place for a time."
+    }
+   ],
+   "ecran": {
+    "mot": "park",
+    "exemple": "You can't park in front of the gate.",
+    "sens": "to leave a car in a place for a time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Secret. Don't tell anyone. It's a secret.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "secret. Don't tell anyone. It's a secret."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Secret means something that other people must not know.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "secret means something that other people must not know."
+    }
+   ],
+   "ecran": {
+    "mot": "secret",
+    "exemple": "Don't tell anyone. It's a secret.",
+    "sens": "something that other people must not know"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -541,6 +745,68 @@
     "juste": "She doesn't have to work.",
     "pourquoi": "he / she / it: doesn't.",
     "aide_fr": "3e personne du singulier : doesn't."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You mustn't to run.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You mustn't run.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No to after mustn't.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "You mustn't to run.",
+    "juste": "You mustn't run.",
+    "pourquoi": "No to after mustn't.",
+    "aide_fr": "Pas de to après mustn't."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Yesterday I mustn't go out.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Yesterday I couldn't go out. Or I wasn't allowed to go out.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: Yesterday I couldn't go out. / I wasn't allowed to go out.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mustn't has no past form.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "mustn't has no past form."
+    }
+   ],
+   "ecran": {
+    "faux": "Yesterday I mustn't go out.",
+    "juste": "Yesterday I couldn't go out. / I wasn't allowed to go out.",
+    "pourquoi": "mustn't has no past form.",
+    "aide_fr": "mustn't n'a pas de passé."
    }
   },
   {
@@ -726,6 +992,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with the right form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the right form.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It's a holiday tomorrow, so we … go to work.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “don't have to”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "It's a holiday tomorrow, so we ___ go to work.",
+    "reponse": "don't have to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You … drive after drinking alcohol.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “mustn't”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You ___ drive after drinking alcohol.",
+    "reponse": "mustn't",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The museum is free. You … buy a ticket.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “don't have to”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The museum is free. You ___ buy a ticket.",
+    "reponse": "don't have to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -772,21 +1116,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -796,7 +1140,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-055/",
     "logo": true
    }
   }
@@ -804,8 +1147,8 @@
  "short": [
   0,
   1,
-  17,
-  20
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-055/"
 }

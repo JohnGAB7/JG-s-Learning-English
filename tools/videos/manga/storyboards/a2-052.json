@@ -4,7 +4,7 @@
  "numero": 52,
  "titre": "Ever / never",
  "etat": "brouillon-genere",
- "duree_estimee_s": 482.0,
+ "duree_estimee_s": 658.0,
  "personnages_secondaires": {
   "Sophie": "voisine-tresses-pied",
   "Kwame": "voisin-cles-pied",
@@ -290,6 +290,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've never been to Belgium.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Never means not at any time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "never = not at any time."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've never been to Belgium.",
+    "note": "never = not at any time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My grandmother has never used a computer.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Has plus never plus participle.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "has + never + participle."
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandmother has never used a computer.",
+    "note": "has + never + participle."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We've never tried Ethiopian food before.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Before at the end means until now.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "before at the end = until now."
+    }
+   ],
+   "ecran": {
+    "phrase": "We've never tried Ethiopian food before.",
+    "note": "before at the end = until now."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -301,10 +367,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Ever. Pet.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -323,10 +389,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: You ever.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -344,14 +410,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Never.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "In negative sentences, stress “never”: I've NEVER been there."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Have you ever?” goes up at the end (yes or no question); the answer “No, never” goes down.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“Have you ever…?” goes up at the end (yes / no question); the answer “No, never” goes down."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: No, never.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Have you ever…?” goes up at the end (yes / no question); the answer “No, never” goes down."
    }
   },
   {
@@ -475,6 +563,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Times. She's visited Paris three times.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "times. She's visited Paris three times."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Times means how often something happens (three times).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "times means how often something happens (three times)."
+    }
+   ],
+   "ecran": {
+    "mot": "times",
+    "exemple": "She's visited Paris three times.",
+    "sens": "how often something happens (three times)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Snow. Have you ever seen snow?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "snow. Have you ever seen snow?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Snow means soft white frozen water that falls from the sky.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "snow means soft white frozen water that falls from the sky."
+    }
+   ],
+   "ecran": {
+    "mot": "snow",
+    "exemple": "Have you ever seen snow?",
+    "sens": "soft white frozen water that falls from the sky"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ride. I've never ridden a motorbike.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ride. I've never ridden a motorbike."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ride means to travel on a bike, motorbike or horse (ride – rode – ridden).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "ride means to travel on a bike, motorbike or horse (ride – rode – ridden)."
+    }
+   ],
+   "ecran": {
+    "mot": "ride",
+    "exemple": "I've never ridden a motorbike.",
+    "sens": "to travel on a bike, motorbike or horse (ride – rode – ridden)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Amazing. It was an amazing experience.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "amazing. It was an amazing experience."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Amazing means very surprising, wonderful.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "amazing means very surprising, wonderful."
+    }
+   ],
+   "ecran": {
+    "mot": "amazing",
+    "exemple": "It was an amazing experience.",
+    "sens": "very surprising, wonderful"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First. It's the first time I've cooked for ten people.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "first. It's the first time I've cooked for ten people."
+    },
+    {
+     "qui": "marvette",
+     "dit": "First means coming before all others.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "first means coming before all others."
+    }
+   ],
+   "ecran": {
+    "mot": "first",
+    "exemple": "It's the first time I've cooked for ten people.",
+    "sens": "coming before all others"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -563,6 +771,67 @@
     "juste": "I've been to London.",
     "pourquoi": "ever is not used in a simple positive sentence.",
     "aide_fr": "ever ne s'utilise pas dans une phrase affirmative simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I never have seen snow.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've never seen snow.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never goes between have and the participle.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "never goes between have and the participle."
+    }
+   ],
+   "ecran": {
+    "faux": "I never have seen snow.",
+    "juste": "I've never seen snow.",
+    "pourquoi": "never goes between have and the participle.",
+    "aide_fr": "never se place entre have et le participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's the first time I see the sea.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's the first time I've seen the sea.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “the first time”: present perfect.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It's the first time I see the sea.",
+    "juste": "It's the first time I've seen the sea.",
+    "pourquoi": "After “the first time”: present perfect.",
+    "aide_fr": "Après « the first time » : present perfect."
    }
   },
   {
@@ -755,6 +1024,88 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Write the question with Have / Has … ever …?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the question with Have or Has … ever?",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Your turn. Write the question with Have / Has … ever …?"
+    },
+    {
+     "qui": "john",
+     "dit": "You or climb or a mountain",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "you / climb / a mountain",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Have you ever climbed a mountain?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "you / climb / a mountain",
+    "reponse": "Have you ever climbed a mountain?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question with Have / Has … ever …?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She or lose or her passport",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "she / lose / her passport",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Has she ever lost her passport?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "she / lose / her passport",
+    "reponse": "Has she ever lost her passport?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the question with Have / Has … ever …?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They or see or a lion",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "they / see / a lion",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Have they ever seen a lion?”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "they / see / a lion",
+    "reponse": "Have they ever seen a lion?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -800,21 +1151,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -824,7 +1175,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-052/",
     "logo": true
    }
   }
@@ -832,8 +1182,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-052/"
 }

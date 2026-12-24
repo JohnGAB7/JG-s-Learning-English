@@ -4,7 +4,7 @@
  "numero": 58,
  "titre": "Much, many, a lot of, a few, a little",
  "etat": "brouillon-genere",
- "duree_estimee_s": 531.0,
+ "duree_estimee_s": 694.0,
  "personnages_secondaires": {
   "Lucie": "infirmiere-pied",
   "Omar": "etudiant-pied"
@@ -305,6 +305,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've got so much homework tonight!",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "So much in a positive sentence.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "so much in a positive sentence."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've got so much homework tonight!",
+    "note": "so much in a positive sentence."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wait a few minutes, please.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "A few plus minutes.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "a few + minutes."
+    }
+   ],
+   "ecran": {
+    "phrase": "Wait a few minutes, please.",
+    "note": "a few + minutes."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I speak a little Spanish.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "A little plus language.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "a little + language."
+    }
+   ],
+   "ecran": {
+    "phrase": "I speak a little Spanish.",
+    "note": "a little + language."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -316,10 +382,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A lot of. A lotta.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -338,10 +404,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Much. Many. Bed.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -360,14 +426,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: A few. A.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“a few” /ə ˈfjuː/: the “a” is weak but you must say it, or the meaning becomes negative (few)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A little”: in American English, the t sounds like a quick d ( ⟦ˈlɪdl⟧).",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“a little” /ə ˈlɪtl/: in American English, the t sounds like a quick d (/ˈlɪdl/)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A little.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“a little” /ə ˈlɪtl/: in American English, the t sounds like a quick d (/ˈlɪdl/)."
    }
   },
   {
@@ -491,6 +579,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spare. Have you got any spare time?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "spare. Have you got any spare time?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spare means free, not being used.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "spare means free, not being used."
+    }
+   ],
+   "ecran": {
+    "mot": "spare",
+    "exemple": "Have you got any spare time?",
+    "sens": "free, not being used"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Several. I've got several questions.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "several. I've got several questions."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Several means more than two, but not many.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "several means more than two, but not many."
+    }
+   ],
+   "ecran": {
+    "mot": "several",
+    "exemple": "I've got several questions.",
+    "sens": "more than two, but not many"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bottle. Buy a few bottles of water.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "bottle. Buy a few bottles of water."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bottle means a glass or plastic container for drinks.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "bottle means a glass or plastic container for drinks."
+    }
+   ],
+   "ecran": {
+    "mot": "bottle",
+    "exemple": "Buy a few bottles of water.",
+    "sens": "a glass or plastic container for drinks"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Traffic. There isn't much traffic today.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "traffic. There isn't much traffic today."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traffic means the cars and other vehicles on a road.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "traffic means the cars and other vehicles on a road."
+    }
+   ],
+   "ecran": {
+    "mot": "traffic",
+    "exemple": "There isn't much traffic today.",
+    "sens": "the cars and other vehicles on a road"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Noise. There's too much noise.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "noise. There's too much noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Noise means a loud or unpleasant sound.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "noise means a loud or unpleasant sound."
+    }
+   ],
+   "ecran": {
+    "mot": "noise",
+    "exemple": "There's too much noise.",
+    "sens": "a loud or unpleasant sound"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -579,6 +787,66 @@
     "juste": "There isn't much traffic.",
     "pourquoi": "Traffic is uncountable.",
     "aide_fr": "Traffic est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I've got a lot of homeworks.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've got a lot of homework.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Homework is uncountable: no -s.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I've got a lot of homeworks.",
+    "juste": "I've got a lot of homework.",
+    "pourquoi": "Homework is uncountable: no -s.",
+    "aide_fr": "Homework est indénombrable, sans -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I like it a lot of.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I like it a lot.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With no noun after it: a lot.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I like it a lot of.",
+    "juste": "I like it a lot.",
+    "pourquoi": "With no noun after it: a lot.",
+    "aide_fr": "Sans nom après : a lot."
    }
   },
   {
@@ -769,6 +1037,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with a few or a little.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a few or a little.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Can I ask you … questions?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a few”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Can I ask you ___ questions?",
+    "reponse": "a few",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a few or a little.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I need … help with this exercise.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a little”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I need ___ help with this exercise.",
+    "reponse": "a little",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a few or a little.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're staying in Kribi for … days.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a few”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "We're staying in Kribi for ___ days.",
+    "reponse": "a few",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -815,21 +1161,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -839,7 +1185,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-058/",
     "logo": true
    }
   }
@@ -847,8 +1192,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-058/"
 }

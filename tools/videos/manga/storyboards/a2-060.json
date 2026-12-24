@@ -4,7 +4,7 @@
  "numero": 60,
  "titre": "Something, anything, nothing, someone…",
  "etat": "brouillon-genere",
- "duree_estimee_s": 453.0,
+ "duree_estimee_s": 614.0,
  "personnages_secondaires": {
   "Inès": "cliente-pied",
   "Marco": "voisin-lunettes-pied"
@@ -300,6 +300,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is there anything in the fridge?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Question: any-.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Is there anything in the fridge?",
+    "note": "Question: any-."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let's go somewhere quiet.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive: some-.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Let's go somewhere quiet.",
+    "note": "Positive: some-."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Call me anytime.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "At any time (anytime: mostly US; UK: any time).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Call me anytime.",
+    "note": "At any time (anytime: mostly US; UK: any time)."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -311,10 +374,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Some-. Sum.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -333,10 +396,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Any-.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -355,14 +418,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Nothing. Mother. No. Nobody.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“nothing” /ˈnʌθɪŋ/: the o sounds like /ʌ/ as in “mother”, not like “no”. But “nobody” /ˈnəʊbədi/ starts like “no”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Everyone”: three syllables, stress on EV-.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“everyone” /ˈevriwʌn/: three syllables, stress on EV-."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Everyone.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“everyone” /ˈevriwʌn/: three syllables, stress on EV-."
    }
   },
   {
@@ -486,6 +571,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Everyone. Everyone likes her.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "everyone. Everyone likes her."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Everyone means all the people.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "everyone means all the people."
+    }
+   ],
+   "ecran": {
+    "mot": "everyone",
+    "exemple": "Everyone likes her.",
+    "sens": "all the people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Somewhere. I want to live somewhere warm.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "somewhere. I want to live somewhere warm."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Somewhere means in or to a place you don't name.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "somewhere means in or to a place you don't name."
+    }
+   ],
+   "ecran": {
+    "mot": "somewhere",
+    "exemple": "I want to live somewhere warm.",
+    "sens": "in or to a place you don't name"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nowhere. There's nowhere to park.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "nowhere. There's nowhere to park."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nowhere means not in or to any place.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "nowhere means not in or to any place."
+    }
+   ],
+   "ecran": {
+    "mot": "nowhere",
+    "exemple": "There's nowhere to park.",
+    "sens": "not in or to any place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Everywhere. I looked everywhere for my keys.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "everywhere. I looked everywhere for my keys."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Everywhere means in all places.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "everywhere means in all places."
+    }
+   ],
+   "ecran": {
+    "mot": "everywhere",
+    "exemple": "I looked everywhere for my keys.",
+    "sens": "in all places"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Else. Do you want anything else?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "else. Do you want anything else?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Else means other, more.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "else means other, more."
+    }
+   ],
+   "ecran": {
+    "mot": "else",
+    "exemple": "Do you want anything else?",
+    "sens": "other, more"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -576,6 +781,68 @@
     "juste": "Everyone is here.",
     "pourquoi": "Every- + singular verb.",
     "aide_fr": "Every- + verbe au singulier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want something of good.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want something good.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective directly after, no of.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I want something of good.",
+    "juste": "I want something good.",
+    "pourquoi": "Adjective directly after, no of.",
+    "aide_fr": "Adjectif directement après, sans of."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There isn't somebody at home.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There isn't anybody at home. Or There's nobody at home.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: There isn't anybody at home. / There's nobody at home.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative sentence, so any-.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Negative sentence → any-."
+    }
+   ],
+   "ecran": {
+    "faux": "There isn't somebody at home.",
+    "juste": "There isn't anybody at home. / There's nobody at home.",
+    "pourquoi": "Negative sentence → any-.",
+    "aide_fr": "Dans une phrase négative → any-."
    }
   },
   {
@@ -766,6 +1033,86 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with nothing, nobody or nowhere (same meaning).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Rewrite the sentence with nothing, nobody or nowhere (same meaning).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "I don't have anything to say.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I have nothing to say. Or I've got nothing to say”.",
+     "pose": "pouce",
+     "duree": 6.0,
+     "ecrit": "The answer is “I have nothing to say. / I've got nothing to say”."
+    }
+   ],
+   "ecran": {
+    "question": "I don't have anything to say.",
+    "reponse": "I have nothing to say. / I've got nothing to say.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with nothing, nobody or nowhere (same meaning).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There isn't anyone in the office.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “There's nobody in the office. Or There's no one in the office”.",
+     "pose": "pouce",
+     "duree": 6.4,
+     "ecrit": "The answer is “There's nobody in the office. / There's no one in the office”."
+    }
+   ],
+   "ecran": {
+    "question": "There isn't anyone in the office.",
+    "reponse": "There's nobody in the office. / There's no one in the office.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with nothing, nobody or nowhere (same meaning).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We didn't go anywhere last summer.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “We went nowhere last summer”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "We didn't go anywhere last summer.",
+    "reponse": "We went nowhere last summer.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -811,21 +1158,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -835,7 +1182,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-060/",
     "logo": true
    }
   }
@@ -843,8 +1189,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-060/"
 }

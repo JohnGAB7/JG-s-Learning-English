@@ -4,7 +4,7 @@
  "numero": 59,
  "titre": "Uncountable nouns",
  "etat": "brouillon-genere",
- "duree_estimee_s": 499.0,
+ "duree_estimee_s": 653.0,
  "personnages_secondaires": {
   "Grace": "infirmiere-pied",
   "Employee": "serveur-cafe-pied"
@@ -379,6 +379,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That's a useful piece of information.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "One fact.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "That's a useful piece of information.",
+    "note": "One fact."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is there any room in your car?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Room means space.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "room = space."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is there any room in your car?",
+    "note": "room = space."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've been to Kinshasa three times.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Times means occasions.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "times = occasions."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've been to Kinshasa three times.",
+    "note": "times = occasions."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -390,10 +455,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Advice. Advise.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -412,10 +477,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Furniture.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -434,14 +499,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Luggage. Village.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“luggage” /ˈlʌɡɪdʒ/: the end sounds like /ɪdʒ/ (as in “village”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A piece of” joins: ⟦ə ˈpiːs əv⟧; “of” is very weak.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "“a piece of” joins: /ə ˈpiːs əv/; “of” is very weak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A piece of. Of.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“a piece of” joins: /ə ˈpiːs əv/; “of” is very weak."
    }
   },
   {
@@ -565,6 +652,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Accommodation. Accommodation is expensive in London.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "accommodation. Accommodation is expensive in London."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Accommodation means a place to live or stay.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "accommodation means a place to live or stay."
+    }
+   ],
+   "ecran": {
+    "mot": "accommodation",
+    "exemple": "Accommodation is expensive in London.",
+    "sens": "a place to live or stay"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Equipment. The gym has modern equipment.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "equipment. The gym has modern equipment."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Equipment means the things you need for an activity.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "equipment means the things you need for an activity."
+    }
+   ],
+   "ecran": {
+    "mot": "equipment",
+    "exemple": "The gym has modern equipment.",
+    "sens": "the things you need for an activity"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Progress. You're making progress!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "progress. You're making progress!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Progress means the process of getting better.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "progress means the process of getting better."
+    }
+   ],
+   "ecran": {
+    "mot": "progress",
+    "exemple": "You're making progress!",
+    "sens": "the process of getting better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Piece. A piece of cake",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "piece. a piece of cake"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Piece means a part of something; one unit (a piece of advice).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "piece means a part of something; one unit (a piece of advice)."
+    }
+   ],
+   "ecran": {
+    "mot": "piece",
+    "exemple": "a piece of cake",
+    "sens": "a part of something; one unit (a piece of advice)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slice. Two slices of bread, please.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "slice. Two slices of bread, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slice means a thin, flat piece cut from something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "slice means a thin, flat piece cut from something."
+    }
+   ],
+   "ecran": {
+    "mot": "slice",
+    "exemple": "Two slices of bread, please.",
+    "sens": "a thin, flat piece cut from something"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -653,6 +860,66 @@
     "juste": "The news is bad.",
     "pourquoi": "News takes a singular verb.",
     "aide_fr": "News prend un verbe au singulier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We bought new furnitures.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We bought some new furniture.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Furniture has no plural.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "We bought new furnitures.",
+    "juste": "We bought some new furniture.",
+    "pourquoi": "Furniture has no plural.",
+    "aide_fr": "Furniture n'a pas de pluriel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What a nice weather!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What nice weather!",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weather is uncountable: no a.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "What a nice weather!",
+    "juste": "What nice weather!",
+    "pourquoi": "Weather is uncountable: no a.",
+    "aide_fr": "Weather est indénombrable : pas de a."
    }
   },
   {
@@ -846,6 +1113,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "The news (is or are) on TV at eight.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "The news (is / are) on TV at eight.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The news (is / are) on TV at eight.",
+    "reponse": "is",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I need (an or some) advice.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "I need (an / some) advice.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “some”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I need (an / some) advice.",
+    "reponse": "some",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How (much or many) furniture is there?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "How (much / many) furniture is there?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “much”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How (much / many) furniture is there?",
+    "reponse": "much",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -890,21 +1238,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -914,7 +1262,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-059/",
     "logo": true
    }
   }
@@ -922,8 +1269,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-059/"
 }
