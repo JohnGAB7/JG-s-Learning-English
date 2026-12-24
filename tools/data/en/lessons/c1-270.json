@@ -1,0 +1,523 @@
+{
+ "n": 270,
+ "niveau": "C1",
+ "titre": "Vocabulary: actuarial science and risk",
+ "intro": "Premium, claim, reserve, exposure: the language of insurance and actuarial science is full of everyday words with a technical meaning. This lesson gives you the basics for reading an article, following a meeting and explaining a risk to a non-specialist.",
+ "objectifs": [
+  "Use the vocabulary of insurance.",
+  "Talk about probability and uncertainty.",
+  "Describe a model and its assumptions.",
+  "Explain a figure to a non-specialist."
+ ],
+ "sections": [
+  {
+   "titre": "Insurance",
+   "texte": [
+    "The policyholder pays a premium; if a loss occurs, they make a claim and the insurer compensates them."
+   ],
+   "tableau": {
+    "entetes": [
+     "Term",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "a policy",
+      "an insurance contract"
+     ],
+     [
+      "a policyholder",
+      "the person who holds the contract"
+     ],
+     [
+      "a premium",
+      "the price paid for cover"
+     ],
+     [
+      "a claim",
+      "a request for payment after a loss"
+     ],
+     [
+      "cover (UK), coverage (US)",
+      "the protection provided"
+     ],
+     [
+      "an excess (UK), a deductible (US)",
+      "the part you pay yourself"
+     ],
+     [
+      "to underwrite",
+      "to assess and accept a risk"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "She made a claim after the flood.",
+     "make a claim or file a claim."
+    ],
+    [
+     "The policy covers fire and theft, with a €300 excess.",
+     "excess (UK) = deductible (US)."
+    ]
+   ]
+  },
+  {
+   "titre": "Measuring risk",
+   "texte": [
+    "Frequency says how often, severity says how much it costs. Expected loss multiplies the two."
+   ],
+   "tableau": {
+    "entetes": [
+     "Term",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "frequency",
+      "how often",
+      "5 claims per 100 policies a year"
+     ],
+     [
+      "severity",
+      "average cost of a claim",
+      "€2,000 per claim"
+     ],
+     [
+      "expected loss",
+      "frequency × severity",
+      "0.05 × 2,000 = €100 per policy"
+     ],
+     [
+      "volatility",
+      "how much results vary",
+      "results vary widely"
+     ],
+     [
+      "tail risk",
+      "rare, extreme risk",
+      "a once-in-a-century storm"
+     ],
+     [
+      "to pool risks",
+      "share risks across many people",
+      "thousands of policyholders"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "The expected loss is €100 per policy.",
+     "5% × €2,000."
+    ],
+    [
+     "Insurance works by pooling risks.",
+     "by + -ing."
+    ]
+   ]
+  },
+  {
+   "titre": "Expressing uncertainty",
+   "texte": [
+    "Likely, unlikely, probability, odds, chance: from everyday to technical. Always state the time period."
+   ],
+   "tableau": {
+    "entetes": [
+     "Phrase",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "There's a one in fifty chance of flooding each year.",
+      "2% a year"
+     ],
+     [
+      "a 95% confidence interval",
+      "a range used to express uncertainty"
+     ],
+     [
+      "the probability of default",
+      "the chance that a borrower will not repay"
+     ],
+     [
+      "in the worst-case scenario",
+      "if everything goes badly"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "There's a one in fifty chance of flooding each year.",
+     "one in fifty = 2%."
+    ],
+    [
+     "A one-in-a-hundred-year flood can happen two years running.",
+     "It is a probability, not a timetable."
+    ]
+   ]
+  },
+  {
+   "titre": "Models and reserves",
+   "texte": [
+    "An actuary estimates today the cost of future payments that are uncertain and sometimes far away."
+   ],
+   "tableau": {
+    "entetes": [
+     "Term",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "an actuary",
+      "a specialist in measuring financial risk"
+     ],
+     [
+      "an assumption",
+      "something the model takes as given"
+     ],
+     [
+      "a reserve",
+      "money set aside for future claims"
+     ],
+     [
+      "liabilities",
+      "what a company owes"
+     ],
+     [
+      "to discount",
+      "to convert future money into today's value"
+     ],
+     [
+      "a mortality table",
+      "death rates by age"
+     ],
+     [
+      "solvency",
+      "the ability to meet commitments"
+     ],
+     [
+      "a stress test",
+      "a check under extreme conditions"
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "The model relies on three key assumptions.",
+     "rely on."
+    ],
+    [
+     "Future payments are discounted at 3%.",
+     "discount here is not a price reduction."
+    ]
+   ]
+  },
+  {
+   "titre": "Explaining simply",
+   "texte": [
+    "Replace the term with an image, then give the term. State the model's limits."
+   ],
+   "tableau": {
+    "entetes": [
+     "Technical",
+     "Plain"
+    ],
+    "lignes": [
+     [
+      "We increased the reserves.",
+      "We've put more money aside for claims we expect to pay."
+     ],
+     [
+      "The portfolio is exposed to tail risk.",
+      "A very rare event could cost us a great deal."
+     ],
+     [
+      "The assumption is conservative.",
+      "We've chosen to be on the safe side."
+     ]
+    ]
+   },
+   "exemples": [
+    [
+     "All models are simplifications.",
+     "An honest caveat."
+    ],
+    [
+     "We've chosen to be on the safe side.",
+     "on the safe side = cautious."
+    ]
+   ]
+  }
+ ],
+ "formule": "expected loss = frequency × average cost; premium = expected loss + expenses + margin",
+ "prononciation": [
+  "actuary /ˈæktʃuəri/, actuarial /ˌæktʃuˈeəriəl/.",
+  "premium /ˈpriːmiəm/, liability /ˌlaɪəˈbɪləti/.",
+  "discount: noun /ˈdɪskaʊnt/; the verb is often /dɪsˈkaʊnt/.",
+  "0.05 is read nought point nought five (UK) or zero point zero five."
+ ],
+ "erreurs": [
+  [
+   "The prime of my insurance went up.",
+   "My insurance premium went up.",
+   "The price of insurance = premium."
+  ],
+  [
+   "The sinister was declared on Monday.",
+   "The claim was made on Monday.",
+   "Sinister = threatening!"
+  ],
+  [
+   "The franchise is €300.",
+   "The excess is €300. / The deductible is €300.",
+   "A franchise is a business licence."
+  ],
+  [
+   "We must actualise the payments.",
+   "We must discount the payments.",
+   "Bring to present value = discount."
+  ],
+  [
+   "the provision for claims are high",
+   "the reserve for claims is high",
+   "Agreement, and the usual term is reserve."
+  ],
+  [
+   "There is one risk on ten.",
+   "There is a one in ten risk.",
+   "One in ten."
+  ]
+ ],
+ "dialogue": {
+  "contexte": "In Brussels, Isaure, an actuary, is explaining a result to Mr Pemberton, a sales director.",
+  "lignes": [
+   [
+    "Mr Pemberton",
+    "Why must premiums go up? We had fewer claims last year.",
+    "He looks at frequency only."
+   ],
+   [
+    "Isaure",
+    "Fewer, yes, but each one cost forty per cent more.",
+    "Severity."
+   ],
+   [
+    "Mr Pemberton",
+    "So it's the average cost that worries you?",
+    "He rephrases."
+   ],
+   [
+    "Isaure",
+    "That, and the big storms. They're rare, but one could wipe out three years of profit.",
+    "Tail risk in plain words."
+   ],
+   [
+    "Mr Pemberton",
+    "How sure are you?",
+    "The hardest question."
+   ],
+   [
+    "Isaure",
+    "The model depends on its assumptions. I've tested three scenarios; in two of them, we need the increase.",
+    "Honest uncertainty."
+   ],
+   [
+    "Mr Pemberton",
+    "And in the third?",
+    "A fair follow-up."
+   ],
+   [
+    "Isaure",
+    "In the third, it never rains again.",
+    "Deadpan humour."
+   ]
+  ]
+ },
+ "mots": [
+  [
+   "premium",
+   "a monthly premium",
+   "money paid for insurance"
+  ],
+  [
+   "claim",
+   "file a claim",
+   "a request for payment"
+  ],
+  [
+   "policyholder",
+   "loyal policyholders",
+   "a person with an insurance contract"
+  ],
+  [
+   "excess",
+   "a €200 excess",
+   "the part of a loss you pay yourself (UK)"
+  ],
+  [
+   "severity",
+   "the severity of claims",
+   "how serious or costly something is"
+  ],
+  [
+   "assumption",
+   "a cautious assumption",
+   "something accepted as true in a model"
+  ],
+  [
+   "reserve",
+   "increase the reserves",
+   "money kept for future payments"
+  ],
+  [
+   "liability",
+   "long-term liabilities",
+   "money that is owed"
+  ],
+  [
+   "likelihood",
+   "the likelihood of a loss",
+   "how likely something is"
+  ],
+  [
+   "solvency",
+   "check solvency",
+   "the ability to pay what is owed"
+  ]
+ ],
+ "exercices": [
+  {
+   "titre": "1. The right term",
+   "consigne": "Complete: premium, claim, excess, policy, actuary.",
+   "items": [
+    [
+     "I pay a monthly ___ of €40.",
+     "premium"
+    ],
+    [
+     "After the accident, he made a ___.",
+     "claim"
+    ],
+    [
+     "Read your ___ carefully before you sign.",
+     "policy"
+    ],
+    [
+     "The first €250 is the ___: you pay it yourself.",
+     "excess"
+    ],
+    [
+     "An ___ estimates future losses.",
+     "actuary"
+    ]
+   ]
+  },
+  {
+   "titre": "2. Calculate",
+   "consigne": "Write the result in figures.",
+   "items": [
+    [
+     "4 claims per 100 policies, €1,500 each: expected loss per policy = € ___",
+     "60"
+    ],
+    [
+     "a one in twenty chance = ___ %",
+     "5"
+    ],
+    [
+     "frequency 0.1, severity €800: expected loss = € ___",
+     "80"
+    ]
+   ]
+  },
+  {
+   "titre": "3. False friends",
+   "consigne": "Choose.",
+   "items": [
+    [
+     "To convert a future payment into today's value: (discount / actualise) a payment",
+     "discount"
+    ],
+    [
+     "The part you pay yourself: the (franchise / deductible)",
+     "deductible"
+    ],
+    [
+     "Something a model takes as given: an (assumption / hypothecation)",
+     "assumption"
+    ],
+    [
+     "A request for payment: a (sinister / claim)",
+     "claim"
+    ]
+   ]
+  },
+  {
+   "titre": "4. In plain language",
+   "consigne": "Choose the right translation.",
+   "items": [
+    [
+     "“We pool risks.” (Many people share the cost of a few losses. / We swim together.)",
+     "Many people share the cost of a few losses."
+    ],
+    [
+     "“The estimate is conservative.” (It is cautious. / It is old-fashioned.)",
+     "It is cautious."
+    ],
+    [
+     "“This is a tail risk.” (It is rare but very costly. / It happens every week.)",
+     "It is rare but very costly."
+    ],
+    [
+     "“The company is solvent.” (It can meet its commitments. / It is dissolving.)",
+     "It can meet its commitments."
+    ]
+   ]
+  },
+  {
+   "titre": "5. Correct",
+   "consigne": "Each sentence has one mistake.",
+   "items": [
+    [
+     "There is one chance on six.",
+     "There is a one in six chance. / There is one chance in six."
+    ],
+    [
+     "The model relies of old data.",
+     "The model relies on old data."
+    ],
+    [
+     "Did you do a claim after the theft?",
+     "Did you make a claim after the theft? / Did you file a claim after the theft?"
+    ]
+   ]
+  },
+  {
+   "titre": "6. Your turn",
+   "consigne": "Explain to a friend in 100 words why travel insurance may cost more at 70 than at 30. Use at least five words from the lesson.",
+   "items": [
+    [
+     "Model answer",
+     "An insurer looks at two things: how often customers make a claim, and how much each claim costs. A traveller of seventy is, on average, more likely to need a doctor abroad, so the frequency is higher. The stay in hospital may also be longer, so the severity rises too. Multiply the two and you get the expected loss, which is the heart of the premium. That doesn't mean that your grandmother is ill; it is an average for thousands of policyholders, not a prediction about her. She could lower the price by accepting a larger excess, but she should check first what the policy really covers."
+    ]
+   ]
+  }
+ ],
+ "a_retenir": [
+  "Premium, claim, excess (UK) or deductible (US).",
+  "Expected loss = frequency × average cost.",
+  "Discount = convert to today's value.",
+  "One in fifty, never one on fifty.",
+  "Always state assumptions and time period."
+ ],
+ "liens": [
+  192,
+  209,
+  254,
+  271
+ ],
+ "refs": [
+  "bc-c1"
+ ]
+}
