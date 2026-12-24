@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Cut the character sheets JG sends into transparent sprites (idea from Actu-Basics lmec/manga/decoupe.py).
 
-    python3 tools/videos/manga/decoupe.py          (needs numpy, pillow, scipy; offline tool)
+    python3 tools/videos/manga/decoupe.py                 (needs numpy, pillow, scipy; offline tool)
+    python3 tools/videos/manga/decoupe.py --expressions   (only the mouth and eye plates, sources/expressions-*.png)
 
 Each pose is found automatically: every blob of drawing on the paper becomes one sprite, read left to right,
 row by row, and named from NAMES. Only the paper background becomes transparent: the drawing is never
@@ -12,7 +13,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
 from scipy import ndimage
 
 # paper tolerance per sheet (flood tolerance, closed-hole tolerance): lower where white clothes are close to the paper
@@ -27,6 +28,12 @@ SHEETS = {
         "john-neutre", "john-surprise", "john-rire", "john-gene", "john-determine",
         "john-reflechi", "john-explique", "john-montre", "john-pouce", "john-ecoute",
         "john-salue", "john-presente",
+    ],
+    # JG, 2026-12-14, 13:03: John's second outfit (blue hoodie, copper headphones), same 12 poses in the same order
+    "planche-john-bleu": [
+        "john-bleu-neutre", "john-bleu-surprise", "john-bleu-rire", "john-bleu-gene", "john-bleu-determine",
+        "john-bleu-reflechi", "john-bleu-explique", "john-bleu-montre", "john-bleu-pouce", "john-bleu-ecoute",
+        "john-bleu-salue", "john-bleu-presente",
     ],
     # JG, 2026-12-14: English presenter (teal shirt), same face as the scientist sheet
     "planche-presentatrice": [
@@ -62,7 +69,9 @@ SHEETS = {
         ("objet-telephone", (1235, 565, 1329, 692)), ("objet-sac-courses", (1311, 566, 1447, 750)),
         ("objet-dossier", (1241, 752, 1423, 881)), ("objet-micro", (1257, 882, 1389, 1064)),
     ],
-    # JG, 2026-12-14: secondary cast (full-body poses; busts stay on the sheets and are cut when a video needs them)
+    # JG, 2026-12-14: secondary cast (full-body poses; busts stay on the sheets and are cut when a video needs them).
+    # Metiers and services boxes start at the top of the sheet: the hair reaches it and was cut flat before
+    # (JG, 2026-12-14, 12:58: heads cut in the videos).
     "planche-voisins": [
         ("voisin-lunettes-pied", (5, 30, 252, 995)), ("voisine-tresses-pied", (338, 40, 560, 995)),
         ("voisine-ainee-pied", (676, 75, 908, 985)), ("voisin-chemise-jaune-pied", (1002, 40, 1240, 992)),
@@ -71,12 +80,12 @@ SHEETS = {
         ("objet-panier-marche", (1366, 658, 1527, 817)), ("objet-ballon-foot", (1386, 832, 1507, 957)),
     ],
     "planche-metiers": [
-        ("infirmiere-pied", (10, 20, 292, 712)), ("serveur-cafe-pied", (356, 65, 634, 712)),
-        ("responsable-pied", (682, 55, 952, 712)), ("etudiant-pied", (1006, 25, 1268, 712)),
+        ("infirmiere-pied", (10, 2, 292, 712)), ("serveur-cafe-pied", (356, 2, 634, 712)),
+        ("responsable-pied", (682, 2, 952, 712)), ("etudiant-pied", (1006, 2, 1268, 712)),
     ],
     "planche-services": [
-        ("chauffeur-taxi-pied", (10, 40, 332, 672)), ("serveuse-pied", (392, 38, 688, 672)),
-        ("voisin-cles-pied", (688, 38, 978, 672)), ("cliente-pied", (1006, 38, 1262, 672)),
+        ("chauffeur-taxi-pied", (10, 2, 332, 672)), ("serveuse-pied", (392, 2, 688, 672)),
+        ("voisin-cles-pied", (688, 2, 978, 672)), ("cliente-pied", (1006, 2, 1262, 672)),
     ],
 }
 
@@ -161,5 +170,113 @@ def main() -> None:
             print(f"{name}.png  {box}")
 
 
+# ---------------------------------------------------------------- mouths and eyes (JG, 2026-12-14: "les bouches doivent bouger")
+# As in Actu-Basics (lmec/manga/decoupe.py, expressions): a ChatGPT plate from JG, sources/expressions-<sprite>.png,
+# shows the same drawing four times, left to right: mouth closed, mouth half open, mouth open on "a", eyes closed.
+# The first becomes <sprite>.png, the others <sprite>--parle, --a and --cligne, all on the same canvas and aligned
+# to the pixel on the first one (render_manga.py alive() then moves the mouth and blinks the eyes).
+STATES = ["", "parle", "a", "cligne"]
+
+
+def align(ref: np.ndarray, im: np.ndarray, radius: int = 12) -> tuple[int, int]:
+    """Shift (dx, dy) that best lays the opacity of im on that of ref."""
+    best, arg = None, (0, 0)
+    h, w = ref.shape
+    for dy in range(-radius, radius + 1):
+        for dx in range(-radius, radius + 1):
+            a = ref[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)]
+            b = im[max(0, -dy):h + min(0, -dy), max(0, -dx):w + min(0, -dx)]
+            e = np.abs(a - b).mean()
+            if best is None or e < best:
+                best, arg = e, (dx, dy)
+    return arg
+
+
+def skin(a: np.ndarray) -> np.ndarray:
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    return (r > 150) & (g > 80) & (g < 185) & (b < 130) & (r - b > 70) & (a[..., 3] > 200)
+
+
+def patch_box(base: np.ndarray, other: np.ndarray, margin: int, min_area: int = 300, eyes: bool = False):
+    """Box around what really changed on the face (skin becoming mouth or eye, or the reverse), ignoring the
+    thin differences of a redrawn outline. Union of the two largest changes (two eyes, or mouth and chin)."""
+    d = np.abs(base[..., :3] - other[..., :3]).sum(2)
+    m = (d > 140) & (skin(base) ^ skin(other))
+    m = ndimage.binary_closing(ndimage.binary_opening(m, iterations=1), iterations=4)
+    lab, _ = ndimage.label(m)
+    found = []
+    for i, sl in enumerate(ndimage.find_objects(lab)):
+        area = int((lab[sl] == i + 1).sum())
+        if area >= min_area:
+            found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+    if eyes:
+        # On a small (full-length) figure an eye can stay under min_area: keep every change of at least a quarter of
+        # the largest one lying at the same height (the other eye), never an earring or the mouth below.
+        for i, sl in enumerate(ndimage.find_objects(lab)):
+            area = int((lab[sl] == i + 1).sum())
+            if 40 <= area < min_area:
+                found.append((area, (sl[1].start, sl[0].start, sl[1].stop, sl[0].stop)))
+        found = sorted(found, reverse=True)
+        if found:
+            big = found[0]
+            top, bottom = big[1][1], big[1][3]
+            found = [f for f in found if f[0] >= big[0] / 4 and top - 10 <= (f[1][1] + f[1][3]) / 2 <= bottom + 10][:2]
+    found = sorted(found, reverse=True)[:2]
+    if not found:
+        return None
+    x0 = min(b[0] for _, b in found) - margin
+    y0 = min(b[1] for _, b in found) - margin
+    x1 = max(b[2] for _, b in found) + margin
+    y1 = max(b[3] for _, b in found) + margin
+    return (max(0, x0), max(0, y0), min(base.shape[1] - 1, x1), min(base.shape[0] - 1, y1))
+
+
+def expressions() -> None:
+    for plate in sorted((FOLDER / "sources").glob("expressions-*.png")):
+        name = plate.stem[len("expressions-"):]
+        src = Image.open(plate).convert("RGB")
+        a = np.array(src).astype(int)
+        paper = background(a)
+        boxes = sorted(poses(a, paper), key=lambda b: b[0])
+        if len(boxes) != 4:
+            raise SystemExit(f"{plate.name}: {len(boxes)} drawings found, 4 expected (closed, half open, a, eyes closed)")
+        ims = [cut(src, b, paper) for b in boxes]
+        W, H = max(i.width for i in ims) + 40, max(i.height for i in ims) + 20
+        canvases = []
+        for im in ims:                                  # bottom and centre first
+            c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            c.alpha_composite(im, ((W - im.width) // 2, H - im.height))
+            canvases.append(c)
+        ref = np.asarray(canvases[0])[..., 3].astype(np.float32) / 255
+        aligned = [canvases[0]]
+        for c in canvases[1:]:
+            dx, dy = align(ref, np.asarray(c)[..., 3].astype(np.float32) / 255)
+            c2 = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            c2.paste(c, (dx, dy), c)
+            aligned.append(c2)
+        # An AI redraw is never identical to the pixel: swapping the whole drawing would make hair and clothes
+        # shimmer. Only the mouth (from the "a" state) and the eyes (from the closed-eyes state) are taken from
+        # the variants and laid on the first drawing, with soft edges.
+        base = np.asarray(aligned[0]).astype(int)
+        mouth = patch_box(base, np.asarray(aligned[2]).astype(int), 10)
+        eyes = patch_box(base, np.asarray(aligned[3]).astype(int), 8, eyes=True)
+        aligned[0].save(FOLDER / f"{name}.png", optimize=True)
+        for c, state, box in zip(aligned[1:], STATES[1:], (mouth, mouth, eyes)):
+            if box is None:
+                raise SystemExit(f"{plate.name}: no {state} change found on the face; check the plate")
+            mask = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(mask).rectangle(box, fill=255)
+            mask = mask.filter(ImageFilter.GaussianBlur(4))
+            out = aligned[0].copy()
+            out.paste(c, (0, 0), mask)
+            out.save(FOLDER / f"{name}--{state}.png", optimize=True)
+            print(name, state, box)
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--expressions" in sys.argv:
+        expressions()
+    else:
+        main()
+        expressions()
