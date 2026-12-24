@@ -38,15 +38,23 @@ def _money(m: re.Match) -> str:
     return f"{m[2]} {unit}" + (f" {two(int(m[3]))}" if m[3] else "")
 
 
+def _stress(m: re.Match) -> str:
+    """Capitals that show the stressed syllable (reserVAtion, BROther): a voice would spell them out."""
+    word = m[0]
+    return word.lower() if len(re.findall(r"[a-z]", word)) > 1 and re.search(r"[A-Z]{2}", word) else word
+
+
 def spoken(text: str) -> str:
     """The text to read aloud, or "" when nothing should be read."""
     s = " ".join(text.split())
     s = re.sub(r"[\w.]+@\w+\.\w+:\s*", "", s)                       # an address followed by its spelling
+    s = s.replace("(…)", "…")                                        # words the listener did not catch
     s = re.sub(r"\s*\([^)]*\)", "", s)                               # (US), (that), (2022)
     s = re.sub(r"\s*[✓↗↘]", "", s)
     parts = [p.strip() for p in re.split(r"\s*(?:→|=|\s/)\s+", s)]
     s = " ".join(re.sub(r"(?<=[^.!?…”✗])$", ".", p) if len(parts) > 1 else p for p in parts if p and "✗" not in p)
     s = re.sub(r"[“”«»]", "", s).replace("’", "'")
+    s = re.sub(r"[A-Za-z]+", _stress, s)
     s = re.sub(r"\bet al\.?", "and colleagues", s)
     s = re.sub(r"\border [nN]o\. (\d)", r"order number \1", s)
     s = re.sub(r"\b(\d{1,2})[.:](\d{2})\b(?!\d|\s*(?:kilos|%))(?<![£€$]\d\d.\d\d)(?<![£€$]\d.\d\d)", lambda m: clock(m[1], m[2]), s)
@@ -81,6 +89,9 @@ if __name__ == "__main__":
         "Chen et al. (2022) report similar results in Kenya.": "Chen and colleagues report similar results in Kenya.",
         "“Do you speak French?” → She asked me if I spoke French.": "Do you speak French? She asked me if I spoke French.",
         "I love cooking. / I love to cook.": "I love cooking. I love to cook.",
+        "I said fifTEEN, not FIFty.": "I said fifteen, not fifty.",
+        "It costs (…) euros. (UK)": "It costs … euros.",
+        "Two CVs and a PhD.": "Two CVs and a PhD.",
         "Water boils at 100 °C.": "Water boils at 100 degrees Celsius.",
     }
     bad = [(k, spoken(k), v) for k, v in CASES.items() if spoken(k) != v]
