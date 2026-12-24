@@ -4,7 +4,7 @@
  "numero": 69,
  "titre": "Question tags (isn’t it?, don’t you?)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 494.0,
+ "duree_estimee_s": 642.0,
  "personnages_secondaires": {
   "Nadia": "cliente-pied",
   "Daniel": "voisin-lunettes-pied"
@@ -273,6 +273,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You speak Spanish, don't you?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Present simple, so don't.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Present simple → don't."
+    }
+   ],
+   "ecran": {
+    "phrase": "You speak Spanish, don't you?",
+    "note": "Present simple → don't."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your sister lives in Québec, doesn't she?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "He or she or it, so doesn't.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "he / she / it → doesn't."
+    }
+   ],
+   "ecran": {
+    "phrase": "Your sister lives in Québec, doesn't she?",
+    "note": "he / she / it → doesn't."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You saw the film, didn't you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Past simple, so didn't.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Past simple → didn't."
+    }
+   ],
+   "ecran": {
+    "phrase": "You saw the film, didn't you?",
+    "note": "Past simple → didn't."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -284,10 +350,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: It's cold, isn't it?",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "ecrit": "Your turn. Repeat after me: It's cold, isn't it?.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -309,7 +376,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -331,11 +398,32 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "don't you ≈ /ˈdəʊntʃu/ and didn't you ≈ /ˈdɪdntʃu/: t + y join to make /tʃ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Falling intonation ↘ to check, rising ↗ for a real question.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Falling intonation ↘ to check, rising ↗ for a real question."
    }
   },
   {
@@ -459,6 +547,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get on. Let's get on the bus.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "get on. Let's get on the bus."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get on means enter a bus, train or plane.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "get on means enter a bus, train or plane."
+    }
+   ],
+   "ecran": {
+    "mot": "get on",
+    "exemple": "Let's get on the bus.",
+    "sens": "enter a bus, train or plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stranger. She started talking to a stranger.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stranger. She started talking to a stranger."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stranger means a person you don't know.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "stranger means a person you don't know."
+    }
+   ],
+   "ecran": {
+    "mot": "stranger",
+    "exemple": "She started talking to a stranger.",
+    "sens": "a person you don't know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Small talk. We made small talk about the weather.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "small talk. We made small talk about the weather."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Small talk means polite, light conversation.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "small talk means polite, light conversation."
+    }
+   ],
+   "ecran": {
+    "mot": "small talk",
+    "exemple": "We made small talk about the weather.",
+    "sens": "polite, light conversation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be sure. I'm sure he's right.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "be sure. I'm sure he's right."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be sure means know that something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "be sure means know that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "be sure",
+    "exemple": "I'm sure he's right.",
+    "sens": "know that something is true"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -546,6 +730,68 @@
     "juste": "Paul can swim, can't he?",
     "pourquoi": "Always a pronoun in the tag.",
     "aide_fr": "Toujours un pronom dans le tag."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You don't like fish, don't you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You don't like fish, do you?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative sentence, so positive tag.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Negative sentence → positive tag."
+    }
+   ],
+   "ecran": {
+    "faux": "You don't like fish, don't you?",
+    "juste": "You don't like fish, do you?",
+    "pourquoi": "Negative sentence → positive tag.",
+    "aide_fr": "Phrase négative → tag affirmatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm late, amn't I?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm late, aren't I?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "I am, so aren't I?",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "I am → aren't I?"
+    }
+   ],
+   "ecran": {
+    "faux": "I'm late, amn't I?",
+    "juste": "I'm late, aren't I?",
+    "pourquoi": "I am → aren't I?",
+    "aide_fr": "I am → aren't I?"
    }
   },
   {
@@ -746,6 +992,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a tag with do, does or did.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "You work in a bank,?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "You work in a bank, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “don't you”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You work in a bank, ___?",
+    "reponse": "don't you",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Karim plays the guitar,?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "Karim plays the guitar, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “doesn't he”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Karim plays the guitar, ___?",
+    "reponse": "doesn't he",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They didn't come,?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "They didn't come, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “did they”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "They didn't come, ___?",
+    "reponse": "did they",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -792,21 +1119,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -816,7 +1143,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-069/",
     "logo": true
    }
   }
@@ -824,8 +1150,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-069/"
 }

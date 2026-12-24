@@ -4,7 +4,7 @@
  "numero": 66,
  "titre": "As … as: comparing equal things",
  "etat": "brouillon-genere",
- "duree_estimee_s": 547.0,
+ "duree_estimee_s": 726.0,
  "personnages_secondaires": {
   "Inès": "cliente-pied",
   "Césaire": "voisin-chemise-jaune-pied"
@@ -271,6 +271,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Today isn't as cold as yesterday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Means Today is warmer than yesterday.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "= Today is warmer than yesterday."
+    }
+   ],
+   "ecran": {
+    "phrase": "Today isn't as cold as yesterday.",
+    "note": "= Today is warmer than yesterday."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not as good at maths as my sister.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "She is better than me.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm not as good at maths as my sister.",
+    "note": "She is better than me."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The bus isn't as expensive as the taxi.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The bus is cheaper.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The bus isn't as expensive as the taxi.",
+    "note": "The bus is cheaper."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -285,7 +349,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -304,10 +368,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: As good as.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -328,11 +392,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "After not as, stress the adjective: It isn't as EXpensive as the taxi."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The same: the “a” is ⟦eɪ⟧, as in “name”.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "the same /ðə ˈseɪm/: the “a” is /eɪ/, as in “name”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A. Name.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "the same /ðə ˈseɪm/: the “a” is /eɪ/, as in “name”."
    }
   },
   {
@@ -456,6 +542,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rent. The rent is 800 dollars a month.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "rent. The rent is 800 dollars a month."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rent means money you pay every month to live in a flat or house.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "rent means money you pay every month to live in a flat or house."
+    }
+   ],
+   "ecran": {
+    "mot": "rent",
+    "exemple": "The rent is 800 dollars a month.",
+    "sens": "money you pay every month to live in a flat or house"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quiet. The village is very quiet at night.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "quiet. The village is very quiet at night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quiet means with very little noise.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "quiet means with very little noise."
+    }
+   ],
+   "ecran": {
+    "mot": "quiet",
+    "exemple": "The village is very quiet at night.",
+    "sens": "with very little noise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nearly. It's nearly as tall as the tower.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "nearly. It's nearly as tall as the tower."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nearly means almost.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "nearly means almost."
+    }
+   ],
+   "ecran": {
+    "mot": "nearly",
+    "exemple": "It's nearly as tall as the tower.",
+    "sens": "almost"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "As … as possible. Come as soon as possible.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "as … as possible. Come as soon as possible."
+    },
+    {
+     "qui": "marvette",
+     "dit": "As … as possible means the most … that you can.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "as … as possible means the most … that you can."
+    }
+   ],
+   "ecran": {
+    "mot": "as … as possible",
+    "exemple": "Come as soon as possible.",
+    "sens": "the most … that you can"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Compare. Let's compare the two flats.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "compare. Let's compare the two flats."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare means look at two things to see how they are the same or different.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "compare means look at two things to see how they are the same or different."
+    }
+   ],
+   "ecran": {
+    "mot": "compare",
+    "exemple": "Let's compare the two flats.",
+    "sens": "look at two things to see how they are the same or different"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -545,6 +751,66 @@
     "juste": "My phone is the same as yours.",
     "pourquoi": "the same as, never same than.",
     "aide_fr": "the same as, jamais same than."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We are in same class.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We are in the same class.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always the before same.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "We are in same class.",
+    "juste": "We are in the same class.",
+    "pourquoi": "Always the before same.",
+    "aide_fr": "Toujours the devant same."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have as many of friends as you.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have as many friends as you.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No of after as many.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I have as many of friends as you.",
+    "juste": "I have as many friends as you.",
+    "pourquoi": "No of after as many.",
+    "aide_fr": "Pas de of après as many."
    }
   },
   {
@@ -742,6 +1008,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Rewrite each sentence with not as … as. Keep the same meaning.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Rewrite each sentence with not as … as. Keep the same meaning.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Paris is bigger than Brussels.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Brussels isn't as big as Paris”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "Paris is bigger than Brussels.",
+    "reponse": "Brussels isn't as big as Paris.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite each sentence with not as … as. Keep the same meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The train is faster than the bus.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The bus isn't as fast as the train”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "The train is faster than the bus.",
+    "reponse": "The bus isn't as fast as the train.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite each sentence with not as … as. Keep the same meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My old job was more interesting than this one.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “This job isn't as interesting as my old one”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "My old job was more interesting than this one.",
+    "reponse": "This job isn't as interesting as my old one.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -788,21 +1132,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -812,7 +1156,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-066/",
     "logo": true
    }
   }
@@ -820,8 +1163,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-066/"
 }

@@ -4,7 +4,7 @@
  "numero": 63,
  "titre": "Possessive pronouns (mine, yours…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 467.0,
+ "duree_estimee_s": 627.0,
  "personnages_secondaires": {
   "Nora": "cliente-pied",
   "Franck": "voisin-lunettes-pied",
@@ -291,6 +291,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "These seats aren't theirs.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "No apostrophe.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "These seats aren't theirs.",
+    "note": "No apostrophe."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whose phone is ringing? — It's mine. Sorry!",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Answer with mine.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Whose phone is ringing? — It's mine. Sorry!",
+    "note": "Answer with mine."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whose are these gloves? — They're Karim's.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Answer with 's.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Whose are these gloves? — They're Karim's.",
+    "note": "Answer with 's."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -302,10 +365,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Mine. Fine. Yours. Your.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -324,10 +387,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Hers. Ours. Hours. Theirs. There's.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 4.3,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -346,14 +409,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: It's MINE.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "Possessive pronouns are usually STRESSED, but possessive adjectives are often weak: It's MINE /maɪn/, but it's my bag."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The final -s sounds like a z sound in yours, hers, ours, theirs.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "The final -s sounds like /z/ in yours, hers, ours, theirs."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The final -s sounds like /z/ in yours, hers, ours, theirs."
    }
   },
   {
@@ -477,6 +562,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whose. Whose keys are these?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "whose. Whose keys are these?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whose means used to ask who something belongs to.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "whose means used to ask who something belongs to."
+    }
+   ],
+   "ecran": {
+    "mot": "whose",
+    "exemple": "Whose keys are these?",
+    "sens": "used to ask who something belongs to"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Belong. Does this belong to you?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "belong. Does this belong to you?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Belong means be the property of someone.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "belong means be the property of someone."
+    }
+   ],
+   "ecran": {
+    "mot": "belong",
+    "exemple": "Does this belong to you?",
+    "sens": "be the property of someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Towel. Is this towel yours?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "towel. Is this towel yours?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Towel means a piece of cloth to dry your body.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "towel means a piece of cloth to dry your body."
+    }
+   ],
+   "ecran": {
+    "mot": "towel",
+    "exemple": "Is this towel yours?",
+    "sens": "a piece of cloth to dry your body"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Gloves. Whose gloves are these?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "gloves. Whose gloves are these?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Gloves means things you wear on your hands.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "gloves means things you wear on your hands."
+    }
+   ],
+   "ecran": {
+    "mot": "gloves",
+    "exemple": "Whose gloves are these?",
+    "sens": "things you wear on your hands"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lost property. Ask at the lost property office.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "lost property. Ask at the lost property office."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lost property means things people have lost (US: lost and found).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "lost property means things people have lost (US: lost and found)."
+    }
+   ],
+   "ecran": {
+    "mot": "lost property",
+    "exemple": "Ask at the lost property office.",
+    "sens": "things people have lost (US: lost and found)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -564,6 +769,68 @@
     "juste": "This bag is mine.",
     "pourquoi": "Alone, use the pronoun (mine), not the adjective (my).",
     "aide_fr": "Seul, on utilise le pronom (mine), pas l'adjectif (my)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's mine book.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's my book.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a noun: the adjective (my).",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It's mine book.",
+    "juste": "It's my book.",
+    "pourquoi": "Before a noun: the adjective (my).",
+    "aide_fr": "Devant un nom : l'adjectif possessif (my)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A my friend",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "a my friend"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a friend of mine or one of my friends.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: a friend of mine / one of my friends.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use a friend of mine.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "a my friend",
+    "juste": "a friend of mine / one of my friends",
+    "pourquoi": "Use a friend of mine.",
+    "aide_fr": "« Un de mes amis » = a friend of mine."
    }
   },
   {
@@ -759,6 +1026,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Replace the words in brackets with a possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Replace the words in brackets with a possessive pronoun.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "This is my coat.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "This is [my coat].",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “This is mine”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "This is [my coat].",
+    "reponse": "This is mine.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Replace the words in brackets with a possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is that your car?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "Is that [your car]?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Is that yours?”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Is that [your car]?",
+    "reponse": "Is that yours?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Replace the words in brackets with a possessive pronoun.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The blue house is their house.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "The blue house is [their house].",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The blue house is theirs”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "The blue house is [their house].",
+    "reponse": "The blue house is theirs.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -803,21 +1151,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -827,7 +1175,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-063/",
     "logo": true
    }
   }
@@ -835,8 +1182,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-063/"
 }

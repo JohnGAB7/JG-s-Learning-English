@@ -4,7 +4,7 @@
  "numero": 65,
  "titre": "Both, either, neither",
  "etat": "brouillon-genere",
- "duree_estimee_s": 532.0,
+ "duree_estimee_s": 691.0,
  "personnages_secondaires": {
   "Agent": "responsable-pied",
   "Sophie": "voisine-tresses-pied",
@@ -268,6 +268,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Both of us were tired after the trip.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Of is necessary before us.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "of is necessary before us."
+    }
+   ],
+   "ecran": {
+    "phrase": "Both of us were tired after the trip.",
+    "note": "of is necessary before us."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Do either of you speak Spanish?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "One of you two, any one.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Do either of you speak Spanish?",
+    "note": "One of you two, any one."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Neither of my brothers lives in Douala.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Singular verb (careful English).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Neither of my brothers lives in Douala.",
+    "note": "Singular verb (careful English)."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -279,10 +343,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Th. Think. Bot.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -304,7 +368,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -323,14 +387,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: The.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "neither: /ˈnaɪðə/ or /ˈniːðə/, with the voiced /ð/ of “the”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Nor sounds like “more” with an n; no final r in British English.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "nor /nɔː/ sounds like “more” with an n; no final r in British English."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: More.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "nor /nɔː/ sounds like “more” with an n; no final r in British English."
    }
   },
   {
@@ -454,6 +540,100 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trip. We're planning a trip to Kribi.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "trip. We're planning a trip to Kribi."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trip means a journey to a place and back.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "trip means a journey to a place and back."
+    }
+   ],
+   "ecran": {
+    "mot": "trip",
+    "exemple": "We're planning a trip to Kribi.",
+    "sens": "a journey to a place and back"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Twins. The twins both have curly hair.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "twins. The twins both have curly hair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Twins means two children born at the same time to the same mother.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "twins means two children born at the same time to the same mother."
+    }
+   ],
+   "ecran": {
+    "mot": "twins",
+    "exemple": "The twins both have curly hair.",
+    "sens": "two children born at the same time to the same mother"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't mind. Tea or coffee? — I don't mind.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "I don't mind means it's the same for me.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "I don't mind",
+    "exemple": "Tea or coffee? — I don't mind.",
+    "sens": "it's the same for me"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Way. You can go either way.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "way. You can go either way."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Way means a road or route; a method.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "way means a road or route; a method."
+    }
+   ],
+   "ecran": {
+    "mot": "way",
+    "exemple": "You can go either way.",
+    "sens": "a road or route; a method"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -543,6 +723,66 @@
     "juste": "Neither of them called.",
     "pourquoi": "Neither is already negative: no double negative.",
     "aide_fr": "Neither est déjà négatif : pas de double négation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Neither Léa nor Tom don't drive.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither Léa nor Tom drives.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With neither … nor, the verb stays positive.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Neither Léa nor Tom don't drive.",
+    "juste": "Neither Léa nor Tom drives.",
+    "pourquoi": "With neither … nor, the verb stays positive.",
+    "aide_fr": "Avec neither … nor, le verbe reste affirmatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Both of my brothers don't smoke.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither of my brothers smokes.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For “not one of the two”, use neither.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Both of my brothers don't smoke.",
+    "juste": "Neither of my brothers smokes.",
+    "pourquoi": "For “not one of the two”, use neither.",
+    "aide_fr": "Pour « aucun des deux », on utilise neither."
    }
   },
   {
@@ -742,6 +982,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with of or Ø (nothing). Sometimes both are possible.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Both … them like football.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Both ___ them like football.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither … bike is new.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Ø”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Neither ___ bike is new.",
+    "reponse": "Ø",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Either … my friends can help you.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Either ___ my friends can help you.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -786,21 +1104,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -810,7 +1128,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-065/",
     "logo": true
    }
   }
@@ -818,8 +1135,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-065/"
 }

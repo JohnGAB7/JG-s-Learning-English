@@ -4,7 +4,7 @@
  "numero": 61,
  "titre": "Adverbs of manner (-ly)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 501.0,
+ "duree_estimee_s": 647.0,
  "personnages_secondaires": {
   "Instructor": "voisin-lunettes-pied",
   "Kevin": "serveur-cafe-pied"
@@ -378,6 +378,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You speak English very well!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Good, so well.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "good → well."
+    }
+   ],
+   "ecran": {
+    "phrase": "You speak English very well!",
+    "note": "good → well."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't drive so fast!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fast means adverb too.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "fast = adverb too."
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't drive so fast!",
+    "note": "fast = adverb too."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She works hard, but she hardly sleeps.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Hard ≠ hardly.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "hard ≠ hardly."
+    }
+   ],
+   "ecran": {
+    "phrase": "She works hard, but she hardly sleeps.",
+    "note": "hard ≠ hardly."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -389,10 +455,11 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Careful, so carefully.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "ecrit": "Your turn. Repeat after me: Careful → carefully.",
+     "pause": 4
     }
    ],
    "ecran": {
@@ -411,10 +478,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Full-y.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 2.6,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -436,11 +503,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“-ically”: you often hear only /ɪkli/ at the end: fantastically /fænˈtæstɪkli/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Well”: one vowel sound, as in “bell”, with a clear l at the end.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“well” /wel/: one vowel sound, as in “bell”, with a clear l at the end."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Well. Bell.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“well” /wel/: one vowel sound, as in “bell”, with a clear l at the end."
    }
   },
   {
@@ -564,6 +653,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hard. They work hard every day.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "hard. They work hard every day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hard means with a lot of effort.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "hard means with a lot of effort."
+    }
+   ],
+   "ecran": {
+    "mot": "hard",
+    "exemple": "They work hard every day.",
+    "sens": "with a lot of effort"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Easily. You can easily find the station.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "easily. You can easily find the station."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Easily means with no difficulty.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "easily means with no difficulty."
+    }
+   ],
+   "ecran": {
+    "mot": "easily",
+    "exemple": "You can easily find the station.",
+    "sens": "with no difficulty"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quietly. Please close the door quietly.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "quietly. Please close the door quietly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quietly means making very little noise.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "quietly means making very little noise."
+    }
+   ],
+   "ecran": {
+    "mot": "quietly",
+    "exemple": "Please close the door quietly.",
+    "sens": "making very little noise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Politely. He asked politely.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "politely. He asked politely."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Politely means in a polite, respectful way.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "politely means in a polite, respectful way."
+    }
+   ],
+   "ecran": {
+    "mot": "politely",
+    "exemple": "He asked politely.",
+    "sens": "in a polite, respectful way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Loudly. Don't talk so loudly!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "loudly. Don't talk so loudly!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Loudly means making a lot of noise.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "loudly means making a lot of noise."
+    }
+   ],
+   "ecran": {
+    "mot": "loudly",
+    "exemple": "Don't talk so loudly!",
+    "sens": "making a lot of noise"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -651,6 +860,67 @@
     "juste": "He drives fast.",
     "pourquoi": "Fast is the same as an adjective and an adverb.",
     "aide_fr": "Fast a la même forme en adjectif et en adverbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I work hardly.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I work hard.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hard means with effort; hardly means almost not.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Hard = with effort; hardly = almost not."
+    }
+   ],
+   "ecran": {
+    "faux": "I work hardly.",
+    "juste": "I work hard.",
+    "pourquoi": "Hard = with effort; hardly = almost not.",
+    "aide_fr": "Hard = dur ; hardly = à peine."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You look tiredly.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You look tired.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After look, feel, sound…: adjective.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "You look tiredly.",
+    "juste": "You look tired.",
+    "pourquoi": "After look, feel, sound…: adjective.",
+    "aide_fr": "Après look, feel, sound… : adjectif."
    }
   },
   {
@@ -844,6 +1114,87 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "She's a (quick or quickly) learner.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "She's a (quick / quickly) learner.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “quick”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She's a (quick / quickly) learner.",
+    "reponse": "quick",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She learns (quick or quickly).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "She learns (quick / quickly).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “quickly”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She learns (quick / quickly).",
+    "reponse": "quickly",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This cake tastes (delicious or deliciously).",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "This cake tastes (delicious / deliciously).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “delicious”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This cake tastes (delicious / deliciously).",
+    "reponse": "delicious",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -889,21 +1240,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -913,7 +1264,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-061/",
     "logo": true
    }
   }
@@ -921,8 +1271,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-061/"
 }

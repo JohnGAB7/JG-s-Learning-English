@@ -4,7 +4,7 @@
  "numero": 62,
  "titre": "Verbs + -ing or + to",
  "etat": "brouillon-genere",
- "duree_estimee_s": 524.0,
+ "duree_estimee_s": 692.0,
  "personnages_secondaires": {
   "Maya": "cliente-pied",
   "Zoé": "infirmiere-pied"
@@ -350,6 +350,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He keeps calling me!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Keep means not stop.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "keep = not stop."
+    }
+   ],
+   "ecran": {
+    "phrase": "He keeps calling me!",
+    "note": "keep = not stop."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I miss living near the sea.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Miss plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "miss + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "I miss living near the sea.",
+    "note": "miss + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I love cooking. Or I love to cook.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I love cooking. / I love to cook."
+    },
+    {
+     "qui": "john",
+     "dit": "Both are correct.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I love cooking. / I love to cook.",
+    "note": "Both are correct."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -361,10 +427,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: To. Wanna. Gonna.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -383,10 +449,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: I'd like to. I'd.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.9,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -408,11 +474,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "-ing is /ɪŋ/, with no hard g at the end."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Do you mind?”: stress MIND; the voice goes up at the end. A polite answer: “No, not at all” ( means it's no problem).",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "“Do you mind…?”: stress MIND; the voice goes up at the end. A polite answer: “No, not at all” (= it's no problem)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: No, not at all.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Do you mind…?”: stress MIND; the voice goes up at the end. A polite answer: “No, not at all” (= it's no problem)."
    }
   },
   {
@@ -536,6 +624,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hope. I hope to pass the exam.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hope. I hope to pass the exam."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hope means want something to happen.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "hope means want something to happen."
+    }
+   ],
+   "ecran": {
+    "mot": "hope",
+    "exemple": "I hope to pass the exam.",
+    "sens": "want something to happen"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Manage. I managed to fix my bike.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "manage. I managed to fix my bike."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Manage means succeed in doing something difficult.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "manage means succeed in doing something difficult."
+    }
+   ],
+   "ecran": {
+    "mot": "manage",
+    "exemple": "I managed to fix my bike.",
+    "sens": "succeed in doing something difficult"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Afford. We can't afford to travel this year.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "afford. We can't afford to travel this year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Afford means have enough money for something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "afford means have enough money for something."
+    }
+   ],
+   "ecran": {
+    "mot": "afford",
+    "exemple": "We can't afford to travel this year.",
+    "sens": "have enough money for something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Promise. He promised to help me.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "promise. He promised to help me."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Promise means say that you will certainly do something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "promise means say that you will certainly do something."
+    }
+   ],
+   "ecran": {
+    "mot": "promise",
+    "exemple": "He promised to help me.",
+    "sens": "say that you will certainly do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look forward to. I'm looking forward to the holidays.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "look forward to. I'm looking forward to the holidays."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look forward to means feel happy about something that will happen.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "look forward to means feel happy about something that will happen."
+    }
+   ],
+   "ecran": {
+    "mot": "look forward to",
+    "exemple": "I'm looking forward to the holidays.",
+    "sens": "feel happy about something that will happen"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -626,6 +834,67 @@
     "juste": "She suggested taking a taxi.",
     "pourquoi": "Suggest + -ing.",
     "aide_fr": "Suggest + -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm interested to learn English. (meaning: it interests me)",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm interested in learning English.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a preposition (in): -ing.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'm interested to learn English. (meaning: it interests me)",
+    "juste": "I'm interested in learning English.",
+    "pourquoi": "After a preposition (in): -ing.",
+    "aide_fr": "Après une préposition (in) : -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Before to leave, close the door.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Before leaving, close the door.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Before + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "Before to leave, close the door.",
+    "juste": "Before leaving, close the door.",
+    "pourquoi": "Before + -ing.",
+    "aide_fr": "Before + -ing."
    }
   },
   {
@@ -819,6 +1088,85 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form (-ing or to + verb).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in brackets in the right form (-ing or to plus verb).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Your turn. Put the verb in brackets in the right form (-ing or to + verb)."
+    },
+    {
+     "qui": "john",
+     "dit": "Don't forget … (buy) some bread.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to buy”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Don't forget ___ (buy) some bread.",
+    "reponse": "to buy",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form (-ing or to + verb).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm tired of … (wait).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “waiting”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm tired of ___ (wait).",
+    "reponse": "waiting",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the right form (-ing or to + verb).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's good at … (sing).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “singing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She's good at ___ (sing).",
+    "reponse": "singing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -865,21 +1213,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -889,7 +1237,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-062/",
     "logo": true
    }
   }
@@ -897,8 +1244,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-062/"
 }

@@ -4,7 +4,7 @@
  "numero": 71,
  "titre": "Prepositions of movement",
  "etat": "brouillon-genere",
- "duree_estimee_s": 508.0,
+ "duree_estimee_s": 673.0,
  "personnages_secondaires": {
   "Aïcha": "responsable-pied",
   "Local": "voisin-cles-pied"
@@ -305,6 +305,70 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Put the milk into the fridge.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "To the inside.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Put the milk into the fridge.",
+    "note": "To the inside."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get out of the water now!",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "To the outside.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Get out of the water now!",
+    "note": "To the outside."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We got off the train in Lille.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Public transport, so off.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Public transport → off."
+    }
+   ],
+   "ecran": {
+    "phrase": "We got off the train in Lille.",
+    "note": "Public transport → off."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -319,7 +383,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -338,10 +402,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Think. True.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -363,11 +427,33 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "across /əˈkrɒs/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Towards or ⟦tɔːdz⟧; American English usually says toward.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "towards /təˈwɔːdz/ or /tɔːdz/; American English usually says toward."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "towards /təˈwɔːdz/ or /tɔːdz/; American English usually says toward."
    }
   },
   {
@@ -491,6 +577,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bridge. The bridge is very old.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "bridge. The bridge is very old."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bridge means a structure to go over a river or road.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "bridge means a structure to go over a river or road."
+    }
+   ],
+   "ecran": {
+    "mot": "bridge",
+    "exemple": "The bridge is very old.",
+    "sens": "a structure to go over a river or road"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stairs. She ran up the stairs.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "stairs. She ran up the stairs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stairs means steps from one floor to another.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "stairs means steps from one floor to another."
+    }
+   ],
+   "ecran": {
+    "mot": "stairs",
+    "exemple": "She ran up the stairs.",
+    "sens": "steps from one floor to another"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get off. Get off the bus at the next stop.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "get off. Get off the bus at the next stop."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get off means leave a bus, train, plane or bike.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "get off means leave a bus, train, plane or bike."
+    }
+   ],
+   "ecran": {
+    "mot": "get off",
+    "exemple": "Get off the bus at the next stop.",
+    "sens": "leave a bus, train, plane or bike"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Canal. Bruges has many canals.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "canal. Bruges has many canals."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Canal means a man-made river.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "canal means a man-made river."
+    }
+   ],
+   "ecran": {
+    "mot": "canal",
+    "exemple": "Bruges has many canals.",
+    "sens": "a man-made river"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cross. Cross the road carefully.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cross. Cross the road carefully."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cross means go from one side to the other.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "cross means go from one side to the other."
+    }
+   ],
+   "ecran": {
+    "mot": "cross",
+    "exemple": "Cross the road carefully.",
+    "sens": "go from one side to the other"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -580,6 +786,67 @@
     "juste": "We arrived in Paris at noon.",
     "pourquoi": "arrive in (city) / at (precise place).",
     "aide_fr": "arrive in (ville) / at (lieu précis)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He went out the house.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He went out of the house.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Out of before a noun (in British English).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "He went out the house.",
+    "juste": "He went out of the house.",
+    "pourquoi": "Out of before a noun (in British English).",
+    "aide_fr": "Out of devant un nom (en anglais britannique)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We walked through the street.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We walked across the street. Or We walked along the street.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: We walked across the street. / We walked along the street.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A street is a surface: across (to the other side) or along (following it).",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "faux": "We walked through the street.",
+    "juste": "We walked across the street. / We walked along the street.",
+    "pourquoi": "A street is a surface: across (to the other side) or along (following it).",
+    "aide_fr": "Une rue est une surface : across (traverser) ou along (le long de)."
    }
   },
   {
@@ -777,6 +1044,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with across, through, along, past, over or up.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with across, through, along, past, over or up.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "We walked … the river and watched the boats.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “along”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We walked ___ the river and watched the boats.",
+    "reponse": "along",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with across, through, along, past, over or up.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The train goes … a long tunnel.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “through”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The train goes ___ a long tunnel.",
+    "reponse": "through",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with across, through, along, past, over or up.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't run … the road! Use the bridge.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “across”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Don't run ___ the road! Use the bridge.",
+    "reponse": "across",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -823,21 +1168,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -847,7 +1192,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-071/",
     "logo": true
    }
   }
@@ -855,8 +1199,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-071/"
 }

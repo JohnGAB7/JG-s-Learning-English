@@ -4,7 +4,7 @@
  "numero": 64,
  "titre": "Reflexive pronouns (myself…)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 464.0,
+ "duree_estimee_s": 623.0,
  "personnages_secondaires": {
   "Julien": "voisin-chemise-jaune-pied",
   "Amélie": "serveuse-pied"
@@ -338,6 +338,69 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Please help yourself to some cake.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Take some cake freely.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Please help yourself to some cake.",
+    "note": "Take some cake freely."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Did you make this cake yourself? — Yes, I did!",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Emphasis: you, not a shop.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Did you make this cake yourself? — Yes, I did!",
+    "note": "Emphasis: you, not a shop."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My grandmother still lives by herself.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Alone.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandmother still lives by herself.",
+    "note": "Alone."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -352,7 +415,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -374,7 +437,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -393,14 +456,35 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Ourselves. Yourself.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "“ourselves” /aʊəˈselvz/ or /ɑːˈselvz/; “yourself” /jɔːˈself/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For emphasis (I did it myself), the reflexive pronoun is strongly stressed at the end of the sentence.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "For emphasis (I did it myself), the reflexive pronoun is strongly stressed at the end of the sentence."
    }
   },
   {
@@ -524,6 +608,126 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By yourself. Can you do it by yourself?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "by yourself. Can you do it by yourself?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "By yourself means alone, without help.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "by yourself means alone, without help."
+    }
+   ],
+   "ecran": {
+    "mot": "by yourself",
+    "exemple": "Can you do it by yourself?",
+    "sens": "alone, without help"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Each other. We help each other.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "each other. We help each other."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Each other means one person to the other.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "each other means one person to the other."
+    }
+   ],
+   "ecran": {
+    "mot": "each other",
+    "exemple": "We help each other.",
+    "sens": "one person to the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mirror. She looked at herself in the mirror.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "mirror. She looked at herself in the mirror."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mirror means a glass in which you can see yourself.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "mirror means a glass in which you can see yourself."
+    }
+   ],
+   "ecran": {
+    "mot": "mirror",
+    "exemple": "She looked at herself in the mirror.",
+    "sens": "a glass in which you can see yourself"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Proud. Be proud of yourself!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "proud. Be proud of yourself!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Proud means happy about something good you did.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "proud means happy about something good you did."
+    }
+   ],
+   "ecran": {
+    "mot": "proud",
+    "exemple": "Be proud of yourself!",
+    "sens": "happy about something good you did"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get dressed. I get dressed after breakfast.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "get dressed. I get dressed after breakfast."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get dressed means put your clothes on.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "get dressed means put your clothes on."
+    }
+   ],
+   "ecran": {
+    "mot": "get dressed",
+    "exemple": "I get dressed after breakfast.",
+    "sens": "put your clothes on"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -611,6 +815,67 @@
     "juste": "Relax!",
     "pourquoi": "“Relax” takes no reflexive.",
     "aide_fr": "« Se détendre » = relax."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We enjoyed a lot.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We enjoyed ourselves a lot. Or We had a great time.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: We enjoyed ourselves a lot. / We had a great time.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enjoy needs an object.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "We enjoyed a lot.",
+    "juste": "We enjoyed ourselves a lot. / We had a great time.",
+    "pourquoi": "Enjoy needs an object.",
+    "aide_fr": "Enjoy a besoin d'un complément."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He hurt hisself.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He hurt himself.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The correct form is himself.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "He hurt hisself.",
+    "juste": "He hurt himself.",
+    "pourquoi": "The correct form is himself.",
+    "aide_fr": "La forme correcte est himself."
    }
   },
   {
@@ -801,6 +1066,84 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Complete with a reflexive pronoun or Ø (nothing).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a reflexive pronoun or Ø (nothing).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I get up … at seven every day.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Ø”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I get up ___ at seven every day.",
+    "reponse": "Ø",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a reflexive pronoun or Ø (nothing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be careful! Don't hurt ….",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “yourself”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Be careful! Don't hurt ___.",
+    "reponse": "yourself",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a reflexive pronoun or Ø (nothing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sit down … and relax ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Ø … Ø”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Sit down ___ and relax ___.",
+    "reponse": "Ø … Ø",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -846,21 +1189,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -870,7 +1213,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-064/",
     "logo": true
    }
   }
@@ -878,8 +1220,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  27,
+  32
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-064/"
 }

@@ -4,7 +4,7 @@
  "numero": 67,
  "titre": "Past questions (Did…?)",
  "etat": "brouillon-genere",
- "duree_estimee_s": 472.0,
+ "duree_estimee_s": 629.0,
  "personnages_secondaires": {
   "Grâce": "serveuse-pied",
   "Patrick": "voisin-chemise-jaune-pied"
@@ -293,6 +293,72 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Where did you spend your holidays?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Wh- plus did plus subject plus base form.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Wh- + did + subject + base form."
+    }
+   ],
+   "ecran": {
+    "phrase": "Where did you spend your holidays?",
+    "note": "Wh- + did + subject + base form."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What time did you get up this morning?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "What time plus did.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "What time + did."
+    }
+   ],
+   "ecran": {
+    "phrase": "What time did you get up this morning?",
+    "note": "What time + did."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who did you meet at the party?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Who means the object (the person you met).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Who = the object (the person you met)."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who did you meet at the party?",
+    "note": "Who = the object (the person you met)."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -304,10 +370,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Did you. Didja.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.4,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -326,10 +392,10 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Did he.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
@@ -348,14 +414,36 @@
     },
     {
      "qui": "john",
-     "dit": "Your turn. Repeat after me.",
+     "dit": "Your turn. Repeat after me: Two syllables.",
      "pose": "explique",
-     "duree": 2.1,
-     "pause": 3
+     "duree": 3.0,
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "didn't /ˈdɪdnt/: two syllables, the final t is very light."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Intonation: yes/no questions (Did you?) usually go up at the end ↗; Wh- questions (Where did you?) go down ↘.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "Intonation: yes/no questions (Did you…?) usually go up at the end ↗; Wh- questions (Where did you…?) go down ↘."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Intonation: yes/no questions (Did you…?) usually go up at the end ↗; Wh- questions (Where did you…?) go down ↘."
    }
   },
   {
@@ -479,6 +567,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fall asleep. I fell asleep in front of the TV.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "fall asleep. I fell asleep in front of the TV."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fall asleep means start to sleep.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "fall asleep means start to sleep."
+    }
+   ],
+   "ecran": {
+    "mot": "fall asleep",
+    "exemple": "I fell asleep in front of the TV.",
+    "sens": "start to sleep"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Series. I watched a new series.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "series. I watched a new series."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Series means a TV programme with many episodes.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "series means a TV programme with many episodes."
+    }
+   ],
+   "ecran": {
+    "mot": "series",
+    "exemple": "I watched a new series.",
+    "sens": "a TV programme with many episodes"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lock. Did you lock the door?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "lock. Did you lock the door?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lock means close with a key.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "lock means close with a key."
+    }
+   ],
+   "ecran": {
+    "mot": "lock",
+    "exemple": "Did you lock the door?",
+    "sens": "close with a key"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Miss. Did you miss the bus?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "miss. Did you miss the bus?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Miss means be too late for (a bus, train…).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "miss means be too late for (a bus, train…)."
+    }
+   ],
+   "ecran": {
+    "mot": "miss",
+    "exemple": "Did you miss the bus?",
+    "sens": "be too late for (a bus, train…)"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -567,6 +751,66 @@
     "juste": "Did she like the film?",
     "pourquoi": "did carries the past, not like.",
     "aide_fr": "Le passé est porté par did, pas par like."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't saw him.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't see him.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After didn't: base form.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't saw him.",
+    "juste": "I didn't see him.",
+    "pourquoi": "After didn't: base form.",
+    "aide_fr": "Après didn't : base verbale."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you were tired?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Were you tired?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With be, no did.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Did you were tired?",
+    "juste": "Were you tired?",
+    "pourquoi": "With be, no did.",
+    "aide_fr": "Avec be, pas de did."
    }
   },
   {
@@ -764,6 +1008,85 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Ask the question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Ask the question for the part in CAPITALS.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I went to CASABLANCA.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Where did you go?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "I went to CASABLANCA.",
+    "reponse": "Where did you go?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Ask the question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She arrived AT TEN O'CLOCK.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What time did she arrive? Or When did she arrive?”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “What time did she arrive? / When did she arrive?”."
+    }
+   ],
+   "ecran": {
+    "question": "She arrived AT TEN O'CLOCK.",
+    "reponse": "What time did she arrive? / When did she arrive?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Ask the question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They ate FISH AND RICE.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What did they eat?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "They ate FISH AND RICE.",
+    "reponse": "What did they eat?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -810,21 +1133,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -834,7 +1157,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-067/",
     "logo": true
    }
   }
@@ -842,8 +1164,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-067/"
 }

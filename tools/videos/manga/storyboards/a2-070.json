@@ -4,7 +4,7 @@
  "numero": 70,
  "titre": "So / neither do I",
  "etat": "brouillon-genere",
- "duree_estimee_s": 493.0,
+ "duree_estimee_s": 640.0,
  "personnages_secondaires": {
   "Fatou": "cliente-pied",
   "Gabriel": "voisin-cles-pied"
@@ -309,6 +309,71 @@
    }
   },
   {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I can't find my keys. — Neither can I!",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Modal can.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I can't find my keys. — Neither can I!",
+    "note": "Modal can."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I didn't sleep well. — Neither did I.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past, so did.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Past → did."
+    }
+   ],
+   "ecran": {
+    "phrase": "I didn't sleep well. — Neither did I.",
+    "note": "Past → did."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Paul isn't hungry. — Neither is Marie.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Be, so is.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "be → is."
+    }
+   ],
+   "ecran": {
+    "phrase": "Paul isn't hungry. — Neither is Marie.",
+    "note": "be → is."
+   }
+  },
+  {
    "type": "prononciation",
    "lignes": [
     {
@@ -323,7 +388,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -344,7 +409,7 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
@@ -366,11 +431,32 @@
      "dit": "Your turn. Repeat after me.",
      "pose": "explique",
      "duree": 2.1,
-     "pause": 3
+     "pause": 4
     }
    ],
    "ecran": {
     "conseil": "neither: /ˈnaɪðə/ or /ˈniːðə/; both are correct."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "When you say you are different, stress the auxiliary strongly: Oh, I DON'T. Really? I CAN.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Oh. I DON'T.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "When you say you are different, stress the auxiliary strongly: Oh, I DON'T. Really? I CAN."
    }
   },
   {
@@ -494,6 +580,102 @@
    }
   },
   {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Actually. Actually, I like rain.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "actually. Actually, I like rain."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Actually means in fact (often to correct or surprise).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "actually means in fact (often to correct or surprise)."
+    }
+   ],
+   "ecran": {
+    "mot": "actually",
+    "exemple": "Actually, I like rain.",
+    "sens": "in fact (often to correct or surprise)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can't stand. I can't stand the noise.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "can't stand. I can't stand the noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can't stand means really hate.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "can't stand means really hate."
+    }
+   ],
+   "ecran": {
+    "mot": "can't stand",
+    "exemple": "I can't stand the noise.",
+    "sens": "really hate"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In common. We have a lot in common.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "in common. We have a lot in common."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In common means shared, the same for two people.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "in common means shared, the same for two people."
+    }
+   ],
+   "ecran": {
+    "mot": "in common",
+    "exemple": "We have a lot in common.",
+    "sens": "shared, the same for two people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lost. I'm a bit lost.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "lost. I'm a bit lost."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lost means not knowing where you are or what to do.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "lost means not knowing where you are or what to do."
+    }
+   ],
+   "ecran": {
+    "mot": "lost",
+    "exemple": "I'm a bit lost.",
+    "sens": "not knowing where you are or what to do"
+   }
+  },
+  {
    "type": "erreur",
    "lignes": [
     {
@@ -584,6 +766,67 @@
     "juste": "Me neither. / Neither do I.",
     "pourquoi": "Negative sentence → neither.",
     "aide_fr": "Phrase négative → neither."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I can't swim. — Neither can't I.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither can I.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither is already negative.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I can't swim. — Neither can't I.",
+    "juste": "Neither can I.",
+    "pourquoi": "Neither is already negative.",
+    "aide_fr": "Neither est déjà négatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I went to Kribi. — So went I.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: So did I.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past simple, so did.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Past simple → did."
+    }
+   ],
+   "ecran": {
+    "faux": "I went to Kribi. — So went I.",
+    "juste": "So did I.",
+    "pourquoi": "Past simple → did.",
+    "aide_fr": "Passé simple → did."
    }
   },
   {
@@ -789,6 +1032,85 @@
    }
   },
   {
+   "type": "a-toi",
+   "consigne": "Answer with Neither + auxiliary + I.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with Neither plus auxiliary plus I.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Your turn. Answer with Neither + auxiliary + I."
+    },
+    {
+     "qui": "john",
+     "dit": "I don't eat fish.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither do I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I don't eat fish.",
+    "reponse": "Neither do I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with Neither + auxiliary + I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not ready.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither am I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I'm not ready.",
+    "reponse": "Neither am I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with Neither + auxiliary + I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can't drive.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither can I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I can't drive.",
+    "reponse": "Neither can I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
    "type": "a-retenir",
    "lignes": [
     {
@@ -834,21 +1156,21 @@
    "lignes": [
     {
      "qui": "john",
-     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
      "pose": "explique",
-     "duree": 6.4
-    },
-    {
-     "qui": "marvette",
-     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
-     "pose": "presente",
      "duree": 7.3
     },
     {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
      "qui": "john",
-     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
      "pose": "pouce",
-     "duree": 6.4
+     "duree": 9.4
     },
     {
      "qui": "marvette",
@@ -858,7 +1180,6 @@
     }
    ],
    "ecran": {
-    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-070/",
     "logo": true
    }
   }
@@ -866,8 +1187,8 @@
  "short": [
   0,
   1,
-  18,
-  21
+  26,
+  31
  ],
  "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-070/"
 }
