@@ -81,6 +81,7 @@ Tenues de John (JG, 14/12/2026, 13 h 03) : sweat vert anis (planche d'origine, s
 
 - Tout plan ou document rédigé par un compte est aussi enregistré en Markdown dans `plans/` du dépôt grandir-chaque-jour (les documents Claude d'un compte sont invisibles pour l'autre).
 - Toute décision de JG sur les vidéos est reportée ici, datée, et notée dans `REPRISE.md`.
+- Production en continu (JG, 24/12/2026, 1 h 36) : « fais tout ça… tu peux compléter tous les cours du site et même lancer la production de plusieurs vidéos et les faire en continu ». Les vidéos d'anglais sont produites par lots de plusieurs vidéos à la fois, sans attendre la publication des précédentes (plus de limite de stock pour l'anglais). Le second compte produit l'A2 à partir de A2-046 ; la publication reste au fil « Diffusion ».
 - Publication par le robot (JG, 19/12/2026) : les vidéos produites (longues, Shorts, sous-titres, textes de publication) sont transmises par dépôt au robot de publication d'Actu-Basics : branche de la session dans JohnGAB7/Actu-Basics, dossier `lot/` (`en-<id>.mp4.partNNN` en parts de 90 Mo, `en-<id>-short.mp4`, `.srt`). La coordination se fait sur l'issue #102 de ce dépôt et sur l'issue #88 d'Actu-Basics ; la file du robot (A1 d'abord, une vidéo par jour à 18 h) fait foi pour les dates.
 
 ## 9. Partage du travail entre les deux comptes (JG, 14/12/2026, 11 h 04 ; remplace le partage par niveau de 11 h)
