@@ -1,0 +1,1214 @@
+{
+ "id": "b1-134",
+ "niveau": "B1",
+ "numero": 134,
+ "titre": "Making a polite complaint",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 827.0,
+ "personnages_secondaires": {
+  "Nadia": "cliente-pied",
+  "Receptionist": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A hotel in Kigali. Nadia, on a business trip from Brussels, goes to reception on the evening she arrives.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I want to complain for the service.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Making a polite complaint.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'd like to complain about the service.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Making a polite complaint",
+    "niveau": "B1",
+    "numero": 134
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In English, especially British English, people almost always begin with an apology or a softener, even when they are in the right: Excuse me, I'm sorry to bother you, but… or I'm afraid there's a problem with… or I wonder if you could help me. This is not weakness: it is the normal way to be polite, and it makes the other person more cooperative.",
+     "pose": "presente",
+     "duree": 27.9,
+     "ecrit": "In English, especially British English, people almost always begin with an apology or a softener, even when they are in the right: Excuse me, I'm sorry to bother you, but… / I'm afraid there's a problem with… / I wonder if you could help me. This is not weakness: it is the normal way to be polite, and it makes the other person more cooperative."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I'm sorry to bother you, but…, I'm afraid… (problem), I'm rather disappointed…, I'd like a refund or Could you? Or I'd appreciate it if you could….",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "Look at the board. I'm sorry to bother you, but… · I'm afraid… (problem) · I'm rather disappointed… · I'd like a refund / Could you…? / I'd appreciate it if you could…."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'm sorry to bother you, but… · I'm afraid… (problem) · I'm rather disappointed… · I'd like a refund / Could you…? / I'd appreciate it if you could…",
+    "titre": "Opening the complaint",
+    "aide_fr": "Ouvrir la réclamation"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Excuse me, I'm sorry to bother you, but…. I'm afraid there's a problem with my room. Hello, I'm calling about an order I placed last week. I am writing to complain about the service I received on 3 May. I'm writing regarding order no. 7734.",
+     "pose": "montre",
+     "duree": 19.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Situation",
+     "Opening phrase"
+    ],
+    "lignes": [
+     [
+      "speaking, in a shop or a hotel",
+      "Excuse me, I'm sorry to bother you, but…"
+     ],
+     [
+      "speaking, neutral tone",
+      "I'm afraid there's a problem with my room."
+     ],
+     [
+      "on the phone",
+      "Hello, I'm calling about an order I placed last week."
+     ],
+     [
+      "formal email",
+      "I am writing to complain about the service I received on 3 May."
+     ],
+     [
+      "neutral email",
+      "I'm writing regarding order no. 7734."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A good complaint is factual: date, reference number, what was promised and what really happened. Use the past simple for dated facts (I ordered a laptop on 2 March), the present perfect for the situation now (It still hasn't arrived or I've called three times), and still or yet for waiting (It hasn't arrived yet, It still doesn't work).",
+     "pose": "explique",
+     "duree": 25.3,
+     "ecrit": "A good complaint is factual: date, reference number, what was promised and what really happened. Use the past simple for dated facts (I ordered a laptop on 2 March), the present perfect for the situation now (It still hasn't arrived / I've called three times), and still / yet for waiting (It hasn't arrived yet, It still doesn't work)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To describe a fault: doesn't work or isn't working, is broken, is damaged (hurt during delivery), is faulty (doesn't work correctly from the start), is missing, the wrong size or colour or item. To compare with the promise: The website said…, but… or I was told that…, but…",
+     "pose": "explique",
+     "duree": 20.6,
+     "ecrit": "To describe a fault: doesn't work / isn't working, is broken, is damaged (hurt during delivery), is faulty (doesn't work correctly from the start), is missing, the wrong size / colour / item. To compare with the promise: The website said…, but… / I was told that…, but…"
+    }
+   ],
+   "ecran": {
+    "titre": "Describing the problem precisely",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English prefers understatement to attack. Instead of “This is unacceptable! You are incompetent!”, people say: I'm rather disappointed with… or I'm not very happy with… or This isn't really what I expected. Or I'm sure you'll understand that this is quite frustrating. The calmer the words, the more effective they are.",
+     "pose": "explique",
+     "duree": 21.9,
+     "ecrit": "English prefers understatement to attack. Instead of “This is unacceptable! You are incompetent!”, people say: I'm rather disappointed with… / I'm not very happy with… / This isn't really what I expected. / I'm sure you'll understand that this is quite frustrating. The calmer the words, the more effective they are."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Criticise the situation, not the person: The service was very slow, rather than You were very slow. The passive helps you stay neutral: The wrong item was sent (instead of You sent the wrong item).",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Expressing dissatisfaction calmly",
+    "tableau": {
+     "entetes": [
+      "Too direct",
+      "Polite and firm"
+     ],
+     "lignes": [
+      [
+       "This is terrible!",
+       "I'm rather disappointed with the quality."
+      ],
+      [
+       "You sent the wrong thing.",
+       "I'm afraid the wrong item was sent."
+      ],
+      [
+       "You never answer!",
+       "I haven't received a reply yet."
+      ],
+      [
+       "I want my money back now.",
+       "I'd like a full refund, please."
+      ],
+      [
+       "Your hotel is dirty.",
+       "The room wasn't as clean as I expected."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say clearly what you want: a refund (your money back), a replacement (a new product), an exchange, a repair, a discount, compensation (money for a problem; uncountable), an apology.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Polite structures: I'd like a refund, please. Or Could you send me a replacement? Or Would it be possible to change rooms? Or I'd appreciate it if you could… (very polite, written). To end an email: I look forward to hearing from you or to your reply (formal; plus -ing or a noun).",
+     "pose": "explique",
+     "duree": 22.7,
+     "ecrit": "Polite structures: I'd like a refund, please. / Could you send me a replacement? / Would it be possible to change rooms? / I'd appreciate it if you could… (very polite, written). To end an email: I look forward to hearing from you / to your reply (formal; + -ing or a noun)."
+    }
+   ],
+   "ecran": {
+    "titre": "Asking for a solution",
+    "tableau": {
+     "entetes": [
+      "Structure",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "I'd like + noun",
+       "I'd like a full refund."
+      ],
+      [
+       "Could you + base verb?",
+       "Could you replace it, please?"
+      ],
+      [
+       "Would it be possible to + base verb?",
+       "Would it be possible to change rooms?"
+      ],
+      [
+       "I'd appreciate it if you could + base verb",
+       "I'd appreciate it if you could look into this."
+      ],
+      [
+       "I'd be grateful if you could + base verb",
+       "I'd be grateful if you could reply by Friday."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When you receive the complaint: I'm very sorry to hear that. Or I do apologise for the inconvenience. Or Let me look into it. Or I'll sort it out right away. Or We'll send you a replacement free of charge.",
+     "pose": "explique",
+     "duree": 17.1,
+     "ecrit": "When you receive the complaint: I'm very sorry to hear that. / I do apologise for the inconvenience. / Let me look into it. / I'll sort it out right away. / We'll send you a replacement free of charge."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To accept the solution: That would be great, thank you. Or That's fine. To insist politely if it is not enough: I appreciate that, but I'd really prefer a refund. Or I understand, but that doesn't really solve the problem.",
+     "pose": "explique",
+     "duree": 17.1,
+     "ecrit": "To accept the solution: That would be great, thank you. / That's fine. To insist politely if it is not enough: I appreciate that, but I'd really prefer a refund. / I understand, but that doesn't really solve the problem."
+    }
+   ],
+   "ecran": {
+    "titre": "Answering a complaint",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Excuse me, I'm sorry to bother you, but I think there's a mistake on the bill.",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A soft opening before the problem.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Excuse me, I'm sorry to bother you, but I think there's a mistake on the bill.",
+    "note": "A soft opening before the problem."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I am writing to complain about the delay in the delivery of my order.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Formal first line of an email.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I am writing to complain about the delay in the delivery of my order.",
+    "note": "Formal first line of an email."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I ordered a pair of shoes on 10 April, but I received the wrong size.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dated past facts: past simple.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I ordered a pair of shoes on 10 April, but I received the wrong size.",
+    "note": "Dated past facts: past simple."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've contacted customer service twice, but nobody has replied.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Result up to now: present perfect.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I've contacted customer service twice, but nobody has replied.",
+    "note": "Result up to now: present perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The heating in my room still isn't working.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Still: the problem continues.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The heating in my room still isn't working.",
+    "note": "Still: the problem continues."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I was told the repair would take a week, but it's been a month.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "I was told…: what was promised.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I was told the repair would take a week, but it's been a month.",
+    "note": "I was told…: what was promised."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tone is everything in a complaint: a calm voice, a moderate speed and falling intonation at the end of statements (I'd like a refund ↘). A voice that rises too much sounds aggressive or nervous.",
+     "pose": "ecoute",
+     "duree": 15.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A calm voice. A moderate speed.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Tone is everything in a complaint: a calm voice, a moderate speed and falling intonation at the end of statements (I'd like a refund ↘). A voice that rises too much sounds aggressive or nervous."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'd like links together: ⟦aɪd laɪk⟧; the d is light but must be heard, or people hear “I like”.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "I'd like links together: /aɪd laɪk/; the d is light but must be heard, or people hear “I like”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I like.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "I'd like links together: /aɪd laɪk/; the d is light but must be heard, or people hear “I like”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Refund: noun (stress at the start), verb (stress at the end).",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "refund: noun /ˈriːfʌnd/ (stress at the start), verb /rɪˈfʌnd/ (stress at the end)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Noun. Verb.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "refund: noun /ˈriːfʌnd/ (stress at the start), verb /rɪˈfʌnd/ (stress at the end)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “I do apologise”, do is stressed to show the apology is sincere.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "In “I do apologise”, do is stressed /aɪ ˈduː əˈpɒlədʒaɪz/ to show the apology is sincere."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I do apologise.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “I do apologise”, do is stressed /aɪ ˈduː əˈpɒlədʒaɪz/ to show the apology is sincere."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Complain. I'd like to complain about the noise.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "complain. I'd like to complain about the noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Complain means to say that you are not happy about something.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "complain means to say that you are not happy about something."
+    }
+   ],
+   "ecran": {
+    "mot": "complain",
+    "exemple": "I'd like to complain about the noise.",
+    "sens": "to say that you are not happy about something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Complaint. We received your complaint on Monday.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "complaint. We received your complaint on Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Complaint means a statement that something is wrong.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "complaint means a statement that something is wrong."
+    }
+   ],
+   "ecran": {
+    "mot": "complaint",
+    "exemple": "We received your complaint on Monday.",
+    "sens": "a statement that something is wrong"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Refund. Can I get a refund?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "refund. Can I get a refund?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Refund means money that is given back to you; to give money back.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "refund means money that is given back to you; to give money back."
+    }
+   ],
+   "ecran": {
+    "mot": "refund",
+    "exemple": "Can I get a refund?",
+    "sens": "money that is given back to you; to give money back"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Replacement. They sent me a replacement the next day.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "replacement. They sent me a replacement the next day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Replacement means a new thing that takes the place of a broken one.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "replacement means a new thing that takes the place of a broken one."
+    }
+   ],
+   "ecran": {
+    "mot": "replacement",
+    "exemple": "They sent me a replacement the next day.",
+    "sens": "a new thing that takes the place of a broken one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Faulty. The charger was faulty.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "faulty. The charger was faulty."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Faulty means not working correctly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "faulty means not working correctly."
+    }
+   ],
+   "ecran": {
+    "mot": "faulty",
+    "exemple": "The charger was faulty.",
+    "sens": "not working correctly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Damaged. The box arrived damaged.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "damaged. The box arrived damaged."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Damaged means harmed or broken.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "damaged means harmed or broken."
+    }
+   ],
+   "ecran": {
+    "mot": "damaged",
+    "exemple": "The box arrived damaged.",
+    "sens": "harmed or broken"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Receipt. Have you got the receipt?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "receipt. Have you got the receipt?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Receipt means a piece of paper that proves you paid.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "receipt means a piece of paper that proves you paid."
+    }
+   ],
+   "ecran": {
+    "mot": "receipt",
+    "exemple": "Have you got the receipt?",
+    "sens": "a piece of paper that proves you paid"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Inconvenience. Sorry for the inconvenience.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "inconvenience. Sorry for the inconvenience."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inconvenience means a small problem or trouble.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "inconvenience means a small problem or trouble."
+    }
+   ],
+   "ecran": {
+    "mot": "inconvenience",
+    "exemple": "Sorry for the inconvenience.",
+    "sens": "a small problem or trouble"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Disappointed. I was disappointed with the meal.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "disappointed. I was disappointed with the meal."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disappointed means unhappy because something was not as good as expected.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "disappointed means unhappy because something was not as good as expected."
+    }
+   ],
+   "ecran": {
+    "mot": "disappointed",
+    "exemple": "I was disappointed with the meal.",
+    "sens": "unhappy because something was not as good as expected"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look into. We'll look into the problem.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "look into. We'll look into the problem."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Look into means to examine a problem to find a solution.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "look into means to examine a problem to find a solution."
+    }
+   ],
+   "ecran": {
+    "mot": "look into",
+    "exemple": "We'll look into the problem.",
+    "sens": "to examine a problem to find a solution"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want to complain for the service.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like to complain about the service.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Complain about (the topic); complain to (the person). Want sounds too direct.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "I want to complain for the service.",
+    "juste": "I'd like to complain about the service.",
+    "pourquoi": "Complain about (the topic); complain to (the person). Want sounds too direct.",
+    "aide_fr": "Complain about (le sujet) ; complain to (la personne). Want est trop direct."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm disappointed of the product.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm disappointed with the product.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disappointed with or by (a thing), in (a person).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Disappointed with / by (a thing), in (a person)."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm disappointed of the product.",
+    "juste": "I'm disappointed with the product.",
+    "pourquoi": "Disappointed with / by (a thing), in (a person).",
+    "aide_fr": "Disappointed with / by (une chose), in (une personne)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I ordered it since two weeks.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I ordered it two weeks ago. Or I've been waiting for two weeks.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: I ordered it two weeks ago. / I've been waiting for two weeks.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ago with the past simple; for plus present perfect for a period that continues.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Ago with the past simple; for + present perfect for a period that continues."
+    }
+   ],
+   "ecran": {
+    "faux": "I ordered it since two weeks.",
+    "juste": "I ordered it two weeks ago. / I've been waiting for two weeks.",
+    "pourquoi": "Ago with the past simple; for + present perfect for a period that continues.",
+    "aide_fr": "Ago avec le past simple ; for + present perfect pour une durée qui continue."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It doesn't arrive yet.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It hasn't arrived yet.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yet plus present perfect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Yet + present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "It doesn't arrive yet.",
+    "juste": "It hasn't arrived yet.",
+    "pourquoi": "Yet + present perfect.",
+    "aide_fr": "Yet + present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I would like to be reimbursed of my money.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like a refund. Or I'd like my money back.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I'd like a refund. / I'd like my money back.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The natural word is refund; reimburse is mainly for expenses.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I would like to be reimbursed of my money.",
+    "juste": "I'd like a refund. / I'd like my money back.",
+    "pourquoi": "The natural word is refund; reimburse is mainly for expenses.",
+    "aide_fr": "Le mot naturel est refund ; « reimburse » s'emploie surtout pour des frais."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A hotel in Kigali. Nadia, on a business trip from Brussels, goes to reception on the evening she arrives.",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Receptionist": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Nadia",
+     "dit": "Good evening. I'm sorry to bother you, but there's a problem with my room.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Polite opening."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I'm sorry to hear that. What seems to be the problem?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A standard, friendly reply."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "The air conditioning isn't working, and I booked a room with a desk, but there isn't one.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "Facts: what's wrong and what was booked."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I do apologise. I can send a technician to look at the air conditioning.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Emphatic do + an offer."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "I appreciate that, but I have to work tonight. Would it be possible to change rooms?",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Insisting politely and asking for a solution."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Of course. We have a room with a desk on the fourth floor. I'll move you there right away.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "Will for an immediate decision."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "That would be great, thank you.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Accepting the solution."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "And breakfast will be free tomorrow, to make up for the inconvenience.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Make up for: compensate."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Receptionist": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Good evening. I'm sorry to bother you, but there's a problem with my room.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I'm sorry to hear that. What seems to be the problem?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Nadia",
+     "dit": "The air conditioning isn't working, and I booked a room with a desk, but there isn't one.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I do apologise. I can send a technician to look at the air conditioning.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is polite (P) or too direct (D).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say if the sentence is polite (P) or too direct (D).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I want my money back now!",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “D”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I want my money back now!",
+    "reponse": "D",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is polite (P) or too direct (D).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm afraid the wrong item was sent.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm afraid the wrong item was sent.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is polite (P) or too direct (D).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would it be possible to change rooms?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Would it be possible to change rooms?",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with about, with, for, yet, still or ago.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with about, with, for, yet, still or ago.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I'm writing to complain … the delay.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “about”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm writing to complain ___ the delay.",
+    "reponse": "about",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with about, with, for, yet, still or ago.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm rather disappointed … the quality.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “with”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm rather disappointed ___ the quality.",
+    "reponse": "with",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with about, with, for, yet, still or ago.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I ordered the book three weeks ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ago”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ordered the book three weeks ___.",
+    "reponse": "ago",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Open with a softener: I'm sorry to bother you, but… or I'm afraid… or I'm writing to complain about…",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Open with a softener: I'm sorry to bother you, but… / I'm afraid… / I'm writing to complain about…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be factual: past simple for dated facts, present perfect plus still or yet for the situation now.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Be factual: past simple for dated facts, present perfect + still / yet for the situation now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Criticise the situation, not the person; the passive helps (The wrong item was sent).",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask: I'd like a refund or a replacement, Could you?, Would it be possible to?, I'd appreciate it if you could…",
+     "pose": "presente",
+     "duree": 10.3,
+     "ecrit": "Ask: I'd like a refund / a replacement · Could you…? · Would it be possible to…? · I'd appreciate it if you could…"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Open with a softener: I'm sorry to bother you, but… / I'm afraid… / I'm writing to complain about…",
+     "Be factual: past simple for dated facts, present perfect + still / yet for the situation now.",
+     "Criticise the situation, not the person; the passive helps (The wrong item was sent).",
+     "Ask: I'd like a refund / a replacement · Could you…? · Would it be possible to…? · I'd appreciate it if you could…"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-134/"
+}

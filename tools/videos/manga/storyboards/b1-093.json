@@ -1,0 +1,1153 @@
+{
+ "id": "b1-093",
+ "niveau": "B1",
+ "numero": 93,
+ "titre": "The past perfect",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 712.0,
+ "personnages_secondaires": {
+  "Malik": "serveur-cafe-pied",
+  "Sophie": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Lyon, Monday morning. Sophie tells her colleague Malik about her disappointing weekend in Geneva.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "When I arrived, the train left already.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The past perfect.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: When I arrived, the train had already left.",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "The past perfect",
+    "niveau": "B1",
+    "numero": 93
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We make the past perfect with had (the same for every subject) and the past participle: I had finished, she had left, they had gone.",
+     "pose": "presente",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Had plus past participle (When I arrived, the train had left.).",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "Look at the board. had + past participle (When I arrived, the train had left.)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "had + past participle (When I arrived, the train had left.)",
+    "titre": "Form: had + past participle",
+    "aide_fr": "La forme : had + participe passé"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The film had started when we arrived. I hadn't eaten all day. Had you met him before? Where had she put the keys? Had they left? – Yes, they had.",
+     "pose": "montre",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Structure",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Affirmative",
+      "subject + had + participle",
+      "The film had started when we arrived."
+     ],
+     [
+      "Negative",
+      "subject + hadn't + participle",
+      "I hadn't eaten all day."
+     ],
+     [
+      "Question",
+      "Had + subject + participle?",
+      "Had you met him before?"
+     ],
+     [
+      "Wh- question",
+      "Wh- + had + subject + participle?",
+      "Where had she put the keys?"
+     ],
+     [
+      "Short answer",
+      "Yes, subject + had. / No, subject + hadn't.",
+      "Had they left? – Yes, they had."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When we tell a story in the past simple, we use the past perfect to go back to an even earlier action. Imagine a timeline: action 1 (past perfect), so action 2 (past simple), so now.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "When we tell a story in the past simple, we use the past perfect to go back to an even earlier action. Imagine a timeline: action 1 (past perfect) → action 2 (past simple) → now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare: “When I arrived, the train left” means the train left at the moment I arrived (or just after). “When I arrived, the train had left” means the train was already gone; I missed it.",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "Compare: “When I arrived, the train left” = the train left at the moment I arrived (or just after). “When I arrived, the train had left” = the train was already gone; I missed it."
+    }
+   ],
+   "ecran": {
+    "titre": "Main use: the earlier action",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some words often go with the past perfect because they show that something came earlier: already, just, never… before, by the time, by plus date, until, after, before, when, because.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Some words often go with the past perfect because they show that something came earlier: already, just, never… before, by the time, by + date, until, after, before, when, because."
+    },
+    {
+     "qui": "marvette",
+     "dit": "By the time is very typical: “By the time the police arrived, the thieves had escaped.”",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Signal words",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "Example",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "already",
+       "The guests had already left.",
+       "before that moment"
+      ],
+      [
+       "just",
+       "I had just sat down when the phone rang.",
+       "a very short time before"
+      ],
+      [
+       "never … before",
+       "I had never seen snow before that trip.",
+       "not at any time before"
+      ],
+      [
+       "by the time",
+       "By the time I woke up, she had gone.",
+       "when (something had already happened)"
+      ],
+      [
+       "by + time",
+       "By 2010, he had written five novels.",
+       "not later than that time"
+      ],
+      [
+       "after",
+       "After she had finished, she went out.",
+       "following the end of"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If we tell actions in the order they happened, the past simple is enough: “I opened the door, switched on the light and sat down.”",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "With after and before, the order is already clear, so the past perfect is possible but not necessary: “After she finished or had finished, she went out.” The past perfect stresses that the first action was completely finished.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "With after and before, the order is already clear, so the past perfect is possible but not necessary: “After she finished / had finished, she went out.” The past perfect stresses that the first action was completely finished."
+    }
+   ],
+   "ecran": {
+    "titre": "When the past simple is enough",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We also use the past perfect when we report words or thoughts in the past: “She said she had lost her phone” (her words: “I've lost or I lost my phone”). Lessons 104 and 105 go further.",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "We also use the past perfect when we report words or thoughts in the past: “She said she had lost her phone” (her words: “I've lost / I lost my phone”). Lessons 104 and 105 go further."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The past perfect continuous (had been plus -ing) shows that an activity continued up to a moment in the past, just as the present perfect continuous does up to now: “We had been waiting for two hours when the bus finally arrived.” It can also explain past signs: “Her eyes were red: she had been crying.”",
+     "pose": "explique",
+     "duree": 24.0,
+     "ecrit": "The past perfect continuous (had been + -ing) shows that an activity continued up to a moment in the past, just as the present perfect continuous does up to now: “We had been waiting for two hours when the bus finally arrived.” It can also explain past signs: “Her eyes were red: she had been crying.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Reported speech and the past perfect continuous",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When we got to the cinema, the film had already started.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "The film started first, then we arrived.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "When we got to the cinema, the film had already started.",
+    "note": "The film started first, then we arrived."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She was nervous because she had never flown before.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "No experience before that moment.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "She was nervous because she had never flown before.",
+    "note": "No experience before that moment."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I recognised him because I had seen his photo.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Seeing the photo came first.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I recognised him because I had seen his photo.",
+    "note": "Seeing the photo came first."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They had sold the house by the time we called.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The sale happened before the call.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "They had sold the house by the time we called.",
+    "note": "The sale happened before the call."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I got up, had a shower and left.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Chronological order: past simple only.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I got up, had a shower and left.",
+    "note": "Chronological order: past simple only."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Before I left, I checked the windows.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Before makes the order clear: past simple is fine.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Before I left, I checked the windows.",
+    "note": "Before makes the order clear: past simple is fine."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Had is weak in the middle of a sentence: ⟦həd⟧ or ⟦əd⟧, and often contracted to 'd: “she'd gone”.",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "Had is weak in the middle of a sentence: /həd/ or /əd/, and often contracted to 'd /d/: “she'd gone” /ʃiːd ɡɒn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: She'd gone.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Had is weak in the middle of a sentence: /həd/ or /əd/, and often contracted to 'd /d/: “she'd gone” /ʃiːd ɡɒn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The links to the next word: “I'd already”.",
+     "pose": "ecoute",
+     "duree": 11.1,
+     "ecrit": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The /d/ links to the next word: “I'd already” /aɪd ɔːlˈredi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I left. I'd left. I'd already.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The 'd is very light: listen to the difference between “I left” and “I'd left”. The /d/ links to the next word: “I'd already” /aɪd ɔːlˈredi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hadn't is always stressed: “I HADN'T seen it.”",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "hadn't /ˈhædnt/ is always stressed: “I HADN'T seen it.”"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I HADN'T seen it.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "hadn't /ˈhædnt/ is always stressed: “I HADN'T seen it.”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say by the time as one block, with the stress on time.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "Say by the time as one block /baɪ ðə ˈtaɪm/, with the stress on time."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Say by the time as one block /baɪ ðə ˈtaɪm/, with the stress on time."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By the time. By the time I arrived, everyone had left.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "by the time. By the time I arrived, everyone had left."
+    },
+    {
+     "qui": "marvette",
+     "dit": "By the time means when, at the moment that (something had already happened).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "by the time means when, at the moment that (something had already happened)."
+    }
+   ],
+   "ecran": {
+    "mot": "by the time",
+    "exemple": "By the time I arrived, everyone had left.",
+    "sens": "when, at the moment that (something had already happened)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Realise. I realised I had left my passport at home.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "realise. I realised I had left my passport at home."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Realise means to suddenly understand or notice (US: realize).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "realise means to suddenly understand or notice (US: realize)."
+    }
+   ],
+   "ecran": {
+    "mot": "realise",
+    "exemple": "I realised I had left my passport at home.",
+    "sens": "to suddenly understand or notice (US: realize)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Previously. She had previously worked in Dakar.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "previously. She had previously worked in Dakar."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Previously means before the time you are talking about.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "previously means before the time you are talking about."
+    }
+   ],
+   "ecran": {
+    "mot": "previously",
+    "exemple": "She had previously worked in Dakar.",
+    "sens": "before the time you are talking about"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Miss. We missed the bus because we had overslept.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "miss. We missed the bus because we had overslept."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Miss means to be too late for a bus, train, etc.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "miss means to be too late for a bus, train, etc.."
+    }
+   ],
+   "ecran": {
+    "mot": "miss",
+    "exemple": "We missed the bus because we had overslept.",
+    "sens": "to be too late for a bus, train, etc."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Oversleep. I had overslept, so I was late.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "oversleep. I had overslept, so I was late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Oversleep means to sleep longer than you planned.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "oversleep means to sleep longer than you planned."
+    }
+   ],
+   "ecran": {
+    "mot": "oversleep",
+    "exemple": "I had overslept, so I was late.",
+    "sens": "to sleep longer than you planned"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Timetable. They had changed the timetable.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "timetable. They had changed the timetable."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Timetable means a list of times when buses, trains or classes happen (US: schedule).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "timetable means a list of times when buses, trains or classes happen (US: schedule)."
+    }
+   ],
+   "ecran": {
+    "mot": "timetable",
+    "exemple": "They had changed the timetable.",
+    "sens": "a list of times when buses, trains or classes happen (US: schedule)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Discover. The police discovered that he had lied.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "discover. The police discovered that he had lied."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Discover means to find out something you didn't know.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "discover means to find out something you didn't know."
+    }
+   ],
+   "ecran": {
+    "mot": "discover",
+    "exemple": "The police discovered that he had lied.",
+    "sens": "to find out something you didn't know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Turn out. It turned out that she had already paid.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "turn out. It turned out that she had already paid."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Turn out means to be found to be true in the end.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "turn out means to be found to be true in the end."
+    }
+   ],
+   "ecran": {
+    "mot": "turn out",
+    "exemple": "It turned out that she had already paid.",
+    "sens": "to be found to be true in the end"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I arrived, the train left already.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I arrived, the train had already left.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The earlier action (the train leaving) takes the past perfect.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "When I arrived, the train left already.",
+    "juste": "When I arrived, the train had already left.",
+    "pourquoi": "The earlier action (the train leaving) takes the past perfect.",
+    "aide_fr": "L'action plus ancienne (le départ du train) se met au past perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I had visited Paris in 2015.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I visited Paris in 2015.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A single dated fact is past simple; the past perfect needs another past reference point.",
+     "pose": "presente",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "faux": "I had visited Paris in 2015.",
+    "juste": "I visited Paris in 2015.",
+    "pourquoi": "A single dated fact is past simple; the past perfect needs another past reference point.",
+    "aide_fr": "Un fait daté isolé est au prétérit ; le past perfect exige un autre moment passé de référence."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She had went home.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She had gone home.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After had, use the participle (gone), not the past simple.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "She had went home.",
+    "juste": "She had gone home.",
+    "pourquoi": "After had, use the participle (gone), not the past simple.",
+    "aide_fr": "Après had, le participe passé (gone), pas le prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't know him because I never met him before.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't know him because I had never met him before.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Experience before a past moment: had never plus participle.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Experience before a past moment: had never + participle."
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't know him because I never met him before.",
+    "juste": "I didn't know him because I had never met him before.",
+    "pourquoi": "Experience before a past moment: had never + participle.",
+    "aide_fr": "Expérience avant un moment passé : had never + participe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "By the time we arrived, they finished dinner.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: By the time we arrived, they had finished dinner.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "By the time plus the earlier action in the past perfect.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "By the time + the earlier action in the past perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "By the time we arrived, they finished dinner.",
+    "juste": "By the time we arrived, they had finished dinner.",
+    "pourquoi": "By the time + the earlier action in the past perfect.",
+    "aide_fr": "By the time + action plus ancienne au past perfect."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Lyon, Monday morning. Sophie tells her colleague Malik about her disappointing weekend in Geneva.",
+   "personnages": {
+    "Malik": "serveur-cafe-pied",
+    "Sophie": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Malik",
+     "dit": "So, how was Geneva?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A simple past question."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "A disaster! When we got to the station, our train had already left.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "The train left before they arrived."
+    },
+    {
+     "qui": "Malik",
+     "dit": "Oh no! Hadn't you checked the time?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Negative question in the past perfect."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "We had, but the company had changed the timetable and nobody had told us.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Short answer “We had”, then two earlier actions."
+    },
+    {
+     "qui": "Malik",
+     "dit": "So what did you do?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Back to the main story: past simple."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "We took the next one. By the time we arrived, the museum had closed.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "By the time + past perfect."
+    },
+    {
+     "qui": "Malik",
+     "dit": "What a shame. Had you been to Geneva before?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Experience before that weekend."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "No, never. But the lake was beautiful, so it wasn't all bad.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "It wasn't all bad = there were good things too."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Malik": "serveur-cafe-pied",
+    "Sophie": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Malik",
+     "dit": "So, how was Geneva?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Sophie",
+     "dit": "A disaster! When we got to the station, our train had already left.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Malik",
+     "dit": "Oh no! Hadn't you checked the time?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Sophie",
+     "dit": "We had, but the company had changed the timetable and nobody had told us.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the action that happened first.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the action that happened first.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "When I got home, my sister had cooked dinner.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “My sister cooked dinner”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "When I got home, my sister had cooked dinner.",
+    "reponse": "My sister cooked dinner.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the action that happened first.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He had left before I called him.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “He left”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "He had left before I called him.",
+    "reponse": "He left.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the action that happened first.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The shop had closed when we arrived.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The shop closed”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The shop had closed when we arrived.",
+    "reponse": "The shop closed.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the past perfect.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in brackets in the past perfect.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "When we arrived, the concert … (start).",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had started”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "When we arrived, the concert ___ (start).",
+    "reponse": "had started",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the past perfect.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was hungry because I … (not or eat) all day.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "I was hungry because I … (not / eat) all day.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “hadn't eaten”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I was hungry because I ___ (not / eat) all day.",
+    "reponse": "hadn't eaten",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets in the past perfect.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… you … (meet) her before the party?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Had … met”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ you ___ (meet) her before the party?",
+    "reponse": "Had … met",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Form: had plus past participle, the same for every subject; contraction 'd.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Form: had + past participle, the same for every subject; contraction 'd."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use: the earlier of two past actions (the “past of the past”).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Signals: already, just, never… before, by the time, by plus time, after, before.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Signals: already, just, never… before, by the time, by + time, after, before."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No past perfect for a single dated fact or a story told in order: use the past simple.",
+     "pose": "presente",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Form: had + past participle, the same for every subject; contraction 'd.",
+     "Use: the earlier of two past actions (the “past of the past”).",
+     "Signals: already, just, never… before, by the time, by + time, after, before.",
+     "No past perfect for a single dated fact or a story told in order: use the past simple."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  25,
+  30
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-093/"
+}

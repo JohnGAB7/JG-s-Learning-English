@@ -1,0 +1,1234 @@
+{
+ "id": "b1-118",
+ "niveau": "B1",
+ "numero": 118,
+ "titre": "Although, however, despite",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 675.0,
+ "personnages_secondaires": {
+  "Sandrine": "cliente-pied",
+  "Didier": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two friends, Didier and Sandrine, talk in Liège about Didier's new job.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Despite of the rain, we went out.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Although, however, despite.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Despite the rain, we went out. Or In spite of the rain, we went out.",
+     "pose": "pouce",
+     "duree": 11.1,
+     "ecrit": "By the end of this video, you can say it right: Despite the rain, we went out. / In spite of the rain, we went out."
+    }
+   ],
+   "ecran": {
+    "titre": "Although, however, despite",
+    "niveau": "B1",
+    "numero": 118
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "All these words express contrast: the second idea is surprising or unexpected compared with the first. The difference is grammatical: what comes after the word.",
+     "pose": "presente",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Although or even though plus subject plus verb, despite or in spite of plus noun or -ing, Sentence 1. However, sentence 2.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. although / even though + subject + verb · despite / in spite of + noun / -ing · Sentence 1. However, sentence 2."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "although / even though + subject + verb · despite / in spite of + noun / -ing · Sentence 1. However, sentence 2.",
+    "titre": "Overview",
+    "aide_fr": "Vue d'ensemble"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neutral. Neutral. Neutral. Neutral or a bit formal. Neutral or written.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "neutral. neutral. neutral. neutral / a bit formal. neutral / written."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Followed by",
+     "Example",
+     "Register"
+    ],
+    "lignes": [
+     [
+      "but",
+      "a clause (in the middle)",
+      "It was raining, but we went out.",
+      "neutral"
+     ],
+     [
+      "although / though",
+      "subject + verb",
+      "Although it was raining, we went out.",
+      "neutral"
+     ],
+     [
+      "even though",
+      "subject + verb (stronger)",
+      "Even though it was raining, we went out.",
+      "neutral"
+     ],
+     [
+      "despite / in spite of",
+      "noun or verb-ing",
+      "Despite the rain, we went out.",
+      "neutral / a bit formal"
+     ],
+     [
+      "however",
+      "a new sentence",
+      "It was raining. However, we went out.",
+      "neutral / written"
+     ],
+     [
+      "nevertheless",
+      "a new sentence",
+      "It was raining. Nevertheless, we went out.",
+      "formal"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These conjunctions introduce a full clause (subject plus verb). They can go at the start of the sentence (followed by a comma) or in the middle.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "These conjunctions introduce a full clause (subject + verb). They can go at the start of the sentence (followed by a comma) or in the middle."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Though” is more common in speech. “Even though” makes the contrast stronger and is used for real facts. In speech, “though” can also go at the end of a sentence, meaning “however”: “It was expensive. I bought it, though.”",
+     "pose": "explique",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "titre": "Although, though, even though",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Despite” and “in spite of” have exactly the same meaning. They are followed by a noun, a pronoun or a verb-ing, never directly by a clause.",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "To add a full clause, use “despite the fact that” or “in spite of the fact that” plus subject plus verb. Never write “despite of”.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "To add a full clause, use “despite the fact that” / “in spite of the fact that” + subject + verb. Never write “despite of”."
+    }
+   ],
+   "ecran": {
+    "titre": "Despite and in spite of",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "despite + noun",
+       "Despite the traffic, we arrived on time."
+      ],
+      [
+       "in spite of + noun",
+       "In spite of his age, he still plays football."
+      ],
+      [
+       "despite + verb-ing",
+       "Despite feeling ill, she went to work."
+      ],
+      [
+       "despite the fact that + clause",
+       "Despite the fact that it was late, the shop was open."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“However” is a linking adverb: it connects two separate sentences, not two clauses inside one sentence. It usually starts the second sentence, followed by a comma; it can also go in the middle, between commas.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inside one sentence, you can use a semicolon: “It was raining; however, we went out.” But “It was raining, however we went out” (with only a comma) is considered incorrect in writing.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "However and nevertheless: linking two sentences",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is very useful (and common in exams) to change from one structure to another. With despite, find a noun or an -ing form that matches the verb: “it rained”, so “the rain”; “he was ill”, so “his illness” or “being ill”.",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "It is very useful (and common in exams) to change from one structure to another. With despite, find a noun or an -ing form that matches the verb: “it rained” → “the rain”; “he was ill” → “his illness” / “being ill”."
+    }
+   ],
+   "ecran": {
+    "titre": "Changing from one structure to another",
+    "tableau": {
+     "entetes": [
+      "although",
+      "despite",
+      "however"
+     ],
+     "lignes": [
+      [
+       "Although it rained, we played.",
+       "Despite the rain, we played.",
+       "It rained. However, we played."
+      ],
+      [
+       "Although he was ill, he came.",
+       "Despite being ill, he came.",
+       "He was ill. However, he came."
+      ],
+      [
+       "Although she has a lot of experience, she didn't get the job.",
+       "Despite her experience, she didn't get the job.",
+       "She has a lot of experience. However, she didn't get the job."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Although she was tired, she finished the report.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Although plus clause, at the start.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "although + clause, at the start."
+    }
+   ],
+   "ecran": {
+    "phrase": "Although she was tired, she finished the report.",
+    "note": "although + clause, at the start."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I enjoyed the trip to Kinshasa, though it was very hot.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Though in the middle.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "though in the middle."
+    }
+   ],
+   "ecran": {
+    "phrase": "I enjoyed the trip to Kinshasa, though it was very hot.",
+    "note": "though in the middle."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Even though he earns a lot, he never has any money.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stronger contrast.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Even though he earns a lot, he never has any money.",
+    "note": "Stronger contrast."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The hotel was nice. The food wasn't great, though.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Though at the end means however (spoken).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "though at the end = however (spoken)."
+    }
+   ],
+   "ecran": {
+    "phrase": "The hotel was nice. The food wasn't great, though.",
+    "note": "though at the end = however (spoken)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We enjoyed the evening despite the rain.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite plus noun, in the middle of the sentence.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "despite + noun, in the middle of the sentence."
+    }
+   ],
+   "ecran": {
+    "phrase": "We enjoyed the evening despite the rain.",
+    "note": "despite + noun, in the middle of the sentence."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In spite of working hard, he didn't get a promotion.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "In spite of plus -ing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "in spite of + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "In spite of working hard, he didn't get a promotion.",
+    "note": "in spite of + -ing."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Although”: stress on the second syllable, voiced th, silent gh.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“although” /ɔːlˈðəʊ/: stress on the second syllable, voiced th /ð/, silent gh."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Although.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“although” /ɔːlˈðəʊ/: stress on the second syllable, voiced th /ð/, silent gh."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Though” rhymes with “go”; don't confuse it with “through” or “thought”.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“though” /ðəʊ/ rhymes with “go”; don't confuse it with “through” /θruː/ or “thought” /θɔːt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Though. Go. Through. Thought.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“though” /ðəʊ/ rhymes with “go”; don't confuse it with “through” /θruː/ or “thought” /θɔːt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“However”: stress on the second syllable; in speech, make a short pause after it: However, | we…",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“however” /haʊˈevə/: stress on the second syllable; in speech, make a short pause after it: However, | we…"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: However.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“however” /haʊˈevə/: stress on the second syllable; in speech, make a short pause after it: However, | we…"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Despite”: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "“despite” /dɪˈspaɪt/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Despite.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“despite” /dɪˈspaɪt/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Although. Although it was cold, we swam.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "although. Although it was cold, we swam."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Although means despite the fact that.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "although means despite the fact that."
+    }
+   ],
+   "ecran": {
+    "mot": "although",
+    "exemple": "Although it was cold, we swam.",
+    "sens": "despite the fact that"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Despite. Despite the noise, I slept well.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "despite. Despite the noise, I slept well."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite means without being stopped by something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "despite means without being stopped by something."
+    }
+   ],
+   "ecran": {
+    "mot": "despite",
+    "exemple": "Despite the noise, I slept well.",
+    "sens": "without being stopped by something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "However. It's cheap. However, it's not very good.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "however. It's cheap. However, it's not very good."
+    },
+    {
+     "qui": "marvette",
+     "dit": "However means but; despite this.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "however means but; despite this."
+    }
+   ],
+   "ecran": {
+    "mot": "however",
+    "exemple": "It's cheap. However, it's not very good.",
+    "sens": "but; despite this"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nevertheless. It was risky. Nevertheless, they did it.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "nevertheless. It was risky. Nevertheless, they did it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nevertheless means despite this (formal).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "nevertheless means despite this (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "nevertheless",
+    "exemple": "It was risky. Nevertheless, they did it.",
+    "sens": "despite this (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Contrast. There's a big contrast between the two cities.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "contrast. There's a big contrast between the two cities."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Contrast means a clear difference between things.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "contrast means a clear difference between things."
+    }
+   ],
+   "ecran": {
+    "mot": "contrast",
+    "exemple": "There's a big contrast between the two cities.",
+    "sens": "a clear difference between things"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Commute. I commute to Brussels every day.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "commute. I commute to Brussels every day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Commute means to travel regularly between home and work.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "commute means to travel regularly between home and work."
+    }
+   ],
+   "ecran": {
+    "mot": "commute",
+    "exemple": "I commute to Brussels every day.",
+    "sens": "to travel regularly between home and work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Strict. My manager is strict but fair.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "strict. My manager is strict but fair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Strict means demanding that rules are followed.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "strict means demanding that rules are followed."
+    }
+   ],
+   "ecran": {
+    "mot": "strict",
+    "exemple": "My manager is strict but fair.",
+    "sens": "demanding that rules are followed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fair. It's not fair!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "fair. It's not fair!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fair means treating people equally and correctly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "fair means treating people equally and correctly."
+    }
+   ],
+   "ecran": {
+    "mot": "fair",
+    "exemple": "It's not fair!",
+    "sens": "treating people equally and correctly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Salary. The salary is lower.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "salary. The salary is lower."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Salary means the money you earn from a job, paid every month.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "salary means the money you earn from a job, paid every month."
+    }
+   ],
+   "ecran": {
+    "mot": "salary",
+    "exemple": "The salary is lower.",
+    "sens": "the money you earn from a job, paid every month"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Experience. Despite her experience, she didn't get the job.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "experience. Despite her experience, she didn't get the job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Experience means knowledge and skill from doing something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "experience means knowledge and skill from doing something."
+    }
+   ],
+   "ecran": {
+    "mot": "experience",
+    "exemple": "Despite her experience, she didn't get the job.",
+    "sens": "knowledge and skill from doing something"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Despite of the rain, we went out.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Despite the rain, we went out. Or In spite of the rain, we went out.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: Despite the rain, we went out. / In spite of the rain, we went out.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite without of; in spite of with of.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "despite without of; in spite of with of."
+    }
+   ],
+   "ecran": {
+    "faux": "Despite of the rain, we went out.",
+    "juste": "Despite the rain, we went out. / In spite of the rain, we went out.",
+    "pourquoi": "despite without of; in spite of with of.",
+    "aide_fr": "despite sans of ; in spite of avec of."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Although it was late, but we continued.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Although it was late, we continued.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No but with although.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Although it was late, but we continued.",
+    "juste": "Although it was late, we continued.",
+    "pourquoi": "No but with although.",
+    "aide_fr": "Pas de but avec although."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Despite it was raining, we played.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Although it was raining, we played. Or Despite the rain, we played.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: Although it was raining, we played. / Despite the rain, we played.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite plus noun or -ing, not a clause.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "despite + noun / -ing, not a clause."
+    }
+   ],
+   "ecran": {
+    "faux": "Despite it was raining, we played.",
+    "juste": "Although it was raining, we played. / Despite the rain, we played.",
+    "pourquoi": "despite + noun / -ing, not a clause.",
+    "aide_fr": "despite + nom / -ing, pas une proposition."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was expensive, however I bought it.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was expensive. However, I bought it. Or It was expensive, but I bought it.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: It was expensive. However, I bought it. / It was expensive, but I bought it.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "However links two sentences (full stop or semicolon).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "however links two sentences (full stop or semicolon)."
+    }
+   ],
+   "ecran": {
+    "faux": "It was expensive, however I bought it.",
+    "juste": "It was expensive. However, I bought it. / It was expensive, but I bought it.",
+    "pourquoi": "however links two sentences (full stop or semicolon).",
+    "aide_fr": "however relie deux phrases (point ou point-virgule)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Although the traffic, we arrived on time.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Despite the traffic, we arrived on time.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a noun alone: despite.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Although the traffic, we arrived on time.",
+    "juste": "Despite the traffic, we arrived on time.",
+    "pourquoi": "Before a noun alone: despite.",
+    "aide_fr": "Devant un nom seul : despite."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two friends, Didier and Sandrine, talk in Liège about Didier's new job.",
+   "personnages": {
+    "Sandrine": "cliente-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sandrine",
+     "dit": "So, how's the new job?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A friendly question."
+    },
+    {
+     "qui": "Didier",
+     "dit": "I like it, although the hours are long.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "although + clause."
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "Do you have to commute every day?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "commute = travel to work."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes. Despite the distance, it only takes forty minutes by train.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "despite + noun."
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "And your colleagues?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "A short question."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Most are great. My manager is quite strict. However, she's always fair.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "however starting a new sentence."
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "And the salary? You didn't seem sure about it.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Asking for more details."
+    },
+    {
+     "qui": "Didier",
+     "dit": "It's lower than at my old job. I'm much happier, though.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "though at the end."
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "That's what matters. Even though money is important, it's not everything.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "even though + clause."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sandrine": "cliente-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "So, how's the new job?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Didier",
+     "dit": "I like it, although the hours are long.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Sandrine",
+     "dit": "Do you have to commute every day?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes. Despite the distance, it only takes forty minutes by train.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose although, despite or however.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose although, despite or however.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "… the bad weather, the match went ahead.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Despite”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ the bad weather, the match went ahead.",
+    "reponse": "Despite",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose although, despite or however.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… he studied hard, he failed the exam.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Although”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ he studied hard, he failed the exam.",
+    "reponse": "Although",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose although, despite or however.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The hotel was cheap. …, it was very clean.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “However”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The hotel was cheap. ___, it was very clean.",
+    "reponse": "However",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form after despite / in spite of (noun or -ing).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct form after despite or in spite of (noun or -ing).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Your turn. Complete with the correct form after despite / in spite of (noun or -ing)."
+    },
+    {
+     "qui": "john",
+     "dit": "Despite … (be) very young, she runs her own company.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “being”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Despite ___ (be) very young, she runs her own company.",
+    "reponse": "being",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form after despite / in spite of (noun or -ing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In spite of … (the or delay), we caught our connection.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "In spite of … (the / delay), we caught our connection.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “the delay”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "In spite of ___ (the / delay), we caught our connection.",
+    "reponse": "the delay",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form after despite / in spite of (noun or -ing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Despite … (not or speak) French, he found a job in Quebec.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Despite … (not / speak) French, he found a job in Quebec.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “not speaking”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Despite ___ (not / speak) French, he found a job in Quebec.",
+    "reponse": "not speaking",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Although or though or even though plus subject plus verb (Although it rained, …).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "although / though / even though + subject + verb (Although it rained, …)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite or in spite of plus noun or -ing (Despite the rain or Despite being tired); never “despite of”.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "despite / in spite of + noun or -ing (Despite the rain / Despite being tired); never “despite of”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite the fact that plus clause.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "despite the fact that + clause."
+    },
+    {
+     "qui": "marvette",
+     "dit": "However or nevertheless: at the start of the second sentence plus comma, or after a semicolon.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "however / nevertheless: at the start of the second sentence + comma, or after a semicolon."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "although / though / even though + subject + verb (Although it rained, …).",
+     "despite / in spite of + noun or -ing (Despite the rain / Despite being tired); never “despite of”.",
+     "despite the fact that + clause.",
+     "however / nevertheless: at the start of the second sentence + comma, or after a semicolon."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-118/"
+}

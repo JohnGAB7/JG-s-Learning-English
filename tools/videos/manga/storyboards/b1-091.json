@@ -1,0 +1,1218 @@
+{
+ "id": "b1-091",
+ "niveau": "B1",
+ "numero": 91,
+ "titre": "The present perfect",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 758.0,
+ "personnages_secondaires": {
+  "Franck": "voisin-lunettes-pied",
+  "Amina": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Brussels, in a communications agency. Amina, who moved from Yaoundé, chats with her colleague Franck during a break.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I live here since 2015.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The present perfect.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've lived here since 2015.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The present perfect",
+    "niveau": "B1",
+    "numero": 91
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We make the present perfect with the auxiliary have (has for he, she and it) and the past participle. Regular verbs add -ed (worked, played, stopped). Irregular verbs use the third column of the verb list (go – went – gone, see – saw – seen, write – wrote – written).",
+     "pose": "presente",
+     "duree": 21.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Have or has plus past participle (I've finished, She hasn't called, Have you ever?).",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Look at the board. have / has + past participle (I've finished · She hasn't called · Have you ever…?)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "have / has + past participle (I've finished · She hasn't called · Have you ever…?)",
+    "titre": "Form: have / has + past participle",
+    "aide_fr": "La forme : have / has + participe passé"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She has finished the report. We haven't met the new manager. Have you ever been to Canada? Where have you put my keys? Has he called? – No, he hasn't.",
+     "pose": "montre",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Structure",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Affirmative",
+      "subject + have / has + participle",
+      "She has finished the report."
+     ],
+     [
+      "Negative",
+      "subject + haven't / hasn't + participle",
+      "We haven't met the new manager."
+     ],
+     [
+      "Yes/no question",
+      "Have / Has + subject + participle?",
+      "Have you ever been to Canada?"
+     ],
+     [
+      "Wh- question",
+      "Wh- + have / has + subject + participle?",
+      "Where have you put my keys?"
+     ],
+     [
+      "Short answer",
+      "Yes, subject + have / has. No, subject + haven't / hasn't.",
+      "Has he called? – No, he hasn't."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We talk about what we have (or haven't) done in our lives without saying when. The time period is “my life up to now”, which is not finished. As soon as we say when it happened, we change to the past simple.",
+     "pose": "explique",
+     "duree": 18.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ever (at any time) is mostly used in questions; never goes between the auxiliary and the participle. After a superlative we often use the present perfect: “the best film I've ever seen”.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Use 1: life experience (ever, never, before)",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The action is in the past, but what matters is its result at the moment of speaking: “I've lost my keys” means I can't get in now. We often use it to give news.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "The action is in the past, but what matters is its result at the moment of speaking: “I've lost my keys” = I can't get in now. We often use it to give news."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Just (a very short time ago) and already (sooner than expected) go between the auxiliary and the participle. Yet (in questions: up to now; in negatives: not up to now) goes at the end. Still plus haven't stresses that something is late: “I still haven't paid.”",
+     "pose": "explique",
+     "duree": 19.7,
+     "ecrit": "Just (a very short time ago) and already (sooner than expected) go between the auxiliary and the participle. Yet (in questions: up to now; in negatives: not up to now) goes at the end. Still + haven't stresses that something is late: “I still haven't paid.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Use 2: a past action with a result now (just, already, yet)",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many languages use a present tense for a situation that started in the past and is still true. English uses the present perfect: I've lived in Liège since 2018, not “I live in Liège since 2018”.",
+     "pose": "explique",
+     "duree": 15.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "For plus a period of time (for three years, for a long time, for ages). Since plus a starting point (since 2018, since Monday, since I was a child). The question is How long have you? (“Since when?” sounds surprised or annoyed).",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "For + a period of time (for three years, for a long time, for ages). Since + a starting point (since 2018, since Monday, since I was a child). The question is How long have you…? (“Since when…?” sounds surprised or annoyed)."
+    }
+   ],
+   "ecran": {
+    "titre": "Use 3: a situation that continues up to now (for, since, how long)",
+    "tableau": {
+     "entetes": [
+      "For + period",
+      "Since + starting point"
+     ],
+     "lignes": [
+      [
+       "for ten minutes",
+       "since nine o'clock"
+      ],
+      [
+       "for two weeks",
+       "since last Monday"
+      ],
+      [
+       "for six months",
+       "since January"
+      ],
+      [
+       "for years / for ages",
+       "since 2015"
+      ],
+      [
+       "for a long time",
+       "since I left school"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The golden rule: past simple means a finished, identified time (yesterday, last year, in 2010, when I was young, two days ago, or a time that is clear from the context). Present perfect means an unfinished period, or no specific time.",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "The golden rule: past simple = a finished, identified time (yesterday, last year, in 2010, when I was young, two days ago, or a time that is clear from the context). Present perfect = an unfinished period, or no specific time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With today, this morning, this week, this year, the period may be finished or not: “I've drunk three coffees this morning” (it is still morning) or “I drank three coffees this morning” (it is now the afternoon).",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "With today, this morning, this week, this year, the period may be finished or not: “I've drunk three coffees this morning” (it is still morning) / “I drank three coffees this morning” (it is now the afternoon)."
+    }
+   ],
+   "ecran": {
+    "titre": "Present perfect or past simple?",
+    "tableau": {
+     "entetes": [
+      "Present perfect (connected to now)",
+      "Past simple (cut off from now)"
+     ],
+     "lignes": [
+      [
+       "I've lost my phone. (I still don't have it)",
+       "I lost my phone last week. (a dated fact)"
+      ],
+      [
+       "Have you seen Paul today? (the day isn't over)",
+       "Did you see Paul yesterday?"
+      ],
+      [
+       "He has worked here for five years. (he still works here)",
+       "He worked here for five years. (he doesn't now)"
+      ],
+      [
+       "Signals: ever, never, just, already, yet, so far, recently, since",
+       "Signals: yesterday, ago, last…, in 2010, when…?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So far, up to now, recently or lately, over the last few years: these expressions describe a period that continues up to now, so they go with the present perfect.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "So far, up to now, recently / lately, over the last few years: these expressions describe a period that continues up to now, so they go with the present perfect."
+    },
+    {
+     "qui": "marvette",
+     "dit": "It's the first or second time plus present perfect: “It's the first time I've flown.” Many learners wrongly use the present simple here.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "It's the first / second time + present perfect: “It's the first time I've flown.” Many learners wrongly use the present simple here."
+    }
+   ],
+   "ecran": {
+    "titre": "Other useful expressions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have you ever eaten ndolé?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "At any time in your life.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you ever eaten ndolé?",
+    "note": "At any time in your life."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've never driven on the left.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Never means not at any time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Never = not at any time."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've never driven on the left.",
+    "note": "Never = not at any time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's the most beautiful city I've ever visited.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Superlative plus present perfect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Superlative + present perfect."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's the most beautiful city I've ever visited.",
+    "note": "Superlative + present perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Yes, I've been to Montreal. I went there in 2019.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Experience (present perfect), then a dated detail (past simple).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Yes, I've been to Montreal. I went there in 2019.",
+    "note": "Experience (present perfect), then a dated detail (past simple)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've just sent you the file.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Just means a moment ago.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Just = a moment ago."
+    }
+   ],
+   "ecran": {
+    "phrase": "I've just sent you the file.",
+    "note": "Just = a moment ago."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have you finished yet? – Not yet.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Yet in a question and a short negative answer.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you finished yet? – Not yet.",
+    "note": "Yet in a question and a short negative answer."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Contractions are normal in speech: I've, we've, they've, she's. The final is light but present: “I've seen”, not “I seen”.",
+     "pose": "ecoute",
+     "duree": 10.7,
+     "ecrit": "Contractions are normal in speech: I've /aɪv/, we've /wiːv/, they've /ðeɪv/, she's /ʃiːz/. The final /v/ is light but present: “I've seen”, not “I seen”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I've seen. I seen.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Contractions are normal in speech: I've /aɪv/, we've /wiːv/, they've /ðeɪv/, she's /ʃiːz/. The final /v/ is light but present: “I've seen”, not “I seen”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In questions, have is weak: “Have you seen it?”. It becomes strong in short answers: “Yes, I have.”",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "In questions, have is weak /həv/: “Have you seen it?” /həv juː ˈsiːn ɪt/. It becomes strong /hæv/ in short answers: “Yes, I have.”"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Have you seen it? Yes, I have.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "Your turn. Repeat after me: Have you seen it?. Yes, I have.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In questions, have is weak /həv/: “Have you seen it?” /həv juː ˈsiːn ɪt/. It becomes strong /hæv/ in short answers: “Yes, I have.”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Haven't and hasn't have two syllables, the second very short; the final t is often hard to hear.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "haven't /ˈhævnt/ and hasn't /ˈhæznt/ have two syllables, the second very short; the final t is often hard to hear."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "haven't /ˈhævnt/ and hasn't /ˈhæznt/ have two syllables, the second very short; the final t is often hard to hear."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say these participles carefully: been (often ⟦bɪn⟧ in American English), gone, done, known (silent k).",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "Say these participles carefully: been /biːn/ (often /bɪn/ in American English), gone /ɡɒn/, done /dʌn/, known /nəʊn/ (silent k)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Been. Gone. Done. Known.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Say these participles carefully: been /biːn/ (often /bɪn/ in American English), gone /ɡɒn/, done /dʌn/, known /nəʊn/ (silent k)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Experience. She has a lot of experience in sales.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "experience. She has a lot of experience in sales."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Experience means knowledge or skill you get from doing something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "experience means knowledge or skill you get from doing something."
+    }
+   ],
+   "ecran": {
+    "mot": "experience",
+    "exemple": "She has a lot of experience in sales.",
+    "sens": "knowledge or skill you get from doing something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recently. Have you seen any good films recently?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "recently. Have you seen any good films recently?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recently means not long ago.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "recently means not long ago."
+    }
+   ],
+   "ecran": {
+    "mot": "recently",
+    "exemple": "Have you seen any good films recently?",
+    "sens": "not long ago"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So far. So far, everything has gone well.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "so far. So far, everything has gone well."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So far means up to now.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "so far means up to now."
+    }
+   ],
+   "ecran": {
+    "mot": "so far",
+    "exemple": "So far, everything has gone well.",
+    "sens": "up to now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Achieve. We have achieved our goals this year.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "achieve. We have achieved our goals this year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Achieve means to succeed in doing something after effort.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "achieve means to succeed in doing something after effort."
+    }
+   ],
+   "ecran": {
+    "mot": "achieve",
+    "exemple": "We have achieved our goals this year.",
+    "sens": "to succeed in doing something after effort"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Abroad. Have you ever lived abroad?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "abroad. Have you ever lived abroad?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Abroad means in or to another country.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "abroad means in or to another country."
+    }
+   ],
+   "ecran": {
+    "mot": "abroad",
+    "exemple": "Have you ever lived abroad?",
+    "sens": "in or to another country"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lately. I haven't slept well lately.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "lately. I haven't slept well lately."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lately means recently, in the last few days or weeks.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "lately means recently, in the last few days or weeks."
+    }
+   ],
+   "ecran": {
+    "mot": "lately",
+    "exemple": "I haven't slept well lately.",
+    "sens": "recently, in the last few days or weeks"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For ages. I haven't seen her for ages.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "for ages. I haven't seen her for ages."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For ages means for a very long time (informal).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "for ages means for a very long time (informal)."
+    }
+   ],
+   "ecran": {
+    "mot": "for ages",
+    "exemple": "I haven't seen her for ages.",
+    "sens": "for a very long time (informal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Move. They have just moved to Ottawa.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "move. They have just moved to Ottawa."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move means to go to live in a different place.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "move means to go to live in a different place."
+    }
+   ],
+   "ecran": {
+    "mot": "move",
+    "exemple": "They have just moved to Ottawa.",
+    "sens": "to go to live in a different place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Improve. Your English has improved a lot.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "improve. Your English has improved a lot."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Improve means to get better or make something better.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "improve means to get better or make something better."
+    }
+   ],
+   "ecran": {
+    "mot": "improve",
+    "exemple": "Your English has improved a lot.",
+    "sens": "to get better or make something better"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I live here since 2015.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've lived here since 2015.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A situation that started in the past and continues: present perfect, not present simple.",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "faux": "I live here since 2015.",
+    "juste": "I've lived here since 2015.",
+    "pourquoi": "A situation that started in the past and continues: present perfect, not present simple.",
+    "aide_fr": "« Depuis » + situation qui dure : present perfect, pas présent simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I've seen him yesterday.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I saw him yesterday.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A specific past time (yesterday, ago, last…) needs the past simple.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "I've seen him yesterday.",
+    "juste": "I saw him yesterday.",
+    "pourquoi": "A specific past time (yesterday, ago, last…) needs the past simple.",
+    "aide_fr": "Un moment passé précis (yesterday, ago, last…) impose le prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I work here for three years.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've worked here for three years.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For plus a period up to now: present perfect.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "For + a period up to now: present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "I work here for three years.",
+    "juste": "I've worked here for three years.",
+    "pourquoi": "For + a period up to now: present perfect.",
+    "aide_fr": "For + durée jusqu'à maintenant : present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Since how long are you in Canada?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How long have you been in Canada?",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask about duration with How long plus present perfect.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Ask about duration with How long + present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "Since how long are you in Canada?",
+    "juste": "How long have you been in Canada?",
+    "pourquoi": "Ask about duration with How long + present perfect.",
+    "aide_fr": "La question de durée se pose avec How long + present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you ever go to London?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Have you ever been to London?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Life experience: present perfect with been (go and come back).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "Did you ever go to London?",
+    "juste": "Have you ever been to London?",
+    "pourquoi": "Life experience: present perfect with been (go and come back).",
+    "aide_fr": "Expérience dans la vie : present perfect, et been (aller et revenir)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Brussels, in a communications agency. Amina, who moved from Yaoundé, chats with her colleague Franck during a break.",
+   "personnages": {
+    "Franck": "voisin-lunettes-pied",
+    "Amina": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Franck",
+     "dit": "So, how long have you been in Brussels now?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "How long + present perfect: still in Brussels."
+    },
+    {
+     "qui": "Amina",
+     "dit": "I've been here for eight months. I arrived in March.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Duration (present perfect), then a date (past simple)."
+    },
+    {
+     "qui": "Franck",
+     "dit": "Have you visited Bruges yet?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Yet: Franck expects she may visit it."
+    },
+    {
+     "qui": "Amina",
+     "dit": "No, not yet, but I've been to Ghent twice. I went there last weekend.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Experience, then a specific time."
+    },
+    {
+     "qui": "Franck",
+     "dit": "Have you ever tried waterzooi?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Ever = at any time."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Never! What is it?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A one-word answer."
+    },
+    {
+     "qui": "Franck",
+     "dit": "It's a creamy stew from Ghent. Oh, I've just remembered: the meeting has moved to three.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "News with a present result."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Great, I haven't finished my slides yet. Thanks!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Negative + yet at the end."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Franck": "voisin-lunettes-pied",
+    "Amina": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Franck",
+     "dit": "So, how long have you been in Brussels now?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Amina",
+     "dit": "I've been here for eight months. I arrived in March.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Franck",
+     "dit": "Have you visited Bruges yet?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Amina",
+     "dit": "No, not yet, but I've been to Ghent twice. I went there last weekend.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I (have lost or lost) my wallet. Can you lend me some money?",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "I (have lost / lost) my wallet. Can you lend me some money?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have lost”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I (have lost / lost) my wallet. Can you lend me some money?",
+    "reponse": "have lost",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We (have visited or visited) Kribi two years ago.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "We (have visited / visited) Kribi two years ago.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “visited”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We (have visited / visited) Kribi two years ago.",
+    "reponse": "visited",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Have you ever met or Did you ever meet) a famous person?",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "(Have you ever met / Did you ever meet) a famous person?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Have you ever met”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "(Have you ever met / Did you ever meet) a famous person?",
+    "reponse": "Have you ever met",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with for or since.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with for or since.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I've had this phone … 2022.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “since”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I've had this phone ___ 2022.",
+    "reponse": "since",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with for or since.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They've been married … fifteen years.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “for”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They've been married ___ fifteen years.",
+    "reponse": "for",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with for or since.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He hasn't called … last Tuesday.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “since”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He hasn't called ___ last Tuesday.",
+    "reponse": "since",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Form: have or has plus past participle; question: Have you?; short answer: Yes, I have or No, I haven't.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Form: have / has + past participle; question: Have you…?; short answer: Yes, I have / No, I haven't."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Three uses: experience (ever, never), present result (just, already, yet), situation continuing up to now (for, since).",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A situation that started in the past and is still true means present perfect, never the present simple.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "A situation that started in the past and is still true = present perfect, never the present simple."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A specific past time (yesterday, ago, last…, in 2010, when?) means past simple.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "A specific past time (yesterday, ago, last…, in 2010, when…?) = past simple."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Form: have / has + past participle; question: Have you…?; short answer: Yes, I have / No, I haven't.",
+     "Three uses: experience (ever, never), present result (just, already, yet), situation continuing up to now (for, since).",
+     "A situation that started in the past and is still true = present perfect, never the present simple.",
+     "A specific past time (yesterday, ago, last…, in 2010, when…?) = past simple."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-091/"
+}

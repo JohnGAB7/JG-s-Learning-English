@@ -1,0 +1,1147 @@
+{
+ "id": "b1-105",
+ "niveau": "B1",
+ "numero": 105,
+ "titre": "Reported questions",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 704.0,
+ "personnages_secondaires": {
+  "Emmanuel": "chauffeur-taxi-pied",
+  "Olivier": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Brussels, after a job interview. Olivier tells his flatmate Emmanuel, from Kinshasa, about the questions he was asked.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She asked me where did I live.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Reported questions.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She asked me where I lived.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Reported questions",
+    "niveau": "B1",
+    "numero": 105
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Keep the question word (what, where, when, why, how, who, which, how much…), then use statement word order: subject plus verb. There is no question mark.",
+     "pose": "presente",
+     "duree": 11.1,
+     "ecrit": "Keep the question word (what, where, when, why, how, who, which, how much…), then use statement word order: subject + verb. There is no question mark."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Asked ( plus person) plus wh- or if or whether plus subject plus verb (tense moved back), asked or told plus person plus (not) to plus verb.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. asked (+ person) + wh- / if / whether + subject + verb (tense moved back) · asked / told + person + (not) to + verb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "asked (+ person) + wh- / if / whether + subject + verb (tense moved back) · asked / told + person + (not) to + verb",
+    "titre": "Wh- questions",
+    "aide_fr": "Les questions en Wh-"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She asked me where I lived. He asked me what I was doing. They asked her why she had left. I asked how much it cost. She wanted to know when I would arrive.",
+     "pose": "montre",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Direct question",
+     "Reported question"
+    ],
+    "lignes": [
+     [
+      "“Where do you live?”",
+      "She asked me where I lived."
+     ],
+     [
+      "“What are you doing?”",
+      "He asked me what I was doing."
+     ],
+     [
+      "“Why did you leave?”",
+      "They asked her why she had left."
+     ],
+     [
+      "“How much does it cost?”",
+      "I asked how much it cost."
+     ],
+     [
+      "“When will you arrive?”",
+      "She wanted to know when I would arrive."
+     ],
+     [
+      "“Who has taken my pen?”",
+      "He asked who had taken his pen."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For a question that has a yes or no answer, use if or whether, then statement word order. “Are you hungry?”, so “She asked me if I was hungry.”",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "For a question that has a yes or no answer, use if or whether, then statement word order. “Are you hungry?” → “She asked me if I was hungry.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whether is a little more formal and is used especially when there are two options: “He asked whether I wanted tea or coffee.” We also say “whether or not”.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Yes/no questions: if / whether",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "All the rules from lesson 104 apply: tenses move back after a past reporting verb, and pronouns, possessives, and time and place words change (tomorrow, so the next day, here, so there).",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "All the rules from lesson 104 apply: tenses move back after a past reporting verb, and pronouns, possessives, and time and place words change (tomorrow → the next day, here → there)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "If the reporting verb is in the present (He asks or wants to know), there is no backshift: “The customer wants to know when the parcel will arrive.”",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "If the reporting verb is in the present (He asks / wants to know), there is no backshift: “The customer wants to know when the parcel will arrive.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Pronouns, tenses and time words",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To report a polite request (Could you? Please…), use ask plus person plus to plus verb. To report an order or instruction (imperative), use tell plus person plus to plus verb.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "To report a polite request (Could you…? Please…), use ask + person + to + verb. To report an order or instruction (imperative), use tell + person + to + verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the negative, not goes before to: “Don't be late”, so “She told me not to be late.” Not “She told me don't be late”. (“to not be late” is heard in speech, but avoid it in careful English.)",
+     "pose": "explique",
+     "duree": 16.7,
+     "ecrit": "In the negative, not goes before to: “Don't be late” → “She told me not to be late.” Not “She told me don't be late”. (“to not be late” is heard in speech, but avoid it in careful English.)"
+    }
+   ],
+   "ecran": {
+    "titre": "Requests and orders: ask / tell + to",
+    "tableau": {
+     "entetes": [
+      "Direct speech",
+      "Reported speech"
+     ],
+     "lignes": [
+      [
+       "“Could you open the window, please?”",
+       "She asked me to open the window."
+      ],
+      [
+       "“Sit down.”",
+       "The teacher told us to sit down."
+      ],
+      [
+       "“Please don't smoke here.”",
+       "He asked us not to smoke there."
+      ],
+      [
+       "“Don't touch that!”",
+       "My mother told me not to touch it."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The same structure (question word plus subject plus verb) is used in polite indirect questions in the present: “Could you tell me where the station is?”, “Do you know what time it starts?”. This is the topic of lesson 114.",
+     "pose": "explique",
+     "duree": 17.1,
+     "ecrit": "The same structure (question word + subject + verb) is used in polite indirect questions in the present: “Could you tell me where the station is?”, “Do you know what time it starts?”. This is the topic of lesson 114."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The trap is the same in both cases: keeping the inversion of the direct question. “Can you tell me where is the station?” is wrong.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Polite indirect questions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Do you speak French?”, so She asked me if I spoke French.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "“Do you speak French?” → She asked me if I spoke French."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do disappears; speak, so spoke.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Do disappears; speak → spoke."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Do you speak French?” → She asked me if I spoke French.",
+    "note": "Do disappears; speak → spoke."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Have you seen my keys?”, so He asked if I had seen his keys.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "“Have you seen my keys?” → He asked if I had seen his keys."
+    },
+    {
+     "qui": "john",
+     "dit": "Present perfect, so past perfect.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Present perfect → past perfect."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Have you seen my keys?” → He asked if I had seen his keys.",
+    "note": "Present perfect → past perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Can you help me?”, so She asked me whether I could help her.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "“Can you help me?” → She asked me whether I could help her."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can, so could.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Can → could."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Can you help me?” → She asked me whether I could help her.",
+    "note": "Can → could."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Is it raining?”, so He wanted to know if it was raining.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "“Is it raining?” → He wanted to know if it was raining."
+    },
+    {
+     "qui": "john",
+     "dit": "Statement order: it was.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "“Is it raining?” → He wanted to know if it was raining.",
+    "note": "Statement order: it was."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Will you come to my party tomorrow?”, so She asked me if I would come to her party the next day.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "“Will you come to my party tomorrow?” → She asked me if I would come to her party the next day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Will, so would; my, so her; tomorrow, so the next day.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "will → would; my → her; tomorrow → the next day."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Will you come to my party tomorrow?” → She asked me if I would come to her party the next day.",
+    "note": "will → would; my → her; tomorrow → the next day."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“What time does this shop close?”, so The tourist wants to know what time this shop closes.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "“What time does this shop close?” → The tourist wants to know what time this shop closes."
+    },
+    {
+     "qui": "john",
+     "dit": "Present reporting verb: no backshift.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "“What time does this shop close?” → The tourist wants to know what time this shop closes.",
+    "note": "Present reporting verb: no backshift."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Asked (US): three consonants at the end, s-k-t. Don't say “ask”: the -ed must be heard.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "asked /ɑːskt/ (US /æskt/): three consonants at the end, s-k-t. Don't say “ask”: the -ed /t/ must be heard."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Ask.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "asked /ɑːskt/ (US /æskt/): three consonants at the end, s-k-t. Don't say “ask”: the -ed /t/ must be heard."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A reported question doesn't have question intonation: the voice falls at the end, like a statement. “She asked me where I LIVED ↘.”",
+     "pose": "ecoute",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: She asked me where I LIVED ↘.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A reported question doesn't have question intonation: the voice falls at the end, like a statement. “She asked me where I LIVED ↘.”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whether sounds like weather.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "whether /ˈweðə/ sounds like weather."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "whether /ˈweðə/ sounds like weather."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “told me not to”, the stress falls on not: “She told me NOT to wait.”",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Told me not to. She told me NOT to wait.",
+     "pose": "explique",
+     "duree": 6.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “told me not to”, the stress falls on not: “She told me NOT to wait.”"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ask. She asked me where I lived.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "ask. She asked me where I lived."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ask means to say or write a question.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "ask means to say or write a question."
+    }
+   ],
+   "ecran": {
+    "mot": "ask",
+    "exemple": "She asked me where I lived.",
+    "sens": "to say or write a question"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wonder. I wonder if she's coming.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "wonder. I wonder if she's coming."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wonder means to ask yourself something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "wonder means to ask yourself something."
+    }
+   ],
+   "ecran": {
+    "mot": "wonder",
+    "exemple": "I wonder if she's coming.",
+    "sens": "to ask yourself something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Want to know. He wanted to know how much it cost.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "want to know. He wanted to know how much it cost."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want to know means to want information.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "want to know means to want information."
+    }
+   ],
+   "ecran": {
+    "mot": "want to know",
+    "exemple": "He wanted to know how much it cost.",
+    "sens": "to want information"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whether. They asked whether I was free on Monday.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "whether. They asked whether I was free on Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whether means if (more formal).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "whether means if (more formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "whether",
+    "exemple": "They asked whether I was free on Monday.",
+    "sens": "if (more formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Enquire. A customer enquired whether the shop was open.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "enquire. A customer enquired whether the shop was open."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enquire means to ask for information (formal; US: inquire).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "enquire means to ask for information (formal; US: inquire)."
+    }
+   ],
+   "ecran": {
+    "mot": "enquire",
+    "exemple": "A customer enquired whether the shop was open.",
+    "sens": "to ask for information (formal; US: inquire)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Order. The officer ordered them to stop.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "order. The officer ordered them to stop."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Order means to tell someone to do something, with authority.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "order means to tell someone to do something, with authority."
+    }
+   ],
+   "ecran": {
+    "mot": "order",
+    "exemple": "The officer ordered them to stop.",
+    "sens": "to tell someone to do something, with authority"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Remind. She reminded me to buy bread.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "remind. She reminded me to buy bread."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remind means to help someone remember something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "remind means to help someone remember something."
+    }
+   ],
+   "ecran": {
+    "mot": "remind",
+    "exemple": "She reminded me to buy bread.",
+    "sens": "to help someone remember something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reference. They asked me to send two references.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "reference. They asked me to send two references."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reference means a letter or contact from someone who knows your work.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "reference means a letter or contact from someone who knows your work."
+    }
+   ],
+   "ecran": {
+    "mot": "reference",
+    "exemple": "They asked me to send two references.",
+    "sens": "a letter or contact from someone who knows your work"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She asked me where did I live.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She asked me where I lived.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No did and no inversion in a reported question.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "She asked me where did I live.",
+    "juste": "She asked me where I lived.",
+    "pourquoi": "No did and no inversion in a reported question.",
+    "aide_fr": "Pas de did ni d'inversion dans une question rapportée."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He asked me where was the station.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He asked me where the station was.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Statement order: subject plus verb.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Statement order: subject + verb."
+    }
+   ],
+   "ecran": {
+    "faux": "He asked me where was the station.",
+    "juste": "He asked me where the station was.",
+    "pourquoi": "Statement order: subject + verb.",
+    "aide_fr": "Ordre affirmatif : sujet + verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She asked me do I like coffee.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She asked me if I liked coffee.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes whether.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Yes/no question: if / whether."
+    }
+   ],
+   "ecran": {
+    "faux": "She asked me do I like coffee.",
+    "juste": "She asked me if I liked coffee.",
+    "pourquoi": "Yes/no question: if / whether.",
+    "aide_fr": "Question fermée : if / whether."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He asked me what time is it.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He asked me what time it was.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Statement order and backshift.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He asked me what time is it.",
+    "juste": "He asked me what time it was.",
+    "pourquoi": "Statement order and backshift.",
+    "aide_fr": "Ordre affirmatif et recul des temps."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She asked if I was hungry?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She asked if I was hungry.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No question mark.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "She asked if I was hungry?",
+    "juste": "She asked if I was hungry.",
+    "pourquoi": "No question mark.",
+    "aide_fr": "Pas de point d'interrogation."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Brussels, after a job interview. Olivier tells his flatmate Emmanuel, from Kinshasa, about the questions he was asked.",
+   "personnages": {
+    "Emmanuel": "chauffeur-taxi-pied",
+    "Olivier": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Emmanuel",
+     "dit": "So, what did they ask you?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A direct question."
+    },
+    {
+     "qui": "Olivier",
+     "dit": "First, they asked me why I wanted to work for them.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Why + subject + verb."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Classic. What else?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "What else = what other things."
+    },
+    {
+     "qui": "Olivier",
+     "dit": "The manager asked me if I had ever managed a team, and how many people I had worked with.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "If + past perfect; how many + subject + verb."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Did they ask whether you spoke Dutch?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Whether = if."
+    },
+    {
+     "qui": "Olivier",
+     "dit": "Yes! And they wanted to know when I could start.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Can → could."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "That sounds positive. Anything else?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Anything else = any other thing."
+    },
+    {
+     "qui": "Olivier",
+     "dit": "At the end, they asked me to send them two references and told me not to worry about the test.",
+     "pose": "neutre",
+     "duree": 8.6,
+     "note": "Asked + to; told + not to."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Emmanuel": "chauffeur-taxi-pied",
+    "Olivier": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "So, what did they ask you?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Olivier",
+     "dit": "First, they asked me why I wanted to work for them.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Classic. What else?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    },
+    {
+     "qui": "Olivier",
+     "dit": "The manager asked me if I had ever managed a team, and how many people I had worked with.",
+     "pose": "neutre",
+     "duree": 8.1,
+     "pause": 9.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct reported question (a or b).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct reported question (a or b).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Where are you going?” a) She asked me where was I going. B) She asked me where I was going.",
+     "pose": "reflechi",
+     "duree": 8.6,
+     "ecrit": "“Where are you going?” a) She asked me where was I going. b) She asked me where I was going.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “b”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Where are you going?” a) She asked me where was I going. b) She asked me where I was going.",
+    "reponse": "b",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct reported question (a or b).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Do you like jazz?” a) He asked if I liked jazz. B) He asked did I like jazz.",
+     "pose": "reflechi",
+     "duree": 7.7,
+     "ecrit": "“Do you like jazz?” a) He asked if I liked jazz. b) He asked did I like jazz.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Do you like jazz?” a) He asked if I liked jazz. b) He asked did I like jazz.",
+    "reponse": "a",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct reported question (a or b).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“What time is it?” a) I asked what time it was. B) I asked what time was it.",
+     "pose": "reflechi",
+     "duree": 7.7,
+     "ecrit": "“What time is it?” a) I asked what time it was. b) I asked what time was it.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“What time is it?” a) I asked what time it was. b) I asked what time was it.",
+    "reponse": "a",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report the question, starting with “She asked me…”.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Report the question, starting with “She asked me…”.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Where do you work?”",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She asked me where I worked”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "“Where do you work?”",
+    "reponse": "She asked me where I worked.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report the question, starting with “She asked me…”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“What are you reading?”",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She asked me what I was reading”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "“What are you reading?”",
+    "reponse": "She asked me what I was reading.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report the question, starting with “She asked me…”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Why did you call?”",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She asked me why I had called”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "“Why did you call?”",
+    "reponse": "She asked me why I had called.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Reported wh- question: asked plus question word plus subject plus verb (no do, no inversion).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Reported wh- question: asked + question word + subject + verb (no do, no inversion)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes whether plus subject plus verb.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Yes/no question: asked + if / whether + subject + verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Backshift and pronoun changes as for statements.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "No question mark and no rising intonation.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Reported wh- question: asked + question word + subject + verb (no do, no inversion).",
+     "Yes/no question: asked + if / whether + subject + verb.",
+     "Backshift and pronoun changes as for statements.",
+     "No question mark and no rising intonation."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  25,
+  30
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-105/"
+}

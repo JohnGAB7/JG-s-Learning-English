@@ -1,0 +1,1280 @@
+{
+ "id": "b1-145",
+ "niveau": "B1",
+ "numero": 145,
+ "titre": "British, American and Canadian accents",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 688.0,
+ "personnages_secondaires": {
+  "Josiane": "cliente-pied",
+  "Tyler": "chauffeur-taxi-pied",
+  "Emma": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Vancouver, Josiane has just started at a cooperative. She talks to Emma, from Leeds, and Tyler, from Chicago.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She has an english accent.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: British, American and Canadian accents.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She has an English accent.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "British, American and Canadian accents",
+    "niveau": "B1",
+    "numero": 145
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There is not “one” British accent or “one” American accent: London, Liverpool, Glasgow, New York and Texas sound very different. For learning, we use models: the Southern British of dictionaries, the General American of the media, and standard Canadian English, which is very close to American.",
+     "pose": "presente",
+     "duree": 19.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Final R silent (British) or said (US, Canada), t between vowels means quick d (US, Canada), dance (Southern British) or (US, Canada).",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Look at the board. Final R silent (British) / said (US, Canada) · t between vowels = quick d (US, Canada) · dance /ɑː/ (Southern British) / /æ/ (US, Canada)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Final R silent (British) / said (US, Canada) · t between vowels = quick d (US, Canada) · dance /ɑː/ (Southern British) / /æ/ (US, Canada)",
+    "titre": "One English, many accents",
+    "aide_fr": "Un anglais, beaucoup d'accents"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": ". (t means quick d). (often).",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "/kɑːr/. /ˈwɔːtər/ (t = quick d). /dæns/. /hɑːt/. /nuː/ (often)."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "British (South)",
+     "American and Canadian"
+    ],
+    "lignes": [
+     [
+      "car",
+      "/kɑː/",
+      "/kɑːr/"
+     ],
+     [
+      "water",
+      "/ˈwɔːtə/",
+      "/ˈwɔːtər/ (t = quick d)"
+     ],
+     [
+      "dance",
+      "/dɑːns/",
+      "/dæns/"
+     ],
+     [
+      "hot",
+      "/hɒt/",
+      "/hɑːt/"
+     ],
+     [
+      "new",
+      "/njuː/",
+      "/nuː/ (often)"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "1) The R: Americans and Canadians say every r (car); in Southern British the final r is silent (car). 2) The T between two vowels: in North America it becomes a quick d (water sounds like “wa-der”). 3) The A: dance, bath and ask have a long in the south of England, and ⟦æ⟧ in North America and the north of England.",
+     "pose": "explique",
+     "duree": 27.4,
+     "ecrit": "1) The R: Americans and Canadians say every r (car /kɑːr/); in Southern British the final r is silent (car /kɑː/). 2) The T between two vowels: in North America it becomes a quick d (water ≈ “wa-der”). 3) The A: dance, bath and ask have a long /ɑː/ in the south of England, and /æ/ in North America and the north of England."
+    }
+   ],
+   "ecran": {
+    "titre": "Three big differences in sound",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "British (South)",
+      "American and Canadian"
+     ],
+     "lignes": [
+      [
+       "car",
+       "/kɑː/",
+       "/kɑːr/"
+      ],
+      [
+       "water",
+       "/ˈwɔːtə/",
+       "/ˈwɔːtər/ (t = quick d)"
+      ],
+      [
+       "dance",
+       "/dɑːns/",
+       "/dæns/"
+      ],
+      [
+       "hot",
+       "/hɒt/",
+       "/hɑːt/"
+      ],
+      [
+       "new",
+       "/njuː/",
+       "/nuː/ (often)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For some words it is not the general accent but the word itself, or its stress, that changes.",
+     "pose": "explique",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "In Canada you will hear both ways of saying schedule, and the letter Z is usually zed, as in Britain, while Americans say zee.",
+     "pose": "reflechi",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Words said differently",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "British",
+      "American"
+     ],
+     "lignes": [
+      [
+       "schedule",
+       "/ˈʃedjuːl/",
+       "/ˈskedʒuːl/"
+      ],
+      [
+       "tomato",
+       "/təˈmɑːtəʊ/",
+       "/təˈmeɪtoʊ/"
+      ],
+      [
+       "advertisement",
+       "/ədˈvɜːtɪsmənt/",
+       "/ˌædvərˈtaɪzmənt/"
+      ],
+      [
+       "garage",
+       "/ˈɡærɑːʒ/",
+       "/ɡəˈrɑːʒ/"
+      ],
+      [
+       "vitamin",
+       "/ˈvɪtəmɪn/",
+       "/ˈvaɪtəmɪn/"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To a foreign ear, it is very similar to American. One famous clue: before a voiceless consonant, the vowel in about or house starts higher in the mouth, which surprises Americans. Another clue is the little eh? At the end of a sentence to ask for agreement: Nice day, eh?",
+     "pose": "explique",
+     "duree": 21.4,
+     "ecrit": "To a foreign ear, it is very similar to American. One famous clue: before a voiceless consonant, the vowel in about or house starts higher in the mouth, which surprises Americans. Another clue is the little eh? at the end of a sentence to ask for agreement: Nice day, eh?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Canadian spelling mixes both systems: colour and centre as in Britain, but tire and organize as in the USA.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "The Canadian accent",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Knowing these pairs prevents misunderstandings when you travel. The spelling follows regular patterns: -our or -or, -re or -er, -ise or -ize.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Knowing these pairs prevents misunderstandings when you travel. The spelling follows regular patterns: -our / -or, -re / -er, -ise / -ize."
+    },
+    {
+     "qui": "john",
+     "dit": "Be careful with floors: the first floor is one level above the street in Britain, but at street level in the USA.",
+     "pose": "reflechi",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Vocabulary and spelling",
+    "tableau": {
+     "entetes": [
+      "British",
+      "American",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "flat",
+       "apartment",
+       "a home in a building"
+      ],
+      [
+       "lift",
+       "elevator",
+       "a machine that takes you up"
+      ],
+      [
+       "holiday",
+       "vacation",
+       "time away from work"
+      ],
+      [
+       "queue",
+       "line",
+       "people waiting"
+      ],
+      [
+       "petrol",
+       "gas",
+       "fuel for a car"
+      ],
+      [
+       "colour, centre, organise",
+       "color, center, organize",
+       "spelling"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "1) Choose ONE model for speaking and keep it. 2) Listen to two or three minutes of ANOTHER accent each day, with the transcript. 3) Write down two different sounds, then listen again without the text. Even ten minutes a week of different accents will help you.",
+     "pose": "explique",
+     "duree": 20.1
+    }
+   ],
+   "ecran": {
+    "titre": "How to train your ear",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She speaks with a slight Scottish accent.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speak WITH an accent.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "speak WITH an accent."
+    }
+   ],
+   "ecran": {
+    "phrase": "She speaks with a slight Scottish accent.",
+    "note": "speak WITH an accent."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I can understand her, although she has a strong accent.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Have a strong or slight accent.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "have a strong / slight accent."
+    }
+   ],
+   "ecran": {
+    "phrase": "I can understand her, although she has a strong accent.",
+    "note": "have a strong / slight accent."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In American English, “writer” and “rider” sound almost the same.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The quick d.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "In American English, “writer” and “rider” sound almost the same.",
+    "note": "The quick d."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What's on your schedule today?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "“Sh” or “sk” at the beginning: both are correct.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "“sh” or “sk” at the beginning: both are correct."
+    }
+   ],
+   "ecran": {
+    "phrase": "What's on your schedule today?",
+    "note": "“sh” or “sk” at the beginning: both are correct."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cold out there, eh?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eh? Means isn't it?",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "eh? = isn't it?"
+    }
+   ],
+   "ecran": {
+    "phrase": "Cold out there, eh?",
+    "note": "eh? = isn't it?"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Take the lift to the third floor.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "British; in the US: Take the elevator to the fourth floor!",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Take the lift to the third floor.",
+    "note": "British; in the US: Take the elevator to the fourth floor!"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Compare aloud: car, park, first, with and without r. Choose one version and keep it.",
+     "pose": "ecoute",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Compare aloud: car, park, first, with and without r. Choose one version and keep it."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Practise the American t: water, better, city, a lot of; a very light d, the tongue hardly touches.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Water. Better. City.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Practise the American t: water, better, city, a lot of; a very light d, the tongue hardly touches."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Accent (British), ⟦ˈæksent⟧ (American): stress at the beginning.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "accent /ˈæksənt/ (British), /ˈæksent/ (American): stress at the beginning."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "accent /ˈæksənt/ (British), /ˈæksent/ (American): stress at the beginning."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can't (Southern British) versus (American): in both, the vowel is full, while can is weak.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "can't /kɑːnt/ (Southern British) versus /kænt/ (American): in both, the vowel is full, while can is weak."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "can't /kɑːnt/ (Southern British) versus /kænt/ (American): in both, the vowel is full, while can is weak."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Accent. He has a strong accent.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "accent. He has a strong accent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Accent means the way people from one place speak.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "accent means the way people from one place speak."
+    }
+   ],
+   "ecran": {
+    "mot": "accent",
+    "exemple": "He has a strong accent.",
+    "sens": "the way people from one place speak"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pronounce. How do you pronounce this word?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "pronounce. How do you pronounce this word?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronounce means to make the sound of a word.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "pronounce means to make the sound of a word."
+    }
+   ],
+   "ecran": {
+    "mot": "pronounce",
+    "exemple": "How do you pronounce this word?",
+    "sens": "to make the sound of a word"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pronunciation. Her pronunciation is very clear.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "pronunciation. Her pronunciation is very clear."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronunciation means the way you say words.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "pronunciation means the way you say words."
+    }
+   ],
+   "ecran": {
+    "mot": "pronunciation",
+    "exemple": "Her pronunciation is very clear.",
+    "sens": "the way you say words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vowel. “A” is a vowel.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "vowel. “A” is a vowel."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Vowel means a, e, i, o or u, or its sound.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "vowel means a, e, i, o or u, or its sound."
+    }
+   ],
+   "ecran": {
+    "mot": "vowel",
+    "exemple": "“A” is a vowel.",
+    "sens": "a, e, i, o or u, or its sound"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Silent. The “k” in “knife” is silent.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "silent. The “k” in “knife” is silent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Silent means written but not pronounced.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "silent means written but not pronounced."
+    }
+   ],
+   "ecran": {
+    "mot": "silent",
+    "exemple": "The “k” in “knife” is silent.",
+    "sens": "written but not pronounced"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stress. The stress is on the first syllable.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "stress. The stress is on the first syllable."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stress means the part of a word you say more strongly.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "stress means the part of a word you say more strongly."
+    }
+   ],
+   "ecran": {
+    "mot": "stress",
+    "exemple": "The stress is on the first syllable.",
+    "sens": "the part of a word you say more strongly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Schedule. My schedule is full today.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "schedule. My schedule is full today."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Schedule means a plan of activities and times.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "schedule means a plan of activities and times."
+    }
+   ],
+   "ecran": {
+    "mot": "schedule",
+    "exemple": "My schedule is full today.",
+    "sens": "a plan of activities and times"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Consistent. Be consistent in your spelling.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "consistent. Be consistent in your spelling."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Consistent means always doing something in the same way.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "consistent means always doing something in the same way."
+    }
+   ],
+   "ecran": {
+    "mot": "consistent",
+    "exemple": "Be consistent in your spelling.",
+    "sens": "always doing something in the same way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Standard. This is the standard form.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "standard. This is the standard form."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Standard means usual and accepted by most people.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "standard means usual and accepted by most people."
+    }
+   ],
+   "ecran": {
+    "mot": "standard",
+    "exemple": "This is the standard form.",
+    "sens": "usual and accepted by most people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Regional. It's a regional accent.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "regional. It's a regional accent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Regional means belonging to one part of a country.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "regional means belonging to one part of a country."
+    }
+   ],
+   "ecran": {
+    "mot": "regional",
+    "exemple": "It's a regional accent.",
+    "sens": "belonging to one part of a country"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She has an english accent.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has an English accent.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Capital letter for languages and nationalities.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "She has an english accent.",
+    "juste": "She has an English accent.",
+    "pourquoi": "Capital letter for languages and nationalities.",
+    "aide_fr": "Majuscule aux langues et aux nationalités."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He speaks with american accent.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He speaks with an American accent.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need the article plus a capital letter.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "You need the article + a capital letter."
+    }
+   ],
+   "ecran": {
+    "faux": "He speaks with american accent.",
+    "juste": "He speaks with an American accent.",
+    "pourquoi": "You need the article + a capital letter.",
+    "aide_fr": "Article obligatoire + majuscule."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I took the lift to my appartment.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I took the lift to my flat. Or I took the elevator to my apartment.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: I took the lift to my flat. / I took the elevator to my apartment.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apartment has one p; be consistent.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I took the lift to my appartment.",
+    "juste": "I took the lift to my flat. / I took the elevator to my apartment.",
+    "pourquoi": "Apartment has one p; be consistent.",
+    "aide_fr": "Apartment avec un seul p ; reste cohérent."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My favorite colour is green.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My favourite colour is green. Or My favorite color is green.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: My favourite colour is green. / My favorite color is green.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do not mix two spellings in one text.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "My favorite colour is green.",
+    "juste": "My favourite colour is green. / My favorite color is green.",
+    "pourquoi": "Do not mix two spellings in one text.",
+    "aide_fr": "Ne mélange pas les orthographes dans un même texte."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In London, I live at the first floor.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In London, I live on the first floor.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the first floor.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "In London, I live at the first floor.",
+    "juste": "In London, I live on the first floor.",
+    "pourquoi": "On the first floor.",
+    "aide_fr": "On the first floor."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Vancouver, Josiane has just started at a cooperative. She talks to Emma, from Leeds, and Tyler, from Chicago.",
+   "personnages": {
+    "Josiane": "cliente-pied",
+    "Tyler": "chauffeur-taxi-pied",
+    "Emma": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Josiane",
+     "dit": "Sorry, Tyler, did you say “rider” or “writer”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "The quick American d."
+    },
+    {
+     "qui": "Tyler",
+     "dit": "Writer! My sister's a writer. I guess they sound the same when I say them.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "I guess: typically American."
+    },
+    {
+     "qui": "Emma",
+     "dit": "Americans do that with “water” too. I can hear every letter in mine!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "A joke between accents."
+    },
+    {
+     "qui": "Tyler",
+     "dit": "Every letter? You don't even say the R at the end!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "The silent R in British English."
+    },
+    {
+     "qui": "Josiane",
+     "dit": "So which one should I learn?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A common question."
+    },
+    {
+     "qui": "Emma",
+     "dit": "Whichever you like. Just choose one and be consistent.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Good advice."
+    },
+    {
+     "qui": "Tyler",
+     "dit": "And you're in Canada, so you'll hear a bit of everything, eh?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "He plays with the Canadian eh."
+    },
+    {
+     "qui": "Josiane",
+     "dit": "Then I'll keep my own accent and train my ears!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "The right aim."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Josiane": "cliente-pied",
+    "Tyler": "chauffeur-taxi-pied",
+    "Emma": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Josiane",
+     "dit": "Sorry, Tyler, did you say “rider” or “writer”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Tyler",
+     "dit": "Writer! My sister's a writer. I guess they sound the same when I say them.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Emma",
+     "dit": "Americans do that with “water” too. I can hear every letter in mine!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Tyler",
+     "dit": "Every letter? You don't even say the R at the end!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write GB or US.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write GB or US.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "We went on vacation in July.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “US”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We went on vacation in July.",
+    "reponse": "US",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write GB or US.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The lift is broken again.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “GB”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The lift is broken again.",
+    "reponse": "GB",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write GB or US.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I live in a small apartment.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “US”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I live in a small apartment.",
+    "reponse": "US",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which accent is it? Write GB (south of England) or US.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Which accent is it? Write GB (south of England) or US.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Dance",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "dance /dæns/",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “US”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "dance /dæns/",
+    "reponse": "US",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which accent is it? Write GB (south of England) or US.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Car",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "car /kɑː/",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “GB”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "car /kɑː/",
+    "reponse": "GB",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which accent is it? Write GB (south of England) or US.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Schedule",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "schedule /ˈskedʒuːl/",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “US”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "schedule /ˈskedʒuːl/",
+    "reponse": "US",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There is no “best” accent: aim to be clear.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Final R: silent in the south of England, said in North America.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "T between vowels: quick d in North America (water, city).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Canada: sounds close to American, mixed spelling (colour, but organize).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "There is no “best” accent: aim to be clear.",
+     "Final R: silent in the south of England, said in North America.",
+     "T between vowels: quick d in North America (water, city).",
+     "Canada: sounds close to American, mixed spelling (colour, but organize)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-145/"
+}

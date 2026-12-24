@@ -1,0 +1,1208 @@
+{
+ "id": "b1-117",
+ "niveau": "B1",
+ "numero": 117,
+ "titre": "So and such",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 654.0,
+ "personnages_secondaires": {
+  "Aïcha": "responsable-pied",
+  "Kevin": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Kevin is back from a weekend at the Montreal jazz festival and tells his colleague Aïcha about it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "It was so a beautiful day.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: So and such.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: It was such a beautiful day.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "So and such",
+    "niveau": "B1",
+    "numero": 117
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“So” goes before an adjective on its own (with no noun after it) or before an adverb. It is more expressive than “very”: it often shows an emotion or reaction (surprise, admiration, annoyance).",
+     "pose": "presente",
+     "duree": 14.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. So plus adjective or adverb, such (a or an) plus (adjective) plus noun, so many or much plus noun, … (that) plus result.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Look at the board. so + adjective / adverb · such (a / an) + (adjective) + noun · so many / much + noun · … (that) + result."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "so + adjective / adverb · such (a / an) + (adjective) + noun · so many / much + noun · … (that) + result",
+    "titre": "So + adjective or adverb",
+    "aide_fr": "So + adjectif ou adverbe"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No noun. A after such. No article. No article. A strong opinion.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "no noun. a after such. no article. no article. a strong opinion."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Pattern",
+     "Example",
+     "Note"
+    ],
+    "lignes": [
+     [
+      "so + adjective",
+      "The day was so hot.",
+      "no noun"
+     ],
+     [
+      "such a + adjective + singular noun",
+      "It was such a hot day.",
+      "a after such"
+     ],
+     [
+      "such + adjective + plural noun",
+      "They are such kind people.",
+      "no article"
+     ],
+     [
+      "such + adjective + uncountable noun",
+      "We had such good weather.",
+      "no article"
+     ],
+     [
+      "such a + noun (no adjective)",
+      "He's such a liar!",
+      "a strong opinion"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Such” goes before a noun phrase. With a singular countable noun, put “a or an” AFTER such: such a plus (adjective) plus noun. With a plural or uncountable noun, there is no article: such plus (adjective) plus noun.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "“Such” goes before a noun phrase. With a singular countable noun, put “a / an” AFTER such: such a + (adjective) + noun. With a plural or uncountable noun, there is no article: such + (adjective) + noun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remember: “so plus adjective” when the adjective is alone; “such plus noun” as soon as there is a noun.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Remember: “so + adjective” when the adjective is alone; “such + noun” as soon as there is a noun."
+    }
+   ],
+   "ecran": {
+    "titre": "Such + (a / an) + adjective + noun",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Example",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "so + adjective",
+       "The day was so hot.",
+       "no noun"
+      ],
+      [
+       "such a + adjective + singular noun",
+       "It was such a hot day.",
+       "a after such"
+      ],
+      [
+       "such + adjective + plural noun",
+       "They are such kind people.",
+       "no article"
+      ],
+      [
+       "such + adjective + uncountable noun",
+       "We had such good weather.",
+       "no article"
+      ],
+      [
+       "such a + noun (no adjective)",
+       "He's such a liar!",
+       "a strong opinion"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Before a quantity, use so plus many or much or few or little: so many people (countable), so much traffic (uncountable), so few chairs, so little time.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "Before a quantity, use so + many / much / few / little: so many people (countable), so much traffic (uncountable), so few chairs, so little time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Such a lot of” is the informal equivalent for both kinds of noun: such a lot of work, such a lot of problems. Don't say “such many” or “so a lot of”.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "So many, so much, such a lot of",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Add “that” plus a clause to show the result. In speech, “that” is often left out: “I was so tired I fell asleep on the bus.”",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Add “that” + a clause to show the result. In speech, “that” is often left out: “I was so tired I fell asleep on the bus.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The same patterns apply: so plus adjective or adverb or quantity plus that; such (a) plus noun plus that.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "The same patterns apply: so + adjective / adverb / quantity + that; such (a) + noun + that."
+    }
+   ],
+   "ecran": {
+    "titre": "Result: so … that / such … that",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“So” is very common in speech, especially for emotions: “I'm so sorry”, “Thank you so much”, “It's so nice to see you”. In formal writing, people often prefer extremely, very, particularly.",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Such” can also mean “of this kind, like that”: “I've never seen such a thing”; “such as” means “for example, like”: “fruit such as mangoes and papayas”.",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "“Such” can also mean “of this kind, like that”: “I've never seen such a thing”; “such as” = “for example, like”: “fruit such as mangoes and papayas”."
+    }
+   ],
+   "ecran": {
+    "titre": "Other uses and register",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The view from Mount Cameroon is so beautiful!",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "So plus adjective: emotion.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "so + adjective: emotion."
+    }
+   ],
+   "ecran": {
+    "phrase": "The view from Mount Cameroon is so beautiful!",
+    "note": "so + adjective: emotion."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You speak so quickly — I can't follow you.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "So plus adverb.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "so + adverb."
+    }
+   ],
+   "ecran": {
+    "phrase": "You speak so quickly — I can't follow you.",
+    "note": "so + adverb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm so happy you came!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "So plus adjective.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "so + adjective."
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm so happy you came!",
+    "note": "so + adjective."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "There were so many people at the concert in Abidjan!",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "So many plus plural.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "so many + plural."
+    }
+   ],
+   "ecran": {
+    "phrase": "There were so many people at the concert in Abidjan!",
+    "note": "so many + plural."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have so much work this week.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "So much plus uncountable.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "so much + uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "I have so much work this week.",
+    "note": "so much + uncountable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We had such a lot of fun at the wedding.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Such a lot of plus uncountable.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "such a lot of + uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "We had such a lot of fun at the wedding.",
+    "note": "such a lot of + uncountable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“So” is often lengthened and stressed for emotion: It was SOOO good! (UK).",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“so” is often lengthened and stressed for emotion: It was SOOO good! /səʊ/ (UK)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“so” is often lengthened and stressed for emotion: It was SOOO good! /səʊ/ (UK)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Such” is ⟦sʌtʃ⟧: a short u as in “cup”, and ch at the end as in “match”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“such” is /sʌtʃ/: a short u as in “cup”, and /tʃ/ at the end as in “match”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Such. Cup. Match.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“such” is /sʌtʃ/: a short u as in “cup”, and /tʃ/ at the end as in “match”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “such a”, the words link: ⟦ˈsʌtʃ ə⟧, almost “sutcha”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "In “such a”, the words link: /ˈsʌtʃ ə/, almost “sutcha”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Such a. Sutcha.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “such a”, the words link: /ˈsʌtʃ ə/, almost “sutcha”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “so … that”, “that” is weak: ⟦ðət⟧; the stress is on so and the adjective: so TIRED that…",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "In “so … that”, “that” is weak: /ðət/; the stress is on so and the adjective: so TIRED that…"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: That.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “so … that”, “that” is weak: /ðət/; the stress is on so and the adjective: so TIRED that…"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So. I'm so glad you're here.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "so. I'm so glad you're here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So means very (with emotion); to such a degree.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "so means very (with emotion); to such a degree."
+    }
+   ],
+   "ecran": {
+    "mot": "so",
+    "exemple": "I'm so glad you're here.",
+    "sens": "very (with emotion); to such a degree"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Such. It was such a long trip.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "such. It was such a long trip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Such means very (before a noun phrase); of this kind.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "such means very (before a noun phrase); of this kind."
+    }
+   ],
+   "ecran": {
+    "mot": "such",
+    "exemple": "It was such a long trip.",
+    "sens": "very (before a noun phrase); of this kind"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Talented. She's such a talented singer.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "talented. She's such a talented singer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Talented means with a natural ability to do something well.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "talented means with a natural ability to do something well."
+    }
+   ],
+   "ecran": {
+    "mot": "talented",
+    "exemple": "She's such a talented singer.",
+    "sens": "with a natural ability to do something well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exhausted. I was so exhausted that I slept for ten hours.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "exhausted. I was so exhausted that I slept for ten hours."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exhausted means extremely tired.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "exhausted means extremely tired."
+    }
+   ],
+   "ecran": {
+    "mot": "exhausted",
+    "exemple": "I was so exhausted that I slept for ten hours.",
+    "sens": "extremely tired"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Crowded. The market was so crowded.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "crowded. The market was so crowded."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Crowded means full of people.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "crowded means full of people."
+    }
+   ],
+   "ecran": {
+    "mot": "crowded",
+    "exemple": "The market was so crowded.",
+    "sens": "full of people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hardly. We could hardly hear each other.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hardly. We could hardly hear each other."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hardly means almost not.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "hardly means almost not."
+    }
+   ],
+   "ecran": {
+    "mot": "hardly",
+    "exemple": "We could hardly hear each other.",
+    "sens": "almost not"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fine. He got a fine for driving so fast.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "fine. He got a fine for driving so fast."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fine means money you pay as a punishment.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "fine means money you pay as a punishment."
+    }
+   ],
+   "ecran": {
+    "mot": "fine",
+    "exemple": "He got a fine for driving so fast.",
+    "sens": "money you pay as a punishment"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Delicious. It was such a delicious meal.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "delicious. It was such a delicious meal."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delicious means with a very good taste.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "delicious means with a very good taste."
+    }
+   ],
+   "ecran": {
+    "mot": "delicious",
+    "exemple": "It was such a delicious meal.",
+    "sens": "with a very good taste"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boring. The lecture was so boring.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "boring. The lecture was so boring."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boring means not interesting.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "boring means not interesting."
+    }
+   ],
+   "ecran": {
+    "mot": "boring",
+    "exemple": "The lecture was so boring.",
+    "sens": "not interesting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Such as. I love fruit such as mangoes.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "such as. I love fruit such as mangoes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Such as means for example.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "such as means for example."
+    }
+   ],
+   "ecran": {
+    "mot": "such as",
+    "exemple": "I love fruit such as mangoes.",
+    "sens": "for example"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was so a beautiful day.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was such a beautiful day.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a noun: such a, not so a.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "It was so a beautiful day.",
+    "juste": "It was such a beautiful day.",
+    "pourquoi": "With a noun: such a, not so a.",
+    "aide_fr": "Avec un nom : such a, pas so a."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They are so nice people.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They are such nice people.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective plus plural noun: such.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Adjective + plural noun: such."
+    }
+   ],
+   "ecran": {
+    "faux": "They are so nice people.",
+    "juste": "They are such nice people.",
+    "pourquoi": "Adjective + plural noun: such.",
+    "aide_fr": "Adjectif + nom pluriel : such."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She's such kind.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She's so kind.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective alone: so.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "She's such kind.",
+    "juste": "She's so kind.",
+    "pourquoi": "Adjective alone: so.",
+    "aide_fr": "Adjectif seul : so."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was a such good idea.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was such a good idea.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The article goes after such.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "It was a such good idea.",
+    "juste": "It was such a good idea.",
+    "pourquoi": "The article goes after such.",
+    "aide_fr": "L'article se place après such."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "There were such many cars.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There were so many cars.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quantity: so many or so much.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Quantity: so many / so much."
+    }
+   ],
+   "ecran": {
+    "faux": "There were such many cars.",
+    "juste": "There were so many cars.",
+    "pourquoi": "Quantity: so many / so much.",
+    "aide_fr": "Quantité : so many / so much."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Kevin is back from a weekend at the Montreal jazz festival and tells his colleague Aïcha about it.",
+   "personnages": {
+    "Aïcha": "responsable-pied",
+    "Kevin": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Aïcha",
+     "dit": "So, how was the jazz festival?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Here “so” just starts the conversation."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Amazing! There were so many people that we could hardly move.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "so many … that."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "And the music?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "A short question."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "It was such good music. The last band was so talented that everyone was dancing.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "such + uncountable; so + adjective + that."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "Lucky you! Was the weather OK?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A common reaction."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "We had such a hot weekend — 32 degrees! And the concerts finished so late.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "such a + adjective + noun; so + adverb."
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "You must be so tired.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "so + adjective."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "I am! I had such a lot of fun, but I need a holiday after my holiday!",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "such a lot of."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Aïcha": "responsable-pied",
+    "Kevin": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "So, how was the jazz festival?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Amazing! There were so many people that we could hardly move.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Aïcha",
+     "dit": "And the music?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    },
+    {
+     "qui": "Kevin",
+     "dit": "It was such good music. The last band was so talented that everyone was dancing.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or such (a / an if needed).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with so or such (a or an if needed).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Your turn. Complete with so or such (a / an if needed)."
+    },
+    {
+     "qui": "john",
+     "dit": "The soup is … hot that I can't eat it.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The soup is ___ hot that I can't eat it.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or such (a / an if needed).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was … interesting book.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “such an”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "It was ___ interesting book.",
+    "reponse": "such an",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or such (a / an if needed).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They are … friendly neighbours.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “such”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They are ___ friendly neighbours.",
+    "reponse": "such",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so many, so much or such a lot of (sometimes two answers).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with so many, so much or such a lot of (sometimes two answers).",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "There's … traffic in Lagos.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so much or such a lot of”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “so much / such a lot of”."
+    }
+   ],
+   "ecran": {
+    "question": "There's ___ traffic in Lagos.",
+    "reponse": "so much / such a lot of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so many, so much or such a lot of (sometimes two answers).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got … emails to answer.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so many or such a lot of”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “so many / such a lot of”."
+    }
+   ],
+   "ecran": {
+    "question": "I've got ___ emails to answer.",
+    "reponse": "so many / such a lot of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so many, so much or such a lot of (sometimes two answers).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She spent … money on clothes.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so much or such a lot of”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “so much / such a lot of”."
+    }
+   ],
+   "ecran": {
+    "question": "She spent ___ money on clothes.",
+    "reponse": "so much / such a lot of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "So plus adjective or adverb alone (so hot, so quickly).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "so + adjective / adverb alone (so hot, so quickly)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Such plus (a or an) plus (adjective) plus noun (such a hot day, such kind people, such good weather).",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "such + (a / an) + (adjective) + noun (such a hot day, such kind people, such good weather)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So many or so much or so few or so little plus noun; such a lot of plus noun.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "so many / so much / so few / so little + noun; such a lot of + noun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Result: so or such … (that) plus clause.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Result: so / such … (that) + clause."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "so + adjective / adverb alone (so hot, so quickly).",
+     "such + (a / an) + (adjective) + noun (such a hot day, such kind people, such good weather).",
+     "so many / so much / so few / so little + noun; such a lot of + noun.",
+     "Result: so / such … (that) + clause."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-117/"
+}

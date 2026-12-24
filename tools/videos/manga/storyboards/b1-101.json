@@ -1,0 +1,1153 @@
+{
+ "id": "b1-101",
+ "niveau": "B1",
+ "numero": 101,
+ "titre": "Relative clauses (who, which, that)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 741.0,
+ "personnages_secondaires": {
+  "Sophie": "voisine-tresses-pied",
+  "Ahmed": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Toronto, at an evening event with colleagues. Sophie introduces people to Ahmed, who has just arrived from Algiers.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The man which lives here is a doctor.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Relative clauses (who, which, that).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: The man who lives here is a doctor.",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Relative clauses (who, which, that)",
+    "niveau": "B1",
+    "numero": 101
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A relative pronoun replaces a noun we have just mentioned and introduces a clause that describes it. Who is for people, which for things and (usually) animals, and that for people and things.",
+     "pose": "presente",
+     "duree": 14.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Person plus who or that, thing plus which or that, non-defining (between commas): who or which (never that).",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. person + who / that · thing + which / that · non-defining (between commas): who / which (never that)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "person + who / that · thing + which / that · non-defining (between commas): who / which (never that)",
+    "titre": "Who, which, that",
+    "aide_fr": "Who, which, that"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The nurse who (that) helped me was very kind. The bus which (that) goes to the airport leaves at six. The dog which (that) lives next door barks all night. It's the best film that I've ever seen.",
+     "pose": "montre",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Noun",
+     "Pronoun",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "person",
+      "who / that",
+      "The nurse who (that) helped me was very kind."
+     ],
+     [
+      "thing",
+      "which / that",
+      "The bus which (that) goes to the airport leaves at six."
+     ],
+     [
+      "animal",
+      "which / that (who for a pet you see as a person)",
+      "The dog which (that) lives next door barks all night."
+     ],
+     [
+      "after all, everything, nothing, something, a superlative",
+      "that (preferred)",
+      "It's the best film that I've ever seen."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If the relative pronoun is the subject of the verb in the clause, the verb comes straight after it: “the man who lives here” (he lives here).",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "If the pronoun is the object, another subject follows it: “the man who I met” (I met the man). The pronoun replaces the object, so never repeat him, her or it in the clause.",
+     "pose": "explique",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "titre": "Subject and object relative clauses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the verb in the clause has a preposition (live in, talk to, look for, work with), the preposition usually stays at the end of the clause in everyday English: “the city that I live in”, “the person who I talked to”.",
+     "pose": "explique",
+     "duree": 18.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In formal English, the preposition goes before the pronoun, and then we use which or whom (never that or who): “the city in which I live”, “the person to whom I spoke”.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Prepositions in relative clauses",
+    "tableau": {
+     "entetes": [
+      "Everyday",
+      "Formal"
+     ],
+     "lignes": [
+      [
+       "the house that I grew up in",
+       "the house in which I grew up"
+      ],
+      [
+       "the colleague who I work with",
+       "the colleague with whom I work"
+      ],
+      [
+       "the job that she applied for",
+       "the job for which she applied"
+      ],
+      [
+       "the hotel that we stayed at / where we stayed",
+       "the hotel at which we stayed"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Defining relative clause: necessary to know who or what we mean. No commas. “My brother who lives in Canada is a doctor” (I have several brothers; I mean the one in Canada).",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Non-defining relative clause: it adds extra information about someone or something already identified. It goes between commas, and that is not allowed: use who or which. “My brother, who lives in Canada, is a doctor” (I have only one brother).",
+     "pose": "explique",
+     "duree": 17.1
+    }
+   ],
+   "ecran": {
+    "titre": "Defining or non-defining?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use where after a place (the town where I was born), when after a time (the day when we met, the year when…), and why after reason (the reason why she left).",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "When and why are often left out or replaced by that: “the day (that) we met”, “the reason (that) she left”. Don't confuse where (a place where something happens) and which: “the city which I visited” (object of visit) or “the city where I live” (the place where I live).",
+     "pose": "explique",
+     "duree": 21.4,
+     "ecrit": "When and why are often left out or replaced by that: “the day (that) we met”, “the reason (that) she left”. Don't confuse where (a place where something happens) and which: “the city which I visited” (object of visit) / “the city where I live” (the place where I live)."
+    }
+   ],
+   "ecran": {
+    "titre": "Where, when, why",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The girl who won the prize is from Bamenda.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subject: who plus verb (she won).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Subject: who + verb (she won)."
+    }
+   ],
+   "ecran": {
+    "phrase": "The girl who won the prize is from Bamenda.",
+    "note": "Subject: who + verb (she won)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The girl who I met at the party is from Bamenda.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Object: who plus subject plus verb (I met her).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Object: who + subject + verb (I met her)."
+    }
+   ],
+   "ecran": {
+    "phrase": "The girl who I met at the party is from Bamenda.",
+    "note": "Object: who + subject + verb (I met her)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The phone that I bought last week has stopped working.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Object: no “it” after bought.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The phone that I bought last week has stopped working.",
+    "note": "Object: no “it” after bought."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The phone that costs 300 euros is too expensive.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Subject: that plus verb.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Subject: that + verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "The phone that costs 300 euros is too expensive.",
+    "note": "Subject: that + verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Paris, which is the capital of France, has twenty districts.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Non-defining: extra information, between commas.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Paris, which is the capital of France, has twenty districts.",
+    "note": "Non-defining: extra information, between commas."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My mother, who is 70, still works.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "No that in a non-defining clause.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "My mother, who is 70, still works.",
+    "note": "No that in a non-defining clause."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who, which (like “witch”); relative that is weak: “the book that I read”.",
+     "pose": "ecoute",
+     "duree": 9.0,
+     "ecrit": "who /huː/, which /wɪtʃ/ (like “witch”); relative that is weak /ðət/: “the book that I read” /ðə ˈbʊk ðət aɪ ˈred/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Witch. The book that I read.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "who /huː/, which /wɪtʃ/ (like “witch”); relative that is weak /ðət/: “the book that I read” /ðə ˈbʊk ðət aɪ ˈred/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say a defining clause in one breath, with no pause: “the man who lives next door”.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The man who lives next door.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Say a defining clause in one breath, with no pause: “the man who lives next door”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A non-defining clause has small pauses around it and a slightly lower voice, like brackets: “My brother | who lives in Canada | is a doctor”.",
+     "pose": "ecoute",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A non-defining clause has small pauses around it and a slightly lower voice, like brackets: “My brother | who lives in Canada | is a doctor”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Where and were sound different: don't mix them up in writing either.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "where /weə/ and were /wɜː/ sound different: don't mix them up in writing either."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "where /weə/ and were /wɜː/ sound different: don't mix them up in writing either."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Colleague. The colleague who sits next to me is from Dakar.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "colleague. The colleague who sits next to me is from Dakar."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Colleague means a person you work with.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "colleague means a person you work with."
+    }
+   ],
+   "ecran": {
+    "mot": "colleague",
+    "exemple": "The colleague who sits next to me is from Dakar.",
+    "sens": "a person you work with"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neighbour. Our neighbour, who is a nurse, works at night.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "neighbour. Our neighbour, who is a nurse, works at night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neighbour means a person who lives near you (US: neighbor).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "neighbour means a person who lives near you (US: neighbor)."
+    }
+   ],
+   "ecran": {
+    "mot": "neighbour",
+    "exemple": "Our neighbour, who is a nurse, works at night.",
+    "sens": "a person who lives near you (US: neighbor)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Belong to. The car which belongs to my uncle is red.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "belong to. The car which belongs to my uncle is red."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Belong to means to be owned by.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "belong to means to be owned by."
+    }
+   ],
+   "ecran": {
+    "mot": "belong to",
+    "exemple": "The car which belongs to my uncle is red.",
+    "sens": "to be owned by"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Grow up. This is the town where I grew up.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "grow up. This is the town where I grew up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Grow up means to change from a child to an adult.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "grow up means to change from a child to an adult."
+    }
+   ],
+   "ecran": {
+    "mot": "grow up",
+    "exemple": "This is the town where I grew up.",
+    "sens": "to change from a child to an adult"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apply for. The job that she applied for is in Ottawa.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "apply for. The job that she applied for is in Ottawa."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apply for means to ask formally for a job, a place, etc.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "apply for means to ask formally for a job, a place, etc.."
+    }
+   ],
+   "ecran": {
+    "mot": "apply for",
+    "exemple": "The job that she applied for is in Ottawa.",
+    "sens": "to ask formally for a job, a place, etc."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Run. She runs a small company that makes furniture.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "run. She runs a small company that makes furniture."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Run means to manage a business or organisation.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "run means to manage a business or organisation."
+    }
+   ],
+   "ecran": {
+    "mot": "run",
+    "exemple": "She runs a small company that makes furniture.",
+    "sens": "to manage a business or organisation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recommend. The restaurant that you recommended was great.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "recommend. The restaurant that you recommended was great."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend means to say that something is good.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "recommend means to say that something is good."
+    }
+   ],
+   "ecran": {
+    "mot": "recommend",
+    "exemple": "The restaurant that you recommended was great.",
+    "sens": "to say that something is good"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reason. That's the reason why I called you.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "reason. That's the reason why I called you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reason means the cause of something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "reason means the cause of something."
+    }
+   ],
+   "ecran": {
+    "mot": "reason",
+    "exemple": "That's the reason why I called you.",
+    "sens": "the cause of something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The one. He's the one who organised the trip.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "the one. He's the one who organised the trip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The one means the person or thing (already mentioned).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "the one means the person or thing (already mentioned)."
+    }
+   ],
+   "ecran": {
+    "mot": "the one",
+    "exemple": "He's the one who organised the trip.",
+    "sens": "the person or thing (already mentioned)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The man which lives here is a doctor.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The man who lives here is a doctor.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a person: who or that, not which.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "The man which lives here is a doctor.",
+    "juste": "The man who lives here is a doctor.",
+    "pourquoi": "For a person: who or that, not which.",
+    "aide_fr": "Pour une personne : who ou that, pas which."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The book that I read it was boring.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The book that I read was boring.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The relative pronoun already replaces the object: no it.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "The book that I read it was boring.",
+    "juste": "The book that I read was boring.",
+    "pourquoi": "The relative pronoun already replaces the object: no it.",
+    "aide_fr": "Le pronom relatif remplace déjà le complément : pas de it."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My father, that is a teacher, lives in Liège.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My father, who is a teacher, lives in Liège.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "That is not possible in a non-defining clause (with commas).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "My father, that is a teacher, lives in Liège.",
+    "juste": "My father, who is a teacher, lives in Liège.",
+    "pourquoi": "That is not possible in a non-defining clause (with commas).",
+    "aide_fr": "That est impossible dans une relative explicative (entre virgules)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The city where I visited was beautiful.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The city that (which) I visited was beautiful.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Visit takes a direct object: which or that, not where.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Visit takes a direct object: which / that, not where."
+    }
+   ],
+   "ecran": {
+    "faux": "The city where I visited was beautiful.",
+    "juste": "The city that (which) I visited was beautiful.",
+    "pourquoi": "Visit takes a direct object: which / that, not where.",
+    "aide_fr": "Visit a un complément direct : which / that, pas where."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The woman who she called me is my aunt.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The woman who called me is my aunt.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subject clause: no second subject she.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The woman who she called me is my aunt.",
+    "juste": "The woman who called me is my aunt.",
+    "pourquoi": "Subject clause: no second subject she.",
+    "aide_fr": "Relative sujet : pas de second sujet she."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Toronto, at an evening event with colleagues. Sophie introduces people to Ahmed, who has just arrived from Algiers.",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Ahmed": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "Do you see the woman who's talking to the manager?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Subject clause: who + verb."
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "The one in the red dress?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The one = the woman."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Yes. That's Grace, who runs our office in Montreal.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Non-defining: extra information about Grace."
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "Is she the person that I need to send my report to?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Preposition at the end."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Exactly. And the man who's standing next to her is Daniel. He's the one who organised this party.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Two defining clauses."
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "The food that he chose is excellent.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Object clause: that + subject + verb."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "He ordered it from a restaurant which belongs to his cousin, which is very convenient!",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "The second which refers to the whole idea."
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "Can you introduce me to the people who work in marketing?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Who for people."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Ahmed": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Do you see the woman who's talking to the manager?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "The one in the red dress?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Yes. That's Grace, who runs our office in Montreal.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Ahmed",
+     "dit": "Is she the person that I need to send my report to?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with who or which.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with who or which.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "The teacher … taught me English lives in Douala.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “who”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The teacher ___ taught me English lives in Douala.",
+    "reponse": "who",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with who or which.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The laptop … I bought is very fast.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “which”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The laptop ___ I bought is very fast.",
+    "reponse": "which",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with who or which.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have a friend … speaks five languages.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “who”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I have a friend ___ speaks five languages.",
+    "reponse": "who",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if that can replace who or which in the sentence (yes / no).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say if that can replace who or which in the sentence (yes or no).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Your turn. Say if that can replace who or which in the sentence (yes / no)."
+    },
+    {
+     "qui": "john",
+     "dit": "The film which we watched was long.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “yes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The film which we watched was long.",
+    "reponse": "yes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if that can replace who or which in the sentence (yes / no).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My sister, who lives in Lyon, is a lawyer.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “no (non-defining clause with commas)”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "My sister, who lives in Lyon, is a lawyer.",
+    "reponse": "no (non-defining clause with commas)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if that can replace who or which in the sentence (yes / no).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The man who repaired my car was very fast.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “yes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The man who repaired my car was very fast.",
+    "reponse": "yes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "People: who or that; things and animals: which or that.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "People: who / that; things and animals: which / that."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The relative pronoun replaces the subject or the object: never add him or it again.",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "The relative pronoun replaces the subject or the object: never add him / it again."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Preposition at the end of the clause (everyday) or before which or whom (formal), never before that.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Preposition at the end of the clause (everyday) or before which / whom (formal), never before that."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Non-defining clause between commas: who or which, never that.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "People: who / that; things and animals: which / that.",
+     "The relative pronoun replaces the subject or the object: never add him / it again.",
+     "Preposition at the end of the clause (everyday) or before which / whom (formal), never before that.",
+     "Non-defining clause between commas: who or which, never that."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-101/"
+}

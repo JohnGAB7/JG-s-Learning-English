@@ -1,0 +1,1214 @@
+{
+ "id": "b1-114",
+ "niveau": "B1",
+ "numero": 114,
+ "titre": "Indirect questions (Could you tell me where…?)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 760.0,
+ "personnages_secondaires": {
+  "Receptionist": "serveuse-pied",
+  "Mariam": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Mariam has just arrived in Toronto for an internship. She phones the student residence where she will stay.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Could you tell me where is the bank?",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Indirect questions (Could you tell me where?).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Almost! Today's lesson: Indirect questions (Could you tell me where…?)."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Could you tell me where the bank is?",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Indirect questions (Could you tell me where…?)",
+    "niveau": "B1",
+    "numero": 114
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A direct question can sound abrupt when you speak to a stranger or a customer. Starting with a phrase like “Could you tell me…”, “Do you know…” or “I was wondering…” makes it softer and more polite.",
+     "pose": "presente",
+     "duree": 15.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Could you tell me or Do you know plus question word (or if or whether) plus subject plus verb?",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. Could you tell me / Do you know + question word (or if / whether) + subject + verb …?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Could you tell me / Do you know + question word (or if / whether) + subject + verb …?",
+    "titre": "Why and when?",
+    "aide_fr": "Pourquoi et quand ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "????",
+     "pose": "montre",
+     "duree": 2.1,
+     "ecrit": "? ? ? ? ."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Opening phrase",
+     "Politeness",
+     "End punctuation"
+    ],
+    "lignes": [
+     [
+      "Do you know…?",
+      "neutral, common",
+      "?"
+     ],
+     [
+      "Can / Could you tell me…?",
+      "polite",
+      "?"
+     ],
+     [
+      "Do you have any idea…?",
+      "neutral, a bit informal",
+      "?"
+     ],
+     [
+      "Would you mind telling me…?",
+      "very polite",
+      "?"
+     ],
+     [
+      "I'd like to know…",
+      "polite, direct",
+      "."
+     ],
+     [
+      "I was wondering… / I wonder…",
+      "very polite / thinking aloud",
+      "."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the indirect part, the subject and verb are not inverted: we go back to subject plus verb order, as in a statement. The question word (where, when, why, how much…) stays at the start of that part.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "In the indirect part, the subject and verb are not inverted: we go back to subject + verb order, as in a statement. The question word (where, when, why, how much…) stays at the start of that part."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With be and modal verbs (can, will, should…), just put the subject before the verb. This is the most common mistake: “Could you tell me where is the station?” is wrong.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "The word-order rule",
+    "tableau": {
+     "entetes": [
+      "Direct question",
+      "Indirect question"
+     ],
+     "lignes": [
+      [
+       "Where is the station?",
+       "Could you tell me where the station is?"
+      ],
+      [
+       "What time does the shop open?",
+       "Do you know what time the shop opens?"
+      ],
+      [
+       "How much did it cost?",
+       "Can you tell me how much it cost?"
+      ],
+      [
+       "When will the results be ready?",
+       "Do you know when the results will be ready?"
+      ],
+      [
+       "Why can't we park here?",
+       "Could you explain why we can't park here?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a direct question in the present simple or past simple, we use do or does or did. In the indirect question these helpers disappear, and the verb goes back to its normal form: -s for he or she or it, or the past form.",
+     "pose": "explique",
+     "duree": 19.3,
+     "ecrit": "In a direct question in the present simple or past simple, we use do / does / did. In the indirect question these helpers disappear, and the verb goes back to its normal form: -s for he / she / it, or the past form."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A tip: imagine the statement (“The shop opens at nine”) and put it after the question word.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Remove do, does, did",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the direct question expects a yes or no answer (Is? Do? Can?), there is no question word: use “if” or “whether”. “Whether” is a little more formal and often goes with “or not”.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "When the direct question expects a yes / no answer (Is…? Do…? Can…?), there is no question word: use “if” or “whether”. “Whether” is a little more formal and often goes with “or not”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "This “if” is not the “if” of conditions: it introduces a yes or no question.",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "This “if” is not the “if” of conditions: it introduces a yes / no question."
+    }
+   ],
+   "ecran": {
+    "titre": "Yes / no questions: if or whether",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Subject questions (who, what, which plus verb): the order does not change, because the question word is already the subject. “Who called?, so Do you know who called?”.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Subject questions (who, what, which + verb): the order does not change, because the question word is already the subject. “Who called? → Do you know who called?”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“I was wondering if you could…” makes a very polite request, especially in writing: “I was wondering if you could send me the brochure.” After a past opening verb (I was wondering, I asked), you can keep the present when the situation is still true.",
+     "pose": "explique",
+     "duree": 19.3
+    }
+   ],
+   "ecran": {
+    "titre": "Special cases",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Where does she work?, so Do you know where she works?",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "Where does she work? → Do you know where she works?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Does disappears; -s comes back.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "does disappears; -s comes back."
+    }
+   ],
+   "ecran": {
+    "phrase": "Where does she work? → Do you know where she works?",
+    "note": "does disappears; -s comes back."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What did he say?, so Can you tell me what he said?",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "What did he say? → Can you tell me what he said?"
+    },
+    {
+     "qui": "john",
+     "dit": "Did disappears; past form said.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "did disappears; past form said."
+    }
+   ],
+   "ecran": {
+    "phrase": "What did he say? → Can you tell me what he said?",
+    "note": "did disappears; past form said."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How do I get to the airport?, so Could you tell me how I get to the airport?",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "How do I get to the airport? → Could you tell me how I get to the airport?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Also possible: how to get to the airport.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "How do I get to the airport? → Could you tell me how I get to the airport?",
+    "note": "Also possible: how to get to the airport."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is the museum open on Monday?, so Do you know if the museum is open on Monday?",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Is the museum open on Monday? → Do you know if the museum is open on Monday?"
+    },
+    {
+     "qui": "john",
+     "dit": "If plus subject plus verb.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "if + subject + verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is the museum open on Monday? → Do you know if the museum is open on Monday?",
+    "note": "if + subject + verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can I pay by card?, so Could you tell me whether I can pay by card?",
+     "pose": "explique",
+     "duree": 6.9,
+     "ecrit": "Can I pay by card? → Could you tell me whether I can pay by card?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whether: a bit more formal.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "whether: a bit more formal."
+    }
+   ],
+   "ecran": {
+    "phrase": "Can I pay by card? → Could you tell me whether I can pay by card?",
+    "note": "whether: a bit more formal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Did they receive my email?, so I'd like to know if they received my email.",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "Did they receive my email? → I'd like to know if they received my email."
+    },
+    {
+     "qui": "john",
+     "dit": "Did disappears; past form received.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "did disappears; past form received."
+    }
+   ],
+   "ecran": {
+    "phrase": "Did they receive my email? → I'd like to know if they received my email.",
+    "note": "did disappears; past form received."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “Could you tell me”, “could you” often sounds like ⟦ˈkʊdʒuː⟧ and “tell me” is linked: ⟦ˈtel mi⟧.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "In “Could you tell me”, “could you” often sounds like /ˈkʊdʒuː/ and “tell me” is linked: /ˈtel mi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Could you tell me. Could you. Tell me.",
+     "pose": "explique",
+     "duree": 5.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “Could you tell me”, “could you” often sounds like /ˈkʊdʒuː/ and “tell me” is linked: /ˈtel mi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “Do you know”, “do you” is often reduced to: ⟦djə ˈnəʊ⟧ in fast speech.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "In “Do you know”, “do you” is often reduced to /djə/: /djə ˈnəʊ/ in fast speech."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Do you know. Do you.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “Do you know”, “do you” is often reduced to /djə/: /djə ˈnəʊ/ in fast speech."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An indirect question that starts with Do you know or Could you tell me usually has a rising tone at the end, like a yes or no question.",
+     "pose": "ecoute",
+     "duree": 12.0,
+     "ecrit": "An indirect question that starts with Do you know / Could you tell me usually has a rising tone at the end, like a yes / no question."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "An indirect question that starts with Do you know / Could you tell me usually has a rising tone at the end, like a yes / no question."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "With “I wonder…” or “I'd like to know…”, the tone falls: they are statements.",
+     "pose": "ecoute",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "With “I wonder…” or “I'd like to know…”, the tone falls: they are statements."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wonder. I wonder where my keys are.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "wonder. I wonder where my keys are."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wonder means to think about something and want to know.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "wonder means to think about something and want to know."
+    }
+   ],
+   "ecran": {
+    "mot": "wonder",
+    "exemple": "I wonder where my keys are.",
+    "sens": "to think about something and want to know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whether. I don't know whether he's coming.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "whether. I don't know whether he's coming."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whether means if (introducing a yes or no question).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "whether means if (introducing a yes / no question)."
+    }
+   ],
+   "ecran": {
+    "mot": "whether",
+    "exemple": "I don't know whether he's coming.",
+    "sens": "if (introducing a yes / no question)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Idea. Do you have any idea what time it is?",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "idea. Do you have any idea what time it is?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Idea means a thought or piece of knowledge.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "idea means a thought or piece of knowledge."
+    }
+   ],
+   "ecran": {
+    "mot": "idea",
+    "exemple": "Do you have any idea what time it is?",
+    "sens": "a thought or piece of knowledge"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Explain. Could you explain why it's closed?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "explain. Could you explain why it's closed?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain means to make something clear.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "explain means to make something clear."
+    }
+   ],
+   "ecran": {
+    "mot": "explain",
+    "exemple": "Could you explain why it's closed?",
+    "sens": "to make something clear"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Check in. What time can I check in?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "check in. What time can I check in?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check in means to arrive and register at a hotel or airport.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "check in means to arrive and register at a hotel or airport."
+    }
+   ],
+   "ecran": {
+    "mot": "check in",
+    "exemple": "What time can I check in?",
+    "sens": "to arrive and register at a hotel or airport"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Directions. Could you give me directions to the station?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "directions. Could you give me directions to the station?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Directions means instructions about how to get somewhere.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "directions means instructions about how to get somewhere."
+    }
+   ],
+   "ecran": {
+    "mot": "directions",
+    "exemple": "Could you give me directions to the station?",
+    "sens": "instructions about how to get somewhere"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reception. Ask at reception.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "reception. Ask at reception."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reception means the desk where visitors go when they arrive.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "reception means the desk where visitors go when they arrive."
+    }
+   ],
+   "ecran": {
+    "mot": "reception",
+    "exemple": "Ask at reception.",
+    "sens": "the desk where visitors go when they arrive"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Available. Do you know if the manager is available?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "available. Do you know if the manager is available?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Available means free to talk or be used.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "available means free to talk or be used."
+    }
+   ],
+   "ecran": {
+    "mot": "available",
+    "exemple": "Do you know if the manager is available?",
+    "sens": "free to talk or be used"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Refund. I'd like to know if I can get a refund.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "refund. I'd like to know if I can get a refund."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Refund means money given back to you.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "refund means money given back to you."
+    }
+   ],
+   "ecran": {
+    "mot": "refund",
+    "exemple": "I'd like to know if I can get a refund.",
+    "sens": "money given back to you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exactly. I don't know exactly what he wants.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "exactly. I don't know exactly what he wants."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exactly means completely correctly; precisely.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "exactly means completely correctly; precisely."
+    }
+   ],
+   "ecran": {
+    "mot": "exactly",
+    "exemple": "I don't know exactly what he wants.",
+    "sens": "completely correctly; precisely"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Could you tell me where is the bank?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Could you tell me where the bank is?",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subject plus verb order in the indirect part.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Subject + verb order in the indirect part."
+    }
+   ],
+   "ecran": {
+    "faux": "Could you tell me where is the bank?",
+    "juste": "Could you tell me where the bank is?",
+    "pourquoi": "Subject + verb order in the indirect part.",
+    "aide_fr": "Ordre sujet + verbe dans la partie indirecte."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you know what time does the train leave?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Do you know what time the train leaves?",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remove does and add -s.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Do you know what time does the train leave?",
+    "juste": "Do you know what time the train leaves?",
+    "pourquoi": "Remove does and add -s.",
+    "aide_fr": "Supprimer does et remettre le -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you tell me what did she say?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you tell me what she said?",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remove did and use the past form.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Can you tell me what did she say?",
+    "juste": "Can you tell me what she said?",
+    "pourquoi": "Remove did and use the past form.",
+    "aide_fr": "Supprimer did et mettre le verbe au prétérit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you know is the pharmacy open?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Do you know if the pharmacy is open?",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes or no question: if or whether.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Yes / no question: if / whether."
+    }
+   ],
+   "ecran": {
+    "faux": "Do you know is the pharmacy open?",
+    "juste": "Do you know if the pharmacy is open?",
+    "pourquoi": "Yes / no question: if / whether.",
+    "aide_fr": "Question fermée : if / whether."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wonder why is he late?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wonder why he is late.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Statement order and a full stop (it's not a question).",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I wonder why is he late?",
+    "juste": "I wonder why he is late.",
+    "pourquoi": "Statement order and a full stop (it's not a question).",
+    "aide_fr": "Ordre affirmatif et point final (ce n'est pas une question)."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Mariam has just arrived in Toronto for an internship. She phones the student residence where she will stay.",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Mariam": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Receptionist",
+     "dit": "Good morning, Maple Residence. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A standard phone greeting."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Hello. I'm arriving tomorrow and I was wondering if I could check in after 10 p.m.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Very polite request: I was wondering if…"
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, that's fine. The night porter is here until 2 a.m.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A direct answer."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Great. Could you tell me how I get there from the airport?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "how + subject + verb."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Take the UP Express to Union Station, then the subway to Spadina.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Directions with imperatives."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Thank you. Do you know how much the train costs?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "No does: costs."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I'm not sure exactly how much it is now, but you can check on their website.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "how much + it + is."
+    },
+    {
+     "qui": "Mariam",
+     "dit": "OK. And one last thing: do you know whether the rooms have Wi-Fi?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Yes / no question with whether."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, they all do. The password is on your key card.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Short answer."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Mariam": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Good morning, Maple Residence. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Hello. I'm arriving tomorrow and I was wondering if I could check in after 10 p.m.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, that's fine. The night porter is here until 2 a.m.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Mariam",
+     "dit": "Great. Could you tell me how I get there from the airport?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Is the indirect question correct (C) or incorrect (I)?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Is the indirect question correct (C) or incorrect (I)?",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Do you know where the toilets are?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “C”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Do you know where the toilets are?",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Is the indirect question correct (C) or incorrect (I)?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you tell me what time does it start?",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I (what time it starts)”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "Could you tell me what time does it start?",
+    "reponse": "I (what time it starts)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Is the indirect question correct (C) or incorrect (I)?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I wonder if she's coming.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “C”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I wonder if she's coming.",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Make the direct question indirect with the phrase given.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Make the direct question indirect with the phrase given.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Where is the post office? (Could you tell me…)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Could you tell me where the post office is?”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "Where is the post office? (Could you tell me…)",
+    "reponse": "Could you tell me where the post office is?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Make the direct question indirect with the phrase given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What time does the bank close? (Do you know…)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Do you know what time the bank closes?”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "What time does the bank close? (Do you know…)",
+    "reponse": "Do you know what time the bank closes?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Make the direct question indirect with the phrase given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How much did the tickets cost? (Can you tell me…)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Can you tell me how much the tickets cost?”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "How much did the tickets cost? (Can you tell me…)",
+    "reponse": "Can you tell me how much the tickets cost?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Indirect question means polite phrase plus question word plus subject plus verb (Could you tell me where the station is?).",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Indirect question = polite phrase + question word + subject + verb (Could you tell me where the station is?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No do or does or did: Do you know what time the shop opens?",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "No do / does / did: Do you know what time the shop opens?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yes or no questions: if or whether (Do you know if it's open?).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Yes / no questions: if or whether (Do you know if it's open?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question mark only if the opening phrase is a question (Do you know?); full stop after I wonder or I'd like to know.",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "Question mark only if the opening phrase is a question (Do you know…?); full stop after I wonder / I'd like to know."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Indirect question = polite phrase + question word + subject + verb (Could you tell me where the station is?).",
+     "No do / does / did: Do you know what time the shop opens?",
+     "Yes / no questions: if or whether (Do you know if it's open?).",
+     "Question mark only if the opening phrase is a question (Do you know…?); full stop after I wonder / I'd like to know."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-114/"
+}

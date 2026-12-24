@@ -1,0 +1,1220 @@
+{
+ "id": "b1-127",
+ "niveau": "B1",
+ "numero": 127,
+ "titre": "Taking part in a meeting",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 623.0,
+ "personnages_secondaires": {
+  "Vanele": "infirmiere-pied",
+  "Emmanuel": "chauffeur-taxi-pied",
+  "Noah": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "On a video call, a small team in Douala, Lille and Toronto prepares for a trade fair.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Let's discuss about the budget.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Taking part in a meeting.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Let's discuss the budget.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Taking part in a meeting",
+    "niveau": "B1",
+    "numero": 127
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Be careful with agenda: in English it is the list of topics for a meeting, not the book where you write your appointments (a diary, a calendar).",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Sorry to interrupt, but…, Could you explain?, Why don't we plus verb?, I'll plus verb plus by plus date.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. Sorry to interrupt, but… · Could you explain…? · Why don't we + verb? · I'll + verb + by + date."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Sorry to interrupt, but… · Could you explain…? · Why don't we + verb? · I'll + verb + by + date",
+    "titre": "Meeting vocabulary",
+    "aide_fr": "Le vocabulaire de la réunion"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The list of topics to discuss. One topic on the agenda. The person who leads the meeting. The written record of the meeting (always plural). A task that someone agrees to do.",
+     "pose": "montre",
+     "duree": 13.7,
+     "ecrit": "the list of topics to discuss. one topic on the agenda. the person who leads the meeting. the written record of the meeting (always plural). a task that someone agrees to do."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "the agenda",
+      "the list of topics to discuss"
+     ],
+     [
+      "an item / a point",
+      "one topic on the agenda"
+     ],
+     [
+      "the chair / the chairperson",
+      "the person who leads the meeting"
+     ],
+     [
+      "the minutes",
+      "the written record of the meeting (always plural)"
+     ],
+     [
+      "an action point",
+      "a task that someone agrees to do"
+     ],
+     [
+      "a deadline",
+      "the latest date for finishing something"
+     ],
+     [
+      "to postpone / to put off",
+      "to move to a later date"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Even if you do not lead the meeting, you must recognise these phrases: they tell you which stage you are at.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Opening and following the meeting",
+    "tableau": {
+     "entetes": [
+      "Stage",
+      "What you hear"
+     ],
+     "lignes": [
+      [
+       "opening",
+       "Let's get started. / Thanks for coming, everyone."
+      ],
+      [
+       "aim",
+       "The aim of this meeting is to… / We're here to discuss…"
+      ],
+      [
+       "next topic",
+       "Let's move on to the next item."
+      ],
+      [
+       "asking for comments",
+       "Does anyone have anything to add?"
+      ],
+      [
+       "closing",
+       "Let's sum up. / To sum up, we've agreed to…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Waiting for a silence does not always work. In English, one short polite phrase is enough to enter the conversation; say it clearly, then continue immediately.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Taking the floor",
+    "tableau": {
+     "entetes": [
+      "You want to…",
+      "Say"
+     ],
+     "lignes": [
+      [
+       "start speaking",
+       "Can I say something here? / I'd like to add something."
+      ],
+      [
+       "interrupt",
+       "Sorry to interrupt, but… / Could I just come in here?"
+      ],
+      [
+       "keep speaking",
+       "Can I just finish my point?"
+      ],
+      [
+       "give the turn to someone",
+       "What do you think, Aïcha? / Over to you, Marc."
+      ],
+      [
+       "win some time",
+       "Let me think about that for a second."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“What?” sounds rude. Do not pretend that you understand either: asking a question shows that you are listening.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Checking that you understand",
+    "tableau": {
+     "entetes": [
+      "Problem",
+      "Useful question"
+     ],
+     "lignes": [
+      [
+       "you did not hear",
+       "Sorry, could you say that again, please?"
+      ],
+      [
+       "too fast",
+       "Could you speak a little more slowly, please?"
+      ],
+      [
+       "unknown word",
+       "Sorry, what does “turnover” mean?"
+      ],
+      [
+       "you want to check",
+       "So you mean that…? / Do you mean Friday the 12th?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To suggest: Why don't we?, How about plus -ing, I suggest plus -ing, We could… To agree to do something, use will: I'll send it by Friday. A good action always has a person, a task and a date.",
+     "pose": "explique",
+     "duree": 16.7,
+     "ecrit": "To suggest: Why don't we…?, How about + -ing, I suggest + -ing, We could… To agree to do something, use will: I'll send it by Friday. A good action always has a person, a task and a date."
+    }
+   ],
+   "ecran": {
+    "titre": "Suggesting and agreeing on actions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are three items on the agenda today.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the agenda.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "on the agenda."
+    }
+   ],
+   "ecran": {
+    "phrase": "There are three items on the agenda today.",
+    "note": "on the agenda."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who is taking the minutes?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Take the minutes means write the record.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "take the minutes = write the record."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who is taking the minutes?",
+    "note": "take the minutes = write the record."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're here to discuss the new timetable.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Discuss plus object, no “about”.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "discuss + object, no “about”."
+    }
+   ],
+   "ecran": {
+    "phrase": "We're here to discuss the new timetable.",
+    "note": "discuss + object, no “about”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Let's move on to the next item.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A very common phrase.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Let's move on to the next item.",
+    "note": "A very common phrase."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry to interrupt, but I have a question about the budget.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sorry to plus verb.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Sorry to + verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry to interrupt, but I have a question about the budget.",
+    "note": "Sorry to + verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could I just finish my point?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Polite but firm.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Could I just finish my point?",
+    "note": "Polite but firm."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Minutes (the record) is ⟦ˈmɪnɪts⟧, exactly like minutes on a clock.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "minutes (the record) is /ˈmɪnɪts/, exactly like minutes on a clock."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "minutes (the record) is /ˈmɪnɪts/, exactly like minutes on a clock."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Agenda: the g is j, and the stress is in the middle.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "agenda /əˈdʒendə/: the g is /dʒ/, and the stress is in the middle."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The g is.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "agenda /əˈdʒendə/: the g is /dʒ/, and the stress is in the middle."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Interrupt: stress at the end.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "interrupt /ˌɪntəˈrʌpt/: stress at the end."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "interrupt /ˌɪntəˈrʌpt/: stress at the end."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A polite question with could often ends with a slightly rising voice.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A polite question with could often ends with a slightly rising voice."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Agenda. What's on the agenda today?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "agenda. What's on the agenda today?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agenda means a list of topics to discuss at a meeting.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "agenda means a list of topics to discuss at a meeting."
+    }
+   ],
+   "ecran": {
+    "mot": "agenda",
+    "exemple": "What's on the agenda today?",
+    "sens": "a list of topics to discuss at a meeting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Item. Let's look at the first item.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "item. Let's look at the first item."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Item means one thing on a list.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "item means one thing on a list."
+    }
+   ],
+   "ecran": {
+    "mot": "item",
+    "exemple": "Let's look at the first item.",
+    "sens": "one thing on a list"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Minutes. I'll send you the minutes tomorrow.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "minutes. I'll send you the minutes tomorrow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Minutes means the written record of a meeting.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "minutes means the written record of a meeting."
+    }
+   ],
+   "ecran": {
+    "mot": "minutes",
+    "exemple": "I'll send you the minutes tomorrow.",
+    "sens": "the written record of a meeting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadline. The deadline is Friday.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "deadline. The deadline is Friday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadline means the time by which something must be finished.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "deadline means the time by which something must be finished."
+    }
+   ],
+   "ecran": {
+    "mot": "deadline",
+    "exemple": "The deadline is Friday.",
+    "sens": "the time by which something must be finished"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Postpone. We had to postpone the meeting.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "postpone. We had to postpone the meeting."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Postpone means to move an event to a later time.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "postpone means to move an event to a later time."
+    }
+   ],
+   "ecran": {
+    "mot": "postpone",
+    "exemple": "We had to postpone the meeting.",
+    "sens": "to move an event to a later time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Interrupt. Sorry to interrupt you.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "interrupt. Sorry to interrupt you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interrupt means to stop someone while they are speaking.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "interrupt means to stop someone while they are speaking."
+    }
+   ],
+   "ecran": {
+    "mot": "interrupt",
+    "exemple": "Sorry to interrupt you.",
+    "sens": "to stop someone while they are speaking"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suggest. She suggested a shorter meeting.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "suggest. She suggested a shorter meeting."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suggest means to give an idea for someone to consider.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "suggest means to give an idea for someone to consider."
+    }
+   ],
+   "ecran": {
+    "mot": "suggest",
+    "exemple": "She suggested a shorter meeting.",
+    "sens": "to give an idea for someone to consider"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sum up. Let me sum up the main points.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "sum up. Let me sum up the main points."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sum up means to repeat the main points in a few words.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "sum up means to repeat the main points in a few words."
+    }
+   ],
+   "ecran": {
+    "mot": "sum up",
+    "exemple": "Let me sum up the main points.",
+    "sens": "to repeat the main points in a few words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Move on. Let's move on to the next point.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "move on. Let's move on to the next point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move on means to start talking about something new.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "move on means to start talking about something new."
+    }
+   ],
+   "ecran": {
+    "mot": "move on",
+    "exemple": "Let's move on to the next point.",
+    "sens": "to start talking about something new"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Colleague. My colleagues work in Toronto.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "colleague. My colleagues work in Toronto."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Colleague means a person you work with.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "colleague means a person you work with."
+    }
+   ],
+   "ecran": {
+    "mot": "colleague",
+    "exemple": "My colleagues work in Toronto.",
+    "sens": "a person you work with"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Let's discuss about the budget.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Let's discuss the budget.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Discuss is followed directly by the noun.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Let's discuss about the budget.",
+    "juste": "Let's discuss the budget.",
+    "pourquoi": "Discuss is followed directly by the noun.",
+    "aide_fr": "Discuss est suivi directement du nom."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I suggest to wait.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I suggest waiting. Or I suggest that we wait.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: I suggest waiting. / I suggest that we wait.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suggest plus -ing, or suggest that plus sentence.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Suggest + -ing, or suggest that + sentence."
+    }
+   ],
+   "ecran": {
+    "faux": "I suggest to wait.",
+    "juste": "I suggest waiting. / I suggest that we wait.",
+    "pourquoi": "Suggest + -ing, or suggest that + sentence.",
+    "aide_fr": "Suggest + -ing, ou suggest that + phrase."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I write the appointment in my agenda.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I write the appointment in my diary.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "An agenda is a list of topics for a meeting.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I write the appointment in my agenda.",
+    "juste": "I write the appointment in my diary.",
+    "pourquoi": "An agenda is a list of topics for a meeting.",
+    "aide_fr": "Agenda = ordre du jour."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Can you explain me the problem?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you explain the problem to me?",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain something TO someone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Can you explain me the problem?",
+    "juste": "Can you explain the problem to me?",
+    "pourquoi": "Explain something TO someone.",
+    "aide_fr": "Explain something TO someone."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The meeting is reported to Monday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The meeting is postponed until Monday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use postpone or put off for a later date.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "The meeting is reported to Monday.",
+    "juste": "The meeting is postponed until Monday.",
+    "pourquoi": "Use postpone or put off for a later date.",
+    "aide_fr": "Reporter = postpone, put off."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "On a video call, a small team in Douala, Lille and Toronto prepares for a trade fair.",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Emmanuel": "chauffeur-taxi-pied",
+    "Noah": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Vanele",
+     "dit": "Thanks for joining, everyone. Let's get started. We're here to discuss the trade fair in March.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Opening + aim."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Sorry to interrupt, Vanele, but could you share the agenda, please?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Polite interruption."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Of course. First item: the budget. We have 4,000 euros in total.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "First item."
+    },
+    {
+     "qui": "Noah",
+     "dit": "Do you mean for the stand only, or for travel too?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Checking."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "For everything, I'm afraid.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "I'm afraid = unfortunately."
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Can I say something here? Why don't we share a stand with our partners?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Taking the floor + suggestion."
+    },
+    {
+     "qui": "Noah",
+     "dit": "That's a good idea. I'll call them and send you the prices by Friday.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Person + task + deadline."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Perfect. So, to sum up: Noah contacts the partners, and we meet again next Tuesday.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Closing."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Emmanuel": "chauffeur-taxi-pied",
+    "Noah": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Thanks for joining, everyone. Let's get started. We're here to discuss the trade fair in March.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Emmanuel",
+     "dit": "Sorry to interrupt, Vanele, but could you share the agenda, please?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Of course. First item: the budget. We have 4,000 euros in total.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Noah",
+     "dit": "Do you mean for the stand only, or for travel too?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write O (opening), T (taking the floor), V (checking / verifying) or C (closing).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write O (opening), T (taking the floor), V (checking or verifying) or C (closing).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Your turn. Write O (opening), T (taking the floor), V (checking / verifying) or C (closing)."
+    },
+    {
+     "qui": "john",
+     "dit": "Let's get started.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “O”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Let's get started.",
+    "reponse": "O",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write O (opening), T (taking the floor), V (checking / verifying) or C (closing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could I just come in here?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “T”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Could I just come in here?",
+    "reponse": "T",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write O (opening), T (taking the floor), V (checking / verifying) or C (closing).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To sum up, we've agreed on two actions.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “C”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "To sum up, we've agreed on two actions.",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: interrupt, move, take, say, postpone.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with: interrupt, move, take, say, postpone.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Could you … that again, please?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “say”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Could you ___ that again, please?",
+    "reponse": "say",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: interrupt, move, take, say, postpone.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry to …, but I have to leave at four.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “interrupt”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Sorry to ___, but I have to leave at four.",
+    "reponse": "interrupt",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: interrupt, move, take, say, postpone.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let's … on to the next item.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “move”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Let's ___ on to the next item.",
+    "reponse": "move",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Agenda means list of topics; minutes means written record.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Agenda = list of topics; minutes = written record."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Interrupt: Sorry to interrupt, but…; keep speaking: Can I just finish my point?",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Discuss something (without about); explain something to someone.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suggest: Why don't we plus verb; How about or I suggest plus -ing.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Suggest: Why don't we + verb; How about / I suggest + -ing."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Agenda = list of topics; minutes = written record.",
+     "Interrupt: Sorry to interrupt, but…; keep speaking: Can I just finish my point?",
+     "Discuss something (without about); explain something to someone.",
+     "Suggest: Why don't we + verb; How about / I suggest + -ing."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-127/"
+}

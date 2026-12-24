@@ -1,0 +1,1145 @@
+{
+ "id": "b1-108",
+ "niveau": "B1",
+ "numero": 108,
+ "titre": "Be able to and other forms of can",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 720.0,
+ "personnages_secondaires": {
+  "Valérie": "infirmiere-pied",
+  "Kofi": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A gym in Liège. Kofi, from Accra, talks to his coach, Valérie, after a knee injury.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I will can help you tomorrow.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Be able to and other forms of can.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I will be able to help you tomorrow.",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Be able to and other forms of can",
+    "niveau": "B1",
+    "numero": 108
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can is a modal: it doesn't change, it is followed by the base verb without to, and it has no infinitive or participle. In the present, can is the normal form for ability: “I can swim.”",
+     "pose": "presente",
+     "duree": 15.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Can or could (present, past), will be able to, have been able to, to be able to, was able to or managed to means specific success.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "Look at the board. can / could (present, past) · will be able to · have been able to · to be able to · was able to / managed to = specific success."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "can / could (present, past) · will be able to · have been able to · to be able to · was able to / managed to = specific success",
+    "titre": "Can, could and be able to in the present",
+    "aide_fr": "Can, could et be able to au présent"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm able to speak Ewondo. (more formal). I was able to swim when I was five. I'll be able to help you tomorrow. I haven't been able to sleep. I want to be able to cook. Or You might be able to come.",
+     "pose": "montre",
+     "duree": 18.4,
+     "ecrit": "I'm able to speak Ewondo. (more formal). I was able to swim when I was five. I'll be able to help you tomorrow. I haven't been able to sleep. I want to be able to cook. / You might be able to come."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "",
+     "can / could",
+     "be able to"
+    ],
+    "lignes": [
+     [
+      "Present",
+      "I can speak Ewondo.",
+      "I'm able to speak Ewondo. (more formal)"
+     ],
+     [
+      "Past",
+      "I could swim when I was five.",
+      "I was able to swim when I was five."
+     ],
+     [
+      "Future",
+      "—",
+      "I'll be able to help you tomorrow."
+     ],
+     [
+      "Present perfect",
+      "—",
+      "I haven't been able to sleep."
+     ],
+     [
+      "After to / a modal",
+      "—",
+      "I want to be able to cook. / You might be able to come."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can has no future, no present perfect, no infinitive and no -ing form. So we use be able to: will be able to (future), have been able to (present perfect), to be able to (after want, hope, would like…), being able to (after a preposition or as a subject).",
+     "pose": "explique",
+     "duree": 21.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two modals can't go together: “You will can” and “I might can” are wrong. Say “You will be able to”, “I might be able to”.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Where can is impossible",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could expresses a general ability in the past, a skill you had over a period: “When I was young, I could run very fast.”",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a specific success at one moment, often despite a difficulty, we don't use could in the affirmative: we say was or were able to or managed to. “The fire was big, but everyone was able to escape” (not “could escape”).",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "For a specific success at one moment, often despite a difficulty, we don't use could in the affirmative: we say was / were able to or managed to. “The fire was big, but everyone was able to escape” (not “could escape”)."
+    }
+   ],
+   "ecran": {
+    "titre": "Could or was able to in the past?",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Form",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "general past ability",
+       "could / was able to",
+       "My grandfather could speak three languages."
+      ],
+      [
+       "specific success",
+       "was able to / managed to",
+       "The road was closed, but we managed to find another way."
+      ],
+      [
+       "failure (negative)",
+       "couldn't / wasn't able to",
+       "I couldn't open the door."
+      ],
+      [
+       "perception at a specific moment",
+       "could",
+       "We could hear music from the street."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could has other uses you have already seen: polite requests (Could you help me? — lesson 57), possibility or deduction (It could be true — lesson 106), suggestions (We could go to the cinema) and conditionals (If I had time, I could help — lesson 96).",
+     "pose": "explique",
+     "duree": 19.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a past ability that wasn't used, we say could have plus participle: “You could have told me!” This is developed at B2.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "For a past ability that wasn't used, we say could have + participle: “You could have told me!” This is developed at B2."
+    }
+   ],
+   "ecran": {
+    "titre": "Other meanings of could",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When I finish this course, I'll be able to understand films in English.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Future: will be able to.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "When I finish this course, I'll be able to understand films in English.",
+    "note": "Future: will be able to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I haven't been able to call you because my phone was broken.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Present perfect.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I haven't been able to call you because my phone was broken.",
+    "note": "Present perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'd like to be able to play the guitar.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "After would like to.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I'd like to be able to play the guitar.",
+    "note": "After would like to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Being able to speak two languages is a big advantage.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "-ing form as the subject.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Being able to speak two languages is a big advantage.",
+    "note": "-ing form as the subject."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After three hours, the firefighters were able to put out the fire.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Specific success: were able to.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "After three hours, the firefighters were able to put out the fire.",
+    "note": "Specific success: were able to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Despite the traffic, she managed to arrive on time.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Managed to: success despite a difficulty.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Despite the traffic, she managed to arrive on time.",
+    "note": "Managed to: success despite a difficulty."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can is weak in affirmatives: “I can swim”. Can't is strong. You hear the difference mainly in the vowel and the stress.",
+     "pose": "ecoute",
+     "duree": 11.6,
+     "ecrit": "can is weak in affirmatives /kən/: “I can swim” /aɪ kən ˈswɪm/. can't is strong /kɑːnt/. You hear the difference mainly in the vowel and the stress."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I can swim.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "can is weak in affirmatives /kən/: “I can swim” /aɪ kən ˈswɪm/. can't is strong /kɑːnt/. You hear the difference mainly in the vowel and the stress."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could: the l is silent; couldn't.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "could /kʊd/: the l is silent; couldn't /ˈkʊdnt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "could /kʊd/: the l is silent; couldn't /ˈkʊdnt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Able: two syllables, the second is a syllabic l. “Be able to”.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "able /ˈeɪbl/: two syllables, the second is a syllabic l. “be able to” /bi ˈeɪbl tə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Be able to.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "able /ˈeɪbl/: two syllables, the second is a syllabic l. “be able to” /bi ˈeɪbl tə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Managed: stress on the first syllable, ending.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "managed /ˈmænɪdʒd/: stress on the first syllable, ending /dʒd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Ending.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "managed /ˈmænɪdʒd/: stress on the first syllable, ending /dʒd/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ability. She has the ability to explain things clearly.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "ability. She has the ability to explain things clearly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ability means the power or skill to do something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ability means the power or skill to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "ability",
+    "exemple": "She has the ability to explain things clearly.",
+    "sens": "the power or skill to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Manage to. We managed to catch the last train.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "manage to. We managed to catch the last train."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Manage to means to succeed in doing something difficult.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "manage to means to succeed in doing something difficult."
+    }
+   ],
+   "ecran": {
+    "mot": "manage to",
+    "exemple": "We managed to catch the last train.",
+    "sens": "to succeed in doing something difficult"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Succeed in. He succeeded in passing the exam.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "succeed in. He succeeded in passing the exam."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Succeed in means to do what you tried to do ( plus -ing).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "succeed in means to do what you tried to do (+ -ing)."
+    }
+   ],
+   "ecran": {
+    "mot": "succeed in",
+    "exemple": "He succeeded in passing the exam.",
+    "sens": "to do what you tried to do (+ -ing)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Skill. Cooking is a useful skill.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "skill. Cooking is a useful skill."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Skill means an ability that you learn and practise.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "skill means an ability that you learn and practise."
+    }
+   ],
+   "ecran": {
+    "mot": "skill",
+    "exemple": "Cooking is a useful skill.",
+    "sens": "an ability that you learn and practise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fluent. After two years, she was able to speak fluent English.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "fluent. After two years, she was able to speak fluent English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fluent means able to speak a language easily and well.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "fluent means able to speak a language easily and well."
+    }
+   ],
+   "ecran": {
+    "mot": "fluent",
+    "exemple": "After two years, she was able to speak fluent English.",
+    "sens": "able to speak a language easily and well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Escape. Everyone was able to escape from the building.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "escape. Everyone was able to escape from the building."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Escape means to get away from a dangerous place.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "escape means to get away from a dangerous place."
+    }
+   ],
+   "ecran": {
+    "mot": "escape",
+    "exemple": "Everyone was able to escape from the building.",
+    "sens": "to get away from a dangerous place"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Injury. After my injury, I couldn't play for months.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "injury. After my injury, I couldn't play for months."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Injury means damage to the body, e.g. In an accident.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "injury means damage to the body, e.g. in an accident."
+    }
+   ],
+   "ecran": {
+    "mot": "injury",
+    "exemple": "After my injury, I couldn't play for months.",
+    "sens": "damage to the body, e.g. in an accident"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recover. He was able to recover quickly.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "recover. He was able to recover quickly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recover means to become healthy again.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "recover means to become healthy again."
+    }
+   ],
+   "ecran": {
+    "mot": "recover",
+    "exemple": "He was able to recover quickly.",
+    "sens": "to become healthy again"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Impossible. It was impossible to sleep with that noise.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "impossible. It was impossible to sleep with that noise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Impossible means that cannot happen or be done.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "impossible means that cannot happen or be done."
+    }
+   ],
+   "ecran": {
+    "mot": "impossible",
+    "exemple": "It was impossible to sleep with that noise.",
+    "sens": "that cannot happen or be done"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will can help you tomorrow.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I will be able to help you tomorrow.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can has no future: will be able to.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "I will can help you tomorrow.",
+    "juste": "I will be able to help you tomorrow.",
+    "pourquoi": "Can has no future: will be able to.",
+    "aide_fr": "Pas de futur de can : will be able to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I haven't could sleep.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I haven't been able to sleep.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can has no present perfect.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I haven't could sleep.",
+    "juste": "I haven't been able to sleep.",
+    "pourquoi": "Can has no present perfect.",
+    "aide_fr": "Pas de present perfect de can."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want to can drive.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want to be able to drive.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can has no infinitive: to be able to.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "I want to can drive.",
+    "juste": "I want to be able to drive.",
+    "pourquoi": "Can has no infinitive: to be able to.",
+    "aide_fr": "Pas d'infinitif de can : to be able to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The exam was hard, but I could pass it.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The exam was hard, but I was able to (managed to) pass it.",
+     "pose": "montre",
+     "duree": 6.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Specific success: was able to or managed to.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Specific success: was able to / managed to."
+    }
+   ],
+   "ecran": {
+    "faux": "The exam was hard, but I could pass it.",
+    "juste": "The exam was hard, but I was able to (managed to) pass it.",
+    "pourquoi": "Specific success: was able to / managed to.",
+    "aide_fr": "Réussite ponctuelle : was able to / managed to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She can to speak Spanish.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She can speak Spanish.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No to after can.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "She can to speak Spanish.",
+    "juste": "She can speak Spanish.",
+    "pourquoi": "No to after can.",
+    "aide_fr": "Pas de to après can."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A gym in Liège. Kofi, from Accra, talks to his coach, Valérie, after a knee injury.",
+   "personnages": {
+    "Valérie": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Valérie",
+     "dit": "How's your knee? Can you walk normally now?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Can: present ability."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "Yes, I can, but I haven't been able to run for six weeks.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Present perfect: been able to."
+    },
+    {
+     "qui": "Valérie",
+     "dit": "That's normal. Before the injury, how far could you run?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Could: general past ability."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "I could run twenty kilometres easily. Last year I was able to finish the Brussels half marathon in under two hours.",
+     "pose": "neutre",
+     "duree": 9.0,
+     "note": "General ability, then a specific success."
+    },
+    {
+     "qui": "Valérie",
+     "dit": "Impressive! Don't worry. If you do your exercises, you'll be able to run again next month.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Future: will be able to."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "I hope so. I'd love to be able to run the race again in May.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "After would love to."
+    },
+    {
+     "qui": "Valérie",
+     "dit": "You might be able to, but we'll see. Yesterday you managed to do all the exercises without pain, right?",
+     "pose": "neutre",
+     "duree": 8.1,
+     "note": "Might be able to; managed to."
+    },
+    {
+     "qui": "Kofi",
+     "dit": "Yes. I couldn't believe it!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Could with a verb of the mind."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Valérie": "infirmiere-pied",
+    "Kofi": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Valérie",
+     "dit": "How's your knee? Can you walk normally now?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Kofi",
+     "dit": "Yes, I can, but I haven't been able to run for six weeks.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Valérie",
+     "dit": "That's normal. Before the injury, how far could you run?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Kofi",
+     "dit": "I could run twenty kilometres easily. Last year I was able to finish the Brussels half marathon in under two hours.",
+     "pose": "neutre",
+     "duree": 9.0,
+     "pause": 10.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the correct form.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'm sorry, I (can't or won't be able to) come to your party next Saturday.",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "I'm sorry, I (can't / won't be able to) come to your party next Saturday.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “won't be able to”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "I'm sorry, I (can't / won't be able to) come to your party next Saturday.",
+    "reponse": "won't be able to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When she was three, she (could or can) already read.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "When she was three, she (could / can) already read.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “could”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "When she was three, she (could / can) already read.",
+    "reponse": "could",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've (could or been able to) save some money this year.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "I've (could / been able to) save some money this year.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “been able to”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I've (could / been able to) save some money this year.",
+    "reponse": "been able to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of be able to.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct form of be able to.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "If it stops raining, we … go to the beach tomorrow.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will be able to ('ll be able to)”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "If it stops raining, we ___ go to the beach tomorrow.",
+    "reponse": "will be able to ('ll be able to)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of be able to.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry, I … answer your emails this week. I've been ill.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “haven't been able to”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Sorry, I ___ answer your emails this week. I've been ill.",
+    "reponse": "haven't been able to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of be able to.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I love … work from home.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “being able to”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I love ___ work from home.",
+    "reponse": "being able to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Can means present; could means past (general ability).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Can = present; could = past (general ability)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Future, present perfect, infinitive, -ing: be able to (will be able to, have been able to, to be able to, being able to).",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Specific success in the past: was able to or managed to, not could.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Specific success in the past: was able to / managed to, not could."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past negative: couldn't means wasn't able to.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Past negative: couldn't = wasn't able to."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Can = present; could = past (general ability).",
+     "Future, present perfect, infinitive, -ing: be able to (will be able to, have been able to, to be able to, being able to).",
+     "Specific success in the past: was able to / managed to, not could.",
+     "Past negative: couldn't = wasn't able to."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  25,
+  30
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-108/"
+}

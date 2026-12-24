@@ -1,0 +1,1214 @@
+{
+ "id": "b1-120",
+ "niveau": "B1",
+ "numero": 120,
+ "titre": "Expressing purpose (to, in order to, so that)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 712.0,
+ "personnages_secondaires": {
+  "Clerk": "chauffeur-taxi-pied",
+  "Rachid": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a government office in Lyon, Rachid, a Cameroonian student, asks about his residence permit.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I went to the bank for get money.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Expressing purpose (to, in order to, so that).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I went to the bank to get money.",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Expressing purpose (to, in order to, so that)",
+    "niveau": "B1",
+    "numero": 120
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To express the purpose of an action, simply use “to” plus base verb: this is called the infinitive of purpose. It is the natural answer to a “Why?” question: “Why did you go to the bank? — To get some money.”",
+     "pose": "presente",
+     "duree": 17.6,
+     "ecrit": "To express the purpose of an action, simply use “to” + base verb: this is called the infinitive of purpose. It is the natural answer to a “Why…?” question: “Why did you go to the bank? — To get some money.”"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. To or in order to or so as to plus base, so as not to or in order not to plus base, so that plus subject plus can or could or will or would.",
+     "pose": "explique",
+     "duree": 17.1,
+     "ecrit": "Look at the board. to / in order to / so as to + base · so as not to / in order not to + base · so that + subject + can / could / will / would."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "to / in order to / so as to + base · so as not to / in order not to + base · so that + subject + can / could / will / would",
+    "titre": "To + base verb: the most common form",
+    "aide_fr": "To + base verbale : la forme la plus courante"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I called to ask about the job. Please arrive early in order to complete the forms. We arrived early so as to get good seats. He wrote it down in order not to forget. Turn off your phone so as not to disturb others.",
+     "pose": "montre",
+     "duree": 18.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Register",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "to + base",
+      "everyday",
+      "I called to ask about the job."
+     ],
+     [
+      "in order to + base",
+      "formal",
+      "Please arrive early in order to complete the forms."
+     ],
+     [
+      "so as to + base",
+      "formal",
+      "We arrived early so as to get good seats."
+     ],
+     [
+      "in order not to + base",
+      "formal, negative",
+      "He wrote it down in order not to forget."
+     ],
+     [
+      "so as not to + base",
+      "formal, negative",
+      "Turn off your phone so as not to disturb others."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“In order to” and “so as to” mean the same as “to”, but they are more formal and stress the intention. They are common in writing (reports, work emails, instructions).",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a negative purpose, say “in order not to” or “so as not to”. “Not to” alone is possible after some verbs (I left early not to be late), but it is less clear; in speech, people often prefer “so that … won't or don't”.",
+     "pose": "explique",
+     "duree": 19.3,
+     "ecrit": "For a negative purpose, say “in order not to” or “so as not to”. “Not to” alone is possible after some verbs (I left early not to be late), but it is less clear; in speech, people often prefer “so that … won't / don't”."
+    }
+   ],
+   "ecran": {
+    "titre": "In order to and so as to: more formal",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Register",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "to + base",
+       "everyday",
+       "I called to ask about the job."
+      ],
+      [
+       "in order to + base",
+       "formal",
+       "Please arrive early in order to complete the forms."
+      ],
+      [
+       "so as to + base",
+       "formal",
+       "We arrived early so as to get good seats."
+      ],
+      [
+       "in order not to + base",
+       "formal, negative",
+       "He wrote it down in order not to forget."
+      ],
+      [
+       "so as not to + base",
+       "formal, negative",
+       "Turn off your phone so as not to disturb others."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“So that” introduces a full clause. We use it especially when the subject of the purpose is different from the subject of the main action, or with a modal verb (can, could, will, would).",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tense rule: present, so can or will; past, so could or would. In speech, “that” is often left out: “I'll call you so you know where to go.”",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Tense rule: present → can / will; past → could / would. In speech, “that” is often left out: “I'll call you so you know where to go.”"
+    }
+   ],
+   "ecran": {
+    "titre": "So that + clause",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“For” is correct before a NOUN: “I went to the shop for some bread”, “Let's go for a walk”.",
+     "pose": "explique",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "“For plus -ing” describes what an object is used for: “A corkscrew is used for opening bottles”. For the purpose of a person who acts, use “to”: “I used a knife to open the box”.",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "“For + -ing” describes what an object is used for: “A corkscrew is used for opening bottles”. For the purpose of a person who acts, use “to”: “I used a knife to open the box”."
+    }
+   ],
+   "ecran": {
+    "titre": "For + noun and for + -ing",
+    "tableau": {
+     "entetes": [
+      "Pattern",
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "to + base",
+       "purpose of an action",
+       "I came to see you."
+      ],
+      [
+       "for + noun",
+       "what you want to get",
+       "I came for the meeting."
+      ],
+      [
+       "for + -ing",
+       "what an object is used for",
+       "This button is for turning on the screen."
+      ],
+      [
+       "so that + clause",
+       "purpose with another subject or a modal",
+       "I'll explain so that you understand."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I went to the bank to get some money.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "To plus base means purpose.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "to + base = purpose."
+    }
+   ],
+   "ecran": {
+    "phrase": "I went to the bank to get some money.",
+    "note": "to + base = purpose."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's learning English to work in Canada.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Her purpose.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "She's learning English to work in Canada.",
+    "note": "Her purpose."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We left early to avoid the traffic.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Purpose of leaving early.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "We left early to avoid the traffic.",
+    "note": "Purpose of leaving early."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In order to apply, you must send a CV and a cover letter.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Formal instruction.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "In order to apply, you must send a CV and a cover letter.",
+    "note": "Formal instruction."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I set two alarms so as not to miss my flight.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative purpose.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I set two alarms so as not to miss my flight.",
+    "note": "Negative purpose."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'll send you the address so that you can find the restaurant.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Different subject: you.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I'll send you the address so that you can find the restaurant.",
+    "note": "Different subject: you."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Purpose “to” is weak: ⟦tə⟧ before a consonant: I went to get.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "Purpose “to” is weak: /tə/ before a consonant: I went to get /aɪ ˈwent tə ˈɡet/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: To.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Purpose “to” is weak: /tə/ before a consonant: I went to get /aɪ ˈwent tə ˈɡet/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“In order to” is ⟦ɪn ˈɔːdə tə⟧ (UK); the stress is on “or”.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“in order to” is /ɪn ˈɔːdə tə/ (UK); the stress is on “or”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: In order to. Or.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“in order to” is /ɪn ˈɔːdə tə/ (UK); the stress is on “or”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“So that”: ⟦səʊ ðət⟧; “that” is weak. In “so as to”, “as” is weak: ⟦səʊ əz tə⟧.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“so that”: /səʊ ðət/; “that” is weak. In “so as to”, “as” is weak: /səʊ əz tə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So that. That. So as to. As.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“so that”: /səʊ ðət/; “that” is weak. In “so as to”, “as” is weak: /səʊ əz tə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “so that you can”, the words link: ⟦səʊ ðət jə kən⟧.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "In “so that you can”, the words link: /səʊ ðət jə kən/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So that you can.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “so that you can”, the words link: /səʊ ðət jə kən/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Purpose. What's the purpose of your visit?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "purpose. What's the purpose of your visit?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Purpose means the reason why you do something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "purpose means the reason why you do something."
+    }
+   ],
+   "ecran": {
+    "mot": "purpose",
+    "exemple": "What's the purpose of your visit?",
+    "sens": "the reason why you do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Aim. Our aim is to reduce costs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "aim. Our aim is to reduce costs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Aim means a purpose; to try to achieve something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "aim means a purpose; to try to achieve something."
+    }
+   ],
+   "ecran": {
+    "mot": "aim",
+    "exemple": "Our aim is to reduce costs.",
+    "sens": "a purpose; to try to achieve something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In order to. In order to apply, fill in the form.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "in order to. In order to apply, fill in the form."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In order to means with the purpose of (formal).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "in order to means with the purpose of (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "in order to",
+    "exemple": "In order to apply, fill in the form.",
+    "sens": "with the purpose of (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So that. Speak clearly so that we can hear.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "so that. Speak clearly so that we can hear."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So that means with the result or purpose that.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "so that means with the result or purpose that."
+    }
+   ],
+   "ecran": {
+    "mot": "so that",
+    "exemple": "Speak clearly so that we can hear.",
+    "sens": "with the result or purpose that"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Avoid. We left early to avoid the traffic.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "avoid. We left early to avoid the traffic."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Avoid means to stay away from something; to prevent it.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "avoid means to stay away from something; to prevent it."
+    }
+   ],
+   "ecran": {
+    "mot": "avoid",
+    "exemple": "We left early to avoid the traffic.",
+    "sens": "to stay away from something; to prevent it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Renew. I need to renew my passport.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "renew. I need to renew my passport."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Renew means to make an official document valid for longer.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "renew means to make an official document valid for longer."
+    }
+   ],
+   "ecran": {
+    "mot": "renew",
+    "exemple": "I need to renew my passport.",
+    "sens": "to make an official document valid for longer"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Permit. She has a work permit.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "permit. She has a work permit."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Permit means an official document that allows you to do something.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "permit means an official document that allows you to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "permit",
+    "exemple": "She has a work permit.",
+    "sens": "an official document that allows you to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Prove. You need a document to prove your address.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "prove. You need a document to prove your address."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Prove means to show that something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "prove means to show that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "prove",
+    "exemple": "You need a document to prove your address.",
+    "sens": "to show that something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Appointment. Make an appointment online.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "appointment. Make an appointment online."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Appointment means an arranged time to see someone.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "appointment means an arranged time to see someone."
+    }
+   ],
+   "ecran": {
+    "mot": "appointment",
+    "exemple": "Make an appointment online.",
+    "sens": "an arranged time to see someone"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Waste. Don't waste time.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "waste. Don't waste time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Waste means to use something badly or without need.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "waste means to use something badly or without need."
+    }
+   ],
+   "ecran": {
+    "mot": "waste",
+    "exemple": "Don't waste time.",
+    "sens": "to use something badly or without need"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I went to the bank for get money.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I went to the bank to get money.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Purpose means to plus base, never for.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Purpose = to + base, never for."
+    }
+   ],
+   "ecran": {
+    "faux": "I went to the bank for get money.",
+    "juste": "I went to the bank to get money.",
+    "pourquoi": "Purpose = to + base, never for.",
+    "aide_fr": "« pour + infinitif » = to + base, jamais for."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm saving money for to buy a car.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm saving money to buy a car.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“For to” is not standard English.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“for to” is not standard English."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm saving money for to buy a car.",
+    "juste": "I'm saving money to buy a car.",
+    "pourquoi": "“for to” is not standard English.",
+    "aide_fr": "« for to » n'existe pas en anglais standard."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She came for helping me.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She came to help me.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A person's purpose: to plus base.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "A person's purpose: to + base."
+    }
+   ],
+   "ecran": {
+    "faux": "She came for helping me.",
+    "juste": "She came to help me.",
+    "pourquoi": "A person's purpose: to + base.",
+    "aide_fr": "But d'une personne : to + base."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'll write it so that I don't to forget.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll write it down so that I don't forget. Or … so as not to forget.",
+     "pose": "montre",
+     "duree": 7.7,
+     "ecrit": "Oops! Say: I'll write it down so that I don't forget. / … so as not to forget.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After so that: a normal clause.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I'll write it so that I don't to forget.",
+    "juste": "I'll write it down so that I don't forget. / … so as not to forget.",
+    "pourquoi": "After so that: a normal clause.",
+    "aide_fr": "Après so that : une proposition normale."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Speak louder for that everyone hears.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Speak louder so that everyone can hear.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "So that plus modal.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "so that + modal."
+    }
+   ],
+   "ecran": {
+    "faux": "Speak louder for that everyone hears.",
+    "juste": "Speak louder so that everyone can hear.",
+    "pourquoi": "so that + modal.",
+    "aide_fr": "« pour que » = so that + modal."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a government office in Lyon, Rachid, a Cameroonian student, asks about his residence permit.",
+   "personnages": {
+    "Clerk": "chauffeur-taxi-pied",
+    "Rachid": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Clerk",
+     "dit": "Good morning. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A standard opening."
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Hello. I'm here to renew my residence permit.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "to + base: purpose."
+    },
+    {
+     "qui": "Clerk",
+     "dit": "In order to renew it, you need to make an appointment online first.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Formal: in order to."
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Oh, I see. Can you give me the website address so that I can do it today?",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "so that + I can."
+    },
+    {
+     "qui": "Clerk",
+     "dit": "Of course. And bring your passport and your student card so as not to waste time.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Negative purpose: so as not to."
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Do I need anything else?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A simple question."
+    },
+    {
+     "qui": "Clerk",
+     "dit": "Yes, a document from your university to prove that you're still a student.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "to + base: the document's purpose."
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Perfect. I'll go to the university this afternoon for that certificate.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "for + noun."
+    },
+    {
+     "qui": "Clerk",
+     "dit": "Good. I'll write everything down so that you don't forget anything.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "so that + present."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Clerk": "chauffeur-taxi-pied",
+    "Rachid": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Clerk",
+     "dit": "Good morning. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Hello. I'm here to renew my residence permit.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Clerk",
+     "dit": "In order to renew it, you need to make an appointment online first.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Rachid",
+     "dit": "Oh, I see. Can you give me the website address so that I can do it today?",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with to or for.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with to or for.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I went to the market … buy fish.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I went to the market ___ buy fish.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with to or for.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I went to the market … some fish.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “for”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I went to the market ___ some fish.",
+    "reponse": "for",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with to or for.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She called … ask about the price.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She called ___ ask about the price.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with can, could, will / won't or would / wouldn't.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with can, could, will or won't or would or wouldn't.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Your turn. Complete with can, could, will / won't or would / wouldn't."
+    },
+    {
+     "qui": "john",
+     "dit": "I'll give you my number so that you … call me.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “can”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'll give you my number so that you ___ call me.",
+    "reponse": "can",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with can, could, will / won't or would / wouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She spoke slowly so that the children … understand.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “could”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She spoke slowly so that the children ___ understand.",
+    "reponse": "could",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with can, could, will / won't or would / wouldn't.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I wrote it down so that I … forget.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “wouldn't”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I wrote it down so that I ___ forget.",
+    "reponse": "wouldn't",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Purpose of an action: to plus base verb (I came to help), never for plus base or for to.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "Purpose of an action: to + base verb (I came to help), never for + base or for to."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In order to or so as to: more formal; negative: in order not to or so as not to.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "In order to / so as to: more formal; negative: in order not to / so as not to."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So that plus subject plus can or will (present) or could or would (past).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "so that + subject + can / will (present) or could / would (past)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For plus noun (for a coffee); for plus -ing means what an object is used for (for cutting).",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "for + noun (for a coffee); for + -ing = what an object is used for (for cutting)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Purpose of an action: to + base verb (I came to help), never for + base or for to.",
+     "In order to / so as to: more formal; negative: in order not to / so as not to.",
+     "so that + subject + can / will (present) or could / would (past).",
+     "for + noun (for a coffee); for + -ing = what an object is used for (for cutting)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-120/"
+}

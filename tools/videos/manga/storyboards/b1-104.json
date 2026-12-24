@@ -1,0 +1,1219 @@
+{
+ "id": "b1-104",
+ "niveau": "B1",
+ "numero": 104,
+ "titre": "Reported statements",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 740.0,
+ "personnages_secondaires": {
+  "Vanele": "infirmiere-pied",
+  "Nadia": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "An office in Lausanne, Monday morning. Nadia tells her colleague Vanele about a call she received from a Canadian client on Friday.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She said me that she was tired.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Reported statements.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She told me that she was tired. Or She said that she was tired.",
+     "pose": "pouce",
+     "duree": 10.7,
+     "ecrit": "By the end of this video, you can say it right: She told me that she was tired. / She said that she was tired."
+    }
+   ],
+   "ecran": {
+    "titre": "Reported statements",
+    "niveau": "B1",
+    "numero": 104
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say and tell have similar meanings, but different patterns. Tell is always followed by the person you speak to (tell me, tell her, tell the manager). Say is not followed directly by a person; if you want to mention the person, use say to.",
+     "pose": "presente",
+     "duree": 18.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Said or told plus person plus (that) plus tense moved back (am, so was, will, so would, have done, so had done).",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. said / told + person + (that) + tense moved back (am → was, will → would, have done → had done)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "said / told + person + (that) + tense moved back (am → was, will → would, have done → had done)",
+    "titre": "Say or tell?",
+    "aide_fr": "Say ou tell ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He said (that) he was hungry. He said to me that he was hungry. He told me (that) he was hungry. She told a funny story.",
+     "pose": "montre",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Verb",
+     "Pattern",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "say",
+      "say (that) + clause",
+      "He said (that) he was hungry."
+     ],
+     [
+      "say to",
+      "say to + person (rare in reported speech)",
+      "He said to me that he was hungry."
+     ],
+     [
+      "tell",
+      "tell + person + (that) + clause",
+      "He told me (that) he was hungry."
+     ],
+     [
+      "tell (phrases)",
+      "tell the truth / a lie / a story",
+      "She told a funny story."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the reporting verb is in the past (said, told), the reported verb usually moves one tense back: present becomes past, past becomes past perfect, will becomes would, can becomes could.",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The past perfect, would, could, should, might and must (for obligation, often had to) don't change, because they can't move further back.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Moving tenses back (backshift)",
+    "tableau": {
+     "entetes": [
+      "Direct speech",
+      "Reported speech"
+     ],
+     "lignes": [
+      [
+       "“I am tired.” (present simple)",
+       "She said she was tired."
+      ],
+      [
+       "“I'm working.” (present continuous)",
+       "She said she was working."
+      ],
+      [
+       "“I've finished.” (present perfect)",
+       "She said she had finished."
+      ],
+      [
+       "“I lost my keys.” (past simple)",
+       "She said she had lost her keys. (in speech, also: she lost)"
+      ],
+      [
+       "“I will call you.” (will)",
+       "She said she would call me."
+      ],
+      [
+       "“I can help.” (can)",
+       "She said she could help."
+      ],
+      [
+       "“I must go.” (must)",
+       "She said she had to go. / She said she must go."
+      ],
+      [
+       "“I'm going to move.” (going to)",
+       "She said she was going to move."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pronouns and possessives change depending on who is reporting and to whom. If Moussa tells me “I love my job”, I report: “Moussa said he loved his job.” If Aminata tells me “I'll help you”, I report: “Aminata said she would help me.”",
+     "pose": "explique",
+     "duree": 18.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "It's logical: put yourself in the place of the person who is reporting.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Pronouns and possessives",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If we report the words later or somewhere else, time and place expressions change: now, so then or at that moment, today, so that day, tomorrow, so the next day or the following day, yesterday, so the day before or the previous day, here, so there, this, so that.",
+     "pose": "explique",
+     "duree": 21.0,
+     "ecrit": "If we report the words later or somewhere else, time and place expressions change: now → then / at that moment, today → that day, tomorrow → the next day / the following day, yesterday → the day before / the previous day, here → there, this → that."
+    },
+    {
+     "qui": "marvette",
+     "dit": "If we report on the same day and in the same place, we keep the original words: “She said she'd call me tomorrow” (if tomorrow is still tomorrow).",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "Time and place words",
+    "tableau": {
+     "entetes": [
+      "Direct speech",
+      "Reported speech (later)"
+     ],
+     "lignes": [
+      [
+       "now",
+       "then / at that moment"
+      ],
+      [
+       "today / tonight",
+       "that day / that night"
+      ],
+      [
+       "tomorrow",
+       "the next day / the following day"
+      ],
+      [
+       "yesterday",
+       "the day before / the previous day"
+      ],
+      [
+       "next week",
+       "the following week"
+      ],
+      [
+       "last month",
+       "the month before / the previous month"
+      ],
+      [
+       "ago",
+       "before / earlier"
+      ],
+      [
+       "here / this",
+       "there / that"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If the reporting verb is in the present (says, tells, has said), tenses don't change: “She says she's tired” (she is saying it now). This is common when reporting a message, an email or a text you have just read.",
+     "pose": "explique",
+     "duree": 17.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "If the information is still true when we speak, backshift is optional: “He said he lives in Lyon” (he still does) or “He said he lived in Lyon”. For a general truth, we usually don't move back: “The teacher said that water boils at 100 °C.”",
+     "pose": "explique",
+     "duree": 19.7
+    }
+   ],
+   "ecran": {
+    "titre": "When we don't move tenses back",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Amadou told his boss that he was ill.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Tell + person."
+    }
+   ],
+   "ecran": {
+    "phrase": "Amadou told his boss that he was ill.",
+    "note": "Tell + person."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Amadou said that he was ill.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Say with no person.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Amadou said that he was ill.",
+    "note": "Say with no person."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I'm proud of you.”, so My father told me he was proud of me.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "“I'm proud of you.” → My father told me he was proud of me."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I, so he; you, so me.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "I → he; you → me."
+    }
+   ],
+   "ecran": {
+    "phrase": "“I'm proud of you.” → My father told me he was proud of me.",
+    "note": "I → he; you → me."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“We've sold our house.”, so They said they had sold their house.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "“We've sold our house.” → They said they had sold their house."
+    },
+    {
+     "qui": "john",
+     "dit": "We, so they; our, so their.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "we → they; our → their."
+    }
+   ],
+   "ecran": {
+    "phrase": "“We've sold our house.” → They said they had sold their house.",
+    "note": "we → they; our → their."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Your idea is great.”, so She told me my idea was great.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "“Your idea is great.” → She told me my idea was great."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Your, so my.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "your → my."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Your idea is great.” → She told me my idea was great.",
+    "note": "your → my."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I'll finish it tomorrow.”, so He said he would finish it the next day.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "“I'll finish it tomorrow.” → He said he would finish it the next day."
+    },
+    {
+     "qui": "john",
+     "dit": "Reported a week later.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "“I'll finish it tomorrow.” → He said he would finish it the next day.",
+    "note": "Reported a week later."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Said is ⟦sed⟧ (like “bed”), never. Says is ⟦sez⟧.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "said is /sed/ (like “bed”), never /seɪd/. says is /sez/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Bed.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "said is /sed/ (like “bed”), never /seɪd/. says is /sez/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Told: a dark l and the vowel in “no”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "told /təʊld/: a dark l and the vowel in “no”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: No.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "told /təʊld/: a dark l and the vowel in “no”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The conjunction that is weak and often left out: “She told me (that) she was ill”.",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "The conjunction that is weak /ðət/ and often left out: “She told me (that) she was ill” /ʃi ˈtəʊld mi ʃi wəz ˈɪl/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: She told me (that) she was ill.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The conjunction that is weak /ðət/ and often left out: “She told me (that) she was ill” /ʃi ˈtəʊld mi ʃi wəz ˈɪl/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Contracted 'd (would or had) is common in reported speech: “He said he'd call” ( means would), “He said he'd left” ( means had). The next word tells you which.",
+     "pose": "ecoute",
+     "duree": 12.0,
+     "ecrit": "Contracted 'd (would or had) is common in reported speech: “He said he'd call” (= would), “He said he'd left” (= had). The next word tells you which."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: He said he'd call. He said he'd left.",
+     "pose": "explique",
+     "duree": 5.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Contracted 'd (would or had) is common in reported speech: “He said he'd call” (= would), “He said he'd left” (= had). The next word tells you which."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say. She said she was ready.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "say. She said she was ready."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say means to speak words (said, said).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "say means to speak words (said, said)."
+    }
+   ],
+   "ecran": {
+    "mot": "say",
+    "exemple": "She said she was ready.",
+    "sens": "to speak words (said, said)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tell. He told me the news.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tell. He told me the news."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell means to give information to someone (told, told).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "tell means to give information to someone (told, told)."
+    }
+   ],
+   "ecran": {
+    "mot": "tell",
+    "exemple": "He told me the news.",
+    "sens": "to give information to someone (told, told)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Explain. He explained that the train was late.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "explain. He explained that the train was late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain means to make something clear.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "explain means to make something clear."
+    }
+   ],
+   "ecran": {
+    "mot": "explain",
+    "exemple": "He explained that the train was late.",
+    "sens": "to make something clear"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mention. She mentioned that she had a new job.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "mention. She mentioned that she had a new job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mention means to speak about something briefly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mention means to speak about something briefly."
+    }
+   ],
+   "ecran": {
+    "mot": "mention",
+    "exemple": "She mentioned that she had a new job.",
+    "sens": "to speak about something briefly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Add. He added that he would be late.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "add. He added that he would be late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Add means to say something more.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "add means to say something more."
+    }
+   ],
+   "ecran": {
+    "mot": "add",
+    "exemple": "He added that he would be late.",
+    "sens": "to say something more"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Claim. The company claimed that its products were safe.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "claim. The company claimed that its products were safe."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Claim means to say something is true without proof.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "claim means to say something is true without proof."
+    }
+   ],
+   "ecran": {
+    "mot": "claim",
+    "exemple": "The company claimed that its products were safe.",
+    "sens": "to say something is true without proof"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The next day. She said she would call the next day.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "the next day. She said she would call the next day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The next day means the day after the one you are talking about.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "the next day means the day after the one you are talking about."
+    }
+   ],
+   "ecran": {
+    "mot": "the next day",
+    "exemple": "She said she would call the next day.",
+    "sens": "the day after the one you are talking about"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The day before. He said he had arrived the day before.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "the day before. He said he had arrived the day before."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The day before means the day before the one you are talking about.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "the day before means the day before the one you are talking about."
+    }
+   ],
+   "ecran": {
+    "mot": "the day before",
+    "exemple": "He said he had arrived the day before.",
+    "sens": "the day before the one you are talking about"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Message. The message said the meeting was cancelled.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "message. The message said the meeting was cancelled."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Message means a short piece of information you send to someone.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "message means a short piece of information you send to someone."
+    }
+   ],
+   "ecran": {
+    "mot": "message",
+    "exemple": "The message said the meeting was cancelled.",
+    "sens": "a short piece of information you send to someone"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She said me that she was tired.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She told me that she was tired. Or She said that she was tired.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: She told me that she was tired. / She said that she was tired.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say is never followed directly by a person: tell me or say (to me).",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "faux": "She said me that she was tired.",
+    "juste": "She told me that she was tired. / She said that she was tired.",
+    "pourquoi": "Say is never followed directly by a person: tell me or say (to me).",
+    "aide_fr": "Say n'est jamais suivi directement de la personne : tell me ou say (to me)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He told that he was busy.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He told me that he was busy. Or He said that he was busy.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: He told me that he was busy. / He said that he was busy.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell must be followed by a person.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "He told that he was busy.",
+    "juste": "He told me that he was busy. / He said that he was busy.",
+    "pourquoi": "Tell must be followed by a person.",
+    "aide_fr": "Tell doit être suivi de la personne."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She said she will call me.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She said she would call me.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After said: will, so would.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "After said: will → would."
+    }
+   ],
+   "ecran": {
+    "faux": "She said she will call me.",
+    "juste": "She said she would call me.",
+    "pourquoi": "After said: will → would.",
+    "aide_fr": "Après said : will → would."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He said he has finished.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He said he had finished.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After said: present perfect, so past perfect.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "After said: present perfect → past perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "He said he has finished.",
+    "juste": "He said he had finished.",
+    "pourquoi": "After said: present perfect → past perfect.",
+    "aide_fr": "Après said : present perfect → past perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She said that she can't come tomorrow (reported the following week).",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She said that she couldn't come the next day.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can, so could and tomorrow, so the next day.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Can → could and tomorrow → the next day."
+    }
+   ],
+   "ecran": {
+    "faux": "She said that she can't come tomorrow (reported the following week).",
+    "juste": "She said that she couldn't come the next day.",
+    "pourquoi": "Can → could and tomorrow → the next day.",
+    "aide_fr": "Can → could et tomorrow → the next day."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "An office in Lausanne, Monday morning. Nadia tells her colleague Vanele about a call she received from a Canadian client on Friday.",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Nadia": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Vanele",
+     "dit": "Did Mr Tremblay call back on Friday?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Call back = phone again."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes. He said he was very happy with our offer.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "“I am happy” → he was happy."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Great! Did he say anything about the price?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Say anything about = mention."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "He told me the price was fine, but he said they needed the products earlier.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Told me / said: both patterns."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "How much earlier?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "A short question."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "He said they had opened a new shop in Quebec City the week before and they would need everything by March.",
+     "pose": "neutre",
+     "duree": 9.0,
+     "note": "Past perfect, the week before, would."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "That's possible. Did he say he would sign?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Will → would."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "He said he could sign the contract the next day if we agreed. And his assistant's email says she's sending it today!",
+     "pose": "neutre",
+     "duree": 9.4,
+     "note": "Can → could; present reporting verb: no backshift."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Nadia": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Did Mr Tremblay call back on Friday?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes. He said he was very happy with our offer.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Great! Did he say anything about the price?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Nadia",
+     "dit": "He told me the price was fine, but he said they needed the products earlier.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of say or tell (past simple unless another form is needed).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct form of say or tell (past simple unless another form is needed).",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "She … me she was from Dakar.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “told”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ me she was from Dakar.",
+    "reponse": "told",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of say or tell (past simple unless another form is needed).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He … that the shop was closed.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “said”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He ___ that the shop was closed.",
+    "reponse": "said",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of say or tell (past simple unless another form is needed).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They … us the truth.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “told”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They ___ us the truth.",
+    "reponse": "told",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report these words, starting with “She said (that)…”.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Report these words, starting with “She said (that)…”.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“I'm hungry.”",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She said (that) she was hungry”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "“I'm hungry.”",
+    "reponse": "She said (that) she was hungry.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report these words, starting with “She said (that)…”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I've lost my phone.”",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She said (that) she had lost her phone”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "“I've lost my phone.”",
+    "reponse": "She said (that) she had lost her phone.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Report these words, starting with “She said (that)…”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I'll be late.”",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She said (that) she would be late”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "“I'll be late.”",
+    "reponse": "She said (that) she would be late.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person (told me); say with no person (said that) or say to plus person.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "tell + person (told me); say with no person (said that) or say to + person."
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a past reporting verb, tenses move back (is, so was, will, so would, has done, so had done, can, so could).",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "After a past reporting verb, tenses move back (is → was, will → would, has done → had done, can → could)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pronouns, possessives and time words change depending on who reports (tomorrow, so the next day, here, so there).",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "Pronouns, possessives and time words change depending on who reports (tomorrow → the next day, here → there)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present reporting verb (says): no backshift.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "tell + person (told me); say with no person (said that) or say to + person.",
+     "After a past reporting verb, tenses move back (is → was, will → would, has done → had done, can → could).",
+     "Pronouns, possessives and time words change depending on who reports (tomorrow → the next day, here → there).",
+     "Present reporting verb (says): no backshift."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-104/"
+}

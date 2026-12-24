@@ -1,0 +1,1168 @@
+{
+ "id": "b1-098",
+ "niveau": "B1",
+ "numero": 98,
+ "titre": "I wish / if only",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 690.0,
+ "personnages_secondaires": {
+  "Kevin": "serveur-cafe-pied",
+  "Mirabelle": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Montreal, in February. Kevin, who came from Libreville a year ago, talks to his colleague Mirabelle outside the office.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I wish I have more time.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: I wish or if only.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Almost! Today's lesson: I wish / if only."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I wish I had more time.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "I wish / if only",
+    "niveau": "B1",
+    "numero": 98
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For a present situation that we would like to be different, the verb after wish goes into the past simple. The past tense doesn't mean past time: it shows that this is not reality, as in the second conditional.",
+     "pose": "presente",
+     "duree": 16.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Wish or if only plus past simple (unreal present), wish or if only plus past perfect (past regret).",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Look at the board. wish / if only + past simple (unreal present) · wish / if only + past perfect (past regret)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "wish / if only + past simple (unreal present) · wish / if only + past perfect (past regret)",
+    "titre": "Wishes about the present: wish + past simple",
+    "aide_fr": "Souhait sur le présent : wish + prétérit"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I would like to have one. Distance makes me sad. I want the weekend. Her lateness annoys me. Right now.",
+     "pose": "montre",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Reality",
+     "Wish",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "I don't have a car.",
+      "I wish I had a car.",
+      "I would like to have one."
+     ],
+     [
+      "I live far from my family.",
+      "I wish I lived closer to my family.",
+      "Distance makes me sad."
+     ],
+     [
+      "It's Monday.",
+      "I wish it were (was) Friday.",
+      "I want the weekend."
+     ],
+     [
+      "She's always late.",
+      "I wish she weren't always late.",
+      "Her lateness annoys me."
+     ],
+     [
+      "It's raining.",
+      "I wish it wasn't raining.",
+      "Right now."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To talk about an ability or possibility you don't have, use wish plus could plus base verb (could means past of can).",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "To talk about an ability or possibility you don't have, use wish + could + base verb (could = past of can)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "This is very common for languages, skills and blocked situations: “I wish I could stay longer.”",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Wish + could: an ability you don't have",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To regret something that happened (or didn't happen), put the verb in the past perfect (had plus participle). It's the same step back as in the third conditional.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "To regret something that happened (or didn't happen), put the verb in the past perfect (had + participle). It's the same step back as in the third conditional."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“I wish I hadn't said that” means I said it, and I'm sorry. We can also use regret plus -ing (I regret saying that) or should have plus participle (I should have listened).",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "“I wish I hadn't said that” = I said it, and I'm sorry. We can also use regret + -ing (I regret saying that) or should have + participle (I should have listened)."
+    }
+   ],
+   "ecran": {
+    "titre": "Regrets about the past: wish + past perfect",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If only means the same as I wish and uses the same tenses, but it is more emotional, often an exclamation: “If only I had more time!”",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "If only is often used alone, without a main clause, with an exclamation mark. It can also start a conditional sentence: “If only you had told me, I could have helped.”",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "If only: the strong version",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hope means a possible, realistic wish; it takes a normal tense (present or will): “I hope you pass your exam.” Wish means an unreal situation or one that can't be changed: “I wish I were younger.”",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "Hope = a possible, realistic wish; it takes a normal tense (present or will): “I hope you pass your exam.” Wish = an unreal situation or one that can't be changed: “I wish I were younger.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want plus to or want plus someone plus to: a simple desire (I want to leave, I want you to stay). We don't normally say “I wish you to…” in everyday English.",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "Want + to or want + someone + to: a simple desire (I want to leave, I want you to stay). We don't normally say “I wish you to…” in everyday English."
+    }
+   ],
+   "ecran": {
+    "titre": "Wish, hope or want?",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "hope + present / will",
+       "possible wish",
+       "I hope it doesn't rain tomorrow."
+      ],
+      [
+       "wish + past simple",
+       "unreal present",
+       "I wish it weren't raining."
+      ],
+      [
+       "wish + past perfect",
+       "past regret",
+       "I wish I had brought an umbrella."
+      ],
+      [
+       "wish + noun (greetings)",
+       "good wishes",
+       "I wish you a merry Christmas."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I wish I could speak Spanish.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "I can't speak it.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I wish I could speak Spanish.",
+    "note": "I can't speak it."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I wish I could come to your wedding, but I'll be in Canada.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "It isn't possible for me.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I wish I could come to your wedding, but I'll be in Canada.",
+    "note": "It isn't possible for me."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My son wishes he could drive.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "He isn't able to drive yet.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "My son wishes he could drive.",
+    "note": "He isn't able to drive yet."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I wish I had studied harder at school.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I didn't study hard; I regret it.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "I wish I had studied harder at school.",
+    "note": "I didn't study hard; I regret it."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She wishes she hadn't sold her car.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "She sold it; now she's sorry.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "She wishes she hadn't sold her car.",
+    "note": "She sold it; now she's sorry."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I wish I'd taken more photos in Kribi.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'd taken means I had taken.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "I'd taken = I had taken."
+    }
+   ],
+   "ecran": {
+    "phrase": "I wish I'd taken more photos in Kribi.",
+    "note": "I'd taken = I had taken."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Wish: short i as in “it”, not. Wishes has two syllables.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "wish /wɪʃ/: short i as in “it”, not /wiːʃ/. wishes /ˈwɪʃɪz/ has two syllables."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "wish /wɪʃ/: short i as in “it”, not /wiːʃ/. wishes /ˈwɪʃɪz/ has two syllables."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "If only ⟦ɪf ˈəʊnli⟧: stress on only, and often on the verb too: “If ONLY I'd LISTENED!”",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "If only /ɪf ˈəʊnli/: stress on only, and often on the verb too: “If ONLY I'd LISTENED!”"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: If ONLY I'd LISTENED!",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Your turn. Repeat after me: If ONLY I'd LISTENED!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "If only /ɪf ˈəʊnli/: stress on only, and often on the verb too: “If ONLY I'd LISTENED!”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “I wish I'd known”, the 'd is very light but changes everything: without it, the sentence is about the present.",
+     "pose": "ecoute",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I wish I'd known.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “I wish I'd known”, the 'd is very light but changes everything: without it, the sentence is about the present."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “I wish I were”, were is weak: ⟦aɪ ˈwɪʃ aɪ wə⟧.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "In “I wish I were”, were is weak /wə/: /aɪ ˈwɪʃ aɪ wə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I wish I were.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “I wish I were”, were is weak /wə/: /aɪ ˈwɪʃ aɪ wə/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wish. I wish I had more free time.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "wish. I wish I had more free time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wish means to want a situation to be different from what it is.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "wish means to want a situation to be different from what it is."
+    }
+   ],
+   "ecran": {
+    "mot": "wish",
+    "exemple": "I wish I had more free time.",
+    "sens": "to want a situation to be different from what it is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If only. If only I knew the answer!",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "if only. If only I knew the answer!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "If only means used to express a strong wish.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "if only means used to express a strong wish."
+    }
+   ],
+   "ecran": {
+    "mot": "if only",
+    "exemple": "If only I knew the answer!",
+    "sens": "used to express a strong wish"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Regret. I regret not learning to swim.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "regret. I regret not learning to swim."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Regret means to feel sorry about something you did or didn't do.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "regret means to feel sorry about something you did or didn't do."
+    }
+   ],
+   "ecran": {
+    "mot": "regret",
+    "exemple": "I regret not learning to swim.",
+    "sens": "to feel sorry about something you did or didn't do"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hope. I hope you feel better soon.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hope. I hope you feel better soon."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hope means to want something to happen and think it is possible.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "hope means to want something to happen and think it is possible."
+    }
+   ],
+   "ecran": {
+    "mot": "hope",
+    "exemple": "I hope you feel better soon.",
+    "sens": "to want something to happen and think it is possible"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Miss. I miss my family in Libreville.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "miss. I miss my family in Libreville."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Miss means to feel sad because someone is not with you.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "miss means to feel sad because someone is not with you."
+    }
+   ],
+   "ecran": {
+    "mot": "miss",
+    "exemple": "I miss my family in Libreville.",
+    "sens": "to feel sad because someone is not with you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get used to. You'll get used to the cold.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "get used to. You'll get used to the cold."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get used to means to become familiar with something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "get used to means to become familiar with something."
+    }
+   ],
+   "ecran": {
+    "mot": "get used to",
+    "exemple": "You'll get used to the cold.",
+    "sens": "to become familiar with something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Closer. I wish we lived closer.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "closer. I wish we lived closer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Closer means nearer.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "closer means nearer."
+    }
+   ],
+   "ecran": {
+    "mot": "closer",
+    "exemple": "I wish we lived closer.",
+    "sens": "nearer"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Should have. I should have listened to you.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "should have. I should have listened to you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Should have means used to say that something was the right thing to do, but you didn't do it.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "should have means used to say that something was the right thing to do, but you didn't do it."
+    }
+   ],
+   "ecran": {
+    "mot": "should have",
+    "exemple": "I should have listened to you.",
+    "sens": "used to say that something was the right thing to do, but you didn't do it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Best wishes. Best wishes for your new job!",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "best wishes. Best wishes for your new job!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Best wishes means a friendly way to wish someone well.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "best wishes means a friendly way to wish someone well."
+    }
+   ],
+   "ecran": {
+    "mot": "best wishes",
+    "exemple": "Best wishes for your new job!",
+    "sens": "a friendly way to wish someone well"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wish I have more time.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wish I had more time.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A wish about the present: past simple after wish.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I wish I have more time.",
+    "juste": "I wish I had more time.",
+    "pourquoi": "A wish about the present: past simple after wish.",
+    "aide_fr": "Souhait sur le présent : prétérit après wish."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wish I can swim.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wish I could swim.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can becomes could after wish.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I wish I can swim.",
+    "juste": "I wish I could swim.",
+    "pourquoi": "Can becomes could after wish.",
+    "aide_fr": "Can devient could après wish."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wish I didn't say that yesterday.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wish I hadn't said that yesterday.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A regret about the past: past perfect.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I wish I didn't say that yesterday.",
+    "juste": "I wish I hadn't said that yesterday.",
+    "pourquoi": "A regret about the past: past perfect.",
+    "aide_fr": "Regret sur le passé : past perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wish you pass your exam.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I hope you pass your exam.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A possible wish: hope, not wish.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I wish you pass your exam.",
+    "juste": "I hope you pass your exam.",
+    "pourquoi": "A possible wish: hope, not wish.",
+    "aide_fr": "Souhait possible : hope, pas wish."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wish I would be taller.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wish I were taller.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No would when talking about yourself: were or past simple.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "No would when talking about yourself: were / past simple."
+    }
+   ],
+   "ecran": {
+    "faux": "I wish I would be taller.",
+    "juste": "I wish I were taller.",
+    "pourquoi": "No would when talking about yourself: were / past simple.",
+    "aide_fr": "Pas de would pour parler de soi : were / prétérit."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Montreal, in February. Kevin, who came from Libreville a year ago, talks to his colleague Mirabelle outside the office.",
+   "personnages": {
+    "Kevin": "serveur-cafe-pied",
+    "Mirabelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Kevin",
+     "dit": "It's minus twenty again. I wish it were summer!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Unreal present: were."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "You'll get used to it. Do you miss Gabon?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Get used to = become familiar with."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "A lot. I wish my parents lived closer. I can't visit them often.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Wish + past simple."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "I hope you can go back this summer.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Hope: a real possibility."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Me too. And I wish I'd bought a warmer coat before the winter!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Past regret: past perfect."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "If only you'd asked me! I know a great shop.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "If only + past perfect."
+    },
+    {
+     "qui": "Kevin",
+     "dit": "Really? I wish I could go there now.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Wish + could."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Come on, it's open until nine. Let's go!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Let's = a suggestion."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Kevin": "serveur-cafe-pied",
+    "Mirabelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Kevin",
+     "dit": "It's minus twenty again. I wish it were summer!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "You'll get used to it. Do you miss Gabon?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Kevin",
+     "dit": "A lot. I wish my parents lived closer. I can't visit them often.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "I hope you can go back this summer.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is a wish about the present (P) or a regret about the past (R).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say if the sentence is a wish about the present (P) or a regret about the past (R).",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "I wish I had a bigger flat.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I wish I had a bigger flat.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is a wish about the present (P) or a regret about the past (R).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I wish I had listened to my teacher.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I wish I had listened to my teacher.",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is a wish about the present (P) or a regret about the past (R).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If only she were here!",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "If only she were here!",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of the verb for a wish about the present.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct form of the verb for a wish about the present.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "I don't have a car. I wish I … a car.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I don't have a car. I wish I ___ a car.",
+    "reponse": "had",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of the verb for a wish about the present.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can't swim. I wish I … swim.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “could”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I can't swim. I wish I ___ swim.",
+    "reponse": "could",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct form of the verb for a wish about the present.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My flat is very small. I wish it … bigger.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were (was)”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "My flat is very small. I wish it ___ bigger.",
+    "reponse": "were (was)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Unreal present: wish or if only plus past simple (I wish I had…, I wish it were…).",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Unreal present: wish / if only + past simple (I wish I had…, I wish it were…)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "An ability you don't have: wish plus could (I wish I could swim).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "An ability you don't have: wish + could (I wish I could swim)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past regret: wish or if only plus past perfect (I wish I had listened).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Past regret: wish / if only + past perfect (I wish I had listened)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A possible, realistic wish: hope plus present or will, not wish.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "A possible, realistic wish: hope + present / will, not wish."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Unreal present: wish / if only + past simple (I wish I had…, I wish it were…).",
+     "An ability you don't have: wish + could (I wish I could swim).",
+     "Past regret: wish / if only + past perfect (I wish I had listened).",
+     "A possible, realistic wish: hope + present / will, not wish."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-098/"
+}

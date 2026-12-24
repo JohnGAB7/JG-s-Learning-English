@@ -1,0 +1,1300 @@
+{
+ "id": "b1-150",
+ "niveau": "B1",
+ "numero": 150,
+ "titre": "B1 review and check",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 608.0,
+ "personnages_secondaires": {
+  "Gloria": "cliente-pied",
+  "Alphonse": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "End of term at an evening school in Brussels: Gloria reviews progress with her student Alphonse.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I live here since 2020.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: B1 review and check.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've lived here since 2020.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "B1 review and check",
+    "niveau": "B1",
+    "numero": 150
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To choose, first ask if the action is connected with now, then if it has a date, then if it continues.",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Tenses, so link with now? Date? Duration?, if, so never will or would in the if part, indirect question, so statement word order.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Look at the board. tenses → link with now? date? duration? · if → never will / would in the if part · indirect question → statement word order."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "tenses → link with now? date? duration? · if → never will / would in the if part · indirect question → statement word order",
+    "titre": "Tenses: one question at a time",
+    "aide_fr": "Les temps : une seule question à la fois"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "91. 92. 93. 94. 109.",
+     "pose": "montre",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Tense",
+     "Use",
+     "Example",
+     "Lesson"
+    ],
+    "lignes": [
+     [
+      "present perfect",
+      "experience, result, still true",
+      "I've lived here since 2020.",
+      "91"
+     ],
+     [
+      "present perfect continuous",
+      "activity up to now",
+      "I've been waiting for an hour.",
+      "92"
+     ],
+     [
+      "past perfect",
+      "before another past moment",
+      "The train had left.",
+      "93"
+     ],
+     [
+      "will / be going to",
+      "quick decision, prediction / plan",
+      "I'm going to move.",
+      "94"
+     ],
+     [
+      "future continuous",
+      "in progress at a future moment",
+      "I'll be working at ten.",
+      "109"
+     ],
+     [
+      "future perfect",
+      "finished before a future moment",
+      "I'll have finished by six.",
+      "110"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At this level, never put would or will in the if part. The more unreal the situation, the further back the verb goes.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Conditionals and wish",
+    "tableau": {
+     "entetes": [
+      "Type",
+      "Structure",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "zero: general truth",
+       "if + present, present",
+       "If you heat ice, it melts."
+      ],
+      [
+       "first: possible",
+       "if + present, will",
+       "If it rains, we'll stay in."
+      ],
+      [
+       "second: unreal now",
+       "if + past simple, would",
+       "If I had time, I'd help you."
+      ],
+      [
+       "third: unreal past",
+       "if + past perfect, would have",
+       "If I'd known, I'd have called."
+      ],
+      [
+       "wish: present regret",
+       "wish + past simple",
+       "I wish I had a garden."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three tools you need every day at work and in the news.",
+     "pose": "explique",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Modals, passive and reported speech",
+    "tableau": {
+     "entetes": [
+      "Point",
+      "Reminder",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "deduction",
+       "must = sure; might = possible; can't = impossible",
+       "She must be tired."
+      ],
+      [
+       "obligation",
+       "have to = rule; mustn't = forbidden; don't have to = not necessary",
+       "You don't have to pay."
+      ],
+      [
+       "passive",
+       "be + past participle",
+       "The bridge was built in 1990."
+      ],
+      [
+       "reported speech",
+       "one tense back",
+       "He said he was busy."
+      ],
+      [
+       "reported question",
+       "statement word order",
+       "She asked where I lived."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These structures make the difference between separate sentences and real communication.",
+     "pose": "explique",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "titre": "Linking and building sentences",
+    "tableau": {
+     "entetes": [
+      "Need",
+      "Tools"
+     ],
+     "lignes": [
+      [
+       "add information to a noun",
+       "who, which, that, whose"
+      ],
+      [
+       "contrast",
+       "although + clause; despite + noun or -ing"
+      ],
+      [
+       "purpose",
+       "to, in order to, so that"
+      ],
+      [
+       "past habit, change",
+       "used to + verb; get used to + -ing"
+      ],
+      [
+       "change of meaning",
+       "stop to do / stop doing; remember to do / remember doing"
+      ],
+      [
+       "time",
+       "by, until, during, while, for, since"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "B1 is also about situations. Check that you have a sentence ready for each one.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Speaking in real life",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Key sentence",
+      "Lesson"
+     ],
+     "lignes": [
+      [
+       "giving an opinion",
+       "In my opinion, … because…",
+       "126"
+      ],
+      [
+       "in a meeting",
+       "Sorry to interrupt, but…",
+       "127"
+      ],
+      [
+       "by email",
+       "I look forward to hearing from you.",
+       "128"
+      ],
+      [
+       "in an interview",
+       "I've worked in sales for five years.",
+       "129"
+      ],
+      [
+       "checking",
+       "Do you mean that…?",
+       "142"
+      ],
+      [
+       "rephrasing",
+       "In other words, …",
+       "143"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Do the test without help, then count one point for each correct answer in exercises 1 to 5 (22 points). 18 or more: go on to B2. From 13 to 17: revise the lessons linked to your mistakes. Fewer than 13: take one lesson a day for two or three weeks, then do the test again. This is a personal guide, not a certificate.",
+     "pose": "explique",
+     "duree": 27.4
+    }
+   ],
+   "ecran": {
+    "titre": "Understanding your result",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've read that book. I read it last summer.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "No date: present perfect; date: past simple.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "I've read that book. I read it last summer.",
+    "note": "No date: present perfect; date: past simple."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "If I were you, I'd accept the offer.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Advice with the second conditional.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "If I were you, I'd accept the offer.",
+    "note": "Advice with the second conditional."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He told me that he had lost his keys.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell plus person; past perfect.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "tell + person; past perfect."
+    }
+   ],
+   "ecran": {
+    "phrase": "He told me that he had lost his keys.",
+    "note": "tell + person; past perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could you tell me where the station is?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Indirect question: is at the end.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Could you tell me where the station is?",
+    "note": "Indirect question: is at the end."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Despite the rain, we went out. Although it was raining, we went out.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite plus noun; although plus clause.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "despite + noun; although + clause."
+    }
+   ],
+   "ecran": {
+    "phrase": "Despite the rain, we went out. Although it was raining, we went out.",
+    "note": "despite + noun; although + clause."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That's the woman whose son plays with mine.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Whose means possession.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "whose = possession."
+    }
+   ],
+   "ecran": {
+    "phrase": "That's the woman whose son plays with mine.",
+    "note": "whose = possession."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Short forms: I've, I'd, I'll, he's; say them clearly, they carry the tense.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I've. I'd. I'll.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Short forms: I've, I'd, I'll, he's; say them clearly, they carry the tense."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Final -ed: t (worked), d (lived), id (wanted, needed).",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "Final -ed: /t/ (worked), /d/ (lived), /ɪd/ (wanted, needed)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Final -ed: /t/ (worked), /d/ (lived), /ɪd/ (wanted, needed)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Wh- questions: falling voice; Yes or No: rising voice.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "Wh- questions: falling voice; Yes / No: rising voice."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Rising voice.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Wh- questions: falling voice; Yes / No: rising voice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Weak forms: to, of, can; but can't stays strong.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "Weak forms: to /tə/, of /əv/, can /kən/; but can't stays strong."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: To. Of.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Weak forms: to /tə/, of /əv/, can /kən/; but can't stays strong."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Review. Let's do a quick review.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "review. Let's do a quick review."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Review means an act of studying or checking something again.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "review means an act of studying or checking something again."
+    }
+   ],
+   "ecran": {
+    "mot": "review",
+    "exemple": "Let's do a quick review.",
+    "sens": "an act of studying or checking something again"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Progress. You've made good progress.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "progress. You've made good progress."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Progress means improvement over time.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "progress means improvement over time."
+    }
+   ],
+   "ecran": {
+    "mot": "progress",
+    "exemple": "You've made good progress.",
+    "sens": "improvement over time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Confident. I feel confident in English.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "confident. I feel confident in English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Confident means sure about your ability.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "confident means sure about your ability."
+    }
+   ],
+   "ecran": {
+    "mot": "confident",
+    "exemple": "I feel confident in English.",
+    "sens": "sure about your ability"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Improve. I want to improve my accent.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "improve. I want to improve my accent."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Improve means to become or make better.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "improve means to become or make better."
+    }
+   ],
+   "ecran": {
+    "mot": "improve",
+    "exemple": "I want to improve my accent.",
+    "sens": "to become or make better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Revise. I have to revise for the test.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "revise. I have to revise for the test."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Revise means to study again before a test (British).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "revise means to study again before a test (British)."
+    }
+   ],
+   "ecran": {
+    "mot": "revise",
+    "exemple": "I have to revise for the test.",
+    "sens": "to study again before a test (British)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Level. She has reached B1 level.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "level. She has reached B1 level."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Level means a stage of ability.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "level means a stage of ability."
+    }
+   ],
+   "ecran": {
+    "mot": "level",
+    "exemple": "She has reached B1 level.",
+    "sens": "a stage of ability"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Proud. We're proud of you.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "proud. We're proud of you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Proud means pleased about something you have done.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "proud means pleased about something you have done."
+    }
+   ],
+   "ecran": {
+    "mot": "proud",
+    "exemple": "We're proud of you.",
+    "sens": "pleased about something you have done"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keep practising. Keep practising every day.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "keep practising. Keep practising every day."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keep practising means to continue to do something to get better.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "keep practising means to continue to do something to get better."
+    }
+   ],
+   "ecran": {
+    "mot": "keep practising",
+    "exemple": "Keep practising every day.",
+    "sens": "to continue to do something to get better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mistake. Learn from your mistakes.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "mistake. Learn from your mistakes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mistake means something that is wrong.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "mistake means something that is wrong."
+    }
+   ],
+   "ecran": {
+    "mot": "mistake",
+    "exemple": "Learn from your mistakes.",
+    "sens": "something that is wrong"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Achievement. It's a great achievement.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "achievement. It's a great achievement."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Achievement means something good that you succeed in doing.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "achievement means something good that you succeed in doing."
+    }
+   ],
+   "ecran": {
+    "mot": "achievement",
+    "exemple": "It's a great achievement.",
+    "sens": "something good that you succeed in doing"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I live here since 2020.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've lived here since 2020.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Since plus present perfect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Since + present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "I live here since 2020.",
+    "juste": "I've lived here since 2020.",
+    "pourquoi": "Since + present perfect.",
+    "aide_fr": "Since + present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "If I would have time, I would come.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: If I had time, I would come.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No would after if.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "If I would have time, I would come.",
+    "juste": "If I had time, I would come.",
+    "pourquoi": "No would after if.",
+    "aide_fr": "Pas de would après if."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She asked me where did I live.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She asked me where I lived.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reported question: statement word order.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "She asked me where did I live.",
+    "juste": "She asked me where I lived.",
+    "pourquoi": "Reported question: statement word order.",
+    "aide_fr": "Question indirecte : ordre de l'affirmation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Despite it was cold, we swam.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Although it was cold, we swam. Or Despite the cold, we swam.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: Although it was cold, we swam. / Despite the cold, we swam.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Despite plus noun or -ing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Despite + noun or -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "Despite it was cold, we swam.",
+    "juste": "Although it was cold, we swam. / Despite the cold, we swam.",
+    "pourquoi": "Despite + noun or -ing.",
+    "aide_fr": "Despite + nom ou -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The house was build in 1950.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The house was built in 1950.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irregular past participle: built.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The house was build in 1950.",
+    "juste": "The house was built in 1950.",
+    "pourquoi": "Irregular past participle: built.",
+    "aide_fr": "Participe passé irrégulier : built."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "End of term at an evening school in Brussels: Gloria reviews progress with her student Alphonse.",
+   "personnages": {
+    "Gloria": "cliente-pied",
+    "Alphonse": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Gloria",
+     "dit": "So, Alphonse, how long have you been studying with us?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Present perfect continuous."
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "For almost a year. When I started, I had never spoken English at work.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "for; past perfect."
+    },
+    {
+     "qui": "Gloria",
+     "dit": "And now?",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "A simple question."
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "I'm getting used to it. Last week my boss asked me if I could lead a meeting!",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "get used to; reported question."
+    },
+    {
+     "qui": "Gloria",
+     "dit": "That's wonderful! You must be proud.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Deduction with must."
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "I am. Although I made some mistakes, everybody understood me.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "although + clause."
+    },
+    {
+     "qui": "Gloria",
+     "dit": "If you keep practising like this, you'll be ready for B2 soon.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "First conditional."
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "I hope so! If I'd known that English was so useful, I would have started earlier.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Third conditional."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Gloria": "cliente-pied",
+    "Alphonse": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Gloria",
+     "dit": "So, Alphonse, how long have you been studying with us?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "For almost a year. When I started, I had never spoken English at work.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Gloria",
+     "dit": "And now?",
+     "pose": "neutre",
+     "duree": 0.9,
+     "pause": 1.9
+    },
+    {
+     "qui": "Alphonse",
+     "dit": "I'm getting used to it. Last week my boss asked me if I could lead a meeting!",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the correct tense.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I … (know) her since we were children.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “'ve known or have known”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “'ve known / have known”."
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (know) her since we were children.",
+    "reponse": "'ve known / have known",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When we got there, the film … (already or start).",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "When we got there, the film … (already / start).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had already started”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "When we got there, the film ___ (already / start).",
+    "reponse": "had already started",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She … (live) in Rome from 2010 to 2014.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “lived”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She ___ (live) in Rome from 2010 to 2014.",
+    "reponse": "lived",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "If I … (be) you, I'd call him.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "If I ___ (be) you, I'd call him.",
+    "reponse": "were",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If you miss the bus, I … (drive) you.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “'ll drive or will drive”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “'ll drive / will drive”."
+    }
+   ],
+   "ecran": {
+    "question": "If you miss the bus, I ___ (drive) you.",
+    "reponse": "'ll drive / will drive",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If he had studied, he … (pass) the exam.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “would have passed or 'd have passed”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “would have passed / 'd have passed”."
+    }
+   ],
+   "ecran": {
+    "question": "If he had studied, he ___ (pass) the exam.",
+    "reponse": "would have passed / 'd have passed",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tenses: link with now, date, duration.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never will or would in the if part.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reported speech: one tense back, statement word order.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Although plus clause; despite plus noun or -ing.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Although + clause; despite + noun or -ing."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Tenses: link with now, date, duration.",
+     "Never will or would in the if part.",
+     "Reported speech: one tense back, statement word order.",
+     "Although + clause; despite + noun or -ing."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-150/"
+}

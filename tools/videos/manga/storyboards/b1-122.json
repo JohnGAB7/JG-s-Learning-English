@@ -1,0 +1,1290 @@
+{
+ "id": "b1-122",
+ "niveau": "B1",
+ "numero": 122,
+ "titre": "Prefixes and suffixes",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 630.0,
+ "personnages_secondaires": {
+  "Hélène": "voisine-tresses-pied",
+  "Idriss": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Hélène helps her son Idriss prepare for an English test, in Liège.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "It's unpossible.",
+     "pose": "inquiete",
+     "duree": 0.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Prefixes and suffixes.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: It's impossible.",
+     "pose": "pouce",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Prefixes and suffixes",
+    "niveau": "B1",
+    "numero": 122
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A prefix goes at the beginning and changes the MEANING of the word, almost never its type: possible (adjective), so impossible (still an adjective, but the opposite).",
+     "pose": "presente",
+     "duree": 11.6,
+     "ecrit": "A prefix goes at the beginning and changes the MEANING of the word, almost never its type: possible (adjective) → impossible (still an adjective, but the opposite)."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Prefix (changes the meaning) plus base plus suffix (changes the word type): un- plus employ plus -ment means unemployment.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Look at the board. prefix (changes the meaning) + base + suffix (changes the word type): un- + employ + -ment = unemployment."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "prefix (changes the meaning) + base + suffix (changes the word type): un- + employ + -ment = unemployment",
+    "titre": "Prefix or suffix: what do they do?",
+    "aide_fr": "Préfixe ou suffixe : à quoi ça sert ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Happiness, happily. Agreement, agreeable. Careful, careless, carefully. Useful, useless, user.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "happiness, happily. agreement, agreeable. careful, careless, carefully. useful, useless, user."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Base word",
+     "With a prefix",
+     "With a suffix"
+    ],
+    "lignes": [
+     [
+      "happy",
+      "unhappy",
+      "happiness, happily"
+     ],
+     [
+      "agree",
+      "disagree",
+      "agreement, agreeable"
+     ],
+     [
+      "care",
+      "—",
+      "careful, careless, carefully"
+     ],
+     [
+      "use",
+      "reuse, misuse",
+      "useful, useless, user"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Un- is the most common: unhappy, unusual, unlucky. In- is used with many words of Latin origin: incorrect, independent. This in- changes before some letters: im- before m and p (impossible, immature), il- before l (illegal), ir- before r (irregular).",
+     "pose": "explique",
+     "duree": 17.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dis- is used with verbs (disagree, dislike, disappear) and some adjectives (dishonest, dissatisfied). With a verb, un- means “do the reverse action”: unlock, unpack. No rule always gives you the right prefix, so learn each opposite together with its adjective.",
+     "pose": "explique",
+     "duree": 17.1
+    }
+   ],
+   "ecran": {
+    "titre": "Prefixes that make the opposite",
+    "tableau": {
+     "entetes": [
+      "Prefix",
+      "Examples",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "un-",
+       "unhappy, unfair, unemployed, unlock",
+       "the most common"
+      ],
+      [
+       "in-",
+       "incorrect, incomplete, invisible",
+       "words of Latin origin"
+      ],
+      [
+       "im-",
+       "impossible, impatient, impolite",
+       "before m or p"
+      ],
+      [
+       "il-",
+       "illegal, illogical",
+       "before l"
+      ],
+      [
+       "ir-",
+       "irregular, irresponsible",
+       "before r"
+      ],
+      [
+       "dis-",
+       "disagree, dishonest, disappear",
+       "verbs and adjectives"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These prefixes have a clear meaning. They help you guess a word you have never seen.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Other very useful prefixes",
+    "tableau": {
+     "entetes": [
+      "Prefix",
+      "Meaning",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "re-",
+       "again",
+       "rewrite, reopen, rebuild"
+      ],
+      [
+       "mis-",
+       "badly, wrongly",
+       "misunderstand, misspell"
+      ],
+      [
+       "over-",
+       "too much",
+       "overwork, oversleep, overcook"
+      ],
+      [
+       "under-",
+       "not enough",
+       "underpaid, underestimate"
+      ],
+      [
+       "pre-",
+       "before",
+       "preheat, prepaid"
+      ],
+      [
+       "ex-",
+       "former",
+       "ex-husband, ex-president"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After a verb: -er or -or for the person or machine (teacher, actor, printer), -ment (development), -tion or -sion (invitation, decision), -ance or -ence (performance, difference), -al (arrival).",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "After a verb: -er / -or for the person or machine (teacher, actor, printer), -ment (development), -tion / -sion (invitation, decision), -ance / -ence (performance, difference), -al (arrival)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "After an adjective: -ness (kindness, sadness) and -ity (ability, security, popularity). For a state or a relationship: -ship (friendship, membership) and -hood (childhood, neighbourhood).",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Suffixes that make nouns",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For adjectives, remember the pair -ful (with) and -less (without): careful or careless, hopeful or hopeless. Be careful: some words have no perfect pair. The opposite of beautiful is ugly, not “beautiless”.",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "For adjectives, remember the pair -ful (with) and -less (without): careful / careless, hopeful / hopeless. Be careful: some words have no perfect pair. The opposite of beautiful is ugly, not “beautiless”."
+    },
+    {
+     "qui": "john",
+     "dit": "Some words in -ly are adjectives, not adverbs: friendly, lovely, lonely, silly. Say “in a friendly way”, never “friendlily”.",
+     "pose": "reflechi",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Suffixes for adjectives, verbs and adverbs",
+    "tableau": {
+     "entetes": [
+      "Suffix",
+      "Makes",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "-ful / -less",
+       "adjective",
+       "useful, homeless"
+      ],
+      [
+       "-able / -ible",
+       "adjective: that can be…",
+       "washable, comfortable, possible"
+      ],
+      [
+       "-ous, -al, -y, -ive",
+       "adjective",
+       "dangerous, national, rainy, creative"
+      ],
+      [
+       "-ise / -ize, -en, -ify",
+       "verb",
+       "organise, shorten, simplify"
+      ],
+      [
+       "-ly",
+       "adverb (usually)",
+       "slowly, carefully"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Consonant plus y becomes i: happy, so happiness, beauty, so beautiful, easy, so easily. Final -e disappears before a vowel (use, so usable, create, so creative) but stays before a consonant (use, so useful, hope, so hopeless). Exceptions: argue, so argument, true, so truly.",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "Consonant + y becomes i: happy → happiness, beauty → beautiful, easy → easily. Final -e disappears before a vowel (use → usable, create → creative) but stays before a consonant (use → useful, hope → hopeless). Exceptions: argue → argument, true → truly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A prefix never changes the spelling of the word: dis plus satisfied means dissatisfied (double s), ir plus regular means irregular (double r). Finally, the suffix -ful has only one l: helpful, wonderful.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "A prefix never changes the spelling of the word: dis + satisfied = dissatisfied (double s), ir + regular = irregular (double r). Finally, the suffix -ful has only one l: helpful, wonderful."
+    }
+   ],
+   "ecran": {
+    "titre": "Spelling changes",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She was careful, so she drove carefully.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjective after be, adverb after an action verb.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "She was careful, so she drove carefully.",
+    "note": "Adjective after be, adverb after an action verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We disagree, but our disagreement is friendly.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Prefix dis- plus verb; then the suffix -ment makes a noun.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Prefix dis- + verb; then the suffix -ment makes a noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "We disagree, but our disagreement is friendly.",
+    "note": "Prefix dis- + verb; then the suffix -ment makes a noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's illegal to park here.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Il- before l.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "il- before l."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's illegal to park here.",
+    "note": "il- before l."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't be so impatient!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Im- before p.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "im- before p."
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't be so impatient!",
+    "note": "im- before p."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry I'm late. I overslept.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Over- means too much; oversleep is irregular: overslept.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "over- = too much; oversleep is irregular: overslept."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry I'm late. I overslept.",
+    "note": "over- = too much; oversleep is irregular: overslept."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I think you misunderstood my email.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Mis- means wrongly.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "mis- = wrongly."
+    }
+   ],
+   "ecran": {
+    "phrase": "I think you misunderstood my email.",
+    "note": "mis- = wrongly."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Negative prefixes carry little stress; the main stress stays on the base word: unHAPpy, imPOSsible, disaGREE.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Unhappy. Impossible. Disagree.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Negative prefixes carry little stress; the main stress stays on the base word: unHAPpy, imPOSsible, disaGREE."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Before -tion, -sion and -ity, the stress falls on the syllable just before the suffix: inviTAtion, deCIsion, aBIlity.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Invitation. Decision. Ability.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Before -tion, -sion and -ity, the stress falls on the syllable just before the suffix: inviTAtion, deCIsion, aBIlity."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The suffixes -ness, -ful, -less, -ment and -ly do not move the stress: HAPpy, so HAPpiness, CAREful, deVElop, so deVElopment.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "The suffixes -ness, -ful, -less, -ment and -ly do not move the stress: HAPpy → HAPpiness, CAREful, deVElop → deVElopment."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Happy, so happiness. Careful. Develop, so development.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "Your turn. Repeat after me: Happy → happiness. Careful. Develop → development.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The suffixes -ness, -ful, -less, -ment and -ly do not move the stress: HAPpy → HAPpiness, CAREful, deVElop → deVElopment."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-able is pronounced ⟦əbl⟧: comfortable (only three syllables), washable.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "-able is pronounced /əbl/: comfortable /ˈkʌmftəbl/ (only three syllables), washable /ˈwɒʃəbl/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Comfortable. Washable.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "-able is pronounced /əbl/: comfortable /ˈkʌmftəbl/ (only three syllables), washable /ˈwɒʃəbl/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Kindness. I'll never forget her kindness.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "kindness. I'll never forget her kindness."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Kindness means the quality of being kind.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "kindness means the quality of being kind."
+    }
+   ],
+   "ecran": {
+    "mot": "kindness",
+    "exemple": "I'll never forget her kindness.",
+    "sens": "the quality of being kind"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Disagree. We often disagree about politics.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "disagree. We often disagree about politics."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disagree means to have a different opinion.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "disagree means to have a different opinion."
+    }
+   ],
+   "ecran": {
+    "mot": "disagree",
+    "exemple": "We often disagree about politics.",
+    "sens": "to have a different opinion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Misunderstand. I misunderstood the question.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "misunderstand. I misunderstood the question."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Misunderstand means to understand something in the wrong way.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "misunderstand means to understand something in the wrong way."
+    }
+   ],
+   "ecran": {
+    "mot": "misunderstand",
+    "exemple": "I misunderstood the question.",
+    "sens": "to understand something in the wrong way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Careless. It was a careless mistake.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "careless. It was a careless mistake."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careless means not giving enough attention.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "careless means not giving enough attention."
+    }
+   ],
+   "ecran": {
+    "mot": "careless",
+    "exemple": "It was a careless mistake.",
+    "sens": "not giving enough attention"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Unemployed. He was unemployed for six months.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "unemployed. He was unemployed for six months."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Unemployed means without a paid job.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "unemployed means without a paid job."
+    }
+   ],
+   "ecran": {
+    "mot": "unemployed",
+    "exemple": "He was unemployed for six months.",
+    "sens": "without a paid job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ability. She has the ability to learn fast.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "ability. She has the ability to learn fast."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ability means the skill or power to do something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ability means the skill or power to do something."
+    }
+   ],
+   "ecran": {
+    "mot": "ability",
+    "exemple": "She has the ability to learn fast.",
+    "sens": "the skill or power to do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neighbourhood. We live in a quiet neighbourhood.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "neighbourhood. We live in a quiet neighbourhood."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neighbourhood means an area of a town where people live.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "neighbourhood means an area of a town where people live."
+    }
+   ],
+   "ecran": {
+    "mot": "neighbourhood",
+    "exemple": "We live in a quiet neighbourhood.",
+    "sens": "an area of a town where people live"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Simplify. Let's simplify the instructions.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "simplify. Let's simplify the instructions."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Simplify means to make something easier.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "simplify means to make something easier."
+    }
+   ],
+   "ecran": {
+    "mot": "simplify",
+    "exemple": "Let's simplify the instructions.",
+    "sens": "to make something easier"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Irresponsible. It's irresponsible to drive so fast.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "irresponsible. It's irresponsible to drive so fast."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irresponsible means not thinking about the results of your actions.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "irresponsible means not thinking about the results of your actions."
+    }
+   ],
+   "ecran": {
+    "mot": "irresponsible",
+    "exemple": "It's irresponsible to drive so fast.",
+    "sens": "not thinking about the results of your actions"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Helpful. The staff were very helpful.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "helpful. The staff were very helpful."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Helpful means willing to help; useful.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "helpful means willing to help; useful."
+    }
+   ],
+   "ecran": {
+    "mot": "helpful",
+    "exemple": "The staff were very helpful.",
+    "sens": "willing to help; useful"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's unpossible.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's impossible.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before p, the prefix is im-.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It's unpossible.",
+    "juste": "It's impossible.",
+    "pourquoi": "Before p, the prefix is im-.",
+    "aide_fr": "Devant p, le préfixe est im-."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is very carefull.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is very careful.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The suffix -ful has only one l.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "She is very carefull.",
+    "juste": "She is very careful.",
+    "pourquoi": "The suffix -ful has only one l.",
+    "aide_fr": "Le suffixe -ful n'a qu'un seul l."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Thank you for your kindfulness.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Thank you for your kindness.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Add one suffix only: kind plus -ness.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Add one suffix only: kind + -ness."
+    }
+   ],
+   "ecran": {
+    "faux": "Thank you for your kindfulness.",
+    "juste": "Thank you for your kindness.",
+    "pourquoi": "Add one suffix only: kind + -ness.",
+    "aide_fr": "On ajoute un seul suffixe : kind + -ness."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He speaks English perfect.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He speaks English perfectly.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After an action verb, use the adverb in -ly.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "He speaks English perfect.",
+    "juste": "He speaks English perfectly.",
+    "pourquoi": "After an action verb, use the adverb in -ly.",
+    "aide_fr": "Après un verbe d'action, il faut l'adverbe en -ly."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm not agree with you.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I disagree with you. Or I don't agree with you.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I disagree with you. / I don't agree with you.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb: no be; its opposite is disagree.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "I'm not agree with you.",
+    "juste": "I disagree with you. / I don't agree with you.",
+    "pourquoi": "Agree is a verb: no be; its opposite is disagree.",
+    "aide_fr": "Agree est un verbe : pas de be ; son contraire est disagree."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Hélène helps her son Idriss prepare for an English test, in Liège.",
+   "personnages": {
+    "Hélène": "voisine-tresses-pied",
+    "Idriss": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Hélène",
+     "dit": "OK, first question: what's the opposite of “legal”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Asking for an opposite."
+    },
+    {
+     "qui": "Idriss",
+     "dit": "“Unlegal”?",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "A natural guess, but wrong."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Not quite. Before an L, the prefix changes.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A gentle correction."
+    },
+    {
+     "qui": "Idriss",
+     "dit": "Oh, “illegal”! Like “illogical”.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "il- before l."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Exactly. Now make a noun from “decide”.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Verb to noun."
+    },
+    {
+     "qui": "Idriss",
+     "dit": "“Decision”. And from “happy”, it's “happiness”, with an I.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "y → i."
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Well done! You were careless last week, but now you're really careful.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "The pair careless / careful."
+    },
+    {
+     "qui": "Idriss",
+     "dit": "Thanks, Mum. Your help was useful. Can I have some chocolate now?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "use + -ful."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Hélène": "voisine-tresses-pied",
+    "Idriss": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Hélène",
+     "dit": "OK, first question: what's the opposite of “legal”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Idriss",
+     "dit": "“Unlegal”?",
+     "pose": "neutre",
+     "duree": 0.4,
+     "pause": 1.4
+    },
+    {
+     "qui": "Hélène",
+     "dit": "Not quite. Before an L, the prefix changes.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Idriss",
+     "dit": "Oh, “illegal”! Like “illogical”.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the opposite with a prefix.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the opposite with a prefix.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Possible",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "possible",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “impossible”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "possible",
+    "reponse": "impossible",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the opposite with a prefix.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Regular",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "regular",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “irregular”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "regular",
+    "reponse": "irregular",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the opposite with a prefix.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Honest",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "honest",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “dishonest”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "honest",
+    "reponse": "dishonest",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write: noun, adjective, verb or adverb.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write: noun, adjective, verb or adverb.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Friendship",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "friendship",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “noun”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "friendship",
+    "reponse": "noun",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write: noun, adjective, verb or adverb.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dangerous",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "dangerous",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “adjective”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "dangerous",
+    "reponse": "adjective",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write: noun, adjective, verb or adverb.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Simplify",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "simplify",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “verb”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "simplify",
+    "reponse": "verb",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A prefix changes the meaning; a suffix usually changes the word type.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Opposites: un-, in-, dis-; im- before m and p, il- before l, ir- before r.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nouns: -er, -ment, -tion, -ness, -ity, -ship, -hood. Adjectives: -ful, -less, -able, -ous.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spelling: happy, so happiness, use, so useful, -ful with one l.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Spelling: happy → happiness, use → useful, -ful with one l."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "A prefix changes the meaning; a suffix usually changes the word type.",
+     "Opposites: un-, in-, dis-; im- before m and p, il- before l, ir- before r.",
+     "Nouns: -er, -ment, -tion, -ness, -ity, -ship, -hood. Adjectives: -ful, -less, -able, -ous.",
+     "Spelling: happy → happiness, use → useful, -ful with one l."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-122/"
+}

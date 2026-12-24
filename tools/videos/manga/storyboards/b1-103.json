@@ -1,0 +1,1158 @@
+{
+ "id": "b1-103",
+ "niveau": "B1",
+ "numero": 103,
+ "titre": "The passive: present and past",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 676.0,
+ "personnages_secondaires": {
+  "Marc": "chauffeur-taxi-pied",
+  "Fatima": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A guided tour in Brussels. The guide, Marc, presents the Atomium to a group of tourists, including Fatima from Casablanca.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The house was build in 1990.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The passive: present and past.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: The house was built in 1990.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "The passive: present and past",
+    "niveau": "B1",
+    "numero": 103
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We make the passive with be in the right tense and the past participle of the main verb. Be carries the tense: is or are in the present, was or were in the past. The participle never changes.",
+     "pose": "presente",
+     "duree": 16.3,
+     "ecrit": "We make the passive with be in the right tense and the past participle of the main verb. Be carries the tense: is / are in the present, was / were in the past. The participle never changes."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Is or are plus participle (present), was or were plus participle (past), plus by plus doer if useful.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. is / are + participle (present) · was / were + participle (past) · + by + doer if useful."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "is / are + participle (present) · was / were + participle (past) · + by + doer if useful",
+    "titre": "Form: be + past participle",
+    "aide_fr": "La forme : be + participe passé"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The letter was sent yesterday. The windows weren't cleaned. When was the castle built? Yes, it was. Or No, they weren't.",
+     "pose": "montre",
+     "duree": 9.0,
+     "ecrit": "The letter was sent yesterday. The windows weren't cleaned. When was the castle built? Yes, it was. / No, they weren't."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "",
+     "Present simple",
+     "Past simple"
+    ],
+    "lignes": [
+     [
+      "Affirmative",
+      "English is spoken here.",
+      "The letter was sent yesterday."
+     ],
+     [
+      "Negative",
+      "Cash isn't accepted.",
+      "The windows weren't cleaned."
+     ],
+     [
+      "Question",
+      "Is breakfast included?",
+      "When was the castle built?"
+     ],
+     [
+      "Short answer",
+      "Yes, it is. / No, it isn't.",
+      "Yes, it was. / No, they weren't."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We choose the passive when the doer is unknown (My car was stolen), obvious (He was arrested — by the police, of course) or unimportant (The rooms are cleaned every day).",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "We also use it to keep the same subject from one sentence to the next, or to focus on the result: “The Pont de Normandie is one of the longest bridges in France. It was opened in 1995.”",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Why use the passive?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the doer is important or new information, we name it with by: “Guernica was painted by Picasso.” The important information then comes at the end of the sentence, where English naturally puts new information.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "If the doer is vague (someone, people, they) or obvious, don't use by: “My wallet was stolen by someone” sounds strange. Use with for an instrument: “The door was opened with a key.”",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "By + the doer",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Everyday English often uses a general subject (people, they, you, someone); more formal English prefers the passive. Both are correct, but the register is different.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "With verbs like give, send, offer, tell and show, the person who receives can become the subject: “They gave me a present”, so “I was given a present.” “Someone told me that…”, so “I was told that…”",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "With verbs like give, send, offer, tell and show, the person who receives can become the subject: “They gave me a present” → “I was given a present.” “Someone told me that…” → “I was told that…”"
+    }
+   ],
+   "ecran": {
+    "titre": "Passive or general subject?",
+    "tableau": {
+     "entetes": [
+      "Everyday (general subject)",
+      "More formal (passive)"
+     ],
+     "lignes": [
+      [
+       "They speak English here.",
+       "English is spoken here."
+      ],
+      [
+       "Someone stole my bike.",
+       "My bike was stolen."
+      ],
+      [
+       "They gave me a present.",
+       "I was given a present."
+      ],
+      [
+       "People eat this dish cold.",
+       "This dish is eaten cold."
+      ],
+      [
+       "They built the castle in the 16th century.",
+       "The castle was built in the 16th century."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The same idea works in every tense: be changes, the participle stays. Present continuous: “The road is being repaired.” Present perfect: “The tickets have been sold.”",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "These forms, the passive with modals (must be done) and the passive with reporting verbs (He is said to be…) are studied at B2 (lessons 151 and 152).",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "Beyond the present and past",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My phone was stolen on the bus.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Doer unknown.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "My phone was stolen on the bus.",
+    "note": "Doer unknown."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Thousands of new cars are sold every day.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Doer unimportant.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Thousands of new cars are sold every day.",
+    "note": "Doer unimportant."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The suspect was arrested last night.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Doer obvious (the police).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The suspect was arrested last night.",
+    "note": "Doer obvious (the police)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Coffee is grown in the west of Cameroon.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Focus on the coffee, not the farmers.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Coffee is grown in the west of Cameroon.",
+    "note": "Focus on the coffee, not the farmers."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Things Fall Apart was written by Chinua Achebe.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The writer is the key information.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Things Fall Apart was written by Chinua Achebe.",
+    "note": "The writer is the key information."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The new hospital was opened by the president.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By plus the person who did it.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "By + the person who did it."
+    }
+   ],
+   "ecran": {
+    "phrase": "The new hospital was opened by the president.",
+    "note": "By + the person who did it."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is and was are weak in the passive: “It's made in Ghana” ⟦ɪts ˈmeɪd⟧, “It was built”.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "is and was are weak in the passive: “It's made in Ghana” /ɪts ˈmeɪd/, “It was built” /ɪt wəz ˈbɪlt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It's made in Ghana. It was built.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "is and was are weak in the passive: “It's made in Ghana” /ɪts ˈmeɪd/, “It was built” /ɪt wəz ˈbɪlt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Were is weak: “They were sold”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "were is weak /wə/: “They were sold” /ðeɪ wə ˈsəʊld/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: They were sold.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "were is weak /wə/: “They were sold” /ðeɪ wə ˈsəʊld/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed in regular participles: t after a voiceless sound (cooked), d after a voiced sound (cleaned), id after t or d (painted, decided).",
+     "pose": "ecoute",
+     "duree": 11.1,
+     "ecrit": "-ed in regular participles: /t/ after a voiceless sound (cooked /kʊkt/), /d/ after a voiced sound (cleaned /kliːnd/), /ɪd/ after t or d (painted /ˈpeɪntɪd/, decided)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "-ed in regular participles: /t/ after a voiceless sound (cooked /kʊkt/), /d/ after a voiced sound (cleaned /kliːnd/), /ɪd/ after t or d (painted /ˈpeɪntɪd/, decided)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The stress falls on the participle, which carries the meaning: “The car was STOLEN.” If by follows, the doer is stressed too: “painted by PICASSO”.",
+     "pose": "ecoute",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The car was STOLEN. Painted by PICASSO.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The stress falls on the participle, which carries the meaning: “The car was STOLEN.” If by follows, the doer is stressed too: “painted by PICASSO”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Build. The bridge was built in 1950.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "build. The bridge was built in 1950."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Build means to make a building, bridge, etc. (built, built).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "build means to make a building, bridge, etc. (built, built)."
+    }
+   ],
+   "ecran": {
+    "mot": "build",
+    "exemple": "The bridge was built in 1950.",
+    "sens": "to make a building, bridge, etc. (built, built)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Design. The tower was designed by an engineer.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "design. The tower was designed by an engineer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Design means to plan how something will look and work.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "design means to plan how something will look and work."
+    }
+   ],
+   "ecran": {
+    "mot": "design",
+    "exemple": "The tower was designed by an engineer.",
+    "sens": "to plan how something will look and work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Steal. My wallet was stolen yesterday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "steal. My wallet was stolen yesterday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Steal means to take something that isn't yours (stole, stolen).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "steal means to take something that isn't yours (stole, stolen)."
+    }
+   ],
+   "ecran": {
+    "mot": "steal",
+    "exemple": "My wallet was stolen yesterday.",
+    "sens": "to take something that isn't yours (stole, stolen)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Invent. The telephone was invented in the 19th century.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "invent. The telephone was invented in the 19th century."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Invent means to create something new for the first time.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "invent means to create something new for the first time."
+    }
+   ],
+   "ecran": {
+    "mot": "invent",
+    "exemple": "The telephone was invented in the 19th century.",
+    "sens": "to create something new for the first time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Include. Is breakfast included in the price?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "include. Is breakfast included in the price?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Include means to contain as part of the whole.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "include means to contain as part of the whole."
+    }
+   ],
+   "ecran": {
+    "mot": "include",
+    "exemple": "Is breakfast included in the price?",
+    "sens": "to contain as part of the whole"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Allow. Smoking isn't allowed here.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "allow. Smoking isn't allowed here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allow means to give permission.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "allow means to give permission."
+    }
+   ],
+   "ecran": {
+    "mot": "allow",
+    "exemple": "Smoking isn't allowed here.",
+    "sens": "to give permission"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Grow. Cocoa is grown in Côte d'Ivoire.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "grow. Cocoa is grown in Côte d'Ivoire."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Grow means to plant and look after crops (grew, grown).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "grow means to plant and look after crops (grew, grown)."
+    }
+   ],
+   "ecran": {
+    "mot": "grow",
+    "exemple": "Cocoa is grown in Côte d'Ivoire.",
+    "sens": "to plant and look after crops (grew, grown)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Arrest. Two men were arrested last night.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "arrest. Two men were arrested last night."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Arrest means when the police take someone because of a crime.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "arrest means when the police take someone because of a crime."
+    }
+   ],
+   "ecran": {
+    "mot": "arrest",
+    "exemple": "Two men were arrested last night.",
+    "sens": "when the police take someone because of a crime"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be born. I was born in Bamenda.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "be born. I was born in Bamenda."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be born means to start life.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "be born means to start life."
+    }
+   ],
+   "ecran": {
+    "mot": "be born",
+    "exemple": "I was born in Bamenda.",
+    "sens": "to start life"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The house was build in 1990.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The house was built in 1990.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After be, use the past participle (built), not the base verb.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "The house was build in 1990.",
+    "juste": "The house was built in 1990.",
+    "pourquoi": "After be, use the past participle (built), not the base verb.",
+    "aide_fr": "Après be, il faut le participe passé (built), pas la base verbale."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "English speaks in Canada.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: English is spoken in Canada.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A language doesn't speak: it is spoken, so passive.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "A language doesn't speak: it is spoken → passive."
+    }
+   ],
+   "ecran": {
+    "faux": "English speaks in Canada.",
+    "juste": "English is spoken in Canada.",
+    "pourquoi": "A language doesn't speak: it is spoken → passive.",
+    "aide_fr": "La langue ne parle pas : elle est parlée → passif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was happened last week.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It happened last week.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Happen has no object: no passive.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It was happened last week.",
+    "juste": "It happened last week.",
+    "pourquoi": "Happen has no object: no passive.",
+    "aide_fr": "Happen n'a pas de complément d'objet : pas de passif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My bag was stolen by someone.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My bag was stolen.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "By plus someone or people adds nothing: leave it out.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "By + someone / people adds nothing: leave it out."
+    }
+   ],
+   "ecran": {
+    "faux": "My bag was stolen by someone.",
+    "juste": "My bag was stolen.",
+    "pourquoi": "By + someone / people adds nothing: leave it out.",
+    "aide_fr": "By + someone / people n'apporte rien : on le supprime."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The letters was sent yesterday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The letters were sent yesterday.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plural subject: were.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "The letters was sent yesterday.",
+    "juste": "The letters were sent yesterday.",
+    "pourquoi": "Plural subject: were.",
+    "aide_fr": "Sujet pluriel : were."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A guided tour in Brussels. The guide, Marc, presents the Atomium to a group of tourists, including Fatima from Casablanca.",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Fatima": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marc",
+     "dit": "This is the Atomium. It was built for the 1958 World's Fair.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Past passive."
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Who was it designed by?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Question with by at the end."
+    },
+    {
+     "qui": "Marc",
+     "dit": "It was designed by an engineer, André Waterkeyn.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "By + the doer: important information."
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Is it still used today?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Present passive question."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Yes. Exhibitions are organised inside, and the top sphere is used as a restaurant.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Present passive: doer unimportant."
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Were the spheres always this shiny?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Were for a plural subject."
+    },
+    {
+     "qui": "Marc",
+     "dit": "No, they weren't. The building was renovated in the 2000s and the old panels were replaced.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Short answer, then two past passives."
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Amazing. Are photos allowed inside?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Allowed = permitted."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Fatima": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Marc",
+     "dit": "This is the Atomium. It was built for the 1958 World's Fair.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Who was it designed by?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Marc",
+     "dit": "It was designed by an engineer, André Waterkeyn.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Fatima",
+     "dit": "Is it still used today?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active (A) or passive (P).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say if the sentence is active (A) or passive (P).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "The museum was opened in 2010.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The museum was opened in 2010.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active (A) or passive (P).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They opened the museum in 2010.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “A”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They opened the museum in 2010.",
+    "reponse": "A",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say if the sentence is active (A) or passive (P).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rice is grown in many Asian countries.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Rice is grown in many Asian countries.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the passive (present simple or past simple, depending on the meaning).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the passive (present simple or past simple, depending on the meaning).",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "French … (speak) in Belgium, Canada and Cameroon.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is spoken”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "French ___ (speak) in Belgium, Canada and Cameroon.",
+    "reponse": "is spoken",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the passive (present simple or past simple, depending on the meaning).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The Eiffel Tower … (build) in 1889.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was built”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The Eiffel Tower ___ (build) in 1889.",
+    "reponse": "was built",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the passive (present simple or past simple, depending on the meaning).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These cars … (make) in Morocco.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are made”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "These cars ___ (make) in Morocco.",
+    "reponse": "are made",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Passive means be in the right tense plus past participle: is or are done (present), was or were done (past).",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Passive = be in the right tense + past participle: is / are done (present), was / were done (past)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use it when the doer is unknown, obvious or unimportant.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "By plus doer only when it is useful information; with plus instrument.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "By + doer only when it is useful information; with + instrument."
+    },
+    {
+     "qui": "marvette",
+     "dit": "General subjects (people, they, someone), so passive in more formal English.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "General subjects (people, they, someone) → passive in more formal English."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Passive = be in the right tense + past participle: is / are done (present), was / were done (past).",
+     "Use it when the doer is unknown, obvious or unimportant.",
+     "By + doer only when it is useful information; with + instrument.",
+     "General subjects (people, they, someone) → passive in more formal English."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/b1-103/"
+}
