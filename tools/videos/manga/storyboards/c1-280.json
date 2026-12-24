@@ -1,0 +1,1189 @@
+{
+ "id": "c1-280",
+ "niveau": "C1",
+ "numero": 280,
+ "titre": "Summarising out loud",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 526.0,
+ "personnages_secondaires": {
+  "Clotilde": "voisine-tresses-pied",
+  "Emeka": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Marseille, Clotilde has missed the meeting; Emeka is calling her from beside his bike.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "In resume, we lost.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Summarising out loud.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: In short, we lost. Or To sum up, we lost.",
+     "pose": "pouce",
+     "duree": 9.0,
+     "ecrit": "By the end of this video, you can say it right: In short, we lost. / To sum up, we lost."
+    }
+   ],
+   "ecran": {
+    "titre": "Summarising out loud",
+    "niveau": "C1",
+    "numero": 280
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An ear cannot reread. Give the conclusion in the first sentence; details come if asked for.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. 1 essential plus 3 points at most plus 1 next step, so “That's the gist of it.”.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Look at the board. 1 essential + 3 points at most + 1 next step → “That's the gist of it.”."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "1 essential + 3 points at most + 1 next step → “That's the gist of it.”",
+    "titre": "The essentials first",
+    "aide_fr": "L'essentiel d'abord"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In short, we're keeping the shop open until June. It's a film about a boy who refuses to speak.",
+     "pose": "montre",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Chronological (avoid)",
+     "Essentials first"
+    ],
+    "lignes": [
+     [
+      "First we sat down, then Paul spoke about…",
+      "In short, we're keeping the shop open until June."
+     ],
+     [
+      "The film starts in a village and there's this boy…",
+      "It's a film about a boy who refuses to speak."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One sentence of essentials, three points at most, one sentence of what happens next. Announce the number: the ear prepares its shelves.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "The 1-3-1 structure",
+    "tableau": {
+     "entetes": [
+      "Part",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "1 essential",
+       "They've accepted our offer, with conditions."
+      ],
+      [
+       "3 points",
+       "There are two conditions: delivery by May, and a guarantee."
+      ],
+      [
+       "1 next step",
+       "Farid is checking the dates, and we'll answer on Friday."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Give each person a verb, without adding your own view.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Reporting positions",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "be in favour of",
+       "Amal is in favour of moving."
+      ],
+      [
+       "be reluctant to",
+       "Peter is reluctant to sign."
+      ],
+      [
+       "raise the issue of",
+       "She raised the issue of parking."
+      ],
+      [
+       "agree on / to",
+       "They agreed on a price; he agreed to wait."
+      ],
+      [
+       "leave open",
+       "They left the date open."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ten seconds in the lift, thirty on the phone, two minutes in a meeting. Prepare the shortest: it is the heart of the other two.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Three lengths",
+    "tableau": {
+     "entetes": [
+      "Length",
+      "Content"
+     ],
+     "lignes": [
+      [
+       "10 s",
+       "the conclusion"
+      ],
+      [
+       "30 s",
+       "+ two reasons"
+      ],
+      [
+       "2 min",
+       "+ an example, a reservation, next steps"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point out the limits of your summary, then stop. A summary that starts again is no longer a summary.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Checking and stopping",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "limits",
+       "I may have missed something at the end."
+      ],
+      [
+       "invite",
+       "Did I leave anything out, Yara?"
+      ],
+      [
+       "finish",
+       "That's the gist of it."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a nutshell, we're keeping the shop open until June.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a nutshell means in very few words.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "in a nutshell = in very few words."
+    }
+   ],
+   "ecran": {
+    "phrase": "In a nutshell, we're keeping the shop open until June.",
+    "note": "in a nutshell = in very few words."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The upshot is that we need a new van.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The upshot means the final result.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "the upshot = the final result."
+    }
+   ],
+   "ecran": {
+    "phrase": "The upshot is that we need a new van.",
+    "note": "the upshot = the final result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are two conditions: delivery by May, and a guarantee.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The number helps the listener.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "There are two conditions: delivery by May, and a guarantee.",
+    "note": "The number helps the listener."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Basically, it comes down to money.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Come down to means the main issue is.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "come down to = the main issue is."
+    }
+   ],
+   "ecran": {
+    "phrase": "Basically, it comes down to money.",
+    "note": "come down to = the main issue is."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Peter is reluctant to sign before he has seen the building.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reluctant to means not very willing.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "reluctant to = not very willing."
+    }
+   ],
+   "ecran": {
+    "phrase": "Peter is reluctant to sign before he has seen the building.",
+    "note": "reluctant to = not very willing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They left the date open.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Leave open means not decide.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "leave open = not decide."
+    }
+   ],
+   "ecran": {
+    "phrase": "They left the date open.",
+    "note": "leave open = not decide."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Gist, nutshell, upshot.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "gist /dʒɪst/, nutshell /ˈnʌtʃel/, upshot /ˈʌpʃɒt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "gist /dʒɪst/, nutshell /ˈnʌtʃel/, upshot /ˈʌpʃɒt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Count with your voice: FIRST ↗, SEcond ↗, and FInally ↘.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: FIRST ↗. Second ↗. Finally ↘.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Count with your voice: FIRST ↗, SEcond ↗, and FInally ↘."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A pause after the essential sentence gives time to understand.",
+     "pose": "ecoute",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A pause after the essential sentence gives time to understand."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Gist. Get the gist",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "gist. get the gist"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Gist means the main meaning.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "gist means the main meaning."
+    }
+   ],
+   "ecran": {
+    "mot": "gist",
+    "exemple": "get the gist",
+    "sens": "the main meaning"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a nutshell. In a nutshell, yes.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "in a nutshell. In a nutshell, yes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a nutshell means in very few words.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "in a nutshell means in very few words."
+    }
+   ],
+   "ecran": {
+    "mot": "in a nutshell",
+    "exemple": "In a nutshell, yes.",
+    "sens": "in very few words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Upshot. What was the upshot?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "upshot. What was the upshot?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Upshot means the final result.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "upshot means the final result."
+    }
+   ],
+   "ecran": {
+    "mot": "upshot",
+    "exemple": "What was the upshot?",
+    "sens": "the final result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Come down to. It comes down to time.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "come down to. It comes down to time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Come down to means to depend mainly on.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "come down to means to depend mainly on."
+    }
+   ],
+   "ecran": {
+    "mot": "come down to",
+    "exemple": "It comes down to time.",
+    "sens": "to depend mainly on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reluctant. She was reluctant to leave.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "reluctant. She was reluctant to leave."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reluctant means unwilling.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "reluctant means unwilling."
+    }
+   ],
+   "ecran": {
+    "mot": "reluctant",
+    "exemple": "She was reluctant to leave.",
+    "sens": "unwilling"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Leave out. Don't leave out the price.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "leave out. Don't leave out the price."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leave out means to not include.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "leave out means to not include."
+    }
+   ],
+   "ecran": {
+    "mot": "leave out",
+    "exemple": "Don't leave out the price.",
+    "sens": "to not include"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Summarise. Summarise the talk.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "summarise. Summarise the talk."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Summarise means to give a short version.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "summarise means to give a short version."
+    }
+   ],
+   "ecran": {
+    "mot": "summarise",
+    "exemple": "Summarise the talk.",
+    "sens": "to give a short version"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Resume. Work resumes on Monday.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "resume. Work resumes on Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Resume means to start again after a stop.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "resume means to start again after a stop."
+    }
+   ],
+   "ecran": {
+    "mot": "resume",
+    "exemple": "Work resumes on Monday.",
+    "sens": "to start again after a stop"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Raise. Raise an issue",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "raise. raise an issue"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Raise means to mention for discussion.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "raise means to mention for discussion."
+    }
+   ],
+   "ecran": {
+    "mot": "raise",
+    "exemple": "raise an issue",
+    "sens": "to mention for discussion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Outcome. The outcome of the vote",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "outcome. the outcome of the vote"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Outcome means the final result.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "outcome means the final result."
+    }
+   ],
+   "ecran": {
+    "mot": "outcome",
+    "exemple": "the outcome of the vote",
+    "sens": "the final result"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In resume, we lost.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In short, we lost. Or To sum up, we lost.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: In short, we lost. / To sum up, we lost.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Resume means start again.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Resume = start again."
+    }
+   ],
+   "ecran": {
+    "faux": "In resume, we lost.",
+    "juste": "In short, we lost. / To sum up, we lost.",
+    "pourquoi": "Resume = start again.",
+    "aide_fr": "Résumé ≠ resume."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will resume the film.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll summarise the film.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Resume means continue after a stop.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Resume = continue after a stop."
+    }
+   ],
+   "ecran": {
+    "faux": "I will resume the film.",
+    "juste": "I'll summarise the film.",
+    "pourquoi": "Resume = continue after a stop.",
+    "aide_fr": "Resume = reprendre."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They are agree about the price.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They agree on the price. Or They agreed on the price.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: They agree on the price. / They agreed on the price.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree on.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "They are agree about the price.",
+    "juste": "They agree on the price. / They agreed on the price.",
+    "pourquoi": "Agree on.",
+    "aide_fr": "Agree on."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He told that he was against.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He said that he was against it.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say without a person; against plus it.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Say without a person; against + it."
+    }
+   ],
+   "ecran": {
+    "faux": "He told that he was against.",
+    "juste": "He said that he was against it.",
+    "pourquoi": "Say without a person; against + it.",
+    "aide_fr": "Say sans personne ; against + it."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The film treats of a family.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's about a family.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be about.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "The film treats of a family.",
+    "juste": "It's about a family.",
+    "pourquoi": "Be about.",
+    "aide_fr": "Be about."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Marseille, Clotilde has missed the meeting; Emeka is calling her from beside his bike.",
+   "personnages": {
+    "Clotilde": "voisine-tresses-pied",
+    "Emeka": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Clotilde",
+     "dit": "Quick, my train's leaving. What did they decide?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A ten-second request."
+    },
+    {
+     "qui": "Emeka",
+     "dit": "In a nutshell: yes to the festival, no to the fireworks.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "The conclusion first."
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "Why no fireworks?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "She asks for a reason."
+    },
+    {
+     "qui": "Emeka",
+     "dit": "Two reasons: the cost, and the birds on the island.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A number, then two points."
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "Was Roger furious?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Reporting a position."
+    },
+    {
+     "qui": "Emeka",
+     "dit": "Reluctant rather than furious. He raised the issue of tourists.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Precise verbs."
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "And what happens next?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "The last part."
+    },
+    {
+     "qui": "Emeka",
+     "dit": "We need a new idea for midnight by Thursday. That's the gist of it.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Next step, clean ending."
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "A thousand people singing?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "An idea from the train."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Clotilde": "voisine-tresses-pied",
+    "Emeka": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "Quick, my train's leaving. What did they decide?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Emeka",
+     "dit": "In a nutshell: yes to the festival, no to the fireworks.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Clotilde",
+     "dit": "Why no fireworks?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    },
+    {
+     "qui": "Emeka",
+     "dit": "Two reasons: the cost, and the birds on the island.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Meeting about a library's future. Write E (essential) or D (detail).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Meeting about a library's future. Write E (essential) or D (detail).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "The library will stay open.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “E”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The library will stay open.",
+    "reponse": "E",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Meeting about a library's future. Write E (essential) or D (detail).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The coffee was cold.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “D”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The coffee was cold.",
+    "reponse": "D",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Meeting about a library's future. Write E (essential) or D (detail).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Opening hours will be cut by a third.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “E”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Opening hours will be cut by a third.",
+    "reponse": "E",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word only.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "It all comes down … trust.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It all comes down ___ trust.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In a …, we won.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “nutshell”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "In a ___, we won.",
+    "reponse": "nutshell",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That's the … of it.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “gist”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "That's the ___ of it.",
+    "reponse": "gist",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The conclusion first.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "One essential, three points at most, one next step.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Summarise means shorten; resume means start again.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Summarise = shorten; resume = start again."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Announce the number of points.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "The conclusion first.",
+     "One essential, three points at most, one next step.",
+     "Summarise = shorten; resume = start again.",
+     "Announce the number of points."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-280/"
+}

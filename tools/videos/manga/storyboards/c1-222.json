@@ -1,0 +1,1281 @@
+{
+ "id": "c1-222",
+ "niveau": "C1",
+ "numero": 222,
+ "titre": "Hedging: the language of caution",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 802.0,
+ "personnages_secondaires": {
+  "Martin": "serveur-cafe-pied",
+  "Priya": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "We could eventually meet on Monday.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Hedging: the language of caution.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: We could possibly meet on Monday.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Hedging: the language of caution",
+    "niveau": "C1",
+    "numero": 222
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In professional and academic English, an overconfident claim (“This proves that…”) sounds naive or arrogant if the evidence is limited. Hedging is not a lack of courage: it is a way of being exact about your level of certainty, and of leaving room for the reader to disagree.",
+     "pose": "presente",
+     "duree": 20.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Claim means proposition plus suitable hedge (modal or verb or adverb or quantifier or approximator or impersonal structure), one or two markers at most.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. Claim = proposition + suitable hedge (modal / verb / adverb / quantifier / approximator / impersonal structure), one or two markers at most."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Claim = proposition + suitable hedge (modal / verb / adverb / quantifier / approximator / impersonal structure), one or two markers at most",
+    "titre": "Why hedge: precision, not weakness",
+    "aide_fr": "Pourquoi nuancer : précision, pas faiblesse"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This could explain the delay. Older clients tend to prefer phone contact. This is arguably the most important factor. In most cases, the treatment is effective. Costs rose by roughly 8 %.",
+     "pose": "montre",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Family",
+     "Examples",
+     "Model sentence"
+    ],
+    "lignes": [
+     [
+      "Modals",
+      "may, might, could, would",
+      "This could explain the delay."
+     ],
+     [
+      "Lexical verbs",
+      "suggest, indicate, appear to, seem to, tend to",
+      "Older clients tend to prefer phone contact."
+     ],
+     [
+      "Adjectives and adverbs",
+      "likely, possible, probably, arguably, presumably, apparently",
+      "This is arguably the most important factor."
+     ],
+     [
+      "Quantifiers and frequency",
+      "some, many, most, often, in some cases, generally",
+      "In most cases, the treatment is effective."
+     ],
+     [
+      "Approximators",
+      "approximately, roughly, around, to some extent, somewhat",
+      "Costs rose by roughly 8 %."
+     ],
+     [
+      "Impersonal structures",
+      "It is possible that…, There is some evidence that…, It has been suggested that…",
+      "There is some evidence that the policy reduced waiting times."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You have several tools, and you should vary them to avoid repetition. In one paragraph, alternate a verb, an adjective and a quantifier rather than writing “may” three times.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "The six families of hedges",
+    "tableau": {
+     "entetes": [
+      "Family",
+      "Examples",
+      "Model sentence"
+     ],
+     "lignes": [
+      [
+       "Modals",
+       "may, might, could, would",
+       "This could explain the delay."
+      ],
+      [
+       "Lexical verbs",
+       "suggest, indicate, appear to, seem to, tend to",
+       "Older clients tend to prefer phone contact."
+      ],
+      [
+       "Adjectives and adverbs",
+       "likely, possible, probably, arguably, presumably, apparently",
+       "This is arguably the most important factor."
+      ],
+      [
+       "Quantifiers and frequency",
+       "some, many, most, often, in some cases, generally",
+       "In most cases, the treatment is effective."
+      ],
+      [
+       "Approximators",
+       "approximately, roughly, around, to some extent, somewhat",
+       "Costs rose by roughly 8 %."
+      ],
+      [
+       "Impersonal structures",
+       "It is possible that…, There is some evidence that…, It has been suggested that…",
+       "There is some evidence that the policy reduced waiting times."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hedges are not interchangeable: each one corresponds to a degree of probability. Risk reports and analyses use this scale almost as if it were numerical.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Watch the structure: “likely” is an adjective. Say “Prices are likely to rise” or “It is likely that prices will rise”. “Prices will likely rise”, with likely used as an adverb, is very common in American English; in careful British English, “will probably” or “are likely to” is preferred.",
+     "pose": "explique",
+     "duree": 21.0
+    },
+    {
+     "qui": "john",
+     "dit": "Here “should” expresses a reasonable expectation, not an obligation: “The parcel should arrive tomorrow.”",
+     "pose": "reflechi",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "The scale of certainty",
+    "tableau": {
+     "entetes": [
+      "Degree",
+      "Wording",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "almost certain",
+       "will almost certainly, is bound to",
+       "The merger will almost certainly be approved."
+      ],
+      [
+       "very probable",
+       "is highly likely to, in all likelihood",
+       "In all likelihood, rates will stay high."
+      ],
+      [
+       "probable",
+       "is likely to, should, probably",
+       "The new system should reduce errors."
+      ],
+      [
+       "possible",
+       "may, might, could, it is possible that",
+       "Sales may recover in spring."
+      ],
+      [
+       "improbable",
+       "is unlikely to, there is little chance that",
+       "The bill is unlikely to pass this year."
+      ],
+      [
+       "very improbable",
+       "could conceivably, it is highly unlikely that",
+       "It is highly unlikely that the error was deliberate."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A second kind of hedging says where a claim comes from or how far it applies. You attribute (“According to the 2024 census…”, “As far as we know…”) or you limit (“Within the limits of this sample…”, “at least in the short term”).",
+     "pose": "explique",
+     "duree": 18.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "In speech and emails, you also soften an opinion or a disagreement: “I'd have thought…”, “I'm not entirely sure that's the case”, “It seems to me that…”. Conditional “would” adds politeness: “I would argue that…”, “I would suggest that…”.",
+     "pose": "explique",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "titre": "Distancing and limiting the scope",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Over-hedging weakens a text and can even sound evasive: “It might possibly be suggested that this could perhaps indicate…”. One or two markers per claim are enough; double hedges such as “may possibly” or “could perhaps” are best avoided in writing.",
+     "pose": "explique",
+     "duree": 17.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the other hand, you boost what is firmly established: clearly, undoubtedly, it is evident that, the evidence strongly indicates. A good text alternates both: it states the fact, then hedges the interpretation.",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Too much or too little: finding the balance",
+    "tableau": {
+     "entetes": [
+      "Over-hedged (avoid)",
+      "Balanced"
+     ],
+     "lignes": [
+      [
+       "It may possibly be the case that sales might fall.",
+       "Sales may fall."
+      ],
+      [
+       "This could perhaps seem to suggest a link.",
+       "This suggests a possible link."
+      ],
+      [
+       "I think that maybe it's probably too expensive.",
+       "I think it's probably too expensive."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Eventually” means “in the end, after a long time”, never “possibly”. For the idea of “possibly, if needed”, use possibly, potentially or if necessary.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "“According to me” is not idiomatic: say “In my view”, “In my opinion” or “As I see it”. “According to” introduces an outside source (according to the report).",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "False friends and traps",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The data prove that remote work increases productivity.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too categorical: one study almost never “proves” a general relationship.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The data prove that remote work increases productivity.",
+    "note": "Too categorical: one study almost never “proves” a general relationship."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The data suggest that remote work may increase productivity in some sectors.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Hedged: cautious verb plus modal plus limited scope.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Hedged: cautious verb + modal + limited scope."
+    }
+   ],
+   "ecran": {
+    "phrase": "The data suggest that remote work may increase productivity in some sectors.",
+    "note": "Hedged: cautious verb + modal + limited scope."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rising interest rates appear to have slowed demand.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Appear to” plus perfect infinitive (have slowed): caution about a past fact.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "“appear to” + perfect infinitive (have slowed): caution about a past fact."
+    }
+   ],
+   "ecran": {
+    "phrase": "Rising interest rates appear to have slowed demand.",
+    "note": "“appear to” + perfect infinitive (have slowed): caution about a past fact."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To some extent, the problem is cultural rather than technical.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“To some extent” means partly, but not completely.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“To some extent” = partly, but not completely."
+    }
+   ],
+   "ecran": {
+    "phrase": "To some extent, the problem is cultural rather than technical.",
+    "note": "“To some extent” = partly, but not completely."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "As far as we can tell, no customer data was lost.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "An honest, cautious statement in a press release.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "As far as we can tell, no customer data was lost.",
+    "note": "An honest, cautious statement in a press release."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "These findings apply, at least in the short term, to urban areas only.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "The scope is limited in time and place.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "These findings apply, at least in the short term, to urban areas only.",
+    "note": "The scope is limited in time and place."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A hedge at the start of a sentence forms its own group, followed by a short pause and a rising or level tone: “Arguably, | this is the key factor.”",
+     "pose": "ecoute",
+     "duree": 12.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: “Arguably.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A hedge at the start of a sentence forms its own group, followed by a short pause and a rising or level tone: “Arguably, | this is the key factor.”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Arguably” is ⟦ˈɑːɡjuəbli⟧, stressed on the first syllable; “presumably” is ⟦prɪˈzjuːməbli⟧, stressed on the second.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“arguably” is /ˈɑːɡjuəbli/, stressed on the first syllable; “presumably” is /prɪˈzjuːməbli/, stressed on the second."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Arguably. Presumably.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“arguably” is /ˈɑːɡjuəbli/, stressed on the first syllable; “presumably” is /prɪˈzjuːməbli/, stressed on the second."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Likely” is ⟦ˈlaɪkli⟧, with the of “like”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“likely” is /ˈlaɪkli/, with the /aɪ/ of “like”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Likely. Like.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“likely” is /ˈlaɪkli/, with the /aɪ/ of “like”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” ( means but I'm not sure).",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” (= but I'm not sure)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It MIGHT work.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In speech, a cautious modal is often stressed to show doubt: “It MIGHT work” (= but I'm not sure)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Arguably. This is arguably the best option we have.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "arguably. This is arguably the best option we have."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Arguably means it could reasonably be argued that.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "arguably means it could reasonably be argued that."
+    }
+   ],
+   "ecran": {
+    "mot": "arguably",
+    "exemple": "This is arguably the best option we have.",
+    "sens": "it could reasonably be argued that"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Presumably. Presumably, the delay was caused by the strike.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "presumably. Presumably, the delay was caused by the strike."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Presumably means probably, as you would expect.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "presumably means probably, as you would expect."
+    }
+   ],
+   "ecran": {
+    "mot": "presumably",
+    "exemple": "Presumably, the delay was caused by the strike.",
+    "sens": "probably, as you would expect"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Likely. Prices are likely to rise.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "likely. Prices are likely to rise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Likely means probable; expected to happen.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "likely means probable; expected to happen."
+    }
+   ],
+   "ecran": {
+    "mot": "likely",
+    "exemple": "Prices are likely to rise.",
+    "sens": "probable; expected to happen"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tend. Younger users tend to buy online.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "tend. Younger users tend to buy online."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tend means usually behave in a particular way.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "tend means usually behave in a particular way."
+    }
+   ],
+   "ecran": {
+    "mot": "tend",
+    "exemple": "Younger users tend to buy online.",
+    "sens": "usually behave in a particular way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Indicate. The figures indicate a slight improvement.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "indicate. The figures indicate a slight improvement."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Indicate means show or suggest.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "indicate means show or suggest."
+    }
+   ],
+   "ecran": {
+    "mot": "indicate",
+    "exemple": "The figures indicate a slight improvement.",
+    "sens": "show or suggest"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To some extent. To some extent, the crisis was predictable.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "to some extent. To some extent, the crisis was predictable."
+    },
+    {
+     "qui": "marvette",
+     "dit": "To some extent means partly, but not completely.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "to some extent means partly, but not completely."
+    }
+   ],
+   "ecran": {
+    "mot": "to some extent",
+    "exemple": "To some extent, the crisis was predictable.",
+    "sens": "partly, but not completely"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Approximately. Approximately 40 % of staff responded.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "approximately. Approximately 40 % of staff responded."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Approximately means close to an exact number; roughly.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "approximately means close to an exact number; roughly."
+    }
+   ],
+   "ecran": {
+    "mot": "approximately",
+    "exemple": "Approximately 40 % of staff responded.",
+    "sens": "close to an exact number; roughly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Evidence. There is little evidence that the policy works.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "evidence. There is little evidence that the policy works."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence means facts that show something is true (uncountable).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "evidence means facts that show something is true (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "evidence",
+    "exemple": "There is little evidence that the policy works.",
+    "sens": "facts that show something is true (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tentative. These are only tentative conclusions.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tentative. These are only tentative conclusions."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tentative means not certain or final.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tentative means not certain or final."
+    }
+   ],
+   "ecran": {
+    "mot": "tentative",
+    "exemple": "These are only tentative conclusions.",
+    "sens": "not certain or final"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Conceivably. The project could conceivably be finished by June.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "conceivably. The project could conceivably be finished by June."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Conceivably means possibly, though it is not very likely.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "conceivably means possibly, though it is not very likely."
+    }
+   ],
+   "ecran": {
+    "mot": "conceivably",
+    "exemple": "The project could conceivably be finished by June.",
+    "sens": "possibly, though it is not very likely"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We could eventually meet on Monday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We could possibly meet on Monday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Eventually” means in the end; for “possibly, if needed” use possibly or potentially.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "“Eventually” = in the end; for “possibly, if needed” use possibly / potentially."
+    }
+   ],
+   "ecran": {
+    "faux": "We could eventually meet on Monday.",
+    "juste": "We could possibly meet on Monday.",
+    "pourquoi": "“Eventually” = in the end; for “possibly, if needed” use possibly / potentially.",
+    "aide_fr": "« Eventually » = finalement, à la longue ; « éventuellement » = possibly / potentially."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "According to me, the plan is too risky.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In my view, the plan is too risky.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“According to” refers to an outside source, not to yourself.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "According to me, the plan is too risky.",
+    "juste": "In my view, the plan is too risky.",
+    "pourquoi": "“According to” refers to an outside source, not to yourself.",
+    "aide_fr": "« According to » renvoie à une source extérieure, pas à soi."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The results may possibly indicate a trend.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The results may indicate a trend.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A double hedge: one is enough.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The results may possibly indicate a trend.",
+    "juste": "The results may indicate a trend.",
+    "pourquoi": "A double hedge: one is enough.",
+    "aide_fr": "Double hedge : un seul suffit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Prices are likely rise next year.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Prices are likely to rise next year.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Be likely” is followed by “to” plus infinitive.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“Be likely” is followed by “to” + infinitive."
+    }
+   ],
+   "ecran": {
+    "faux": "Prices are likely rise next year.",
+    "juste": "Prices are likely to rise next year.",
+    "pourquoi": "“Be likely” is followed by “to” + infinitive.",
+    "aide_fr": "« Be likely » se construit avec « to » + infinitif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It seems that sales to have dropped.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Sales seem to have dropped. Or It seems that sales have dropped.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: Sales seem to have dropped. / It seems that sales have dropped.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two different structures that must not be mixed.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "It seems that sales to have dropped.",
+    "juste": "Sales seem to have dropped. / It seems that sales have dropped.",
+    "pourquoi": "Two different structures that must not be mixed.",
+    "aide_fr": "Deux structures distinctes à ne pas mélanger."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board.",
+   "personnages": {
+    "Martin": "serveur-cafe-pied",
+    "Priya": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Martin",
+     "dit": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "He questions a claim that is too certain."
+    },
+    {
+     "qui": "Priya",
+     "dit": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "She proposes a hedged verb."
+    },
+    {
+     "qui": "Martin",
+     "dit": "Much better. And the figure of 15 %? That's from the regional teams.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "The figure comes from another source."
+    },
+    {
+     "qui": "Priya",
+     "dit": "Then I'll write “roughly 15 %, according to regional estimates”.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "An approximator plus attribution."
+    },
+    {
+     "qui": "Martin",
+     "dit": "Good. But don't hedge everything. The drop itself is clear in our own figures.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Established facts should be stated clearly."
+    },
+    {
+     "qui": "Priya",
+     "dit": "True. So: “Sales clearly fell in the third quarter; the new pricing appears to have been one factor.”",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Booster for the fact, hedge for the cause."
+    },
+    {
+     "qui": "Martin",
+     "dit": "Perfect. And for the forecast?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Now the prediction."
+    },
+    {
+     "qui": "Priya",
+     "dit": "“Sales are likely to recover in the spring, at least in the eastern region.”",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Probability + limited scope."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Martin": "serveur-cafe-pied",
+    "Priya": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Martin",
+     "dit": "Your draft says “The new pricing caused the drop in sales.” Can we really say that?",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Priya",
+     "dit": "Probably not. We only have three months of data. Maybe “appears to have contributed to”?",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Martin",
+     "dit": "Much better. And the figure of 15 %? That's from the regional teams.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Priya",
+     "dit": "Then I'll write “roughly 15 %, according to regional estimates”.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say how certain the sentence is: almost certain, probable, possible or improbable.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say how certain the sentence is: almost certain, probable, possible or improbable.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "The scheme is bound to fail without funding.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “almost certain”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The scheme is bound to fail without funding.",
+    "reponse": "almost certain",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say how certain the sentence is: almost certain, probable, possible or improbable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Inflation is likely to remain above 3 %.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “probable”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Inflation is likely to remain above 3 %.",
+    "reponse": "probable",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say how certain the sentence is: almost certain, probable, possible or improbable.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The change might affect older users.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “possible”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The change might affect older users.",
+    "reponse": "possible",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with the hedge in brackets.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Rewrite the sentence with the hedge in brackets.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The new policy reduced absences. (appear to)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The new policy appears to have reduced absences”.",
+     "pose": "pouce",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "question": "The new policy reduced absences. (appear to)",
+    "reponse": "The new policy appears to have reduced absences.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with the hedge in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Small firms prefer short contracts. (tend to)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Small firms tend to prefer short contracts”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "Small firms prefer short contracts. (tend to)",
+    "reponse": "Small firms tend to prefer short contracts.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite the sentence with the hedge in brackets.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Demand will fall. (likely)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Demand is likely to fall. Or It is likely that demand will fall”.",
+     "pose": "pouce",
+     "duree": 6.9,
+     "ecrit": "The answer is “Demand is likely to fall. / It is likely that demand will fall”."
+    }
+   ],
+   "ecran": {
+    "question": "Demand will fall. (likely)",
+    "reponse": "Demand is likely to fall. / It is likely that demand will fall.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hedging means being precise about certainty: state facts, hedge interpretations and forecasts.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Six families: modals, verbs (suggest, appear to, tend to), adjectives or adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…).",
+     "pose": "presente",
+     "duree": 13.3,
+     "ecrit": "Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "One or two markers per claim; no double hedges (may possibly).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Traps: eventually means in the end; “In my view”, not “according to me”; “be likely to plus infinitive”.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Hedging means being precise about certainty: state facts, hedge interpretations and forecasts.",
+     "Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…).",
+     "One or two markers per claim; no double hedges (may possibly).",
+     "Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-222/"
+}

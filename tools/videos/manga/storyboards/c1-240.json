@@ -1,0 +1,1213 @@
+{
+ "id": "c1-240",
+ "niveau": "C1",
+ "numero": 240,
+ "titre": "Common metaphors",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 518.0,
+ "personnages_secondaires": {
+  "Quentin": "serveur-cafe-pied",
+  "Fiona": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Brussels, Quentin and his Scottish colleague Fiona are preparing a speech.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "This app wins a lot of time.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Common metaphors.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: This app saves a lot of time.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Common metaphors",
+    "niveau": "C1",
+    "numero": 240
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "English treats time like a currency: you spend it, save it, waste it and run out of it. You save time; you do not “win” it.",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. An abstract idea means a concrete experience (time means money, more means up, debate means war).",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Look at the board. an abstract idea = a concrete experience (time = money, more = up, debate = war)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "an abstract idea = a concrete experience (time = money, more = up, debate = war)",
+    "titre": "Time is money",
+    "aide_fr": "Le temps, c'est de l'argent"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use time for. Need less time. Give time for a future benefit. Survive longer than expected. Delay something on purpose.",
+     "pose": "montre",
+     "duree": 8.6,
+     "ecrit": "use time for. need less time. give time for a future benefit. survive longer than expected. delay something on purpose."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Expression",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "spend time on",
+      "use time for"
+     ],
+     [
+      "save time",
+      "need less time"
+     ],
+     [
+      "invest time in",
+      "give time for a future benefit"
+     ],
+     [
+      "live on borrowed time",
+      "survive longer than expected"
+     ],
+     [
+      "buy time",
+      "delay something on purpose"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Debate borrows from war: attack, defend, shoot down. It can also be a path or a building, more cooperative images that are valuable in negotiation.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Argument as war… or as a journey",
+    "tableau": {
+     "entetes": [
+      "War",
+      "Journey",
+      "Building"
+     ],
+     "lignes": [
+      [
+       "defend a position",
+       "reach a conclusion",
+       "lay the foundations"
+      ],
+      [
+       "shoot down an idea",
+       "go round in circles",
+       "support a claim"
+      ],
+      [
+       "a weak spot",
+       "get to the point",
+       "the argument collapses"
+      ],
+      [
+       "win ground",
+       "meet halfway",
+       "build a case"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "More is up; good is up. Heat expresses affection or anger, cold expresses distance.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Up and down, hot and cold",
+    "tableau": {
+     "entetes": [
+      "Image",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "up = more, better",
+       "prices soared; spirits are high"
+      ],
+      [
+       "down = less, worse",
+       "sales plunged; feel down"
+      ],
+      [
+       "hot",
+       "a warm welcome; a heated debate"
+      ],
+      [
+       "cold",
+       "a frosty reception; give someone the cold shoulder"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The press treats the economy like a patient and watches it like the sky.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "The economy as a body and as weather",
+    "tableau": {
+     "entetes": [
+      "Expression",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "an ailing company",
+       "a company in trouble"
+      ],
+      [
+       "a healthy balance sheet",
+       "sound finances"
+      ],
+      [
+       "inject cash",
+       "put money in"
+      ],
+      [
+       "economic recovery",
+       "a return to growth"
+      ],
+      [
+       "weather the storm",
+       "survive a crisis"
+      ],
+      [
+       "the outlook is bleak",
+       "the future looks bad"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A fresh metaphor sheds light; a cliché puts readers to sleep; two clashing images make them laugh. In serious writing, one image per idea is enough.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Worn-out and mixed images",
+    "tableau": {
+     "entetes": [
+      "Problem",
+      "Example",
+      "Better"
+     ],
+     "lignes": [
+      [
+       "mixed image",
+       "We must grasp the nettle and run with it.",
+       "We must act now."
+      ],
+      [
+       "cliché",
+       "at the end of the day",
+       "ultimately"
+      ],
+      [
+       "cliché",
+       "think outside the box",
+       "find a new approach"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The delay bought us some time to prepare.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Buy time means gain a delay.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "buy time = gain a delay."
+    }
+   ],
+   "ecran": {
+    "phrase": "The delay bought us some time to prepare.",
+    "note": "buy time = gain a delay."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is this meeting worth our time?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Worth plus noun.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "worth + noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is this meeting worth our time?",
+    "note": "worth + noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They shot down every suggestion I made.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shoot down means reject brutally.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "shoot down = reject brutally."
+    }
+   ],
+   "ecran": {
+    "phrase": "They shot down every suggestion I made.",
+    "note": "shoot down = reject brutally."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We're going round in circles; let's take a break.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The journey leads nowhere.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "We're going round in circles; let's take a break.",
+    "note": "The journey leads nowhere."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The whole theory rests on shaky foundations.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Building image.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "The whole theory rests on shaky foundations.",
+    "note": "Building image."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The proposal got a frosty reception.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Cold means unfriendly.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "cold = unfriendly."
+    }
+   ],
+   "ecran": {
+    "phrase": "The proposal got a frosty reception.",
+    "note": "cold = unfriendly."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Metaphor (UK), ⟦ˈmetəfɔːr⟧ (US): stress at the start.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "metaphor /ˈmetəfə/ (UK), /ˈmetəfɔːr/ (US): stress at the start."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "metaphor /ˈmetəfə/ (UK), /ˈmetəfɔːr/ (US): stress at the start."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Soar sounds like sore; plunge.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "soar /sɔː/ sounds like sore; plunge /plʌndʒ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "soar /sɔː/ sounds like sore; plunge /plʌndʒ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In weather the storm, the main stress is on storm.",
+     "pose": "ecoute",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In weather the storm, the main stress is on storm."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Soar. Prices soared in May.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "soar. Prices soared in May."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Soar means to rise very quickly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "soar means to rise very quickly."
+    }
+   ],
+   "ecran": {
+    "mot": "soar",
+    "exemple": "Prices soared in May.",
+    "sens": "to rise very quickly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plunge. Sales plunged.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "plunge. Sales plunged."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plunge means to fall suddenly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "plunge means to fall suddenly."
+    }
+   ],
+   "ecran": {
+    "mot": "plunge",
+    "exemple": "Sales plunged.",
+    "sens": "to fall suddenly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ailing. An ailing industry",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "ailing. an ailing industry"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ailing means in poor condition.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "ailing means in poor condition."
+    }
+   ],
+   "ecran": {
+    "mot": "ailing",
+    "exemple": "an ailing industry",
+    "sens": "in poor condition"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Frosty. A frosty reply",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "frosty. a frosty reply"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Frosty means unfriendly.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "frosty means unfriendly."
+    }
+   ],
+   "ecran": {
+    "mot": "frosty",
+    "exemple": "a frosty reply",
+    "sens": "unfriendly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Heated. A heated discussion",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "heated. a heated discussion"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Heated means full of anger or strong feeling.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "heated means full of anger or strong feeling."
+    }
+   ],
+   "ecran": {
+    "mot": "heated",
+    "exemple": "a heated discussion",
+    "sens": "full of anger or strong feeling"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weather. They weathered the crisis.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "weather. They weathered the crisis."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weather means to survive a difficult period.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "weather means to survive a difficult period."
+    }
+   ],
+   "ecran": {
+    "mot": "weather",
+    "exemple": "They weathered the crisis.",
+    "sens": "to survive a difficult period"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bleak. The outlook is bleak.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "bleak. The outlook is bleak."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bleak means without hope.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "bleak means without hope."
+    }
+   ],
+   "ecran": {
+    "mot": "bleak",
+    "exemple": "The outlook is bleak.",
+    "sens": "without hope"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shoot down. My idea was shot down.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "shoot down. My idea was shot down."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shoot down means to reject completely.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "shoot down means to reject completely."
+    }
+   ],
+   "ecran": {
+    "mot": "shoot down",
+    "exemple": "My idea was shot down.",
+    "sens": "to reject completely"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Buy time. He asked questions to buy time.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "buy time. He asked questions to buy time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Buy time means to delay deliberately.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "buy time means to delay deliberately."
+    }
+   ],
+   "ecran": {
+    "mot": "buy time",
+    "exemple": "He asked questions to buy time.",
+    "sens": "to delay deliberately"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Far-fetched. A far-fetched comparison",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "far-fetched. a far-fetched comparison"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Far-fetched means difficult to believe or accept.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "far-fetched means difficult to believe or accept."
+    }
+   ],
+   "ecran": {
+    "mot": "far-fetched",
+    "exemple": "a far-fetched comparison",
+    "sens": "difficult to believe or accept"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This app wins a lot of time.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This app saves a lot of time.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You save time.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "This app wins a lot of time.",
+    "juste": "This app saves a lot of time.",
+    "pourquoi": "You save time.",
+    "aide_fr": "Gagner du temps = save time."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I passed two hours on this report.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I spent two hours on this report.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You spend time.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I passed two hours on this report.",
+    "juste": "I spent two hours on this report.",
+    "pourquoi": "You spend time.",
+    "aide_fr": "Passer du temps = spend."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We turn in round.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We're going round in circles.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fixed expression, continuous form.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "We turn in round.",
+    "juste": "We're going round in circles.",
+    "pourquoi": "Fixed expression, continuous form.",
+    "aide_fr": "Expression figée, forme continue."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He gave me a hot welcome.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He gave me a warm welcome.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A friendly welcome is warm.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "He gave me a hot welcome.",
+    "juste": "He gave me a warm welcome.",
+    "pourquoi": "A friendly welcome is warm.",
+    "aide_fr": "Accueil chaleureux = warm."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The prices exploded the last year.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Prices soared last year.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Soar is the usual image; last year without the.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "The prices exploded the last year.",
+    "juste": "Prices soared last year.",
+    "pourquoi": "Soar is the usual image; last year without the.",
+    "aide_fr": "Soar est l'image habituelle ; last year sans the."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Brussels, Quentin and his Scottish colleague Fiona are preparing a speech.",
+   "personnages": {
+    "Quentin": "serveur-cafe-pied",
+    "Fiona": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Quentin",
+     "dit": "Listen: “Our ship must climb the mountain of debt before the engine runs dry.”",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Three images in one sentence."
+    },
+    {
+     "qui": "Fiona",
+     "dit": "Quentin, ships don't climb mountains.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "She spots the mixed metaphor."
+    },
+    {
+     "qui": "Quentin",
+     "dit": "I wanted something striking.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "striking is itself a dead metaphor."
+    },
+    {
+     "qui": "Fiona",
+     "dit": "Then keep one image. Which matters most: the debt or the time?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "One image per idea."
+    },
+    {
+     "qui": "Quentin",
+     "dit": "The time. We're running out of it.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "time as a resource."
+    },
+    {
+     "qui": "Fiona",
+     "dit": "“We have bought ourselves two years. Let's not waste them.”",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "time as money, consistently."
+    },
+    {
+     "qui": "Quentin",
+     "dit": "That's simpler, and it hits harder.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "hit hard = have a strong effect."
+    },
+    {
+     "qui": "Fiona",
+     "dit": "Told you. No mountains required!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A dry final joke."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Quentin": "serveur-cafe-pied",
+    "Fiona": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Quentin",
+     "dit": "Listen: “Our ship must climb the mountain of debt before the engine runs dry.”",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Fiona",
+     "dit": "Quentin, ships don't climb mountains.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Quentin",
+     "dit": "I wanted something striking.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Fiona",
+     "dit": "Then keep one image. Which matters most: the debt or the time?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write W (war), M (money) or J (journey).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write W (war), M (money) or J (journey).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "They attacked every point in my essay.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “W”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They attacked every point in my essay.",
+    "reponse": "W",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write W (war), M (money) or J (journey).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can't spare you ten minutes.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “M”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I can't spare you ten minutes.",
+    "reponse": "M",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write W (war), M (money) or J (journey).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We've come a long way since then.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “J”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We've come a long way since then.",
+    "reponse": "J",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the natural word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the natural word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "This method will (save or win) you hours.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "This method will (save / win) you hours.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “save”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This method will (save / win) you hours.",
+    "reponse": "save",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the natural word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The debate became (heated or hot-water).",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "The debate became (heated / hot-water).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “heated”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The debate became (heated / hot-water).",
+    "reponse": "heated",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the natural word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shares (soared or flew) after the announcement.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "Shares (soared / flew) after the announcement.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “soared”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Shares (soared / flew) after the announcement.",
+    "reponse": "soared",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You save, spend, waste and buy time.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "More means up (soar); less means down (plunge).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "More = up (soar); less = down (plunge)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Welcome: warm or frosty; debate: heated.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "One image per idea, never mixed.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "You save, spend, waste and buy time.",
+     "More = up (soar); less = down (plunge).",
+     "Welcome: warm or frosty; debate: heated.",
+     "One image per idea, never mixed."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-240/"
+}

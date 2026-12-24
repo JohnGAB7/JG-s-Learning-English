@@ -1,0 +1,1199 @@
+{
+ "id": "c1-251",
+ "niveau": "C1",
+ "numero": 251,
+ "titre": "Writing a proposal",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 551.0,
+ "personnages_secondaires": {
+  "Rupert": "voisin-chemise-jaune-pied",
+  "Akouvi": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Lomé, Akouvi and Rupert are preparing a proposal for a hospital.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "This will permit you to save time.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing a proposal.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: This will enable you to save time. Or This will allow you to save time.",
+     "pose": "pouce",
+     "duree": 11.1,
+     "ecrit": "By the end of this video, you can say it right: This will enable you to save time. / This will allow you to save time."
+    }
+   ],
+   "ecran": {
+    "titre": "Writing a proposal",
+    "niveau": "C1",
+    "numero": 251
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "From problem to action in six parts. In a short proposal, each part takes one paragraph.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Need (you), so solution (will or would), so deliverables and dates, so cost means value, so one action.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. need (you) → solution (will / would) → deliverables and dates → cost = value → one action."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "need (you) → solution (will / would) → deliverables and dates → cost = value → one action",
+    "titre": "The structure",
+    "aide_fr": "La structure"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In one minute, what are you proposing? Have you understood my problem? What exactly will you do? When, and what will I receive? How much, and for what?",
+     "pose": "montre",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Part",
+     "Reader's question"
+    ],
+    "lignes": [
+     [
+      "Executive summary",
+      "In one minute, what are you proposing?"
+     ],
+     [
+      "The need",
+      "Have you understood my problem?"
+     ],
+     [
+      "Proposed solution",
+      "What exactly will you do?"
+     ],
+     [
+      "Timeline and deliverables",
+      "When, and what will I receive?"
+     ],
+     [
+      "Costs",
+      "How much, and for what?"
+     ],
+     [
+      "Why us? / Next steps",
+      "Why you? What must I do?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Write you before we. Use the client's words and show what the problem costs.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Starting from the need",
+    "tableau": {
+     "entetes": [
+      "Self-centred",
+      "Client-centred"
+     ],
+     "lignes": [
+      [
+       "We are a leading company founded in 1998.",
+       "You are losing three hours a week to manual invoicing."
+      ],
+      [
+       "We offer a powerful tool.",
+       "Your team will be able to send invoices in one click."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use will for a commitment, would for what depends on approval, and concrete verbs. Also say what is not included.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Describing the solution",
+    "tableau": {
+     "entetes": [
+      "Function",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "propose",
+       "We propose a three-stage approach."
+      ],
+      [
+       "benefit",
+       "This would enable you to…"
+      ],
+      [
+       "deliverable",
+       "You will receive a full report and a training guide."
+      ],
+      [
+       "limit",
+       "Translation is not included in this quote."
+      ],
+      [
+       "condition",
+       "Subject to your approval, work could begin on 3 March."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An unexplained price looks high. Link it to a value, state how long the offer is valid and mention a risk frankly, with its remedy.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Costs, timing, risks",
+    "tableau": {
+     "entetes": [
+      "Element",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "price",
+       "The total cost is €8,400, excluding VAT."
+      ],
+      [
+       "validity",
+       "This quote is valid for thirty days."
+      ],
+      [
+       "return",
+       "The system should pay for itself within a year."
+      ],
+      [
+       "risk",
+       "Should deliveries be delayed, we would use a local supplier."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Write the summary last and put it first: need, solution, result, price. Finish with ONE dated action.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "The summary and the ending",
+    "tableau": {
+     "entetes": [
+      "Weak ending",
+      "Strong ending"
+     ],
+     "lignes": [
+      [
+       "Don't hesitate to contact us.",
+       "Could we meet on Thursday 12 March to agree on the start date?"
+      ],
+      [
+       "We hope you like our proposal.",
+       "To go ahead, simply sign page 6 and return it by Friday."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This proposal sets out how we can halve your delivery times.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Set out how plus benefit.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "set out how + benefit."
+    }
+   ],
+   "ecran": {
+    "phrase": "This proposal sets out how we can halve your delivery times.",
+    "note": "set out how + benefit."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "At our meeting, you mentioned that customers were waiting up to nine days.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "It proves you listened.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "At our meeting, you mentioned that customers were waiting up to nine days.",
+    "note": "It proves you listened."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If nothing changes, the backlog will double by June.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The cost of doing nothing.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "If nothing changes, the backlog will double by June.",
+    "note": "The cost of doing nothing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Subject to your approval, work could begin on 3 March.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Subject to means depending on.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "subject to = depending on."
+    }
+   ],
+   "ecran": {
+    "phrase": "Subject to your approval, work could begin on 3 March.",
+    "note": "subject to = depending on."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "This approach would enable you to cut waste by a third.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enable plus person plus to.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "enable + person + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "This approach would enable you to cut waste by a third.",
+    "note": "enable + person + to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You will receive a full report and a training guide.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Will means a firm commitment.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "will = a firm commitment."
+    }
+   ],
+   "ecran": {
+    "phrase": "You will receive a full report and a training guide.",
+    "note": "will = a firm commitment."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Proposal, executive.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "proposal /prəˈpəʊzl/, executive /ɪɡˈzekjətɪv/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "proposal /prəˈpəʊzl/, executive /ɪɡˈzekjətɪv/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Deliverables: stress on -li-.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "deliverables /dɪˈlɪvərəblz/: stress on -li-."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on -li-.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "deliverables /dɪˈlɪvərəblz/: stress on -li-."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Quote; schedule (UK) or ⟦ˈskedʒuːl⟧ (US).",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "quote /kwəʊt/; schedule /ˈʃedjuːl/ (UK) or /ˈskedʒuːl/ (US)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "quote /kwəʊt/; schedule /ˈʃedjuːl/ (UK) or /ˈskedʒuːl/ (US)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Proposal. Submit a proposal",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "proposal. submit a proposal"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Proposal means a formal written plan or offer.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "proposal means a formal written plan or offer."
+    }
+   ],
+   "ecran": {
+    "mot": "proposal",
+    "exemple": "submit a proposal",
+    "sens": "a formal written plan or offer"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deliverable. The main deliverables",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "deliverable. the main deliverables"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deliverable means something a project must produce.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "deliverable means something a project must produce."
+    }
+   ],
+   "ecran": {
+    "mot": "deliverable",
+    "exemple": "the main deliverables",
+    "sens": "something a project must produce"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quote. Ask for a quote.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "quote. Ask for a quote."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quote means a statement of price for work.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "quote means a statement of price for work."
+    }
+   ],
+   "ecran": {
+    "mot": "quote",
+    "exemple": "Ask for a quote.",
+    "sens": "a statement of price for work"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Subject to. Subject to approval",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "subject to. subject to approval"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subject to means depending on.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "subject to means depending on."
+    }
+   ],
+   "ecran": {
+    "mot": "subject to",
+    "exemple": "subject to approval",
+    "sens": "depending on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Enable. It enables you to plan.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "enable. It enables you to plan."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enable means to make possible.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "enable means to make possible."
+    }
+   ],
+   "ecran": {
+    "mot": "enable",
+    "exemple": "It enables you to plan.",
+    "sens": "to make possible"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Backlog. Clear the backlog",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "backlog. clear the backlog"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Backlog means work waiting to be done.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "backlog means work waiting to be done."
+    }
+   ],
+   "ecran": {
+    "mot": "backlog",
+    "exemple": "clear the backlog",
+    "sens": "work waiting to be done"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Turnaround time. A short turnaround time",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "turnaround time. a short turnaround time"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Turnaround time means the time needed to complete a job.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "turnaround time means the time needed to complete a job."
+    }
+   ],
+   "ecran": {
+    "mot": "turnaround time",
+    "exemple": "a short turnaround time",
+    "sens": "the time needed to complete a job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pay for itself. It pays for itself.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "pay for itself. It pays for itself."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pay for itself means to save as much as it cost.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "pay for itself means to save as much as it cost."
+    }
+   ],
+   "ecran": {
+    "mot": "pay for itself",
+    "exemple": "It pays for itself.",
+    "sens": "to save as much as it cost"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Go ahead. We're ready to go ahead.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "go ahead. We're ready to go ahead."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Go ahead means to start or proceed.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "go ahead means to start or proceed."
+    }
+   ],
+   "ecran": {
+    "mot": "go ahead",
+    "exemple": "We're ready to go ahead.",
+    "sens": "to start or proceed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Upfront. An upfront payment",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "upfront. an upfront payment"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Upfront means paid in advance; honest from the start.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "upfront means paid in advance; honest from the start."
+    }
+   ],
+   "ecran": {
+    "mot": "upfront",
+    "exemple": "an upfront payment",
+    "sens": "paid in advance; honest from the start"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This will permit you to save time.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This will enable you to save time. Or This will allow you to save time.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: This will enable you to save time. / This will allow you to save time.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Permit means officially authorise.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Permit = officially authorise."
+    }
+   ],
+   "ecran": {
+    "faux": "This will permit you to save time.",
+    "juste": "This will enable you to save time. / This will allow you to save time.",
+    "pourquoi": "Permit = officially authorise.",
+    "aide_fr": "Permit = autoriser officiellement."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We propose you a new system.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We propose a new system. Or We are offering you a new system.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: We propose a new system. / We are offering you a new system.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Propose does not take two objects.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "We propose you a new system.",
+    "juste": "We propose a new system. / We are offering you a new system.",
+    "pourquoi": "Propose does not take two objects.",
+    "aide_fr": "Propose ne prend pas deux compléments."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The delay is of six weeks. (meaning the time needed)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The turnaround time is six weeks. Or It will take six weeks.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: The turnaround time is six weeks. / It will take six weeks.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delay means lateness.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "The delay is of six weeks. (meaning the time needed)",
+    "juste": "The turnaround time is six weeks. / It will take six weeks.",
+    "pourquoi": "Delay means lateness.",
+    "aide_fr": "Delay = retard."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A devis of €3,000",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "a devis of €3,000"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a quote for €3,000.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A price offer means quote.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "A price offer = quote."
+    }
+   ],
+   "ecran": {
+    "faux": "a devis of €3,000",
+    "juste": "a quote for €3,000",
+    "pourquoi": "A price offer = quote.",
+    "aide_fr": "Devis = quote."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We dispose of ten engineers.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We have ten engineers.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dispose of means throw away!",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Dispose of = throw away!"
+    }
+   ],
+   "ecran": {
+    "faux": "We dispose of ten engineers.",
+    "juste": "We have ten engineers.",
+    "pourquoi": "Dispose of = throw away!",
+    "aide_fr": "Dispose of = se débarrasser de !"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Lomé, Akouvi and Rupert are preparing a proposal for a hospital.",
+   "personnages": {
+    "Rupert": "voisin-chemise-jaune-pied",
+    "Akouvi": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Rupert",
+     "dit": "The first page is all about our history.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Self-centred opening."
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "Who do you think will read it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Think of the reader."
+    },
+    {
+     "qui": "Rupert",
+     "dit": "The director. She's got ten of these on her desk.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A busy reader."
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "Then start with her problem: patients queue for two hours to register.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "The need, with a figure."
+    },
+    {
+     "qui": "Rupert",
+     "dit": "And our history?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "He is attached to it."
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "One line, on page four, next to the two clinics we've helped.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Evidence, not pride."
+    },
+    {
+     "qui": "Rupert",
+     "dit": "Should I mention that training costs extra?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "An awkward truth."
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "Absolutely, in plain sight. Surprises kill trust.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "State what is excluded."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Rupert": "voisin-chemise-jaune-pied",
+    "Akouvi": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Rupert",
+     "dit": "The first page is all about our history.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "Who do you think will read it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Rupert",
+     "dit": "The director. She's got ten of these on her desk.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Akouvi",
+     "dit": "Then start with her problem: patients queue for two hours to register.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write N (need), S (solution), T (timeline) or C (cost).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write N (need), S (solution), T (timeline) or C (cost).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your staff currently enter each order twice.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “N”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Your staff currently enter each order twice.",
+    "reponse": "N",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write N (need), S (solution), T (timeline) or C (cost).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We will connect the two databases.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We will connect the two databases.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write N (need), S (solution), T (timeline) or C (cost).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The first version will be ready by 15 May.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “T”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The first version will be ready by 15 May.",
+    "reponse": "T",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "This tool will (enable or permit) your team to work offline.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "This tool will (enable / permit) your team to work offline.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “enable”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "This tool will (enable / permit) your team to work offline.",
+    "reponse": "enable",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We (propose or propose you) a two-day workshop.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "We (propose / propose you) a two-day workshop.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “propose”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We (propose / propose you) a two-day workshop.",
+    "reponse": "propose",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The offer is (subject or object) to your approval.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "The offer is (subject / object) to your approval.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “subject”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The offer is (subject / object) to your approval.",
+    "reponse": "subject",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The client's problem first.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Enable someone to do something.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Propose something; offer someone something.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Price, validity, exclusions: in plain sight.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "The client's problem first.",
+     "Enable someone to do something.",
+     "Propose something; offer someone something.",
+     "Price, validity, exclusions: in plain sight."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-251/"
+}

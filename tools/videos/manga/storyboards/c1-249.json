@@ -1,0 +1,1193 @@
+{
+ "id": "c1-249",
+ "niveau": "C1",
+ "numero": 249,
+ "titre": "Writing a synthesis",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 530.0,
+ "personnages_secondaires": {
+  "Mehmet": "voisin-chemise-jaune-pied",
+  "Clémence": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Strasbourg, Clémence and Mehmet are comparing three articles on island tourism.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The author A tells that…",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing a synthesis.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Author A says that… or Author A argues that….",
+     "pose": "pouce",
+     "duree": 8.6,
+     "ecrit": "By the end of this video, you can say it right: Author A says that… / Author A argues that…."
+    }
+   ],
+   "ecran": {
+    "titre": "Writing a synthesis",
+    "niveau": "C1",
+    "numero": 249
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A summary shortens one text; a synthesis builds a new text from several. The plan follows the ideas.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Grid, so themes, so agreement or disagreement or silence, so “Taken together…”.",
+     "pose": "explique",
+     "duree": 6.9,
+     "ecrit": "Look at the board. grid → themes → agreement / disagreement / silence → “Taken together…”."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "grid → themes → agreement / disagreement / silence → “Taken together…”",
+    "titre": "Summary or synthesis?",
+    "aide_fr": "Résumé ou synthèse ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "All three sources agree that… They differ, however, on….",
+     "pose": "montre",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Summaries in a row",
+     "Synthesis"
+    ],
+    "lignes": [
+     [
+      "Source A says… Source B says… Source C says…",
+      "All three sources agree that… They differ, however, on…"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Before writing, fill in a table: one row per theme, one column per source. Empty boxes tell you something too. A fictional example about the four-day week:",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "The grid",
+    "tableau": {
+     "entetes": [
+      "Theme",
+      "A (trade union)",
+      "B (small-business owner)",
+      "C (researcher)"
+     ],
+     "lignes": [
+      [
+       "well-being",
+       "strongly for",
+       "rather for",
+       "measured improvement"
+      ],
+      [
+       "productivity",
+       "stable",
+       "fears a drop",
+       "stable in offices"
+      ],
+      [
+       "customers",
+       "—",
+       "major problem",
+       "little studied"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These phrases are the heart of a synthesis.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "Expressing agreement and disagreement",
+    "tableau": {
+     "entetes": [
+      "Relation",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "agreement",
+       "Both authors stress that…; There is broad agreement that…"
+      ],
+      [
+       "support",
+       "This view is supported by…"
+      ],
+      [
+       "difference",
+       "A argues that…, whereas B maintains that…"
+      ],
+      [
+       "nuance",
+       "B accepts this, but points out that…"
+      ],
+      [
+       "silence",
+       "None of the sources addresses…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The verb you choose says what the author is doing. The present is usual when discussing a text.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Attributing precisely",
+    "tableau": {
+     "entetes": [
+      "Verb",
+      "The author…"
+     ],
+     "lignes": [
+      [
+       "argue, maintain",
+       "defends a position"
+      ],
+      [
+       "note, point out",
+       "draws attention to a fact"
+      ],
+      [
+       "suggest",
+       "puts forward cautiously"
+      ],
+      [
+       "acknowledge, concede",
+       "accepts a limit"
+      ],
+      [
+       "question, challenge",
+       "expresses doubt"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Introduction: the topic, the sources, the shared question. Body: two or three themes, each mixing the sources. Conclusion: what emerges from the whole, with no personal opinion unless asked.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Building the text",
+    "tableau": {
+     "entetes": [
+      "Part",
+      "Opening"
+     ],
+     "lignes": [
+      [
+       "introduction",
+       "These three texts examine the effects of…"
+      ],
+      [
+       "theme",
+       "On the question of productivity, the sources are divided."
+      ],
+      [
+       "conclusion",
+       "Taken together, these sources suggest that…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "All three authors agree that sleep matters; they differ on how much we need.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agreement first, then the difference.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "All three authors agree that sleep matters; they differ on how much we need.",
+    "note": "Agreement first, then the difference."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Source A does not mention customers at all.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A gap worth reporting.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Source A does not mention customers at all.",
+    "note": "A gap worth reporting."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The researcher and the union agree on productivity in offices.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Read the grid line by line to find this.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "The researcher and the union agree on productivity in offices.",
+    "note": "Read the grid line by line to find this."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Diallo sees this as progress, whereas Klein regards it as a risk.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Whereas sets two views side by side.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "whereas sets two views side by side."
+    }
+   ],
+   "ecran": {
+    "phrase": "Diallo sees this as progress, whereas Klein regards it as a risk.",
+    "note": "whereas sets two views side by side."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "None of the sources addresses the question of cost.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "None of plus plural noun, singular verb in formal style.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "none of + plural noun, singular verb in formal style."
+    }
+   ],
+   "ecran": {
+    "phrase": "None of the sources addresses the question of cost.",
+    "note": "none of + plural noun, singular verb in formal style."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The researcher acknowledges that her sample was small.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Acknowledge means admit openly.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "acknowledge = admit openly."
+    }
+   ],
+   "ecran": {
+    "phrase": "The researcher acknowledges that her sample was small.",
+    "note": "acknowledge = admit openly."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Synthesis, plural syntheses.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "synthesis /ˈsɪnθəsɪs/, plural syntheses /ˈsɪnθəsiːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "synthesis /ˈsɪnθəsɪs/, plural syntheses /ˈsɪnθəsiːz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Whereas: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "whereas /weərˈæz/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "whereas /weərˈæz/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Acknowledge: no sound.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "acknowledge /əkˈnɒlɪdʒ/: no /w/ sound."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: No sound.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Your turn. Repeat after me: No  sound.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "acknowledge /əkˈnɒlɪdʒ/: no /w/ sound."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Synthesis. A synthesis of four reports",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "synthesis. a synthesis of four reports"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Synthesis means a new text combining several sources.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "synthesis means a new text combining several sources."
+    }
+   ],
+   "ecran": {
+    "mot": "synthesis",
+    "exemple": "a synthesis of four reports",
+    "sens": "a new text combining several sources"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Maintain. She maintains that it is safe.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "maintain. She maintains that it is safe."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Maintain means to say firmly that something is true.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "maintain means to say firmly that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "maintain",
+    "exemple": "She maintains that it is safe.",
+    "sens": "to say firmly that something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Concede. He concedes this point.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "concede. He concedes this point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Concede means to admit, often unwillingly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "concede means to admit, often unwillingly."
+    }
+   ],
+   "ecran": {
+    "mot": "concede",
+    "exemple": "He concedes this point.",
+    "sens": "to admit, often unwillingly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Acknowledge. Acknowledge a problem",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "acknowledge. acknowledge a problem"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Acknowledge means to accept that something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "acknowledge means to accept that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "acknowledge",
+    "exemple": "acknowledge a problem",
+    "sens": "to accept that something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whereas. One is rich, whereas the other is poor.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "whereas. One is rich, whereas the other is poor."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whereas means used to contrast two facts.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "whereas means used to contrast two facts."
+    }
+   ],
+   "ecran": {
+    "mot": "whereas",
+    "exemple": "One is rich, whereas the other is poor.",
+    "sens": "used to contrast two facts"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Address. The text does not address this.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "address. The text does not address this."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Address means to deal with a question.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "address means to deal with a question."
+    }
+   ],
+   "ecran": {
+    "mot": "address",
+    "exemple": "The text does not address this.",
+    "sens": "to deal with a question"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Broad. Broad agreement",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "broad. broad agreement"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Broad means general, shared by many.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "broad means general, shared by many."
+    }
+   ],
+   "ecran": {
+    "mot": "broad",
+    "exemple": "broad agreement",
+    "sens": "general, shared by many"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Diverge. Their opinions diverge.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "diverge. Their opinions diverge."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Diverge means to become or be different.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "diverge means to become or be different."
+    }
+   ],
+   "ecran": {
+    "mot": "diverge",
+    "exemple": "Their opinions diverge.",
+    "sens": "to become or be different"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Source. Quote your sources.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "source. Quote your sources."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Source means where information comes from.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "source means where information comes from."
+    }
+   ],
+   "ecran": {
+    "mot": "source",
+    "exemple": "Quote your sources.",
+    "sens": "where information comes from"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neutral. Keep a neutral tone.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "neutral. Keep a neutral tone."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neutral means not supporting either side.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "neutral means not supporting either side."
+    }
+   ],
+   "ecran": {
+    "mot": "neutral",
+    "exemple": "Keep a neutral tone.",
+    "sens": "not supporting either side"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The author A tells that…",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Author A says that… or Author A argues that….",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: Author A says that… / Author A argues that….",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell needs a person; no the.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The author A tells that…",
+    "juste": "Author A says that… / Author A argues that…",
+    "pourquoi": "Tell needs a person; no the.",
+    "aide_fr": "Tell exige une personne ; pas de the."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Contrary to A, B thinks it's good. (two opinions)",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Unlike A, B thinks it is a good idea.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Unlike compares two people.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Contrary to A, B thinks it's good. (two opinions)",
+    "juste": "Unlike A, B thinks it is a good idea.",
+    "pourquoi": "Unlike compares two people.",
+    "aide_fr": "Unlike compare deux personnes."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "All the three texts speak about work.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: All three texts deal with work.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "All three without the; deal with.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "All the three texts speak about work.",
+    "juste": "All three texts deal with work.",
+    "pourquoi": "All three without the; deal with.",
+    "aide_fr": "All three sans the ; deal with."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The both sources agree.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Both sources agree.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Both takes no the before it.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The both sources agree.",
+    "juste": "Both sources agree.",
+    "pourquoi": "Both takes no the before it.",
+    "aide_fr": "Both sans the devant."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "They are agree on this point.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: They agree on this point.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "They are agree on this point.",
+    "juste": "They agree on this point.",
+    "pourquoi": "Agree is a verb.",
+    "aide_fr": "Agree est un verbe."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Strasbourg, Clémence and Mehmet are comparing three articles on island tourism.",
+   "personnages": {
+    "Mehmet": "voisin-chemise-jaune-pied",
+    "Clémence": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mehmet",
+     "dit": "I've written one paragraph per article. Done!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Three summaries in a row."
+    },
+    {
+     "qui": "Clémence",
+     "dit": "That's three summaries. Where do they meet?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "The key question."
+    },
+    {
+     "qui": "Mehmet",
+     "dit": "Well, they all say tourism brings money.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Agreement."
+    },
+    {
+     "qui": "Clémence",
+     "dit": "Good: theme one. And where do they disagree?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Second theme."
+    },
+    {
+     "qui": "Mehmet",
+     "dit": "The journalist says locals benefit, whereas the teacher maintains that they're being pushed out.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "whereas, maintains."
+    },
+    {
+     "qui": "Clémence",
+     "dit": "And the economist?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "The third voice."
+    },
+    {
+     "qui": "Mehmet",
+     "dit": "He accepts both, but points out that it depends on who owns the hotels.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "A nuance that joins them."
+    },
+    {
+     "qui": "Clémence",
+     "dit": "There's your conclusion.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Together they say more than each alone."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mehmet": "voisin-chemise-jaune-pied",
+    "Clémence": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mehmet",
+     "dit": "I've written one paragraph per article. Done!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Clémence",
+     "dit": "That's three summaries. Where do they meet?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mehmet",
+     "dit": "Well, they all say tourism brings money.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Clémence",
+     "dit": "Good: theme one. And where do they disagree?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agreement), D (disagreement) or S (silence).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write A (agreement), D (disagreement) or S (silence).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Both reports stress the importance of training.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “A”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Both reports stress the importance of training.",
+    "reponse": "A",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agreement), D (disagreement) or S (silence).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lopez welcomes the reform, whereas Ivers rejects it.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “D”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Lopez welcomes the reform, whereas Ivers rejects it.",
+    "reponse": "D",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write A (agreement), D (disagreement) or S (silence).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "None of the texts mentions rural schools.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "None of the texts mentions rural schools.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "The author (concedes or insists) that his own data are incomplete.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "The author (concedes / insists) that his own data are incomplete.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “concedes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The author (concedes / insists) that his own data are incomplete.",
+    "reponse": "concedes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She (points out or tells) that the law is old.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "She (points out / tells) that the law is old.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “points out”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "She (points out / tells) that the law is old.",
+    "reponse": "points out",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He (suggests or proves), with caution, that noise may be a factor.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "He (suggests / proves), with caution, that noise may be a factor.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “suggests”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He (suggests / proves), with caution, that noise may be a factor.",
+    "reponse": "suggests",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A synthesis follows ideas, not authors.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "First make a theme-by-source grid.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Both sources, all three sources: no the.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whereas contrasts two views.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "A synthesis follows ideas, not authors.",
+     "First make a theme-by-source grid.",
+     "Both sources, all three sources: no the.",
+     "Whereas contrasts two views."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-249/"
+}

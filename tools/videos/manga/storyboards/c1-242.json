@@ -1,0 +1,1203 @@
+{
+ "id": "c1-242",
+ "niveau": "C1",
+ "numero": 242,
+ "titre": "Irony and British understatement",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 575.0,
+ "personnages_secondaires": {
+  "Trevor": "chauffeur-taxi-pied",
+  "Maëlys": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "An office in Newcastle on a rainy Monday: Maëlys, newly arrived from Nantes, and Trevor.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Is it ironic? (asking a person who may be joking)",
+     "pose": "inquiete",
+     "duree": 4.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Irony and British understatement.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Are you joking? Or Are you being serious?",
+     "pose": "pouce",
+     "duree": 8.1,
+     "ecrit": "By the end of this video, you can say it right: Are you joking? / Are you being serious?"
+    }
+   ],
+   "ecran": {
+    "titre": "Irony and British understatement",
+    "niveau": "C1",
+    "numero": 242
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Something extreme is described in modest words. The gap between the words and the situation creates the meaning.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Modest words plus huge reality means understatement; words opposite to reality means irony.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Look at the board. modest words + huge reality = understatement; words opposite to reality = irony."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "modest words + huge reality = understatement; words opposite to reality = irony",
+    "titre": "Understatement: turning the volume down",
+    "aide_fr": "L'understatement : réduire la voilure"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's a bit damp out there. We've had a slight problem with the kitchen. She's done rather well for herself. I wouldn't say no to seconds.",
+     "pose": "montre",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Situation",
+     "People say…"
+    ],
+    "lignes": [
+     [
+      "torrential rain",
+      "It's a bit damp out there."
+     ],
+     [
+      "the house is flooded",
+      "We've had a slight problem with the kitchen."
+     ],
+     [
+      "a Nobel Prize",
+      "She's done rather well for herself."
+     ],
+     [
+      "delicious food",
+      "I wouldn't say no to seconds."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Meaning always depends on the person, the tone and the context. The table shows a common possibility, not a law.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Polite phrases to decode",
+    "tableau": {
+     "entetes": [
+      "People say",
+      "It may mean"
+     ],
+     "lignes": [
+      [
+       "That's an interesting idea.",
+       "I'm not convinced."
+      ],
+      [
+       "With all due respect,…",
+       "I completely disagree."
+      ],
+      [
+       "I'm sure it's my fault.",
+       "It may be yours."
+      ],
+      [
+       "You must come for dinner some time.",
+       "A friendly formula, with no date."
+      ],
+      [
+       "Quite good (UK)",
+       "Fairly good, no more"
+      ],
+      [
+       "I might just open a window.",
+       "I'm boiling!"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Four clues: the situation contradicts the words, the tone is flat or exaggerated, there is an extra adverb (just, really, absolutely), a short silence follows. Sarcasm is irony aimed at someone, and it can hurt.",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Irony: saying the opposite",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Irony"
+     ],
+     "lignes": [
+      [
+       "the train is cancelled",
+       "Oh, just what I needed."
+      ],
+      [
+       "he spills coffee on the report",
+       "Well, that went well."
+      ],
+      [
+       "rain at a picnic",
+       "Lovely weather we're having!"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You have understood: play along. You are unsure: ask a real question, without embarrassment.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Replying",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Reply"
+     ],
+     "lignes": [
+      [
+       "playing along",
+       "Yes, absolutely glorious. Shall I fetch the sun cream?"
+      ],
+      [
+       "unsure",
+       "Are you being serious?"
+      ],
+      [
+       "at work: checking",
+       "When you say “interesting”, would you change anything?"
+      ],
+      [
+       "hurt",
+       "I know you're joking, but that stung a bit."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Laughing at yourself puts people at ease; laughing at others is risky. In writing, irony gets lost: avoid it in professional emails. And remember, a British person may also say “interesting” because they are interested!",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Self-mockery and its limits",
+    "tableau": {
+     "entetes": [
+      "Self-mockery",
+      "Effect"
+     ],
+     "lignes": [
+      [
+       "I'm not exactly a morning person.",
+       "I'm awful in the morning"
+      ],
+      [
+       "My cooking has yet to kill anyone.",
+       "amusing modesty"
+      ],
+      [
+       "I speak fluent menu French.",
+       "I can order food"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's a bit damp out there.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Said by someone soaked to the skin.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "It's a bit damp out there.",
+    "note": "Said by someone soaked to the skin."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We've had a slight problem with the kitchen.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Slight means a clue when the problem is clearly huge.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "slight = a clue when the problem is clearly huge."
+    }
+   ],
+   "ecran": {
+    "phrase": "We've had a slight problem with the kitchen.",
+    "note": "slight = a clue when the problem is clearly huge."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With all due respect, that isn't what the report says.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disagreement is coming.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "With all due respect, that isn't what the report says.",
+    "note": "Disagreement is coming."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That's certainly one way of doing it.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Often: not the best way.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "That's certainly one way of doing it.",
+    "note": "Often: not the best way."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Oh, brilliant. Another meeting.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Flat voice: not brilliant at all.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Oh, brilliant. Another meeting.",
+    "note": "Flat voice: not brilliant at all."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Well, that went well.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "After a disaster: irony.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Well, that went well.",
+    "note": "After a disaster: irony."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A flat, low “Great.” is often ironic; a high, lively “Great!” is sincere.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Great. Great!",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Your turn. Repeat after me: Great. Great!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A flat, low “Great.” is often ironic; a high, lively “Great!” is sincere."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Quite GOOD (better than expected); QUITE good, with a fall-rise (only fairly).",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "quite GOOD (better than expected); QUITE good, with a fall-rise (only fairly)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "quite GOOD (better than expected); QUITE good, with a fall-rise (only fairly)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Irony, ironic: the stress moves.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "irony /ˈaɪrəni/, ironic /aɪˈrɒnɪk/: the stress moves."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The stress moves.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "irony /ˈaɪrəni/, ironic /aɪˈrɒnɪk/: the stress moves."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Understatement. That's the understatement of the year!",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "understatement. That's the understatement of the year!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Understatement means describing something as less than it is.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "understatement means describing something as less than it is."
+    }
+   ],
+   "ecran": {
+    "mot": "understatement",
+    "exemple": "That's the understatement of the year!",
+    "sens": "describing something as less than it is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Irony. The irony was lost on him.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "irony. The irony was lost on him."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Irony means saying the opposite of what you mean.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "irony means saying the opposite of what you mean."
+    }
+   ],
+   "ecran": {
+    "mot": "irony",
+    "exemple": "The irony was lost on him.",
+    "sens": "saying the opposite of what you mean"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sarcasm. There's no need for sarcasm.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "sarcasm. There's no need for sarcasm."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sarcasm means irony meant to hurt or criticise.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "sarcasm means irony meant to hurt or criticise."
+    }
+   ],
+   "ecran": {
+    "mot": "sarcasm",
+    "exemple": "There's no need for sarcasm.",
+    "sens": "irony meant to hurt or criticise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadpan. He told it deadpan.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "deadpan. He told it deadpan."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadpan means with a serious face, as a joke.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "deadpan means with a serious face, as a joke."
+    }
+   ],
+   "ecran": {
+    "mot": "deadpan",
+    "exemple": "He told it deadpan.",
+    "sens": "with a serious face, as a joke"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Self-deprecating. Self-deprecating humour",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "self-deprecating. self-deprecating humour"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Self-deprecating means making fun of yourself.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "self-deprecating means making fun of yourself."
+    }
+   ],
+   "ecran": {
+    "mot": "self-deprecating",
+    "exemple": "self-deprecating humour",
+    "sens": "making fun of yourself"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take literally. Don't take it literally.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "take literally. Don't take it literally."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take literally means to understand only the basic meaning.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "take literally means to understand only the basic meaning."
+    }
+   ],
+   "ecran": {
+    "mot": "take literally",
+    "exemple": "Don't take it literally.",
+    "sens": "to understand only the basic meaning"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Play along. I played along.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "play along. I played along."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Play along means to pretend to agree, for fun.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "play along means to pretend to agree, for fun."
+    }
+   ],
+   "ecran": {
+    "mot": "play along",
+    "exemple": "I played along.",
+    "sens": "to pretend to agree, for fun"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tongue in cheek. It was tongue in cheek.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "tongue in cheek. It was tongue in cheek."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tongue in cheek means not meant seriously.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tongue in cheek means not meant seriously."
+    }
+   ],
+   "ecran": {
+    "mot": "tongue in cheek",
+    "exemple": "It was tongue in cheek.",
+    "sens": "not meant seriously"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sting. That comment stung.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "sting. That comment stung."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sting means to hurt someone's feelings.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "sting means to hurt someone's feelings."
+    }
+   ],
+   "ecran": {
+    "mot": "sting",
+    "exemple": "That comment stung.",
+    "sens": "to hurt someone's feelings"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Damp. A damp morning",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "damp. a damp morning"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Damp means slightly wet.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "damp means slightly wet."
+    }
+   ],
+   "ecran": {
+    "mot": "damp",
+    "exemple": "a damp morning",
+    "sens": "slightly wet"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Is it ironic? (asking a person who may be joking)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Are you joking? Or Are you being serious?",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: Are you joking? / Are you being serious?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Asking whether someone is joking.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Is it ironic? (asking a person who may be joking)",
+    "juste": "Are you joking? / Are you being serious?",
+    "pourquoi": "Asking whether someone is joking.",
+    "aide_fr": "Pour demander si quelqu'un plaisante."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He told it with humour, he is very humoristic.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He told it with humour; he is very funny.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say funny or humorous.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He told it with humour, he is very humoristic.",
+    "juste": "He told it with humour; he is very funny.",
+    "pourquoi": "Say funny or humorous.",
+    "aide_fr": "Humoristic n'est pas courant ; humorous ou funny."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Don't mock of me.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't make fun of me. Or Don't mock me.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: Don't make fun of me. / Don't mock me.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mock takes no of.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Don't mock of me.",
+    "juste": "Don't make fun of me. / Don't mock me.",
+    "pourquoi": "Mock takes no of.",
+    "aide_fr": "Mock sans of."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "With all my respect, I disagree.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: With all due respect, I disagree.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fixed expression.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "With all my respect, I disagree.",
+    "juste": "With all due respect, I disagree.",
+    "pourquoi": "Fixed expression.",
+    "aide_fr": "Expression figée."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Don't be angry, I was laughing. (meaning I wasn't serious)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't be angry, I was only joking. Or Don't be angry, I was only kidding.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: Don't be angry, I was only joking. / Don't be angry, I was only kidding.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Laugh is what the listener does.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Don't be angry, I was laughing. (meaning I wasn't serious)",
+    "juste": "Don't be angry, I was only joking. / Don't be angry, I was only kidding.",
+    "pourquoi": "Laugh is what the listener does.",
+    "aide_fr": "Laugh = rire ; joke = plaisanter."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "An office in Newcastle on a rainy Monday: Maëlys, newly arrived from Nantes, and Trevor.",
+   "personnages": {
+    "Trevor": "chauffeur-taxi-pied",
+    "Maëlys": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Trevor",
+     "dit": "Morning! Glorious weather, isn't it?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "It is pouring: irony."
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "Glorious. I nearly wore my swimsuit.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "She plays along."
+    },
+    {
+     "qui": "Trevor",
+     "dit": "You've settled in, I see! How did the client like the designs?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A compliment on her irony."
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "Very much. He said the blue one was “quite brave”.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "She takes it as praise."
+    },
+    {
+     "qui": "Trevor",
+     "dit": "Ah.",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "A very British warning."
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "Isn't brave a good thing?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "She asks openly."
+    },
+    {
+     "qui": "Trevor",
+     "dit": "It can be. From a client, it often means “please don't”. I'd ring and check.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Possibility, not certainty."
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "So the green one, which was “perfectly fine”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Another phrase to decode."
+    },
+    {
+     "qui": "Trevor",
+     "dit": "Now that one we could be in trouble with.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "He enjoys the joke."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Trevor": "chauffeur-taxi-pied",
+    "Maëlys": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Trevor",
+     "dit": "Morning! Glorious weather, isn't it?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "Glorious. I nearly wore my swimsuit.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Trevor",
+     "dit": "You've settled in, I see! How did the client like the designs?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Maëlys",
+     "dit": "Very much. He said the blue one was “quite brave”.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (sincere) or I (ironic).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write S (sincere) or I (ironic).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "(A bus has just splashed you.) “Oh, lovely.”",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(A bus has just splashed you.) “Oh, lovely.”",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (sincere) or I (ironic).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(A friend has passed an exam.) “That's brilliant news!”",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(A friend has passed an exam.) “That's brilliant news!”",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (sincere) or I (ironic).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(The computer crashes.) “Just what I needed.”",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(The computer crashes.) “Just what I needed.”",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most likely meaning in the situation.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the most likely meaning in the situation.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "A colleague sighs: “With all due respect…” (He disagrees. Or He is thanking you.)",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "A colleague sighs: “With all due respect…” (He disagrees. / He is thanking you.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “He disagrees”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "A colleague sighs: “With all due respect…” (He disagrees. / He is thanking you.)",
+    "reponse": "He disagrees.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most likely meaning in the situation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Soaked to the skin: “It's a bit damp.” (It's pouring. Or It's almost dry.)",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "Soaked to the skin: “It's a bit damp.” (It's pouring. / It's almost dry.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's pouring”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Soaked to the skin: “It's a bit damp.” (It's pouring. / It's almost dry.)",
+    "reponse": "It's pouring.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most likely meaning in the situation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“You must come round some time.” (no date) (a friendly formula or a fixed appointment)",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "“You must come round some time.” (no date) (a friendly formula / a fixed appointment)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a friendly formula”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "“You must come round some time.” (no date) (a friendly formula / a fixed appointment)",
+    "reponse": "a friendly formula",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Always compare the words with the situation.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slight, a bit, not exactly: three signals of understatement.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "With all due respect announces disagreement.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "If in doubt, ask an open question.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Always compare the words with the situation.",
+     "Slight, a bit, not exactly: three signals of understatement.",
+     "With all due respect announces disagreement.",
+     "If in doubt, ask an open question."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-242/"
+}

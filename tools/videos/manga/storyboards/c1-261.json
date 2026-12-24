@@ -1,0 +1,1204 @@
+{
+ "id": "c1-261",
+ "niveau": "C1",
+ "numero": 261,
+ "titre": "Storytelling",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 555.0,
+ "personnages_secondaires": {
+  "Lambert": "chauffeur-taxi-pied",
+  "Yewande": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "One evening by Lake Annecy, Lambert is telling a story to friends, including Yewande.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "It was a time a king…",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Storytelling.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Once upon a time, there was a king….",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Storytelling",
+    "niveau": "C1",
+    "numero": 261
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Situation, incident, rising tension, turning point, aftermath. Start as late as possible, just before something happens.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Background (was -ing), so incident (past simple), so pause, so turning point, so aftermath.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Look at the board. background (was -ing) → incident (past simple) → pause → turning point → aftermath."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "background (was -ing) → incident (past simple) → pause → turning point → aftermath",
+    "titre": "The skeleton",
+    "aide_fr": "Le squelette"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was the only passenger on the last bus. At the lake, the driver stopped and switched off the lights. He got out. One minute went by. Then five. A torch came on: he was carrying a swan. I've never complained about a late bus since.",
+     "pose": "montre",
+     "duree": 19.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Step",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "situation",
+      "I was the only passenger on the last bus."
+     ],
+     [
+      "incident",
+      "At the lake, the driver stopped and switched off the lights."
+     ],
+     [
+      "rising tension",
+      "He got out. One minute went by. Then five."
+     ],
+     [
+      "turning point",
+      "A torch came on: he was carrying a swan."
+     ],
+     [
+      "aftermath",
+      "I've never complained about a late bus since."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Past simple for action, past continuous for the background, past perfect for flashbacks. In speech, the narrative present brings the scene closer; do not switch tenses at random.",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "Narrative tenses",
+    "tableau": {
+     "entetes": [
+      "Tense",
+      "Role",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "past continuous",
+       "background",
+       "Snow was falling on the harbour."
+      ],
+      [
+       "past simple",
+       "action",
+       "A door slammed."
+      ],
+      [
+       "past perfect",
+       "earlier",
+       "Somebody had left the light on."
+      ],
+      [
+       "present (spoken)",
+       "immediacy",
+       "So I open the door, and there she is!"
+      ],
+      [
+       "was to / would",
+       "glimpse of the future",
+       "It was a decision she would regret."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Replace the emotion adjective with a gesture, a sound, an object. One exact detail is worth three adjectives.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Show, don't tell",
+    "tableau": {
+     "entetes": [
+      "Tell",
+      "Show"
+     ],
+     "lignes": [
+      [
+       "He was nervous.",
+       "He folded his ticket until it was the size of a stamp."
+      ],
+      [
+       "She was poor.",
+       "She turned the envelope over and wrote on the back."
+      ],
+      [
+       "It was an old house.",
+       "Every stair had its own voice."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Long sentences to settle in, short ones to strike. Delay information: little did I know, or so I thought. Direct speech speeds everything up.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Pace and suspense",
+    "tableau": {
+     "entetes": [
+      "Device",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "foreshadowing",
+       "Little did I know that the door had locked behind me."
+      ],
+      [
+       "false safety",
+       "I was safe. Or so I thought."
+      ],
+      [
+       "direct speech",
+       "“You're late,” said a voice."
+      ],
+      [
+       "inversion",
+       "On the bed lay a single red glove."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Look at people, pause before the pay-off, only hint at the voices. Little words keep listeners hooked.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Telling it aloud",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "launch",
+       "You'll never guess what happened to me."
+      ],
+      [
+       "hold",
+       "So anyway,… / And here's the thing:…"
+      ],
+      [
+       "pay-off",
+       "And that's how I met your mother."
+      ],
+      [
+       "react",
+       "No way! What did you do?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He got out. One minute went by. Then five.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short sentences slow time down.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "He got out. One minute went by. Then five.",
+    "note": "Short sentences slow time down."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I've never complained about a late bus since.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The change in the storyteller.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I've never complained about a late bus since.",
+    "note": "The change in the storyteller."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Snow was falling on the harbour when a door slammed.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Background, then action.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Snow was falling on the harbour when a door slammed.",
+    "note": "Background, then action."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It was a decision she would regret for years.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Would: the narrator knows the future.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "would: the narrator knows the future."
+    }
+   ],
+   "ecran": {
+    "phrase": "It was a decision she would regret for years.",
+    "note": "would: the narrator knows the future."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He folded his ticket until it was the size of a stamp.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "We see the nerves; nobody names them.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "He folded his ticket until it was the size of a stamp.",
+    "note": "We see the nerves; nobody names them."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Every stair had its own voice.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A sound instead of “old”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Every stair had its own voice.",
+    "note": "A sound instead of “old”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Slow down just before the turning point, then leave a silence.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Slow down just before the turning point, then leave a silence."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Little did I KNOW: stress know.",
+     "pose": "ecoute",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress know.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Little did I KNOW: stress know."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "-ed: folded, slammed, locked.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "-ed: folded /ˈfəʊldɪd/, slammed /slæmd/, locked /lɒkt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Folded. Slammed. Locked.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "-ed: folded /ˈfəʊldɪd/, slammed /slæmd/, locked /lɒkt/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plot. The plot is simple.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "plot. The plot is simple."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plot means the events of a story.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "plot means the events of a story."
+    }
+   ],
+   "ecran": {
+    "mot": "plot",
+    "exemple": "The plot is simple.",
+    "sens": "the events of a story"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Turning point. It was the turning point.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "turning point. It was the turning point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Turning point means the moment when things change.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "turning point means the moment when things change."
+    }
+   ],
+   "ecran": {
+    "mot": "turning point",
+    "exemple": "It was the turning point.",
+    "sens": "the moment when things change"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Aftermath. In the aftermath",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "aftermath. in the aftermath"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Aftermath means the period after an event.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "aftermath means the period after an event."
+    }
+   ],
+   "ecran": {
+    "mot": "aftermath",
+    "exemple": "in the aftermath",
+    "sens": "the period after an event"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suspense. Keep them in suspense",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "suspense. keep them in suspense"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Suspense means excited waiting for what happens.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "suspense means excited waiting for what happens."
+    }
+   ],
+   "ecran": {
+    "mot": "suspense",
+    "exemple": "keep them in suspense",
+    "sens": "excited waiting for what happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Flashback. A short flashback",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "flashback. a short flashback"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Flashback means a scene set earlier.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "flashback means a scene set earlier."
+    }
+   ],
+   "ecran": {
+    "mot": "flashback",
+    "exemple": "a short flashback",
+    "sens": "a scene set earlier"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Make up. He made the story up.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "make up. He made the story up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make up means to invent.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "make up means to invent."
+    }
+   ],
+   "ecran": {
+    "mot": "make up",
+    "exemple": "He made the story up.",
+    "sens": "to invent"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hooked. I was hooked from page one.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "hooked. I was hooked from page one."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hooked means unable to stop because of interest.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "hooked means unable to stop because of interest."
+    }
+   ],
+   "ecran": {
+    "mot": "hooked",
+    "exemple": "I was hooked from page one.",
+    "sens": "unable to stop because of interest"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pay-off. The pay-off comes at the end.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "pay-off. The pay-off comes at the end."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pay-off means the moment that rewards the listener.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "pay-off means the moment that rewards the listener."
+    }
+   ],
+   "ecran": {
+    "mot": "pay-off",
+    "exemple": "The pay-off comes at the end.",
+    "sens": "the moment that rewards the listener"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Vivid. A vivid description",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "vivid. a vivid description"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Vivid means producing clear images in the mind.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "vivid means producing clear images in the mind."
+    }
+   ],
+   "ecran": {
+    "mot": "vivid",
+    "exemple": "a vivid description",
+    "sens": "producing clear images in the mind"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slam. The door slammed.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "slam. The door slammed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slam means to shut with a loud noise.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "slam means to shut with a loud noise."
+    }
+   ],
+   "ecran": {
+    "mot": "slam",
+    "exemple": "The door slammed.",
+    "sens": "to shut with a loud noise"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was a time a king…",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Once upon a time, there was a king….",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The fixed opening of fairy tales.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It was a time a king…",
+    "juste": "Once upon a time, there was a king…",
+    "pourquoi": "The fixed opening of fairy tales.",
+    "aide_fr": "« Il était une fois »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I arrived, he already left.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I arrived, he had already left.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Earlier action: past perfect.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "When I arrived, he already left.",
+    "juste": "When I arrived, he had already left.",
+    "pourquoi": "Earlier action: past perfect.",
+    "aide_fr": "Antériorité : past perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Little I knew that…",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Little did I know that….",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Inversion with did.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "Little I knew that…",
+    "juste": "Little did I know that…",
+    "pourquoi": "Inversion with did.",
+    "aide_fr": "Inversion avec did."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was knowing the man.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I knew the man.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "State verb.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "I was knowing the man.",
+    "juste": "I knew the man.",
+    "pourquoi": "State verb.",
+    "aide_fr": "Verbe d'état."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Suddenly, he was falling and breaks his arm.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Suddenly, he fell and broke his arm.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short actions in the same tense.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Suddenly, he was falling and breaks his arm.",
+    "juste": "Suddenly, he fell and broke his arm.",
+    "pourquoi": "Short actions in the same tense.",
+    "aide_fr": "Actions brèves au même temps."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "One evening by Lake Annecy, Lambert is telling a story to friends, including Yewande.",
+   "personnages": {
+    "Lambert": "chauffeur-taxi-pied",
+    "Yewande": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Lambert",
+     "dit": "So I'm on this night train, and I wake up at three because it's completely silent.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Narrative present."
+    },
+    {
+     "qui": "Yewande",
+     "dit": "Silent? It had stopped?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A reaction that helps him."
+    },
+    {
+     "qui": "Lambert",
+     "dit": "It hadn't just stopped. My carriage was alone in a field.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "The incident."
+    },
+    {
+     "qui": "Yewande",
+     "dit": "No way! What did you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The question every listener asks."
+    },
+    {
+     "qui": "Lambert",
+     "dit": "I opened the door. And there, in the moonlight, stood a man with a tray.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Inversion delays the surprise."
+    },
+    {
+     "qui": "Yewande",
+     "dit": "A tray?",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "An echo question."
+    },
+    {
+     "qui": "Lambert",
+     "dit": "“Coffee, sir? The other half of the train will be back at six.”",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Direct speech for the pay-off."
+    },
+    {
+     "qui": "Yewande",
+     "dit": "You're making this up!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "make up = invent."
+    },
+    {
+     "qui": "Lambert",
+     "dit": "I've still got the cup.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "One object as final proof."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Lambert": "chauffeur-taxi-pied",
+    "Yewande": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Lambert",
+     "dit": "So I'm on this night train, and I wake up at three because it's completely silent.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Yewande",
+     "dit": "Silent? It had stopped?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Lambert",
+     "dit": "It hadn't just stopped. My carriage was alone in a field.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Yewande",
+     "dit": "No way! What did you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb into the right narrative tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb into the right narrative tense.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Rain … (fall) when we left the village.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was falling”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Rain ___ (fall) when we left the village.",
+    "reponse": "was falling",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb into the right narrative tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He opened the box: someone … (take) the ring the night before.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had taken”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "He opened the box: someone ___ (take) the ring the night before.",
+    "reponse": "had taken",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb into the right narrative tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Suddenly the lights … (go) out.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “went”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Suddenly the lights ___ (go) out.",
+    "reponse": "went",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (show) or T (tell).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write S (show) or T (tell).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "She was very angry.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “T”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She was very angry.",
+    "reponse": "T",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (show) or T (tell).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She put the cup down so hard that it cracked.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She put the cup down so hard that it cracked.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S (show) or T (tell).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He read the same line four times.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He read the same line four times.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Start late, finish early.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Background with was -ing, action in the past simple.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Show a gesture rather than naming the emotion.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Little did I know: inversion.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Start late, finish early.",
+     "Background with was -ing, action in the past simple.",
+     "Show a gesture rather than naming the emotion.",
+     "Little did I know: inversion."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-261/"
+}

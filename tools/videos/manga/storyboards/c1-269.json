@@ -1,0 +1,1189 @@
+{
+ "id": "c1-269",
+ "niveau": "C1",
+ "numero": 269,
+ "titre": "Reading contemporary fiction",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 552.0,
+ "personnages_secondaires": {
+  "Philomène": "?",
+  "Declan": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Port-Gentil, Philomène's book club is welcoming Declan.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I read a good roman.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Reading contemporary fiction.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I read a good novel.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Reading contemporary fiction",
+    "niveau": "C1",
+    "numero": 269
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The first question of any reader. A narrator may be mistaken, lie or fail to understand what they see: the pleasure then lies in the gap.",
+     "pose": "presente",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Who tells? Who thinks? What is left unsaid? What rhythm? Which image returns?",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Look at the board. who tells? who thinks? what is left unsaid? what rhythm? which image returns?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "who tells? who thinks? what is left unsaid? what rhythm? which image returns?",
+    "titre": "Who is telling the story?",
+    "aide_fr": "Qui raconte ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I never liked my sister's husband. Ada wondered whether he had noticed. Neither of them knew that it was their last summer. I'm not a jealous man. I only read her letters twice.",
+     "pose": "montre",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Narrator",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "first person",
+      "I never liked my sister's husband."
+     ],
+     [
+      "third person, limited",
+      "Ada wondered whether he had noticed."
+     ],
+     [
+      "third person, omniscient",
+      "Neither of them knew that it was their last summer."
+     ],
+     [
+      "unreliable",
+      "I'm not a jealous man. I only read her letters twice."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The character's thought slips into the narration without “she thought”. Clues: questions, exclamations, the character's own words, yet in the third person and the past.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Free indirect style",
+    "tableau": {
+     "entetes": [
+      "Style",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "direct",
+       "She thought, “What am I doing here?”"
+      ],
+      [
+       "indirect",
+       "She wondered what she was doing there."
+      ],
+      [
+       "free indirect",
+       "What was she doing here? The man was a perfect fool."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some authors drop quotation marks or do not say who is speaking: follow the turns. Above all, notice what the characters avoid saying.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Dialogue and silence",
+    "tableau": {
+     "entetes": [
+      "Speech verb",
+      "Effect"
+     ],
+     "lignes": [
+      [
+       "said",
+       "neutral, almost invisible"
+      ],
+      [
+       "muttered, murmured",
+       "low voice"
+      ],
+      [
+       "snapped",
+       "sharp"
+      ],
+      [
+       "blurted out",
+       "without thinking"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Count the sentences, hear the repetitions, pick out one image and ask why this one. Do not look up every tree.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Rhythm and images",
+    "tableau": {
+     "entetes": [
+      "Device",
+      "Possible effect"
+     ],
+     "lignes": [
+      [
+       "very short sentences",
+       "shock, fear, emptiness"
+      ],
+      [
+       "a long sentence with and",
+       "breathlessness, tiredness, childhood"
+      ],
+      [
+       "a recurring object",
+       "symbol"
+      ],
+      [
+       "narrative in the present tense",
+       "closeness"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No endless summary: one sentence of plot, one on the voice, one on what you felt. And no spoilers!",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Talking about a book",
+    "tableau": {
+     "entetes": [
+      "Aspect",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "plot",
+       "It follows two brothers who… / It's set in…"
+      ],
+      [
+       "style",
+       "The prose is spare. / It's beautifully written."
+      ],
+      [
+       "characters",
+       "I couldn't relate to her at first."
+      ],
+      [
+       "opinion",
+       "It stayed with me for days. / The ending felt rushed."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not a jealous man. I only read her letters twice.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "We understand more than he does.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm not a jealous man. I only read her letters twice.",
+    "note": "We understand more than he does."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Neither of them knew that it was their last summer.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Only an omniscient narrator can say this.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Neither of them knew that it was their last summer.",
+    "note": "Only an omniscient narrator can say this."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What was she doing here? The man was a perfect fool.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Her opinion, not the narrator's.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What was she doing here? The man was a perfect fool.",
+    "note": "Her opinion, not the narrator's."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He would call tomorrow. Of course he would.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "We hear a character reassuring themselves.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "He would call tomorrow. Of course he would.",
+    "note": "We hear a character reassuring themselves."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“How was the hospital?” – “They've painted the corridor.”",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer avoids the question; that is the point.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "“How was the hospital?” – “They've painted the corridor.”",
+    "note": "The answer avoids the question; that is the point."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I sold the piano,” he blurted out.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A secret escapes.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "“I sold the piano,” he blurted out.",
+    "note": "A secret escapes."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen to the audiobook while reading: the voice tells you who is speaking and what is ironic.",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: What is ironic.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Listen to the audiobook while reading: the voice tells you who is speaking and what is ironic."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Novel: a long story; short story: a brief one.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "novel /ˈnɒvl/: a long story; short story: a brief one."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A brief one.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "novel /ˈnɒvl/: a long story; short story: a brief one."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Muttered, murmured.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "muttered /ˈmʌtəd/, murmured /ˈmɜːməd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "muttered /ˈmʌtəd/, murmured /ˈmɜːməd/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Novel. A debut novel",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "novel. a debut novel"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Novel means a long fictional story.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "novel means a long fictional story."
+    }
+   ],
+   "ecran": {
+    "mot": "novel",
+    "exemple": "a debut novel",
+    "sens": "a long fictional story"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Narrator. An unreliable narrator",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "narrator. an unreliable narrator"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Narrator means the person telling a story.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "narrator means the person telling a story."
+    }
+   ],
+   "ecran": {
+    "mot": "narrator",
+    "exemple": "an unreliable narrator",
+    "sens": "the person telling a story"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Character. The main character",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "character. the main character"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Character means a person in a story.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "character means a person in a story."
+    }
+   ],
+   "ecran": {
+    "mot": "character",
+    "exemple": "the main character",
+    "sens": "a person in a story"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Set in. It's set in Lagos.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "set in. It's set in Lagos."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Set in means taking place in.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "set in means taking place in."
+    }
+   ],
+   "ecran": {
+    "mot": "set in",
+    "exemple": "It's set in Lagos.",
+    "sens": "taking place in"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Spare. Spare prose",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "spare. spare prose"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Spare means simple, without decoration.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "spare means simple, without decoration."
+    }
+   ],
+   "ecran": {
+    "mot": "spare",
+    "exemple": "spare prose",
+    "sens": "simple, without decoration"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Relate to. I can relate to him.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "relate to. I can relate to him."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Relate to means to understand and share feelings.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "relate to means to understand and share feelings."
+    }
+   ],
+   "ecran": {
+    "mot": "relate to",
+    "exemple": "I can relate to him.",
+    "sens": "to understand and share feelings"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mutter. He muttered something.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "mutter. He muttered something."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mutter means to speak quietly and unclearly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mutter means to speak quietly and unclearly."
+    }
+   ],
+   "ecran": {
+    "mot": "mutter",
+    "exemple": "He muttered something.",
+    "sens": "to speak quietly and unclearly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Blurt out. She blurted out the truth.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "blurt out. She blurted out the truth."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Blurt out means to say suddenly without thinking.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "blurt out means to say suddenly without thinking."
+    }
+   ],
+   "ecran": {
+    "mot": "blurt out",
+    "exemple": "She blurted out the truth.",
+    "sens": "to say suddenly without thinking"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recurring. A recurring image",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "recurring. a recurring image"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recurring means happening again and again.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "recurring means happening again and again."
+    }
+   ],
+   "ecran": {
+    "mot": "recurring",
+    "exemple": "a recurring image",
+    "sens": "happening again and again"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rushed. The ending is rushed.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "rushed. The ending is rushed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rushed means done too quickly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "rushed means done too quickly."
+    }
+   ],
+   "ecran": {
+    "mot": "rushed",
+    "exemple": "The ending is rushed.",
+    "sens": "done too quickly"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I read a good roman.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I read a good novel.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Roman means from Rome!",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Roman = from Rome!"
+    }
+   ],
+   "ecran": {
+    "faux": "I read a good roman.",
+    "juste": "I read a good novel.",
+    "pourquoi": "Roman = from Rome!",
+    "aide_fr": "Roman = romain !"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A novel of ten pages",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "a novel of ten pages"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a ten-page short story.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A very short narrative means short story.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "A very short narrative = short story."
+    }
+   ],
+   "ecran": {
+    "faux": "a novel of ten pages",
+    "juste": "a ten-page short story",
+    "pourquoi": "A very short narrative = short story.",
+    "aide_fr": "Nouvelle = short story."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The history happens in Kenya.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The story is set in Kenya. Or The story takes place in Kenya.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: The story is set in Kenya. / The story takes place in Kenya.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Story; be set in.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The history happens in Kenya.",
+    "juste": "The story is set in Kenya. / The story takes place in Kenya.",
+    "pourquoi": "Story; be set in.",
+    "aide_fr": "Story ; be set in."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The personages are touching.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The characters are touching.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Figure in a book means character.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Figure in a book = character."
+    }
+   ],
+   "ecran": {
+    "faux": "The personages are touching.",
+    "juste": "The characters are touching.",
+    "pourquoi": "Figure in a book = character.",
+    "aide_fr": "Personnage = character."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I identify me with her.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I identify with her. Or I can relate to her.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I identify with her. / I can relate to her.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not reflexive.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "I identify me with her.",
+    "juste": "I identify with her. / I can relate to her.",
+    "pourquoi": "Not reflexive.",
+    "aide_fr": "Pas réfléchi."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Port-Gentil, Philomène's book club is welcoming Declan.",
+   "personnages": {
+    "Philomène": "?",
+    "Declan": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Philomène",
+     "dit": "So, did the narrator kill the parrot or not?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Straight to the mystery."
+    },
+    {
+     "qui": "Declan",
+     "dit": "He says he didn't. Four times.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A clue in the repetition."
+    },
+    {
+     "qui": "Philomène",
+     "dit": "Exactly! Who denies something four times?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "An unreliable narrator."
+    },
+    {
+     "qui": "Declan",
+     "dit": "I took him at his word until the scene with the window.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "take someone at their word = believe them."
+    },
+    {
+     "qui": "Philomène",
+     "dit": "“It had always been open, surely.” Is that him speaking, or the author?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Free indirect style."
+    },
+    {
+     "qui": "Declan",
+     "dit": "“Surely” is him. He's trying to convince himself.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "One word gives the voice away."
+    },
+    {
+     "qui": "Philomène",
+     "dit": "I found the prose a bit cold, though.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A nuanced opinion."
+    },
+    {
+     "qui": "Declan",
+     "dit": "Cold, yes. But it stayed with me. I've been nice to birds all week.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "A comic form of praise."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Philomène": "?",
+    "Declan": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Philomène",
+     "dit": "So, did the narrator kill the parrot or not?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Declan",
+     "dit": "He says he didn't. Four times.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Philomène",
+     "dit": "Exactly! Who denies something four times?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Declan",
+     "dit": "I took him at his word until the scene with the window.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write F (first person), L (limited third person) or O (omniscient).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write F (first person), L (limited third person) or O (omniscient).",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I kept the key in my shoe.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I kept the key in my shoe.",
+    "reponse": "F",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write F (first person), L (limited third person) or O (omniscient).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither the king nor the cook suspected what the other was planning.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “O”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Neither the king nor the cook suspected what the other was planning.",
+    "reponse": "O",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write F (first person), L (limited third person) or O (omniscient).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tomás could not tell whether she was smiling.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “L”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Tomás could not tell whether she was smiling.",
+    "reponse": "L",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write D (direct), R (reported) or F (free indirect).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write D (direct), R (reported) or F (free indirect).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "“I'm late,” she thought.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “D”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“I'm late,” she thought.",
+    "reponse": "D",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write D (direct), R (reported) or F (free indirect).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She realised that she was late.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She realised that she was late.",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write D (direct), R (reported) or F (free indirect).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Late again! What would they say this time?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Late again! What would they say this time?",
+    "reponse": "F",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Ask: who tells, who thinks?",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Free indirect: the thought without “she thought”.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "What is left unsaid matters as much.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Novel, short story, character: the right words.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Ask: who tells, who thinks?",
+     "Free indirect: the thought without “she thought”.",
+     "What is left unsaid matters as much.",
+     "Novel, short story, character: the right words."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-269/"
+}

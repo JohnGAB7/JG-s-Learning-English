@@ -1,0 +1,1210 @@
+{
+ "id": "c1-256",
+ "niveau": "C1",
+ "numero": 256,
+ "titre": "Running a workshop",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 574.0,
+ "personnages_secondaires": {
+  "Bérénice": "voisine-ainee-pied",
+  "Joel": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Namur, Bérénice is running a workshop for volunteers with Joel.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I animate workshops.",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Running a workshop.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I run workshops. Or I facilitate workshops.",
+     "pose": "pouce",
+     "duree": 7.7,
+     "ecrit": "By the end of this video, you can say it right: I run workshops. / I facilitate workshops."
+    }
+   ],
+   "ecran": {
+    "titre": "Running a workshop",
+    "niveau": "C1",
+    "numero": 256
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "State the aim, the schedule, the ground rules, then get everyone speaking within five minutes. People who have spoken once will speak again.",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Aim, so icebreaker, so instruction (what, who, how long, output), so question plus silence, so commitment.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Look at the board. aim → icebreaker → instruction (what, who, how long, output) → question + silence → commitment."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "aim → icebreaker → instruction (what, who, how long, output) → question + silence → commitment",
+    "titre": "Opening",
+    "aide_fr": "Ouvrir"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By the end of the morning, you'll have a first version of your plan. What's said in this room stays in this room. In pairs, tell each other about the best meal you've ever had. We'll break for coffee at half past ten.",
+     "pose": "montre",
+     "duree": 18.4
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Step",
+     "Phrase"
+    ],
+    "lignes": [
+     [
+      "aim",
+      "By the end of the morning, you'll have a first version of your plan."
+     ],
+     [
+      "ground rules",
+      "What's said in this room stays in this room."
+     ],
+     [
+      "icebreaker",
+      "In pairs, tell each other about the best meal you've ever had."
+     ],
+     [
+      "practical",
+      "We'll break for coffee at half past ten."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say what first, then with whom, then how long. Imperatives, short sentences. Check with a real question, not “Do you understand?”.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Giving instructions",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "what",
+       "Choose one problem from the list."
+      ],
+      [
+       "with whom",
+       "Get into groups of three."
+      ],
+      [
+       "how long",
+       "You have ten minutes."
+      ],
+      [
+       "output",
+       "Write your three best ideas on the poster."
+      ],
+      [
+       "check",
+       "So, how many ideas are we looking for?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An open question, then five seconds of silence. Send questions back to the group instead of answering everything.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Getting the group talking",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "invite",
+       "Who'd like to start?"
+      ],
+      [
+       "go deeper",
+       "Can you say a bit more about that?"
+      ],
+      [
+       "send back",
+       "That's a good question. What does everyone else think?"
+      ],
+      [
+       "include",
+       "We haven't heard from this table yet."
+      ],
+      [
+       "link",
+       "That ties in with what Amina was saying."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Interrupt with thanks, put side issues on a “parking” board, deal with tension without naming a culprit.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Handling tricky moments",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "talkative person",
+       "Thanks, Leon. I'd like to bring in some other voices."
+      ],
+      [
+       "off topic",
+       "Let's park that and come back to it at the end."
+      ],
+      [
+       "conflict",
+       "I'm hearing two different views here."
+      ],
+      [
+       "low energy",
+       "Let's all stand up for the next one."
+      ],
+      [
+       "running late",
+       "I'm conscious of time, so let's move on."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have the group say what they will take away, turn ideas into commitments (who, what, when), ask for feedback and finish on time.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Closing",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "review",
+       "What's one thing you'll take away from today?"
+      ],
+      [
+       "commitment",
+       "Write down one thing you'll do by Friday."
+      ],
+      [
+       "feedback",
+       "What worked well, and what would you change?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By the end of the morning, you'll have a first version of your plan.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "A concrete aim.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "By the end of the morning, you'll have a first version of your plan.",
+    "note": "A concrete aim."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Feel free to stop me at any time.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Feel free to means more natural than “don't hesitate”.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "feel free to = more natural than “don't hesitate”."
+    }
+   ],
+   "ecran": {
+    "phrase": "Feel free to stop me at any time.",
+    "note": "feel free to = more natural than “don't hesitate”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get into groups of three with people you don't know.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get into groups of…",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "get into groups of…"
+    }
+   ],
+   "ecran": {
+    "phrase": "Get into groups of three with people you don't know.",
+    "note": "get into groups of…"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "So, how many ideas are we looking for?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Checks understanding without embarrassment.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "So, how many ideas are we looking for?",
+    "note": "Checks understanding without embarrassment."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That ties in with what Amina was saying.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tie in with means be connected to.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tie in with = be connected to."
+    }
+   ],
+   "ecran": {
+    "phrase": "That ties in with what Amina was saying.",
+    "note": "tie in with = be connected to."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We haven't heard from this table yet.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It invites a group, not one shy person.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "We haven't heard from this table yet.",
+    "note": "It invites a group, not one shy person."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Drop your voice at the end of an instruction: You have TEN minutes ↘. A rising voice creates doubt.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Drop your voice at the end of an instruction: You have TEN minutes ↘. A rising voice creates doubt."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Workshop: same vowel as work and word.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "workshop /ˈwɜːkʃɒp/: same vowel as work and word."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Word.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "workshop /ˈwɜːkʃɒp/: same vowel as work and word."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Count to five in your head after a question.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Count to five in your head after a question."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Run a workshop. She runs workshops.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "run a workshop. She runs workshops."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Run a workshop means to lead a practical session.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "run a workshop means to lead a practical session."
+    }
+   ],
+   "ecran": {
+    "mot": "run a workshop",
+    "exemple": "She runs workshops.",
+    "sens": "to lead a practical session"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Facilitate. Facilitate a discussion",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "facilitate. facilitate a discussion"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Facilitate means to help a group work well.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "facilitate means to help a group work well."
+    }
+   ],
+   "ecran": {
+    "mot": "facilitate",
+    "exemple": "facilitate a discussion",
+    "sens": "to help a group work well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Icebreaker. Start with an icebreaker.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "icebreaker. Start with an icebreaker."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Icebreaker means an activity to help people relax.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "icebreaker means an activity to help people relax."
+    }
+   ],
+   "ecran": {
+    "mot": "icebreaker",
+    "exemple": "Start with an icebreaker.",
+    "sens": "an activity to help people relax"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ground rules. Set the ground rules.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "ground rules. Set the ground rules."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ground rules means basic rules for behaviour.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "ground rules means basic rules for behaviour."
+    }
+   ],
+   "ecran": {
+    "mot": "ground rules",
+    "exemple": "Set the ground rules.",
+    "sens": "basic rules for behaviour"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Prompt. Prompt them with a question.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "prompt. Prompt them with a question."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Prompt means to encourage someone to speak.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "prompt means to encourage someone to speak."
+    }
+   ],
+   "ecran": {
+    "mot": "prompt",
+    "exemple": "Prompt them with a question.",
+    "sens": "to encourage someone to speak"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tie in with. It ties in with my work.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "tie in with. It ties in with my work."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tie in with means to be connected with.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "tie in with means to be connected with."
+    }
+   ],
+   "ecran": {
+    "mot": "tie in with",
+    "exemple": "It ties in with my work.",
+    "sens": "to be connected with"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bring in. Let me bring in Zoe.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "bring in. Let me bring in Zoe."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bring in means to invite someone to speak.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "bring in means to invite someone to speak."
+    }
+   ],
+   "ecran": {
+    "mot": "bring in",
+    "exemple": "Let me bring in Zoe.",
+    "sens": "to invite someone to speak"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take away. What will you take away?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "take away. What will you take away?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take away means to remember as useful.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "take away means to remember as useful."
+    }
+   ],
+   "ecran": {
+    "mot": "take away",
+    "exemple": "What will you take away?",
+    "sens": "to remember as useful"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Move on. Let's move on.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "move on. Let's move on."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Move on means to go to the next thing.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "move on means to go to the next thing."
+    }
+   ],
+   "ecran": {
+    "mot": "move on",
+    "exemple": "Let's move on.",
+    "sens": "to go to the next thing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Conscious of. I'm conscious of time.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "conscious of. I'm conscious of time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Conscious of means aware of.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "conscious of means aware of."
+    }
+   ],
+   "ecran": {
+    "mot": "conscious of",
+    "exemple": "I'm conscious of time.",
+    "sens": "aware of"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I animate workshops.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I run workshops. Or I facilitate workshops.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: I run workshops. / I facilitate workshops.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You run or facilitate a workshop.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I animate workshops.",
+    "juste": "I run workshops. / I facilitate workshops.",
+    "pourquoi": "You run or facilitate a workshop.",
+    "aide_fr": "Animer un atelier = run."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Make groups of three persons.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Get into groups of three.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Natural phrase; persons is legal language.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Make groups of three persons.",
+    "juste": "Get into groups of three.",
+    "pourquoi": "Natural phrase; persons is legal language.",
+    "aide_fr": "Formule naturelle ; persons est juridique."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Have you understood? Yes? OK.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: So, what are you going to do first?",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check with a real question.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Have you understood? Yes? OK.",
+    "juste": "So, what are you going to do first?",
+    "pourquoi": "Check with a real question.",
+    "aide_fr": "Vérifie par une question réelle."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It rests us ten minutes.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We have ten minutes left.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Remaining time means we have… left.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Remaining time = we have… left."
+    }
+   ],
+   "ecran": {
+    "faux": "It rests us ten minutes.",
+    "juste": "We have ten minutes left.",
+    "pourquoi": "Remaining time = we have… left.",
+    "aide_fr": "« Il nous reste » = we have… left."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Let's do a tour of table.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Let's go round the table.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Each person speaks in turn.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Let's do a tour of table.",
+    "juste": "Let's go round the table.",
+    "pourquoi": "Each person speaks in turn.",
+    "aide_fr": "« Faire un tour de table »."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Namur, Bérénice is running a workshop for volunteers with Joel.",
+   "personnages": {
+    "Bérénice": "voisine-ainee-pied",
+    "Joel": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Bérénice",
+     "dit": "Right, everyone, eyes this way for thirty seconds.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Getting attention before instructions."
+    },
+    {
+     "qui": "Joel",
+     "dit": "They're still chatting.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Don't speak over a group."
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "I'll wait. Thank you. In pairs, list everything a new volunteer needs to know. Five minutes.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Who, what, how long."
+    },
+    {
+     "qui": "Joel",
+     "dit": "The table at the back looks lost.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Watching the room."
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "Joel, could you check on them? So, how many minutes have we got?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Checking question."
+    },
+    {
+     "qui": "Joel",
+     "dit": "Bérénice, Mr Pirotte wants to talk about the car park again.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Off topic."
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "Mr Pirotte, it matters, so I'm writing it on our “parking” board.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "She sets it aside visibly."
+    },
+    {
+     "qui": "Joel",
+     "dit": "The car park is on the parking board?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "An accidental pun."
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "And we'll come back to it at ten to twelve. I promise!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "She keeps trust with a time."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Bérénice": "voisine-ainee-pied",
+    "Joel": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "Right, everyone, eyes this way for thirty seconds.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Joel",
+     "dit": "They're still chatting.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.3
+    },
+    {
+     "qui": "Bérénice",
+     "dit": "I'll wait. Thank you. In pairs, list everything a new volunteer needs to know. Five minutes.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    },
+    {
+     "qui": "Joel",
+     "dit": "The table at the back looks lost.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2, 3 or 4: what, with whom, how long, check.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write 1, 2, 3 or 4: what, with whom, how long, check.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "You have six minutes.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “3”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You have six minutes.",
+    "reponse": "3",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2, 3 or 4: what, with whom, how long, check.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choose the most urgent problem.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “1”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Choose the most urgent problem.",
+    "reponse": "1",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2, 3 or 4: what, with whom, how long, check.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So, how long have you got?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “4”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "So, how long have you got?",
+    "reponse": "4",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Someone has been talking for ten minutes. (Thanks, I'd like to bring in some other voices. Or Stop talking.)",
+     "pose": "reflechi",
+     "duree": 8.1,
+     "ecrit": "Someone has been talking for ten minutes. (Thanks, I'd like to bring in some other voices. / Stop talking.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Thanks, I'd like to bring in some other voices”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "Someone has been talking for ten minutes. (Thanks, I'd like to bring in some other voices. / Stop talking.)",
+    "reponse": "Thanks, I'd like to bring in some other voices.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An off-topic question (Let's park that. Or That's stupid.)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "An off-topic question (Let's park that. / That's stupid.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Let's park that”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "An off-topic question (Let's park that. / That's stupid.)",
+    "reponse": "Let's park that.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Silence after your question (wait five seconds or answer it yourself)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "Silence after your question (wait five seconds / answer it yourself)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “wait five seconds”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Silence after your question (wait five seconds / answer it yourself)",
+    "reponse": "wait five seconds",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Run a workshop, never animate.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "What, with whom, how long, to produce what.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check with a real question.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Five seconds of silence gets people talking.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Run a workshop, never animate.",
+     "What, with whom, how long, to produce what.",
+     "Check with a real question.",
+     "Five seconds of silence gets people talking."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-256/"
+}

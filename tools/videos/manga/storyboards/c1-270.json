@@ -1,0 +1,1263 @@
+{
+ "id": "c1-270",
+ "niveau": "C1",
+ "numero": 270,
+ "titre": "Vocabulary: actuarial science and risk",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 548.0,
+ "personnages_secondaires": {
+  "Mr Pemberton": "chauffeur-taxi-pied",
+  "Isaure": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Brussels, Isaure, an actuary, is explaining a result to Mr Pemberton, a sales director.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The prime of my insurance went up.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Vocabulary: actuarial science and risk.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: My insurance premium went up.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Vocabulary: actuarial science and risk",
+    "niveau": "C1",
+    "numero": 270
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The policyholder pays a premium; if a loss occurs, they make a claim and the insurer compensates them.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Expected loss means frequency × average cost; premium means expected loss plus expenses plus margin.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Look at the board. expected loss = frequency × average cost; premium = expected loss + expenses + margin."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "expected loss = frequency × average cost; premium = expected loss + expenses + margin",
+    "titre": "Insurance",
+    "aide_fr": "L'assurance"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An insurance contract. The person who holds the contract. The price paid for cover. A request for payment after a loss. The protection provided.",
+     "pose": "montre",
+     "duree": 10.3,
+     "ecrit": "an insurance contract. the person who holds the contract. the price paid for cover. a request for payment after a loss. the protection provided."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Term",
+     "Meaning"
+    ],
+    "lignes": [
+     [
+      "a policy",
+      "an insurance contract"
+     ],
+     [
+      "a policyholder",
+      "the person who holds the contract"
+     ],
+     [
+      "a premium",
+      "the price paid for cover"
+     ],
+     [
+      "a claim",
+      "a request for payment after a loss"
+     ],
+     [
+      "cover (UK), coverage (US)",
+      "the protection provided"
+     ],
+     [
+      "an excess (UK), a deductible (US)",
+      "the part you pay yourself"
+     ],
+     [
+      "to underwrite",
+      "to assess and accept a risk"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Frequency says how often, severity says how much it costs. Expected loss multiplies the two.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Measuring risk",
+    "tableau": {
+     "entetes": [
+      "Term",
+      "Meaning",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "frequency",
+       "how often",
+       "5 claims per 100 policies a year"
+      ],
+      [
+       "severity",
+       "average cost of a claim",
+       "€2,000 per claim"
+      ],
+      [
+       "expected loss",
+       "frequency × severity",
+       "0.05 × 2,000 = €100 per policy"
+      ],
+      [
+       "volatility",
+       "how much results vary",
+       "results vary widely"
+      ],
+      [
+       "tail risk",
+       "rare, extreme risk",
+       "a once-in-a-century storm"
+      ],
+      [
+       "to pool risks",
+       "share risks across many people",
+       "thousands of policyholders"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Likely, unlikely, probability, odds, chance: from everyday to technical. Always state the time period.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Expressing uncertainty",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "There's a one in fifty chance of flooding each year.",
+       "2% a year"
+      ],
+      [
+       "a 95% confidence interval",
+       "a range used to express uncertainty"
+      ],
+      [
+       "the probability of default",
+       "the chance that a borrower will not repay"
+      ],
+      [
+       "in the worst-case scenario",
+       "if everything goes badly"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An actuary estimates today the cost of future payments that are uncertain and sometimes far away.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Models and reserves",
+    "tableau": {
+     "entetes": [
+      "Term",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "an actuary",
+       "a specialist in measuring financial risk"
+      ],
+      [
+       "an assumption",
+       "something the model takes as given"
+      ],
+      [
+       "a reserve",
+       "money set aside for future claims"
+      ],
+      [
+       "liabilities",
+       "what a company owes"
+      ],
+      [
+       "to discount",
+       "to convert future money into today's value"
+      ],
+      [
+       "a mortality table",
+       "death rates by age"
+      ],
+      [
+       "solvency",
+       "the ability to meet commitments"
+      ],
+      [
+       "a stress test",
+       "a check under extreme conditions"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Replace the term with an image, then give the term. State the model's limits.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Explaining simply",
+    "tableau": {
+     "entetes": [
+      "Technical",
+      "Plain"
+     ],
+     "lignes": [
+      [
+       "We increased the reserves.",
+       "We've put more money aside for claims we expect to pay."
+      ],
+      [
+       "The portfolio is exposed to tail risk.",
+       "A very rare event could cost us a great deal."
+      ],
+      [
+       "The assumption is conservative.",
+       "We've chosen to be on the safe side."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She made a claim after the flood.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make a claim or file a claim.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "make a claim or file a claim."
+    }
+   ],
+   "ecran": {
+    "phrase": "She made a claim after the flood.",
+    "note": "make a claim or file a claim."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The policy covers fire and theft, with a €300 excess.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Excess (UK) means deductible (US).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "excess (UK) = deductible (US)."
+    }
+   ],
+   "ecran": {
+    "phrase": "The policy covers fire and theft, with a €300 excess.",
+    "note": "excess (UK) = deductible (US)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The expected loss is €100 per policy.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "5% × €2,000.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The expected loss is €100 per policy.",
+    "note": "5% × €2,000."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Insurance works by pooling risks.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By plus -ing.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "by + -ing."
+    }
+   ],
+   "ecran": {
+    "phrase": "Insurance works by pooling risks.",
+    "note": "by + -ing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There's a one in fifty chance of flooding each year.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "One in fifty means 2%.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "one in fifty = 2%."
+    }
+   ],
+   "ecran": {
+    "phrase": "There's a one in fifty chance of flooding each year.",
+    "note": "one in fifty = 2%."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A one-in-a-hundred-year flood can happen two years running.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "It is a probability, not a timetable.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "A one-in-a-hundred-year flood can happen two years running.",
+    "note": "It is a probability, not a timetable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Actuary, actuarial.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "actuary /ˈæktʃuəri/, actuarial /ˌæktʃuˈeəriəl/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "actuary /ˈæktʃuəri/, actuarial /ˌæktʃuˈeəriəl/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Premium, liability.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "premium /ˈpriːmiəm/, liability /ˌlaɪəˈbɪləti/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "premium /ˈpriːmiəm/, liability /ˌlaɪəˈbɪləti/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Discount: noun; the verb is often ⟦dɪsˈkaʊnt⟧.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "discount: noun /ˈdɪskaʊnt/; the verb is often /dɪsˈkaʊnt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "discount: noun /ˈdɪskaʊnt/; the verb is often /dɪsˈkaʊnt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "0.05 is read nought point nought five (UK) or zero point zero five.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "0.05 is read nought point nought five (UK) or zero point zero five."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Premium. A monthly premium",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "premium. a monthly premium"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Premium means money paid for insurance.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "premium means money paid for insurance."
+    }
+   ],
+   "ecran": {
+    "mot": "premium",
+    "exemple": "a monthly premium",
+    "sens": "money paid for insurance"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Claim. File a claim",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "claim. file a claim"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Claim means a request for payment.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "claim means a request for payment."
+    }
+   ],
+   "ecran": {
+    "mot": "claim",
+    "exemple": "file a claim",
+    "sens": "a request for payment"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Policyholder. Loyal policyholders",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "policyholder. loyal policyholders"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Policyholder means a person with an insurance contract.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "policyholder means a person with an insurance contract."
+    }
+   ],
+   "ecran": {
+    "mot": "policyholder",
+    "exemple": "loyal policyholders",
+    "sens": "a person with an insurance contract"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Excess. A €200 excess",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "excess. a €200 excess"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Excess means the part of a loss you pay yourself (UK).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "excess means the part of a loss you pay yourself (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "excess",
+    "exemple": "a €200 excess",
+    "sens": "the part of a loss you pay yourself (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Severity. The severity of claims",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "severity. the severity of claims"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Severity means how serious or costly something is.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "severity means how serious or costly something is."
+    }
+   ],
+   "ecran": {
+    "mot": "severity",
+    "exemple": "the severity of claims",
+    "sens": "how serious or costly something is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Assumption. A cautious assumption",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "assumption. a cautious assumption"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Assumption means something accepted as true in a model.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "assumption means something accepted as true in a model."
+    }
+   ],
+   "ecran": {
+    "mot": "assumption",
+    "exemple": "a cautious assumption",
+    "sens": "something accepted as true in a model"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reserve. Increase the reserves",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "reserve. increase the reserves"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reserve means money kept for future payments.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "reserve means money kept for future payments."
+    }
+   ],
+   "ecran": {
+    "mot": "reserve",
+    "exemple": "increase the reserves",
+    "sens": "money kept for future payments"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Liability. Long-term liabilities",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "liability. long-term liabilities"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Liability means money that is owed.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "liability means money that is owed."
+    }
+   ],
+   "ecran": {
+    "mot": "liability",
+    "exemple": "long-term liabilities",
+    "sens": "money that is owed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Likelihood. The likelihood of a loss",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "likelihood. the likelihood of a loss"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Likelihood means how likely something is.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "likelihood means how likely something is."
+    }
+   ],
+   "ecran": {
+    "mot": "likelihood",
+    "exemple": "the likelihood of a loss",
+    "sens": "how likely something is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Solvency. Check solvency",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "solvency. check solvency"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Solvency means the ability to pay what is owed.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "solvency means the ability to pay what is owed."
+    }
+   ],
+   "ecran": {
+    "mot": "solvency",
+    "exemple": "check solvency",
+    "sens": "the ability to pay what is owed"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The prime of my insurance went up.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My insurance premium went up.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The price of insurance means premium.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "The price of insurance = premium."
+    }
+   ],
+   "ecran": {
+    "faux": "The prime of my insurance went up.",
+    "juste": "My insurance premium went up.",
+    "pourquoi": "The price of insurance = premium.",
+    "aide_fr": "Prime = premium."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The sinister was declared on Monday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The claim was made on Monday.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sinister means threatening!",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Sinister = threatening!"
+    }
+   ],
+   "ecran": {
+    "faux": "The sinister was declared on Monday.",
+    "juste": "The claim was made on Monday.",
+    "pourquoi": "Sinister = threatening!",
+    "aide_fr": "Sinister = inquiétant !"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The franchise is €300.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The excess is €300. Or The deductible is €300.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: The excess is €300. / The deductible is €300.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A franchise is a business licence.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The franchise is €300.",
+    "juste": "The excess is €300. / The deductible is €300.",
+    "pourquoi": "A franchise is a business licence.",
+    "aide_fr": "Franchise = réseau commercial."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We must actualise the payments.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We must discount the payments.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bring to present value means discount.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Bring to present value = discount."
+    }
+   ],
+   "ecran": {
+    "faux": "We must actualise the payments.",
+    "juste": "We must discount the payments.",
+    "pourquoi": "Bring to present value = discount.",
+    "aide_fr": "Actualiser (finance) = discount."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The provision for claims are high",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "the provision for claims are high"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the reserve for claims is high.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agreement, and the usual term is reserve.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "the provision for claims are high",
+    "juste": "the reserve for claims is high",
+    "pourquoi": "Agreement, and the usual term is reserve.",
+    "aide_fr": "Accord, et terme usuel : reserve."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Brussels, Isaure, an actuary, is explaining a result to Mr Pemberton, a sales director.",
+   "personnages": {
+    "Mr Pemberton": "chauffeur-taxi-pied",
+    "Isaure": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mr Pemberton",
+     "dit": "Why must premiums go up? We had fewer claims last year.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "He looks at frequency only."
+    },
+    {
+     "qui": "Isaure",
+     "dit": "Fewer, yes, but each one cost forty per cent more.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Severity."
+    },
+    {
+     "qui": "Mr Pemberton",
+     "dit": "So it's the average cost that worries you?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "He rephrases."
+    },
+    {
+     "qui": "Isaure",
+     "dit": "That, and the big storms. They're rare, but one could wipe out three years of profit.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Tail risk in plain words."
+    },
+    {
+     "qui": "Mr Pemberton",
+     "dit": "How sure are you?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "The hardest question."
+    },
+    {
+     "qui": "Isaure",
+     "dit": "The model depends on its assumptions. I've tested three scenarios; in two of them, we need the increase.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "Honest uncertainty."
+    },
+    {
+     "qui": "Mr Pemberton",
+     "dit": "And in the third?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A fair follow-up."
+    },
+    {
+     "qui": "Isaure",
+     "dit": "In the third, it never rains again.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Deadpan humour."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mr Pemberton": "chauffeur-taxi-pied",
+    "Isaure": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mr Pemberton",
+     "dit": "Why must premiums go up? We had fewer claims last year.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Isaure",
+     "dit": "Fewer, yes, but each one cost forty per cent more.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Mr Pemberton",
+     "dit": "So it's the average cost that worries you?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Isaure",
+     "dit": "That, and the big storms. They're rare, but one could wipe out three years of profit.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 7.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete: premium, claim, excess, policy, actuary.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete: premium, claim, excess, policy, actuary.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I pay a monthly … of €40.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “premium”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I pay a monthly ___ of €40.",
+    "reponse": "premium",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete: premium, claim, excess, policy, actuary.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After the accident, he made a ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “claim”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "After the accident, he made a ___.",
+    "reponse": "claim",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete: premium, claim, excess, policy, actuary.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Read your … carefully before you sign.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “policy”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Read your ___ carefully before you sign.",
+    "reponse": "policy",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the result in figures.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the result in figures.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "4 claims per 100 policies, €1,500 each: expected loss per policy means € …",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "4 claims per 100 policies, €1,500 each: expected loss per policy = € …",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “60”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "4 claims per 100 policies, €1,500 each: expected loss per policy = € ___",
+    "reponse": "60",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the result in figures.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A one in twenty chance means … %",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "a one in twenty chance = … %",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “5”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "a one in twenty chance = ___ %",
+    "reponse": "5",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the result in figures.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Frequency 0.1, severity €800: expected loss means € …",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "frequency 0.1, severity €800: expected loss = € …",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “80”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "frequency 0.1, severity €800: expected loss = € ___",
+    "reponse": "80",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Premium, claim, excess (UK) or deductible (US).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Expected loss means frequency × average cost.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Expected loss = frequency × average cost."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Discount means convert to today's value.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Discount = convert to today's value."
+    },
+    {
+     "qui": "marvette",
+     "dit": "One in fifty, never one on fifty.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Premium, claim, excess (UK) or deductible (US).",
+     "Expected loss = frequency × average cost.",
+     "Discount = convert to today's value.",
+     "One in fifty, never one on fifty."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-270/"
+}

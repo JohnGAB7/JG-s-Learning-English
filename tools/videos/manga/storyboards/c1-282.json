@@ -1,0 +1,1218 @@
+{
+ "id": "c1-282",
+ "niveau": "C1",
+ "numero": 282,
+ "titre": "Calls and video meetings",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 537.0,
+ "personnages_secondaires": {
+  "Ségolène": "infirmiere-pied",
+  "Femi": "serveur-cafe-pied",
+  "Aoife": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Online meeting between Tours, Lagos and Dublin, chaired by Ségolène.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Do you hear me?",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Calls and video meetings.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Can you hear me?",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Calls and video meetings",
+    "niveau": "C1",
+    "numero": 282
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Greet everyone, check the sound, state aim and length, ask before recording.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Sound checked, so aim plus length, so names plus turns, so written recap.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Look at the board. sound checked → aim + length → names + turns → written recap."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "sound checked → aim + length → names + turns → written recap",
+    "titre": "Getting started",
+    "aide_fr": "Démarrer"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Can everyone hear me all right? Let's give people another minute to join. We've got thirty minutes and two items. Is everyone happy for me to record this?",
+     "pose": "montre",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Aim",
+     "Phrase"
+    ],
+    "lignes": [
+     [
+      "check",
+      "Can everyone hear me all right?"
+     ],
+     [
+      "wait",
+      "Let's give people another minute to join."
+     ],
+     [
+      "frame",
+      "We've got thirty minutes and two items."
+     ],
+     [
+      "record",
+      "Is everyone happy for me to record this?"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Say what YOU can hear or see, not what the other person is doing wrong.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Technical trouble",
+    "tableau": {
+     "entetes": [
+      "Problem",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "mute",
+       "I think you're on mute."
+      ],
+      [
+       "broken sound",
+       "You're breaking up a bit."
+      ],
+      [
+       "frozen picture",
+       "Your screen has frozen."
+      ],
+      [
+       "echo",
+       "I'm getting an echo. Could everyone mute, please?"
+      ],
+      [
+       "cut off",
+       "Sorry, I got cut off. Where were we?"
+      ],
+      [
+       "sharing",
+       "Can you see my screen?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The delay makes people talk over each other. Signal with a short word, wait, then speak.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Taking the floor",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "come in",
+       "Could I just add something here?"
+      ],
+      [
+       "collision",
+       "Sorry, go ahead. – No, after you."
+      ],
+      [
+       "invite",
+       "Noor, you've been working on this. What do you think?"
+      ],
+      [
+       "use the chat",
+       "I'll put the link in the chat."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Describe what people see, pause for questions, guide the eye.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Presenting on screen",
+    "tableau": {
+     "entetes": [
+      "Aim",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "share",
+       "Let me share my screen."
+      ],
+      [
+       "guide",
+       "If you look at the column on the left…"
+      ],
+      [
+       "check",
+       "Any questions before I move on?"
+      ],
+      [
+       "stop",
+       "I'll stop sharing now."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recap who does what by when, send it in writing, say goodbye once.",
+     "pose": "explique",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Wrapping up",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "recap",
+       "So, to recap: Noor's sending the file by Tuesday."
+      ],
+      [
+       "outside the meeting",
+       "Let's take that offline."
+      ],
+      [
+       "end",
+       "I'll let you go. Thanks, everyone!"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let's give people another minute to join.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Join a call: no preposition.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "join a call: no preposition."
+    }
+   ],
+   "ecran": {
+    "phrase": "Let's give people another minute to join.",
+    "note": "join a call: no preposition."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Is everyone happy for me to record this?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Happy for someone to do something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "happy for someone to do something."
+    }
+   ],
+   "ecran": {
+    "phrase": "Is everyone happy for me to record this?",
+    "note": "happy for someone to do something."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You're breaking up a bit. Could you say that last part again?",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Break up means lose the signal in parts.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "break up = lose the signal in parts."
+    }
+   ],
+   "ecran": {
+    "phrase": "You're breaking up a bit. Could you say that last part again?",
+    "note": "break up = lose the signal in parts."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Sorry, I got cut off. Where were we?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A graceful return.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry, I got cut off. Where were we?",
+    "note": "A graceful return."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry, I didn't mean to talk over you. Go ahead.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Talk over someone means speak at the same time.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "talk over someone = speak at the same time."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry, I didn't mean to talk over you. Go ahead.",
+    "note": "talk over someone = speak at the same time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Noor, you've been working on this. What do you think?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Say the name first: people wake up.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Noor, you've been working on this. What do you think?",
+    "note": "Say the name first: people wake up."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Mute; echo; screen.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "mute /mjuːt/; echo /ˈekəʊ/; screen /skriːn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "mute /mjuːt/; echo /ˈekəʊ/; screen /skriːn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "On the phone, spell with words: B for Bravo, P for Papa.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: B for Bravo. P for Papa.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "On the phone, spell with words: B for Bravo, P for Papa."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Smile: people can hear it, even without a camera.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Smile: people can hear it, even without a camera."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On mute. You're on mute.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "on mute. You're on mute."
+    },
+    {
+     "qui": "marvette",
+     "dit": "On mute means with the microphone off.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "on mute means with the microphone off."
+    }
+   ],
+   "ecran": {
+    "mot": "on mute",
+    "exemple": "You're on mute.",
+    "sens": "with the microphone off"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Break up. You're breaking up.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "break up. You're breaking up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Break up means to be lost in parts (sound).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "break up means to be lost in parts (sound)."
+    }
+   ],
+   "ecran": {
+    "mot": "break up",
+    "exemple": "You're breaking up.",
+    "sens": "to be lost in parts (sound)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Freeze. The picture froze.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "freeze. The picture froze."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Freeze means to stop moving.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "freeze means to stop moving."
+    }
+   ],
+   "ecran": {
+    "mot": "freeze",
+    "exemple": "The picture froze.",
+    "sens": "to stop moving"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cut off. We got cut off.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cut off. We got cut off."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cut off means to disconnect.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "cut off means to disconnect."
+    }
+   ],
+   "ecran": {
+    "mot": "cut off",
+    "exemple": "We got cut off.",
+    "sens": "to disconnect"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Share your screen. Can you share your screen?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "share your screen. Can you share your screen?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Share your screen means to show your screen to others.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "share your screen means to show your screen to others."
+    }
+   ],
+   "ecran": {
+    "mot": "share your screen",
+    "exemple": "Can you share your screen?",
+    "sens": "to show your screen to others"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hold on. Hold on a second.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "hold on. Hold on a second."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hold on means to wait.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hold on means to wait."
+    }
+   ],
+   "ecran": {
+    "mot": "hold on",
+    "exemple": "Hold on a second.",
+    "sens": "to wait"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Talk over. Don't talk over her.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "talk over. Don't talk over her."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Talk over means to speak at the same time as.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "talk over means to speak at the same time as."
+    }
+   ],
+   "ecran": {
+    "mot": "talk over",
+    "exemple": "Don't talk over her.",
+    "sens": "to speak at the same time as"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take offline. Let's take this offline.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "take offline. Let's take this offline."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take offline means to discuss outside the meeting.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "take offline means to discuss outside the meeting."
+    }
+   ],
+   "ecran": {
+    "mot": "take offline",
+    "exemple": "Let's take this offline.",
+    "sens": "to discuss outside the meeting"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recap. A quick recap",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "recap. a quick recap"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recap means a short summary of main points.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "recap means a short summary of main points."
+    }
+   ],
+   "ecran": {
+    "mot": "recap",
+    "exemple": "a quick recap",
+    "sens": "a short summary of main points"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dial in. I'll dial in from the car.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "dial in. I'll dial in from the car."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dial in means to join by phone.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "dial in means to join by phone."
+    }
+   ],
+   "ecran": {
+    "mot": "dial in",
+    "exemple": "I'll dial in from the car.",
+    "sens": "to join by phone"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you hear me?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Can you hear me?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Can plus verbs of perception.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Can + verbs of perception."
+    }
+   ],
+   "ecran": {
+    "faux": "Do you hear me?",
+    "juste": "Can you hear me?",
+    "pourquoi": "Can + verbs of perception.",
+    "aide_fr": "Can + verbes de perception."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Your micro is cut.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You're on mute.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say mic, or on mute.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Your micro is cut.",
+    "juste": "You're on mute.",
+    "pourquoi": "Say mic, or on mute.",
+    "aide_fr": "Micro = microphone, mic."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I call you for to talk about…",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm calling about… or I'm calling to talk about….",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: I'm calling about… / I'm calling to talk about….",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present continuous; to alone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I call you for to talk about…",
+    "juste": "I'm calling about… / I'm calling to talk about…",
+    "pourquoi": "Present continuous; to alone.",
+    "aide_fr": "Présent continu ; to seul."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We were cut.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We got cut off.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get cut off.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "We were cut.",
+    "juste": "We got cut off.",
+    "pourquoi": "Get cut off.",
+    "aide_fr": "Get cut off."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Don't quit! (asking a caller to wait)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Hold on, please. Or Hold the line, please.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: Hold on, please. / Hold the line, please.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hold on.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "Don't quit! (asking a caller to wait)",
+    "juste": "Hold on, please. / Hold the line, please.",
+    "pourquoi": "Hold on.",
+    "aide_fr": "Hold on."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Online meeting between Tours, Lagos and Dublin, chaired by Ségolène.",
+   "personnages": {
+    "Ségolène": "infirmiere-pied",
+    "Femi": "serveur-cafe-pied",
+    "Aoife": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ségolène",
+     "dit": "Good morning! Can everyone hear me all right?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Sound check."
+    },
+    {
+     "qui": "Femi",
+     "dit": "Loud and clear. Your cat's on the keyboard, by the way.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "loud and clear = very well."
+    },
+    {
+     "qui": "Ségolène",
+     "dit": "He's taking the minutes. Aoife, are you with us?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Name first."
+    },
+    {
+     "qui": "Aoife",
+     "dit": "…",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "Lips moving, no sound."
+    },
+    {
+     "qui": "Ségolène",
+     "dit": "I think you're on mute, Aoife.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The sentence of the century."
+    },
+    {
+     "qui": "Aoife",
+     "dit": "Sorry! I said that the printer can deliver on the ninth, not the second.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Important news, nearly lost."
+    },
+    {
+     "qui": "Femi",
+     "dit": "That's tight. Could I just—",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "He starts to come in."
+    },
+    {
+     "qui": "Aoife",
+     "dit": "Sorry, Femi, go ahead.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Collision managed."
+    },
+    {
+     "qui": "Femi",
+     "dit": "Could we send half by plane?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A solution."
+    },
+    {
+     "qui": "Ségolène",
+     "dit": "Let's take the cost offline, you and I. So: Aoife confirms the ninth today, and Femi gets two quotes by Friday.",
+     "pose": "neutre",
+     "duree": 9.0,
+     "note": "Who, what, when."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ségolène": "infirmiere-pied",
+    "Femi": "serveur-cafe-pied",
+    "Aoife": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ségolène",
+     "dit": "Good morning! Can everyone hear me all right?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Femi",
+     "dit": "Loud and clear. Your cat's on the keyboard, by the way.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Ségolène",
+     "dit": "He's taking the minutes. Aoife, are you with us?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Aoife",
+     "dit": "…",
+     "pose": "neutre",
+     "duree": 0.4,
+     "pause": 1.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "You see lips moving but hear nothing. (I think you're on mute. Or You are silent.)",
+     "pose": "reflechi",
+     "duree": 6.9,
+     "ecrit": "You see lips moving but hear nothing. (I think you're on mute. / You are silent.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I think you're on mute”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "You see lips moving but hear nothing. (I think you're on mute. / You are silent.)",
+    "reponse": "I think you're on mute.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The sound comes and goes. (You're breaking up. Or You're breaking down.)",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "The sound comes and goes. (You're breaking up. / You're breaking down.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “You're breaking up”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The sound comes and goes. (You're breaking up. / You're breaking down.)",
+    "reponse": "You're breaking up.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You return after a disconnection. (Sorry, I got cut off. Or Sorry, I was cut in two.)",
+     "pose": "reflechi",
+     "duree": 7.3,
+     "ecrit": "You return after a disconnection. (Sorry, I got cut off. / Sorry, I was cut in two.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Sorry, I got cut off”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "You return after a disconnection. (Sorry, I got cut off. / Sorry, I was cut in two.)",
+    "reponse": "Sorry, I got cut off.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word only.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I'll put the link in the ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “chat”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'll put the link in the ___.",
+    "reponse": "chat",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Any questions before I move?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "Any questions before I move …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “on”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Any questions before I move ___?",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let's give Omar another minute to ….",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “join”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Let's give Omar another minute to ___.",
+    "reponse": "join",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say what you perceive: you're breaking up.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "The name first, then the question.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm calling about…; can you hear me?",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Share something with someone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Say what you perceive: you're breaking up.",
+     "The name first, then the question.",
+     "I'm calling about…; can you hear me?",
+     "Share something with someone."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-282/"
+}

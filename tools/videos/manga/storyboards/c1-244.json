@@ -1,0 +1,1295 @@
+{
+ "id": "c1-244",
+ "niveau": "C1",
+ "numero": 244,
+ "titre": "Commonly confused words",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 506.0,
+ "personnages_secondaires": {
+  "Joséphine": "responsable-pied",
+  "Malik": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Montreal, Joséphine and Malik are proofreading a museum brochure.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "This will effect our results.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Commonly confused words.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: This will affect our results.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Commonly confused words",
+    "niveau": "C1",
+    "numero": 244
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The type of word often settles the question: verb or noun?",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Noun or verb? Object or no object? Which precise meaning?, so choose, then reread.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Look at the board. noun or verb? object or no object? which precise meaning? → choose, then reread."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "noun or verb? object or no object? which precise meaning? → choose, then reread",
+    "titre": "Almost the same sound",
+    "aide_fr": "Presque le même son"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stress affects sleep. It has an effect on sleep. I advise you to wait. Thanks for the advice. The principal reason.",
+     "pose": "montre",
+     "duree": 9.0,
+     "ecrit": "Stress affects sleep. It has an effect on sleep. I advise you to wait. Thanks for the advice. the principal reason."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Meaning",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "affect (verb)",
+      "influence",
+      "Stress affects sleep."
+     ],
+     [
+      "effect (noun)",
+      "result",
+      "It has an effect on sleep."
+     ],
+     [
+      "advise (verb, /z/)",
+      "give advice",
+      "I advise you to wait."
+     ],
+     [
+      "advice (noun, /s/)",
+      "suggestions",
+      "Thanks for the advice."
+     ],
+     [
+      "principal",
+      "main; head of a school",
+      "the principal reason"
+     ],
+     [
+      "principle",
+      "basic rule",
+      "a matter of principle"
+     ],
+     [
+      "complement",
+      "go well with",
+      "Red wine complements cheese."
+     ],
+     [
+      "compliment",
+      "praise",
+      "He complimented the chef."
+     ],
+     [
+      "stationary",
+      "not moving",
+      "a stationary car"
+     ],
+     [
+      "stationery",
+      "paper, envelopes",
+      "envelopes and other stationery"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sometimes both forms exist with two meanings.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "-ic or -ical?",
+    "tableau": {
+     "entetes": [
+      "-ic",
+      "-ical"
+     ],
+     "lignes": [
+      [
+       "economic: about the economy",
+       "economical: using little money or fuel"
+      ],
+      [
+       "historic: important in history",
+       "historical: about the past"
+      ],
+      [
+       "classic: typical, excellent",
+       "classical: ancient Greece and Rome; classical music"
+      ],
+      [
+       "electric: powered by electricity",
+       "electrical: connected with electricity in general"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These nuances matter in a report or contract.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "Subtle but important",
+    "tableau": {
+     "entetes": [
+      "Pair",
+      "Difference"
+     ],
+     "lignes": [
+      [
+       "imply / infer",
+       "the speaker suggests / the listener concludes"
+      ],
+      [
+       "disinterested / uninterested",
+       "impartial / not interested"
+      ],
+      [
+       "continual / continuous",
+       "repeated / without a break"
+      ],
+      [
+       "ensure / insure / assure",
+       "make certain / protect by a policy / tell confidently"
+      ],
+      [
+       "discreet / discrete",
+       "careful, private / separate"
+      ],
+      [
+       "eminent / imminent",
+       "respected / about to happen"
+      ],
+      [
+       "alternate / alternative",
+       "every other / another option (UK)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One verb in each pair takes an object; the other does not.",
+     "pose": "explique",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Lie, lay, rise, raise",
+    "tableau": {
+     "entetes": [
+      "No object",
+      "With an object"
+     ],
+     "lignes": [
+      [
+       "lie – lay – lain (be flat)",
+       "lay – laid – laid (put down)"
+      ],
+      [
+       "rise – rose – risen (go up)",
+       "raise – raised – raised (lift, increase)"
+      ],
+      [
+       "arise – arose – arisen (occur)",
+       "arouse – aroused – aroused (awaken a feeling)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You know library and actually; here is the next generation, which traps French speakers in particular.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Advanced false friends",
+    "tableau": {
+     "entetes": [
+      "English",
+      "Meaning",
+      "Confused with"
+     ],
+     "lignes": [
+      [
+       "eventually",
+       "in the end",
+       "possibly"
+      ],
+      [
+       "pretend",
+       "act as if",
+       "claim"
+      ],
+      [
+       "sensible",
+       "reasonable",
+       "sensitive"
+      ],
+      [
+       "comprehensive",
+       "complete",
+       "understanding"
+      ],
+      [
+       "deception",
+       "trickery",
+       "disappointment"
+      ],
+      [
+       "evidence",
+       "proof",
+       "obvious fact"
+      ],
+      [
+       "fastidious",
+       "very careful about details",
+       "tedious"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The strike affected thousands of travellers.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Affect means verb.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "affect = verb."
+    }
+   ],
+   "ecran": {
+    "phrase": "The strike affected thousands of travellers.",
+    "note": "affect = verb."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The new rule has had little effect.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Effect means noun.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "effect = noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "The new rule has had little effect.",
+    "note": "effect = noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was a historic victory.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "It will be remembered.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It was a historic victory.",
+    "note": "It will be remembered."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This is a historical novel.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Set in the past.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "This is a historical novel.",
+    "note": "Set in the past."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A small car is more economical.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "It uses less fuel.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "A small car is more economical.",
+    "note": "It uses less fuel."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Are you implying that I made it up?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Imply: the speaker.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "imply: the speaker."
+    }
+   ],
+   "ecran": {
+    "phrase": "Are you implying that I made it up?",
+    "note": "imply: the speaker."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Advice, advise: s for the noun, z for the verb.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "advice /ədˈvaɪs/, advise /ədˈvaɪz/: /s/ for the noun, /z/ for the verb."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: For the noun. For the verb.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "advice /ədˈvaɪs/, advise /ədˈvaɪz/: /s/ for the noun, /z/ for the verb."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Affect and effect almost merge in speech.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "affect /əˈfekt/ and effect /ɪˈfekt/ almost merge in speech."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "affect /əˈfekt/ and effect /ɪˈfekt/ almost merge in speech."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Infer, imply: stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "infer /ɪnˈfɜː/, imply /ɪmˈplaɪ/: stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "infer /ɪnˈfɜː/, imply /ɪmˈplaɪ/: stress on the second syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Principal and principle sound alike, as do complement and compliment: only the spelling differs.",
+     "pose": "ecoute",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Principal and principle sound alike, as do complement and compliment: only the spelling differs."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Affect. It affects everyone.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "affect. It affects everyone."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Affect means to have an influence on.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "affect means to have an influence on."
+    }
+   ],
+   "ecran": {
+    "mot": "affect",
+    "exemple": "It affects everyone.",
+    "sens": "to have an influence on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Effect. Side effects",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "effect. side effects"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Effect means a result.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "effect means a result."
+    }
+   ],
+   "ecran": {
+    "mot": "effect",
+    "exemple": "side effects",
+    "sens": "a result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Principle. In principle",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "principle. in principle"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Principle means a basic rule or belief.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "principle means a basic rule or belief."
+    }
+   ],
+   "ecran": {
+    "mot": "principle",
+    "exemple": "in principle",
+    "sens": "a basic rule or belief"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Imply. He implied that I was late.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "imply. He implied that I was late."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Imply means to suggest indirectly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "imply means to suggest indirectly."
+    }
+   ],
+   "ecran": {
+    "mot": "imply",
+    "exemple": "He implied that I was late.",
+    "sens": "to suggest indirectly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Infer. We can infer the cause.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "infer. We can infer the cause."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Infer means to conclude from evidence.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "infer means to conclude from evidence."
+    }
+   ],
+   "ecran": {
+    "mot": "infer",
+    "exemple": "We can infer the cause.",
+    "sens": "to conclude from evidence"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ensure. Ensure quality",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "ensure. ensure quality"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ensure means to make certain.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "ensure means to make certain."
+    }
+   ],
+   "ecran": {
+    "mot": "ensure",
+    "exemple": "ensure quality",
+    "sens": "to make certain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Economical. An economical heater",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "economical. an economical heater"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Economical means using little money or fuel.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "economical means using little money or fuel."
+    }
+   ],
+   "ecran": {
+    "mot": "economical",
+    "exemple": "an economical heater",
+    "sens": "using little money or fuel"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Historic. A historic moment",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "historic. a historic moment"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Historic means very important in history.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "historic means very important in history."
+    }
+   ],
+   "ecran": {
+    "mot": "historic",
+    "exemple": "a historic moment",
+    "sens": "very important in history"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Arise. If problems arise",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "arise. if problems arise"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Arise means to begin to exist.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "arise means to begin to exist."
+    }
+   ],
+   "ecran": {
+    "mot": "arise",
+    "exemple": "if problems arise",
+    "sens": "to begin to exist"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Comprehensive. A comprehensive guide",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "comprehensive. a comprehensive guide"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Comprehensive means including everything.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "comprehensive means including everything."
+    }
+   ],
+   "ecran": {
+    "mot": "comprehensive",
+    "exemple": "a comprehensive guide",
+    "sens": "including everything"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This will effect our results.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This will affect our results.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb means affect.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Verb = affect."
+    }
+   ],
+   "ecran": {
+    "faux": "This will effect our results.",
+    "juste": "This will affect our results.",
+    "pourquoi": "Verb = affect.",
+    "aide_fr": "Verbe = affect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She gave me a good advise.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She gave me good advice.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uncountable noun with c.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "She gave me a good advise.",
+    "juste": "She gave me good advice.",
+    "pourquoi": "Uncountable noun with c.",
+    "aide_fr": "Nom indénombrable avec c."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's a question of principal.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's a question of principle.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rule means principle.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Rule = principle."
+    }
+   ],
+   "ecran": {
+    "faux": "It's a question of principal.",
+    "juste": "It's a question of principle.",
+    "pourquoi": "Rule = principle.",
+    "aide_fr": "Principe = principle."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What are you inferring? I'm not a liar!",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What are you implying? I'm not a liar!",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The speaker implies.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "What are you inferring? I'm not a liar!",
+    "juste": "What are you implying? I'm not a liar!",
+    "pourquoi": "The speaker implies.",
+    "aide_fr": "Celui qui parle : imply."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The economical crisis lasted years.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The economic crisis lasted years.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "About the economy: economic.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The economical crisis lasted years.",
+    "juste": "The economic crisis lasted years.",
+    "pourquoi": "About the economy: economic.",
+    "aide_fr": "Lié à l'économie : economic."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Montreal, Joséphine and Malik are proofreading a museum brochure.",
+   "personnages": {
+    "Joséphine": "responsable-pied",
+    "Malik": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Joséphine",
+     "dit": "“A historical victory for our city”: is that right?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "historic or historical?"
+    },
+    {
+     "qui": "Malik",
+     "dit": "Historic. It made history. The costumes are historical.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A clear contrast."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "OK. And “the gift shop sells stationary”.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "One letter off."
+    },
+    {
+     "qui": "Malik",
+     "dit": "Unless it sells things that don't move, it's stationery with an e.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "E for envelope."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Nice trick! E for envelope.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A memory aid."
+    },
+    {
+     "qui": "Malik",
+     "dit": "And here: “The rain effected attendance.”",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Verb needed."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "Affected. A for action, a verb.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Another memory aid."
+    },
+    {
+     "qui": "Malik",
+     "dit": "The spellchecker didn't complain once.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Both words exist."
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "That's why they still need us.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A human reader wins."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Joséphine": "responsable-pied",
+    "Malik": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "“A historical victory for our city”: is that right?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Malik",
+     "dit": "Historic. It made history. The costumes are historical.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Joséphine",
+     "dit": "OK. And “the gift shop sells stationary”.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Malik",
+     "dit": "Unless it sells things that don't move, it's stationery with an e.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "How will the changes (affect or effect) you?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "How will the changes (affect / effect) you?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “affect”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How will the changes (affect / effect) you?",
+    "reponse": "affect",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was the (principal or principle) cause of the fire.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "It was the (principal / principle) cause of the fire.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “principal”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It was the (principal / principle) cause of the fire.",
+    "reponse": "principal",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The speaker (implied or inferred) that jobs would go.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "The speaker (implied / inferred) that jobs would go.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “implied”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The speaker (implied / inferred) that jobs would go.",
+    "reponse": "implied",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Econom… growth",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "econom… growth",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “economic or ic”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “economic / ic”."
+    }
+   ],
+   "ecran": {
+    "question": "econom___ growth",
+    "reponse": "economic / ic",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An econom… way to travel (cheap)",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "an econom… way to travel (cheap)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “economical or ical”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “economical / ical”."
+    }
+   ],
+   "ecran": {
+    "question": "an econom___ way to travel (cheap)",
+    "reponse": "economical / ical",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A histor… agreement that changed Europe",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "a histor… agreement that changed Europe",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “historic or ic”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “historic / ic”."
+    }
+   ],
+   "ecran": {
+    "question": "a histor___ agreement that changed Europe",
+    "reponse": "historic / ic",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Affect means verb; effect means noun.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Affect = verb; effect = noun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The speaker implies; the listener infers.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Economic (economy), economical (cheap to use).",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lay and raise take an object; lie and rise do not.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Affect = verb; effect = noun.",
+     "The speaker implies; the listener infers.",
+     "Economic (economy), economical (cheap to use).",
+     "Lay and raise take an object; lie and rise do not."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-244/"
+}

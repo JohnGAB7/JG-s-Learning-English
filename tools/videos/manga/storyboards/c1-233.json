@@ -1,0 +1,1264 @@
+{
+ "id": "c1-233",
+ "niveau": "C1",
+ "numero": 233,
+ "titre": "The subjunctive (I suggest he be…)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 784.0,
+ "personnages_secondaires": {
+  "Grace": "infirmiere-pied",
+  "Paul": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Ottawa, two board members draft the recommendations of an annual report.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I suggest him to call the bank.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The subjunctive (I suggest he be…).",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I suggest (that) he call or should call the bank. Or I suggest calling the bank.",
+     "pose": "pouce",
+     "duree": 11.6,
+     "ecrit": "By the end of this video, you can say it right: I suggest (that) he call / should call the bank. / I suggest calling the bank."
+    }
+   ],
+   "ecran": {
+    "titre": "The subjunctive (I suggest he be…)",
+    "niveau": "C1",
+    "numero": 233
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The English present subjunctive is simply the base form of the verb (the infinitive without to), for every person. So you only notice it in the third person singular (he sign, not he signs) and with be (I be, he be, they be).",
+     "pose": "presente",
+     "duree": 18.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Verb or adjective or noun of demand or necessity plus that plus subject plus BASE FORM (be, sign, not leave), whatever the tense of the main clause.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. Verb / adjective / noun of demand or necessity + that + subject + BASE FORM (be, sign, not leave), whatever the tense of the main clause."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Verb / adjective / noun of demand or necessity + that + subject + BASE FORM (be, sign, not leave), whatever the tense of the main clause",
+    "titre": "The form: the base verb, with no -s",
+    "aide_fr": "La forme : la base verbale, sans -s"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We ask that each member sign the register. They recommend that she be appointed. The judge ordered that he not attend the hearing. The board requires that the budget be approved by March.",
+     "pose": "montre",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Indicative",
+     "Subjunctive",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "he signs",
+      "he sign",
+      "We ask that each member sign the register."
+     ],
+     [
+      "she is",
+      "she be",
+      "They recommend that she be appointed."
+     ],
+     [
+      "he doesn't attend",
+      "he not attend",
+      "The judge ordered that he not attend the hearing."
+     ],
+     [
+      "it is approved",
+      "it be approved",
+      "The board requires that the budget be approved by March."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The mandative subjunctive appears in a that-clause expressing a demand, a recommendation or a necessity. “That” can be left out in speech, but it is almost always present in formal writing.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "After which words?",
+    "tableau": {
+     "entetes": [
+      "Category",
+      "Trigger words",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "Verbs",
+       "suggest, recommend, propose, insist, demand, request, require, ask, urge, advise",
+       "I propose that the meeting be postponed."
+      ],
+      [
+       "Adjectives",
+       "essential, vital, crucial, important, necessary, imperative, advisable",
+       "It is imperative that she arrive on time."
+      ],
+      [
+       "Nouns",
+       "suggestion, recommendation, proposal, requirement, demand, insistence",
+       "His suggestion that we hire more staff was rejected."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In British English, the subjunctive is often replaced by “should plus base form”: “They recommended that she should be promoted.” It is slightly less formal, but perfectly correct.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "In British English, the subjunctive is often replaced by “should + base form”: “They recommended that she should be promoted.” It is slightly less formal, but perfectly correct."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In everyday British English you also hear the indicative: “I suggest he calls them tomorrow.” This is accepted in speech and informal writing, less so in legal or academic texts.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "The alternatives: should and the indicative",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Register / variety",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "Subjunctive",
+       "formal (everywhere), everyday (US)",
+       "I suggest that he call them."
+      ],
+      [
+       "should + base",
+       "formal or neutral (mainly BrE)",
+       "I suggest that he should call them."
+      ],
+      [
+       "Indicative",
+       "informal (mainly BrE)",
+       "I suggest he calls them."
+      ],
+      [
+       "-ing",
+       "neutral, no specific subject",
+       "I suggest calling them."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Insist” and “suggest” have two meanings. With a subjunctive (or should), they express a demand; with an ordinary indicative tense, they report a claim.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "“She insisted that he leave” means she demanded that he go. “She insisted that he left” means she firmly claimed that he had gone. Similarly: “The report suggests that the policy be changed” (recommends) or “The report suggests that the policy has failed” (indicates).",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "“She insisted that he leave” = she demanded that he go. “She insisted that he left” = she firmly claimed that he had gone. Similarly: “The report suggests that the policy be changed” (recommends) / “The report suggests that the policy has failed” (indicates)."
+    }
+   ],
+   "ecran": {
+    "titre": "Watch the double meaning: insist, suggest",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A few expressions keep an old subjunctive; they are fixed and formal: “Be that as it may” (nevertheless), “If need be” (if necessary), “Come what may” (whatever happens), “Suffice it to say” (it is enough to say), “So be it”, “God save the King”, “Long live…”, “Heaven forbid”.",
+     "pose": "explique",
+     "duree": 20.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "The past subjunctive “were” (If I were you, I wish it were, as if he were) belongs to unreal meaning (lessons 159 and 160). In spoken British English “was” is common (If I was you), but “were” is still recommended in writing and expected in “If I were you” in careful English.",
+     "pose": "explique",
+     "duree": 22.3
+    }
+   ],
+   "ecran": {
+    "titre": "Fixed subjunctives and “were”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many languages use a subjunctive after “want that”, “it is necessary that”, “although”, “before”, “so that”… English does not: it uses other structures, usually an infinitive or the indicative.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The English subjunctive is therefore much rarer: keep it for formal demands and necessities (suggest, require, essential…).",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Where English has no subjunctive",
+    "tableau": {
+     "entetes": [
+      "Meaning",
+      "Wrong or heavy",
+      "Correct English"
+     ],
+     "lignes": [
+      [
+       "wish for someone to come",
+       "I want that you come.",
+       "I want you to come."
+      ],
+      [
+       "obligation",
+       "It's necessary that you leave. (heavy)",
+       "You have to leave. / You need to leave."
+      ],
+      [
+       "concession",
+       "Although he be rich…",
+       "Although he is rich…"
+      ],
+      [
+       "time",
+       "Before he leave…",
+       "Before he leaves…"
+      ],
+      [
+       "doubt",
+       "I doubt that he come.",
+       "I doubt (that) he will come."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The doctor recommended that he take a week off.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Take” with no -s: subjunctive.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "“take” with no -s: subjunctive."
+    }
+   ],
+   "ecran": {
+    "phrase": "The doctor recommended that he take a week off.",
+    "note": "“take” with no -s: subjunctive."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It is vital that the data not be shared with third parties.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Negative: not plus be, no do.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Negative: not + be, no do."
+    }
+   ],
+   "ecran": {
+    "phrase": "It is vital that the data not be shared with third parties.",
+    "note": "Negative: not + be, no do."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The union demands that the decision be reversed.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb of demand plus be plus past participle.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Verb of demand + be + past participle."
+    }
+   ],
+   "ecran": {
+    "phrase": "The union demands that the decision be reversed.",
+    "note": "Verb of demand + be + past participle."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It is essential that every passenger have a valid ticket.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Have” with no -s after essential.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“have” with no -s after essential."
+    }
+   ],
+   "ecran": {
+    "phrase": "It is essential that every passenger have a valid ticket.",
+    "note": "“have” with no -s after essential."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The manager insisted that the invoice be paid immediately.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A demand: subjunctive.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "The manager insisted that the invoice be paid immediately.",
+    "note": "A demand: subjunctive."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The manager insisted that the invoice had been paid.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A claim: indicative (past perfect).",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The manager insisted that the invoice had been paid.",
+    "note": "A claim: indicative (past perfect)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The third person with no -s must be heard clearly: “that he take” ⟦teɪk⟧, not “takes”; pronounce the end of the verb carefully so it does not sound like a mistake.",
+     "pose": "ecoute",
+     "duree": 13.7,
+     "ecrit": "The third person with no -s must be heard clearly: “that he take” /teɪk/, not “takes” /teɪks/; pronounce the end of the verb carefully so it does not sound like a mistake."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: That he take. Takes.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The third person with no -s must be heard clearly: “that he take” /teɪk/, not “takes” /teɪks/; pronounce the end of the verb carefully so it does not sound like a mistake."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “that she be promoted”, “be” is unstressed; the stress falls on “promoted”.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "In “that she be promoted”, “be” is unstressed /bi/; the stress falls on “promoted”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: That she be promoted. Be. Promoted.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “that she be promoted”, “be” is unstressed /bi/; the stress falls on “promoted”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Insist” and “require” are stressed on the second syllable.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "“insist” /ɪnˈsɪst/ and “require” /rɪˈkwaɪə/ are stressed on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Insist. Require.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“insist” /ɪnˈsɪst/ and “require” /rɪˈkwaɪə/ are stressed on the second syllable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Imperative” is stressed on the second syllable.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“imperative” /ɪmˈperətɪv/ is stressed on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Imperative.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“imperative” /ɪmˈperətɪv/ is stressed on the second syllable."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Subjunctive. The subjunctive is common in American English.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "subjunctive. The subjunctive is common in American English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subjunctive means a verb form for demands, wishes and unreal ideas.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "subjunctive means a verb form for demands, wishes and unreal ideas."
+    }
+   ],
+   "ecran": {
+    "mot": "subjunctive",
+    "exemple": "The subjunctive is common in American English.",
+    "sens": "a verb form for demands, wishes and unreal ideas"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recommend. We recommend that he apply early.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "recommend. We recommend that he apply early."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend means advise that something should be done.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "recommend means advise that something should be done."
+    }
+   ],
+   "ecran": {
+    "mot": "recommend",
+    "exemple": "We recommend that he apply early.",
+    "sens": "advise that something should be done"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Insist. She insisted that we stay for dinner.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "insist. She insisted that we stay for dinner."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Insist means demand firmly; or claim firmly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "insist means demand firmly; or claim firmly."
+    }
+   ],
+   "ecran": {
+    "mot": "insist",
+    "exemple": "She insisted that we stay for dinner.",
+    "sens": "demand firmly; or claim firmly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Require. The law requires that each driver be insured.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "require. The law requires that each driver be insured."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Require means make something necessary.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "require means make something necessary."
+    }
+   ],
+   "ecran": {
+    "mot": "require",
+    "exemple": "The law requires that each driver be insured.",
+    "sens": "make something necessary"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Imperative. It is imperative that we act now.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "imperative. It is imperative that we act now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Imperative means extremely important and urgent.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "imperative means extremely important and urgent."
+    }
+   ],
+   "ecran": {
+    "mot": "imperative",
+    "exemple": "It is imperative that we act now.",
+    "sens": "extremely important and urgent"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Urge. Experts urge that the plan be revised.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "urge. Experts urge that the plan be revised."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Urge means strongly advise.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "urge means strongly advise."
+    }
+   ],
+   "ecran": {
+    "mot": "urge",
+    "exemple": "Experts urge that the plan be revised.",
+    "sens": "strongly advise"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Advisable. It is advisable that you book in advance.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "advisable. It is advisable that you book in advance."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Advisable means sensible, recommended.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "advisable means sensible, recommended."
+    }
+   ],
+   "ecran": {
+    "mot": "advisable",
+    "exemple": "It is advisable that you book in advance.",
+    "sens": "sensible, recommended"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Requirement. It's a requirement that all staff be trained.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "requirement. It's a requirement that all staff be trained."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Requirement means something that must be done.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "requirement means something that must be done."
+    }
+   ],
+   "ecran": {
+    "mot": "requirement",
+    "exemple": "It's a requirement that all staff be trained.",
+    "sens": "something that must be done"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If need be. We can work late if need be.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "if need be. We can work late if need be."
+    },
+    {
+     "qui": "marvette",
+     "dit": "If need be means if necessary.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "if need be means if necessary."
+    }
+   ],
+   "ecran": {
+    "mot": "if need be",
+    "exemple": "We can work late if need be.",
+    "sens": "if necessary"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be that as it may. Be that as it may, we must decide today.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "be that as it may. Be that as it may, we must decide today."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be that as it may means even so; nevertheless.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "be that as it may means even so; nevertheless."
+    }
+   ],
+   "ecran": {
+    "mot": "be that as it may",
+    "exemple": "Be that as it may, we must decide today.",
+    "sens": "even so; nevertheless"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I suggest him to call the bank.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I suggest (that) he call or should call the bank. Or I suggest calling the bank.",
+     "pose": "montre",
+     "duree": 7.7,
+     "ecrit": "Oops! Say: I suggest (that) he call / should call the bank. / I suggest calling the bank.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Suggest” is not followed by object plus to.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“Suggest” is not followed by object + to."
+    }
+   ],
+   "ecran": {
+    "faux": "I suggest him to call the bank.",
+    "juste": "I suggest (that) he call / should call the bank. / I suggest calling the bank.",
+    "pourquoi": "“Suggest” is not followed by object + to.",
+    "aide_fr": "« Suggest » ne se construit pas avec objet + to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The doctor recommended that she doesn't drive.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The doctor recommended that she not drive or should not drive.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: The doctor recommended that she not drive / should not drive.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Subjunctive negative: not plus base form, no do.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Subjunctive negative: not + base form, no do."
+    }
+   ],
+   "ecran": {
+    "faux": "The doctor recommended that she doesn't drive.",
+    "juste": "The doctor recommended that she not drive / should not drive.",
+    "pourquoi": "Subjunctive negative: not + base form, no do.",
+    "aide_fr": "Négation du subjonctif : not + base, sans do."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It is essential that every student signs. (legal text)",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It is essential that every student sign.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In formal register, use the subjunctive (or should sign).",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "It is essential that every student signs. (legal text)",
+    "juste": "It is essential that every student sign.",
+    "pourquoi": "In formal register, use the subjunctive (or should sign).",
+    "aide_fr": "Dans un registre formel, subjonctif (ou should sign)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want that you come with me.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want you to come with me.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Want” plus object plus to; never “want that”.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“Want” + object + to; never “want that”."
+    }
+   ],
+   "ecran": {
+    "faux": "I want that you come with me.",
+    "juste": "I want you to come with me.",
+    "pourquoi": "“Want” + object + to; never “want that”.",
+    "aide_fr": "« Want » + objet + to : jamais want that."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Although he be tired, he works.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Although he is tired, he works.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No subjunctive after although.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Although he be tired, he works.",
+    "juste": "Although he is tired, he works.",
+    "pourquoi": "No subjunctive after although.",
+    "aide_fr": "Pas de subjonctif après although."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Ottawa, two board members draft the recommendations of an annual report.",
+   "personnages": {
+    "Grace": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Grace",
+     "dit": "For point one, I'd write: “The board recommends that the director's contract be renewed.”",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Recommend + passive subjunctive."
+    },
+    {
+     "qui": "Paul",
+     "dit": "Agreed. And for the audit, “It is essential that all accounts be checked by an external firm.”",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "Essential + subjunctive."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Should we say “should be checked”? It sounds less American.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "The British alternative."
+    },
+    {
+     "qui": "Paul",
+     "dit": "Both are fine, but let's be consistent. The rest of the report uses the subjunctive.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Consistency matters."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Fine. Then point three: “We request that each member not discuss the results before publication.”",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Negative subjunctive: not + base."
+    },
+    {
+     "qui": "Paul",
+     "dit": "Good. Some members insisted that the results had leaked last year, by the way.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "“Insisted” = claimed: indicative."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Be that as it may, the rule is clear. If need be, we'll add a confidentiality clause.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "Two fixed subjunctives."
+    },
+    {
+     "qui": "Paul",
+     "dit": "Perfect. I'll propose that the clause be voted on in January.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Propose + passive subjunctive."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Grace": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Grace",
+     "dit": "For point one, I'd write: “The board recommends that the director's contract be renewed.”",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Paul",
+     "dit": "Agreed. And for the audit, “It is essential that all accounts be checked by an external firm.”",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    },
+    {
+     "qui": "Grace",
+     "dit": "Should we say “should be checked”? It sounds less American.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Paul",
+     "dit": "Both are fine, but let's be consistent. The rest of the report uses the subjunctive.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say whether the verb in brackets is subjunctive or indicative.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say whether the verb in brackets is subjunctive or indicative.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "They demanded that he resign.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "They demanded that he [resign].",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “subjunctive”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "They demanded that he [resign].",
+    "reponse": "subjunctive",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say whether the verb in brackets is subjunctive or indicative.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She insisted that he was innocent.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "She insisted that he [was] innocent.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “indicative”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "She insisted that he [was] innocent.",
+    "reponse": "indicative",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say whether the verb in brackets is subjunctive or indicative.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is vital that the patient rest.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "It is vital that the patient [rest].",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “subjunctive”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It is vital that the patient [rest].",
+    "reponse": "subjunctive",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the subjunctive.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in brackets into the subjunctive.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The committee recommends that she … (be) promoted.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “be”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The committee recommends that she ___ (be) promoted.",
+    "reponse": "be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the subjunctive.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is essential that each candidate … (bring) an ID card.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “bring”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It is essential that each candidate ___ (bring) an ID card.",
+    "reponse": "bring",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in brackets into the subjunctive.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We request that the payment … (not or be) delayed.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "We request that the payment … (not / be) delayed.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “not be”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "We request that the payment ___ (not / be) delayed.",
+    "reponse": "not be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Subjunctive means base form for every person (he be, she sign, they not leave), after a demand or a necessity.",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Subjunctive = base form for every person (he be, she sign, they not leave), after a demand or a necessity."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Triggers: suggest, recommend, insist, demand, require; essential, vital, imperative; suggestion, requirement…",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Alternatives: should plus base (formal or neutral BrE), indicative (informal BrE), -ing after suggest or recommend.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Alternatives: should + base (formal or neutral BrE), indicative (informal BrE), -ing after suggest / recommend."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No subjunctive after want, although, before: I want you to come; Although he is…; fixed expressions: if need be, be that as it may.",
+     "pose": "presente",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Subjunctive = base form for every person (he be, she sign, they not leave), after a demand or a necessity.",
+     "Triggers: suggest, recommend, insist, demand, require; essential, vital, imperative; suggestion, requirement…",
+     "Alternatives: should + base (formal or neutral BrE), indicative (informal BrE), -ing after suggest / recommend.",
+     "No subjunctive after want, although, before: I want you to come; Although he is…; fixed expressions: if need be, be that as it may."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-233/"
+}

@@ -1,0 +1,1199 @@
+{
+ "id": "c1-248",
+ "niveau": "C1",
+ "numero": 248,
+ "titre": "Paragraph structure",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 565.0,
+ "personnages_secondaires": {
+  "Edmée": "cliente-pied",
+  "Oliver": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a university writing centre in Quebec City, Edmée is meeting Oliver.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "In this paragraph, I will talk about pollution.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Paragraph structure.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Air pollution harms children more than adults.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Paragraph structure",
+    "niveau": "C1",
+    "numero": 248
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Point, Evidence, Explanation, Link. It is a net, not a prison. Explanation is the part most often forgotten.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Point, so Evidence, so Explanation, so Link (one idea only).",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "Look at the board. Point → Evidence → Explanation → Link (one idea only)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Point → Evidence → Explanation → Link (one idea only)",
+    "titre": "The PEEL model",
+    "aide_fr": "Le modèle PEEL"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "School gardens improve children's diets. In a survey of thirty schools, pupils who grew vegetables ate more of them at lunch. Growing food makes it familiar, and children seldom refuse what they know. A garden is therefore not a luxury but a form of health education.",
+     "pose": "montre",
+     "duree": 19.7
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Step",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Point",
+      "School gardens improve children's diets."
+     ],
+     [
+      "Evidence",
+      "In a survey of thirty schools, pupils who grew vegetables ate more of them at lunch."
+     ],
+     [
+      "Explanation",
+      "Growing food makes it familiar, and children seldom refuse what they know."
+     ],
+     [
+      "Link",
+      "A garden is therefore not a luxury but a form of health education."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It contains a topic and a controlling idea. Too broad, it does not guide; too narrow, it leaves nothing to develop.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "The topic sentence",
+    "tableau": {
+     "entetes": [
+      "Sentence",
+      "Verdict"
+     ],
+     "lignes": [
+      [
+       "Tourism is interesting.",
+       "too vague"
+      ],
+      [
+       "The hotel has 214 rooms.",
+       "a fact, nothing to develop"
+      ],
+      [
+       "Mass tourism has changed the island's economy in two ways.",
+       "precise, promising"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never leave a figure or quotation to speak for itself. Say what it shows, and how far.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Prove, then comment",
+    "tableau": {
+     "entetes": [
+      "Function",
+      "Phrases"
+     ],
+     "lignes": [
+      [
+       "introduce evidence",
+       "According to…; A recent survey found that…"
+      ],
+      [
+       "give an example",
+       "For instance,…; A case in point is…"
+      ],
+      [
+       "comment",
+       "This suggests that…; What this shows is…"
+      ],
+      [
+       "limit",
+       "This does not mean, however, that…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A sentence that does not serve the announced idea must go elsewhere, however lovely it is. To check: sum up your paragraph in six words; every sentence must relate to them.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Unity",
+    "tableau": {
+     "entetes": [
+      "Sign",
+      "Remedy"
+     ],
+     "lignes": [
+      [
+       "two ideas in one paragraph",
+       "split it"
+      ],
+      [
+       "a stray sentence",
+       "link it or cut it"
+      ],
+      [
+       "a one-sentence paragraph",
+       "develop or merge"
+      ],
+      [
+       "twenty lines",
+       "look for the hinge"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The first sentence can look back and forward at once: one half recalls, the other announces.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "From one paragraph to the next",
+    "tableau": {
+     "entetes": [
+      "Transition",
+      "Effect"
+     ],
+     "lignes": [
+      [
+       "If cost is the first obstacle, time is the second.",
+       "ordered addition"
+      ],
+      [
+       "These benefits, however, come at a price.",
+       "contrast"
+      ],
+      [
+       "The same pattern can be seen in rural areas.",
+       "comparison"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Growing food makes it familiar, and children seldom refuse what they know.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The explanation answers “why?”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Growing food makes it familiar, and children seldom refuse what they know.",
+    "note": "The explanation answers “why?”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "School gardens improve children's diets.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "The point: short, clear and debatable.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "School gardens improve children's diets.",
+    "note": "The point: short, clear and debatable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mass tourism has changed the island's economy in two ways.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Two ways” announces the plan.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "“two ways” announces the plan."
+    }
+   ],
+   "ecran": {
+    "phrase": "Mass tourism has changed the island's economy in two ways.",
+    "note": "“two ways” announces the plan."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Working from home is less solitary than it seems.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A claim that needs support.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Working from home is less solitary than it seems.",
+    "note": "A claim that needs support."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A case in point is the small town of Varde.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A case in point means a very good example.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "a case in point = a very good example."
+    }
+   ],
+   "ecran": {
+    "phrase": "A case in point is the small town of Varde.",
+    "note": "a case in point = a very good example."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This suggests that price matters less than habit.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Comment, with caution.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "This suggests that price matters less than habit.",
+    "note": "Comment, with caution."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Paragraph (UK), ⟦ˈpærəɡræf⟧ (US): stress at the start.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "paragraph /ˈpærəɡrɑːf/ (UK), /ˈpærəɡræf/ (US): stress at the start."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "paragraph /ˈpærəɡrɑːf/ (UK), /ˈpærəɡræf/ (US): stress at the start."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Evidence, explanation.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "evidence /ˈevɪdəns/, explanation /ˌekspləˈneɪʃn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "evidence /ˈevɪdəns/, explanation /ˌekspləˈneɪʃn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Read your paragraph aloud: if you run out of breath, cut.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Cut.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Read your paragraph aloud: if you run out of breath, cut."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Topic sentence. Begin with a topic sentence.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "topic sentence. Begin with a topic sentence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Topic sentence means the sentence giving the main idea.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "topic sentence means the sentence giving the main idea."
+    }
+   ],
+   "ecran": {
+    "mot": "topic sentence",
+    "exemple": "Begin with a topic sentence.",
+    "sens": "the sentence giving the main idea"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Evidence. There is little evidence.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "evidence. There is little evidence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence means facts that support an idea.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "evidence means facts that support an idea."
+    }
+   ],
+   "ecran": {
+    "mot": "evidence",
+    "exemple": "There is little evidence.",
+    "sens": "facts that support an idea"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Survey. A survey of 500 people",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "survey. a survey of 500 people"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Survey means a set of questions put to many people.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "survey means a set of questions put to many people."
+    }
+   ],
+   "ecran": {
+    "mot": "survey",
+    "exemple": "a survey of 500 people",
+    "sens": "a set of questions put to many people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A case in point. Lisbon is a case in point.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "a case in point. Lisbon is a case in point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A case in point means a very good example.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "a case in point means a very good example."
+    }
+   ],
+   "ecran": {
+    "mot": "a case in point",
+    "exemple": "Lisbon is a case in point.",
+    "sens": "a very good example"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Seldom. He seldom complains.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "seldom. He seldom complains."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Seldom means not often.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "seldom means not often."
+    }
+   ],
+   "ecran": {
+    "mot": "seldom",
+    "exemple": "He seldom complains.",
+    "sens": "not often"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Obstacle. The main obstacle",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "obstacle. the main obstacle"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Obstacle means something that blocks progress.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "obstacle means something that blocks progress."
+    }
+   ],
+   "ecran": {
+    "mot": "obstacle",
+    "exemple": "the main obstacle",
+    "sens": "something that blocks progress"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Support. Support your claim",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "support. support your claim"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Support means to help show something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "support means to help show something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "support",
+    "exemple": "support your claim",
+    "sens": "to help show something is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Develop. Develop this idea.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "develop. Develop this idea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Develop means to add detail and argument.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "develop means to add detail and argument."
+    }
+   ],
+   "ecran": {
+    "mot": "develop",
+    "exemple": "Develop this idea.",
+    "sens": "to add detail and argument"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stray. A stray sentence",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "stray. a stray sentence"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stray means not where it should be.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "stray means not where it should be."
+    }
+   ],
+   "ecran": {
+    "mot": "stray",
+    "exemple": "a stray sentence",
+    "sens": "not where it should be"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Merge. Merge the two paragraphs.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "merge. Merge the two paragraphs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Merge means to join into one.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "merge means to join into one."
+    }
+   ],
+   "ecran": {
+    "mot": "merge",
+    "exemple": "Merge the two paragraphs.",
+    "sens": "to join into one"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In this paragraph, I will talk about pollution.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Air pollution harms children more than adults.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "State the idea, not your programme.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "In this paragraph, I will talk about pollution.",
+    "juste": "Air pollution harms children more than adults.",
+    "pourquoi": "State the idea, not your programme.",
+    "aide_fr": "Annonce l'idée, pas ton programme."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The evidences show that…",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The evidence shows that….",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence is uncountable.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "The evidences show that…",
+    "juste": "The evidence shows that…",
+    "pourquoi": "Evidence is uncountable.",
+    "aide_fr": "Evidence est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "For example the cost of rent.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: One example is the cost of rent. Or For example, rent has doubled.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "Oops! Say: One example is the cost of rent. / For example, rent has doubled.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A complete sentence is needed.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "For example the cost of rent.",
+    "juste": "One example is the cost of rent. / For example, rent has doubled.",
+    "pourquoi": "A complete sentence is needed.",
+    "aide_fr": "Il faut une phrase complète."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "As says the author,…",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: As the author says,….",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No inversion here.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "As says the author,…",
+    "juste": "As the author says,…",
+    "pourquoi": "No inversion here.",
+    "aide_fr": "Pas d'inversion après as avec dire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This proves that all young people are lazy. (a poll of 20 people)",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This suggests that some young people lack motivation.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do not claim more than the evidence allows.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "This proves that all young people are lazy. (a poll of 20 people)",
+    "juste": "This suggests that some young people lack motivation.",
+    "pourquoi": "Do not claim more than the evidence allows.",
+    "aide_fr": "N'affirme pas plus que la preuve."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a university writing centre in Quebec City, Edmée is meeting Oliver.",
+   "personnages": {
+    "Edmée": "cliente-pied",
+    "Oliver": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Edmée",
+     "dit": "Tell me in six words what this paragraph is about.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "The unity test."
+    },
+    {
+     "qui": "Oliver",
+     "dit": "Um… wolves, tourism, my grandfather and road safety?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Four topics."
+    },
+    {
+     "qui": "Edmée",
+     "dit": "That's four paragraphs, then. Which idea do you need?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "One idea each."
+    },
+    {
+     "qui": "Oliver",
+     "dit": "That wolves bring visitors to the valley.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "The point."
+    },
+    {
+     "qui": "Edmée",
+     "dit": "There's your first sentence. What proves it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Evidence."
+    },
+    {
+     "qui": "Oliver",
+     "dit": "Hotel bookings rose by a third after the wolves returned.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A figure."
+    },
+    {
+     "qui": "Edmée",
+     "dit": "Because of the wolves, or because of the new road?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "She tests the explanation."
+    },
+    {
+     "qui": "Oliver",
+     "dit": "Ah. That's what the explanation is for.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "He understands the missing step."
+    },
+    {
+     "qui": "Edmée",
+     "dit": "Exactly. And your grandfather?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "The stray sentence."
+    },
+    {
+     "qui": "Oliver",
+     "dit": "He can have a paragraph of his own. In another essay.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "He cuts it, kindly."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Edmée": "cliente-pied",
+    "Oliver": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Edmée",
+     "dit": "Tell me in six words what this paragraph is about.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Oliver",
+     "dit": "Um… wolves, tourism, my grandfather and road safety?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Edmée",
+     "dit": "That's four paragraphs, then. Which idea do you need?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Oliver",
+     "dit": "That wolves bring visitors to the valley.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (point), E (evidence), X (explanation) or L (link).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write P (point), E (evidence), X (explanation) or L (link).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Night buses make cities safer.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Night buses make cities safer.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (point), E (evidence), X (explanation) or L (link).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In one city, accidents fell by 18% after night buses were introduced.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “E”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "In one city, accidents fell by 18% after night buses were introduced.",
+    "reponse": "E",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (point), E (evidence), X (explanation) or L (link).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "People who can get home by bus have no reason to drive when tired.",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “X”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "People who can get home by bus have no reason to drive when tired.",
+    "reponse": "X",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "(Libraries offer more than books. Or There are libraries.)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "(Libraries offer more than books. / There are libraries.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Libraries offer more than books”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "(Libraries offer more than books. / There are libraries.)",
+    "reponse": "Libraries offer more than books.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(I will now speak about sleep. Or Lack of sleep damages memory.)",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "(I will now speak about sleep. / Lack of sleep damages memory.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Lack of sleep damages memory”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "(I will now speak about sleep. / Lack of sleep damages memory.)",
+    "reponse": "Lack of sleep damages memory.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Learning music strengthens attention. Or Music is nice.)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "(Learning music strengthens attention. / Music is nice.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Learning music strengthens attention”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "(Learning music strengthens attention. / Music is nice.)",
+    "reponse": "Learning music strengthens attention.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "One idea per paragraph.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "The idea first, the evidence next.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always explain what the evidence shows.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Evidence is uncountable.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "One idea per paragraph.",
+     "The idea first, the evidence next.",
+     "Always explain what the evidence shows.",
+     "Evidence is uncountable."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-248/"
+}

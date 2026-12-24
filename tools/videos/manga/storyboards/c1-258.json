@@ -1,0 +1,1190 @@
+{
+ "id": "c1-258",
+ "niveau": "C1",
+ "numero": 258,
+ "titre": "Polite disagreement and diplomacy",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 557.0,
+ "personnages_secondaires": {
+  "Ghislain": "?",
+  "Moana": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Brussels, Ghislain and the New Zealand architect Moana are discussing a renovation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am not agree with you.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Polite disagreement and diplomacy.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I don't agree with you.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Polite disagreement and diplomacy",
+    "niveau": "C1",
+    "numero": 258
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Choose the strength: close colleagues can be direct; with a client, climb step by step.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Acknowledge plus disagree with the idea (would, might, not sure) plus reason plus opening.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Look at the board. acknowledge + disagree with the idea (would, might, not sure) + reason + opening."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "acknowledge + disagree with the idea (would, might, not sure) + reason + opening",
+    "titre": "A scale of disagreement",
+    "aide_fr": "Une échelle de désaccord"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not sure I follow the logic here. I have some reservations about the timing. I see it rather differently. I'm afraid I can't agree with that. I can't support this in its current form.",
+     "pose": "montre",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Strength",
+     "Phrase"
+    ],
+    "lignes": [
+     [
+      "reservation",
+      "I'm not sure I follow the logic here."
+     ],
+     [
+      "doubt",
+      "I have some reservations about the timing."
+     ],
+     [
+      "disagreement",
+      "I see it rather differently."
+     ],
+     [
+      "clear disagreement",
+      "I'm afraid I can't agree with that."
+     ],
+     [
+      "refusal",
+      "I can't support this in its current form."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Show you have understood before objecting. The word but can wipe out what came before; and, at the same time, or a new sentence often works better.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Acknowledge, then qualify",
+    "tableau": {
+     "entetes": [
+      "Acknowledge",
+      "Qualify"
+     ],
+     "lignes": [
+      [
+       "I take your point about the cost.",
+       "At the same time, quality matters."
+      ],
+      [
+       "You're right that we need to act.",
+       "I'm just not convinced this is the way."
+      ],
+      [
+       "I can see why you'd say that.",
+       "My experience has been different."
+      ],
+      [
+       "That's true up to a point.",
+       "It doesn't hold for smaller towns."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Would, might, the polite past, light negatives and questions remove harshness without removing meaning.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Softening through grammar",
+    "tableau": {
+     "entetes": [
+      "Abrupt",
+      "Diplomatic"
+     ],
+     "lignes": [
+      [
+       "You're wrong.",
+       "I'm not sure that's quite right."
+      ],
+      [
+       "That won't work.",
+       "I wonder whether that would work in practice."
+      ],
+      [
+       "It's too expensive.",
+       "It might be a little beyond our budget."
+      ],
+      [
+       "You forgot the staff.",
+       "Have we thought about the effect on staff?"
+      ],
+      [
+       "I don't want this.",
+       "I was hoping for something slightly different."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Make the idea the subject. Ask for the reason before judging: often, disagreement is about information, not values.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Challenge the idea, not the person",
+    "tableau": {
+     "entetes": [
+      "Person",
+      "Idea"
+     ],
+     "lignes": [
+      [
+       "You don't understand customers.",
+       "This plan may not suit older customers."
+      ],
+      [
+       "You always exaggerate.",
+       "That figure seems high to me."
+      ],
+      [
+       "You're being unreasonable.",
+       "Could you help me understand how you got there?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How direct people are varies with individuals, professions and countries; avoid generalisations and observe. If you are not understood, be clearer. Too much padding can make a no sound like a yes.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Diplomacy and cultures",
+    "tableau": {
+     "entetes": [
+      "Too vague",
+      "Clear and courteous"
+     ],
+     "lignes": [
+      [
+       "It could perhaps be slightly tricky.",
+       "I don't think we can deliver by June."
+      ],
+      [
+       "Interesting. We'll think about it.",
+       "We won't be able to accept this price."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I see it rather differently.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Calm, clear, no attack.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I see it rather differently.",
+    "note": "Calm, clear, no attack."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I can't support this in its current form.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Firm, but the door stays open.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "I can't support this in its current form.",
+    "note": "Firm, but the door stays open."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I take your point about the cost. At the same time, quality matters.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take someone's point means accept it is reasonable.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "take someone's point = accept it is reasonable."
+    }
+   ],
+   "ecran": {
+    "phrase": "I take your point about the cost. At the same time, quality matters.",
+    "note": "take someone's point = accept it is reasonable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "That's true up to a point.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A useful half-agreement.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "That's true up to a point.",
+    "note": "A useful half-agreement."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I wonder whether that would work in practice.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wonder whether plus would.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "wonder whether + would."
+    }
+   ],
+   "ecran": {
+    "phrase": "I wonder whether that would work in practice.",
+    "note": "wonder whether + would."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Have we thought about the effect on staff?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "We shares the responsibility.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "we shares the responsibility."
+    }
+   ],
+   "ecran": {
+    "phrase": "Have we thought about the effect on staff?",
+    "note": "we shares the responsibility."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I see it RAther DIFFerently ↘↗: a fall-rise signals that something friendly follows.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "I see it RAther DIFFerently ↘↗: a fall-rise signals that something friendly follows."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“With respect” said sharply is a slap; soften your voice.",
+     "pose": "ecoute",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: With respect.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“With respect” said sharply is a slap; soften your voice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Reservations: here, doubts rather than hotel rooms!",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "reservations /ˌrezəˈveɪʃnz/: here, doubts rather than hotel rooms!"
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Here.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "reservations /ˌrezəˈveɪʃnz/: here, doubts rather than hotel rooms!"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reservation. I have some reservations.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "reservation. I have some reservations."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reservation means a doubt about something.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "reservation means a doubt about something."
+    }
+   ],
+   "ecran": {
+    "mot": "reservation",
+    "exemple": "I have some reservations.",
+    "sens": "a doubt about something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take someone's point. I take your point.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "take someone's point. I take your point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take someone's point means to accept an argument as reasonable.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "take someone's point means to accept an argument as reasonable."
+    }
+   ],
+   "ecran": {
+    "mot": "take someone's point",
+    "exemple": "I take your point.",
+    "sens": "to accept an argument as reasonable"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Up to a point. True, up to a point.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "up to a point. True, up to a point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Up to a point means partly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "up to a point means partly."
+    }
+   ],
+   "ecran": {
+    "mot": "up to a point",
+    "exemple": "True, up to a point.",
+    "sens": "partly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Blunt. That was a bit blunt.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "blunt. That was a bit blunt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Blunt means direct in a way that may offend.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "blunt means direct in a way that may offend."
+    }
+   ],
+   "ecran": {
+    "mot": "blunt",
+    "exemple": "That was a bit blunt.",
+    "sens": "direct in a way that may offend"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Courteous. A courteous reply",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "courteous. a courteous reply"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Courteous means polite and respectful.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "courteous means polite and respectful."
+    }
+   ],
+   "ecran": {
+    "mot": "courteous",
+    "exemple": "a courteous reply",
+    "sens": "polite and respectful"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Disarm. Her humour disarmed him.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "disarm. Her humour disarmed him."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disarm means to make less angry.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "disarm means to make less angry."
+    }
+   ],
+   "ecran": {
+    "mot": "disarm",
+    "exemple": "Her humour disarmed him.",
+    "sens": "to make less angry"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hold. The argument doesn't hold.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "hold. The argument doesn't hold."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hold means to be true or valid.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "hold means to be true or valid."
+    }
+   ],
+   "ecran": {
+    "mot": "hold",
+    "exemple": "The argument doesn't hold.",
+    "sens": "to be true or valid"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tentative. A tentative suggestion",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "tentative. a tentative suggestion"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tentative means not certain or final.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tentative means not certain or final."
+    }
+   ],
+   "ecran": {
+    "mot": "tentative",
+    "exemple": "a tentative suggestion",
+    "sens": "not certain or final"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stand one's ground. She stood her ground.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stand one's ground. She stood her ground."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stand one's ground means to refuse to change position.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "stand one's ground means to refuse to change position."
+    }
+   ],
+   "ecran": {
+    "mot": "stand one's ground",
+    "exemple": "She stood her ground.",
+    "sens": "to refuse to change position"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Agree to disagree. Let's agree to disagree.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "agree to disagree. Let's agree to disagree."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree to disagree means to stop arguing though views differ.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "agree to disagree means to stop arguing though views differ."
+    }
+   ],
+   "ecran": {
+    "mot": "agree to disagree",
+    "exemple": "Let's agree to disagree.",
+    "sens": "to stop arguing though views differ"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am not agree with you.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't agree with you.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I am not agree with you.",
+    "juste": "I don't agree with you.",
+    "pourquoi": "Agree is a verb.",
+    "aide_fr": "Agree est un verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You have not reason.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You're wrong. Or I don't think that's right.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: You're wrong. / I don't think that's right.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be right, not have reason.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "You have not reason.",
+    "juste": "You're wrong. / I don't think that's right.",
+    "pourquoi": "Be right, not have reason.",
+    "aide_fr": "Avoir raison = be right."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am completely not agree!",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm afraid I completely disagree.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disagree.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "faux": "I am completely not agree!",
+    "juste": "I'm afraid I completely disagree.",
+    "pourquoi": "Disagree.",
+    "aide_fr": "Disagree."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's false. (to a colleague)",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm not sure that's quite right.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "It's false sounds like an accusation.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "It's false. (to a colleague)",
+    "juste": "I'm not sure that's quite right.",
+    "pourquoi": "It's false sounds like an accusation.",
+    "aide_fr": "It's false sonne comme une accusation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wonder if it will works.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wonder if it will work.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Modal plus base form.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Modal + base form."
+    }
+   ],
+   "ecran": {
+    "faux": "I wonder if it will works.",
+    "juste": "I wonder if it will work.",
+    "pourquoi": "Modal + base form.",
+    "aide_fr": "Modal + base verbale."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Brussels, Ghislain and the New Zealand architect Moana are discussing a renovation.",
+   "personnages": {
+    "Ghislain": "?",
+    "Moana": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ghislain",
+     "dit": "I think we should knock down the old staircase.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A clear proposal."
+    },
+    {
+     "qui": "Moana",
+     "dit": "I can see why you'd say that; it takes up a lot of space.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "She acknowledges first."
+    },
+    {
+     "qui": "Ghislain",
+     "dit": "Exactly. So you agree?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "He hears a yes."
+    },
+    {
+     "qui": "Moana",
+     "dit": "Not entirely. I have some reservations about losing the only original feature.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A graded disagreement."
+    },
+    {
+     "qui": "Ghislain",
+     "dit": "It's not very practical.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "His real concern."
+    },
+    {
+     "qui": "Moana",
+     "dit": "True. I wonder whether we could turn it round and gain the space that way.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "A tentative alternative."
+    },
+    {
+     "qui": "Ghislain",
+     "dit": "I hadn't thought of that. Would it cost more?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A door opens."
+    },
+    {
+     "qui": "Moana",
+     "dit": "To be clear, yes: about ten per cent. But you'd keep the soul of the house.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Diplomatic, then perfectly clear."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ghislain": "?",
+    "Moana": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ghislain",
+     "dit": "I think we should knock down the old staircase.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Moana",
+     "dit": "I can see why you'd say that; it takes up a lot of space.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Ghislain",
+     "dit": "Exactly. So you agree?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Moana",
+     "dit": "Not entirely. I have some reservations about losing the only original feature.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rank from 1 (very soft) to 4 (very firm).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Rank from 1 (very soft) to 4 (very firm).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I can't support this.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “4”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I can't support this.",
+    "reponse": "4",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rank from 1 (very soft) to 4 (very firm).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not sure I follow.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “1”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm not sure I follow.",
+    "reponse": "1",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rank from 1 (very soft) to 4 (very firm).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I see it rather differently.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “3”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I see it rather differently.",
+    "reponse": "3",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "(You're wrong. Or I'm not sure that's quite right.)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "(You're wrong. / I'm not sure that's quite right.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm not sure that's quite right”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "(You're wrong. / I'm not sure that's quite right.)",
+    "reponse": "I'm not sure that's quite right.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Have we thought about safety? Or You forgot safety.)",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "(Have we thought about safety? / You forgot safety.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Have we thought about safety?”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "(Have we thought about safety? / You forgot safety.)",
+    "reponse": "Have we thought about safety?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(That figure seems high to me. Or You always exaggerate.)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "(That figure seems high to me. / You always exaggerate.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “That figure seems high to me”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "(That figure seems high to me. / You always exaggerate.)",
+    "reponse": "That figure seems high to me.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Acknowledge, qualify, suggest.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The idea is the subject, not the person.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "I don't agree, never I am not agree.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Would, might and I wonder soften.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Acknowledge, qualify, suggest.",
+     "The idea is the subject, not the person.",
+     "I don't agree, never I am not agree.",
+     "Would, might and I wonder soften."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-258/"
+}

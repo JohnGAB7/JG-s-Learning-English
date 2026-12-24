@@ -1,0 +1,1195 @@
+{
+ "id": "c1-247",
+ "niveau": "C1",
+ "numero": 247,
+ "titre": "Cohesion in a text",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 555.0,
+ "personnages_secondaires": {
+  "Apolline": "voisine-tresses-pied",
+  "Kwame": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Leuven, Apolline is reading her Ghanaian classmate Kwame's dissertation.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Firstly… Moreover… Furthermore… Besides… (in every sentence)",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Cohesion in a text.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: One linker where it is needed.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Cohesion in a text",
+    "niveau": "C1",
+    "numero": 247
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A clear English sentence starts with what readers know and ends with what is new. The end of one sentence then becomes the beginning of the next.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Known, so new; this plus noun; key term repeated; a linker only if it says something.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Look at the board. known → new; this + noun; key term repeated; a linker only if it says something."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "known → new; this + noun; key term repeated; a linker only if it says something",
+    "titre": "From known to new",
+    "aide_fr": "Du connu vers le nouveau"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bees visit flowers and collect pollen on their legs. This pollen is carried to other flowers, which can then produce fruit.",
+     "pose": "montre",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Choppy",
+     "Linked"
+    ],
+    "lignes": [
+     [
+      "Bees visit flowers. Pollen sticks to their legs. Fruit grows because of the transport of this pollen.",
+      "Bees visit flowers and collect pollen on their legs. This pollen is carried to other flowers, which can then produce fruit."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A bare “this” is often vague. Add a noun that sums up and evaluates: this increase, this claim, this setback.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "This + summary noun",
+    "tableau": {
+     "entetes": [
+      "Noun",
+      "It presents what came before as…"
+     ],
+     "lignes": [
+      [
+       "this trend",
+       "a development"
+      ],
+      [
+       "this claim",
+       "a debatable statement"
+      ],
+      [
+       "this approach",
+       "a method"
+      ],
+      [
+       "this setback",
+       "a temporary failure"
+      ],
+      [
+       "this misconception",
+       "a false idea"
+      ],
+      [
+       "this dilemma",
+       "a difficult choice"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many writing traditions avoid repetition. English happily repeats a key term: a new word suggests a new object. Vary ordinary words, keep technical terms.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Repeat or vary?",
+    "tableau": {
+     "entetes": [
+      "Device",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "key term repeated",
+       "the contract… the contract"
+      ],
+      [
+       "pronoun",
+       "the nurses… they"
+      ],
+      [
+       "substitute",
+       "a cheap model… a better one"
+      ],
+      [
+       "ellipsis",
+       "Some agreed; others did not."
+      ],
+      [
+       "general noun",
+       "aspirin… the drug"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A linker must express a real relationship. Moreover before every sentence adds nothing. Sometimes put it after the subject: the text becomes more flexible.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Linkers in moderation",
+    "tableau": {
+     "entetes": [
+      "Relation",
+      "At the start",
+      "Inside"
+     ],
+     "lignes": [
+      [
+       "contrast",
+       "However, the plan failed.",
+       "The plan, however, failed."
+      ],
+      [
+       "result",
+       "Therefore, we stopped.",
+       "We therefore stopped."
+      ],
+      [
+       "addition",
+       "In addition, it is cheap.",
+       "It is also cheap."
+      ],
+      [
+       "no linker",
+       "—",
+       "It is cheap, light and easy to repair."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ideas of equal rank take the same grammatical form. It is cohesion, and music too.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Parallel structure",
+    "tableau": {
+     "entetes": [
+      "Uneven",
+      "Parallel"
+     ],
+     "lignes": [
+      [
+       "She likes reading, to swim and films.",
+       "She likes reading, swimming and watching films."
+      ],
+      [
+       "The aim is reducing costs and to hire staff.",
+       "The aim is to reduce costs and (to) hire staff."
+      ],
+      [
+       "not only fast but also it is cheap",
+       "not only fast but also cheap"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The city built a new bridge. The bridge halved journey times.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "The new item of sentence 1 opens sentence 2.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "The city built a new bridge. The bridge halved journey times.",
+    "note": "The new item of sentence 1 opens sentence 2."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She gave me a map. On the map was a red cross.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "The place comes first because it is known.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "She gave me a map. On the map was a red cross.",
+    "note": "The place comes first because it is known."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fewer people are buying cars. This trend worries manufacturers.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trend sums up the whole sentence.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "trend sums up the whole sentence."
+    }
+   ],
+   "ecran": {
+    "phrase": "Fewer people are buying cars. This trend worries manufacturers.",
+    "note": "trend sums up the whole sentence."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Many think sharks hunt humans. This misconception has harmed them.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "The noun judges the idea.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Many think sharks hunt humans. This misconception has harmed them.",
+    "note": "The noun judges the idea."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some agreed; others did not.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ellipsis avoids “did not agree”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Some agreed; others did not.",
+    "note": "Ellipsis avoids “did not agree”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The plan, however, had one weakness.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Two commas around however.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The plan, however, had one weakness.",
+    "note": "Two commas around however."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "When reading aloud, stress what is new and say what is known faster.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "When reading aloud, stress what is new and say what is known faster."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The plan, however, failed: a short pause and lower voice on however.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The plan, however, failed: a short pause and lower voice on however."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Cohesion, coherent.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "cohesion /kəʊˈhiːʒn/, coherent /kəʊˈhɪərənt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "cohesion /kəʊˈhiːʒn/, coherent /kəʊˈhɪərənt/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cohesion. The essay lacks cohesion.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cohesion. The essay lacks cohesion."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cohesion means the way parts of a text are linked.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "cohesion means the way parts of a text are linked."
+    }
+   ],
+   "ecran": {
+    "mot": "cohesion",
+    "exemple": "The essay lacks cohesion.",
+    "sens": "the way parts of a text are linked"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Coherent. A coherent argument",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "coherent. a coherent argument"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Coherent means clear and logically ordered.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "coherent means clear and logically ordered."
+    }
+   ],
+   "ecran": {
+    "mot": "coherent",
+    "exemple": "a coherent argument",
+    "sens": "clear and logically ordered"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Setback. It was only a setback.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "setback. It was only a setback."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Setback means a problem that delays progress.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "setback means a problem that delays progress."
+    }
+   ],
+   "ecran": {
+    "mot": "setback",
+    "exemple": "It was only a setback.",
+    "sens": "a problem that delays progress"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Misconception. A common misconception",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "misconception. a common misconception"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Misconception means a wrong belief.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "misconception means a wrong belief."
+    }
+   ],
+   "ecran": {
+    "mot": "misconception",
+    "exemple": "a common misconception",
+    "sens": "a wrong belief"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trend. This trend continues.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "trend. This trend continues."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trend means a general direction of change.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "trend means a general direction of change."
+    }
+   ],
+   "ecran": {
+    "mot": "trend",
+    "exemple": "This trend continues.",
+    "sens": "a general direction of change"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Flow. The text flows well.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "flow. The text flows well."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Flow means to move smoothly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "flow means to move smoothly."
+    }
+   ],
+   "ecran": {
+    "mot": "flow",
+    "exemple": "The text flows well.",
+    "sens": "to move smoothly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choppy. The style is choppy.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "choppy. The style is choppy."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Choppy means made of short, unconnected parts.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "choppy means made of short, unconnected parts."
+    }
+   ],
+   "ecran": {
+    "mot": "choppy",
+    "exemple": "The style is choppy.",
+    "sens": "made of short, unconnected parts"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Redundant. This word is redundant.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "redundant. This word is redundant."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Redundant means not needed because it repeats.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "redundant means not needed because it repeats."
+    }
+   ],
+   "ecran": {
+    "mot": "redundant",
+    "exemple": "This word is redundant.",
+    "sens": "not needed because it repeats"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Refer to. “This” refers to the delay.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "refer to. “This” refers to the delay."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Refer to means to point to a word or idea.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "refer to means to point to a word or idea."
+    }
+   ],
+   "ecran": {
+    "mot": "refer to",
+    "exemple": "“This” refers to the delay.",
+    "sens": "to point to a word or idea"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Link. Link the two ideas.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "link. Link the two ideas."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Link means to connect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "link means to connect."
+    }
+   ],
+   "ecran": {
+    "mot": "link",
+    "exemple": "Link the two ideas.",
+    "sens": "to connect"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Firstly… Moreover… Furthermore… Besides… (in every sentence)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: One linker where it is needed.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too many linkers make a text heavy.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Firstly… Moreover… Furthermore… Besides… (in every sentence)",
+    "juste": "One linker where it is needed",
+    "pourquoi": "Too many linkers make a text heavy.",
+    "aide_fr": "Trop de connecteurs alourdit le texte."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "On the other hand, on the other hand…",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: On the one hand… On the other hand….",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The pair starts with one.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "On the other hand, on the other hand…",
+    "juste": "On the one hand… On the other hand…",
+    "pourquoi": "The pair starts with one.",
+    "aide_fr": "La paire commence par one."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I dislike it. On the contrary, my sister likes it.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: By contrast, my sister likes it.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "On the contrary denies what was just said.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "I dislike it. On the contrary, my sister likes it.",
+    "juste": "By contrast, my sister likes it.",
+    "pourquoi": "On the contrary denies what was just said.",
+    "aide_fr": "On the contrary nie ce qui vient d'être dit."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Prices fell. It pleased customers.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Prices fell. This pleased customers.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To refer to a whole sentence: this.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Prices fell. It pleased customers.",
+    "juste": "Prices fell. This pleased customers.",
+    "pourquoi": "To refer to a whole sentence: this.",
+    "aide_fr": "Pour reprendre une phrase entière : this."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He is tall, has a beard and friendly.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is tall, bearded and friendly.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Three adjectives.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "He is tall, has a beard and friendly.",
+    "juste": "He is tall, bearded and friendly.",
+    "pourquoi": "Three adjectives.",
+    "aide_fr": "Trois adjectifs."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Leuven, Apolline is reading her Ghanaian classmate Kwame's dissertation.",
+   "personnages": {
+    "Apolline": "voisine-tresses-pied",
+    "Kwame": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Apolline",
+     "dit": "Your ideas are excellent, but I keep getting lost.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A structure problem."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "I used all the linkers on the list!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Quantity is not cohesion."
+    },
+    {
+     "qui": "Apolline",
+     "dit": "That's the trouble: “moreover” six times, and half of them don't add anything.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "A linker must mean something."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "What should I do instead?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "He asks for a method."
+    },
+    {
+     "qui": "Apolline",
+     "dit": "Look at the end of each sentence and start the next one from there.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Known to new."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "“Farmers lost half their harvest. This loss…”",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "this + summary noun."
+    },
+    {
+     "qui": "Apolline",
+     "dit": "Exactly! No linker, and I followed you perfectly.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Invisible mortar."
+    },
+    {
+     "qui": "Kwame",
+     "dit": "Moreover, I've saved a word!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A joke with the forbidden word."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Apolline": "voisine-tresses-pied",
+    "Kwame": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Apolline",
+     "dit": "Your ideas are excellent, but I keep getting lost.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Kwame",
+     "dit": "I used all the linkers on the list!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Apolline",
+     "dit": "That's the trouble: “moreover” six times, and half of them don't add anything.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Kwame",
+     "dit": "What should I do instead?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Sales have risen for five years. This (trend or setback) should continue.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Sales have risen for five years. This (trend / setback) should continue.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “trend”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Sales have risen for five years. This (trend / setback) should continue.",
+    "reponse": "trend",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Our first rocket exploded. This (setback or trend) cost us a year.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Our first rocket exploded. This (setback / trend) cost us a year.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “setback”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Our first rocket exploded. This (setback / trend) cost us a year.",
+    "reponse": "setback",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some people think bats are blind. This (misconception or approach) is widespread.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Some people think bats are blind. This (misconception / approach) is widespread.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “misconception”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Some people think bats are blind. This (misconception / approach) is widespread.",
+    "reponse": "misconception",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "He isn't lazy. (On the contrary or By contrast), he works every weekend.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "He isn't lazy. (On the contrary / By contrast), he works every weekend.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “On the contrary”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "He isn't lazy. (On the contrary / By contrast), he works every weekend.",
+    "reponse": "On the contrary",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Oslo is expensive. (By contrast or On the contrary), Riga is affordable.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "Oslo is expensive. (By contrast / On the contrary), Riga is affordable.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “By contrast”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Oslo is expensive. (By contrast / On the contrary), Riga is affordable.",
+    "reponse": "By contrast",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The road was icy. We (therefore or however) drove slowly.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "The road was icy. We (therefore / however) drove slowly.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “therefore”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The road was icy. We (therefore / however) drove slowly.",
+    "reponse": "therefore",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Start with the known, end with the new.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "This plus noun: clear and elegant.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "This + noun: clear and elegant."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keep key terms, vary the rest.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "A linker must say something.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Start with the known, end with the new.",
+     "This + noun: clear and elegant.",
+     "Keep key terms, vary the rest.",
+     "A linker must say something."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-247/"
+}

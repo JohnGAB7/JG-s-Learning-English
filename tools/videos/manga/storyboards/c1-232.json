@@ -1,0 +1,1207 @@
+{
+ "id": "c1-232",
+ "niveau": "C1",
+ "numero": 232,
+ "titre": "Advanced ellipsis",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 765.0,
+ "personnages_secondaires": {
+  "Mirabelle": "serveuse-pied",
+  "Césaire": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two colleagues chat in an open-plan office in Brussels at the end of the day.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "“Are you French?” “Yes, I'm.”",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Advanced ellipsis.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: “Yes, I am.”.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Advanced ellipsis",
+    "niveau": "C1",
+    "numero": 232
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "This is the core of English ellipsis: keep the auxiliary (or modal) and drop the rest of the verb phrase, which is already known. “I haven't finished the report, but Sara has (finished it).” “She can't drive, but her son can.”",
+     "pose": "presente",
+     "duree": 17.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Keep the auxiliary or modal ( plus be or been when needed) or “to”, drop the rest that is already known; no contraction at the end.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Look at the board. Keep the auxiliary / modal (+ be / been when needed) or “to”, drop the rest that is already known; no contraction at the end."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Keep the auxiliary / modal (+ be / been when needed) or “to”, drop the rest that is already known; no contraction at the end",
+    "titre": "Ellipsis after an auxiliary",
+    "aide_fr": "L'ellipse après un auxiliaire"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It should. They might. It may. She might.",
+     "pose": "montre",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Question / sentence",
+     "Correct ellipsis",
+     "Avoid"
+    ],
+    "lignes": [
+     [
+      "Is it finished?",
+      "It should be.",
+      "It should."
+     ],
+     [
+      "Will they be there?",
+      "They might be.",
+      "They might."
+     ],
+     [
+      "Has it been fixed?",
+      "It may have been. / It may have.",
+      "It may."
+     ],
+     [
+      "Did she call?",
+      "She might have. / She might have done. (BrE)",
+      "She might."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the verb left out is “be”, a modal on its own is not enough: keep “be”. “Is the room ready?” — “It should be.” (not “It should.”). Likewise: “He isn't at home, but he might be.”",
+     "pose": "explique",
+     "duree": 15.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "With a passive or a perfect tense, you can keep several auxiliaries; British English often keeps “been” or “done”: “Has the parcel been delivered?” — “It may have (been).”; “Did he lock the door?” — “He might have (done).” (“done” is mainly British).",
+     "pose": "explique",
+     "duree": 18.4
+    }
+   ],
+   "ecran": {
+    "titre": "Be, been and perfect modals: what to keep",
+    "tableau": {
+     "entetes": [
+      "Question / sentence",
+      "Correct ellipsis",
+      "Avoid"
+     ],
+     "lignes": [
+      [
+       "Is it finished?",
+       "It should be.",
+       "It should."
+      ],
+      [
+       "Will they be there?",
+       "They might be.",
+       "They might."
+      ],
+      [
+       "Has it been fixed?",
+       "It may have been. / It may have.",
+       "It may."
+      ],
+      [
+       "Did she call?",
+       "She might have. / She might have done. (BrE)",
+       "She might."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After a verb followed by an infinitive (want, would like, need, try, hope, have, ought, used), keep “to” and drop the verb: “I'd love to.”, “You don't have to.”, “I used to.”. Dropping “to” as well is possible after “want” and “like” in some clauses (“You can leave if you want (to)”).",
+     "pose": "explique",
+     "duree": 22.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In comparisons, the second part is almost always reduced: “She earns more than I do” (more formal) or “than me” (everyday); “as soon as possible”; “Prices are higher than (they were) last year.”",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "In comparisons, the second part is almost always reduced: “She earns more than I do” (more formal) / “than me” (everyday); “as soon as possible”; “Prices are higher than (they were) last year.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Ellipsis with “to” and in comparisons",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In two parallel coordinated clauses, you can leave out the verb in the second one: this is gapping. “Anna ordered fish, and Tom pasta.” “Some prefer tea; others, coffee.” A comma often marks the gap. This is mainly a written style.",
+     "pose": "explique",
+     "duree": 17.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "With the same subject, leave out subject and auxiliary in the second clause: “She was tired and (she) wanted to go home.” “We can stay or (we can) leave.”",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Gapping and ellipsis in coordinated clauses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In noun phrases, the noun is dropped after a determiner, possessive or superlative: “Some students passed; others didn't.”, “Her car is newer than mine.”, “This is the best I've seen.”",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "In time, condition and concession clauses, you can drop subject plus be: “If necessary, call me.”, “When in doubt, ask.”, “Although tired, she continued.”, “Once finished, the form must be signed.”. Careful: the understood subject must be the same as in the main clause (otherwise the sentence “dangles”: see lesson 237).",
+     "pose": "explique",
+     "duree": 21.9,
+     "ecrit": "In time, condition and concession clauses, you can drop subject + be: “If necessary, call me.”, “When in doubt, ask.”, “Although tired, she continued.”, “Once finished, the form must be signed.”. Careful: the understood subject must be the same as in the main clause (otherwise the sentence “dangles”: see lesson 237)."
+    }
+   ],
+   "ecran": {
+    "titre": "Ellipsis in noun phrases and subordinate clauses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In speech and messages, the beginning of a sentence (subject, auxiliary, it or there) is often dropped when the situation is clear: “(Have you) Seen Tom?”, “(It) Sounds great!”, “(Are you) Coming?”, “(I'm) Sorry, (I) can't make it.”, “(There's) No problem.”",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "In speech and messages, the beginning of a sentence (subject, auxiliary, it / there) is often dropped when the situation is clear: “(Have you) Seen Tom?”, “(It) Sounds great!”, “(Are you) Coming?”, “(I'm) Sorry, (I) can't make it.”, “(There's) No problem.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "This is very natural between colleagues or friends, but avoid it in formal writing. It works together with the substitutions “so or not” from B2: “I think so”, “I hope not”, “I'm afraid so”.",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "This is very natural between colleagues or friends, but avoid it in formal writing. It works together with the substitutions “so / not” from B2: “I think so”, “I hope not”, “I'm afraid so”."
+    }
+   ],
+   "ecran": {
+    "titre": "Situational ellipsis in speech",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Have you paid the bill?” “No, but I will.”",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keep will; “pay the bill” is understood.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "“Have you paid the bill?” “No, but I will.”",
+    "note": "Keep will; “pay the bill” is understood."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Nobody expected him to win, but he did.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "“Did” replaces “won”.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "“did” replaces “won”."
+    }
+   ],
+   "ecran": {
+    "phrase": "Nobody expected him to win, but he did.",
+    "note": "“did” replaces “won”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Are you ready?” “Yes, I am.”",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "No contraction at the end.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "“Are you ready?” “Yes, I am.”",
+    "note": "No contraction at the end."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Is the report ready?” “It should be by Friday.”",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "“Be” is needed after the modal.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“be” is needed after the modal."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Is the report ready?” “It should be by Friday.”",
+    "note": "“be” is needed after the modal."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Do you want to come with us?” “I'd love to, but I can't.”",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“To” alone: “I'd love to come” is understood.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "“to” alone: “I'd love to come” is understood."
+    }
+   ],
+   "ecran": {
+    "phrase": "“Do you want to come with us?” “I'd love to, but I can't.”",
+    "note": "“to” alone: “I'd love to come” is understood."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She speaks Spanish better than she did a year ago.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Did” replaces “spoke Spanish”.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "“did” replaces “spoke Spanish”."
+    }
+   ],
+   "ecran": {
+    "phrase": "She speaks Spanish better than she did a year ago.",
+    "note": "“did” replaces “spoke Spanish”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An auxiliary at the end is always in its full form and stressed: “Yes, I AM” ⟦æm⟧, “She HAS” ⟦hæz⟧, “I CAN”.",
+     "pose": "ecoute",
+     "duree": 9.9,
+     "ecrit": "An auxiliary at the end is always in its full form and stressed: “Yes, I AM” /æm/, “She HAS” /hæz/, “I CAN” /kæn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Yes, I AM. She HAS. I CAN.",
+     "pose": "explique",
+     "duree": 5.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "An auxiliary at the end is always in its full form and stressed: “Yes, I AM” /æm/, “She HAS” /hæz/, “I CAN” /kæn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Compare “I can swim” (reduced) and “Yes, I can” (full).",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "Compare “I can swim” /aɪ kən ˈswɪm/ (reduced) and “Yes, I can” /ˈkæn/ (full)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I can swim. Yes, I can.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Compare “I can swim” /aɪ kən ˈswɪm/ (reduced) and “Yes, I can” /ˈkæn/ (full)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“To” at the end keeps a full vowel: “I'd love to” ⟦tuː⟧, never.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“to” at the end keeps a full vowel: “I'd love to” /tuː/, never /tə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: To. I'd love to.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“to” at the end keeps a full vowel: “I'd love to” /tuː/, never /tə/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In gapping, a short pause marks the missing verb: “Anna ordered fish, | and Tom | pasta.”",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In gapping, a short pause marks the missing verb: “Anna ordered fish, | and Tom | pasta.”"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ellipsis. Ellipsis avoids repeating words.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "ellipsis. Ellipsis avoids repeating words."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ellipsis means leaving out words that are understood.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "ellipsis means leaving out words that are understood."
+    }
+   ],
+   "ecran": {
+    "mot": "ellipsis",
+    "exemple": "Ellipsis avoids repeating words.",
+    "sens": "leaving out words that are understood"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Omit. You can omit the verb in the second clause.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "omit. You can omit the verb in the second clause."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Omit means leave out.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "omit means leave out."
+    }
+   ],
+   "ecran": {
+    "mot": "omit",
+    "exemple": "You can omit the verb in the second clause.",
+    "sens": "leave out"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Auxiliary. Keep the auxiliary at the end.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "auxiliary. Keep the auxiliary at the end."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Auxiliary means a helping verb (be, have, do, modals).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "auxiliary means a helping verb (be, have, do, modals)."
+    }
+   ],
+   "ecran": {
+    "mot": "auxiliary",
+    "exemple": "Keep the auxiliary at the end.",
+    "sens": "a helping verb (be, have, do, modals)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Clause. The second clause has no verb.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "clause. The second clause has no verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Clause means a group of words with a subject and a verb.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "clause means a group of words with a subject and a verb."
+    }
+   ],
+   "ecran": {
+    "mot": "clause",
+    "exemple": "The second clause has no verb.",
+    "sens": "a group of words with a subject and a verb"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Redundant. Repeating the verb is redundant here.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "redundant. Repeating the verb is redundant here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Redundant means not needed; unnecessary.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "redundant means not needed; unnecessary."
+    }
+   ],
+   "ecran": {
+    "mot": "redundant",
+    "exemple": "Repeating the verb is redundant here.",
+    "sens": "not needed; unnecessary"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If necessary. If necessary, we'll extend the deadline.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "if necessary. If necessary, we'll extend the deadline."
+    },
+    {
+     "qui": "marvette",
+     "dit": "If necessary means only if it is needed.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "if necessary means only if it is needed."
+    }
+   ],
+   "ecran": {
+    "mot": "if necessary",
+    "exemple": "If necessary, we'll extend the deadline.",
+    "sens": "only if it is needed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When in doubt. When in doubt, check the dictionary.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "when in doubt. When in doubt, check the dictionary."
+    },
+    {
+     "qui": "marvette",
+     "dit": "When in doubt means when you are not sure.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "when in doubt means when you are not sure."
+    }
+   ],
+   "ecran": {
+    "mot": "when in doubt",
+    "exemple": "When in doubt, check the dictionary.",
+    "sens": "when you are not sure"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Make it. Sorry, I can't make it tonight.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "make it. Sorry, I can't make it tonight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make it means be able to come.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "make it means be able to come."
+    }
+   ],
+   "ecran": {
+    "mot": "make it",
+    "exemple": "Sorry, I can't make it tonight.",
+    "sens": "be able to come"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Still on. Is the party still on?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "still on. Is the party still on?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Still on means still planned, not cancelled.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "still on means still planned, not cancelled."
+    }
+   ],
+   "ecran": {
+    "mot": "still on",
+    "exemple": "Is the party still on?",
+    "sens": "still planned, not cancelled"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Figures. I'll finish the figures tonight.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "figures. I'll finish the figures tonight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Figures means numbers, statistics.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "figures means numbers, statistics."
+    }
+   ],
+   "ecran": {
+    "mot": "figures",
+    "exemple": "I'll finish the figures tonight.",
+    "sens": "numbers, statistics"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“Are you French?” “Yes, I'm.”",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “Yes, I am.”.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No contraction at the end of an utterance.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "“Are you French?” “Yes, I'm.”",
+    "juste": "“Yes, I am.”",
+    "pourquoi": "No contraction at the end of an utterance.",
+    "aide_fr": "Pas de contraction en fin d'énoncé."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“Will it rain?” “I think.”",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I think so.”.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "You need “so” (or “I think it will”).",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "“Will it rain?” “I think.”",
+    "juste": "“I think so.”",
+    "pourquoi": "You need “so” (or “I think it will”).",
+    "aide_fr": "Calque de « je pense » : il faut « so » (ou « I think it will »)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I wanted to help, but I couldn't help.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I wanted to help, but I couldn't.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't repeat the verb after the modal.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I wanted to help, but I couldn't help.",
+    "juste": "I wanted to help, but I couldn't.",
+    "pourquoi": "Don't repeat the verb after the modal.",
+    "aide_fr": "On ne répète pas le verbe après le modal."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“Can you come?” “I'd like, but I'm busy.”",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I'd like to, but I'm busy.”.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After like or love or want, keep “to”.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "After like / love / want, keep “to”."
+    }
+   ],
+   "ecran": {
+    "faux": "“Can you come?” “I'd like, but I'm busy.”",
+    "juste": "“I'd like to, but I'm busy.”",
+    "pourquoi": "After like / love / want, keep “to”.",
+    "aide_fr": "Après like / love / want, on garde « to »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“Is the room ready?” “It should.”",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “It should be.”.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "When the missing verb is be, keep it.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "“Is the room ready?” “It should.”",
+    "juste": "“It should be.”",
+    "pourquoi": "When the missing verb is be, keep it.",
+    "aide_fr": "Quand le verbe supprimé est be, on le garde."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two colleagues chat in an open-plan office in Brussels at the end of the day.",
+   "personnages": {
+    "Mirabelle": "serveuse-pied",
+    "Césaire": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mirabelle",
+     "dit": "Finished the budget yet?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Situational ellipsis: (Have you) finished…?"
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Not yet, but Karim has. I'm still on the travel costs.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Auxiliary ellipsis: Karim has (finished it)."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Is the meeting with the auditors still on tomorrow?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "“Still on” = still planned."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "It should be. Lena was going to confirm, but I don't think she has.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Keep “be”; “she has (confirmed)”."
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "I can call her if you want me to.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Ellipsis with to."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Would you? That'd be great. Oh, and coffee before we go?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "“Would you (call her)?”; “(Shall we have a) coffee…?”"
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Love to, but I can't. My train's at six.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "(I'd) love to; I can't (have a coffee)."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "No problem. If necessary, I'll stay late and finish the figures.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "If (it is) necessary."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mirabelle": "serveuse-pied",
+    "Césaire": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Finished the budget yet?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Not yet, but Karim has. I'm still on the travel costs.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Mirabelle",
+     "dit": "Is the meeting with the auditors still on tomorrow?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Césaire",
+     "dit": "It should be. Lena was going to confirm, but I don't think she has.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the words left out by ellipsis.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the words left out by ellipsis.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I haven't read the book, but my sister has.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “read the book”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I haven't read the book, but my sister has.",
+    "reponse": "read the book",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the words left out by ellipsis.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Anna ordered fish, and Tom pasta.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ordered”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Anna ordered fish, and Tom pasta.",
+    "reponse": "ordered",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the words left out by ellipsis.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If necessary, I'll come back tomorrow.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “it is (If it is necessary)”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "If necessary, I'll come back tomorrow.",
+    "reponse": "it is (If it is necessary)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with a correct ellipsis (auxiliary or modal).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with a correct ellipsis (auxiliary or modal).",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Are you tired?” (yes)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Yes, I am”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "“Are you tired?” (yes)",
+    "reponse": "Yes, I am.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with a correct ellipsis (auxiliary or modal).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Is the report finished?” (probably, with should)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It should be”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "“Is the report finished?” (probably, with should)",
+    "reponse": "It should be.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with a correct ellipsis (auxiliary or modal).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Did Paul lock the door?” (maybe, with might)",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “He might have. Or He might have done. (BrE)”.",
+     "pose": "pouce",
+     "duree": 5.1,
+     "ecrit": "The answer is “He might have. / He might have done. (BrE)”."
+    }
+   ],
+   "ecran": {
+    "question": "“Did Paul lock the door?” (maybe, with might)",
+    "reponse": "He might have. / He might have done. (BrE)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Keep the auxiliary or modal and drop the rest: I haven't, but Sara has. With no auxiliary, use do or does or did.",
+     "pose": "presente",
+     "duree": 9.9,
+     "ecrit": "Keep the auxiliary or modal and drop the rest: I haven't, but Sara has. With no auxiliary, use do / does / did."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No contraction at the end (Yes, I am); keep “be” after a modal (It should be); keep “to” (I'd love to).",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Gapping in writing (Anna ordered fish, and Tom pasta); ellipsis in subordinate clauses (If necessary, When in doubt, Although tired).",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "In speech, situational ellipsis (Sounds good, Seen Tom?); “I think so or I hope not”, never “I think” alone.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "In speech, situational ellipsis (Sounds good, Seen Tom?); “I think so / I hope not”, never “I think” alone."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Keep the auxiliary or modal and drop the rest: I haven't, but Sara has. With no auxiliary, use do / does / did.",
+     "No contraction at the end (Yes, I am); keep “be” after a modal (It should be); keep “to” (I'd love to).",
+     "Gapping in writing (Anna ordered fish, and Tom pasta); ellipsis in subordinate clauses (If necessary, When in doubt, Although tired).",
+     "In speech, situational ellipsis (Sounds good, Seen Tom?); “I think so / I hope not”, never “I think” alone."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-232/"
+}

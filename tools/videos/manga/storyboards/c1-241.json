@@ -1,0 +1,1218 @@
+{
+ "id": "c1-241",
+ "niveau": "C1",
+ "numero": 241,
+ "titre": "Euphemism and litotes",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 545.0,
+ "personnages_secondaires": {
+  "Callum": "etudiant-pied",
+  "Rosalie": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Aberdeen, Rosalie tells her husband Callum about a flat she has visited.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "My grandfather passed out last year. (meaning he died)",
+     "pose": "inquiete",
+     "duree": 3.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Euphemism and litotes.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: My grandfather passed away last year.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Euphemism and litotes",
+    "niveau": "C1",
+    "numero": 241
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A harsh word is replaced by a gentle one, especially for death, age, the body, money and work.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Litotes means not plus negative word (not bad, not unlike); euphemism means gentle word instead of a harsh one.",
+     "pose": "explique",
+     "duree": 9.9,
+     "ecrit": "Look at the board. litotes = not + negative word (not bad, not unlike); euphemism = gentle word instead of a harsh one."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "litotes = not + negative word (not bad, not unlike); euphemism = gentle word instead of a harsh one",
+    "titre": "Euphemism: softening",
+    "aide_fr": "L'euphémisme : adoucir"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pass away. The late Mr Sow, no longer with us. Let someone go. Between jobs. Bathroom (US), the ladies', the gents' (UK).",
+     "pose": "montre",
+     "duree": 9.4,
+     "ecrit": "pass away. the late Mr Sow, no longer with us. let someone go. between jobs. bathroom (US), the ladies', the gents' (UK)."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Direct",
+     "Euphemism"
+    ],
+    "lignes": [
+     [
+      "die",
+      "pass away"
+     ],
+     [
+      "dead (of someone known)",
+      "the late Mr Sow, no longer with us"
+     ],
+     [
+      "fire, dismiss",
+      "let someone go"
+     ],
+     [
+      "unemployed",
+      "between jobs"
+     ],
+     [
+      "toilet",
+      "bathroom (US), the ladies', the gents' (UK)"
+     ],
+     [
+      "poor families",
+      "low-income families"
+     ],
+     [
+      "kill an animal",
+      "put an animal to sleep, put it down"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Litotes affirms something by denying its opposite: not bad, not uncommon, no small achievement. It adds nuance to a fact or praises with restraint.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Litotes: saying less to mean more",
+    "tableau": {
+     "entetes": [
+      "Litotes",
+      "Meaning"
+     ],
+     "lignes": [
+      [
+       "not bad",
+       "fairly good, even very good"
+      ],
+      [
+       "not uncommon",
+       "fairly frequent"
+      ],
+      [
+       "not unlike",
+       "rather similar to"
+      ],
+      [
+       "no mean feat",
+       "a real achievement"
+      ],
+      [
+       "not without its problems",
+       "having some faults"
+      ],
+      [
+       "not entirely convinced",
+       "rather doubtful"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Not un- is litotes, not a mistake. But two grammatical negatives in one clause (I don't know nothing) are non-standard. And three negatives lose the reader.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "One negative too many",
+    "tableau": {
+     "entetes": [
+      "Sentence",
+      "Verdict"
+     ],
+     "lignes": [
+      [
+       "It's not impossible.",
+       "correct: litotes"
+      ],
+      [
+       "I don't know nothing.",
+       "non-standard"
+      ],
+      [
+       "It is not unlikely that he will not refuse.",
+       "unreadable: He may accept."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In companies and armies, euphemism can hide reality. A good reader translates; a good writer avoids it.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Evasive language",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Translation"
+     ],
+     "lignes": [
+      [
+       "downsizing, rightsizing",
+       "job cuts"
+      ],
+      [
+       "a price adjustment",
+       "a price rise"
+      ],
+      [
+       "negative growth",
+       "the economy is shrinking"
+      ],
+      [
+       "collateral damage",
+       "civilians killed"
+      ],
+      [
+       "economical with the truth",
+       "lying"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "With grief, euphemism is kindness. For a danger, a diagnosis or a decision, it becomes a risk: the person must understand.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Tact or clarity?",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Choice"
+     ],
+     "lignes": [
+      [
+       "condolences",
+       "I was so sorry to hear about your mother."
+      ],
+      [
+       "safety notice",
+       "This gas can kill you."
+      ],
+      [
+       "turning down a request",
+       "I'm afraid we can't approve this."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Her father passed away last spring.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Gentle and respectful.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Her father passed away last spring.",
+    "note": "Gentle and respectful."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "They had to let twelve people go.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Let go means dismiss.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "let go = dismiss."
+    }
+   ],
+   "ecran": {
+    "phrase": "They had to let twelve people go.",
+    "note": "let go = dismiss."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It is not uncommon for students to feel lost at first.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "It is not uncommon FOR someone TO…",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "it is not uncommon FOR someone TO…"
+    }
+   ],
+   "ecran": {
+    "phrase": "It is not uncommon for students to feel lost at first.",
+    "note": "it is not uncommon FOR someone TO…"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Finishing the marathon at sixty is no mean feat.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Mean means small here.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "mean = small here."
+    }
+   ],
+   "ecran": {
+    "phrase": "Finishing the marathon at sixty is no mean feat.",
+    "note": "mean = small here."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The plan is not without risk.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Without plus noun, one risk admitted.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "without + noun, one risk admitted."
+    }
+   ],
+   "ecran": {
+    "phrase": "The plan is not without risk.",
+    "note": "without + noun, one risk admitted."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's not impossible, but it would take a miracle.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Possible, though barely.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "It's not impossible, but it would take a miracle.",
+    "note": "Possible, though barely."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Euphemism starts like you; litotes.",
+     "pose": "ecoute",
+     "duree": 3.0,
+     "ecrit": "euphemism /ˈjuːfəmɪzəm/ starts like you; litotes /laɪˈtəʊtiːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "euphemism /ˈjuːfəmɪzəm/ starts like you; litotes /laɪˈtəʊtiːz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Not BAD! With a rise shows pleasant surprise; a flat “not bad” is lukewarm.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "Not BAD! with a rise shows pleasant surprise; a flat “not bad” is lukewarm."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Not bad.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Not BAD! with a rise shows pleasant surprise; a flat “not bad” is lukewarm."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The late Mr Sow: calm tone, with the main stress on the name.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "the late Mr Sow: calm tone, with the main stress on the name."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Calm tone.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "the late Mr Sow: calm tone, with the main stress on the name."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pass away. He passed away peacefully.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "pass away. He passed away peacefully."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pass away means to die (gentle).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "pass away means to die (gentle)."
+    }
+   ],
+   "ecran": {
+    "mot": "pass away",
+    "exemple": "He passed away peacefully.",
+    "sens": "to die (gentle)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The late. The late Dr Mensah",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "the late. the late Dr Mensah"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The late means who has died.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "the late means who has died."
+    }
+   ],
+   "ecran": {
+    "mot": "the late",
+    "exemple": "the late Dr Mensah",
+    "sens": "who has died"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Let someone go. They let him go.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "let someone go. They let him go."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Let someone go means to dismiss an employee.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "let someone go means to dismiss an employee."
+    }
+   ],
+   "ecran": {
+    "mot": "let someone go",
+    "exemple": "They let him go.",
+    "sens": "to dismiss an employee"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Between jobs. I'm between jobs.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "between jobs. I'm between jobs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Between jobs means not working at present.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "between jobs means not working at present."
+    }
+   ],
+   "ecran": {
+    "mot": "between jobs",
+    "exemple": "I'm between jobs.",
+    "sens": "not working at present"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "No mean feat. That's no mean feat.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "no mean feat. That's no mean feat."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No mean feat means a great achievement.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "no mean feat means a great achievement."
+    }
+   ],
+   "ecran": {
+    "mot": "no mean feat",
+    "exemple": "That's no mean feat.",
+    "sens": "a great achievement"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Not unlike. It's not unlike chess.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "not unlike. It's not unlike chess."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not unlike means quite similar to.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "not unlike means quite similar to."
+    }
+   ],
+   "ecran": {
+    "mot": "not unlike",
+    "exemple": "It's not unlike chess.",
+    "sens": "quite similar to"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Blunt. Let me be blunt.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "blunt. Let me be blunt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Blunt means saying exactly what you think.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "blunt means saying exactly what you think."
+    }
+   ],
+   "ecran": {
+    "mot": "blunt",
+    "exemple": "Let me be blunt.",
+    "sens": "saying exactly what you think"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Downsizing. Downsizing at the factory",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "downsizing. downsizing at the factory"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Downsizing means cutting jobs.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "downsizing means cutting jobs."
+    }
+   ],
+   "ecran": {
+    "mot": "downsizing",
+    "exemple": "downsizing at the factory",
+    "sens": "cutting jobs"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tactful. A tactful answer",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "tactful. a tactful answer"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tactful means careful not to hurt feelings.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tactful means careful not to hurt feelings."
+    }
+   ],
+   "ecran": {
+    "mot": "tactful",
+    "exemple": "a tactful answer",
+    "sens": "careful not to hurt feelings"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shrink. The economy shrank.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "shrink. The economy shrank."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shrink means to become smaller.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "shrink means to become smaller."
+    }
+   ],
+   "ecran": {
+    "mot": "shrink",
+    "exemple": "The economy shrank.",
+    "sens": "to become smaller"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My grandfather passed out last year. (meaning he died)",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My grandfather passed away last year.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pass out means faint.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Pass out = faint."
+    }
+   ],
+   "ecran": {
+    "faux": "My grandfather passed out last year. (meaning he died)",
+    "juste": "My grandfather passed away last year.",
+    "pourquoi": "Pass out = faint.",
+    "aide_fr": "Pass out = s'évanouir."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The late Mr Sow will arrive at noon.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Mr Sow is late; he will arrive at noon.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The late plus name means dead.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "The late + name = dead."
+    }
+   ],
+   "ecran": {
+    "faux": "The late Mr Sow will arrive at noon.",
+    "juste": "Mr Sow is late; he will arrive at noon.",
+    "pourquoi": "The late + name = dead.",
+    "aide_fr": "The late + nom = défunt."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It isn't uncommon that people forget.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It isn't uncommon for people to forget.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pattern for… to.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "It isn't uncommon that people forget.",
+    "juste": "It isn't uncommon for people to forget.",
+    "pourquoi": "Pattern for… to.",
+    "aide_fr": "Structure for… to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am not agree, but it's not bad.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't agree, but it's not bad.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "I am not agree, but it's not bad.",
+    "juste": "I don't agree, but it's not bad.",
+    "pourquoi": "Agree is a verb.",
+    "aide_fr": "Agree est un verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't know nobody here.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I don't know anybody here. Or I know nobody here.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I don't know anybody here. / I know nobody here.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "One negative only.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I don't know nobody here.",
+    "juste": "I don't know anybody here. / I know nobody here.",
+    "pourquoi": "One negative only.",
+    "aide_fr": "Une seule négation."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Aberdeen, Rosalie tells her husband Callum about a flat she has visited.",
+   "personnages": {
+    "Callum": "etudiant-pied",
+    "Rosalie": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Callum",
+     "dit": "So, what's it like? The advert said “cosy”.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "cosy = estate-agent word for small."
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "Cosy means you can cook without leaving the bed.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "She translates the euphemism."
+    },
+    {
+     "qui": "Callum",
+     "dit": "Ah. And “full of potential”?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Another classic."
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "There's no floor in the bathroom.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Potential = work to do."
+    },
+    {
+     "qui": "Callum",
+     "dit": "That's not ideal.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "Understatement: it's terrible."
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "The view isn't bad, though. You can see the harbour.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Litotes: the view is good."
+    },
+    {
+     "qui": "Callum",
+     "dit": "And the price?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "The hard question."
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "Let's say it's not without ambition.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Litotes: far too high."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Callum": "etudiant-pied",
+    "Rosalie": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Callum",
+     "dit": "So, what's it like? The advert said “cosy”.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "Cosy means you can cook without leaving the bed.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Callum",
+     "dit": "Ah. And “full of potential”?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Rosalie",
+     "dit": "There's no floor in the bathroom.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the direct meaning.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the direct meaning.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "He's between jobs. (He's unemployed. Or He has two jobs.)",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "He's between jobs. (He's unemployed. / He has two jobs.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “He's unemployed”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "He's between jobs. (He's unemployed. / He has two jobs.)",
+    "reponse": "He's unemployed.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the direct meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The late Mrs Kerr (is dead or is not on time)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "The late Mrs Kerr (is dead / is not on time)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is dead”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "The late Mrs Kerr (is dead / is not on time)",
+    "reponse": "is dead",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the direct meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They let her go. (They dismissed her. Or They let her leave early.)",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "They let her go. (They dismissed her. / They let her leave early.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “They dismissed her”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "They let her go. (They dismissed her. / They let her leave early.)",
+    "reponse": "They dismissed her.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite with not and the word given.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Rewrite with not and the word given.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "It's quite common. (uncommon)",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's not uncommon. Or It isn't uncommon”.",
+     "pose": "pouce",
+     "duree": 4.3,
+     "ecrit": "The answer is “It's not uncommon. / It isn't uncommon”."
+    }
+   ],
+   "ecran": {
+    "question": "It's quite common. (uncommon)",
+    "reponse": "It's not uncommon. / It isn't uncommon.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite with not and the word given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The result is good. (bad)",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The result is not bad. Or The result isn't bad”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “The result is not bad. / The result isn't bad”."
+    }
+   ],
+   "ecran": {
+    "question": "The result is good. (bad)",
+    "reponse": "The result is not bad. / The result isn't bad.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Rewrite with not and the word given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Her style is similar to mine. (unlike)",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Her style is not unlike mine”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "Her style is similar to mine. (unlike)",
+    "reponse": "Her style is not unlike mine.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Euphemism: gentle word; litotes: denying the opposite.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pass away means die; pass out means faint.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Pass away = die; pass out = faint."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The late Mr X is dead, not delayed.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not uncommon for someone to do something.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Euphemism: gentle word; litotes: denying the opposite.",
+     "Pass away = die; pass out = faint.",
+     "The late Mr X is dead, not delayed.",
+     "Not uncommon for someone to do something."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-241/"
+}

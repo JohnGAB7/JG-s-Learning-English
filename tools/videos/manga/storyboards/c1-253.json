@@ -1,0 +1,1211 @@
+{
+ "id": "c1-253",
+ "niveau": "C1",
+ "numero": 253,
+ "titre": "Writing an English-style CV",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 514.0,
+ "personnages_secondaires": {
+  "Marcus": "voisin-cles-pied",
+  "Ludivine": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Ottawa, Ludivine has her résumé checked by Marcus, an employment adviser.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have lead a team of six.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing an English-style CV.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Led a team of six.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Writing an English-style CV",
+    "niveau": "C1",
+    "numero": 253
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In the UK and Ireland, CV is used for every job. In the US and English-speaking Canada, the word is résumé; there, CV mostly means the long document of academics and doctors.",
+     "pose": "presente",
+     "duree": 13.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Profile (3 lines) plus action verb plus what plus measured result.",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "Look at the board. profile (3 lines) + action verb + what + measured result."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "profile (3 lines) + action verb + what + measured result",
+    "titre": "CV or résumé?",
+    "aide_fr": "CV ou résumé ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One or two pages. Leave out (UK, US, Canada). Most recent first. A4 (UK); Letter (US, Canada). Only if requested.",
+     "pose": "montre",
+     "duree": 8.6,
+     "ecrit": "one or two pages. leave out (UK, US, Canada). most recent first. A4 (UK); Letter (US, Canada). only if requested."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Point",
+     "Common practice"
+    ],
+    "lignes": [
+     [
+      "length",
+      "one or two pages"
+     ],
+     [
+      "photo, age, marital status",
+      "leave out (UK, US, Canada)"
+     ],
+     [
+      "order",
+      "most recent first"
+     ],
+     [
+      "paper",
+      "A4 (UK); Letter (US, Canada)"
+     ],
+     [
+      "references",
+      "only if requested"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three lines at the top: who you are, your strongest evidence, what you are looking for. No I, no empty adjectives.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "The profile",
+    "tableau": {
+     "entetes": [
+      "Weak",
+      "Strong"
+     ],
+     "lignes": [
+      [
+       "Dynamic, motivated person seeking new challenges.",
+       "Bilingual nurse with six years' experience in emergency care, now seeking a team-leader role."
+      ],
+      [
+       "Hard-working and good with people.",
+       "Shop manager who raised customer ratings from 3.6 to 4.7 in two years."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Begin each line with a verb: past simple for former jobs, present for your current one. Drop I and often articles. Add a figure, and a true one.",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "titre": "Action verb + result",
+    "tableau": {
+     "entetes": [
+      "Duty",
+      "Achievement"
+     ],
+     "lignes": [
+      [
+       "Responsible for training",
+       "Trained 25 new drivers in one year"
+      ],
+      [
+       "Worked on the budget",
+       "Cut stationery costs by 18%"
+      ],
+      [
+       "Helped with a website",
+       "Redesigned the website, doubling online bookings"
+      ],
+      [
+       "Did meetings",
+       "Chaired weekly meetings of a team of twelve"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choose the verb that states your exact role. Do not exaggerate: led is not helped.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Precise verbs",
+    "tableau": {
+     "entetes": [
+      "Role",
+      "Verbs"
+     ],
+     "lignes": [
+      [
+       "lead",
+       "led, managed, supervised, chaired"
+      ],
+      [
+       "create",
+       "designed, launched, set up, developed"
+      ],
+      [
+       "improve",
+       "improved, reduced, streamlined, increased"
+      ],
+      [
+       "help",
+       "supported, assisted, contributed to"
+      ],
+      [
+       "analyse",
+       "analysed, assessed, researched"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keep the name of your degree and explain it in brackets, without claiming official equivalence. Give a level for languages. Reuse the words of the advert: many companies sort CVs with software.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Education, languages and keywords",
+    "tableau": {
+     "entetes": [
+      "Item",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "degree",
+       "Licence in Biology (three-year university degree)"
+      ],
+      [
+       "languages",
+       "French (native), English (C1), Dutch (B1)"
+      ],
+      [
+       "work placement",
+       "Internship, Royal Museum, Antwerp"
+      ],
+      [
+       "voluntary work",
+       "Volunteer first-aider since 2022"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Please leave out your date of birth.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leave out means omit.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "leave out = omit."
+    }
+   ],
+   "ecran": {
+    "phrase": "Please leave out your date of birth.",
+    "note": "leave out = omit."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My CV is two pages long.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "British usage; an American would say résumé.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "My CV is two pages long.",
+    "note": "British usage; an American would say résumé."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bilingual accountant with eight years' experience in the hotel sector.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Years' takes an apostrophe.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "years' takes an apostrophe."
+    }
+   ],
+   "ecran": {
+    "phrase": "Bilingual accountant with eight years' experience in the hotel sector.",
+    "note": "years' takes an apostrophe."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Trained 25 new drivers in one year.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "No subject, a verb, a figure.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Trained 25 new drivers in one year.",
+    "note": "No subject, a verb, a figure."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Redesigned the website, doubling online bookings.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "-ing clause for the result.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Redesigned the website, doubling online bookings.",
+    "note": "-ing clause for the result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Launched a tutoring scheme for forty pupils.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Launch means start something new.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "launch = start something new."
+    }
+   ],
+   "ecran": {
+    "phrase": "Launched a tutoring scheme for forty pupils.",
+    "note": "launch = start something new."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "CV; résumé (noun); resume (continue).",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "CV /ˌsiː ˈviː/; résumé /ˈrezəmeɪ/ (noun); resume /rɪˈzjuːm/ (continue)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "CV /ˌsiː ˈviː/; résumé /ˈrezəmeɪ/ (noun); resume /rɪˈzjuːm/ (continue)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Led rhymes with red: ⟦led⟧.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "led rhymes with red: /led/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "led rhymes with red: /led/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Supervised, analysed.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "supervised /ˈsuːpəvaɪzd/, analysed /ˈænəlaɪzd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "supervised /ˈsuːpəvaɪzd/, analysed /ˈænəlaɪzd/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Résumé. Send your résumé.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "résumé. Send your résumé."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Résumé means a CV (US, Canada).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "résumé means a CV (US, Canada)."
+    }
+   ],
+   "ecran": {
+    "mot": "résumé",
+    "exemple": "Send your résumé.",
+    "sens": "a CV (US, Canada)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Achievement. List your achievements.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "achievement. List your achievements."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Achievement means something done successfully.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "achievement means something done successfully."
+    }
+   ],
+   "ecran": {
+    "mot": "achievement",
+    "exemple": "List your achievements.",
+    "sens": "something done successfully"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Streamline. Streamline a process",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "streamline. streamline a process"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Streamline means to make simpler and faster.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "streamline means to make simpler and faster."
+    }
+   ],
+   "ecran": {
+    "mot": "streamline",
+    "exemple": "streamline a process",
+    "sens": "to make simpler and faster"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Launch. Launch a project",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "launch. launch a project"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Launch means to start something new.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "launch means to start something new."
+    }
+   ],
+   "ecran": {
+    "mot": "launch",
+    "exemple": "launch a project",
+    "sens": "to start something new"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Internship. A paid internship",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "internship. a paid internship"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Internship means work experience for a student.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "internship means work experience for a student."
+    }
+   ],
+   "ecran": {
+    "mot": "internship",
+    "exemple": "a paid internship",
+    "sens": "work experience for a student"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Seek. Seeking a new role",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "seek. seeking a new role"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Seek means to look for (formal).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "seek means to look for (formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "seek",
+    "exemple": "seeking a new role",
+    "sens": "to look for (formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Skills. Key skills",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "skills. key skills"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Skills means abilities.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "skills means abilities."
+    }
+   ],
+   "ecran": {
+    "mot": "skills",
+    "exemple": "key skills",
+    "sens": "abilities"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tailor. Tailor your CV to the job",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "tailor. tailor your CV to the job"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tailor means to adapt for a purpose.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tailor means to adapt for a purpose."
+    }
+   ],
+   "ecran": {
+    "mot": "tailor",
+    "exemple": "tailor your CV to the job",
+    "sens": "to adapt for a purpose"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keyword. Use the keywords.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "keyword. Use the keywords."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keyword means an important word in a text.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "keyword means an important word in a text."
+    }
+   ],
+   "ecran": {
+    "mot": "keyword",
+    "exemple": "Use the keywords.",
+    "sens": "an important word in a text"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Voluntary work. She does voluntary work.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "voluntary work. She does voluntary work."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Voluntary work means unpaid work to help others.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "voluntary work means unpaid work to help others."
+    }
+   ],
+   "ecran": {
+    "mot": "voluntary work",
+    "exemple": "She does voluntary work.",
+    "sens": "unpaid work to help others"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have lead a team of six.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Led a team of six.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Led, without I.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I have lead a team of six.",
+    "juste": "Led a team of six.",
+    "pourquoi": "Led, without I.",
+    "aide_fr": "Led, sans I."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Formation: 2018–2021",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Education: 2018–2021.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Studies means education.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Studies = education."
+    }
+   ],
+   "ecran": {
+    "faux": "Formation: 2018–2021",
+    "juste": "Education: 2018–2021",
+    "pourquoi": "Studies = education.",
+    "aide_fr": "Formation = education ou training."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Stage at Air Sud",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "stage at Air Sud"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: internship at Air Sud.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Work experience for students means internship.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Work experience for students = internship."
+    }
+   ],
+   "ecran": {
+    "faux": "stage at Air Sud",
+    "juste": "internship at Air Sud",
+    "pourquoi": "Work experience for students = internship.",
+    "aide_fr": "Stage = internship (UK aussi : placement)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Married, two children, 34 years old",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: (nothing).",
+     "pose": "montre",
+     "duree": 1.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leave it out.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "Married, two children, 34 years old",
+    "juste": "(nothing)",
+    "pourquoi": "Leave it out.",
+    "aide_fr": "À omettre."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Eight years experience",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "eight years experience"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: eight years' experience or eight years of experience.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "Oops! Say: eight years' experience / eight years of experience.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apostrophe or of.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "eight years experience",
+    "juste": "eight years' experience / eight years of experience",
+    "pourquoi": "Apostrophe or of.",
+    "aide_fr": "Apostrophe ou of."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Ottawa, Ludivine has her résumé checked by Marcus, an employment adviser.",
+   "personnages": {
+    "Marcus": "voisin-cles-pied",
+    "Ludivine": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marcus",
+     "dit": "Nice photo. It has to go, though.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Not used in Canada."
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "Really? In France, it used to be normal.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A cultural difference."
+    },
+    {
+     "qui": "Marcus",
+     "dit": "Here it can lead to bias, so employers prefer not to see one.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "The reason."
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "All right. And “responsible for the reception desk”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A duty, not a result."
+    },
+    {
+     "qui": "Marcus",
+     "dit": "What did you change while you were there?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "The key question."
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "I set up online check-in. Queues went from twenty minutes to five.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "A real achievement."
+    },
+    {
+     "qui": "Marcus",
+     "dit": "That's your first line!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Verb + result."
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "“Set up online check-in, cutting queues from twenty minutes to five.”",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A perfect line."
+    },
+    {
+     "qui": "Marcus",
+     "dit": "I'd interview you.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "The aim of a résumé."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Marcus": "voisin-cles-pied",
+    "Ludivine": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Marcus",
+     "dit": "Nice photo. It has to go, though.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "Really? In France, it used to be normal.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Marcus",
+     "dit": "Here it can lead to bias, so employers prefer not to see one.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Ludivine",
+     "dit": "All right. And “responsible for the reception desk”?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Résumé for Canada: write K (keep) or R (remove).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Résumé for Canada: write K (keep) or R (remove).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Marital status",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "marital status",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "marital status",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Résumé for Canada: write K (keep) or R (remove).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Languages and levels",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "ecrit": "languages and levels",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “K”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "languages and levels",
+    "reponse": "K",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Résumé for Canada: write K (keep) or R (remove).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Photograph",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "photograph",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "photograph",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "(Chaired or Sat) weekly meetings of eight people",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "(Chaired / Sat) weekly meetings of eight people",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Chaired”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(Chaired / Sat) weekly meetings of eight people",
+    "reponse": "Chaired",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Launched or Threw) a new magazine in 2023",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "(Launched / Threw) a new magazine in 2023",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Launched”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(Launched / Threw) a new magazine in 2023",
+    "reponse": "Launched",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Streamlined or Straightened) the ordering process",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "(Streamlined / Straightened) the ordering process",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Streamlined”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(Streamlined / Straightened) the ordering process",
+    "reponse": "Streamlined",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "CV (UK); résumé (US, Canada).",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "No photo, age or marital status.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Action verb plus true, measured result.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Action verb + true, measured result."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Led is the past of lead.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "CV (UK); résumé (US, Canada).",
+     "No photo, age or marital status.",
+     "Action verb + true, measured result.",
+     "Led is the past of lead."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-253/"
+}

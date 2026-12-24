@@ -1,0 +1,1245 @@
+{
+ "id": "c1-239",
+ "niveau": "C1",
+ "numero": 239,
+ "titre": "Connotation and word choice",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 555.0,
+ "personnages_secondaires": {
+  "Solène": "infirmiere-pied",
+  "Desmond": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a magazine in Ottawa, Solène is editing Desmond's article.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "He is a notorious scientist who won the Nobel Prize.",
+     "pose": "inquiete",
+     "duree": 4.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Connotation and word choice.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: He is a renowned scientist who won the Nobel Prize.",
+     "pose": "pouce",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Connotation and word choice",
+    "niveau": "C1",
+    "numero": 239
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Denotation is the dictionary meaning; connotation is what the word evokes: judgement, emotion, period, social setting. Two words may share the first and clash on the second.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Meaning (denotation) plus judgement plus strength plus usual company plus period means the right word.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Look at the board. meaning (denotation) + judgement + strength + usual company + period = the right word."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "meaning (denotation) + judgement + strength + usual company + period = the right word",
+    "titre": "Denotation and connotation",
+    "aide_fr": "Dénotation et connotation"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Skinny, scrawny. Stingy, mean. Stubborn, pig-headed. Arrogant, cocky. Nosy.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "skinny, scrawny. stingy, mean. stubborn, pig-headed. arrogant, cocky. nosy."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Positive",
+     "Neutral",
+     "Negative"
+    ],
+    "lignes": [
+     [
+      "slim, slender",
+      "thin",
+      "skinny, scrawny"
+     ],
+     [
+      "thrifty",
+      "careful with money",
+      "stingy, mean"
+     ],
+     [
+      "determined",
+      "firm",
+      "stubborn, pig-headed"
+     ],
+     [
+      "confident",
+      "self-assured",
+      "arrogant, cocky"
+     ],
+     [
+      "curious",
+      "interested",
+      "nosy"
+     ],
+     [
+      "youthful",
+      "young",
+      "childish, immature"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some apparently neutral words mostly occur with negative things, or positive ones. Linguists call this semantic prosody. Using the word the other way sounds wrong or ironic.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "The company words keep",
+    "tableau": {
+     "entetes": [
+      "Word",
+      "Usual company",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "cause (verb)",
+       "often negative",
+       "cause damage, delays, concern"
+      ],
+      [
+       "commit",
+       "negative",
+       "commit a crime, an error"
+      ],
+      [
+       "bring about",
+       "neutral or positive",
+       "bring about change"
+      ],
+      [
+       "utterly",
+       "often negative",
+       "utterly useless, utterly exhausted"
+      ],
+      [
+       "rife with",
+       "negative",
+       "rife with corruption"
+      ],
+      [
+       "be steeped in",
+       "rather positive",
+       "steeped in history"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the press and politics, vocabulary takes sides before the argument starts. Ask: which word would the other side use?",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "In British English, scheme is neutral: a pension scheme. In American English it often suggests something dishonest.",
+     "pose": "reflechi",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Loaded and neutral words",
+    "tableau": {
+     "entetes": [
+      "Loaded",
+      "More neutral"
+     ],
+     "lignes": [
+      [
+       "regime",
+       "government"
+      ],
+      [
+       "scheme (US, often suspicious)",
+       "plan, programme"
+      ],
+      [
+       "slash spending",
+       "reduce spending"
+      ],
+      [
+       "a crackdown on",
+       "stricter enforcement of"
+      ],
+      [
+       "to claim",
+       "to say, to state"
+      ],
+      [
+       "so-called experts",
+       "experts"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Connotation also covers intensity (annoyed, angry, furious, livid), the age of a word (wireless for radio) and respect for people. When talking about people, prefer the term they use themselves and avoid turning adjectives into labels.",
+     "pose": "explique",
+     "duree": 15.4
+    }
+   ],
+   "ecran": {
+    "titre": "Strength and period",
+    "tableau": {
+     "entetes": [
+      "Avoid",
+      "Prefer"
+     ],
+     "lignes": [
+      [
+       "the disabled",
+       "disabled people"
+      ],
+      [
+       "an old man (in his presence)",
+       "an older man, an elderly man"
+      ],
+      [
+       "a foreigner (depending on tone)",
+       "someone from abroad, an international student"
+      ],
+      [
+       "a cheap restaurant (as praise)",
+       "an affordable restaurant"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three steps: read the dictionary labels (disapproving, humorous, old-fashioned, formal); read at least five real examples; ask which subjects and objects accompany the word.",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "How to check",
+    "tableau": {
+     "entetes": [
+      "Label",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "disapproving",
+       "notorious (famous for something bad)"
+      ],
+      [
+       "approving",
+       "streetwise"
+      ],
+      [
+       "humorous",
+       "to partake (of a drink)"
+      ],
+      [
+       "old-fashioned",
+       "dreadful weather"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My grandmother was thrifty; my uncle is just stingy.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same habit, opposite judgement.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandmother was thrifty; my uncle is just stingy.",
+    "note": "Same habit, opposite judgement."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm determined, you're stubborn, he's pig-headed.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A classic joke pattern: the judgement hardens with distance.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm determined, you're stubborn, he's pig-headed.",
+    "note": "A classic joke pattern: the judgement hardens with distance."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The new law brought about a real improvement.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Caused an improvement” is possible but less natural.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The new law brought about a real improvement.",
+    "note": "“Caused an improvement” is possible but less natural."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The office was rife with rumours.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Rife with: something unwelcome is everywhere.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "rife with: something unwelcome is everywhere."
+    }
+   ],
+   "ecran": {
+    "phrase": "The office was rife with rumours.",
+    "note": "rife with: something unwelcome is everywhere."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The minister claimed that the figures were accurate.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Claim hints that the writer has doubts.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "claim hints that the writer has doubts."
+    }
+   ],
+   "ecran": {
+    "phrase": "The minister claimed that the figures were accurate.",
+    "note": "claim hints that the writer has doubts."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The council slashed the library budget.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Slash means violent image, critical tone.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "slash = violent image, critical tone."
+    }
+   ],
+   "ecran": {
+    "phrase": "The council slashed the library budget.",
+    "note": "slash = violent image, critical tone."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Notorious and famous.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "notorious /nəʊˈtɔːriəs/ and famous /ˈfeɪməs/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "notorious /nəʊˈtɔːriəs/ and famous /ˈfeɪməs/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Thrifty, stingy: the g in stingy is ⟦dʒ⟧.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "thrifty /ˈθrɪfti/, stingy /ˈstɪndʒi/: the g in stingy is /dʒ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "thrifty /ˈθrɪfti/, stingy /ˈstɪndʒi/: the g in stingy is /dʒ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tone can reverse connotation: “Oh, brilliant” with a flat falling voice is ironic.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Oh, brilliant.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Tone can reverse connotation: “Oh, brilliant” with a flat falling voice is ironic."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Connotation. The word has negative connotations.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "connotation. The word has negative connotations."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Connotation means a feeling or idea a word suggests.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "connotation means a feeling or idea a word suggests."
+    }
+   ],
+   "ecran": {
+    "mot": "connotation",
+    "exemple": "The word has negative connotations.",
+    "sens": "a feeling or idea a word suggests"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Loaded. That's a loaded question.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "loaded. That's a loaded question."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Loaded means containing a hidden judgement.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "loaded means containing a hidden judgement."
+    }
+   ],
+   "ecran": {
+    "mot": "loaded",
+    "exemple": "That's a loaded question.",
+    "sens": "containing a hidden judgement"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Notorious. A notorious criminal",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "notorious. a notorious criminal"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Notorious means famous for something bad.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "notorious means famous for something bad."
+    }
+   ],
+   "ecran": {
+    "mot": "notorious",
+    "exemple": "a notorious criminal",
+    "sens": "famous for something bad"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Renowned. A renowned surgeon",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "renowned. a renowned surgeon"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Renowned means famous for something good.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "renowned means famous for something good."
+    }
+   ],
+   "ecran": {
+    "mot": "renowned",
+    "exemple": "a renowned surgeon",
+    "sens": "famous for something good"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Thrifty. A thrifty household",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "thrifty. a thrifty household"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Thrifty means careful with money (approving).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "thrifty means careful with money (approving)."
+    }
+   ],
+   "ecran": {
+    "mot": "thrifty",
+    "exemple": "a thrifty household",
+    "sens": "careful with money (approving)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stingy. Don't be stingy with the cheese!",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stingy. Don't be stingy with the cheese!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stingy means unwilling to spend or give.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "stingy means unwilling to spend or give."
+    }
+   ],
+   "ecran": {
+    "mot": "stingy",
+    "exemple": "Don't be stingy with the cheese!",
+    "sens": "unwilling to spend or give"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nosy. Our nosy neighbour",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "nosy. our nosy neighbour"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nosy means too interested in other people's lives.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "nosy means too interested in other people's lives."
+    }
+   ],
+   "ecran": {
+    "mot": "nosy",
+    "exemple": "our nosy neighbour",
+    "sens": "too interested in other people's lives"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Childlike. Childlike wonder",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "childlike. childlike wonder"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Childlike means having the good qualities of a child.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "childlike means having the good qualities of a child."
+    }
+   ],
+   "ecran": {
+    "mot": "childlike",
+    "exemple": "childlike wonder",
+    "sens": "having the good qualities of a child"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Imply. Are you implying that I lied?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "imply. Are you implying that I lied?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Imply means to suggest without saying directly.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "imply means to suggest without saying directly."
+    }
+   ],
+   "ecran": {
+    "mot": "imply",
+    "exemple": "Are you implying that I lied?",
+    "sens": "to suggest without saying directly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Biased. A biased report",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "biased. a biased report"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Biased means unfairly favouring one side.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "biased means unfairly favouring one side."
+    }
+   ],
+   "ecran": {
+    "mot": "biased",
+    "exemple": "a biased report",
+    "sens": "unfairly favouring one side"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He is a notorious scientist who won the Nobel Prize.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He is a renowned scientist who won the Nobel Prize.",
+     "pose": "montre",
+     "duree": 5.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Notorious means known for something bad.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Notorious = known for something bad."
+    }
+   ],
+   "ecran": {
+    "faux": "He is a notorious scientist who won the Nobel Prize.",
+    "juste": "He is a renowned scientist who won the Nobel Prize.",
+    "pourquoi": "Notorious = known for something bad.",
+    "aide_fr": "Notorious = connu pour quelque chose de mal."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Your sister is very skinny, she looks great!",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Your sister is very slim, she looks great!",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Skinny is often critical.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Your sister is very skinny, she looks great!",
+    "juste": "Your sister is very slim, she looks great!",
+    "pourquoi": "Skinny is often critical.",
+    "aide_fr": "Skinny est souvent critique."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My boss is very curious about my private life; I don't like it.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My boss is very nosy about my private life; I don't like it.",
+     "pose": "montre",
+     "duree": 6.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To criticise: nosy.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "My boss is very curious about my private life; I don't like it.",
+    "juste": "My boss is very nosy about my private life; I don't like it.",
+    "pourquoi": "To criticise: nosy.",
+    "aide_fr": "Pour critiquer : nosy."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She has a childish charm that everyone loves.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has a childlike charm that everyone loves.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Childish means immature; childlike means positive.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Childish = immature; childlike = positive."
+    }
+   ],
+   "ecran": {
+    "faux": "She has a childish charm that everyone loves.",
+    "juste": "She has a childlike charm that everyone loves.",
+    "pourquoi": "Childish = immature; childlike = positive.",
+    "aide_fr": "Childish = puéril ; childlike = positif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The programme caused great success.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The programme brought great success. Or The programme was a great success.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: The programme brought great success. / The programme was a great success.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cause attracts negative results.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The programme caused great success.",
+    "juste": "The programme brought great success. / The programme was a great success.",
+    "pourquoi": "Cause attracts negative results.",
+    "aide_fr": "Cause appelle le négatif."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a magazine in Ottawa, Solène is editing Desmond's article.",
+   "personnages": {
+    "Solène": "infirmiere-pied",
+    "Desmond": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Solène",
+     "dit": "You've written that the mayor “admitted” meeting the developers.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "admit implies guilt."
+    },
+    {
+     "qui": "Desmond",
+     "dit": "Well, he did meet them.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "The fact itself is true."
+    },
+    {
+     "qui": "Solène",
+     "dit": "Yes, but “admitted” implies he had something to hide. Did he?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Naming the connotation."
+    },
+    {
+     "qui": "Desmond",
+     "dit": "Not that I know of. “Confirmed”, then?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "confirm is neutral."
+    },
+    {
+     "qui": "Solène",
+     "dit": "Much fairer. And “a handful of protesters”?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "handful makes the group look small."
+    },
+    {
+     "qui": "Desmond",
+     "dit": "There were about sixty.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "The fact."
+    },
+    {
+     "qui": "Solène",
+     "dit": "Then say sixty and let readers decide.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A number beats an adjective."
+    },
+    {
+     "qui": "Desmond",
+     "dit": "You're ruthless. In the nicest possible sense!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "He corrects the connotation himself."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Solène": "infirmiere-pied",
+    "Desmond": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Solène",
+     "dit": "You've written that the mayor “admitted” meeting the developers.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Desmond",
+     "dit": "Well, he did meet them.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Solène",
+     "dit": "Yes, but “admitted” implies he had something to hide. Did he?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Desmond",
+     "dit": "Not that I know of. “Confirmed”, then?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (positive) or N (negative) for the word given.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write P (positive) or N (negative) for the word given.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Scrawny",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "scrawny",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “N”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "scrawny",
+    "reponse": "N",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (positive) or N (negative) for the word given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slender",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "slender",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "slender",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (positive) or N (negative) for the word given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pig-headed",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "pig-headed",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “N”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "pig-headed",
+    "reponse": "N",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the intention given.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose according to the intention given.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Praise: She is very (thrifty or stingy).",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "Praise: She is very (thrifty / stingy).",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “thrifty”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Praise: She is very (thrifty / stingy).",
+    "reponse": "thrifty",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the intention given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Criticism: He is so (curious or nosy)!",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "Criticism: He is so (curious / nosy)!",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “nosy”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Criticism: He is so (curious / nosy)!",
+    "reponse": "nosy",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose according to the intention given.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neutral: The minister (said or claimed) that taxes would rise.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "Neutral: The minister (said / claimed) that taxes would rise.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “said”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Neutral: The minister (said / claimed) that taxes would rise.",
+    "reponse": "said",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Denotation means meaning; connotation means judgement and emotion.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Denotation = meaning; connotation = judgement and emotion."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Notorious is never a compliment.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Childish criticises, childlike praises.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Claim, admit, regime: words that take sides.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Denotation = meaning; connotation = judgement and emotion.",
+     "Notorious is never a compliment.",
+     "Childish criticises, childlike praises.",
+     "Claim, admit, regime: words that take sides."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-239/"
+}

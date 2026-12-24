@@ -1,0 +1,1161 @@
+{
+ "id": "c1-286",
+ "niveau": "C1",
+ "numero": 286,
+ "titre": "The IELTS speaking test",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 564.0,
+ "personnages_secondaires": {
+  "Declan": "voisin-cles-pied",
+  "Marguerite": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Practice in Luxembourg: Marguerite plays the candidate, Declan the examiner.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes. (silence)",
+     "pose": "inquiete",
+     "duree": 0.9,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The IELTS speaking test.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I do, especially in winter.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The IELTS speaking test",
+    "niveau": "C1",
+    "numero": 286
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The test is the same for Academic and General Training.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Part 1: answer plus reason; Part 2: story from 5 words; Part 3: position plus nuance plus example.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. Part 1: answer + reason; Part 2: story from 5 words; Part 3: position + nuance + example."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Part 1: answer + reason; Part 2: story from 5 words; Part 3: position + nuance + example",
+    "titre": "The three parts",
+    "aide_fr": "Les trois parties"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Identity, familiar topics. A card, 1 min to prepare, 1 to 2 min speaking. Abstract discussion linked to Part 2.",
+     "pose": "montre",
+     "duree": 8.6,
+     "ecrit": "identity, familiar topics. a card, 1 min to prepare, 1 to 2 min speaking. abstract discussion linked to Part 2."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Part",
+     "Length",
+     "Content"
+    ],
+    "lignes": [
+     [
+      "Part 1",
+      "4–5 min",
+      "identity, familiar topics"
+     ],
+     [
+      "Part 2",
+      "3–4 min",
+      "a card, 1 min to prepare, 1 to 2 min speaking"
+     ],
+     [
+      "Part 3",
+      "4–5 min",
+      "abstract discussion linked to Part 2"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Two or three sentences per answer: answer, reason or example. Not one word, not a speech.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Part 1: opening up",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Too short",
+      "Good"
+     ],
+     "lignes": [
+      [
+       "Do you like cooking?",
+       "Yes.",
+       "I do, mostly at weekends. During the week, I'm too tired to do more than pasta."
+      ],
+      [
+       "Where do you live?",
+       "In Lyon.",
+       "In Lyon, near the river. It's noisy, but I love the market."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the preparation minute, note five words, not sentences. Follow the points on the card, but tell a story: when, where, who, one detail, how you felt. If you finish early, compare with today.",
+     "pose": "explique",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "titre": "Part 2: talking for two minutes",
+    "tableau": {
+     "entetes": [
+      "Card",
+      "Five words"
+     ],
+     "lignes": [
+      [
+       "Describe an object that matters to you.",
+       "radio – grandmother – kitchen – 6 a.m. – silence"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The topic moves from personal to general: society, the future, causes. Take a position, qualify it, give an example.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Part 3: thinking aloud",
+    "tableau": {
+     "entetes": [
+      "Function",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "think",
+       "That's an interesting one. I'd say…"
+      ],
+      [
+       "qualify",
+       "It depends on the age group."
+      ],
+      [
+       "speculate",
+       "I imagine that, in twenty years,…"
+      ],
+      [
+       "compare",
+       "My grandparents would never have thrown it away."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Asking for a repeat is not a mistake. Reciting is.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "Rescue phrases",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "did not hear",
+       "Sorry, could you say that again?"
+      ],
+      [
+       "unknown word",
+       "What do you mean by “heirloom”?"
+      ],
+      [
+       "correct yourself",
+       "…or rather, my grandfather."
+      ],
+      [
+       "no idea",
+       "I've never really thought about it, but…"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The whole test lasts between eleven and fourteen minutes.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Last means continue for a time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "last = continue for a time."
+    }
+   ],
+   "ecran": {
+    "phrase": "The whole test lasts between eleven and fourteen minutes.",
+    "note": "last = continue for a time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I do, mostly at weekends.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I do is more natural than “Yes, I like”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I do, mostly at weekends.",
+    "note": "I do is more natural than “Yes, I like”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To be honest, I've never been keen on sport.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A negative answer is perfectly fine.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "To be honest, I've never been keen on sport.",
+    "note": "A negative answer is perfectly fine."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The object I'd like to talk about is my grandmother's radio.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "A simple, confident opening.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The object I'd like to talk about is my grandmother's radio.",
+    "note": "A simple, confident opening."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Looking back, I think it was my first English teacher.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Looking back means when I remember it now.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "looking back = when I remember it now."
+    }
+   ],
+   "ecran": {
+    "phrase": "Looking back, I think it was my first English teacher.",
+    "note": "looking back = when I remember it now."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "People are far less attached to objects than they used to be.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Far less… than they used to be.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "far less… than they used to be."
+    }
+   ],
+   "ecran": {
+    "phrase": "People are far less attached to objects than they used to be.",
+    "note": "far less… than they used to be."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Pace: clear beats fast.",
+     "pose": "ecoute",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Clear beats fast.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Pace: clear beats fast."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stress the important words: my GRANDmother's RAdio.",
+     "pose": "ecoute",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: My grandmother's radio.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stress the important words: my GRANDmother's RAdio."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Heirloom: silent h; an object passed down in a family.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "heirloom /ˈeəluːm/: silent h; an object passed down in a family."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "heirloom /ˈeəluːm/: silent h; an object passed down in a family."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Examiner. A friendly examiner",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "examiner. a friendly examiner"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Examiner means a person who gives an exam.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "examiner means a person who gives an exam."
+    }
+   ],
+   "ecran": {
+    "mot": "examiner",
+    "exemple": "a friendly examiner",
+    "sens": "a person who gives an exam"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Topic card. Read the topic card.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "topic card. Read the topic card."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Topic card means a card with a subject to speak about.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "topic card means a card with a subject to speak about."
+    }
+   ],
+   "ecran": {
+    "mot": "topic card",
+    "exemple": "Read the topic card.",
+    "sens": "a card with a subject to speak about"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Develop. Develop your answer.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "develop. Develop your answer."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Develop means to add detail.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "develop means to add detail."
+    }
+   ],
+   "ecran": {
+    "mot": "develop",
+    "exemple": "Develop your answer.",
+    "sens": "to add detail"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Abstract. An abstract question",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "abstract. an abstract question"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Abstract means about ideas, not things.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "abstract means about ideas, not things."
+    }
+   ],
+   "ecran": {
+    "mot": "abstract",
+    "exemple": "an abstract question",
+    "sens": "about ideas, not things"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Speculate. Speculate about the future.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "speculate. Speculate about the future."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speculate means to guess about possibilities.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "speculate means to guess about possibilities."
+    }
+   ],
+   "ecran": {
+    "mot": "speculate",
+    "exemple": "Speculate about the future.",
+    "sens": "to guess about possibilities"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keen on. I'm not keen on golf.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "keen on. I'm not keen on golf."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keen on means liking something a lot.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "keen on means liking something a lot."
+    }
+   ],
+   "ecran": {
+    "mot": "keen on",
+    "exemple": "I'm not keen on golf.",
+    "sens": "liking something a lot"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Looking back. Looking back, I was lucky.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "looking back. Looking back, I was lucky."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Looking back means thinking about the past now.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "looking back means thinking about the past now."
+    }
+   ],
+   "ecran": {
+    "mot": "looking back",
+    "exemple": "Looking back, I was lucky.",
+    "sens": "thinking about the past now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recite. Don't recite.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "recite. Don't recite."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recite means to repeat from memory.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "recite means to repeat from memory."
+    }
+   ],
+   "ecran": {
+    "mot": "recite",
+    "exemple": "Don't recite.",
+    "sens": "to repeat from memory"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Heirloom. A family heirloom",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "heirloom. a family heirloom"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Heirloom means an old object passed down in a family.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "heirloom means an old object passed down in a family."
+    }
+   ],
+   "ecran": {
+    "mot": "heirloom",
+    "exemple": "a family heirloom",
+    "sens": "an old object passed down in a family"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Attached to. She's attached to it.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "attached to. She's attached to it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Attached to means feeling affection for.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "attached to means feeling affection for."
+    }
+   ],
+   "ecran": {
+    "mot": "attached to",
+    "exemple": "She's attached to it.",
+    "sens": "feeling affection for"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Yes. (silence)",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I do, especially in winter.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Develop a little.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "Yes. (silence)",
+    "juste": "I do, especially in winter.",
+    "pourquoi": "Develop a little.",
+    "aide_fr": "Développe un peu."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I prepared an answer for this question. As we all know, nowadays…",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Well, for me it's quite simple.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A memorised answer is obvious.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I prepared an answer for this question. As we all know, nowadays…",
+    "juste": "Well, for me it's quite simple.",
+    "pourquoi": "A memorised answer is obvious.",
+    "aide_fr": "Une réponse apprise s'entend."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I like very much this radio.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I like this radio very much. Or I really like this radio.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: I like this radio very much. / I really like this radio.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No adverb between verb and object.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I like very much this radio.",
+    "juste": "I like this radio very much. / I really like this radio.",
+    "pourquoi": "No adverb between verb and object.",
+    "aide_fr": "Pas d'adverbe entre verbe et complément."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I was child,…",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I was a child,….",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Article.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "faux": "When I was child,…",
+    "juste": "When I was a child,…",
+    "pourquoi": "Article.",
+    "aide_fr": "Article."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "People is more busy today.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: People are busier today.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "People plus plural; busier.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "People + plural; busier."
+    }
+   ],
+   "ecran": {
+    "faux": "People is more busy today.",
+    "juste": "People are busier today.",
+    "pourquoi": "People + plural; busier.",
+    "aide_fr": "People + pluriel ; busier."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Practice in Luxembourg: Marguerite plays the candidate, Declan the examiner.",
+   "personnages": {
+    "Declan": "voisin-cles-pied",
+    "Marguerite": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Declan",
+     "dit": "Describe an object that is important to you. You have one minute to prepare.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "The Part 2 card."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "Can I make notes?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Yes: use them."
+    },
+    {
+     "qui": "Declan",
+     "dit": "Of course. … Would you like to start?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "One minute later."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "The object I'd like to talk about is a radio. It's older than my mother, and it only works if you hit it.",
+     "pose": "neutre",
+     "duree": 9.9,
+     "note": "A detail that makes people smile."
+    },
+    {
+     "qui": "Declan",
+     "dit": "And why do people keep old things, in your opinion?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Part 3: general."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "It depends. Some keep them for the money. I think most of us keep the person, or rather, the voice of the person.",
+     "pose": "neutre",
+     "duree": 9.9,
+     "note": "Position, nuance, self-correction."
+    },
+    {
+     "qui": "Declan",
+     "dit": "Will your grandchildren keep it?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "The future."
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "If they're willing to hit it, yes!",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Callback to the first detail."
+    },
+    {
+     "qui": "Declan",
+     "dit": "You see? You forgot it was a test.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "The best result."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Declan": "voisin-cles-pied",
+    "Marguerite": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Declan",
+     "dit": "Describe an object that is important to you. You have one minute to prepare.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "Can I make notes?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Declan",
+     "dit": "Of course. … Would you like to start?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Marguerite",
+     "dit": "The object I'd like to talk about is a radio. It's older than my mother, and it only works if you hit it.",
+     "pose": "neutre",
+     "duree": 9.9,
+     "pause": 10.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2 or 3.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write 1, 2 or 3.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "“Do you work or are you a student?”",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “1”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Do you work or are you a student?”",
+    "reponse": "1",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2 or 3.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Describe a journey you remember well.”",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “2”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“Describe a journey you remember well.”",
+    "reponse": "2",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write 1, 2 or 3.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“How might travel change in the next fifty years?”",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “3”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "“How might travel change in the next fifty years?”",
+    "reponse": "3",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Part 1: choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Part 1: choose.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "“Do you like rain?” (Yes. Or I do, actually. It's the only time my street is quiet.)",
+     "pose": "reflechi",
+     "duree": 7.3,
+     "ecrit": "“Do you like rain?” (Yes. / I do, actually. It's the only time my street is quiet.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I do, actually. It's the only time my street is quiet”.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "question": "“Do you like rain?” (Yes. / I do, actually. It's the only time my street is quiet.)",
+    "reponse": "I do, actually. It's the only time my street is quiet.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Part 1: choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Do you play an instrument?” (No. Or I don't, but my sister plays the drums, so our house is never silent.)",
+     "pose": "reflechi",
+     "duree": 9.0,
+     "ecrit": "“Do you play an instrument?” (No. / I don't, but my sister plays the drums, so our house is never silent.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I don't, but my sister plays the drums, so our house is never silent”.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "question": "“Do you play an instrument?” (No. / I don't, but my sister plays the drums, so our house is never silent.)",
+    "reponse": "I don't, but my sister plays the drums, so our house is never silent.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "1: answer plus reason; 2: story; 3: ideas.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "1: answer + reason; 2: story; 3: ideas."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Five words of notes, not sentences.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Asking for a repeat is allowed.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never recite.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "1: answer + reason; 2: story; 3: ideas.",
+     "Five words of notes, not sentences.",
+     "Asking for a repeat is allowed.",
+     "Never recite."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-286/"
+}

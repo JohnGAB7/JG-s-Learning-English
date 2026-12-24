@@ -1,0 +1,1211 @@
+{
+ "id": "c1-262",
+ "niveau": "C1",
+ "numero": 262,
+ "titre": "Humour and wordplay",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 526.0,
+ "personnages_secondaires": {
+  "Dylan": "voisin-chemise-jaune-pied",
+  "Honorine": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A café in Fribourg: Honorine and Dylan, a Welshman, are waiting for their pancakes.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I will make you a joke.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Humour and wordplay.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'll tell you a joke.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Humour and wordplay",
+    "niveau": "C1",
+    "numero": 262
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A pun relies on one word with two meanings or on two words that sound alike (homophones). The joke sets up one meaning, then flips to the other.",
+     "pose": "presente",
+     "duree": 12.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Set-up (meaning 1), so pivot word, so punchline (meaning 2).",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "Look at the board. set-up (meaning 1) → pivot word → punchline (meaning 2)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "set-up (meaning 1) → pivot word → punchline (meaning 2)",
+    "titre": "Double meaning",
+    "aide_fr": "Le double sens"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dough means bread mixture; money (slang). About to end; marked with numbers. Place on a surface; stop reading. Good and bad times; movements.",
+     "pose": "montre",
+     "duree": 9.9,
+     "ecrit": "dough = bread mixture; money (slang). about to end; marked with numbers. place on a surface; stop reading. good and bad times; movements."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Joke",
+     "The two meanings"
+    ],
+    "lignes": [
+     [
+      "I used to be a baker, but I couldn't make enough dough.",
+      "dough = bread mixture; money (slang)"
+     ],
+     [
+      "The calendar's days are numbered.",
+      "about to end; marked with numbers"
+     ],
+     [
+      "I'm reading a book about anti-gravity. It's impossible to put down.",
+      "place on a surface; stop reading"
+     ],
+     [
+      "The lift business has its ups and downs.",
+      "good and bad times; movements"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Newspaper headlines and shop names adore them. Read aloud: the ear finds what the eye misses.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Homophones",
+    "tableau": {
+     "entetes": [
+      "Pair",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "sale / sail",
+       "A boat shop is having a big sail."
+      ],
+      [
+       "flour / flower",
+       "The baker gave his wife flours."
+      ],
+      [
+       "hair / hare",
+       "The rabbit went to the hare dresser."
+      ],
+      [
+       "meet / meat",
+       "Nice to meat you, said the butcher."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recognising the form tells you when to laugh, or groan: a bad pun is greeted with an affectionate groan.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Classic forms",
+    "tableau": {
+     "entetes": [
+      "Form",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "question and answer",
+       "What do you call a bear with no teeth? A gummy bear."
+      ],
+      [
+       "knock-knock",
+       "Knock, knock. – Who's there? – Lettuce. – Lettuce who? – Lettuce in, it's cold!"
+      ],
+      [
+       "one-liner",
+       "I told my doctor I'd broken my arm in two places. He told me to stop going to those places."
+      ],
+      [
+       "dad joke",
+       "I'm hungry. – Hi, Hungry, I'm Dad."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Everyone is laughing but you? Just say so: explaining a joke often creates a second laugh.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "When you don't get it",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "not understanding",
+       "I don't get it. / It went over my head."
+      ],
+      [
+       "late understanding",
+       "Oh! I've only just got it."
+      ],
+      [
+       "bad joke",
+       "That's terrible. Tell me another."
+      ],
+      [
+       "failed joke",
+       "Never mind. It was funnier in my head."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Begin with self-mockery, absurdity and the situation at hand. Avoid appearance, origin, religion and other people's misfortune. A translated joke dies on the way: find one born in English.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Joking safely",
+    "tableau": {
+     "entetes": [
+      "Safe ground",
+      "Dangerous ground"
+     ],
+     "lignes": [
+      [
+       "your own cooking",
+       "someone's weight"
+      ],
+      [
+       "the weather, printers",
+       "other people's accents"
+      ],
+      [
+       "a shared situation",
+       "a recent tragedy"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The calendar's days are numbered.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The pun happens to work in French too.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "The calendar's days are numbered.",
+    "note": "The pun happens to work in French too."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's impossible to put down.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Put down: physical and figurative.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "put down: physical and figurative."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's impossible to put down.",
+    "note": "put down: physical and figurative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The baker gave his wife flours.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Flours sounds like flowers; the French translation loses the joke.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "flours sounds like flowers; the French translation loses the joke."
+    }
+   ],
+   "ecran": {
+    "phrase": "The baker gave his wife flours.",
+    "note": "flours sounds like flowers; the French translation loses the joke."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Lettuce in, it's cold!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Lettuce sounds like “let us”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Lettuce in, it's cold!",
+    "note": "Lettuce sounds like “let us”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What do you call a bear with no teeth?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Standard joke opening: What do you call?",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Standard joke opening: What do you call…?"
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you call a bear with no teeth?",
+    "note": "Standard joke opening: What do you call…?"
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Sorry, that went over my head. What's the joke?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Go over someone's head means not be understood.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "go over someone's head = not be understood."
+    }
+   ],
+   "ecran": {
+    "phrase": "Sorry, that went over my head. What's the joke?",
+    "note": "go over someone's head = not be understood."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The punchline comes LAST, after a tiny pause.",
+     "pose": "ecoute",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The punchline comes LAST, after a tiny pause."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Keep a straight face: deadpan.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "Keep a straight face: deadpan /ˈdedpæn/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Deadpan.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Keep a straight face: deadpan /ˈdedpæn/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Pun rhymes with fun; joke starts with.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "pun /pʌn/ rhymes with fun; joke /dʒəʊk/ starts with /dʒ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "pun /pʌn/ rhymes with fun; joke /dʒəʊk/ starts with /dʒ/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pun. A terrible pun",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "pun. a terrible pun"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pun means a joke using a double meaning.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "pun means a joke using a double meaning."
+    }
+   ],
+   "ecran": {
+    "mot": "pun",
+    "exemple": "a terrible pun",
+    "sens": "a joke using a double meaning"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Punchline. He forgot the punchline.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "punchline. He forgot the punchline."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Punchline means the funny ending of a joke.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "punchline means the funny ending of a joke."
+    }
+   ],
+   "ecran": {
+    "mot": "punchline",
+    "exemple": "He forgot the punchline.",
+    "sens": "the funny ending of a joke"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get. I don't get it.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "get. I don't get it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get means to understand (a joke).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "get means to understand (a joke)."
+    }
+   ],
+   "ecran": {
+    "mot": "get",
+    "exemple": "I don't get it.",
+    "sens": "to understand (a joke)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Groan. Everyone groaned.",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "groan. Everyone groaned."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Groan means to make a low sound of pain or fake pain.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "groan means to make a low sound of pain or fake pain."
+    }
+   ],
+   "ecran": {
+    "mot": "groan",
+    "exemple": "Everyone groaned.",
+    "sens": "to make a low sound of pain or fake pain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadpan. A deadpan voice",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "deadpan. a deadpan voice"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadpan means serious in order to be funny.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "deadpan means serious in order to be funny."
+    }
+   ],
+   "ecran": {
+    "mot": "deadpan",
+    "exemple": "a deadpan voice",
+    "sens": "serious in order to be funny"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Witty. A witty answer",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "witty. a witty answer"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Witty means clever and amusing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "witty means clever and amusing."
+    }
+   ],
+   "ecran": {
+    "mot": "witty",
+    "exemple": "a witty answer",
+    "sens": "clever and amusing"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Kidding. I'm only kidding.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "kidding. I'm only kidding."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Kidding means joking (informal).",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "kidding means joking (informal)."
+    }
+   ],
+   "ecran": {
+    "mot": "kidding",
+    "exemple": "I'm only kidding.",
+    "sens": "joking (informal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hilarious. It was hilarious.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "hilarious. It was hilarious."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hilarious means extremely funny.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "hilarious means extremely funny."
+    }
+   ],
+   "ecran": {
+    "mot": "hilarious",
+    "exemple": "It was hilarious.",
+    "sens": "extremely funny"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Go over someone's head. It went over my head.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "go over someone's head. It went over my head."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Go over someone's head means not be understood by.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "go over someone's head means not be understood by."
+    }
+   ],
+   "ecran": {
+    "mot": "go over someone's head",
+    "exemple": "It went over my head.",
+    "sens": "not be understood by"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Straight face. Keep a straight face",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "straight face. keep a straight face"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Straight face means a face that hides amusement.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "straight face means a face that hides amusement."
+    }
+   ],
+   "ecran": {
+    "mot": "straight face",
+    "exemple": "keep a straight face",
+    "sens": "a face that hides amusement"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will make you a joke.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll tell you a joke.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell a joke; play a joke on means trick.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Tell a joke; play a joke on = trick."
+    }
+   ],
+   "ecran": {
+    "faux": "I will make you a joke.",
+    "juste": "I'll tell you a joke.",
+    "pourquoi": "Tell a joke; play a joke on = trick.",
+    "aide_fr": "Tell a joke ; play a joke on = faire une farce."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't understand the fall of the joke.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't get the punchline.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The end of a joke means punchline.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "The end of a joke = punchline."
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't understand the fall of the joke.",
+    "juste": "I didn't get the punchline.",
+    "pourquoi": "The end of a joke = punchline.",
+    "aide_fr": "Chute = punchline."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "A game of words",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "a game of words"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: a pun or a play on words.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: a pun / a play on words.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The usual terms.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "a game of words",
+    "juste": "a pun / a play on words",
+    "pourquoi": "The usual terms.",
+    "aide_fr": "Jeu de mots."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He has a lot of humour.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He has a great sense of humour.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A sense of humour.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He has a lot of humour.",
+    "juste": "He has a great sense of humour.",
+    "pourquoi": "A sense of humour.",
+    "aide_fr": "A sense of humour."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's a blague!",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm joking! Or I'm only kidding!",
+     "pose": "montre",
+     "duree": 3.4,
+     "ecrit": "Oops! Say: I'm joking! / I'm only kidding!",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Blague is French.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "It's a blague!",
+    "juste": "I'm joking! / I'm only kidding!",
+    "pourquoi": "Blague is French.",
+    "aide_fr": "Mot français."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A café in Fribourg: Honorine and Dylan, a Welshman, are waiting for their pancakes.",
+   "personnages": {
+    "Dylan": "voisin-chemise-jaune-pied",
+    "Honorine": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Dylan",
+     "dit": "I used to play piano by ear.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "by ear = d'oreille / with the ear."
+    },
+    {
+     "qui": "Honorine",
+     "dit": "That's impressive!",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "She takes the first meaning."
+    },
+    {
+     "qui": "Dylan",
+     "dit": "Now I use my hands.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "The punchline: second meaning."
+    },
+    {
+     "qui": "Honorine",
+     "dit": "…Oh! By ear. With your ear. That's terrible!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "A groan of pleasure."
+    },
+    {
+     "qui": "Dylan",
+     "dit": "You laughed, though.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "note": "True."
+    },
+    {
+     "qui": "Honorine",
+     "dit": "I've got one. Why did the crêpe go to the doctor?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "She invents one."
+    },
+    {
+     "qui": "Dylan",
+     "dit": "Go on.",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "The set-up works."
+    },
+    {
+     "qui": "Honorine",
+     "dit": "Because it was feeling flat.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "flat = level; without energy."
+    },
+    {
+     "qui": "Dylan",
+     "dit": "Did you just make that up? In English?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Admiration."
+    },
+    {
+     "qui": "Honorine",
+     "dit": "I did. I think I'll frame it.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Deadpan pride."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Dylan": "voisin-chemise-jaune-pied",
+    "Honorine": "?"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Dylan",
+     "dit": "I used to play piano by ear.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Honorine",
+     "dit": "That's impressive!",
+     "pose": "neutre",
+     "duree": 0.9,
+     "pause": 1.9
+    },
+    {
+     "qui": "Dylan",
+     "dit": "Now I use my hands.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Honorine",
+     "dit": "…Oh! By ear. With your ear. That's terrible!",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the word (or phrase) with a double meaning.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the word (or phrase) with a double meaning.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "The bicycle couldn't stand up because it was two-tired.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “two-tired or tired”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “two-tired / tired”."
+    }
+   ],
+   "ecran": {
+    "question": "The bicycle couldn't stand up because it was two-tired.",
+    "reponse": "two-tired / tired",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the word (or phrase) with a double meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm on a seafood diet: I see food and I eat it.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “seafood”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm on a seafood diet: I see food and I eat it.",
+    "reponse": "seafood",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the word (or phrase) with a double meaning.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The tomato turned red because it saw the salad dressing.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “dressing”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The tomato turned red because it saw the salad dressing.",
+    "reponse": "dressing",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Dough (bread mixture or a small coin) means money and…",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "dough (bread mixture / a small coin) = money and…",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “bread mixture”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "dough (bread mixture / a small coin) = money and…",
+    "reponse": "bread mixture",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To put down (to place on a surface or to lift) means to stop reading and…",
+     "pose": "reflechi",
+     "duree": 6.9,
+     "ecrit": "to put down (to place on a surface / to lift) = to stop reading and…",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to place on a surface”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "to put down (to place on a surface / to lift) = to stop reading and…",
+    "reponse": "to place on a surface",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Flat (without energy or very tall) means level and…",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "flat (without energy / very tall) = level and…",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “without energy”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "flat (without energy / very tall) = level and…",
+    "reponse": "without energy",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Set-up, pivot, punchline.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Read aloud to find the homophone.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "I don't get it: no shame.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tell a joke; laugh at.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Set-up, pivot, punchline.",
+     "Read aloud to find the homophone.",
+     "I don't get it: no shame.",
+     "Tell a joke; laugh at."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-262/"
+}

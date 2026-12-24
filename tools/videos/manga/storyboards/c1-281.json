@@ -1,0 +1,1197 @@
+{
+ "id": "c1-281",
+ "niveau": "C1",
+ "numero": 281,
+ "titre": "Panel interviews",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 593.0,
+ "personnages_secondaires": {
+  "Ms Doyle": "cliente-pied",
+  "Flavie": "serveuse-pied",
+  "Mr Reyes": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Interview in Manchester: Flavie facing Ms Doyle (human resources) and Mr Reyes (future manager).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I passed three interviews this week. (results unknown)",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Panel interviews.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I had three interviews this week.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Panel interviews",
+    "niveau": "C1",
+    "numero": 281
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Often: the future manager, human resources, a specialist. Each listens for something different. Ask for names beforehand if you can.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Listen, so STAR (mostly A), so shared eye contact, so result, so strong question.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Look at the board. listen → STAR (mostly A) → shared eye contact → result → strong question."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "listen → STAR (mostly A) → shared eye contact → result → strong question",
+    "titre": "Who is in front of you?",
+    "aide_fr": "Qui est en face ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Someone who will solve problems. Consistency, behaviour, fairness. Genuine expertise. Keeping to time and plan.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "someone who will solve problems. consistency, behaviour, fairness. genuine expertise. keeping to time and plan."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Role",
+     "Looking for"
+    ],
+    "lignes": [
+     [
+      "line manager",
+      "someone who will solve problems"
+     ],
+     [
+      "human resources",
+      "consistency, behaviour, fairness"
+     ],
+     [
+      "specialist",
+      "genuine expertise"
+     ],
+     [
+      "chair",
+      "keeping to time and plan"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Begin with the person who asked, widen to the others, return to that person to finish.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Eye contact",
+    "tableau": {
+     "entetes": [
+      "Moment",
+      "Where to look"
+     ],
+     "lignes": [
+      [
+       "start",
+       "the person who asked"
+      ],
+      [
+       "example",
+       "the others, in turn"
+      ],
+      [
+       "end",
+       "the person who asked"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Tell us about a time when…”: Situation, Task, Action, Result. Go quickly through S and T, stay on A, give R. Say I for your role, we for the team.",
+     "pose": "explique",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "titre": "Competency questions: STAR",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "S",
+       "Two weeks before the opening, our caterer went out of business."
+      ],
+      [
+       "T",
+       "I had to find another one for three hundred guests."
+      ],
+      [
+       "A",
+       "I rang six suppliers, split the order between two, and tasted everything myself."
+      ],
+      [
+       "R",
+       "We opened on time, and one of the two still works with us."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A failure, a weakness, a gap in your CV: answer with a fact, without beating yourself up, then show what changed.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Difficult questions",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Possible opening"
+     ],
+     "lignes": [
+      [
+       "Tell us about a failure.",
+       "I once underestimated how long training would take."
+      ],
+      [
+       "What's your weakness?",
+       "I used to say yes to everything. I now keep a list of priorities."
+      ],
+      [
+       "There's a gap in 2023.",
+       "I was caring for my father. I'm now fully available."
+      ],
+      [
+       "Where do you see yourself in five years?",
+       "I'd like to be leading a small team, ideally here."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Prepare three questions that a website cannot answer. Say thank you, sum up your motivation in one sentence, leave without running.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Your questions, and the end",
+    "tableau": {
+     "entetes": [
+      "Weak",
+      "Strong"
+     ],
+     "lignes": [
+      [
+       "How many days off are there?",
+       "What would success look like after six months?"
+      ],
+      [
+       "What does the company do?",
+       "What's the hardest part of this role?"
+      ],
+      [
+       "No, no questions.",
+       "What do you each enjoy about working here?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you tell me who will be on the panel?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A normal question before the day.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Could you tell me who will be on the panel?",
+    "note": "A normal question before the day."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "As I was saying to Ms Doyle a moment ago,…",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "It links two members of the panel.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "As I was saying to Ms Doyle a moment ago,…",
+    "note": "It links two members of the panel."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That comes back to Mr Reyes's question about teamwork.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "It shows you listened to everybody.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "That comes back to Mr Reyes's question about teamwork.",
+    "note": "It shows you listened to everybody."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Two weeks before the opening, our caterer went out of business.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "One line of situation.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Two weeks before the opening, our caterer went out of business.",
+    "note": "One line of situation."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What I learnt from it is never to rely on a single supplier.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "A lesson makes the answer mature.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "What I learnt from it is never to rely on a single supplier.",
+    "note": "A lesson makes the answer mature."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I used to say yes to everything. I now keep a list of priorities.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Used to or now: real progress.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "used to / now: real progress."
+    }
+   ],
+   "ecran": {
+    "phrase": "I used to say yes to everything. I now keep a list of priorities.",
+    "note": "used to / now: real progress."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Leave two seconds after each question: you seem thoughtful, and you are.",
+     "pose": "ecoute",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: You seem thoughtful. You are.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Leave two seconds after each question: you seem thoughtful, and you are."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Panel, competency.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "panel /ˈpænl/, competency /ˈkɒmpɪtənsi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "panel /ˈpænl/, competency /ˈkɒmpɪtənsi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Fall on your result: We opened on TIME ↘.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Fall on your result: We opened on TIME ↘."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Panel. An interview panel",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "panel. an interview panel"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Panel means a group of people who judge or discuss.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "panel means a group of people who judge or discuss."
+    }
+   ],
+   "ecran": {
+    "mot": "panel",
+    "exemple": "an interview panel",
+    "sens": "a group of people who judge or discuss"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Competency. Key competencies",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "competency. key competencies"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Competency means a skill needed for a job.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "competency means a skill needed for a job."
+    }
+   ],
+   "ecran": {
+    "mot": "competency",
+    "exemple": "key competencies",
+    "sens": "a skill needed for a job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Line manager. My line manager",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "line manager. my line manager"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Line manager means the person directly in charge of you.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "line manager means the person directly in charge of you."
+    }
+   ],
+   "ecran": {
+    "mot": "line manager",
+    "exemple": "my line manager",
+    "sens": "the person directly in charge of you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Background. A background in law",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "background. a background in law"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Background means your education and experience.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "background means your education and experience."
+    }
+   ],
+   "ecran": {
+    "mot": "background",
+    "exemple": "a background in law",
+    "sens": "your education and experience"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Strength. Your main strengths",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "strength. your main strengths"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Strength means a good quality or skill.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "strength means a good quality or skill."
+    }
+   ],
+   "ecran": {
+    "mot": "strength",
+    "exemple": "your main strengths",
+    "sens": "a good quality or skill"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weakness. A real weakness",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "weakness. a real weakness"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weakness means something you do less well.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "weakness means something you do less well."
+    }
+   ],
+   "ecran": {
+    "mot": "weakness",
+    "exemple": "a real weakness",
+    "sens": "something you do less well"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Underestimate. Don't underestimate the time.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "underestimate. Don't underestimate the time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Underestimate means to think something is smaller than it is.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "underestimate means to think something is smaller than it is."
+    }
+   ],
+   "ecran": {
+    "mot": "underestimate",
+    "exemple": "Don't underestimate the time.",
+    "sens": "to think something is smaller than it is"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rely on. Rely on one supplier",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "rely on. rely on one supplier"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rely on means to depend on.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "rely on means to depend on."
+    }
+   ],
+   "ecran": {
+    "mot": "rely on",
+    "exemple": "rely on one supplier",
+    "sens": "to depend on"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Follow-up. A follow-up question",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "follow-up. a follow-up question"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Follow-up means a question that continues a previous one.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "follow-up means a question that continues a previous one."
+    }
+   ],
+   "ecran": {
+    "mot": "follow-up",
+    "exemple": "a follow-up question",
+    "sens": "a question that continues a previous one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Consistent. Consistent answers",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "consistent. consistent answers"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Consistent means always behaving in the same way.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "consistent means always behaving in the same way."
+    }
+   ],
+   "ecran": {
+    "mot": "consistent",
+    "exemple": "consistent answers",
+    "sens": "always behaving in the same way"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I passed three interviews this week. (results unknown)",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I had three interviews this week.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pass means succeed.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Pass = succeed."
+    }
+   ],
+   "ecran": {
+    "faux": "I passed three interviews this week. (results unknown)",
+    "juste": "I had three interviews this week.",
+    "pourquoi": "Pass = succeed.",
+    "aide_fr": "Pass = réussir."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We did everything. (your own role?)",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I designed the plan, and the team carried it out.",
+     "pose": "montre",
+     "duree": 5.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "State your own role.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "We did everything. (your own role?)",
+    "juste": "I designed the plan, and the team carried it out.",
+    "pourquoi": "State your own role.",
+    "aide_fr": "Dis ton rôle."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm perfectionist.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm a perfectionist.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Article needed; also a tired answer.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I'm perfectionist.",
+    "juste": "I'm a perfectionist.",
+    "pourquoi": "Article needed; also a tired answer.",
+    "aide_fr": "Article ; et réponse trop entendue."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My formation is in law.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My background is in law. Or I studied law.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: My background is in law. / I studied law.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say background or training.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "My formation is in law.",
+    "juste": "My background is in law. / I studied law.",
+    "pourquoi": "Say background or training.",
+    "aide_fr": "Formation = background, training."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have the habit to work alone.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm used to working alone.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be used to plus -ing.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Be used to + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I have the habit to work alone.",
+    "juste": "I'm used to working alone.",
+    "pourquoi": "Be used to + -ing.",
+    "aide_fr": "Be used to + -ing."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Interview in Manchester: Flavie facing Ms Doyle (human resources) and Mr Reyes (future manager).",
+   "personnages": {
+    "Ms Doyle": "cliente-pied",
+    "Flavie": "serveuse-pied",
+    "Mr Reyes": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ms Doyle",
+     "dit": "Tell us about a time when you disagreed with a manager.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A competency question."
+    },
+    {
+     "qui": "Flavie",
+     "dit": "In my last job, my manager wanted to cancel the evening tours to save money.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Situation."
+    },
+    {
+     "qui": "Flavie",
+     "dit": "I thought they brought in new visitors, so I asked for two weeks to check.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Task and action."
+    },
+    {
+     "qui": "Mr Reyes",
+     "dit": "And were you right?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "He wants the result."
+    },
+    {
+     "qui": "Flavie",
+     "dit": "Half right. Fridays were full; Tuesdays were empty. We kept the Fridays.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "An honest, precise result."
+    },
+    {
+     "qui": "Ms Doyle",
+     "dit": "How did your manager react?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Behaviour matters to her."
+    },
+    {
+     "qui": "Flavie",
+     "dit": "He asked me to check the prices next. Which comes back to your question about data, Mr Reyes.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "She links the panel."
+    },
+    {
+     "qui": "Mr Reyes",
+     "dit": "It does. Do you have any questions for us?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "The final stage."
+    },
+    {
+     "qui": "Flavie",
+     "dit": "Just one: what would you like the new person to disagree with?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Memorable, and perfectly on theme."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ms Doyle": "cliente-pied",
+    "Flavie": "serveuse-pied",
+    "Mr Reyes": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ms Doyle",
+     "dit": "Tell us about a time when you disagreed with a manager.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Flavie",
+     "dit": "In my last job, my manager wanted to cancel the evening tours to save money.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Flavie",
+     "dit": "I thought they brought in new visitors, so I asked for two weeks to check.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Mr Reyes",
+     "dit": "And were you right?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write S, T, A or R.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I rebuilt the schedule and called every volunteer in person.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “A”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I rebuilt the schedule and called every volunteer in person.",
+    "reponse": "A",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was the week before the marathon, and half the volunteers were ill.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “S”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It was the week before the marathon, and half the volunteers were ill.",
+    "reponse": "S",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write S, T, A or R.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The race started on time, with a full team.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “R”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The race started on time, with a full team.",
+    "reponse": "R",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "(I'm a perfectionist. Or I used to avoid speaking in public; I've since joined a theatre group.)",
+     "pose": "reflechi",
+     "duree": 7.3,
+     "ecrit": "(I'm a perfectionist. / I used to avoid speaking in public; I've since joined a theatre group.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I used to avoid speaking in public; I've since joined a theatre group”.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "question": "(I'm a perfectionist. / I used to avoid speaking in public; I've since joined a theatre group.)",
+    "reponse": "I used to avoid speaking in public; I've since joined a theatre group.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(What's the hardest part of this role? Or What do you sell?)",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "ecrit": "(What's the hardest part of this role? / What do you sell?)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What's the hardest part of this role?”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "(What's the hardest part of this role? / What do you sell?)",
+    "reponse": "What's the hardest part of this role?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(There was a problem and it was solved. Or I called the supplier and found a replacement within an hour.)",
+     "pose": "reflechi",
+     "duree": 8.6,
+     "ecrit": "(There was a problem and it was solved. / I called the supplier and found a replacement within an hour.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I called the supplier and found a replacement within an hour”.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "question": "(There was a problem and it was solved. / I called the supplier and found a replacement within an hour.)",
+    "reponse": "I called the supplier and found a replacement within an hour.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Look at who asked, then at the others.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "STAR: A is the longest part.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "I had an interview; pass means succeed.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "I had an interview; pass = succeed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A true weakness and real progress.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Look at who asked, then at the others.",
+     "STAR: A is the longest part.",
+     "I had an interview; pass = succeed.",
+     "A true weakness and real progress."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-281/"
+}

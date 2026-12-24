@@ -1,0 +1,1189 @@
+{
+ "id": "c1-252",
+ "niveau": "C1",
+ "numero": 252,
+ "titre": "Writing a sensitive email",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 566.0,
+ "personnages_secondaires": {
+  "Fabrice": "voisin-chemise-jaune-pied",
+  "Shanice": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Lausanne, Fabrice shows a draft to his colleague Shanice before clicking “Send”.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am desolated for the delay.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Writing a sensitive email.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I am very sorry about the delay.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Writing a sensitive email",
+    "niveau": "C1",
+    "numero": 252
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Three questions: should I phone instead? What must the reader know or do? Would I be comfortable if everyone read this message? If you are angry, write a draft with no address in it, and wait.",
+     "pose": "presente",
+     "duree": 15.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Clarity plus recognition plus responsibility plus a dated next step.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "Look at the board. clarity + recognition + responsibility + a dated next step."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "clarity + recognition + responsibility + a dated next step",
+    "titre": "Before writing",
+    "aide_fr": "Avant d'écrire"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In person. Phone, then a confirming email. A careful email.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "in person. phone, then a confirming email. a careful email."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Situation",
+     "Medium"
+    ],
+    "lignes": [
+     [
+      "dismissal, personal conflict",
+      "in person"
+     ],
+     [
+      "misunderstanding that drags on",
+      "phone, then a confirming email"
+     ],
+     [
+      "refusal, delay, mistake",
+      "a careful email"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Four beats: brief context, clear news, honest reason, what happens next. Do not hide the news in paragraph three.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Bad news",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "context",
+       "I'm writing about your order of 4 May."
+      ],
+      [
+       "news",
+       "Unfortunately, it will arrive a week late."
+      ],
+      [
+       "reason",
+       "This is due to a strike at the port."
+      ],
+      [
+       "next",
+       "We have refunded the delivery charge and will update you on Friday."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Thank, refuse unambiguously, give a brief reason, offer an alternative if it is sincere. “Maybe later” when you mean “no” creates a second painful email.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Refusing",
+    "tableau": {
+     "entetes": [
+      "Vague",
+      "Clear and kind"
+     ],
+     "lignes": [
+      [
+       "It might be a little complicated.",
+       "I'm afraid I won't be able to take this on."
+      ],
+      [
+       "We'll see.",
+       "We have decided not to go ahead with the project."
+      ],
+      [
+       "I'll try.",
+       "I can't do Friday, but I could do Monday."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A good apology names the fault, takes responsibility, repairs and reassures. “We apologise if you were offended” is not one.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Apologising",
+    "tableau": {
+     "entetes": [
+      "Non-apology",
+      "Real apology"
+     ],
+     "lignes": [
+      [
+       "Sorry if you felt ignored.",
+       "I'm sorry I didn't answer your three messages."
+      ],
+      [
+       "Mistakes were made.",
+       "We sent you the wrong invoice."
+      ],
+      [
+       "Sorry, but you hadn't told us.",
+       "We should have checked with you first."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Respond to the problem, not the tone. Rephrase it, say what you will do and when. Avoid you never, you always, as I already said, and capitals.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Responding to anger",
+    "tableau": {
+     "entetes": [
+      "Avoid",
+      "Prefer"
+     ],
+     "lignes": [
+      [
+       "You didn't read my email.",
+       "I may not have been clear. The key date is 6 June."
+      ],
+      [
+       "As I already said,…",
+       "To recap,…"
+      ],
+      [
+       "That's not my problem.",
+       "Let me put you in touch with the right person."
+      ],
+      [
+       "Calm down.",
+       "I understand why this is frustrating."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I think this would be easier to discuss over the phone.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "A calm way out of a long email war.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I think this would be easier to discuss over the phone.",
+    "note": "A calm way out of a long email war."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Unfortunately, your order will arrive a week late.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The news is in the first lines.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Unfortunately, your order will arrive a week late.",
+    "note": "The news is in the first lines."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I realise this is not the answer you were hoping for.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "It recognises the feeling.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I realise this is not the answer you were hoping for.",
+    "note": "It recognises the feeling."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm afraid I won't be able to take this on.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Take on means accept work.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "take on = accept work."
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm afraid I won't be able to take this on.",
+    "note": "take on = accept work."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can't do Friday, but I could do Monday.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "No, plus a real alternative.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "I can't do Friday, but I could do Monday.",
+    "note": "No, plus a real alternative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm sorry I didn't answer your messages. That was my mistake.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Name it, own it.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm sorry I didn't answer your messages. That was my mistake.",
+    "note": "Name it, own it."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Apologise, apology.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "apologise /əˈpɒlədʒaɪz/, apology /əˈpɒlədʒi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "apologise /əˈpɒlədʒaɪz/, apology /əˈpɒlədʒi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Read your email aloud in an unpleasant voice: whatever sounds bad must go.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Read your email aloud in an unpleasant voice: whatever sounds bad must go."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Frustrating (UK), ⟦ˈfrʌstreɪtɪŋ⟧ (US).",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "frustrating /frʌˈstreɪtɪŋ/ (UK), /ˈfrʌstreɪtɪŋ/ (US)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "frustrating /frʌˈstreɪtɪŋ/ (UK), /ˈfrʌstreɪtɪŋ/ (US)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tactful. A tactful refusal",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "tactful. a tactful refusal"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tactful means careful not to upset people.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tactful means careful not to upset people."
+    }
+   ],
+   "ecran": {
+    "mot": "tactful",
+    "exemple": "a tactful refusal",
+    "sens": "careful not to upset people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Defuse. Defuse the situation",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "defuse. defuse the situation"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Defuse means to make less tense.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "defuse means to make less tense."
+    }
+   ],
+   "ecran": {
+    "mot": "defuse",
+    "exemple": "defuse the situation",
+    "sens": "to make less tense"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Apologise. I apologise for the mix-up.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "apologise. I apologise for the mix-up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Apologise means to say you are sorry.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "apologise means to say you are sorry."
+    }
+   ],
+   "ecran": {
+    "mot": "apologise",
+    "exemple": "I apologise for the mix-up.",
+    "sens": "to say you are sorry"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Take on. I can't take on more work.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "take on. I can't take on more work."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Take on means to accept responsibility for.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "take on means to accept responsibility for."
+    }
+   ],
+   "ecran": {
+    "mot": "take on",
+    "exemple": "I can't take on more work.",
+    "sens": "to accept responsibility for"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Turn down. Turn down a request",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "turn down. turn down a request"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Turn down means to refuse.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "turn down means to refuse."
+    }
+   ],
+   "ecran": {
+    "mot": "turn down",
+    "exemple": "turn down a request",
+    "sens": "to refuse"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Refund. We refunded the fee.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "refund. We refunded the fee."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Refund means to give money back.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "refund means to give money back."
+    }
+   ],
+   "ecran": {
+    "mot": "refund",
+    "exemple": "We refunded the fee.",
+    "sens": "to give money back"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Own up to. He owned up to the error.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "own up to. He owned up to the error."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Own up to means to admit responsibility for.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "own up to means to admit responsibility for."
+    }
+   ],
+   "ecran": {
+    "mot": "own up to",
+    "exemple": "He owned up to the error.",
+    "sens": "to admit responsibility for"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Put someone in touch with. I'll put you in touch with Ana.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "put someone in touch with. I'll put you in touch with Ana."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Put someone in touch with means to help people contact each other.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "put someone in touch with means to help people contact each other."
+    }
+   ],
+   "ecran": {
+    "mot": "put someone in touch with",
+    "exemple": "I'll put you in touch with Ana.",
+    "sens": "to help people contact each other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mix-up. There was a mix-up.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "mix-up. There was a mix-up."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mix-up means a mistake caused by confusion.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "mix-up means a mistake caused by confusion."
+    }
+   ],
+   "ecran": {
+    "mot": "mix-up",
+    "exemple": "There was a mix-up.",
+    "sens": "a mistake caused by confusion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Draft. Save it as a draft.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "draft. Save it as a draft."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Draft means a version that is not final.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "draft means a version that is not final."
+    }
+   ],
+   "ecran": {
+    "mot": "draft",
+    "exemple": "Save it as a draft.",
+    "sens": "a version that is not final"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am desolated for the delay.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I am very sorry about the delay.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Desolated is not used for apologies.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I am desolated for the delay.",
+    "juste": "I am very sorry about the delay.",
+    "pourquoi": "Desolated is not used for apologies.",
+    "aide_fr": "Désolé = sorry."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Excuse me for the late answer.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm sorry for the late reply. Or Please accept my apologies for the late reply.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: I'm sorry for the late reply. / Please accept my apologies for the late reply.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Excuse me is for getting attention.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Excuse me for the late answer.",
+    "juste": "I'm sorry for the late reply. / Please accept my apologies for the late reply.",
+    "pourquoi": "Excuse me is for getting attention.",
+    "aide_fr": "Excuse me sert à attirer l'attention."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want that you answer today.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I would be grateful if you could reply today.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Too harsh, and want plus that is wrong.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Too harsh, and want + that is wrong."
+    }
+   ],
+   "ecran": {
+    "faux": "I want that you answer today.",
+    "juste": "I would be grateful if you could reply today.",
+    "pourquoi": "Too harsh, and want + that is wrong.",
+    "aide_fr": "Trop sec, et want + that est faux."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We regret to not accept your request.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We regret that we cannot accept your request.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Regret that…",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "We regret to not accept your request.",
+    "juste": "We regret that we cannot accept your request.",
+    "pourquoi": "Regret that…",
+    "aide_fr": "Regret that…"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You're not without knowing that…",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: As you may know,….",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not idiomatic English.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "You're not without knowing that…",
+    "juste": "As you may know,…",
+    "pourquoi": "Not idiomatic English.",
+    "aide_fr": "Calque de « vous n'êtes pas sans savoir »."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Lausanne, Fabrice shows a draft to his colleague Shanice before clicking “Send”.",
+   "personnages": {
+    "Fabrice": "voisin-chemise-jaune-pied",
+    "Shanice": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Fabrice",
+     "dit": "Listen: “As I have ALREADY explained TWICE…”",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Capitals shout."
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Did you enjoy writing that?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Gentle humour."
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "Enormously.",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "An honest answer."
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Good. Now delete it. What does he actually need?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Problem, not tone."
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "The password, and to know that he won't lose his files.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Two pieces of information."
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Then say that. And maybe “I realise my last message wasn't very clear”.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Taking a small share of the blame."
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "It was perfectly clear!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Pride."
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Do you want to be right or do you want him to stop emailing you?",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "The real question."
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "…“I realise my last message wasn't very clear.”",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Wisdom wins."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Fabrice": "voisin-chemise-jaune-pied",
+    "Shanice": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "Listen: “As I have ALREADY explained TWICE…”",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Did you enjoy writing that?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Fabrice",
+     "dit": "Enormously.",
+     "pose": "neutre",
+     "duree": 0.4,
+     "pause": 1.4
+    },
+    {
+     "qui": "Shanice",
+     "dit": "Good. Now delete it. What does he actually need?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most suitable sentence.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the most suitable sentence.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A refusal (I'm afraid we can't offer a discount. Or It might be difficult, we'll see.)",
+     "pose": "reflechi",
+     "duree": 6.9,
+     "ecrit": "A refusal (I'm afraid we can't offer a discount. / It might be difficult, we'll see.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm afraid we can't offer a discount”.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "A refusal (I'm afraid we can't offer a discount. / It might be difficult, we'll see.)",
+    "reponse": "I'm afraid we can't offer a discount.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most suitable sentence.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An apology (I'm sorry if you were upset. Or I'm sorry I missed our meeting.)",
+     "pose": "reflechi",
+     "duree": 6.4,
+     "ecrit": "An apology (I'm sorry if you were upset. / I'm sorry I missed our meeting.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'm sorry I missed our meeting”.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "An apology (I'm sorry if you were upset. / I'm sorry I missed our meeting.)",
+    "reponse": "I'm sorry I missed our meeting.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the most suitable sentence.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A reminder (You still haven't paid. Or Our records show that invoice 212 is still unpaid.)",
+     "pose": "reflechi",
+     "duree": 6.9,
+     "ecrit": "A reminder (You still haven't paid. / Our records show that invoice 212 is still unpaid.)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Our records show that invoice 212 is still unpaid”.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "A reminder (You still haven't paid. / Our records show that invoice 212 is still unpaid.)",
+    "reponse": "Our records show that invoice 212 is still unpaid.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. One word only.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I realise this is not the answer you were hoping ….",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “for”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I realise this is not the answer you were hoping ___.",
+    "reponse": "for",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Please … my apologies for the delay.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “accept”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Please ___ my apologies for the delay.",
+    "reponse": "accept",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "One word only.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We should … informed you earlier.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We should ___ informed you earlier.",
+    "reponse": "have",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "News first, then the reason, then what happens next.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A real no beats a false maybe.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Name your fault: I'm sorry I…, never sorry if…",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Answer the problem, not the tone.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "News first, then the reason, then what happens next.",
+     "A real no beats a false maybe.",
+     "Name your fault: I'm sorry I…, never sorry if…",
+     "Answer the problem, not the tone."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-252/"
+}

@@ -1,0 +1,1231 @@
+{
+ "id": "c1-288",
+ "niveau": "C1",
+ "numero": 288,
+ "titre": "Persistent mistakes of French speakers",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 514.0,
+ "personnages_secondaires": {
+  "Hippolyte": "voisin-lunettes-pied",
+  "Rosalind": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Montpellier, Hippolyte and Rosalind, his Scottish colleague, have made a deal: one raised finger per mistake.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am here since Monday.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Persistent mistakes of French speakers.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I've been here since Monday.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Persistent mistakes of French speakers",
+    "niveau": "C1",
+    "numero": 288
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The French present covers three English tenses; the passé composé covers two.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. One mistake plus one anchor sentence plus two weeks means a new reflex.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Look at the board. one mistake + one anchor sentence + two weeks = a new reflex."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "one mistake + one anchor sentence + two weeks = a new reflex",
+    "titre": "Tenses",
+    "aide_fr": "Les temps"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've lived here since 2015. I saw him yesterday. When I'm ready,…. If I'd known,….",
+     "pose": "montre",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "French",
+     "Mistake",
+     "Right"
+    ],
+    "lignes": [
+     [
+      "J'habite ici depuis 2015.",
+      "I live here since 2015.",
+      "I've lived here since 2015."
+     ],
+     [
+      "Je l'ai vu hier.",
+      "I've seen him yesterday.",
+      "I saw him yesterday."
+     ],
+     [
+      "Quand je serai prêt,…",
+      "When I will be ready,…",
+      "When I'm ready,…"
+     ],
+     [
+      "Si j'aurais su… (also wrong in French)",
+      "If I would have known,…",
+      "If I'd known,…"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Many nouns that are countable in French are not in English. And a general statement needs no the.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Nouns and articles",
+    "tableau": {
+     "entetes": [
+      "Mistake",
+      "Right"
+     ],
+     "lignes": [
+      [
+       "an advice, a work, a news",
+       "a piece of advice, a job, a piece of news"
+      ],
+      [
+       "informations, furnitures",
+       "information, furniture"
+      ],
+      [
+       "The life is short.",
+       "Life is short."
+      ],
+      [
+       "She is lawyer.",
+       "She's a lawyer."
+      ],
+      [
+       "people is",
+       "people are"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The French verb opens one door; the English verb opens another. Learn the verb with what follows it.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Patterns",
+    "tableau": {
+     "entetes": [
+      "French",
+      "Mistake",
+      "Right"
+     ],
+     "lignes": [
+      [
+       "expliquer à quelqu'un",
+       "explain me",
+       "explain to me"
+      ],
+      [
+       "écouter quelque chose",
+       "listen music",
+       "listen to music"
+      ],
+      [
+       "demander à quelqu'un",
+       "ask to him",
+       "ask him"
+      ],
+      [
+       "entrer dans",
+       "enter in the room",
+       "enter the room"
+      ],
+      [
+       "suggérer de faire",
+       "suggest to go",
+       "suggest going"
+      ],
+      [
+       "vouloir que tu",
+       "I want that you come",
+       "I want you to come"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "English does not like to separate a verb from its object, and keeps normal order in an indirect question.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Word order",
+    "tableau": {
+     "entetes": [
+      "Mistake",
+      "Right"
+     ],
+     "lignes": [
+      [
+       "I like very much tea.",
+       "I like tea very much."
+      ],
+      [
+       "I speak well English.",
+       "I speak English well."
+      ],
+      [
+       "Do you know where is the key?",
+       "Do you know where the key is?"
+      ],
+      [
+       "I don't know what is it.",
+       "I don't know what it is."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One mistake at a time, for two weeks. Write the right sentence, say it ten times in ten contexts, ask a friend to raise a finger. In conversation, correct with one word and carry on.",
+     "pose": "explique",
+     "duree": 15.0
+    }
+   ],
+   "ecran": {
+    "titre": "Changing a reflex",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "choose",
+       "since + present"
+      ],
+      [
+       "anchor sentence",
+       "I've known her since school."
+      ],
+      [
+       "correct on the way",
+       "I live… I've lived here since May."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've lived here since 2015.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Still true: present perfect.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I've lived here since 2015.",
+    "note": "Still true: present perfect."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Call me when you arrive.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "No will after when for future time.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "Call me when you arrive.",
+    "note": "No will after when for future time."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "That's a very good piece of advice.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Advice is uncountable.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "advice is uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "That's a very good piece of advice.",
+    "note": "advice is uncountable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's a lawyer, and life is short.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A plus job; no article for life in general.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "a + job; no article for life in general."
+    }
+   ],
+   "ecran": {
+    "phrase": "She's a lawyer, and life is short.",
+    "note": "a + job; no article for life in general."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you explain that to me?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain something to someone.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "explain something to someone."
+    }
+   ],
+   "ecran": {
+    "phrase": "Could you explain that to me?",
+    "note": "explain something to someone."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I want you to come.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Want plus person plus to.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "want + person + to."
+    }
+   ],
+   "ecran": {
+    "phrase": "I want you to come.",
+    "note": "want + person + to."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Breathe the h: I'm hungry ≠ I'm angry.",
+     "pose": "ecoute",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Breathe the h: I'm hungry ≠ I'm angry."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The third-person -s must be heard: she works, she needs.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "The third-person -s must be heard: she works /wɜːks/, she needs /niːdz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: She works. She needs.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The third-person -s must be heard: she works /wɜːks/, she needs /niːdz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "And ⟦iː⟧: live ≠ leave, ship ≠ sheep.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "/ɪ/ and /iː/: live ≠ leave, ship ≠ sheep."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Live ≠ leave. Ship ≠ sheep.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "/ɪ/ and /iː/: live ≠ leave, ship ≠ sheep."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Persistent. A persistent mistake",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "persistent. a persistent mistake"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Persistent means continuing for a long time.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "persistent means continuing for a long time."
+    }
+   ],
+   "ecran": {
+    "mot": "persistent",
+    "exemple": "a persistent mistake",
+    "sens": "continuing for a long time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reflex. A new reflex",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "reflex. a new reflex"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reflex means an automatic reaction.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "reflex means an automatic reaction."
+    }
+   ],
+   "ecran": {
+    "mot": "reflex",
+    "exemple": "a new reflex",
+    "sens": "an automatic reaction"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mother tongue. In your mother tongue",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "mother tongue. in your mother tongue"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mother tongue means your first language.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "mother tongue means your first language."
+    }
+   ],
+   "ecran": {
+    "mot": "mother tongue",
+    "exemple": "in your mother tongue",
+    "sens": "your first language"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Literally. Translate literally",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "literally. translate literally"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Literally means word for word.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "literally means word for word."
+    }
+   ],
+   "ecran": {
+    "mot": "literally",
+    "exemple": "translate literally",
+    "sens": "word for word"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Uncountable. An uncountable noun",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "uncountable. an uncountable noun"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uncountable means that has no plural.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "uncountable means that has no plural."
+    }
+   ],
+   "ecran": {
+    "mot": "uncountable",
+    "exemple": "an uncountable noun",
+    "sens": "that has no plural"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Habit. Break a habit",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "habit. break a habit"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Habit means something you do regularly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "habit means something you do regularly."
+    }
+   ],
+   "ecran": {
+    "mot": "habit",
+    "exemple": "break a habit",
+    "sens": "something you do regularly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slip. A slip of the tongue",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "slip. a slip of the tongue"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slip means a small mistake.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "slip means a small mistake."
+    }
+   ],
+   "ecran": {
+    "mot": "slip",
+    "exemple": "a slip of the tongue",
+    "sens": "a small mistake"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pattern. A verb pattern",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "pattern. a verb pattern"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Pattern means the way words are arranged.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "pattern means the way words are arranged."
+    }
+   ],
+   "ecran": {
+    "mot": "pattern",
+    "exemple": "a verb pattern",
+    "sens": "the way words are arranged"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get rid of. Get rid of a habit",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "get rid of. get rid of a habit"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get rid of means to remove something unwanted.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "get rid of means to remove something unwanted."
+    }
+   ],
+   "ecran": {
+    "mot": "get rid of",
+    "exemple": "get rid of a habit",
+    "sens": "to remove something unwanted"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Keep doing. I keep forgetting.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "keep doing. I keep forgetting."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keep doing means to do again and again.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "keep doing means to do again and again."
+    }
+   ],
+   "ecran": {
+    "mot": "keep doing",
+    "exemple": "I keep forgetting.",
+    "sens": "to do again and again"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am here since Monday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've been here since Monday.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Since plus present perfect.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Since + present perfect."
+    }
+   ],
+   "ecran": {
+    "faux": "I am here since Monday.",
+    "juste": "I've been here since Monday.",
+    "pourquoi": "Since + present perfect.",
+    "aide_fr": "Since + present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He explained me the rule.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He explained the rule to me.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain something to someone.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "He explained me the rule.",
+    "juste": "He explained the rule to me.",
+    "pourquoi": "Explain something to someone.",
+    "aide_fr": "Explain something to someone."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm agree.",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Verb, not adjective.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I'm agree.",
+    "juste": "I agree.",
+    "pourquoi": "Verb, not adjective.",
+    "aide_fr": "Verbe, pas adjectif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It depends of you.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It depends on you.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Depend on.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "It depends of you.",
+    "juste": "It depends on you.",
+    "pourquoi": "Depend on.",
+    "aide_fr": "Depend on."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have 40 years.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm 40.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Age with be.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I have 40 years.",
+    "juste": "I'm 40.",
+    "pourquoi": "Age with be.",
+    "aide_fr": "L'âge avec be."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Montpellier, Hippolyte and Rosalind, his Scottish colleague, have made a deal: one raised finger per mistake.",
+   "personnages": {
+    "Hippolyte": "voisin-lunettes-pied",
+    "Rosalind": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Hippolyte",
+     "dit": "I work with you since six years, and you never told me?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "since + present: finger up."
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "(finger)",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "The agreed signal."
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "I've worked with you for six years. Happy?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Quick self-correction."
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "Delighted. I didn't say anything because I always understood you.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Why mistakes fossilise."
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "That's exactly the problem. Explain me the next one.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "explain me: finger up."
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "(finger)",
+     "pose": "neutre",
+     "duree": 0.4,
+     "note": "He did it while asking!"
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "Explain it to me! I'm going to put that on my mug.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "An anchor sentence."
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "One at a time. Two weeks on “since”, then the mug.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "The method."
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "And your French? “Je suis plein”?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "She means “I'm full”; it does not work in French."
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "…I'll buy you a mug.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Everyone has their own fossils."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Hippolyte": "voisin-lunettes-pied",
+    "Rosalind": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "I work with you since six years, and you never told me?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "(finger)",
+     "pose": "neutre",
+     "duree": 0.4,
+     "pause": 1.4
+    },
+    {
+     "qui": "Hippolyte",
+     "dit": "I've worked with you for six years. Happy?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Rosalind",
+     "dit": "Delighted. I didn't say anything because I always understood you.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the right tense.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I … (know) him since 2010.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have known or 've known”.",
+     "pose": "pouce",
+     "duree": 3.4,
+     "ecrit": "The answer is “have known / 've known”."
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (know) him since 2010.",
+    "reponse": "have known / 've known",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … (see) her last Friday.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “saw”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (see) her last Friday.",
+    "reponse": "saw",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right tense.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'll tell you when I … (know).",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “know”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'll tell you when I ___ (know).",
+    "reponse": "know",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "She (explained me or explained to me) how it works.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "ecrit": "She (explained me / explained to me) how it works.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “explained to me”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "She (explained me / explained to me) how it works.",
+    "reponse": "explained to me",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I suggest (going or to go) by train.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "ecrit": "I suggest (going / to go) by train.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “going”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I suggest (going / to go) by train.",
+    "reponse": "going",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He (asked me or asked to me) a question.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "He (asked me / asked to me) a question.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “asked me”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "He (asked me / asked to me) a question.",
+    "reponse": "asked me",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For or since plus present perfect.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "For / since + present perfect."
+    },
+    {
+     "qui": "marvette",
+     "dit": "When I arrive, without will.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Explain it to me; listen to; depend on.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do you know where it is?: normal order.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "For / since + present perfect.",
+     "When I arrive, without will.",
+     "Explain it to me; listen to; depend on.",
+     "Do you know where it is?: normal order."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-288/"
+}

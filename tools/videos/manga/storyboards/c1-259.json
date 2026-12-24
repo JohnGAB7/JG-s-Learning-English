@@ -1,0 +1,1205 @@
+{
+ "id": "c1-259",
+ "niveau": "C1",
+ "numero": 259,
+ "titre": "Advanced negotiation",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 576.0,
+ "personnages_secondaires": {
+  "Mr Hargreaves": "serveur-cafe-pied",
+  "Eudoxie": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Antwerp, Eudoxie is negotiating the rent of a warehouse with Mr Hargreaves.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "If you will order now, we would reduce the price.",
+     "pose": "inquiete",
+     "duree": 4.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Advanced negotiation.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: If you ordered now, we would reduce the price.",
+     "pose": "pouce",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "Advanced negotiation",
+    "niveau": "C1",
+    "numero": 259
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A position is what the other side asks for; an interest is why. Positions are hard to negotiate; interests are easier because several solutions may satisfy them.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Interest?, so if you…, we'd…, so tactic? Calm reply, so deadlock? Change one element, so write it down.",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. interest? → if you…, we'd… → tactic? calm reply → deadlock? change one element → write it down."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "interest? → if you…, we'd… → tactic? calm reply → deadlock? change one element → write it down",
+    "titre": "Positions and interests",
+    "aide_fr": "Positions et intérêts"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deliver half first. Pay over two years.",
+     "pose": "montre",
+     "duree": 3.0,
+     "ecrit": "deliver half first. pay over two years."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Position",
+     "Possible interest",
+     "Other solution"
+    ],
+    "lignes": [
+     [
+      "“Delivery by the 1st.”",
+      "the shop opening",
+      "deliver half first"
+     ],
+     [
+      "“Ten per cent off.”",
+      "a fixed yearly budget",
+      "pay over two years"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Never give without if or provided. State the condition first: they hear what they must give before what they will get. Keep would until something is agreed.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "titre": "Conditional concessions",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Use"
+     ],
+     "lignes": [
+      [
+       "If you could commit to two years, we'd be able to lower the rate.",
+       "tentative offer"
+      ],
+      [
+       "We'd be prepared to waive the fee, provided that you order by May.",
+       "clear concession"
+      ],
+      [
+       "Supposing we paid upfront, what could you do on price?",
+       "testing"
+      ],
+      [
+       "That would depend on what you can offer in return.",
+       "asking for something back"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Name the tactic calmly to yourself, then respond to the substance.",
+     "pose": "explique",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "titre": "Recognising tactics",
+    "tableau": {
+     "entetes": [
+      "Tactic",
+      "What you hear",
+      "Reply"
+     ],
+     "lignes": [
+      [
+       "urgency",
+       "It's today or never.",
+       "If we need to decide today, the answer has to be no."
+      ],
+      [
+       "absent authority",
+       "My boss would never agree.",
+       "Would it help if I spoke to her directly?"
+      ],
+      [
+       "nibbling",
+       "Oh, and could you include delivery?",
+       "We could, if we reopened the price."
+      ],
+      [
+       "extreme anchor",
+       "We were thinking of €500.",
+       "We're a long way apart. How did you arrive at that?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Change something: the order, the scope, the timescale, the people, or simply the room.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Breaking a deadlock",
+    "tableau": {
+     "entetes": [
+      "Means",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "set aside",
+       "Let's leave price for now and look at delivery."
+      ],
+      [
+       "sum up agreement",
+       "We agree on more than we think: so far we've settled…"
+      ],
+      [
+       "trial",
+       "What if we ran a three-month trial?"
+      ],
+      [
+       "break",
+       "Shall we take ten minutes?"
+      ],
+      [
+       "honest limit",
+       "That's as far as I can go."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recap each point, ask for confirmation, send an email the same day. Leave the other side a small win: you will meet again.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "titre": "Closing and confirming",
+    "tableau": {
+     "entetes": [
+      "Step",
+      "Phrase"
+     ],
+     "lignes": [
+      [
+       "recap",
+       "So, just to run through what we've agreed…"
+      ],
+      [
+       "check",
+       "Does that reflect your understanding?"
+      ],
+      [
+       "confirm",
+       "I'll put that in writing this afternoon."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What would that allow you to do?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reveals the interest without a blunt “why?”.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "phrase": "What would that allow you to do?",
+    "note": "Reveals the interest without a blunt “why?”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What matters most to you here: speed or price?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Helps them rank their priorities.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What matters most to you here: speed or price?",
+    "note": "Helps them rank their priorities."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We'd be prepared to waive the fee, provided that you order by May.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Waive means give up a charge or right.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "waive = give up a charge or right."
+    }
+   ],
+   "ecran": {
+    "phrase": "We'd be prepared to waive the fee, provided that you order by May.",
+    "note": "waive = give up a charge or right."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Supposing we paid upfront, what could you do on price?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "A question commits you to nothing.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Supposing we paid upfront, what could you do on price?",
+    "note": "A question commits you to nothing."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We're a long way apart. How did you arrive at that figure?",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reject the figure, open the reasoning.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "We're a long way apart. How did you arrive at that figure?",
+    "note": "Reject the figure, open the reasoning."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What if we ran a three-month trial?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "A trial lowers the risk for both sides.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What if we ran a three-month trial?",
+    "note": "A trial lowers the risk for both sides."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "If you could commit ↗, we'd lower the rate ↘: the condition rises, the offer falls.",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The condition rises. The offer falls.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "If you could commit ↗, we'd lower the rate ↘: the condition rises, the offer falls."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Waive sounds like wave.",
+     "pose": "ecoute",
+     "duree": 2.1,
+     "ecrit": "waive sounds like wave /weɪv/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "waive sounds like wave /weɪv/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After your offer, be quiet. Silence works for you.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "After your offer, be quiet. Silence works for you."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Deadlock. Break the deadlock",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "deadlock. break the deadlock"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadlock means a situation where no progress is possible.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "deadlock means a situation where no progress is possible."
+    }
+   ],
+   "ecran": {
+    "mot": "deadlock",
+    "exemple": "break the deadlock",
+    "sens": "a situation where no progress is possible"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Waive. Waive the fee",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "waive. waive the fee"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Waive means to choose not to apply a charge or right.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "waive means to choose not to apply a charge or right."
+    }
+   ],
+   "ecran": {
+    "mot": "waive",
+    "exemple": "waive the fee",
+    "sens": "to choose not to apply a charge or right"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Concession. Make a concession",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "concession. make a concession"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Concession means something you give up to reach agreement.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "concession means something you give up to reach agreement."
+    }
+   ],
+   "ecran": {
+    "mot": "concession",
+    "exemple": "make a concession",
+    "sens": "something you give up to reach agreement"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In return. What do we get in return?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "in return. What do we get in return?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In return means as an exchange.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "in return means as an exchange."
+    }
+   ],
+   "ecran": {
+    "mot": "in return",
+    "exemple": "What do we get in return?",
+    "sens": "as an exchange"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Leverage. We have little leverage.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "leverage. We have little leverage."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Leverage means power to influence the other side.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "leverage means power to influence the other side."
+    }
+   ],
+   "ecran": {
+    "mot": "leverage",
+    "exemple": "We have little leverage.",
+    "sens": "power to influence the other side"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Upfront. Pay upfront",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "upfront. pay upfront"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Upfront means before receiving something.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "upfront means before receiving something."
+    }
+   ],
+   "ecran": {
+    "mot": "upfront",
+    "exemple": "pay upfront",
+    "sens": "before receiving something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Split the difference. Let's split the difference.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "split the difference. Let's split the difference."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Split the difference means to agree on a middle figure.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "split the difference means to agree on a middle figure."
+    }
+   ],
+   "ecran": {
+    "mot": "split the difference",
+    "exemple": "Let's split the difference.",
+    "sens": "to agree on a middle figure"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Drive a hard bargain. She drives a hard bargain.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "drive a hard bargain. She drives a hard bargain."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Drive a hard bargain means to negotiate firmly.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "drive a hard bargain means to negotiate firmly."
+    }
+   ],
+   "ecran": {
+    "mot": "drive a hard bargain",
+    "exemple": "She drives a hard bargain.",
+    "sens": "to negotiate firmly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trial. A three-month trial",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "trial. a three-month trial"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trial means a test period.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "trial means a test period."
+    }
+   ],
+   "ecran": {
+    "mot": "trial",
+    "exemple": "a three-month trial",
+    "sens": "a test period"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Run through. Let me run through the points.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "run through. Let me run through the points."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Run through means to repeat or review quickly.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "run through means to repeat or review quickly."
+    }
+   ],
+   "ecran": {
+    "mot": "run through",
+    "exemple": "Let me run through the points.",
+    "sens": "to repeat or review quickly"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "If you will order now, we would reduce the price.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: If you ordered now, we would reduce the price.",
+     "pose": "montre",
+     "duree": 4.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Second conditional.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "If you will order now, we would reduce the price.",
+    "juste": "If you ordered now, we would reduce the price.",
+    "pourquoi": "Second conditional.",
+    "aide_fr": "Deuxième conditionnel."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We are ready to do an effort.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We're prepared to make an effort.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Make an effort.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "We are ready to do an effort.",
+    "juste": "We're prepared to make an effort.",
+    "pourquoi": "Make an effort.",
+    "aide_fr": "Make an effort."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We fell in agreement.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: We reached an agreement.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reach an agreement.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "We fell in agreement.",
+    "juste": "We reached an agreement.",
+    "pourquoi": "Reach an agreement.",
+    "aide_fr": "Reach an agreement."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It's my last price.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: That's the best price I can offer. Or That's my final offer.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: That's the best price I can offer. / That's my final offer.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Last price is not idiomatic.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "It's my last price.",
+    "juste": "That's the best price I can offer. / That's my final offer.",
+    "pourquoi": "Last price is not idiomatic.",
+    "aide_fr": "Last price est un calque."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Provided that you will pay in advance",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "provided that you will pay in advance"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: provided that you pay in advance.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present after provided that.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "provided that you will pay in advance",
+    "juste": "provided that you pay in advance",
+    "pourquoi": "Present after provided that.",
+    "aide_fr": "Présent après provided that."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Antwerp, Eudoxie is negotiating the rent of a warehouse with Mr Hargreaves.",
+   "personnages": {
+    "Mr Hargreaves": "serveur-cafe-pied",
+    "Eudoxie": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "Four thousand a month. Two other people are viewing it tomorrow.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Urgency tactic."
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "I understand. If you need an answer today, I'm afraid it's no.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Calm reply to pressure."
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "Well… there's no need to rush.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "The urgency disappears."
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "May I ask what matters most to you: the rent, or a reliable tenant?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Looking for the interest."
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "To be honest, the last one left after five months.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "The hidden interest."
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "Then supposing I signed for three years, what could you do on the rent?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Conditional test."
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "Three thousand six hundred. That's as far as I can go.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A real limit."
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "If you included the parking spaces, we'd have a deal.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "One last linked request."
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "You drive a hard bargain. Agreed.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "drive a hard bargain = negotiate firmly."
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "Thank you. I'll put it all in writing this afternoon.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Locking the agreement."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Mr Hargreaves": "serveur-cafe-pied",
+    "Eudoxie": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "Four thousand a month. Two other people are viewing it tomorrow.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "I understand. If you need an answer today, I'm afraid it's no.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Mr Hargreaves",
+     "dit": "Well… there's no need to rush.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Eudoxie",
+     "dit": "May I ask what matters most to you: the rent, or a reliable tenant?",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (position) or I (interest).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write P (position) or I (interest).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I want a 5% discount.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “P”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I want a 5% discount.",
+    "reponse": "P",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (position) or I (interest).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Our customers expect their parcels before Christmas.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Our customers expect their parcels before Christmas.",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write P (position) or I (interest).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We must be able to change supplier if quality falls.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We must be able to change supplier if quality falls.",
+    "reponse": "I",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the correct form.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "If you … (order) two hundred, we'd cut the price.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ordered”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "If you ___ (order) two hundred, we'd cut the price.",
+    "reponse": "ordered",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We'd deliver free provided that you … (pay) within ten days.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “pay or paid”.",
+     "pose": "pouce",
+     "duree": 2.6,
+     "ecrit": "The answer is “pay / paid”."
+    }
+   ],
+   "ecran": {
+    "question": "We'd deliver free provided that you ___ (pay) within ten days.",
+    "reponse": "pay / paid",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the correct form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Supposing we … (extend) the contract, what would you offer?",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “extended”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Supposing we ___ (extend) the contract, what would you offer?",
+    "reponse": "extended",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Look for the interest behind the position.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "If you…, we'd…: no gifts without something in return.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Their urgency is not yours.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Deadlock: change one element.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Look for the interest behind the position.",
+     "If you…, we'd…: no gifts without something in return.",
+     "Their urgency is not yours.",
+     "Deadlock: change one element."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-259/"
+}

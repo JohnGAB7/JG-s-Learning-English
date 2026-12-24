@@ -1,0 +1,1195 @@
+{
+ "id": "c1-277",
+ "niveau": "C1",
+ "numero": 277,
+ "titre": "Advanced shadowing",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 526.0,
+ "personnages_secondaires": {
+  "Bronwen": "voisine-tresses-pied",
+  "Ulysse": "?"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "On a tram in Bordeaux, Ulysse meets Bronwen, his Welsh neighbour.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I repeat after the speaker during ten minutes.",
+     "pose": "inquiete",
+     "duree": 3.4,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Advanced shadowing.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I repeat after the speaker for ten minutes.",
+     "pose": "pouce",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Advanced shadowing",
+    "niveau": "C1",
+    "numero": 277
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Choose a voice you like and an accent you want to understand or approach; thirty to sixty seconds; a transcript; a real topic. The aim is clarity, not erasing your accent.",
+     "pose": "presente",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Understand, so repeat, so shadow with text, so shadow without text, so perform, so transform.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Look at the board. understand → repeat → shadow with text → shadow without text → perform → transform."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "understand → repeat → shadow with text → shadow without text → perform → transform",
+    "titre": "Choosing the model",
+    "aide_fr": "Choisir le modèle"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An audiobook read slowly. A public talk. An interview. A film scene. A comedian.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "an audiobook read slowly. a public talk. an interview. a film scene. a comedian."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Difficulty",
+     "Source"
+    ],
+    "lignes": [
+     [
+      "1",
+      "an audiobook read slowly"
+     ],
+     [
+      "2",
+      "a public talk"
+     ],
+     [
+      "3",
+      "an interview"
+     ],
+     [
+      "4",
+      "a film scene"
+     ],
+     [
+      "5",
+      "a comedian"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One step a day, ten minutes. Do not skip the first: repeating what you do not understand fixes mistakes.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "The five steps",
+    "tableau": {
+     "entetes": [
+      "Day",
+      "Step"
+     ],
+     "lignes": [
+      [
+       "1",
+       "listen, understand, mark up the transcript"
+      ],
+      [
+       "2",
+       "repeat sentence by sentence, with pauses"
+      ],
+      [
+       "3",
+       "shadow with the text"
+      ],
+      [
+       "4",
+       "shadow without the text"
+      ],
+      [
+       "5",
+       "perform alone, record, compare"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Four signs are enough: or for pauses, CAPITALS for stress, ‿ for linking, an arrow for melody.",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "Four signs are enough: / for pauses, CAPITALS for stress, ‿ for linking, an arrow for melody."
+    }
+   ],
+   "ecran": {
+    "titre": "Marking up",
+    "tableau": {
+     "entetes": [
+      "Text",
+      "Marked up"
+     ],
+     "lignes": [
+      [
+       "I wasn't going to tell anyone, but here we are.",
+       "I WASn't gonna TELL‿anyone ↘↗ / but HERE we‿ARE ↘"
+      ],
+      [
+       "What on earth is that?",
+       "WHAT‿on‿EARTH‿is THAT ↘?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Imitate the face, gestures and breathing too. The voice follows the body. Then vary: say the same text angry, amused, exhausted.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "Emotion and body",
+    "tableau": {
+     "entetes": [
+      "Variation",
+      "What it trains"
+     ],
+     "lignes": [
+      [
+       "whisper",
+       "articulation"
+      ],
+      [
+       "exaggerate",
+       "melody"
+      ],
+      [
+       "walk",
+       "rhythm"
+      ],
+      [
+       "change emotion",
+       "flexibility"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The last step matters most: keep the music, change the words. You are no longer copying, you are speaking.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "From model to your own voice",
+    "tableau": {
+     "entetes": [
+      "Model",
+      "Yours"
+     ],
+     "lignes": [
+      [
+       "I wasn't going to tell anyone, but here we are.",
+       "I wasn't going to buy anything, but here we are."
+      ],
+      [
+       "What struck me most was the silence.",
+       "What struck me most was the colour."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Pick a voice you enjoy listening to.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "You will hear it twenty times.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Pick a voice you enjoy listening to.",
+    "note": "You will hear it twenty times."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Thirty seconds are enough for a week.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Depth, not quantity.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Thirty seconds are enough for a week.",
+    "note": "Depth, not quantity."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mark up the transcript before you start.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mark up means write notes and signs on.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mark up = write notes and signs on."
+    }
+   ],
+   "ecran": {
+    "phrase": "Mark up the transcript before you start.",
+    "note": "mark up = write notes and signs on."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stay half a second behind the speaker.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "That is the “shadow”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Stay half a second behind the speaker.",
+    "note": "That is the “shadow”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What on earth is that?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Three links, two or three beats.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "What on earth is that?",
+    "note": "Three links, two or three beats."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Say it as if you'd just won a prize.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "As if plus past perfect.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "as if + past perfect."
+    }
+   ],
+   "ecran": {
+    "phrase": "Say it as if you'd just won a prize.",
+    "note": "as if + past perfect."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Headphones are essential: the model's voice must stay louder than yours.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Headphones are essential: the model's voice must stay louder than yours."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Shadow; headphones.",
+     "pose": "ecoute",
+     "duree": 1.7,
+     "ecrit": "shadow /ˈʃædəʊ/; headphones /ˈhedfəʊnz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "shadow /ˈʃædəʊ/; headphones /ˈhedfəʊnz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Stop after ten minutes: tiredness builds bad habits.",
+     "pose": "ecoute",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Stop after ten minutes: tiredness builds bad habits."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shadow. Shadow a speaker",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "shadow. shadow a speaker"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shadow means to repeat just behind a recording.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "shadow means to repeat just behind a recording."
+    }
+   ],
+   "ecran": {
+    "mot": "shadow",
+    "exemple": "shadow a speaker",
+    "sens": "to repeat just behind a recording"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Transcript. Read the transcript.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "transcript. Read the transcript."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Transcript means a written copy of spoken words.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "transcript means a written copy of spoken words."
+    }
+   ],
+   "ecran": {
+    "mot": "transcript",
+    "exemple": "Read the transcript.",
+    "sens": "a written copy of spoken words"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mark up. Mark up the text.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "mark up. Mark up the text."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mark up means to add notes and signs to a text.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "mark up means to add notes and signs to a text."
+    }
+   ],
+   "ecran": {
+    "mot": "mark up",
+    "exemple": "Mark up the text.",
+    "sens": "to add notes and signs to a text"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stamina. Build stamina",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "stamina. build stamina"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stamina means the ability to keep going.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "stamina means the ability to keep going."
+    }
+   ],
+   "ecran": {
+    "mot": "stamina",
+    "exemple": "build stamina",
+    "sens": "the ability to keep going"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Whisper. Whisper the text.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "whisper. Whisper the text."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Whisper means to speak very quietly.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "whisper means to speak very quietly."
+    }
+   ],
+   "ecran": {
+    "mot": "whisper",
+    "exemple": "Whisper the text.",
+    "sens": "to speak very quietly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mimic. Mimic a voice",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "mimic. mimic a voice"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mimic means to copy the way someone speaks.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mimic means to copy the way someone speaks."
+    }
+   ],
+   "ecran": {
+    "mot": "mimic",
+    "exemple": "mimic a voice",
+    "sens": "to copy the way someone speaks"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Playback. Slow the playback down",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "playback. slow the playback down"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Playback means the playing of a recording.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "playback means the playing of a recording."
+    }
+   ],
+   "ecran": {
+    "mot": "playback",
+    "exemple": "slow the playback down",
+    "sens": "the playing of a recording"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lag. A half-second lag",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "lag. a half-second lag"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lag means a delay.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "lag means a delay."
+    }
+   ],
+   "ecran": {
+    "mot": "lag",
+    "exemple": "a half-second lag",
+    "sens": "a delay"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Headphones. Put on your headphones.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "headphones. Put on your headphones."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Headphones means equipment for listening privately.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "headphones means equipment for listening privately."
+    }
+   ],
+   "ecran": {
+    "mot": "headphones",
+    "exemple": "Put on your headphones.",
+    "sens": "equipment for listening privately"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Perform. Perform the text",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "perform. perform the text"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Perform means to act or present for an audience.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "perform means to act or present for an audience."
+    }
+   ],
+   "ecran": {
+    "mot": "perform",
+    "exemple": "perform the text",
+    "sens": "to act or present for an audience"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I repeat after the speaker during ten minutes.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I repeat after the speaker for ten minutes.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For plus duration.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "For + duration."
+    }
+   ],
+   "ecran": {
+    "faux": "I repeat after the speaker during ten minutes.",
+    "juste": "I repeat after the speaker for ten minutes.",
+    "pourquoi": "For + duration.",
+    "aide_fr": "For + durée."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want to loose my accent.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I want to lose my accent.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lose, loose.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Lose /luːz/, loose /luːs/."
+    }
+   ],
+   "ecran": {
+    "faux": "I want to loose my accent.",
+    "juste": "I want to lose my accent.",
+    "pourquoi": "Lose /luːz/, loose /luːs/.",
+    "aide_fr": "Lose /luːz/, loose /luːs/."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I registered my voice.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I recorded my voice.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Capture sound means record.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Capture sound = record."
+    }
+   ],
+   "ecran": {
+    "faux": "I registered my voice.",
+    "juste": "I recorded my voice.",
+    "pourquoi": "Capture sound = record.",
+    "aide_fr": "Enregistrer un son = record."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The text is too much difficult.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The text is much too difficult. Or The text is too difficult.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: The text is much too difficult. / The text is too difficult.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Much too plus adjective.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Much too + adjective."
+    }
+   ],
+   "ecran": {
+    "faux": "The text is too much difficult.",
+    "juste": "The text is much too difficult. / The text is too difficult.",
+    "pourquoi": "Much too + adjective.",
+    "aide_fr": "Much too + adjectif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He speaks like if he was angry.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He speaks as if he were angry. Or He speaks as if he was angry.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "Oops! Say: He speaks as if he were angry. / He speaks as if he was angry.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "As if.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "He speaks like if he was angry.",
+    "juste": "He speaks as if he were angry. / He speaks as if he was angry.",
+    "pourquoi": "As if.",
+    "aide_fr": "As if."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "On a tram in Bordeaux, Ulysse meets Bronwen, his Welsh neighbour.",
+   "personnages": {
+    "Bronwen": "voisine-tresses-pied",
+    "Ulysse": "?"
+   },
+   "lignes": [
+    {
+     "qui": "Bronwen",
+     "dit": "Were you talking to yourself just now?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A shadower caught in the act."
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "I was being a Scottish gardener.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "He takes the role seriously."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "I beg your pardon?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Polite astonishment."
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "Shadowing. I repeat his podcast half a second behind him.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "The method in one line."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "And do you want to sound Scottish?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A natural question."
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "Not really. I want his calm. He never rushes, and everybody listens.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Borrowing rhythm, not identity."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "Go on, then. Give me a sentence.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "She wants to hear it."
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "“A garden, now, is not a thing you finish.”",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "He performs it with the pause."
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "Oh, that's lovely. Do the one about the roses.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "She has become an audience."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Bronwen": "voisine-tresses-pied",
+    "Ulysse": "?"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "Were you talking to yourself just now?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "I was being a Scottish gardener.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Bronwen",
+     "dit": "I beg your pardon?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Ulysse",
+     "dit": "Shadowing. I repeat his podcast half a second behind him.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the step number (1 to 5).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the step number (1 to 5).",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Shadow with the text.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “3”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Shadow with the text.",
+    "reponse": "3",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the step number (1 to 5).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Perform alone, record and compare.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “5”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Perform alone, record and compare.",
+    "reponse": "5",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the step number (1 to 5).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Listen, understand and mark up.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “1”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Listen, understand and mark up.",
+    "reponse": "1",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write T (true) or F (false).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write T (true) or F (false).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "You should start with a text you don't understand.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You should start with a text you don't understand.",
+    "reponse": "F",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write T (true) or F (false).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The model's voice should be louder than yours.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “T”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The model's voice should be louder than yours.",
+    "reponse": "T",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write T (true) or F (false).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An hour without a break is better than ten minutes a day.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “F”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "An hour without a break is better than ten minutes a day.",
+    "reponse": "F",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Understand first, imitate next.",
+     "pose": "presente",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Half a second behind, headphones on.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ten minutes a day, the same extract for five days.",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Borrow the rhythm, keep your own voice.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Understand first, imitate next.",
+     "Half a second behind, headphones on.",
+     "Ten minutes a day, the same extract for five days.",
+     "Borrow the rhythm, keep your own voice."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-277/"
+}

@@ -1,0 +1,1308 @@
+{
+ "id": "c1-228",
+ "niveau": "C1",
+ "numero": 228,
+ "titre": "Discourse markers in speech",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 750.0,
+ "personnages_secondaires": {
+  "Marc": "chauffeur-taxi-pied",
+  "Leïla": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two colleagues chat during a coffee break at a company in Quebec City.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "After, it depends on the price.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Discourse markers in speech.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Then again or That said, it depends on the price.",
+     "pose": "pouce",
+     "duree": 9.0,
+     "ecrit": "By the end of this video, you can say it right: Then again / That said, it depends on the price."
+    }
+   ],
+   "ecran": {
+    "titre": "Discourse markers in speech",
+    "niveau": "C1",
+    "numero": 228
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A discourse marker does not change the content of a sentence, but it tells the listener how to interpret it: “Well…” announces a qualified answer or a reservation, “Anyway…” brings the conversation back to the main topic, “Mind you…” adds a restriction.",
+     "pose": "presente",
+     "duree": 18.0
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Marker at the start plus tiny pause: organise (right, so, anyway), rephrase (I mean, actually), qualify (mind you, then again, still), respond (fair enough, I see).",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "Look at the board. Marker at the start + tiny pause: organise (right, so, anyway) · rephrase (I mean, actually) · qualify (mind you, then again, still) · respond (fair enough, I see)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Marker at the start + tiny pause: organise (right, so, anyway) · rephrase (I mean, actually) · qualify (mind you, then again, still) · respond (fair enough, I see)",
+    "titre": "What do markers do?",
+    "aide_fr": "À quoi servent les marqueurs ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Right, let's get started. So, what did the doctor say? By the way, did you get my email? Speaking of which, how's your new flat? Anyway, as I was saying….",
+     "pose": "montre",
+     "duree": 12.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Marker",
+     "Function",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Right / OK / Now",
+      "open, move to the next stage",
+      "Right, let's get started."
+     ],
+     [
+      "So",
+      "restart, conclude, introduce a question",
+      "So, what did the doctor say?"
+     ],
+     [
+      "By the way / Incidentally",
+      "introduce a side topic",
+      "By the way, did you get my email?"
+     ],
+     [
+      "Speaking of which",
+      "build on what was just said",
+      "Speaking of which, how's your new flat?"
+     ],
+     [
+      "Anyway",
+      "end the digression, return to the topic",
+      "Anyway, as I was saying…"
+     ],
+     [
+      "As I was saying / Going back to…",
+      "pick up an interrupted thread",
+      "Going back to the timetable, …"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These markers structure the conversation like road signs. “Right” and “OK” open or close a stage; “so” introduces a conclusion or a new question; “by the way” starts a digression; “anyway” ends it.",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "Organising: opening, moving on, changing topic",
+    "tableau": {
+     "entetes": [
+      "Marker",
+      "Function",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "Right / OK / Now",
+       "open, move to the next stage",
+       "Right, let's get started."
+      ],
+      [
+       "So",
+       "restart, conclude, introduce a question",
+       "So, what did the doctor say?"
+      ],
+      [
+       "By the way / Incidentally",
+       "introduce a side topic",
+       "By the way, did you get my email?"
+      ],
+      [
+       "Speaking of which",
+       "build on what was just said",
+       "Speaking of which, how's your new flat?"
+      ],
+      [
+       "Anyway",
+       "end the digression, return to the topic",
+       "Anyway, as I was saying…"
+      ],
+      [
+       "As I was saying / Going back to…",
+       "pick up an interrupted thread",
+       "Going back to the timetable, …"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When you are looking for words or want to be more exact, English uses “I mean”, “or rather”, “in other words”, “let me put it another way”.",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Actually” is mainly used to correct or politely contradict what was just said, or to give surprising information: “Actually, it was Tuesday, not Monday.” It is not a filler for every sentence.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "titre": "Rephrasing, clarifying, correcting",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "These markers show your position. “Mind you” (mainly BrE) adds a restriction to what you just said; “then again” gives the other side of the question; “still” keeps an idea in spite of everything; “after all” reminds people of an obvious reason.",
+     "pose": "explique",
+     "duree": 18.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "“The thing is…” introduces the real problem; “to be honest or frankly” announces a direct opinion; “look” or “listen” at the start of a sentence signals firmness (even irritation), so use them carefully.",
+     "pose": "explique",
+     "duree": 14.1,
+     "ecrit": "“The thing is…” introduces the real problem; “to be honest / frankly” announces a direct opinion; “look” or “listen” at the start of a sentence signals firmness (even irritation), so use them carefully."
+    }
+   ],
+   "ecran": {
+    "titre": "Showing attitude, qualifying, contrasting",
+    "tableau": {
+     "entetes": [
+      "Marker",
+      "Function",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "Mind you (BrE)",
+       "add a reservation",
+       "The hotel was great. Mind you, it was expensive."
+      ],
+      [
+       "Then again",
+       "give the other point of view",
+       "It's far. Then again, the trains are fast."
+      ],
+      [
+       "Still",
+       "maintain an idea despite something",
+       "It rained all week. Still, we had fun."
+      ],
+      [
+       "After all",
+       "remind of an obvious reason",
+       "Let him rest. After all, he's been ill."
+      ],
+      [
+       "The thing is",
+       "introduce the real problem",
+       "I'd love to come. The thing is, I'm working."
+      ],
+      [
+       "To be honest / Frankly",
+       "announce a frank opinion",
+       "To be honest, I didn't enjoy the film."
+      ],
+      [
+       "At the end of the day",
+       "what really matters in the end",
+       "At the end of the day, it's your decision."
+      ],
+      [
+       "Look / Listen",
+       "insist, take control (firm)",
+       "Look, I understand, but we can't change it now."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In English, listeners show they are following with short responses (backchannelling). Staying silent can seem cold or uninterested, especially on the phone.",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agreement: “Exactly.”, “Absolutely.”, “Fair enough.” ( means that's reasonable, I accept it). Understanding: “I see.”, “Right.”, “Mm-hm.”. Surprise: “Really?”, “No way!” (informal), “You're joking!”. Sympathy: “Oh no.”, “That's a shame.”, “I know.”",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Agreement: “Exactly.”, “Absolutely.”, “Fair enough.” (= that's reasonable, I accept it). Understanding: “I see.”, “Right.”, “Mm-hm.”. Surprise: “Really?”, “No way!” (informal), “You're joking!”. Sympathy: “Oh no.”, “That's a shame.”, “I know.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Responding as a listener",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Learners often translate the fillers of their first language word for word, which produces strange sentences. French speakers, for example, say “After, …” for “That said, …” or “Finally, …” for “I mean, …”. Learn the real English equivalents.",
+     "pose": "explique",
+     "duree": 16.7
+    }
+   ],
+   "ecran": {
+    "titre": "Fillers that don't translate",
+    "tableau": {
+     "entetes": [
+      "Idea",
+      "Translated (avoid)",
+      "Natural English"
+     ],
+     "lignes": [
+      [
+       "“in fact” in every sentence",
+       "In fact, … In fact, …",
+       "Actually (to correct), or nothing"
+      ],
+      [
+       "“as a result” (casual)",
+       "Of the blow…",
+       "So"
+      ],
+      [
+       "a sigh before changing stage",
+       "Good…",
+       "Well… / Right… / Anyway…"
+      ],
+      [
+       "“what I mean is”",
+       "Finally…",
+       "I mean… / Well…"
+      ],
+      [
+       "“that said”",
+       "After, it depends.",
+       "Then again / That said, it depends."
+      ],
+      [
+       "closing a story",
+       "Voilà.",
+       "So there you go. / That's it, really."
+      ],
+      [
+       "a tag at the end of a sentence",
+       "…what.",
+       "…you know."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Well, it's not quite that simple.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Well”: an answer with a reservation, not a simple yes.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Well, it's not quite that simple.",
+    "note": "“Well”: an answer with a reservation, not a simple yes."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Anyway, where was I? Oh yes, the budget.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "“Anyway”: back to the topic after a digression.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Anyway, where was I? Oh yes, the budget.",
+    "note": "“Anyway”: back to the topic after a digression."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Right, I think we've covered everything. Shall we stop there?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Right” to close a stage.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Right, I think we've covered everything. Shall we stop there?",
+    "note": "“Right” to close a stage."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It was a good meeting. I mean, nothing was decided, but people talked.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "“I mean” clarifies or qualifies what came before.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "It was a good meeting. I mean, nothing was decided, but people talked.",
+    "note": "“I mean” clarifies or qualifies what came before."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“You're from Lyon, right?” “Actually, I'm from Grenoble.”",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Actually”: a polite correction.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "“You're from Lyon, right?” “Actually, I'm from Grenoble.”",
+    "note": "“Actually”: a polite correction."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It's kind of hard to explain.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "“Kind of”: informal softening.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "It's kind of hard to explain.",
+    "note": "“Kind of”: informal softening."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Hesitant “Well” is often lengthened with a fall-rise: “We-ell…”; it signals a reservation.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Well.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Hesitant “Well” is often lengthened with a fall-rise: “We-ell…”; it signals a reservation."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“So” to restart is light and short; “So?” alone with a rise means “And what of it?”, which can sound rude.",
+     "pose": "ecoute",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So. So? And what of it?",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "Your turn. Repeat after me: So. So?. And what of it?.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“So” to restart is light and short; “So?” alone with a rise means “And what of it?”, which can sound rude."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Actually” often reduces to (three syllables instead of four) in fast speech.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“Actually” often reduces to /ˈæktʃli/ (three syllables instead of four) in fast speech."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Actually.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Actually” often reduces to /ˈæktʃli/ (three syllables instead of four) in fast speech."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Opening “Right” falls firmly; “…, right?” rising at the end asks for confirmation.",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Right.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Opening “Right” falls firmly; “…, right?” rising at the end asks for confirmation."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Anyway. Anyway, let's get back to the plan.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "anyway. Anyway, let's get back to the plan."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Anyway means used to return to the main topic.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "anyway means used to return to the main topic."
+    }
+   ],
+   "ecran": {
+    "mot": "anyway",
+    "exemple": "Anyway, let's get back to the plan.",
+    "sens": "used to return to the main topic"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Actually. Actually, I think you're right.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "actually. Actually, I think you're right."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Actually means in fact (to correct or surprise).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "actually means in fact (to correct or surprise)."
+    }
+   ],
+   "ecran": {
+    "mot": "actually",
+    "exemple": "Actually, I think you're right.",
+    "sens": "in fact (to correct or surprise)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mind you. It's small. Mind you, it's cheap.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "mind you. It's small. Mind you, it's cheap."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mind you means used to add a reservation.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mind you means used to add a reservation."
+    }
+   ],
+   "ecran": {
+    "mot": "mind you",
+    "exemple": "It's small. Mind you, it's cheap.",
+    "sens": "used to add a reservation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Then again. It's risky. Then again, it could pay off.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "then again. It's risky. Then again, it could pay off."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Then again means on the other hand.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "then again means on the other hand."
+    }
+   ],
+   "ecran": {
+    "mot": "then again",
+    "exemple": "It's risky. Then again, it could pay off.",
+    "sens": "on the other hand"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fair enough. “I'm too tired.” “Fair enough.”",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "fair enough. “I'm too tired.” “Fair enough.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fair enough means that's reasonable, I accept it.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "fair enough means that's reasonable, I accept it."
+    }
+   ],
+   "ecran": {
+    "mot": "fair enough",
+    "exemple": "“I'm too tired.” “Fair enough.”",
+    "sens": "that's reasonable, I accept it"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "By the way. By the way, Sam called.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "by the way. By the way, Sam called."
+    },
+    {
+     "qui": "marvette",
+     "dit": "By the way means used to introduce a new topic.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "by the way means used to introduce a new topic."
+    }
+   ],
+   "ecran": {
+    "mot": "by the way",
+    "exemple": "By the way, Sam called.",
+    "sens": "used to introduce a new topic"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Incidentally. Incidentally, the office is closed on Friday.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "incidentally. Incidentally, the office is closed on Friday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Incidentally means by the way (more formal).",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "incidentally means by the way (more formal)."
+    }
+   ],
+   "ecran": {
+    "mot": "incidentally",
+    "exemple": "Incidentally, the office is closed on Friday.",
+    "sens": "by the way (more formal)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Basically. Basically, we need more time.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "basically. Basically, we need more time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Basically means in simple terms, in short.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "basically means in simple terms, in short."
+    }
+   ],
+   "ecran": {
+    "mot": "basically",
+    "exemple": "Basically, we need more time.",
+    "sens": "in simple terms, in short"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Frankly. Frankly, I don't care.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "frankly. Frankly, I don't care."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Frankly means honestly and directly.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "frankly means honestly and directly."
+    }
+   ],
+   "ecran": {
+    "mot": "frankly",
+    "exemple": "Frankly, I don't care.",
+    "sens": "honestly and directly"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The thing is. The thing is, I don't have a car.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "the thing is. The thing is, I don't have a car."
+    },
+    {
+     "qui": "marvette",
+     "dit": "The thing is means used to introduce the real problem.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "the thing is means used to introduce the real problem."
+    }
+   ],
+   "ecran": {
+    "mot": "the thing is",
+    "exemple": "The thing is, I don't have a car.",
+    "sens": "used to introduce the real problem"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "After, it depends on the price.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Then again or That said, it depends on the price.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: Then again / That said, it depends on the price.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“After” is not a discourse marker for “that said”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "After, it depends on the price.",
+    "juste": "Then again / That said, it depends on the price.",
+    "pourquoi": "“After” is not a discourse marker for “that said”.",
+    "aide_fr": "« Après » (cela dit) n'est pas « after »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In fact, I went to the shop. In fact, it was closed.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I went to the shop, but it was actually closed.",
+     "pose": "montre",
+     "duree": 5.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Actually” highlights unexpected information; don't repeat “in fact”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "In fact, I went to the shop. In fact, it was closed.",
+    "juste": "I went to the shop, but it was actually closed.",
+    "pourquoi": "“Actually” highlights unexpected information; don't repeat “in fact”.",
+    "aide_fr": "« Actually » souligne une information inattendue ; ne pas répéter « in fact »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Finally, I mean, it wasn't bad.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Well, I mean, it wasn't bad.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Finally” means “at the end”, not “what I mean is”.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "Finally, I mean, it wasn't bad.",
+    "juste": "Well, I mean, it wasn't bad.",
+    "pourquoi": "“Finally” means “at the end”, not “what I mean is”.",
+    "aide_fr": "« Enfin » (atténuation) ≠ finally (à la fin)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Good, let's start.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Right, let's start. Or OK, let's start.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: Right, let's start. / OK, let's start.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To organise, use right or OK.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "To organise, use right / OK."
+    }
+   ],
+   "ecran": {
+    "faux": "Good, let's start.",
+    "juste": "Right, let's start. / OK, let's start.",
+    "pourquoi": "To organise, use right / OK.",
+    "aide_fr": "« Bon » d'organisation = right / OK."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was expensive, voilà.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was expensive, you know. Or So there you go.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: It was expensive, you know. / So there you go.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Voilà” at the end is not natural in English.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "It was expensive, voilà.",
+    "juste": "It was expensive, you know. / So there you go.",
+    "pourquoi": "“Voilà” at the end is not natural in English.",
+    "aide_fr": "« Voilà » final n'est pas naturel en anglais."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two colleagues chat during a coffee break at a company in Quebec City.",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Leïla": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marc",
+     "dit": "So, how was the conference in Halifax?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "“So” opens a new topic."
+    },
+    {
+     "qui": "Leïla",
+     "dit": "Well, the talks were interesting. Mind you, the hotel was miles from the venue.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "A positive answer with a reservation."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Oh no. Did you have to take taxis?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Sympathy."
+    },
+    {
+     "qui": "Leïla",
+     "dit": "Actually, there was a shuttle. By the way, I met your old manager there.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "A correction, then a digression."
+    },
+    {
+     "qui": "Marc",
+     "dit": "No way! Speaking of which, is she still at the bank?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Surprise, then building on the topic."
+    },
+    {
+     "qui": "Leïla",
+     "dit": "She's left, actually. Anyway, the thing is, they've offered me a job.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Back to the main news, and the real point."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Really? Are you going to take it?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Surprise and interest."
+    },
+    {
+     "qui": "Leïla",
+     "dit": "I don't know. The salary's better. Then again, I'd have to move.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Both sides of the question."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Fair enough. At the end of the day, it's your call.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Acceptance and what matters in the end."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Leïla": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Marc",
+     "dit": "So, how was the conference in Halifax?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Leïla",
+     "dit": "Well, the talks were interesting. Mind you, the hotel was miles from the venue.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Marc",
+     "dit": "Oh no. Did you have to take taxis?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Leïla",
+     "dit": "Actually, there was a shuttle. By the way, I met your old manager there.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the function of the marker: return to the topic, correct, add a reservation, give the other point of view.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the function of the marker: return to the topic, correct, add a reservation, give the other point of view.",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Anyway, as I was saying, the deadline is Friday.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “return to the topic”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Anyway, as I was saying, the deadline is Friday.",
+    "reponse": "return to the topic",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the function of the marker: return to the topic, correct, add a reservation, give the other point of view.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Actually, the meeting is at ten, not nine.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “correct”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Actually, the meeting is at ten, not nine.",
+    "reponse": "correct",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the function of the marker: return to the topic, correct, add a reservation, give the other point of view.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The flat is lovely. Mind you, it's noisy.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “add a reservation”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "The flat is lovely. Mind you, it's noisy.",
+    "reponse": "add a reservation",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: by the way, after all, the thing is, still, fair enough, I mean.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with: by the way, after all, the thing is, still, fair enough, I mean.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "I'd love to help. …, I'm away that weekend.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “The thing is”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I'd love to help. ___, I'm away that weekend.",
+    "reponse": "The thing is",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: by the way, after all, the thing is, still, fair enough, I mean.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I can't come, I'm ill.” “Oh, ….”",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “fair enough”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "“I can't come, I'm ill.” “Oh, ___.”",
+    "reponse": "fair enough",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with: by the way, after all, the thing is, still, fair enough, I mean.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't be too hard on him. …, it's his first week.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “After all”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Don't be too hard on him. ___, it's his first week.",
+    "reponse": "After all",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Markers organise (right, so, by the way, anyway), rephrase (I mean, actually), qualify (mind you, then again, still, after all) and show listening (fair enough, I see).",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Actually” corrects or surprises; it is not a filler for every sentence.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "They come first, followed by a tiny pause; in formal writing, replace them with real linkers (however, in addition).",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't translate your own fillers: “that said” means then again, not “after”; “I mean”, not “finally”.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Don't translate your own fillers: “that said” = then again, not “after”; “I mean”, not “finally”."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Markers organise (right, so, by the way, anyway), rephrase (I mean, actually), qualify (mind you, then again, still, after all) and show listening (fair enough, I see).",
+     "“Actually” corrects or surprises; it is not a filler for every sentence.",
+     "They come first, followed by a tiny pause; in formal writing, replace them with real linkers (however, in addition).",
+     "Don't translate your own fillers: “that said” = then again, not “after”; “I mean”, not “finally”."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  28,
+  33
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-228/"
+}

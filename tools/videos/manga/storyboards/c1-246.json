@@ -1,0 +1,1211 @@
+{
+ "id": "c1-246",
+ "niveau": "C1",
+ "numero": 246,
+ "titre": "English punctuation",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 563.0,
+ "personnages_secondaires": {
+  "Élodie": "serveuse-pied",
+  "Conor": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a Dublin publisher's, Élodie and Conor are editing the back cover of a novel.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Are you ready?",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "ecrit": "Are you ready ?",
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: English punctuation.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Are you ready?",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "English punctuation",
+    "niveau": "C1",
+    "numero": 246
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It links two complete sentences with closely related ideas, without a conjunction. It also separates list items that already contain commas. No space before, one space after.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Semicolon; means two sister sentences, colon: means here is the explanation, a pair of commas means light brackets, dash – means surprise.",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. semicolon ; = two sister sentences · colon : = here is the explanation · a pair of commas = light brackets · dash – = surprise."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "semicolon ; = two sister sentences · colon : = here is the explanation · a pair of commas = light brackets · dash – = surprise",
+    "titre": "The semicolon",
+    "aide_fr": "Le point-virgule"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The north is wet; the south is dry. It was late; however, nobody left. We visited Lagos, Nigeria; Accra, Ghana; and Lomé, Togo.",
+     "pose": "montre",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Use",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "two linked sentences",
+      "The north is wet; the south is dry."
+     ],
+     [
+      "before however, therefore",
+      "It was late; however, nobody left."
+     ],
+     [
+      "complex list",
+      "We visited Lagos, Nigeria; Accra, Ghana; and Lomé, Togo."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What comes before should be a complete sentence; what follows explains, lists or quotes. British English continues with a lower-case letter; American English may use a capital before a full sentence.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "The colon",
+    "tableau": {
+     "entetes": [
+      "Use",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "explanation",
+       "She had one fear: silence."
+      ],
+      [
+       "list",
+       "You need three things: time, patience and paper."
+      ],
+      [
+       "avoid",
+       "✗ You need: time and patience."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Three rules nearly always suffice. One: after an introductory element. Two: around extra information (two commas!). Three: never between a subject and its verb, nor alone between two complete sentences (a comma splice).",
+     "pose": "explique",
+     "duree": 14.1
+    }
+   ],
+   "ecran": {
+    "titre": "The comma",
+    "tableau": {
+     "entetes": [
+      "Rule",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "introduction",
+       "After the storm, the lights came back."
+      ],
+      [
+       "extra information",
+       "My uncle, a retired pilot, hates flying."
+      ],
+      [
+       "comma splice",
+       "✗ It was cold, we went home. → It was cold, so we went home."
+      ],
+      [
+       "before that",
+       "✗ I think, that he is right."
+      ],
+      [
+       "list (Oxford comma)",
+       "tea, milk, and sugar (US); tea, milk and sugar (often UK)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The hyphen (-) joins words; the dash (–) separates ideas. A dash adds drama; too many are tiring. Between numbers, it means “from… to”.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "No hyphen after the noun or after an -ly adverb: the author is well known; a highly paid job.",
+     "pose": "reflechi",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Dashes and hyphens",
+    "tableau": {
+     "entetes": [
+      "Mark",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "hyphen",
+       "a well-known author, a ten-minute walk"
+      ],
+      [
+       "dash (aside)",
+       "The answer – at last – was yes."
+      ],
+      [
+       "dash (surprise)",
+       "He opened the box – it was empty."
+      ],
+      [
+       "dash (numbers)",
+       "pages 10–15, 1990–2000"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The apostrophe marks a contraction or possession, never a simple plural. Quotation marks may be single ‘…’ or double “…”; be consistent.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Apostrophe and quotation marks",
+    "tableau": {
+     "entetes": [
+      "Rule",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "it's / its",
+       "It's late. The dog wagged its tail."
+      ],
+      [
+       "singular + 's",
+       "the student's room"
+      ],
+      [
+       "plural in -s + '",
+       "the students' rooms"
+      ],
+      [
+       "irregular plural + 's",
+       "the children's books"
+      ],
+      [
+       "decades",
+       "the 1990s"
+      ],
+      [
+       "quotation",
+       "“I'm tired,” she said."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The north is wet; the south is dry.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two full sentences, one contrast.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The north is wet; the south is dry.",
+    "note": "Two full sentences, one contrast."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It was late; however, nobody left.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Comma after however.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "It was late; however, nobody left.",
+    "note": "Comma after however."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'd love to come; I just can't afford it.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "The semicolon replaces “but”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I'd love to come; I just can't afford it.",
+    "note": "The semicolon replaces “but”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She had one fear: silence.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "The colon creates suspense.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "She had one fear: silence.",
+    "note": "The colon creates suspense."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My uncle, a retired pilot, hates flying.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two commas, like brackets.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "My uncle, a retired pilot, hates flying.",
+    "note": "Two commas, like brackets."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It was cold, so we went home.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Comma plus so repairs the splice.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Comma + so repairs the splice."
+    }
+   ],
+   "ecran": {
+    "phrase": "It was cold, so we went home.",
+    "note": "Comma + so repairs the splice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A comma is grammar, not breathing. Still, reading aloud helps you find sentences that are too long.",
+     "pose": "ecoute",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "A comma is grammar, not breathing. Still, reading aloud helps you find sentences that are too long."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Names to know: comma, colon, hyphen, apostrophe.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "Names to know: comma /ˈkɒmə/, colon /ˈkəʊlən/, hyphen /ˈhaɪfn/, apostrophe /əˈpɒstrəfi/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Comma. Colon. Hyphen. Apostrophe.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Names to know: comma /ˈkɒmə/, colon /ˈkəʊlən/, hyphen /ˈhaɪfn/, apostrophe /əˈpɒstrəfi/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Dictate an address: dot (.), slash (/), hyphen (-), underscore (_), at (@).",
+     "pose": "ecoute",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Dictate an address: dot (.), slash (/), hyphen (-), underscore (_), at (@)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Semicolon. Use a semicolon here.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "semicolon. Use a semicolon here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Semicolon means the mark;.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "semicolon means the mark ;."
+    }
+   ],
+   "ecran": {
+    "mot": "semicolon",
+    "exemple": "Use a semicolon here.",
+    "sens": "the mark ;"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Colon. A colon introduces a list.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "colon. A colon introduces a list."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Colon means the mark:.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "colon means the mark :."
+    }
+   ],
+   "ecran": {
+    "mot": "colon",
+    "exemple": "A colon introduces a list.",
+    "sens": "the mark :"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Comma. You need a comma.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "comma. You need a comma."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Comma means the mark.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "comma means the mark ,."
+    }
+   ],
+   "ecran": {
+    "mot": "comma",
+    "exemple": "You need a comma.",
+    "sens": "the mark ,"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Dash. The dash adds surprise.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "dash. The dash adds surprise."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Dash means the mark –.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "dash means the mark –."
+    }
+   ],
+   "ecran": {
+    "mot": "dash",
+    "exemple": "The dash adds surprise.",
+    "sens": "the mark –"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hyphen. “Well-known” takes a hyphen.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "hyphen. “Well-known” takes a hyphen."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hyphen means the mark -.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "hyphen means the mark -."
+    }
+   ],
+   "ecran": {
+    "mot": "hyphen",
+    "exemple": "“Well-known” takes a hyphen.",
+    "sens": "the mark -"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Full stop. Put a full stop.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "full stop. Put a full stop."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Full stop means the mark. (US: period).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "full stop means the mark . (US: period)."
+    }
+   ],
+   "ecran": {
+    "mot": "full stop",
+    "exemple": "Put a full stop.",
+    "sens": "the mark . (US: period)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Quotation marks. Close the quotation marks.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "quotation marks. Close the quotation marks."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Quotation marks means the marks “ ”.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "quotation marks means the marks “ ”."
+    }
+   ],
+   "ecran": {
+    "mot": "quotation marks",
+    "exemple": "Close the quotation marks.",
+    "sens": "the marks “ ”"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Brackets. Put the date in brackets.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "brackets. Put the date in brackets."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Brackets means the marks ( ) (US: parentheses).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "brackets means the marks ( ) (US: parentheses)."
+    }
+   ],
+   "ecran": {
+    "mot": "brackets",
+    "exemple": "Put the date in brackets.",
+    "sens": "the marks ( ) (US: parentheses)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Clause. A relative clause",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "clause. a relative clause"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Clause means a group of words with a subject and a verb.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "clause means a group of words with a subject and a verb."
+    }
+   ],
+   "ecran": {
+    "mot": "clause",
+    "exemple": "a relative clause",
+    "sens": "a group of words with a subject and a verb"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Proofread. Proofread before printing.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "proofread. Proofread before printing."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Proofread means to check a text for mistakes.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "proofread means to check a text for mistakes."
+    }
+   ],
+   "ecran": {
+    "mot": "proofread",
+    "exemple": "Proofread before printing.",
+    "sens": "to check a text for mistakes"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Are you ready?",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "Are you ready ?"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Are you ready?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No space before?!:;",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "No space before ? ! : ;"
+    }
+   ],
+   "ecran": {
+    "faux": "Are you ready ?",
+    "juste": "Are you ready?",
+    "pourquoi": "No space before ? ! : ;",
+    "aide_fr": "Pas d'espace avant ? ! : ;"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "It was raining, we stayed in.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It was raining, so we stayed in. Or It was raining; we stayed in.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: It was raining, so we stayed in. / It was raining; we stayed in.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Comma splice.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "It was raining, we stayed in.",
+    "juste": "It was raining, so we stayed in. / It was raining; we stayed in.",
+    "pourquoi": "Comma splice.",
+    "aide_fr": "Comma splice."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The report which I read, is excellent.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The report which I read is excellent.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No comma between subject and verb.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "The report which I read, is excellent.",
+    "juste": "The report which I read is excellent.",
+    "pourquoi": "No comma between subject and verb.",
+    "aide_fr": "Pas de virgule entre sujet et verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The cat hurt it's paw.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The cat hurt its paw.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Possessive without apostrophe.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "The cat hurt it's paw.",
+    "juste": "The cat hurt its paw.",
+    "pourquoi": "Possessive without apostrophe.",
+    "aide_fr": "Possessif sans apostrophe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The 1980's",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "the 1980's"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: the 1980s.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Simple plural.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "the 1980's",
+    "juste": "the 1980s",
+    "pourquoi": "Simple plural.",
+    "aide_fr": "Simple pluriel."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a Dublin publisher's, Élodie and Conor are editing the back cover of a novel.",
+   "personnages": {
+    "Élodie": "serveuse-pied",
+    "Conor": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Élodie",
+     "dit": "“She opened the letter, it was blank.” Something's wrong.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "A comma splice."
+    },
+    {
+     "qui": "Conor",
+     "dit": "Two sentences and one lonely comma. What are the options?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "He asks for solutions."
+    },
+    {
+     "qui": "Élodie",
+     "dit": "A full stop, a semicolon or a dash.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Three correct repairs."
+    },
+    {
+     "qui": "Conor",
+     "dit": "Which one tells the story best?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Punctuation is style, too."
+    },
+    {
+     "qui": "Élodie",
+     "dit": "The dash: “She opened the letter – it was blank.” There's a little shock.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "dash = surprise."
+    },
+    {
+     "qui": "Conor",
+     "dit": "Sold. And here: “the authors first novel”?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A missing apostrophe."
+    },
+    {
+     "qui": "Élodie",
+     "dit": "One author, so apostrophe s: “the author's first novel”.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Singular possessive."
+    },
+    {
+     "qui": "Conor",
+     "dit": "And let's cut two of these exclamation marks.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "English uses few of them."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Élodie": "serveuse-pied",
+    "Conor": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Élodie",
+     "dit": "“She opened the letter, it was blank.” Something's wrong.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Conor",
+     "dit": "Two sentences and one lonely comma. What are the options?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Élodie",
+     "dit": "A full stop, a semicolon or a dash.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Conor",
+     "dit": "Which one tells the story best?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right punctuation mark.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right punctuation mark.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "He had only one wish (: or;) to go home.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "He had only one wish (: / ;) to go home.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “:”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He had only one wish (: / ;) to go home.",
+    "reponse": ":",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right punctuation mark.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The first test failed (; or:) however, the second succeeded.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "The first test failed (; / :) however, the second succeeded.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “;”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The first test failed (; / :) however, the second succeeded.",
+    "reponse": ";",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right punctuation mark.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bring the following items (: or;) a torch, a map and water.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "ecrit": "Bring the following items (: / ;) a torch, a map and water.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “:”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Bring the following items (: / ;) a torch, a map and water.",
+    "reponse": ":",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "The bird built (its or it's) nest.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "The bird built (its / it's) nest.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “its”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The bird built (its / it's) nest.",
+    "reponse": "its",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(Its or It's) been a long day.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "(Its / It's) been a long day.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “It's”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(Its / It's) been a long day.",
+    "reponse": "It's",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My two (brothers' or brother's) bedroom",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "my two (brothers' / brother's) bedroom",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “brothers'”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "my two (brothers' / brother's) bedroom",
+    "reponse": "brothers'",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "; between two complete sentences;: after a complete sentence.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "; between two complete sentences; : after a complete sentence."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never a comma alone between two sentences.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "No space before?!:; in English.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "No space before ? ! : ; in English."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Its possesses; it's means it is or it has.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Its possesses; it's = it is or it has."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "; between two complete sentences; : after a complete sentence.",
+     "Never a comma alone between two sentences.",
+     "No space before ? ! : ; in English.",
+     "Its possesses; it's = it is or it has."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/c1-246/"
+}
