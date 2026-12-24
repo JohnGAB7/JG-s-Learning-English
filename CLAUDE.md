@@ -93,8 +93,9 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Complete lessons and pace (JG, 2026-11-15)
 - Complete lessons live in `tools/data/{fr,en}/lessons/<level>-<NNN>.json` (spec: `tools/data/LESSON_SPEC.md`, check: `python3 tools/validate_lessons.py`). The build only uses a complete lesson when both fr and en pass the validator; otherwise the short version (if any) stays.
-- Online on 2026-11-15: A1 1-40, A2 41-71 and 75-85, B1 91-121 and 131-134, B2 151-170, C1 221-238.
-- Pace: one lesson every 3.5 days (2 per week). Add lessons and 5-10 videos per week progressively, within usage limits; do not try to write everything at once.
+- Complete on 2026-12-24: A1 1-40, A2 41-90, B1 91-150. B2 (171-220) and C1 (239-290) are being written by the second Claude account (see COORDINATION.md of grandir-chaque-jour); the exact list is whatever is in `tools/data/fr/lessons/`.
+- Pace (JG, 2026-12-24, 01:36 and 01:37 Brussels, replaces "one lesson every 3.5 days"): complete all the lessons of the site, working continuously, in batches. Videos keep their own rhythm (see "Publication pace and stock").
+- Exercise answers are checked automatically (`tools/practice.js`): separate accepted answers with " / ", put remarks in brackets, join several blanks with "…", and write multiple choice as "(option A / option B)" inside the question.
 - Review: ChatGPT reviews the lessons in PR #4 (review/lecons → review/base, never merged). Integrate only well-founded corrections into master; JG decides disputed ones. ChatGPT also builds the Studios.
 - News: published twice a day (06:20 and 17:20 UTC, or when the sending thread says "actualités déposées") from /mnt/project-files/grandir-chaque-jour/actualites-site.json via `tools/import_news.py`; one page per day at news/<date>/.
 
