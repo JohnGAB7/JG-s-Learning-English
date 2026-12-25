@@ -1,0 +1,107 @@
+# Sauvegarde durable des rendus vidéo : copie les artefacts « video-<code> » (qui expirent)
+# dans des versions BROUILLON « sauvegarde-<niveau> » de ce dépôt, qui n'expirent pas et ne sont
+# visibles que des personnes ayant le droit d'écriture. N'efface aucun artefact, ne publie rien.
+# Lancement manuel seulement (exception à la règle des workflows, à valider par JG).
+name: Sauvegarder les rendus
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Codes séparés par des espaces (ex. a2-046 a2-047), ou un niveau entier : a1, a2, b1, b2, c1"
+        required: true
+      essai:
+        description: "true = liste seulement, sans rien envoyer"
+        default: "false"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: sauvegarde-rendus
+  cancel-in-progress: false
+
+jobs:
+  copier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Copier les artefacts dans les versions brouillon
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          IDS: ${{ inputs.ids }}
+          ESSAI: ${{ inputs.essai }}
+        shell: python
+        run: |
+          import os, re, json, hashlib, zipfile, subprocess, sys, urllib.request
+          repo, token = os.environ["REPO"], os.environ["GH_TOKEN"]
+          H = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
+          def api(path, method="GET", data=None, raw=False):
+              req = urllib.request.Request(f"https://api.github.com/{path}", method=method, headers=H,
+                                           data=json.dumps(data).encode() if data else None)
+              with urllib.request.urlopen(req) as r:
+                  return r.read() if raw else json.load(r)
+          # Dernier artefact non expiré de chaque « video-<code> ».
+          arts, page = {}, 1
+          while True:
+              a = api(f"repos/{repo}/actions/artifacts?per_page=100&page={page}")["artifacts"]
+              if not a: break
+              for x in a:
+                  m = re.fullmatch(r"video-([abc][12]-\d{3})", x["name"])
+                  if m and not x["expired"]:
+                      c = m.group(1)
+                      if c not in arts or x["created_at"] > arts[c]["created_at"]: arts[c] = x
+              page += 1
+          demande = os.environ["IDS"].split()
+          codes = sorted(c for c in arts if any(c == d or c.startswith(d + "-") for d in demande))
+          print(f"{len(codes)} rendus à sauvegarder :", " ".join(codes))
+          # Versions brouillon existantes (une par niveau).
+          rel, page = {}, 1
+          while True:
+              r = api(f"repos/{repo}/releases?per_page=100&page={page}")
+              if not r: break
+              for x in r: rel[x["tag_name"]] = x
+              page += 1
+          resultats, erreurs = [], 0
+          for c in codes:
+              niveau, art = c[:2], arts[c]
+              nom = f"{c}-{art['created_at'][:10]}.zip"
+              tag = f"sauvegarde-{niveau}"
+              if tag not in rel:
+                  if os.environ["ESSAI"] == "true":
+                      print(f"(essai) créerait le brouillon {tag}"); rel[tag] = {"assets": [], "id": None}
+                  else:
+                      rel[tag] = api(f"repos/{repo}/releases", "POST", {"tag_name": tag, "name": tag, "draft": True,
+                          "target_commitish": "master",
+                          "body": f"Sauvegarde des rendus {niveau.upper()} (artefacts video-<code>). Brouillon : ne jamais publier."})
+              deja = {x["name"]: x for x in rel[tag].get("assets", [])}
+              if nom in deja and deja[nom]["size"] == art["size_in_bytes"]:
+                  resultats.append(f"| {c} | déjà sauvegardé | {nom} |"); continue
+              if os.environ["ESSAI"] == "true":
+                  resultats.append(f"| {c} | (essai) à copier, {art['size_in_bytes']} octets | {nom} |"); continue
+              # Téléchargement de l'artefact (ZIP), contrôle, empreinte.
+              subprocess.run(["curl", "-sSL", "--retry", "4", "-H", f"Authorization: Bearer {token}", "-o", "a.zip",
+                              art["archive_download_url"]], check=True)
+              taille = os.path.getsize("a.zip")
+              ok_zip = zipfile.ZipFile("a.zip").testzip() is None
+              sha = hashlib.sha256(open("a.zip", "rb").read()).hexdigest()
+              if taille != art["size_in_bytes"] or not ok_zip:
+                  erreurs += 1; resultats.append(f"| {c} | ERREUR : téléchargement incomplet ({taille} / {art['size_in_bytes']}) | |"); continue
+              if nom in deja:  # envoi interrompu d'un passage précédent : on le reprend
+                  api(f"repos/{repo}/releases/assets/{deja[nom]['id']}", "DELETE", raw=True)
+              up = subprocess.run(["curl", "-sS", "--retry", "4", "-X", "POST", "-H", f"Authorization: Bearer {token}",
+                  "-H", "Content-Type: application/zip", "--data-binary", "@a.zip",
+                  f"https://uploads.github.com/repos/{repo}/releases/{rel[tag]['id']}/assets?name={nom}"],
+                  capture_output=True, text=True)
+              try: envoye = json.loads(up.stdout)
+              except Exception: envoye = {}
+              if envoye.get("size") == taille and envoye.get("digest", "sha256:" + sha) == "sha256:" + sha:
+                  resultats.append(f"| {c} | sauvegardé, {taille} octets, sha256 {sha[:12]}… vérifié | {nom} |")
+              else:
+                  erreurs += 1; resultats.append(f"| {c} | ERREUR à l'envoi : {up.stdout[:200]} | {nom} |")
+              os.remove("a.zip")
+          tab = "| Leçon | Résultat | Fichier |\n|---|---|---|\n" + "\n".join(resultats)
+          print(tab); open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("## Sauvegarde des rendus\n\n" + tab + "\n")
+          sys.exit(1 if erreurs else 0)
