@@ -145,6 +145,7 @@ POSES = {
     "apprenante": {"neutre": "explique", "presente": "explique", "ecoute": "reflechie", "reflechi": "reflechie", "gene": "inquiete"},
 }
 PREFIX = {"john": "john-", "marvette": "presentatrice-", "apprenante": "polyvalente-"}
+MIN_GAP = 640            # narrowest dialogue bubble between two characters (JG, 2026-12-25)
 PLACEHOLDER = ["voisine-tresses-pied", "voisin-lunettes-pied", "voisine-ainee-pied", "voisin-chemise-jaune-pied"]
 
 
@@ -686,6 +687,17 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     floor = 1000
     speaking = page["lignes"][li]["qui"]
     talking_now = lt[li][0] <= t <= lt[li][1]
+    if two and len(shown) == 2:
+        # JG, 2026-12-25: words came out of the bubble when two wide drawings (two hosts) left only a narrow gap.
+        # The pair is drawn smaller until the gap between them holds a readable bubble, whatever pose they take.
+        def widest(n: str, hh: int) -> int:
+            if n in PREFIX:
+                names = {host_sprite(n, l.get("pose", "neutre")) for l in page["lignes"] if l["qui"] == n} | {host_sprite(n, "neutre")}
+            else:
+                names = {cast.get(n) or mapping.get(n, PLACEHOLDER[shown.index(n) % len(PLACEHOLDER)])}
+            return max(sprite(x, hh).width for x in names)
+        while h > 520 and 1680 - widest(shown[0], h) - widest(shown[1], h) - 100 < MIN_GAP:
+            h -= 40
     pos, boxes = {}, {}
     for k, n in enumerate(shown):
         name = cast.get(n) or mapping.get(n, PLACEHOLDER[k % len(PLACEHOLDER)])
