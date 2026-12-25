@@ -1,0 +1,229 @@
+{
+ "id": "phrases-futur-06",
+ "serie": "English in Real Life",
+ "bloc": "phrases-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "Say it your way: plans and the future · At the restaurant",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 113.0,
+ "personnages_secondaires": {
+  "Julie": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 6. At the restaurant. Ordering dinner.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 6 · AT THE RESTAURANT"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Ordering dinner",
+   "personnages": {
+    "john": "",
+    "Julie": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Julie",
+     "dit": "What can I get you?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have the steak, please. Medium.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "Julie",
+     "dit": "And to drink?",
+     "pose": "neutre",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have a lemonade. Shall we look at the desserts later?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "Julie",
+     "dit": "Of course. I'll be right back with your drink.",
+     "pose": "neutre",
+     "duree": 3.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have the vegetable curry, please.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shall we order now?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be right back with the menu.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "I'll have ___, please.",
+       "I'll have the vegetable curry, please."
+      ],
+      [
+       "Shall we ___?",
+       "Shall we order now?"
+      ],
+      [
+       "I'll be right back.",
+       "I'll be right back with the menu."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "john": "",
+    "Julie": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "Julie",
+     "dit": "What can I get you?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have the steak, please. Medium.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    },
+    {
+     "qui": "Julie",
+     "dit": "And to drink?",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.8
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have a lemonade. Shall we look at the desserts later?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 6.2
+    },
+    {
+     "qui": "Julie",
+     "dit": "Of course. I'll be right back with your drink.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 5.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'll have …, please.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'll have the pasta, please.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "I'll have ___, please.",
+    "reponse": "the pasta",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shall we?",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "ecrit": "Shall we …?",
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: Shall we share a pizza?",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Shall we ___?",
+    "reponse": "share a pizza",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}
