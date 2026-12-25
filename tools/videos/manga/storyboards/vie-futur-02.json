@@ -1,0 +1,244 @@
+{
+ "id": "vie-futur-02",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Family",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 116.0,
+ "personnages_secondaires": {
+  "Grandma": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 2. Family. A family announcement.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 2 · FAMILY"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A family announcement",
+   "personnages": {
+    "apprenante": "",
+    "Grandma": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Grandma",
+     "dit": "Kemi, I have news. Your cousin Ama is going to have a baby!",
+     "pose": "neutre",
+     "duree": 5.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "That's wonderful! When is the baby due?",
+     "pose": "rire",
+     "duree": 3.0
+    },
+    {
+     "qui": "Grandma",
+     "dit": "In May. And they're going to move to a bigger flat.",
+     "pose": "neutre",
+     "duree": 4.7
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I think she'll be a great mother.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Me too. Oh, look at your uncle. He's going to fall asleep on the sofa again!",
+     "pose": "neutre",
+     "duree": 6.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "She's going to have a baby. Going to: we can see it coming.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "They're going to move. Going to: plan already decided.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I think she'll be a great mother. Will: opinion, I think.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "He's going to fall asleep! Going to: evidence now.",
+     "pose": "explique",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "She's going to have a baby.",
+       "going to: we can see it coming"
+      ],
+      [
+       "They're going to move.",
+       "going to: plan already decided"
+      ],
+      [
+       "I think she'll be a great mother.",
+       "will: opinion, I think"
+      ],
+      [
+       "He's going to fall asleep!",
+       "going to: evidence now"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "When you can see the future coming, use going to: look at those clouds, it's going to rain.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "When it's only your opinion, use will, often with I think, probably or I'm sure: I think she'll be a great mother.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Evidence now → going to: It's going to rain. Opinion → will: I think it'll rain.",
+    "titre": "Predictions",
+    "aide_fr": "Indice visible : going to. Simple avis : I think + will."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Look! It will rain.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Look! It's going to rain.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "We can see it coming: going to.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Look! It will rain.",
+    "juste": "Look! It's going to rain.",
+    "pourquoi": "We can see it coming: going to.",
+    "aide_fr": "Un indice visible : going to."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Will or going to?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Will or going to?",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Careful! That glass … (fall).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is going to fall”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Careful! That glass ___ (fall).",
+    "reponse": "is going to fall",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Will or going to?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm sure you … (love) the film.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will love”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I'm sure you ___ (love) the film.",
+    "reponse": "will love",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

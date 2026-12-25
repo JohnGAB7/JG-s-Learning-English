@@ -1,0 +1,245 @@
+{
+ "id": "vie-futur-07",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · At the restaurant",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 97.0,
+ "personnages_secondaires": {
+  "Julie": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 7. At the restaurant. Ordering dinner.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 7 · AT THE RESTAURANT"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Ordering dinner",
+   "personnages": {
+    "apprenante": "",
+    "Julie": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Julie",
+     "dit": "Are you ready to order?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes. I'll have the fish, please, and a green salad.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Julie",
+     "dit": "Anything to drink?",
+     "pose": "neutre",
+     "duree": 1.3
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'll just have water, thanks. Shall we share a dessert later?",
+     "pose": "rire",
+     "duree": 4.7
+    },
+    {
+     "qui": "Julie",
+     "dit": "Of course. I'll bring two spoons.",
+     "pose": "neutre",
+     "duree": 2.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll have the fish. Ordering: decision now.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'll just have water. Ordering.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shall we share a dessert? Shall we means suggestion.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Shall we share a dessert? Shall we = suggestion."
+    },
+    {
+     "qui": "john",
+     "dit": "I'll bring two spoons. Offer.",
+     "pose": "explique",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll have the fish.",
+       "ordering: decision now"
+      ],
+      [
+       "I'll just have water.",
+       "ordering"
+      ],
+      [
+       "Shall we share a dessert?",
+       "shall we = suggestion"
+      ],
+      [
+       "I'll bring two spoons.",
+       "offer"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a restaurant, French says je vais prendre. English says I'll have: I'll have the fish, please.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "To suggest something to the group: shall we? Shall we share a dessert? Shall we order?",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll have the soup, please. · Shall we order? · Shall I ask for the bill?",
+    "titre": "Ordering and suggesting",
+    "aide_fr": "« Je vais prendre le poisson » = I'll have the fish."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm going to take the fish.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll have the fish, please.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To order, say I'll have.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'm going to take the fish.",
+    "juste": "I'll have the fish, please.",
+    "pourquoi": "To order, say I'll have.",
+    "aide_fr": "Commander : I'll have…"
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Order or suggest.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Order or suggest.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "I … the chicken, please.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will have”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I ___ the chicken, please.",
+    "reponse": "will have",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Order or suggest.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's late. … we ask for the bill?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Shall”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It's late. ___ we ask for the bill?",
+    "reponse": "Shall",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

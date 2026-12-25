@@ -1,0 +1,273 @@
+{
+ "id": "vie-futur-01",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · At home",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 113.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 1. At home. Living room, Saturday morning.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 1 · AT HOME"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Living room, Saturday morning",
+   "personnages": {
+    "apprenante": "",
+    "john": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Someone's at the door!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "I'll get it. Oh, and the bin is full. I'll take it out.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Thanks. Shall I make some coffee?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Yes, please. I'll do the dishes after that, I promise.",
+     "pose": "rire",
+     "duree": 4.3
+    },
+    {
+     "qui": "apprenante",
+     "dit": "You always say that!",
+     "pose": "rire",
+     "duree": 1.7
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll get it. Decision at this moment.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'll take it out. Offer, decided now.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shall I make some coffee? Shall I means offer (question).",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "Shall I make some coffee? Shall I = offer (question)."
+    },
+    {
+     "qui": "john",
+     "dit": "I'll do the dishes, I promise. Promise.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll get it.",
+       "decision at this moment"
+      ],
+      [
+       "I'll take it out.",
+       "offer, decided now"
+      ],
+      [
+       "Shall I make some coffee?",
+       "shall I = offer (question)"
+      ],
+      [
+       "I'll do the dishes, I promise.",
+       "promise"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "When you decide at the moment of speaking, use will: I'll get it! I'll take it out.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "Will is also for promises. And to offer help, ask a question with shall: Shall I make some coffee?",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll get it! (decision now) · Shall I help you? (offer) · I'll call you, I promise.",
+    "titre": "Decide, offer, promise",
+    "aide_fr": "Décision sur le moment : will, pas going to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Someone's at the door. I go!",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Okay, I'll go!",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A decision made now uses will.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Someone's at the door. I go!",
+    "juste": "Okay, I'll go!",
+    "pourquoi": "A decision made now uses will.",
+    "aide_fr": "Décision sur le moment : I'll go."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do I open the window?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Shall I open the window?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To offer help, use shall I.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Do I open the window?",
+    "juste": "Shall I open the window?",
+    "pourquoi": "To offer help, use shall I.",
+    "aide_fr": "Proposer son aide : Shall I…?"
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "React with will or shall.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. React with will or shall.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It's cold in here. — … close the window.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'll”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It's cold in here. — ___ close the window.",
+    "reponse": "I'll",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "React with will or shall.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… I carry your bag?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Shall”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ I carry your bag?",
+    "reponse": "Shall",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

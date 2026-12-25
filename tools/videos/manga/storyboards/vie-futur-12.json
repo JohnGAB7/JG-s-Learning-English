@@ -1,0 +1,269 @@
+{
+ "id": "vie-futur-12",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Plans and conditions",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 127.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 12. Plans and conditions. Organising a trip.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 12 · PLANS AND CONDITIONS"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Organising a trip",
+   "personnages": {
+    "john": "",
+    "apprenante": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When will we know the price of the tickets?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I'll tell you as soon as I know. If they're too expensive, we'll take the train.",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "apprenante",
+     "dit": "And when we've booked the hotel, I'll send everyone the plan.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Great. We won't leave until everybody says yes.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "As soon as I know. Present after as soon as.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "as soon as I know. Present after as soon as."
+    },
+    {
+     "qui": "john",
+     "dit": "If they're too expensive, we'll…. Present after if, will in the other part.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "When we've booked the hotel. Present perfect: finished first.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "when we've booked the hotel. Present perfect: finished first."
+    },
+    {
+     "qui": "john",
+     "dit": "Until everybody says yes. Present after until.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "until everybody says yes. Present after until."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "as soon as I know",
+       "present after as soon as"
+      ],
+      [
+       "If they're too expensive, we'll…",
+       "present after if, will in the other part"
+      ],
+      [
+       "when we've booked the hotel",
+       "present perfect: finished first"
+      ],
+      [
+       "until everybody says yes",
+       "present after until"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After when, if, as soon as and until, use the present, even for the future: when I arrive, I'll call you.",
+     "pose": "presente",
+     "duree": 9.0
+    },
+    {
+     "qui": "john",
+     "dit": "And when the first action must be finished first, use the present perfect: when I've finished, I'll call you.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "When I arrive, I'll call you. · When I've finished, I'll call you. (quand j'aurai fini)",
+    "titre": "When, if, as soon as",
+    "aide_fr": "« Quand j'aurai fini » = When I've finished."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "If it will rain, we will stay home.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: If it rains, we'll stay home.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No will after if.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "If it will rain, we will stay home.",
+    "juste": "If it rains, we'll stay home.",
+    "pourquoi": "No will after if.",
+    "aide_fr": "Pas de will après if."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I will have eaten, I call you.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I've eaten, I'll call.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present perfect after when; will in the main part.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "When I will have eaten, I call you.",
+    "juste": "When I've eaten, I'll call.",
+    "pourquoi": "Present perfect after when; will in the main part.",
+    "aide_fr": "Quand j'aurai fini = When I've finished."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "I'll call you as soon as I … (land).",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “land”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'll call you as soon as I ___ (land).",
+    "reponse": "land",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When you … (read) the book, give it back to me.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have read”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "When you ___ (read) the book, give it back to me.",
+    "reponse": "have read",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

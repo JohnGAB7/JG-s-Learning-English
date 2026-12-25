@@ -1,0 +1,234 @@
+{
+ "id": "vie-futur-05",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Travel",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 111.0,
+ "personnages_secondaires": {
+  "Agent": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 5. Travel. At the airport.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 5 · TRAVEL"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the airport",
+   "personnages": {
+    "john": "",
+    "Agent": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Agent",
+     "dit": "Your flight leaves at seven forty from gate twelve.",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Thank you. Is it on time?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "Agent",
+     "dit": "Yes. Boarding is about to start, so please go straight to the gate.",
+     "pose": "neutre",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Great. This time tomorrow, I'll be lying on a beach!",
+     "pose": "rire",
+     "duree": 4.3
+    },
+    {
+     "qui": "Agent",
+     "dit": "Lucky you! Have a nice trip.",
+     "pose": "neutre",
+     "duree": 2.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Your flight leaves at 7:40. Timetable: present simple.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Boarding is about to start. Be about to: very soon.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "This time tomorrow, I'll be lying on a beach. Future continuous: in progress then.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "Your flight leaves at 7:40.",
+       "timetable: present simple"
+      ],
+      [
+       "Boarding is about to start.",
+       "be about to: very soon"
+      ],
+      [
+       "This time tomorrow, I'll be lying on a beach.",
+       "future continuous: in progress then"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Timetables use the present simple: the flight leaves at seven forty. For something that will happen in a moment: it's about to start.",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "And to imagine yourself in the middle of an action at a future time: this time tomorrow, I'll be lying on a beach.",
+     "pose": "explique",
+     "duree": 9.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "The train leaves at 6. · The film is about to start. · This time tomorrow, I'll be flying.",
+    "titre": "Timetables and very soon",
+    "aide_fr": "Be about to = être sur le point de."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The train will leave at six.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The train leaves at six.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Timetables use the present simple.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "The train will leave at six.",
+    "juste": "The train leaves at six.",
+    "pourquoi": "Timetables use the present simple.",
+    "aide_fr": "Horaire : présent simple."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Hurry up! The film … (start).",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is about to start”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Hurry up! The film ___ (start).",
+    "reponse": "is about to start",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At nine tomorrow, I … (drive) to Paris.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will be driving”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "At nine tomorrow, I ___ (drive) to Paris.",
+    "reponse": "will be driving",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

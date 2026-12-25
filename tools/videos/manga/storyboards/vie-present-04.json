@@ -6,7 +6,7 @@
  "numero": 1,
  "titre": "The present tenses in real life · Shopping and money",
  "etat": "relu-auteur",
- "duree_estimee_s": 133.0,
+ "duree_estimee_s": 132.0,
  "personnages_secondaires": {
   "Thomas": "serveur-cafe-pied"
  },
@@ -204,15 +204,15 @@
    "lignes": [
     {
      "qui": "apprenante",
-     "dit": "Do you know where does the shop open?",
+     "dit": "Do you know when does it open?",
      "pose": "explique",
-     "duree": 3.4
+     "duree": 3.0
     },
     {
      "qui": "john",
-     "dit": "Oops! Say: Do you know when the shop opens?",
+     "dit": "Oops! Say: Do you know when it opens?",
      "pose": "montre",
-     "duree": 3.9,
+     "duree": 3.4,
      "tampon": "OOPS!"
     },
     {
@@ -223,8 +223,8 @@
     }
    ],
    "ecran": {
-    "faux": "Do you know where does the shop open?",
-    "juste": "Do you know when the shop opens?",
+    "faux": "Do you know when does it open?",
+    "juste": "Do you know when it opens?",
     "pourquoi": "In an indirect question, no does, and normal word order.",
     "aide_fr": "Question indirecte : pas de does, ordre sujet + verbe."
    }

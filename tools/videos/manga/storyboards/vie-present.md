@@ -1,6 +1,6 @@
 # The present tenses in real life (série English in Real Life)
 
-14 chapitres · durée estimée 31 min
+14 chapitres · durée estimée 30 min
 
 # VIE-PRESENT-00 · The present tenses in real life
 
@@ -157,7 +157,7 @@ Personnages du dialogue : Grandma → `voisine-ainee-pied`
 
 # VIE-PRESENT-03 · The present tenses in real life · At work
 
-Niveau A1–B2 · durée estimée 2 min 20 s · état : relu-auteur
+Niveau A1–B2 · durée estimée 2 min 17 s · état : relu-auteur
 
 Personnages du dialogue : Mrs Gagnon → `responsable-pied`
 
@@ -197,9 +197,9 @@ Personnages du dialogue : Mrs Gagnon → `responsable-pied`
 
 ## Page 6 · erreur
 - **Kemi** (explique) : What do you do? — I'm writing an email.
-- **John** (montre) : Oops! Say: What do you do? — I'm an engineer. [tampon : OOPS!]
+- **John** (montre) : Oops! Say: I'm an engineer. [tampon : OOPS!]
 - **Marvette** (presente) : What do you do? Asks about your job.
-- *Écran* : `{"faux": "What do you do? — I'm writing an email.", "juste": "What do you do? — I'm an engineer.", "pourquoi": "What do you do? asks about your job.", "aide_fr": "« What do you do? » = quel est ton métier ?"}`
+- *Écran* : `{"faux": "What do you do? — I'm writing an email.", "juste": "I'm an engineer.", "pourquoi": "What do you do? asks about your job.", "aide_fr": "« What do you do? » = quel est ton métier ?"}`
 
 ## Page 7 · a-toi
 - **Marvette** (presente) : Your turn. Answer or complete.
@@ -215,7 +215,7 @@ Personnages du dialogue : Mrs Gagnon → `responsable-pied`
 
 # VIE-PRESENT-04 · The present tenses in real life · Shopping and money
 
-Niveau A1–B2 · durée estimée 2 min 13 s · état : relu-auteur
+Niveau A1–B2 · durée estimée 2 min 12 s · état : relu-auteur
 
 Personnages du dialogue : Thomas → `serveur-cafe-pied`
 
@@ -254,10 +254,10 @@ Personnages du dialogue : Thomas → `serveur-cafe-pied`
 - *Écran* : `{"faux": "How much it costs?", "juste": "How much does it cost?", "pourquoi": "A question in the present simple needs do or does.", "aide_fr": "Une question au présent simple a besoin de do / does."}`
 
 ## Page 6 · erreur
-- **Kemi** (explique) : Do you know where does the shop open?
-- **John** (montre) : Oops! Say: Do you know when the shop opens? [tampon : OOPS!]
+- **Kemi** (explique) : Do you know when does it open?
+- **John** (montre) : Oops! Say: Do you know when it opens? [tampon : OOPS!]
 - **Marvette** (presente) : In an indirect question, no does, and normal word order.
-- *Écran* : `{"faux": "Do you know where does the shop open?", "juste": "Do you know when the shop opens?", "pourquoi": "In an indirect question, no does, and normal word order.", "aide_fr": "Question indirecte : pas de does, ordre sujet + verbe."}`
+- *Écran* : `{"faux": "Do you know when does it open?", "juste": "Do you know when it opens?", "pourquoi": "In an indirect question, no does, and normal word order.", "aide_fr": "Question indirecte : pas de does, ordre sujet + verbe."}`
 
 ## Page 7 · a-toi
 - **Marvette** (presente) : Your turn. Make the question.
@@ -330,7 +330,7 @@ Personnages du dialogue : Marc → `chauffeur-taxi-pied`
 
 # VIE-PRESENT-06 · The present tenses in real life · Health
 
-Niveau A1–B2 · durée estimée 2 min 22 s · état : relu-auteur
+Niveau A1–B2 · durée estimée 2 min 21 s · état : relu-auteur
 
 Personnages du dialogue : Doctor → `infirmiere-pied`
 
@@ -364,9 +364,9 @@ Personnages du dialogue : Doctor → `infirmiere-pied`
 
 ## Page 5 · erreur (Short)
 - **Kemi** (explique) : I have this cough since Monday.
-- **John** (montre) : Oops! Say: I've had this cough since Monday. [tampon : OOPS!]
+- **John** (montre) : Oops! Say: I've had it since Monday. [tampon : OOPS!]
 - **Marvette** (presente) : Started in the past and still true: present perfect.
-- *Écran* : `{"faux": "I have this cough since Monday.", "juste": "I've had this cough since Monday.", "pourquoi": "Started in the past and still true: present perfect.", "aide_fr": "« Depuis » + présent → present perfect en anglais."}`
+- *Écran* : `{"faux": "I have this cough since Monday.", "juste": "I've had it since Monday.", "pourquoi": "Started in the past and still true: present perfect.", "aide_fr": "« Depuis » + présent → present perfect en anglais."}`
 
 ## Page 6 · erreur
 - **Kemi** (explique) : I live here for five years.

@@ -1,0 +1,251 @@
+{
+ "id": "vie-futur-03",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · At work",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 113.0,
+ "personnages_secondaires": {
+  "Mrs Gagnon": "responsable-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 3. At work. Monday meeting.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 3 · AT WORK"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Monday meeting",
+   "personnages": {
+    "john": "",
+    "Mrs Gagnon": "responsable-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "What are your plans for this quarter?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'm going to improve our monthly reports and train two new colleagues.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "Good. Are you free on Thursday?",
+     "pose": "neutre",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Sorry, I'm meeting a client in Ghent on Thursday. I'm free on Friday.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "Mrs Gagnon",
+     "dit": "Friday then. The meeting starts at ten.",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Perfect. I'll send you the figures before then.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm going to improve our reports. Intention, decided before.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I'm meeting a client on Thursday. Arrangement in the diary.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "The meeting starts at ten. Schedule.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'll send you the figures. Decision or promise now.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "I'll send you the figures. Decision / promise now."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'm going to improve our reports.",
+       "intention, decided before"
+      ],
+      [
+       "I'm meeting a client on Thursday.",
+       "arrangement in the diary"
+      ],
+      [
+       "The meeting starts at ten.",
+       "schedule"
+      ],
+      [
+       "I'll send you the figures.",
+       "decision / promise now"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For an intention, something you've decided to do, use going to: I'm going to improve our reports.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "For an arrangement with another person, at a fixed time, use the present continuous: I'm meeting a client on Thursday.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Intention → I'm going to ask for training. Arrangement → I'm meeting the client at 3.",
+    "titre": "Plan or arrangement?",
+    "aide_fr": "Rendez-vous fixé avec quelqu'un : présent continu."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will meet him at three, it's planned.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm meeting him at three.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A fixed arrangement: present continuous.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "I will meet him at three, it's planned.",
+    "juste": "I'm meeting him at three.",
+    "pourquoi": "A fixed arrangement: present continuous.",
+    "aide_fr": "Un rendez-vous prévu : présent continu."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Next year, I … (ask) for a promotion.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am going to ask”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Next year, I ___ (ask) for a promotion.",
+    "reponse": "am going to ask",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We … (have) a video call with Montreal at four.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are having”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "We ___ (have) a video call with Montreal at four.",
+    "reponse": "are having",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

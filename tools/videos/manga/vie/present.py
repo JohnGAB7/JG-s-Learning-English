@@ -184,7 +184,7 @@ CHAPITRES = [
         },
         "erreurs": [
             ("She doesn't works on Fridays.", "She doesn't work on Fridays.", "After does or doesn't, the verb has no -s ending.", "Après does / doesn't, le verbe est à la base verbale, sans -s."),
-            ("What do you do? — I'm writing an email.", "What do you do? — I'm an engineer.", "What do you do? asks about your job.", "« What do you do? » = quel est ton métier ?"),
+            ("What do you do? — I'm writing an email.", "I'm an engineer.", "What do you do? asks about your job.", "« What do you do? » = quel est ton métier ?"),
         ],
         "atoi": {
             "consigne": "Answer or complete.",
@@ -224,7 +224,7 @@ CHAPITRES = [
         },
         "erreurs": [
             ("How much it costs?", "How much does it cost?", "A question in the present simple needs do or does.", "Une question au présent simple a besoin de do / does."),
-            ("Do you know where does the shop open?", "Do you know when the shop opens?", "In an indirect question, no does, and normal word order.", "Question indirecte : pas de does, ordre sujet + verbe."),
+            ("Do you know when does it open?", "Do you know when it opens?", "In an indirect question, no does, and normal word order.", "Question indirecte : pas de does, ordre sujet + verbe."),
         ],
         "atoi": {
             "consigne": "Make the question.",
@@ -302,7 +302,7 @@ CHAPITRES = [
             ],
         },
         "erreurs": [
-            ("I have this cough since Monday.", "I've had this cough since Monday.", "Started in the past and still true: present perfect.", "« Depuis » + présent → present perfect en anglais."),
+            ("I have this cough since Monday.", "I've had it since Monday.", "Started in the past and still true: present perfect.", "« Depuis » + présent → present perfect en anglais."),
             ("I live here for five years.", "I've lived here for five years.", "For a situation that continues up to now, use the present perfect.", "Une situation qui dure jusqu'à maintenant : present perfect."),
         ],
         "atoi": {
