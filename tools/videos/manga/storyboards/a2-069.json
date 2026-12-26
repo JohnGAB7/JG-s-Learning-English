@@ -1,0 +1,1157 @@
+{
+ "id": "a2-069",
+ "niveau": "A2",
+ "numero": 69,
+ "titre": "Question tags (isn’t it?, don’t you?)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 642.0,
+ "personnages_secondaires": {
+  "Nadia": "cliente-pied",
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At a bus stop in Montréal, in winter, Nadia starts a conversation with a stranger, Daniel.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "You live in Douala, isn't it?",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Question tags (isn’t it?, don’t you?).",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: You live in Douala, don't you?",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Question tags (isn’t it?, don’t you?)",
+    "niveau": "A2",
+    "numero": 69
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A tag has two words: the auxiliary (or be, or the modal verb) of the sentence plus the matching subject pronoun. You are tired, aren't you? She can swim, can't she?",
+     "pose": "presente",
+     "duree": 13.3,
+     "ecrit": "A tag has two words: the auxiliary (or be, or the modal verb) of the sentence + the matching subject pronoun. You are tired, aren't you? She can swim, can't she?"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Positive sentence plus negative tag (isn't it?, don't you?), negative sentence plus positive tag (is it?, do you?), auxiliary of the sentence plus pronoun, no auxiliary, so do or does or did, I am, so aren't I?, Let's, so shall we?",
+     "pose": "explique",
+     "duree": 21.4,
+     "ecrit": "Look at the board. positive sentence + negative tag (isn't it?, don't you?) · negative sentence + positive tag (is it?, do you?) · auxiliary of the sentence + pronoun · no auxiliary → do / does / did · I am → aren't I? · Let's → shall we?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "positive sentence + negative tag (isn't it?, don't you?) · negative sentence + positive tag (is it?, do you?) · auxiliary of the sentence + pronoun · no auxiliary → do / does / did · I am → aren't I? · Let's → shall we?",
+    "titre": "The idea: auxiliary + pronoun",
+    "aide_fr": "Le principe : auxiliaire + pronom"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Positive, so negative tag. Negative, so positive tag. Same modal. Same past of be. Won't, so will.",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "positive → negative tag. negative → positive tag. same modal. same past of be. won't → will."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Sentence",
+     "Tag",
+     "Rule"
+    ],
+    "lignes": [
+     [
+      "It's hot,",
+      "isn't it?",
+      "positive → negative tag"
+     ],
+     [
+      "It isn't hot,",
+      "is it?",
+      "negative → positive tag"
+     ],
+     [
+      "You can drive,",
+      "can't you?",
+      "same modal"
+     ],
+     [
+      "They were at home,",
+      "weren't they?",
+      "same past of be"
+     ],
+     [
+      "She won't come,",
+      "will she?",
+      "won't → will"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "When the sentence is in the present simple or past simple with no auxiliary, the tag uses do, does or did, as in a question: You live here, don't you? He works in Douala, doesn't he? They arrived yesterday, didn't they?",
+     "pose": "explique",
+     "duree": 17.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "In negative sentences, the auxiliary is already there: You don't eat meat, do you? She didn't call, did she?",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "No auxiliary: do, does, did",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I am: the tag is aren't I? (not “amn't I”). I'm right, aren't I? But in the negative: I'm not late, am I?",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Let's: the tag is shall we? Let's go, shall we? With an imperative, you can add will you? To sound softer: Close the door, will you?",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Let's: the tag is shall we? Let's go, shall we? With an imperative, you can add will you? to sound softer: Close the door, will you?"
+    }
+   ],
+   "ecran": {
+    "titre": "Special cases",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Falling intonation ↘: you are almost sure and you expect the other person to agree. This is the most common, especially in conversation: Nice day, isn't it? ↘",
+     "pose": "explique",
+     "duree": 12.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rising intonation ↗: you are not sure and it's a real question: You're coming tomorrow, aren't you? ↗ (I don't know and I want to know.)",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Intonation changes the meaning",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Answer according to the facts, with a short answer: It's cold, isn't it? — Yes, it is. Or No, it isn't.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "Answer according to the facts, with a short answer: It's cold, isn't it? — Yes, it is. / No, it isn't."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be careful with negative sentences: You aren't tired, are you? — No, I'm not. (I'm not tired) or Yes, I am. (I am tired). Yes always goes with a positive verb, and No with a negative verb.",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "Be careful with negative sentences: You aren't tired, are you? — No, I'm not. (I'm not tired) / Yes, I am. (I am tired). Yes always goes with a positive verb, and No with a negative verb."
+    }
+   ],
+   "ecran": {
+    "titre": "Answering a tag question",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The weather is lovely today, isn't it?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be in the present.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "be in the present."
+    }
+   ],
+   "ecran": {
+    "phrase": "The weather is lovely today, isn't it?",
+    "note": "be in the present."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You aren't from Lyon, are you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Negative sentence, so positive tag.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Negative sentence → positive tag."
+    }
+   ],
+   "ecran": {
+    "phrase": "You aren't from Lyon, are you?",
+    "note": "Negative sentence → positive tag."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We should leave now, shouldn't we?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Modal should.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "We should leave now, shouldn't we?",
+    "note": "Modal should."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You speak Spanish, don't you?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Present simple, so don't.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Present simple → don't."
+    }
+   ],
+   "ecran": {
+    "phrase": "You speak Spanish, don't you?",
+    "note": "Present simple → don't."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your sister lives in Québec, doesn't she?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "He or she or it, so doesn't.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "he / she / it → doesn't."
+    }
+   ],
+   "ecran": {
+    "phrase": "Your sister lives in Québec, doesn't she?",
+    "note": "he / she / it → doesn't."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You saw the film, didn't you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Past simple, so didn't.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Past simple → didn't."
+    }
+   ],
+   "ecran": {
+    "phrase": "You saw the film, didn't you?",
+    "note": "Past simple → didn't."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The tag joins the sentence with no real pause: “It's cold, isn't it?” sounds like ⟦ɪts kəʊld ˈɪznt ɪt⟧.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "The tag joins the sentence with no real pause: “It's cold, isn't it?” ≈ /ɪts kəʊld ˈɪznt ɪt/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: It's cold, isn't it?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "Your turn. Repeat after me: It's cold, isn't it?.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The tag joins the sentence with no real pause: “It's cold, isn't it?” ≈ /ɪts kəʊld ˈɪznt ɪt/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Isn't it often sounds like ⟦ˈɪzənɪt⟧: the t of isn't almost disappears.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "isn't it often sounds like /ˈɪzənɪt/: the t of isn't almost disappears."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "isn't it often sounds like /ˈɪzənɪt/: the t of isn't almost disappears."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't you sounds like ⟦ˈdəʊntʃu⟧ and didn't you sounds like ⟦ˈdɪdntʃu⟧: t plus y join to make.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "don't you ≈ /ˈdəʊntʃu/ and didn't you ≈ /ˈdɪdntʃu/: t + y join to make /tʃ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "don't you ≈ /ˈdəʊntʃu/ and didn't you ≈ /ˈdɪdntʃu/: t + y join to make /tʃ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Falling intonation ↘ to check, rising ↗ for a real question.",
+     "pose": "ecoute",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Falling intonation ↘ to check, rising ↗ for a real question."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tag. Add a tag at the end: isn't it?",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "tag. Add a tag at the end: isn't it?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tag means a short question at the end of a sentence.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "tag means a short question at the end of a sentence."
+    }
+   ],
+   "ecran": {
+    "mot": "tag",
+    "exemple": "Add a tag at the end: isn't it?",
+    "sens": "a short question at the end of a sentence"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Check. I want to check the time.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "check. I want to check the time."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check means make sure that something is correct.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "check means make sure that something is correct."
+    }
+   ],
+   "ecran": {
+    "mot": "check",
+    "exemple": "I want to check the time.",
+    "sens": "make sure that something is correct"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Agree. I agree with you.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "agree. I agree with you."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree means have the same opinion.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "agree means have the same opinion."
+    }
+   ],
+   "ecran": {
+    "mot": "agree",
+    "exemple": "I agree with you.",
+    "sens": "have the same opinion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Lovely. What a lovely day!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "lovely. What a lovely day!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lovely means very nice, beautiful.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "lovely means very nice, beautiful."
+    }
+   ],
+   "ecran": {
+    "mot": "lovely",
+    "exemple": "What a lovely day!",
+    "sens": "very nice, beautiful"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Freezing. It's freezing outside!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "freezing. It's freezing outside!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Freezing means very, very cold.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "freezing means very, very cold."
+    }
+   ],
+   "ecran": {
+    "mot": "freezing",
+    "exemple": "It's freezing outside!",
+    "sens": "very, very cold"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get on. Let's get on the bus.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "get on. Let's get on the bus."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get on means enter a bus, train or plane.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "get on means enter a bus, train or plane."
+    }
+   ],
+   "ecran": {
+    "mot": "get on",
+    "exemple": "Let's get on the bus.",
+    "sens": "enter a bus, train or plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Stranger. She started talking to a stranger.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "stranger. She started talking to a stranger."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Stranger means a person you don't know.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "stranger means a person you don't know."
+    }
+   ],
+   "ecran": {
+    "mot": "stranger",
+    "exemple": "She started talking to a stranger.",
+    "sens": "a person you don't know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Small talk. We made small talk about the weather.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "small talk. We made small talk about the weather."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Small talk means polite, light conversation.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "small talk means polite, light conversation."
+    }
+   ],
+   "ecran": {
+    "mot": "small talk",
+    "exemple": "We made small talk about the weather.",
+    "sens": "polite, light conversation"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be sure. I'm sure he's right.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "be sure. I'm sure he's right."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be sure means know that something is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "be sure means know that something is true."
+    }
+   ],
+   "ecran": {
+    "mot": "be sure",
+    "exemple": "I'm sure he's right.",
+    "sens": "know that something is true"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You live in Douala, isn't it?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You live in Douala, don't you?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The tag repeats the auxiliary (here do) and the subject (you).",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "You live in Douala, isn't it?",
+    "juste": "You live in Douala, don't you?",
+    "pourquoi": "The tag repeats the auxiliary (here do) and the subject (you).",
+    "aide_fr": "Le tag reprend l'auxiliaire (ici do) et le sujet (you)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is French, isn't it?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She is French, isn't she?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The pronoun in the tag matches the subject.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "She is French, isn't it?",
+    "juste": "She is French, isn't she?",
+    "pourquoi": "The pronoun in the tag matches the subject.",
+    "aide_fr": "Le pronom du tag correspond au sujet."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Paul can swim, can't Paul?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Paul can swim, can't he?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always a pronoun in the tag.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Paul can swim, can't Paul?",
+    "juste": "Paul can swim, can't he?",
+    "pourquoi": "Always a pronoun in the tag.",
+    "aide_fr": "Toujours un pronom dans le tag."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You don't like fish, don't you?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: You don't like fish, do you?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative sentence, so positive tag.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Negative sentence → positive tag."
+    }
+   ],
+   "ecran": {
+    "faux": "You don't like fish, don't you?",
+    "juste": "You don't like fish, do you?",
+    "pourquoi": "Negative sentence → positive tag.",
+    "aide_fr": "Phrase négative → tag affirmatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm late, amn't I?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm late, aren't I?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "I am, so aren't I?",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "I am → aren't I?"
+    }
+   ],
+   "ecran": {
+    "faux": "I'm late, amn't I?",
+    "juste": "I'm late, aren't I?",
+    "pourquoi": "I am → aren't I?",
+    "aide_fr": "I am → aren't I?"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At a bus stop in Montréal, in winter, Nadia starts a conversation with a stranger, Daniel.",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Nadia",
+     "dit": "It's really cold today, isn't it?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Falling tag: small talk."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, it is! Minus fifteen, I think. You're not from here, are you?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Negative sentence → positive tag."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "No, I'm not. I'm from Dakar. I arrived in September.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Short answer."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "So this is your first winter, isn't it?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "be → isn't it?"
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes! It's very different. You were born in Montréal, weren't you?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "were → weren't you?"
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, I was. But I still don't like the cold!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Short answer with was."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "The 24 bus goes to the university, doesn't it?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Rising tag: a real question."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, it does. Oh, here it comes. Let's get on, shall we?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Let's → shall we?"
+    },
+    {
+     "qui": "Nadia",
+     "dit": "Yes! It's warm inside, isn't it?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Falling tag."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Nadia",
+     "dit": "It's really cold today, isn't it?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Yes, it is! Minus fifteen, I think. You're not from here, are you?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Nadia",
+     "dit": "No, I'm not. I'm from Dakar. I arrived in September.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Daniel",
+     "dit": "So this is your first winter, isn't it?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct tag.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the correct tag.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "It's a nice restaurant,?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "It's a nice restaurant, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “isn't it”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "It's a nice restaurant, ___?",
+    "reponse": "isn't it",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct tag.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You aren't busy,?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "You aren't busy, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are you”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You aren't busy, ___?",
+    "reponse": "are you",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the correct tag.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They can speak English,?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "They can speak English, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “can't they”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "They can speak English, ___?",
+    "reponse": "can't they",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with a tag with do, does or did.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "You work in a bank,?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "ecrit": "You work in a bank, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “don't you”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "You work in a bank, ___?",
+    "reponse": "don't you",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Karim plays the guitar,?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "Karim plays the guitar, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “doesn't he”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Karim plays the guitar, ___?",
+    "reponse": "doesn't he",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with a tag with do, does or did.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "They didn't come,?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "ecrit": "They didn't come, …?",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “did they”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "They didn't come, ___?",
+    "reponse": "did they",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Tag means auxiliary of the sentence plus subject pronoun (isn't it?, can't she?, weren't they?).",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Tag = auxiliary of the sentence + subject pronoun (isn't it?, can't she?, weren't they?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive, so negative tag; negative (or never, nothing, nobody), so positive tag.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "Positive → negative tag; negative (or never, nothing, nobody) → positive tag."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No auxiliary, so do or does or did: You live here, don't you?",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "No auxiliary → do / does / did: You live here, don't you?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "I am, so aren't I?, Let's, so shall we?",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "I am → aren't I? · Let's → shall we?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Tag = auxiliary of the sentence + subject pronoun (isn't it?, can't she?, weren't they?).",
+     "Positive → negative tag; negative (or never, nothing, nobody) → positive tag.",
+     "No auxiliary → do / does / did: You live here, don't you?",
+     "I am → aren't I? · Let's → shall we?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-069/"
+}
