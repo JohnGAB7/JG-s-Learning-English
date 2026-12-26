@@ -1,0 +1,833 @@
+{
+ "id": "a2-044",
+ "niveau": "A2",
+ "numero": 44,
+ "titre": "“Used to” (past habits)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 496.0,
+ "personnages_secondaires": {
+  "Inès": "cliente-pied",
+  "Joseph": "voisin-cles-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A grandfather, Joseph, shows old photos of Bafoussam to his granddaughter Inès, who lives in Brussels.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I use to get up at 6.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: “Used to” (past habits).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I usually get up at 6.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "“Used to” (past habits)",
+    "niveau": "A2",
+    "numero": 44
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Used to” is followed by the base verb. It is the same for every subject: I used to, she used to, they used to.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Used to plus base verb, didn't use to plus base, Did … use to plus base?",
+     "pose": "explique",
+     "duree": 9.4,
+     "ecrit": "Look at the board. used to + base verb · didn't use to + base · Did … use to + base?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "used to + base verb · didn't use to + base · Did … use to + base?",
+    "titre": "The form",
+    "aide_fr": "La forme"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I used to live in Garoua. I didn't use to like coffee. He never used to call me. Did you use to play the piano? Did she use to smoke? — Yes, she did.",
+     "pose": "montre",
+     "duree": 14.6
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Pattern",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "positive",
+      "subject + used to + base",
+      "I used to live in Garoua."
+     ],
+     [
+      "negative",
+      "subject + didn't use to + base",
+      "I didn't use to like coffee."
+     ],
+     [
+      "negative (another way)",
+      "subject + never used to + base",
+      "He never used to call me."
+     ],
+     [
+      "question",
+      "Did + subject + use to + base?",
+      "Did you use to play the piano?"
+     ],
+     [
+      "short answer",
+      "Yes, I did. / No, I didn't.",
+      "Did she use to smoke? — Yes, she did."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We talk about actions we repeated in the past and do not do now. We often show the contrast with the present: “but now…”, “not any more”, “any longer”.",
+     "pose": "explique",
+     "duree": 12.4
+    }
+   ],
+   "ecran": {
+    "titre": "Use 1: past habits",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Used to” is also for states that have changed: where you lived, what you liked, what a person or a place looked like. It is great for comparing “before” and “now”.",
+     "pose": "explique",
+     "duree": 13.3
+    }
+   ],
+   "ecran": {
+    "titre": "Use 2: past states and situations",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The past simple can also describe a past habit, especially with a length of time: “I lived in Lille for five years”. But “used to” stresses that the situation is finished and has changed.",
+     "pose": "explique",
+     "duree": 14.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Used to” is not possible for one single action, or when you say how many times something happened.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Used to or past simple?",
+    "tableau": {
+     "entetes": [
+      "Situation",
+      "Correct",
+      "Wrong"
+     ],
+     "lignes": [
+      [
+       "past habit",
+       "I used to go / I went to the gym every week.",
+       "—"
+      ],
+      [
+       "one action",
+       "I went to the gym yesterday.",
+       "I used to go to the gym yesterday."
+      ],
+      [
+       "number of times",
+       "I visited Ghent three times.",
+       "I used to visit Ghent three times."
+      ],
+      [
+       "exact length of time",
+       "I lived in Lille for five years.",
+       "I used to live in Lille for five years. (avoid)"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Be used to plus noun or verb-ing” means “be familiar with something, find it normal”. It is a different structure and it exists in the present: “I'm used to the cold.” You will study it at B1.",
+     "pose": "explique",
+     "duree": 15.9,
+     "ecrit": "“Be used to + noun / verb-ing” means “be familiar with something, find it normal”. It is a different structure and it exists in the present: “I'm used to the cold.” You will study it at B1."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For now, remember: used to plus base verb means finished past habit; be used to plus -ing means find something normal.",
+     "pose": "explique",
+     "duree": 9.0,
+     "ecrit": "For now, remember: used to + base verb = finished past habit; be used to + -ing = find something normal."
+    }
+   ],
+   "ecran": {
+    "titre": "Don't confuse it with “be used to”",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I used to walk to school every day.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A repeated past action; I don't do it now.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I used to walk to school every day.",
+    "note": "A repeated past action; I don't do it now."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "We used to spend our holidays in Kribi.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "A past habit.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "We used to spend our holidays in Kribi.",
+    "note": "A past habit."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She used to work late, but now she leaves at five.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Contrast: before or now.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Contrast: before / now."
+    }
+   ],
+   "ecran": {
+    "phrase": "She used to work late, but now she leaves at five.",
+    "note": "Contrast: before / now."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Used to” is ⟦ˈjuːs tə⟧, with an s sound, like “juice” plus “tuh”. The two t sounds join into one.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "“used to” is /ˈjuːs tə/, with an s sound, like “juice” + “tuh”. The two t sounds join into one."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“used to” is /ˈjuːs tə/, with an s sound, like “juice” + “tuh”. The two t sounds join into one."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Do not confuse it with the past of the verb “use”: “I used a knife” ⟦juːzd⟧, with a z sound.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "Do not confuse it with the past of the verb “use”: “I used a knife” /juːzd/, with a z sound."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Do not confuse it with the past of the verb “use”: “I used a knife” /juːzd/, with a z sound."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“To” is weak before a consonant (used to live) and often ⟦tu⟧ before a vowel (used to eat).",
+     "pose": "ecoute",
+     "duree": 9.4,
+     "ecrit": "“to” is weak /tə/ before a consonant (used to live /ˈjuːs tə lɪv/) and often /tu/ before a vowel (used to eat)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“to” is weak /tə/ before a consonant (used to live /ˈjuːs tə lɪv/) and often /tu/ before a vowel (used to eat)."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Childhood. I spent my childhood in Garoua.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "childhood. I spent my childhood in Garoua."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Childhood means the time when you are a child.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "childhood means the time when you are a child."
+    }
+   ],
+   "ecran": {
+    "mot": "childhood",
+    "exemple": "I spent my childhood in Garoua.",
+    "sens": "the time when you are a child"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Anymore. She doesn't live here anymore.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "anymore. She doesn't live here anymore."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Anymore means not now, when it was true before (UK also: any more).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "anymore means not now, when it was true before (UK also: any more)."
+    }
+   ],
+   "ecran": {
+    "mot": "anymore",
+    "exemple": "She doesn't live here anymore.",
+    "sens": "not now, when it was true before (UK also: any more)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nowadays. Nowadays everyone has a phone.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "nowadays. Nowadays everyone has a phone."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nowadays means at the present time, compared with the past.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "nowadays means at the present time, compared with the past."
+    }
+   ],
+   "ecran": {
+    "mot": "nowadays",
+    "exemple": "Nowadays everyone has a phone.",
+    "sens": "at the present time, compared with the past"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neighbourhood. Our neighbourhood used to be quiet.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "neighbourhood. Our neighbourhood used to be quiet."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neighbourhood means the area of a town where you live (US: neighborhood).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "neighbourhood means the area of a town where you live (US: neighborhood)."
+    }
+   ],
+   "ecran": {
+    "mot": "neighbourhood",
+    "exemple": "Our neighbourhood used to be quiet.",
+    "sens": "the area of a town where you live (US: neighborhood)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Habit. Smoking was a bad habit.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "habit. Smoking was a bad habit."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Habit means something you do often and regularly.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "habit means something you do often and regularly."
+    }
+   ],
+   "ecran": {
+    "mot": "habit",
+    "exemple": "Smoking was a bad habit.",
+    "sens": "something you do often and regularly"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I use to get up at 6.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I usually get up at 6.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "There is no present “use to”: use usually plus present simple.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "There is no present “use to”: use usually + present simple."
+    }
+   ],
+   "ecran": {
+    "faux": "I use to get up at 6.",
+    "juste": "I usually get up at 6.",
+    "pourquoi": "There is no present “use to”: use usually + present simple.",
+    "aide_fr": "« Used to » n'existe pas au présent : on utilise usually + présent simple."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I didn't used to like tea.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I didn't use to like tea.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After did or didn't: use to (no d).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "After did / didn't: use to (no d)."
+    }
+   ],
+   "ecran": {
+    "faux": "I didn't used to like tea.",
+    "juste": "I didn't use to like tea.",
+    "pourquoi": "After did / didn't: use to (no d).",
+    "aide_fr": "Après did / didn't : use to (sans d)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you used to play football?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Did you use to play football?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The same rule in questions.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Did you used to play football?",
+    "juste": "Did you use to play football?",
+    "pourquoi": "The same rule in questions.",
+    "aide_fr": "Même règle à l'interrogatif."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A grandfather, Joseph, shows old photos of Bafoussam to his granddaughter Inès, who lives in Brussels.",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Joseph": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Inès",
+     "dit": "Grandpa, is that you? You used to have so much hair!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "used to + have: a past state."
+    },
+    {
+     "qui": "Joseph",
+     "dit": "Ha! Yes, and I used to wear these big glasses.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "A past habit."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Where did you use to live?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Wh- question: did + use to."
+    },
+    {
+     "qui": "Joseph",
+     "dit": "In a small house near the market. There used to be a big tree in front of it.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "note": "There used to be = there was before."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Did you use to walk to school?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Yes / no question."
+    },
+    {
+     "qui": "Joseph",
+     "dit": "Yes, every day — five kilometres! We didn't use to have a car.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Negative: didn't use to."
+    },
+    {
+     "qui": "Inès",
+     "dit": "Wow. Now I take the metro for two stops!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Present simple for now."
+    },
+    {
+     "qui": "Joseph",
+     "dit": "Times change, my dear.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "A common expression."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Inès": "cliente-pied",
+    "Joseph": "voisin-cles-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Inès",
+     "dit": "Grandpa, is that you? You used to have so much hair!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Joseph",
+     "dit": "Ha! Yes, and I used to wear these big glasses.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Inès",
+     "dit": "Where did you use to live?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Joseph",
+     "dit": "In a small house near the market. There used to be a big tree in front of it.",
+     "pose": "neutre",
+     "duree": 7.7,
+     "pause": 8.7
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form: used to, use to or usually.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right form: used to, use to or usually.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "I … play tennis, but I stopped last year.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “used to”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I ___ play tennis, but I stopped last year.",
+    "reponse": "used to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form: used to, use to or usually.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Did you … live in the city centre?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “use to”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Did you ___ live in the city centre?",
+    "reponse": "use to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right form: used to, use to or usually.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now I … cycle to work.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “usually”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Now I ___ cycle to work.",
+    "reponse": "usually",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Used to plus base verb means a past habit or situation that has changed.",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Used to + base verb = a past habit or situation that has changed."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: didn't use to; question: Did … use to? (no d after did).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Negative: didn't use to; question: Did … use to …? (no d after did)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "No present “use to”: say I usually…",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "No used to for one action or with a number of times (past simple).",
+     "pose": "presente",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Used to + base verb = a past habit or situation that has changed.",
+     "Negative: didn't use to; question: Did … use to …? (no d after did).",
+     "No present “use to”: say I usually…",
+     "No used to for one action or with a number of times (past simple)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-044/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-044/"
+}
