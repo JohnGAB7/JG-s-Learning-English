@@ -1,0 +1,920 @@
+{
+ "id": "a1-005",
+ "niveau": "A1",
+ "numero": 5,
+ "titre": "“Have got” (possession)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 555.0,
+ "personnages_secondaires": {
+  "Sophie": "voisine-tresses-pied",
+  "Didier": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Two neighbours talk on the stairs of a building in Liège. One of them is new.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She have got a car.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: “Have got” (possession).",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She has got a car. Or She's got a car.",
+     "pose": "pouce",
+     "duree": 9.0,
+     "ecrit": "By the end of this video, you can say it right: She has got a car. / She's got a car."
+    }
+   ],
+   "ecran": {
+    "titre": "“Have got” (possession)",
+    "niveau": "A1",
+    "numero": 5
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Have got” has two words: have (or has for he, she, it) plus got. It simply means “have”: “got” doesn't add any idea of the past.",
+     "pose": "presente",
+     "duree": 11.1,
+     "ecrit": "“Have got” has two words: have (or has for he, she, it) + got. It simply means “have”: “got” doesn't add any idea of the past."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I or you or we or they have got ('ve got), he or she or it has got ('s got), haven't or hasn't got, Have you got? — Yes, I have.",
+     "pose": "explique",
+     "duree": 16.3,
+     "ecrit": "Look at the board. I / you / we / they have got ('ve got) · he / she / it has got ('s got) · haven't / hasn't got · Have you got…? — Yes, I have."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I / you / we / they have got ('ve got) · he / she / it has got ('s got) · haven't / hasn't got · Have you got…? — Yes, I have.",
+    "titre": "Positive sentences",
+    "aide_fr": "La forme affirmative"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've got a bike. You've got a message. She's got two children. We've got a big garden. They've got a dog.",
+     "pose": "montre",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "Full form",
+     "Short form",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "I",
+      "I have got",
+      "I've got",
+      "I've got a bike."
+     ],
+     [
+      "you",
+      "you have got",
+      "you've got",
+      "You've got a message."
+     ],
+     [
+      "he / she / it",
+      "he has got",
+      "he's got",
+      "She's got two children."
+     ],
+     [
+      "we",
+      "we have got",
+      "we've got",
+      "We've got a big garden."
+     ],
+     [
+      "they",
+      "they have got",
+      "they've got",
+      "They've got a dog."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Like “to be”, “have got” doesn't use “do”. For the negative, add not after have or has (haven't got, hasn't got). For a question, put have or has before the subject (Have you got?).",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "Like “to be”, “have got” doesn't use “do”. For the negative, add not after have / has (haven't got, hasn't got). For a question, put have / has before the subject (Have you got…?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In short answers, use only have or has, without got: Yes, I have. No, she hasn't. Like with “to be”, no short form after Yes: don't say “Yes, I've”.",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "In short answers, use only have / has, without got: Yes, I have. No, she hasn't. Like with “to be”, no short form after Yes: don't say “Yes, I've”."
+    }
+   ],
+   "ecran": {
+    "titre": "Negatives, questions and short answers",
+    "tableau": {
+     "entetes": [
+      "Negative",
+      "Question",
+      "Yes",
+      "No"
+     ],
+     "lignes": [
+      [
+       "I haven't got a car.",
+       "Have you got a car?",
+       "Yes, I have.",
+       "No, I haven't."
+      ],
+      [
+       "He hasn't got a job.",
+       "Has he got a job?",
+       "Yes, he has.",
+       "No, he hasn't."
+      ],
+      [
+       "We haven't got time.",
+       "Have we got time?",
+       "Yes, we have.",
+       "No, we haven't."
+      ],
+      [
+       "They haven't got a TV.",
+       "Have they got a TV?",
+       "Yes, they have.",
+       "No, they haven't."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “have got” for a situation, not an action: things you own, family and friends, how a person looks, illnesses, and plans in your diary.",
+     "pose": "explique",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "“Hair” (on your head) is uncountable and has no article: She's got long hair (not “a long hair” or “long hairs”).",
+     "pose": "reflechi",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "What we use “have got” for",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Don't use “have got” for actions. For breakfast, a shower, a good time or a party, use “have” alone: I have breakfast at seven, We have a party on Saturday. (You will see this “have” again with the present simple, lesson 6.)",
+     "pose": "explique",
+     "duree": 18.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't use it for age (I'm 20, not “I've got 20 years”) or in the past: in the past, just say “had” (I had a dog when I was a child). Don't use it after “to” or a modal either: say “You need to have a passport”, not “to have got”.",
+     "pose": "explique",
+     "duree": 21.9
+    }
+   ],
+   "ecran": {
+    "titre": "When you can't use “have got”",
+    "tableau": {
+     "entetes": [
+      "Wrong",
+      "Right",
+      "Why"
+     ],
+     "lignes": [
+      [
+       "I've got breakfast at 7.",
+       "I have breakfast at 7.",
+       "Action → have alone."
+      ],
+      [
+       "I've got 25 years.",
+       "I'm 25.",
+       "Age → to be."
+      ],
+      [
+       "I had got a cat in 2010.",
+       "I had a cat in 2010.",
+       "Past → had."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For possession, you can also use “have” alone, like a normal verb. Then it uses do or does in negatives and questions: I don't have a car. Do you have a car? — Yes, I do.",
+     "pose": "explique",
+     "duree": 15.4,
+     "ecrit": "For possession, you can also use “have” alone, like a normal verb. Then it uses do / does in negatives and questions: I don't have a car. Do you have a car? — Yes, I do."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Have got” is more common in spoken British English and a little informal. “Have” plus do is normal in American English and also very common in the UK, especially in writing. Both are correct. Just don't mix them in one sentence: never say “Do you have got?” or “Have you got? — Yes, I do”.",
+     "pose": "explique",
+     "duree": 23.6,
+     "ecrit": "“Have got” is more common in spoken British English and a little informal. “Have” + do is normal in American English and also very common in the UK, especially in writing. Both are correct. Just don't mix them in one sentence: never say “Do you have got…?” or “Have you got…? — Yes, I do”."
+    },
+    {
+     "qui": "john",
+     "dit": "In informal American English, you also hear “I got a car” (without have). It is very informal: don't write it.",
+     "pose": "reflechi",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "“Have got” or “have”? British and American English",
+    "tableau": {
+     "entetes": [
+      "",
+      "Have got (mostly British)",
+      "Have (American and British)"
+     ],
+     "lignes": [
+      [
+       "Positive",
+       "She's got a car.",
+       "She has a car."
+      ],
+      [
+       "Negative",
+       "She hasn't got a car.",
+       "She doesn't have a car."
+      ],
+      [
+       "Question",
+       "Has she got a car?",
+       "Does she have a car?"
+      ],
+      [
+       "Short answer",
+       "Yes, she has. / No, she hasn't.",
+       "Yes, she does. / No, she doesn't."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have you got a pen? — Yes, I have. Here you are.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "A short answer, then you give the pen.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you got a pen? — Yes, I have. Here you are.",
+    "note": "A short answer, then you give the pen."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She hasn't got any brothers or sisters.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Any in negatives (lesson 31).",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "any in negatives (lesson 31)."
+    }
+   ],
+   "ecran": {
+    "phrase": "She hasn't got any brothers or sisters.",
+    "note": "any in negatives (lesson 31)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What have you got in your bag?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "A Wh- question.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "What have you got in your bag?",
+    "note": "A Wh- question."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Short forms “I've got” and “she's got”: the v and z are light but you must hear them, or it sounds like “I got”.",
+     "pose": "ecoute",
+     "duree": 12.0,
+     "ecrit": "Short forms “I've got” /aɪv ɡɒt/ and “she's got” /ʃiːz ɡɒt/: the v and z are light but you must hear them, or it sounds like “I got”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "Short forms “I've got” /aɪv ɡɒt/ and “she's got” /ʃiːz ɡɒt/: the v and z are light but you must hear them, or it sounds like “I got”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Got” is ⟦ɡɒt⟧ in British English (short, open o) and ⟦ɡɑːt⟧ in American English.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "“got” is /ɡɒt/ in British English (short, open o) and /ɡɑːt/ in American English."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“got” is /ɡɒt/ in British English (short, open o) and /ɡɑːt/ in American English."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Haven't” and “hasn't”: two syllables, stress on the first; the final t is often very light.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“haven't” /ˈhævnt/ and “hasn't” /ˈhæznt/: two syllables, stress on the first; the final t is often very light."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "“haven't” /ˈhævnt/ and “hasn't” /ˈhæznt/: two syllables, stress on the first; the final t is often very light."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Car. Have you got a car?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "car. Have you got a car?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Car means a vehicle with four wheels for a few people.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "car means a vehicle with four wheels for a few people."
+    }
+   ],
+   "ecran": {
+    "mot": "car",
+    "exemple": "Have you got a car?",
+    "sens": "a vehicle with four wheels for a few people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Phone. I've got a new phone.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "phone. I've got a new phone."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Phone means a device to call and send messages.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "phone means a device to call and send messages."
+    }
+   ],
+   "ecran": {
+    "mot": "phone",
+    "exemple": "I've got a new phone.",
+    "sens": "a device to call and send messages"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Key. Have you got the key?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "key. Have you got the key?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Key means a small metal thing that opens a door.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "key means a small metal thing that opens a door."
+    }
+   ],
+   "ecran": {
+    "mot": "key",
+    "exemple": "Have you got the key?",
+    "sens": "a small metal thing that opens a door"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hair. She's got short hair.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "hair. She's got short hair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Hair means what grows on your head (uncountable).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "hair means what grows on your head (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "hair",
+    "exemple": "She's got short hair.",
+    "sens": "what grows on your head (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Eyes. He's got green eyes.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "eyes. He's got green eyes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eyes means the parts of your face that you see with.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "eyes means the parts of your face that you see with."
+    }
+   ],
+   "ecran": {
+    "mot": "eyes",
+    "exemple": "He's got green eyes.",
+    "sens": "the parts of your face that you see with"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She have got a car.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has got a car. Or She's got a car.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: She has got a car. / She's got a car.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "He or she or it: has.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "he / she / it: has."
+    }
+   ],
+   "ecran": {
+    "faux": "She have got a car.",
+    "juste": "She has got a car. / She's got a car.",
+    "pourquoi": "he / she / it: has.",
+    "aide_fr": "3e personne du singulier : has."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Do you have got a pen?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Have you got a pen? Or Do you have a pen?",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: Have you got a pen? / Do you have a pen?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't mix do and have got.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Do you have got a pen?",
+    "juste": "Have you got a pen? / Do you have a pen?",
+    "pourquoi": "Don't mix do and have got.",
+    "aide_fr": "On ne mélange pas do et have got."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Have you got a car? — Yes, I've got.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Yes, I have.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short answer: have or has alone, without got.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Short answer: have / has alone, without got."
+    }
+   ],
+   "ecran": {
+    "faux": "Have you got a car? — Yes, I've got.",
+    "juste": "Yes, I have.",
+    "pourquoi": "Short answer: have / has alone, without got.",
+    "aide_fr": "Réponse courte : have / has seul, sans got."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Two neighbours talk on the stairs of a building in Liège. One of them is new.",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Sophie",
+     "dit": "Hi! I'm Sophie, your new neighbour. Have you got a minute?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A polite question with have got."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Sure. Welcome! Have you got everything for the flat?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "flat = apartment (British)."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Almost. But I haven't got a drill. Have you got one?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Negative, then question with “one”."
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes, I have. I can bring it tonight. Have you got children?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Short answer without got."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Yes, I've got a son. He's six. And he's got a very noisy dog!",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Age with “to be”: He's six."
+    },
+    {
+     "qui": "Didier",
+     "dit": "No problem. We've got a cat, so they can be friends.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "We've got = we have got."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Great. Oh, sorry, I've got an appointment at five. See you later!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Have got for a plan in your diary."
+    },
+    {
+     "qui": "Didier",
+     "dit": "See you!",
+     "pose": "neutre",
+     "duree": 0.9,
+     "note": "A relaxed goodbye."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Sophie": "voisine-tresses-pied",
+    "Didier": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Hi! I'm Sophie, your new neighbour. Have you got a minute?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Didier",
+     "dit": "Sure. Welcome! Have you got everything for the flat?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Sophie",
+     "dit": "Almost. But I haven't got a drill. Have you got one?",
+     "pose": "neutre",
+     "duree": 4.7,
+     "pause": 5.7
+    },
+    {
+     "qui": "Didier",
+     "dit": "Yes, I have. I can bring it tonight. Have you got children?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with have or has.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with have or has.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I … got two sisters.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ got two sisters.",
+    "reponse": "have",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with have or has.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My father … got a beard.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “has”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My father ___ got a beard.",
+    "reponse": "has",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with have or has.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We … got a small flat.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “have”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We ___ got a small flat.",
+    "reponse": "have",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I or you or we or they've got, he or she or it's got ( means has got).",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "I / you / we / they've got · he / she / it's got (= has got)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: haven't got or hasn't got. Question: Have you got? Has she got?",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Negative: haven't got / hasn't got. Question: Have you got…? Has she got…?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short answer without got: Yes, I have. Or No, she hasn't.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Short answer without got: Yes, I have. / No, she hasn't."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For possessions and states, never for actions (I have breakfast), age (I'm 25) or the past (I had).",
+     "pose": "presente",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "I / you / we / they've got · he / she / it's got (= has got).",
+     "Negative: haven't got / hasn't got. Question: Have you got…? Has she got…?",
+     "Short answer without got: Yes, I have. / No, she hasn't.",
+     "For possessions and states, never for actions (I have breakfast), age (I'm 25) or the past (I had)."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-005/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-005/"
+}
