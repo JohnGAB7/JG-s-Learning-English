@@ -1,0 +1,1187 @@
+{
+ "id": "a2-080",
+ "niveau": "A2",
+ "numero": 80,
+ "titre": "At the hotel and travelling",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 724.0,
+ "personnages_secondaires": {
+  "Receptionist": "serveuse-pied",
+  "Amina": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Amina, from Yaoundé, arrives at a hotel in London in the evening after a delayed flight.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'd like to reserve a chamber.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: At the hotel and travelling.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'd like to book a room.",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "At the hotel and travelling",
+    "niveau": "A2",
+    "numero": 80
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To book: “I’d like to book a room for two nights, from the 12th to the 14th of May.” Say the type of room: “a single room” (for one person), “a double room” (one big bed for two), “a twin room” (two separate beds), “a family room”.",
+     "pose": "presente",
+     "duree": 20.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I’d like to book a double room for two nights., I’d like to check in or check out, please., I’m afraid the shower doesn’t work., A return to…, please., My flight is delayed.",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "Look at the board. I’d like to book a double room for two nights. · I’d like to check in / check out, please. · I’m afraid the shower doesn’t work. · A return to…, please. · My flight is delayed."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I’d like to book a double room for two nights. · I’d like to check in / check out, please. · I’m afraid the shower doesn’t work. · A return to…, please. · My flight is delayed.",
+    "titre": "Booking a room",
+    "aide_fr": "Réserver une chambre"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "One small bed. One big bed. Two separate beds. Very common in the UK. Meals included in the price.",
+     "pose": "montre",
+     "duree": 8.1,
+     "ecrit": "one small bed. one big bed. two separate beds. very common in the UK. meals included in the price."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "English",
+     "Meaning",
+     "Note"
+    ],
+    "lignes": [
+     [
+      "a single room",
+      "a room for one person",
+      "one small bed"
+     ],
+     [
+      "a double room",
+      "a room for two",
+      "one big bed"
+     ],
+     [
+      "a twin room",
+      "a room for two",
+      "two separate beds"
+     ],
+     [
+      "bed and breakfast (B&B)",
+      "a room + breakfast, often in a small house",
+      "very common in the UK"
+     ],
+     [
+      "half board / full board",
+      "breakfast + dinner / all meals",
+      "meals included in the price"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "At reception: “Hello, I’ve got a reservation. The name’s Kamga.” or “I’d like to check in, please.” The receptionist often asks: “Can I see your passport, please?” and gives you “your key card” and your room number.",
+     "pose": "explique",
+     "duree": 15.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Questions to ask: “What time is breakfast?”, “What time is check-out?” ( means when must you leave the room?), “Can I leave my luggage here?”",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Questions to ask: “What time is breakfast?”, “What time is check-out?” (= when must you leave the room?), “Can I leave my luggage here?”"
+    }
+   ],
+   "ecran": {
+    "titre": "Arriving and leaving: check in, check out",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Start politely: “Excuse me, I’m sorry to bother you, but…” or “I’m afraid there’s a problem with my room.” (“I’m afraid” here means “I’m sorry to say”.)",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Common problems: “The air conditioning doesn’t work.” or “The shower isn’t working.”, “There are no towels.”, “The room is very noisy.”, “The room hasn’t been cleaned.”",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Common problems: “The air conditioning doesn’t work.” / “The shower isn’t working.”, “There are no towels.”, “The room is very noisy.”, “The room hasn’t been cleaned.”"
+    }
+   ],
+   "ecran": {
+    "titre": "Reporting a problem",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The steps: “check in” at the desk or online, “drop off your bags”, “go through security”, “go to the gate”, “board the plane”.",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Vocabulary: “a boarding pass” (the card you need to get on the plane), “hand luggage” (bags you take on the plane; US “carry-on”), “checked luggage” (bags that travel under the plane), “a delay”, “The flight is delayed or cancelled” (US “canceled”).",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "Vocabulary: “a boarding pass” (the card you need to get on the plane), “hand luggage” (bags you take on the plane; US “carry-on”), “checked luggage” (bags that travel under the plane), “a delay”, “The flight is delayed / cancelled” (US “canceled”)."
+    }
+   ],
+   "ecran": {
+    "titre": "At the airport",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Buying a ticket: “A single to Manchester, please.” (one way only; US “one-way”) or “A return to Oxford, please.” (there and back; US “round-trip”).",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Buying a ticket: “A single to Manchester, please.” (one way only; US “one-way”) / “A return to Oxford, please.” (there and back; US “round-trip”)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Asking for information: “Which platform does the train to York leave from?”, “What time is the next train to London?”, “Do I need to change?” ( means take another train).",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "Asking for information: “Which platform does the train to York leave from?”, “What time is the next train to London?”, “Do I need to change?” (= take another train)."
+    },
+    {
+     "qui": "john",
+     "dit": "“Travel” is mostly a verb or an uncountable noun (“I love travel”). For one particular journey, say “a trip” or “a journey”: “Have a good trip!”",
+     "pose": "reflechi",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "At the station and on public transport",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I’d like to book a double room for three nights, please.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Booking: type of room plus number of nights.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Booking: type of room + number of nights."
+    }
+   ],
+   "ecran": {
+    "phrase": "I’d like to book a double room for three nights, please.",
+    "note": "Booking: type of room + number of nights."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How much is it per night, with breakfast?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Asking the price.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "How much is it per night, with breakfast?",
+    "note": "Asking the price."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Have you got any rooms available for tonight?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Available means free, not booked.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "available = free, not booked."
+    }
+   ],
+   "ecran": {
+    "phrase": "Have you got any rooms available for tonight?",
+    "note": "available = free, not booked."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I’d like to check in, please. I’ve got a reservation under the name Nkomo.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Arriving at the hotel.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I’d like to check in, please. I’ve got a reservation under the name Nkomo.",
+    "note": "Arriving at the hotel."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What time is check-out? — Eleven o’clock.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check-out (noun) means the time you must leave.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "check-out (noun) = the time you must leave."
+    }
+   ],
+   "ecran": {
+    "phrase": "What time is check-out? — Eleven o’clock.",
+    "note": "check-out (noun) = the time you must leave."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Could I have a wake-up call at six, please?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The hotel phones you to wake you up.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Could I have a wake-up call at six, please?",
+    "note": "The hotel phones you to wake you up."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Hotel”: stress on the second syllable, “ho-TEL”, and say the h.",
+     "pose": "ecoute",
+     "duree": 5.1,
+     "ecrit": "“hotel” /həʊˈtel/: stress on the second syllable, “ho-TEL”, and say the h."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Hotel. Ho-TEL.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“hotel” /həʊˈtel/: stress on the second syllable, “ho-TEL”, and say the h."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Suite” (a big hotel room) rhymes with “sweet”.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“suite” (a big hotel room) is /swiːt/, like “sweet”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Suite. Sweet.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“suite” (a big hotel room) is /swiːt/, like “sweet”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Luggage”: “LUG-idge”, the end rhymes with “bridge”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“luggage” /ˈlʌɡɪdʒ/: “LUG-idge”, the end rhymes with “bridge”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Luggage. LUG-idge. Bridge.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“luggage” /ˈlʌɡɪdʒ/: “LUG-idge”, the end rhymes with “bridge”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Receipt”: the p is silent.",
+     "pose": "ecoute",
+     "duree": 2.6,
+     "ecrit": "“receipt” /rɪˈsiːt/: the p is silent."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Receipt.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“receipt” /rɪˈsiːt/: the p is silent."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Book. I booked a twin room online.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "book. I booked a twin room online."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Book means ask for a room, seat or table for a later time.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "book means ask for a room, seat or table for a later time."
+    }
+   ],
+   "ecran": {
+    "mot": "book",
+    "exemple": "I booked a twin room online.",
+    "sens": "ask for a room, seat or table for a later time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Check in. You can check in from 2 p.m.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "check in. You can check in from 2 p.m."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check in means arrive and register at a hotel or airport.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "check in means arrive and register at a hotel or airport."
+    }
+   ],
+   "ecran": {
+    "mot": "check in",
+    "exemple": "You can check in from 2 p.m.",
+    "sens": "arrive and register at a hotel or airport"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Check out. We have to check out before eleven.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "check out. We have to check out before eleven."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Check out means pay and leave a hotel.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "check out means pay and leave a hotel."
+    }
+   ],
+   "ecran": {
+    "mot": "check out",
+    "exemple": "We have to check out before eleven.",
+    "sens": "pay and leave a hotel"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Available. Have you got any rooms available?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "available. Have you got any rooms available?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Available means free, that you can have or use.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "available means free, that you can have or use."
+    }
+   ],
+   "ecran": {
+    "mot": "available",
+    "exemple": "Have you got any rooms available?",
+    "sens": "free, that you can have or use"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Luggage. Can I leave my luggage at reception?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "luggage. Can I leave my luggage at reception?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Luggage means the bags you travel with (uncountable).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "luggage means the bags you travel with (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "luggage",
+    "exemple": "Can I leave my luggage at reception?",
+    "sens": "the bags you travel with (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Boarding pass. Keep your boarding pass with your passport.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "boarding pass. Keep your boarding pass with your passport."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Boarding pass means the card you need to get on a plane.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "boarding pass means the card you need to get on a plane."
+    }
+   ],
+   "ecran": {
+    "mot": "boarding pass",
+    "exemple": "Keep your boarding pass with your passport.",
+    "sens": "the card you need to get on a plane"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Delayed. The train is delayed by twenty minutes.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "delayed. The train is delayed by twenty minutes."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Delayed means later than planned.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "delayed means later than planned."
+    }
+   ],
+   "ecran": {
+    "mot": "delayed",
+    "exemple": "The train is delayed by twenty minutes.",
+    "sens": "later than planned"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Platform. The train leaves from platform 6.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "platform. The train leaves from platform 6."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Platform means the place in a station where you get on a train.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "platform means the place in a station where you get on a train."
+    }
+   ],
+   "ecran": {
+    "mot": "platform",
+    "exemple": "The train leaves from platform 6.",
+    "sens": "the place in a station where you get on a train"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Return ticket. A return ticket is cheaper than two singles.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "return ticket. A return ticket is cheaper than two singles."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Return ticket means a ticket to go somewhere and come back (UK).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "return ticket means a ticket to go somewhere and come back (UK)."
+    }
+   ],
+   "ecran": {
+    "mot": "return ticket",
+    "exemple": "A return ticket is cheaper than two singles.",
+    "sens": "a ticket to go somewhere and come back (UK)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trip. Have a good trip!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "trip. Have a good trip!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trip means a journey to a place and back.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "trip means a journey to a place and back."
+    }
+   ],
+   "ecran": {
+    "mot": "trip",
+    "exemple": "Have a good trip!",
+    "sens": "a journey to a place and back"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'd like to reserve a chamber.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like to book a room.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A hotel room is “a room”; “book” is more common than “reserve”.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "faux": "I'd like to reserve a chamber.",
+    "juste": "I'd like to book a room.",
+    "pourquoi": "A hotel room is “a room”; “book” is more common than “reserve”.",
+    "aide_fr": "« chamber » est vieilli ou spécialisé ; une chambre d’hôtel = a room. « book » est plus courant que « reserve »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I have two luggages.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I have two bags. Or I have two pieces of luggage.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I have two bags. / I have two pieces of luggage.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Luggage” is uncountable.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "“luggage” is uncountable."
+    }
+   ],
+   "ecran": {
+    "faux": "I have two luggages.",
+    "juste": "I have two bags. / I have two pieces of luggage.",
+    "pourquoi": "“luggage” is uncountable.",
+    "aide_fr": "« luggage » est indénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Is the breakfast comprised?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Is breakfast included?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “included”.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "faux": "Is the breakfast comprised?",
+    "juste": "Is breakfast included?",
+    "pourquoi": "Use “included”.",
+    "aide_fr": "Compris = included."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The shower doesn't function.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The shower doesn't work. Or The shower isn't working.",
+     "pose": "montre",
+     "duree": 4.7,
+     "ecrit": "Oops! Say: The shower doesn't work. / The shower isn't working.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For machines, use “work”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The shower doesn't function.",
+    "juste": "The shower doesn't work. / The shower isn't working.",
+    "pourquoi": "For machines, use “work”.",
+    "aide_fr": "Pour un appareil, on dit « work »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Our flight has a delay of two hours.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Our flight is delayed by two hours. Or Our flight is two hours late.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: Our flight is delayed by two hours. / Our flight is two hours late.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The natural form is “be delayed”.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Our flight has a delay of two hours.",
+    "juste": "Our flight is delayed by two hours. / Our flight is two hours late.",
+    "pourquoi": "The natural form is “be delayed”.",
+    "aide_fr": "Tournure naturelle : be delayed."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Amina, from Yaoundé, arrives at a hotel in London in the evening after a delayed flight.",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Amina": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Receptionist",
+     "dit": "Good evening. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "A usual greeting at reception."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Hello. I’d like to check in, please. I’ve got a reservation under the name Abena.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Checking in."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, a single room for three nights. Can I see your passport, please?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Checking the booking."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Here you are. Sorry I’m late, my flight was delayed.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Here you are = when you give something."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "No problem. Here’s your key card. You’re in room 308, on the third floor.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "third floor (UK) = fourth floor (US)."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Thank you. Is breakfast included? And what time is it?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Two useful questions."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, it is. It’s from seven to ten in the restaurant.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "from… to… for times."
+    },
+    {
+     "qui": "Amina",
+     "dit": "(Later, on the phone) Hello, I’m afraid the air conditioning doesn’t work in room 308.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "Reporting a problem."
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "I’m so sorry. I’ll send someone up right away.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "send someone up = send a person to the room."
+    },
+    {
+     "qui": "Amina",
+     "dit": "Thank you very much.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Thanking."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Receptionist": "serveuse-pied",
+    "Amina": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Good evening. How can I help you?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Amina",
+     "dit": "Hello. I’d like to check in, please. I’ve got a reservation under the name Abena.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Yes, a single room for three nights. Can I see your passport, please?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Amina",
+     "dit": "Here you are. Sorry I’m late, my flight was delayed.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the type of room: single, double or twin.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the type of room: single, double or twin.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I’m travelling alone.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a single room”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I’m travelling alone.",
+    "reponse": "a single room",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the type of room: single, double or twin.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A couple who want one big bed.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a double room”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "A couple who want one big bed.",
+    "reponse": "a double room",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the type of room: single, double or twin.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Two colleagues who each want their own bed.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “a twin room”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Two colleagues who each want their own bed.",
+    "reponse": "a twin room",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I’d like to … in, please. I’ve got a reservation.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “check”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I’d like to ___ in, please. I’ve got a reservation.",
+    "reponse": "check",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Is breakfast … in the price?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “included”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Is breakfast ___ in the price?",
+    "reponse": "included",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How much is it … night?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “per”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How much is it ___ night?",
+    "reponse": "per",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Book: I’d like to book a single or double or twin room for two nights. Twin means two separate beds.",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "Book: I’d like to book a single / double / twin room for two nights. Twin = two separate beds."
+    },
+    {
+     "qui": "marvette",
+     "dit": "At the hotel: check in (arrive), check out (leave); Is breakfast included? What time is check-out?",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Problem: I’m afraid the… doesn’t work. Could someone come and look at it? Could I change rooms?",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Airport: boarding pass, hand luggage, gate, delayed, cancelled. “Luggage” is uncountable.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Airport: boarding pass, hand luggage, gate, delayed, cancelled. “luggage” is uncountable."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Book: I’d like to book a single / double / twin room for two nights. Twin = two separate beds.",
+     "At the hotel: check in (arrive), check out (leave); Is breakfast included? What time is check-out?",
+     "Problem: I’m afraid the… doesn’t work. Could someone come and look at it? Could I change rooms?",
+     "Airport: boarding pass, hand luggage, gate, delayed, cancelled. “luggage” is uncountable."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-080/"
+}

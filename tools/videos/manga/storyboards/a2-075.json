@@ -1,0 +1,1230 @@
+{
+ "id": "a2-075",
+ "niveau": "A2",
+ "numero": 75,
+ "titre": "Sequencing words: so, then, after that",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 670.0,
+ "personnages_secondaires": {
+  "Césaire": "voisin-chemise-jaune-pied",
+  "Nora": "cliente-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Liège, Nora tells her colleague Césaire how she cooked a meal for her mother's birthday.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "After, we went to the cinema.",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Sequencing words: so, then, after that.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: After that, we went to the cinema. Or Afterwards, we went to the cinema.",
+     "pose": "pouce",
+     "duree": 10.7,
+     "ecrit": "By the end of this video, you can say it right: After that, we went to the cinema. / Afterwards, we went to the cinema."
+    }
+   ],
+   "ecran": {
+    "titre": "Sequencing words: so, then, after that",
+    "niveau": "A2",
+    "numero": 75
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Sequencing words usually go at the start of the sentence, with a comma after them in writing (the comma is optional after “then”).",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. First, … Then … After that, … Finally, …, cause, so plus result, after plus noun or -ing or clause.",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. First, … Then … After that, … Finally, … · cause, so + result · after + noun / -ing / clause."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "First, … Then … After that, … Finally, … · cause, so + result · after + noun / -ing / clause",
+    "titre": "Putting steps in order",
+    "aide_fr": "Ordonner les étapes"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First, I had a shower. Then I made breakfast. Next, add the onions. After that, we went to the beach. Later, my cousins arrived.",
+     "pose": "montre",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Use",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "First / First of all",
+      "the first step",
+      "First, I had a shower."
+     ],
+     [
+      "Then / And then",
+      "the next step",
+      "Then I made breakfast."
+     ],
+     [
+      "Next",
+      "the next step (instructions)",
+      "Next, add the onions."
+     ],
+     [
+      "After that / Afterwards",
+      "after the step before",
+      "After that, we went to the beach."
+     ],
+     [
+      "Later / Later on",
+      "some time after",
+      "Later, my cousins arrived."
+     ],
+     [
+      "Finally",
+      "the last step",
+      "Finally, we had dinner."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“So” introduces the result of a situation. We often put a comma before it: “It was raining, so we stayed at home.”",
+     "pose": "explique",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "“So” and “because” show the same link in opposite directions: “because” introduces the cause, “so” the result. “We stayed at home because it was raining.” means “It was raining, so we stayed at home.”",
+     "pose": "explique",
+     "duree": 14.6,
+     "ecrit": "“So” and “because” show the same link in opposite directions: “because” introduces the cause, “so” the result. “We stayed at home because it was raining.” = “It was raining, so we stayed at home.”"
+    }
+   ],
+   "ecran": {
+    "titre": "So: the result",
+    "tableau": {
+     "entetes": [
+      "Cause",
+      "Result with so",
+      "Same idea with because"
+     ],
+     "lignes": [
+      [
+       "I was tired.",
+       "I was tired, so I went to bed early.",
+       "I went to bed early because I was tired."
+      ],
+      [
+       "The bus didn't come.",
+       "The bus didn't come, so I took a taxi.",
+       "I took a taxi because the bus didn't come."
+      ],
+      [
+       "She's ill.",
+       "She's ill, so she isn't coming.",
+       "She isn't coming because she's ill."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Before” and “after” are prepositions or conjunctions: they need something after them. Say “after lunch” ( plus noun), “after eating” ( plus -ing) or “after we ate” ( plus clause).",
+     "pose": "explique",
+     "duree": 11.6,
+     "ecrit": "“Before” and “after” are prepositions or conjunctions: they need something after them. Say “after lunch” (+ noun), “after eating” (+ -ing) or “after we ate” (+ clause)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "“After, we went…” alone at the start of a sentence is a very common mistake. Say “After that, …” or “Afterwards, …”.",
+     "pose": "explique",
+     "duree": 9.4
+    }
+   ],
+   "ecran": {
+    "titre": "Before and after: a trap",
+    "tableau": {
+     "entetes": [
+      "Wrong",
+      "Right"
+     ],
+     "lignes": [
+      [
+       "After, we watched a film.",
+       "After that, we watched a film. / Afterwards, we watched a film."
+      ],
+      [
+       "After to eat, we went out.",
+       "After eating, we went out. / After we ate, we went out."
+      ],
+      [
+       "Before to leave, close the window.",
+       "Before leaving, close the window. / Before you leave, close the window."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Finally” marks the last step in a list, or something that happens after a long wait: “Finally, the bus arrived.”",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "“In the end” gives the final result after changes or hesitation: “We wanted to go to the beach, but in the end we stayed at home.”",
+     "pose": "explique",
+     "duree": 11.1
+    },
+    {
+     "qui": "john",
+     "dit": "For something that may happen, say “possibly” or “maybe”: “I can possibly come on Friday.”",
+     "pose": "reflechi",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "Finally, in the end, at the end, eventually",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Here is a short story in the past that uses the linking words. Notice the variety and the commas.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "A complete story",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First, we visited the old town. Then we had lunch by the river.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Two steps.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "First, we visited the old town. Then we had lunch by the river.",
+    "note": "Two steps."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After that, we took the train back to Namur.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "The next step.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "After that, we took the train back to Namur.",
+    "note": "The next step."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finally, we got home at midnight.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "The last step.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "Finally, we got home at midnight.",
+    "note": "The last step."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The shop was closed, so we went to the market.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Cause, so plus result.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Cause, so + result."
+    }
+   ],
+   "ecran": {
+    "phrase": "The shop was closed, so we went to the market.",
+    "note": "Cause, so + result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I didn't have any cash, so I paid by card.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cause, so plus result.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Cause, so + result."
+    }
+   ],
+   "ecran": {
+    "phrase": "I didn't have any cash, so I paid by card.",
+    "note": "Cause, so + result."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After dinner, we played cards.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "After plus noun.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "after + noun."
+    }
+   ],
+   "ecran": {
+    "phrase": "After dinner, we played cards.",
+    "note": "after + noun."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Then” is ⟦ðen⟧ with a voiced th (tongue between the teeth); don't confuse it with “than”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“then” is /ðen/ with a voiced th (tongue between the teeth); don't confuse it with “than” /ðən/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Then. Than.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“then” is /ðen/ with a voiced th (tongue between the teeth); don't confuse it with “than” /ðən/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Afterwards”: stress at the start; in British English you don't say the r (US: ⟦ˈæftərwərdz⟧, often “afterward”).",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“afterwards” /ˈɑːftəwədz/: stress at the start; in British English you don't say the r (US: /ˈæftərwərdz/, often “afterward”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Afterwards. Afterward.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“afterwards” /ˈɑːftəwədz/: stress at the start; in British English you don't say the r (US: /ˈæftərwərdz/, often “afterward”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In speech, “So” is often long when you are thinking: “Sooo… what do we do now?”",
+     "pose": "ecoute",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In speech, “So” is often long when you are thinking: “Sooo… what do we do now?”"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make a small pause after a linking word at the start: “First, | we went…”, “After that, | we…”.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Make a small pause after a linking word at the start: “First, | we went…”, “After that, | we…”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First. First, read the instructions.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "first. First, read the instructions."
+    },
+    {
+     "qui": "marvette",
+     "dit": "First means before anything else.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "first means before anything else."
+    }
+   ],
+   "ecran": {
+    "mot": "first",
+    "exemple": "First, read the instructions.",
+    "sens": "before anything else"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Then. Then turn left.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "then. Then turn left."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Then means after that; next.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "then means after that; next."
+    }
+   ],
+   "ecran": {
+    "mot": "then",
+    "exemple": "Then turn left.",
+    "sens": "after that; next"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Next. Next, add some salt.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "next. Next, add some salt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Next means in the following step.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "next means in the following step."
+    }
+   ],
+   "ecran": {
+    "mot": "next",
+    "exemple": "Next, add some salt.",
+    "sens": "in the following step"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After that. After that, we had coffee.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "after that. After that, we had coffee."
+    },
+    {
+     "qui": "marvette",
+     "dit": "After that means after the thing just mentioned.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "after that means after the thing just mentioned."
+    }
+   ],
+   "ecran": {
+    "mot": "after that",
+    "exemple": "After that, we had coffee.",
+    "sens": "after the thing just mentioned"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Afterwards. We can talk afterwards.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "afterwards. We can talk afterwards."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Afterwards means at a later time; after something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "afterwards means at a later time; after something."
+    }
+   ],
+   "ecran": {
+    "mot": "afterwards",
+    "exemple": "We can talk afterwards.",
+    "sens": "at a later time; after something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Later. See you later!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "later. See you later!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Later means at a time after now.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "later means at a time after now."
+    }
+   ],
+   "ecran": {
+    "mot": "later",
+    "exemple": "See you later!",
+    "sens": "at a time after now"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finally. Finally, the bus arrived.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "finally. Finally, the bus arrived."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finally means as the last step; after a long wait.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "finally means as the last step; after a long wait."
+    }
+   ],
+   "ecran": {
+    "mot": "finally",
+    "exemple": "Finally, the bus arrived.",
+    "sens": "as the last step; after a long wait"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the end. In the end, we stayed at home.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "in the end. In the end, we stayed at home."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the end means after everything; as a final result.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "in the end means after everything; as a final result."
+    }
+   ],
+   "ecran": {
+    "mot": "in the end",
+    "exemple": "In the end, we stayed at home.",
+    "sens": "after everything; as a final result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So. It was late, so I took a taxi.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "so. It was late, so I took a taxi."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So means used to show a result.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "so means used to show a result."
+    }
+   ],
+   "ecran": {
+    "mot": "so",
+    "exemple": "It was late, so I took a taxi.",
+    "sens": "used to show a result"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Eventually. She eventually found a job.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "eventually. She eventually found a job."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eventually means after a long time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "eventually means after a long time."
+    }
+   ],
+   "ecran": {
+    "mot": "eventually",
+    "exemple": "She eventually found a job.",
+    "sens": "after a long time"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "After, we went to the cinema.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: After that, we went to the cinema. Or Afterwards, we went to the cinema.",
+     "pose": "montre",
+     "duree": 6.9,
+     "ecrit": "Oops! Say: After that, we went to the cinema. / Afterwards, we went to the cinema.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't use “after” alone like this at the start.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "After, we went to the cinema.",
+    "juste": "After that, we went to the cinema. / Afterwards, we went to the cinema.",
+    "pourquoi": "Don't use “after” alone like this at the start.",
+    "aide_fr": "« After » seul en début de phrase ne s’utilise pas ainsi."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "After to eat, we left.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: After eating, we left. Or After we ate, we left.",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: After eating, we left. / After we ate, we left.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “after”: noun, -ing or clause, never “to”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "After to eat, we left.",
+    "juste": "After eating, we left. / After we ate, we left.",
+    "pourquoi": "After “after”: noun, -ing or clause, never “to”.",
+    "aide_fr": "Après « after » : nom, -ing ou proposition, jamais « to »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was tired, because I went to bed.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was tired, so I went to bed.",
+     "pose": "montre",
+     "duree": 4.3,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Result means so; because means cause.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Result = so; because = cause."
+    }
+   ],
+   "ecran": {
+    "faux": "I was tired, because I went to bed.",
+    "juste": "I was tired, so I went to bed.",
+    "pourquoi": "Result = so; because = cause.",
+    "aide_fr": "Conséquence = so ; because = cause."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "At the end, we decided to stay.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: In the end, we decided to stay.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Final result after hesitation means in the end.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Final result after hesitation = in the end."
+    }
+   ],
+   "ecran": {
+    "faux": "At the end, we decided to stay.",
+    "juste": "In the end, we decided to stay.",
+    "pourquoi": "Final result after hesitation = in the end.",
+    "aide_fr": "Résultat final après hésitation = in the end."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I can eventually come tomorrow. (meaning maybe)",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I can possibly come tomorrow. Or Maybe I can come tomorrow.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: I can possibly come tomorrow. / Maybe I can come tomorrow.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Eventually means after a long time.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "eventually = after a long time."
+    }
+   ],
+   "ecran": {
+    "faux": "I can eventually come tomorrow. (meaning maybe)",
+    "juste": "I can possibly come tomorrow. / Maybe I can come tomorrow.",
+    "pourquoi": "eventually = after a long time.",
+    "aide_fr": "Faux ami : eventually = finalement."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Liège, Nora tells her colleague Césaire how she cooked a meal for her mother's birthday.",
+   "personnages": {
+    "Césaire": "voisin-chemise-jaune-pied",
+    "Nora": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Césaire",
+     "dit": "So, how was your mum's birthday?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "“So” to start a topic."
+    },
+    {
+     "qui": "Nora",
+     "dit": "Great, but busy! First, I went to the market on Saturday morning.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "First step."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "What did you cook?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Past simple question."
+    },
+    {
+     "qui": "Nora",
+     "dit": "Chicken yassa. I cut the onions, then I put the chicken in a lemon sauce.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "note": "then = next step."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Sounds delicious. And after that?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Asking for the next step."
+    },
+    {
+     "qui": "Nora",
+     "dit": "After that, I made a cake, but the oven stopped working!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A problem."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Oh no! What did you do?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Asking about a solution."
+    },
+    {
+     "qui": "Nora",
+     "dit": "I called my neighbour, so I baked it in her kitchen.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "so = result."
+    },
+    {
+     "qui": "Césaire",
+     "dit": "Good idea! And in the end?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Asking for the final result."
+    },
+    {
+     "qui": "Nora",
+     "dit": "In the end, everything was perfect. Finally, at ten o'clock, we sang “Happy Birthday”.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Final result + last step."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Césaire": "voisin-chemise-jaune-pied",
+    "Nora": "cliente-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Césaire",
+     "dit": "So, how was your mum's birthday?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Nora",
+     "dit": "Great, but busy! First, I went to the market on Saturday morning.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Césaire",
+     "dit": "What did you cook?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Nora",
+     "dit": "Chicken yassa. I cut the onions, then I put the chicken in a lemon sauce.",
+     "pose": "neutre",
+     "duree": 6.4,
+     "pause": 7.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose the right word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "(First or Finally), wash your hands. Then start cooking.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "ecrit": "(First / Finally), wash your hands. Then start cooking.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “First”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "(First / Finally), wash your hands. Then start cooking.",
+    "reponse": "First",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It was cold, (so or because) I put on a jumper.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "ecrit": "It was cold, (so / because) I put on a jumper.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "It was cold, (so / because) I put on a jumper.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose the right word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(After or After that), we went home.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "(After / After that), we went home.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “After that”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "(After / After that), we went home.",
+    "reponse": "After that",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with so or because.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I missed the bus, … I was late for work.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I missed the bus, ___ I was late for work.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I was late for work … I missed the bus.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “because”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I was late for work ___ I missed the bus.",
+    "reponse": "because",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with so or because.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The restaurant was full, … we ate at home.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “so”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "The restaurant was full, ___ we ate at home.",
+    "reponse": "so",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Order: first (of all), so then or next, so after that or afterwards, so later, so finally.",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Order: first (of all) → then / next → after that / afterwards → later → finally."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So means result (It was late, so I left); because means cause (I left because it was late).",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "so = result (It was late, so I left); because = cause (I left because it was late)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "After plus noun or -ing or clause; alone at the start: After that or Afterwards, never “After, …”.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "after + noun / -ing / clause; alone at the start: After that or Afterwards, never “After, …”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finally means last step; in the end means final result; at the end of plus noun; eventually means after a long time.",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "finally = last step; in the end = final result; at the end of + noun; eventually = after a long time."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Order: first (of all) → then / next → after that / afterwards → later → finally.",
+     "so = result (It was late, so I left); because = cause (I left because it was late).",
+     "after + noun / -ing / clause; alone at the start: After that or Afterwards, never “After, …”.",
+     "finally = last step; in the end = final result; at the end of + noun; eventually = after a long time."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-075/"
+}
