@@ -1,0 +1,1161 @@
+{
+ "id": "a2-086",
+ "niveau": "A2",
+ "numero": 86,
+ "titre": "Agreeing and disagreeing",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 602.0,
+ "personnages_secondaires": {
+  "Nadia": "cliente-pied",
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a café in Montreal. Two friends, Nadia and Daniel, plan a weekend trip.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I am agree.",
+     "pose": "inquiete",
+     "duree": 1.3,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Agreeing and disagreeing.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I agree.",
+     "pose": "pouce",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "titre": "Agreeing and disagreeing",
+    "niveau": "A2",
+    "numero": 86
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Strong agreement: I agree. Or I totally agree. Or You're right. Or Exactly! Or Absolutely! Or That's true.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "Strong agreement: I agree. / I totally agree. / You're right. / Exactly! / Absolutely! / That's true."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I agree (with you), You're right, Exactly, Me too or Me neither, So do I or So am I or So can I, Neither do I or Neither am I, I'm not sure, I don't think so, I see what you mean, but…, because plus reason, What do you think?",
+     "pose": "explique",
+     "duree": 27.4,
+     "ecrit": "Look at the board. I agree (with you) · You're right · Exactly · Me too / Me neither · So do I / So am I / So can I · Neither do I / Neither am I · I'm not sure · I don't think so · I see what you mean, but… · because + reason · What do you think?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I agree (with you) · You're right · Exactly · Me too / Me neither · So do I / So am I / So can I · Neither do I / Neither am I · I'm not sure · I don't think so · I see what you mean, but… · because + reason · What do you think?",
+    "titre": "Agreeing",
+    "aide_fr": "Être d'accord"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "General agreement. The other person says something correct. Strong agreement. Same, after a positive sentence. Same, after a negative sentence.",
+     "pose": "montre",
+     "duree": 8.6,
+     "ecrit": "general agreement. the other person says something correct. strong agreement. same, after a positive sentence. same, after a negative sentence."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Phrase",
+     "When"
+    ],
+    "lignes": [
+     [
+      "I agree (with you).",
+      "general agreement"
+     ],
+     [
+      "You're right. / That's true.",
+      "the other person says something correct"
+     ],
+     [
+      "Exactly! / Absolutely!",
+      "strong agreement"
+     ],
+     [
+      "Me too.",
+      "same, after a positive sentence"
+     ],
+     [
+      "Me neither.",
+      "same, after a negative sentence"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A slightly more advanced way to say me too: So plus auxiliary plus I. The auxiliary is the same as in the first sentence: “I like tea.” “So do I.” “I'm hungry.” “So am I.” “I can drive.” “So can I.” “I went to Ghent.” “So did I.”",
+     "pose": "explique",
+     "duree": 20.6,
+     "ecrit": "A slightly more advanced way to say me too: So + auxiliary + I. The auxiliary is the same as in the first sentence: “I like tea.” “So do I.” “I'm hungry.” “So am I.” “I can drive.” “So can I.” “I went to Ghent.” “So did I.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a negative sentence: Neither plus auxiliary plus I: “I don't eat meat.” “Neither do I.” “I'm not ready.” “Neither am I.” “I can't come.” “Neither can I.”",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "For a negative sentence: Neither + auxiliary + I: “I don't eat meat.” “Neither do I.” “I'm not ready.” “Neither am I.” “I can't come.” “Neither can I.”"
+    }
+   ],
+   "ecran": {
+    "titre": "So do I, neither do I",
+    "tableau": {
+     "entetes": [
+      "First person says",
+      "You agree"
+     ],
+     "lignes": [
+      [
+       "I like coffee.",
+       "So do I."
+      ],
+      [
+       "I'm from Douala.",
+       "So am I."
+      ],
+      [
+       "I visited Paris.",
+       "So did I."
+      ],
+      [
+       "I don't like snow.",
+       "Neither do I."
+      ],
+      [
+       "I can't cook.",
+       "Neither can I."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Soft disagreement: I'm not sure. Or I don't think so. Or I don't really agree. Or Maybe, but…",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Soft disagreement: I'm not sure. / I don't think so. / I don't really agree. / Maybe, but…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Very polite: I see what you mean, but… or That's a good point, but… or I understand, but I think…",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "Very polite: I see what you mean, but… / That's a good point, but… / I understand, but I think…"
+    }
+   ],
+   "ecran": {
+    "titre": "Disagreeing politely",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "After you agree or disagree, give a short reason with because: I agree because it's cheaper. I don't think so, because it's too far.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "To ask for someone's opinion: What do you think? Or Do you agree? Or What about you?",
+     "pose": "explique",
+     "duree": 7.3,
+     "ecrit": "To ask for someone's opinion: What do you think? / Do you agree? / What about you?"
+    }
+   ],
+   "ecran": {
+    "titre": "Giving a reason",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“This film is great.” “I agree, it's fantastic.”",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Simple agreement.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "“This film is great.” “I agree, it's fantastic.”",
+    "note": "Simple agreement."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I'm tired.” “Me too.”",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Positive sentence: me too.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "“I'm tired.” “Me too.”",
+    "note": "Positive sentence: me too."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I can't swim.” “Me neither.”",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative sentence: me neither.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "“I can't swim.” “Me neither.”",
+    "note": "Negative sentence: me neither."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I work on Saturdays.” “So do I.”",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Present simple: do.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "“I work on Saturdays.” “So do I.”",
+    "note": "Present simple: do."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“I wasn't at home.” “Neither was I.”",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past of to be: was.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "“I wasn't at home.” “Neither was I.”",
+    "note": "Past of to be: was."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“English is easy.” “I'm not sure. The grammar is easy, but the pronunciation is difficult.”",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Soft disagreement plus reason.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Soft disagreement + reason."
+    }
+   ],
+   "ecran": {
+    "phrase": "“English is easy.” “I'm not sure. The grammar is easy, but the pronunciation is difficult.”",
+    "note": "Soft disagreement + reason."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Agree: stress on the second syllable: a-GREE.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "agree /əˈɡriː/: stress on the second syllable: a-GREE."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A-GREE.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "agree /əˈɡriː/: stress on the second syllable: a-GREE."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Neither: ⟦ˈnaɪðə⟧ (more common in British English) or ⟦ˈniːðə⟧ (more common in American English). Both are correct.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "neither: /ˈnaɪðə/ (more common in British English) or /ˈniːðə/ (more common in American English). Both are correct."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "neither: /ˈnaɪðə/ (more common in British English) or /ˈniːðə/ (more common in American English). Both are correct."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In So do I, the stress is on I: so do I. In Neither can I, also on I.",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: So do I.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In So do I, the stress is on I: so do I. In Neither can I, also on I."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I don't think so: stress on think and a falling voice at the end for a clear opinion.",
+     "pose": "ecoute",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Stress on think.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "I don't think so: stress on think and a falling voice at the end for a clear opinion."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Agree. I agree with you completely.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "agree. I agree with you completely."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree means have the same opinion.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "agree means have the same opinion."
+    }
+   ],
+   "ecran": {
+    "mot": "agree",
+    "exemple": "I agree with you completely.",
+    "sens": "have the same opinion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Disagree. My sister and I often disagree about music.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "disagree. My sister and I often disagree about music."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disagree means have a different opinion.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "disagree means have a different opinion."
+    }
+   ],
+   "ecran": {
+    "mot": "disagree",
+    "exemple": "My sister and I often disagree about music.",
+    "sens": "have a different opinion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Opinion. What's your opinion about the new park?",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "opinion. What's your opinion about the new park?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Opinion means what you think about something.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "opinion means what you think about something."
+    }
+   ],
+   "ecran": {
+    "mot": "opinion",
+    "exemple": "What's your opinion about the new park?",
+    "sens": "what you think about something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Right. You're right. It's too late now.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "right. You're right. It's too late now."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Right means correct.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "right means correct."
+    }
+   ],
+   "ecran": {
+    "mot": "right",
+    "exemple": "You're right. It's too late now.",
+    "sens": "correct"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "True. That's true. The museum is closed on Mondays.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "true. That's true. The museum is closed on Mondays."
+    },
+    {
+     "qui": "marvette",
+     "dit": "True means correct, real.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "true means correct, real."
+    }
+   ],
+   "ecran": {
+    "mot": "true",
+    "exemple": "That's true. The museum is closed on Mondays.",
+    "sens": "correct, real"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Exactly. “We need more time.” “Exactly!”",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "exactly. “We need more time.” “Exactly!”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Exactly means used to say you agree completely.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "exactly means used to say you agree completely."
+    }
+   ],
+   "ecran": {
+    "mot": "exactly",
+    "exemple": "“We need more time.” “Exactly!”",
+    "sens": "used to say you agree completely"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Point. That's a good point.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "point. That's a good point."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Point means an idea in a discussion.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "point means an idea in a discussion."
+    }
+   ],
+   "ecran": {
+    "mot": "point",
+    "exemple": "That's a good point.",
+    "sens": "an idea in a discussion"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sure. I'm not sure that's a good idea.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "sure. I'm not sure that's a good idea."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Sure means certain.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "sure means certain."
+    }
+   ],
+   "ecran": {
+    "mot": "sure",
+    "exemple": "I'm not sure that's a good idea.",
+    "sens": "certain"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reason. Give me one reason to stay.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "reason. Give me one reason to stay."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reason means why something happens or is true.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "reason means why something happens or is true."
+    }
+   ],
+   "ecran": {
+    "mot": "reason",
+    "exemple": "Give me one reason to stay.",
+    "sens": "why something happens or is true"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither. “I'm not hungry.” “Neither am I.”",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "neither. “I'm not hungry.” “Neither am I.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither means also not.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "neither means also not."
+    }
+   ],
+   "ecran": {
+    "mot": "neither",
+    "exemple": "“I'm not hungry.” “Neither am I.”",
+    "sens": "also not"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am agree.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb: no am.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I am agree.",
+    "juste": "I agree.",
+    "pourquoi": "Agree is a verb: no am.",
+    "aide_fr": "Agree est un verbe : pas de am (calque de « je suis d'accord »)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“I don't like rain.” “Me too.”",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I don't like rain.” “Me neither.”.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After a negative sentence: me neither.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "“I don't like rain.” “Me too.”",
+    "juste": "“I don't like rain.” “Me neither.”",
+    "pourquoi": "After a negative sentence: me neither.",
+    "aide_fr": "Après une phrase négative : me neither."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“I'm tired.” “So do I.”",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I'm tired.” “So am I.”.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same auxiliary as the first sentence: am.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "“I'm tired.” “So do I.”",
+    "juste": "“I'm tired.” “So am I.”",
+    "pourquoi": "Same auxiliary as the first sentence: am.",
+    "aide_fr": "Même auxiliaire que la première phrase : am."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "“I can't swim.” “Neither can't I.”",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: “I can't swim.” “Neither can I.”.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive verb after neither.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "“I can't swim.” “Neither can't I.”",
+    "juste": "“I can't swim.” “Neither can I.”",
+    "pourquoi": "Positive verb after neither.",
+    "aide_fr": "Verbe affirmatif après neither."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I agree you.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree with you.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree with plus person.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "agree with + person."
+    }
+   ],
+   "ecran": {
+    "faux": "I agree you.",
+    "juste": "I agree with you.",
+    "pourquoi": "agree with + person.",
+    "aide_fr": "agree with + personne."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a café in Montreal. Two friends, Nadia and Daniel, plan a weekend trip.",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Nadia",
+     "dit": "I think we should go to Quebec City by train.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Giving an opinion."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I agree. The train is comfortable.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Agreeing."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "And I don't like driving in the snow.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Negative sentence."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Neither do I! But the train is expensive.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Neither do I."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "I see what you mean, but the bus is very slow.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Polite disagreement."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "That's true. And I want to arrive early.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Agreeing."
+    },
+    {
+     "qui": "Nadia",
+     "dit": "So do I. What do you think about Saturday morning?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "So do I; asking for an opinion."
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Perfect. Let's book the tickets now.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Decision."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Nadia": "cliente-pied",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Nadia",
+     "dit": "I think we should go to Quebec City by train.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I agree. The train is comfortable.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Nadia",
+     "dit": "And I don't like driving in the snow.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Neither do I! But the train is expensive.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer to say that it's the same for you.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer to say that it's the same for you.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I love chocolate.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Me too”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I love chocolate.",
+    "reponse": "Me too.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer to say that it's the same for you.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't like spiders.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Me neither”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I don't like spiders.",
+    "reponse": "Me neither.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer to say that it's the same for you.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm hungry.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Me too”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I'm hungry.",
+    "reponse": "Me too.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Answer with So … I or Neither … I.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I live in Brussels.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “So do I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I live in Brussels.",
+    "reponse": "So do I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm not ready.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither am I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I'm not ready.",
+    "reponse": "Neither am I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Answer with So … I or Neither … I.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I can speak French.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “So can I”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I can speak French.",
+    "reponse": "So can I.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Agree: I agree (with you), You're right, That's true, Exactly!",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Same as you: Me too (positive) or Me neither (negative).",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Same as you: Me too (positive) / Me neither (negative)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "So plus auxiliary plus I or Neither plus auxiliary plus I: So do I, So am I, Neither can I.",
+     "pose": "presente",
+     "duree": 8.6,
+     "ecrit": "So + auxiliary + I / Neither + auxiliary + I: So do I, So am I, Neither can I."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Disagree politely: I'm not sure, I don't think so, I see what you mean, but…",
+     "pose": "presente",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Agree: I agree (with you), You're right, That's true, Exactly!",
+     "Same as you: Me too (positive) / Me neither (negative).",
+     "So + auxiliary + I / Neither + auxiliary + I: So do I, So am I, Neither can I.",
+     "Disagree politely: I'm not sure, I don't think so, I see what you mean, but…"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-086/"
+}
