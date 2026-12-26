@@ -1,0 +1,1322 @@
+{
+ "id": "a1-022",
+ "niveau": "A1",
+ "numero": 22,
+ "titre": "Days, months and dates",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 618.0,
+ "personnages_secondaires": {
+  "Ngono": "infirmiere-pied",
+  "Paul": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In Yaoundé, Ngono and Paul are planning a birthday party.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I see her on monday.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Days, months and dates.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I see her on Monday.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Days, months and dates",
+    "niveau": "A1",
+    "numero": 22
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In English, days always start with a capital letter: Monday, Tuesday… In the UK the week starts on Monday; many American and Canadian calendars start on Sunday.",
+     "pose": "presente",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. On plus day or date (on Monday, on 5 May), in plus month or season or year (in May, in 2026), at the weekend.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "Look at the board. on + day / date (on Monday, on 5 May) · in + month / season / year (in May, in 2026) · at the weekend."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "on + day / date (on Monday, on 5 May) · in + month / season / year (in May, in 2026) · at the weekend",
+    "titre": "Days of the week",
+    "aide_fr": "Les jours de la semaine"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I start work on Monday. The gym is closed on Tuesdays. See you on Wednesday. We have a meeting every Thursday. Friday is my favourite day.",
+     "pose": "montre",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Day",
+     "Short form",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "Monday",
+      "Mon",
+      "I start work on Monday."
+     ],
+     [
+      "Tuesday",
+      "Tue",
+      "The gym is closed on Tuesdays."
+     ],
+     [
+      "Wednesday",
+      "Wed",
+      "See you on Wednesday."
+     ],
+     [
+      "Thursday",
+      "Thu",
+      "We have a meeting every Thursday."
+     ],
+     [
+      "Friday",
+      "Fri",
+      "Friday is my favourite day."
+     ],
+     [
+      "Saturday",
+      "Sat",
+      "I go to the market on Saturdays."
+     ],
+     [
+      "Sunday",
+      "Sun",
+      "On Sunday I relax."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Months also start with a capital letter. Use “in” before a month, a season or a year: “in May”, “in summer”, “in 2026”.",
+     "pose": "explique",
+     "duree": 9.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Seasons use small letters. British English says “autumn”; American and Canadian English say “fall”.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Seasons: spring, summer, autumn or fall, winter. In tropical countries people also talk about “the rainy season” and “the dry season”.",
+     "pose": "reflechi",
+     "duree": 9.0,
+     "ecrit": "Seasons: spring, summer, autumn / fall, winter. In tropical countries people also talk about “the rainy season” and “the dry season”."
+    }
+   ],
+   "ecran": {
+    "titre": "Months and seasons",
+    "tableau": {
+     "entetes": [
+      "Month",
+      "Short form",
+      "Month",
+      "Short form"
+     ],
+     "lignes": [
+      [
+       "January",
+       "Jan",
+       "July",
+       "Jul"
+      ],
+      [
+       "February",
+       "Feb",
+       "August",
+       "Aug"
+      ],
+      [
+       "March",
+       "Mar",
+       "September",
+       "Sep / Sept"
+      ],
+      [
+       "April",
+       "Apr",
+       "October",
+       "Oct"
+      ],
+      [
+       "May",
+       "May",
+       "November",
+       "Nov"
+      ],
+      [
+       "June",
+       "Jun",
+       "December",
+       "Dec"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For dates, English uses ordinal numbers: “the fourteenth”, not “the fourteen”. We often write them short: 1st, 2nd, 3rd, 4th…",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Most ordinals end in -th: fourth, sixth, tenth. Learn the irregular ones: first, second, third, fifth, eighth, ninth, twelfth, and the tens in -ieth: twentieth, thirtieth.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "titre": "Ordinal numbers for dates",
+    "tableau": {
+     "entetes": [
+      "Number",
+      "Short",
+      "In words"
+     ],
+     "lignes": [
+      [
+       "1",
+       "1st",
+       "first"
+      ],
+      [
+       "2",
+       "2nd",
+       "second"
+      ],
+      [
+       "3",
+       "3rd",
+       "third"
+      ],
+      [
+       "4",
+       "4th",
+       "fourth"
+      ],
+      [
+       "5",
+       "5th",
+       "fifth"
+      ],
+      [
+       "8",
+       "8th",
+       "eighth"
+      ],
+      [
+       "9",
+       "9th",
+       "ninth"
+      ],
+      [
+       "12",
+       "12th",
+       "twelfth"
+      ],
+      [
+       "20",
+       "20th",
+       "twentieth"
+      ],
+      [
+       "21",
+       "21st",
+       "twenty-first"
+      ],
+      [
+       "22",
+       "22nd",
+       "twenty-second"
+      ],
+      [
+       "23",
+       "23rd",
+       "twenty-third"
+      ],
+      [
+       "30",
+       "30th",
+       "thirtieth"
+      ],
+      [
+       "31",
+       "31st",
+       "thirty-first"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In British English, write the day and then the month: 14 November 2026 or 14/11/2026. Say: “the fourteenth of November” or “November the fourteenth”.",
+     "pose": "explique",
+     "duree": 10.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "In American English, the month comes first: November 14, 2026 or 11/14/2026. Say: “November fourteenth”. Careful: 03/04 is 3 April in the UK but March 4 in the USA. In an international email, write the month in letters.",
+     "pose": "explique",
+     "duree": 16.3
+    }
+   ],
+   "ecran": {
+    "titre": "Writing and saying a date",
+    "tableau": {
+     "entetes": [
+      "",
+      "British English",
+      "American English"
+     ],
+     "lignes": [
+      [
+       "Write",
+       "14 November 2026 · 14/11/2026",
+       "November 14, 2026 · 11/14/2026"
+      ],
+      [
+       "Say",
+       "the fourteenth of November",
+       "November fourteenth"
+      ],
+      [
+       "1 May",
+       "the first of May",
+       "May first"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“What day is it today?” asks for the day of the week: “It's Friday.” “What's the date today?” asks for the date: “It's the fourteenth of November.” Like the time, the answer starts with “It's”.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “on” before an exact date: “on the 25th of December”, “on my birthday”.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Asking the day and the date",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have an English class on Wednesday.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "One Wednesday: this week.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "I have an English class on Wednesday.",
+    "note": "One Wednesday: this week."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The market is open on Saturdays.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Every Saturday: a habit.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "The market is open on Saturdays.",
+    "note": "Every Saturday: a habit."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What do you do at the weekend?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "British English; American English says “on the weekend”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you do at the weekend?",
+    "note": "British English; American English says “on the weekend”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My birthday is in June.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "In plus month.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "in + month."
+    }
+   ],
+   "ecran": {
+    "phrase": "My birthday is in June.",
+    "note": "in + month."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It's very cold in Montreal in winter.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "In plus season.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "in + season."
+    }
+   ],
+   "ecran": {
+    "phrase": "It's very cold in Montreal in winter.",
+    "note": "in + season."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The leaves are red in autumn.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "American English: in the fall.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "The leaves are red in autumn.",
+    "note": "American English: in the fall."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Wednesday” is ⟦ˈwenzdeɪ⟧: don't say the first d (“wenz-day”).",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“Wednesday” is /ˈwenzdeɪ/: don't say the first d (“wenz-day”)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Wednesday. Wenz-day.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Wednesday” is /ˈwenzdeɪ/: don't say the first d (“wenz-day”)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't mix up “Tuesday” (with a “tyoo” sound) and “Thursday” (tongue between the teeth).",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "Don't mix up “Tuesday” /ˈtjuːzdeɪ/ (with a “tyoo” sound) and “Thursday” /ˈθɜːzdeɪ/ (tongue between the teeth)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Tuesday. Tyoo. Thursday.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Don't mix up “Tuesday” /ˈtjuːzdeɪ/ (with a “tyoo” sound) and “Thursday” /ˈθɜːzdeɪ/ (tongue between the teeth)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The -th of ordinals is a soft th sound: fourth, fifth, sixth. In “fifth” and “twelfth” you hear: push the air out and keep the th.",
+     "pose": "ecoute",
+     "duree": 10.3,
+     "ecrit": "The -th of ordinals is /θ/: fourth, fifth, sixth. In “fifth” and “twelfth” you hear /fθ/: push the air out and keep the th."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Fifth. Twelfth.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "The -th of ordinals is /θ/: fourth, fifth, sixth. In “fifth” and “twelfth” you hear /fθ/: push the air out and keep the th."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “the fourteenth of November”, “the” and “of” are weak: ⟦ðə ˌfɔːˈtiːnθ əv nəʊˈvembə⟧.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "In “the fourteenth of November”, “the” and “of” are weak: /ðə ˌfɔːˈtiːnθ əv nəʊˈvembə/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The fourteenth of November. The. Of.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “the fourteenth of November”, “the” and “of” are weak: /ðə ˌfɔːˈtiːnθ əv nəʊˈvembə/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weekday. The bank is open on weekdays.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "weekday. The bank is open on weekdays."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weekday means any day from Monday to Friday.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "weekday means any day from Monday to Friday."
+    }
+   ],
+   "ecran": {
+    "mot": "weekday",
+    "exemple": "The bank is open on weekdays.",
+    "sens": "any day from Monday to Friday"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Weekend. We go to the beach at the weekend.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "weekend. We go to the beach at the weekend."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Weekend means Saturday and Sunday.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "weekend means Saturday and Sunday."
+    }
+   ],
+   "ecran": {
+    "mot": "weekend",
+    "exemple": "We go to the beach at the weekend.",
+    "sens": "Saturday and Sunday"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Date. What's the date today?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "date. What's the date today?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Date means the number of the day and the month.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "date means the number of the day and the month."
+    }
+   ],
+   "ecran": {
+    "mot": "date",
+    "exemple": "What's the date today?",
+    "sens": "the number of the day and the month"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Birthday. Happy birthday!",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "birthday. Happy birthday!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Birthday means the day you were born, every year.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "birthday means the day you were born, every year."
+    }
+   ],
+   "ecran": {
+    "mot": "birthday",
+    "exemple": "Happy birthday!",
+    "sens": "the day you were born, every year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Calendar. Write it on the calendar.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "calendar. Write it on the calendar."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Calendar means a page or app that shows days and months.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "calendar means a page or app that shows days and months."
+    }
+   ],
+   "ecran": {
+    "mot": "calendar",
+    "exemple": "Write it on the calendar.",
+    "sens": "a page or app that shows days and months"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Month. There are twelve months in a year.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "month. There are twelve months in a year."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Month means one of the twelve parts of a year.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "month means one of the twelve parts of a year."
+    }
+   ],
+   "ecran": {
+    "mot": "month",
+    "exemple": "There are twelve months in a year.",
+    "sens": "one of the twelve parts of a year"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Year. See you next year!",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "year. See you next year!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Year means twelve months.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "year means twelve months."
+    }
+   ],
+   "ecran": {
+    "mot": "year",
+    "exemple": "See you next year!",
+    "sens": "twelve months"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Today. Today is Monday.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "today. Today is Monday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Today means this day.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "today means this day."
+    }
+   ],
+   "ecran": {
+    "mot": "today",
+    "exemple": "Today is Monday.",
+    "sens": "this day"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tomorrow. The exam is tomorrow.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "tomorrow. The exam is tomorrow."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tomorrow means the day after today.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tomorrow means the day after today."
+    }
+   ],
+   "ecran": {
+    "mot": "tomorrow",
+    "exemple": "The exam is tomorrow.",
+    "sens": "the day after today"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yesterday. I was in Liège yesterday.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "yesterday. I was in Liège yesterday."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Yesterday means the day before today.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "yesterday means the day before today."
+    }
+   ],
+   "ecran": {
+    "mot": "yesterday",
+    "exemple": "I was in Liège yesterday.",
+    "sens": "the day before today"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I see her on monday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I see her on Monday.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Days and months need a capital letter.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I see her on monday.",
+    "juste": "I see her on Monday.",
+    "pourquoi": "Days and months need a capital letter.",
+    "aide_fr": "Jours et mois prennent une majuscule en anglais."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "In Monday",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "in Monday"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: on Monday.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “on” before a day.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "in Monday",
+    "juste": "on Monday",
+    "pourquoi": "Use “on” before a day.",
+    "aide_fr": "Devant un jour : « on »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "On July",
+     "pose": "explique",
+     "duree": 0.9,
+     "ecrit": "on July"
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: in July.",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “in” before a month, a season or a year.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "faux": "on July",
+    "juste": "in July",
+    "pourquoi": "Use “in” before a month, a season or a year.",
+    "aide_fr": "Devant un mois, une saison ou une année : « in »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We are the 14th.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: It's the 14th.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For the date, say “It's…”, never “We are…”.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "We are the 14th.",
+    "juste": "It's the 14th.",
+    "pourquoi": "For the date, say “It's…”, never “We are…”.",
+    "aide_fr": "Pour la date, on dit « It's… », jamais « We are… »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "My birthday is the 2 May. (said “the two May”)",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: My birthday is on the 2nd of May. (said “the second of May”).",
+     "pose": "montre",
+     "duree": 6.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say dates with ordinal numbers.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "My birthday is the 2 May. (said “the two May”)",
+    "juste": "My birthday is on the 2nd of May. (said “the second of May”)",
+    "pourquoi": "Say dates with ordinal numbers.",
+    "aide_fr": "À l’oral, la date se dit avec un ordinal."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In Yaoundé, Ngono and Paul are planning a birthday party.",
+   "personnages": {
+    "Ngono": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ngono",
+     "dit": "When's your sister's birthday?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "“When's” = when is."
+    },
+    {
+     "qui": "Paul",
+     "dit": "It's on the twenty-second of December.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "on + date, said with an ordinal."
+    },
+    {
+     "qui": "Ngono",
+     "dit": "What day is that?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Which day of the week?"
+    },
+    {
+     "qui": "Paul",
+     "dit": "Let me check the calendar… It's a Tuesday.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "“a Tuesday” = one Tuesday."
+    },
+    {
+     "qui": "Ngono",
+     "dit": "A Tuesday? People work on Tuesdays. Let's have the party at the weekend.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "“on Tuesdays” = every Tuesday."
+    },
+    {
+     "qui": "Paul",
+     "dit": "Good idea. Saturday the nineteenth?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A short way to give a day and a date."
+    },
+    {
+     "qui": "Ngono",
+     "dit": "Perfect. And it's the rainy season, so let's book a room.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "Season in a tropical country."
+    },
+    {
+     "qui": "Paul",
+     "dit": "OK, so I need to call the restaurant tomorrow.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "No preposition before “tomorrow”."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Ngono": "infirmiere-pied",
+    "Paul": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ngono",
+     "dit": "When's your sister's birthday?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Paul",
+     "dit": "It's on the twenty-second of December.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    },
+    {
+     "qui": "Ngono",
+     "dit": "What day is that?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Paul",
+     "dit": "Let me check the calendar… It's a Tuesday.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with on, in or at.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with on, in or at.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I play football … Fridays.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “on”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I play football ___ Fridays.",
+    "reponse": "on",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with on, in or at.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Her birthday is … March.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “in”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Her birthday is ___ March.",
+    "reponse": "in",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with on, in or at.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "We relax … the weekend.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “at (US: on)”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "We relax ___ the weekend.",
+    "reponse": "at (US: on)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the ordinal number in words.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "1st",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “first”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "1st",
+    "reponse": "first",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "2nd",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “second”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "2nd",
+    "reponse": "second",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the ordinal number in words.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "3rd",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “third”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "3rd",
+    "reponse": "third",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Days and months: capital letter (Monday, July); seasons: small letter (summer, autumn or fall).",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Days and months: capital letter (Monday, July); seasons: small letter (summer, autumn / fall)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "On Monday, on Mondays, on 5 May, in July, in summer, in 2026, at the weekend (US: on the weekend).",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "on Monday, on Mondays, on 5 May · in July, in summer, in 2026 · at the weekend (US: on the weekend)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Say dates with ordinals: the fourteenth of November (UK), November fourteenth (US).",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "UK: day or month; USA: month or day. If in doubt, write the month in letters.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "UK: day / month; USA: month / day. If in doubt, write the month in letters."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Days and months: capital letter (Monday, July); seasons: small letter (summer, autumn / fall).",
+     "on Monday, on Mondays, on 5 May · in July, in summer, in 2026 · at the weekend (US: on the weekend).",
+     "Say dates with ordinals: the fourteenth of November (UK), November fourteenth (US).",
+     "UK: day / month; USA: month / day. If in doubt, write the month in letters."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-022/"
+}
