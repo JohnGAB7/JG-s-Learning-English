@@ -1,0 +1,1193 @@
+{
+ "id": "a1-032",
+ "niveau": "A1",
+ "numero": 32,
+ "titre": "The imperative (instructions)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 592.0,
+ "personnages_secondaires": {
+  "Grandma": "voisine-ainee-pied",
+  "Laurelle": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "On a video call from Douala, Laurelle's grandmother teaches her to make fried plantain. Laurelle is in Paris.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "To open the door, please.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The imperative (instructions).",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Open the door, please.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "The imperative (instructions)",
+    "niveau": "A1",
+    "numero": 32
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The positive imperative is just the base verb, with no subject: “Open the window.” The form is the same for one person or many people.",
+     "pose": "presente",
+     "duree": 10.7
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Base verb (Open…), Don't plus verb (Don't open…), Be or Don't be plus adjective, Let's plus verb.",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "Look at the board. Base verb (Open…) · Don't + verb (Don't open…) · Be / Don't be + adjective · Let's + verb."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Base verb (Open…) · Don't + verb (Don't open…) · Be / Don't be + adjective · Let's + verb",
+    "titre": "The form",
+    "aide_fr": "La forme"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An instruction. Say not to do something. About behaviour. About behaviour. For you and me.",
+     "pose": "montre",
+     "duree": 6.4,
+     "ecrit": "an instruction. say not to do something. about behaviour. about behaviour. for you and me."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Form",
+     "Structure",
+     "Example",
+     "Use"
+    ],
+    "lignes": [
+     [
+      "Positive",
+      "verb",
+      "Sit down.",
+      "an instruction"
+     ],
+     [
+      "Negative",
+      "Don't + verb",
+      "Don't sit there.",
+      "say not to do something"
+     ],
+     [
+      "With an adjective",
+      "Be + adjective",
+      "Be quiet.",
+      "about behaviour"
+     ],
+     [
+      "Negative + adjective",
+      "Don't be + adjective",
+      "Don't be shy.",
+      "about behaviour"
+     ],
+     [
+      "Suggestion",
+      "Let's + verb",
+      "Let's go.",
+      "for you and me"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Instructions: recipes, exercise instructions, user guides. Order the steps with “first”, “then”, “next”, “finally”.",
+     "pose": "explique",
+     "duree": 6.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Directions: “Go straight on. Turn left at the bank.” (see lesson 37).",
+     "pose": "explique",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "Uses",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "An imperative alone can sound rude, especially with a stranger or your boss. Add “please” at the start or at the end: “Please wait here.” or “Wait here, please.”",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "An imperative alone can sound rude, especially with a stranger or your boss. Add “please” at the start or at the end: “Please wait here.” / “Wait here, please.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For a really polite request, English speakers often prefer a question: “Can you close the door?” (lesson 28), “Could you help me?” (lesson 57).",
+     "pose": "explique",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Being polite",
+    "tableau": {
+     "entetes": [
+      "Direct",
+      "More polite",
+      "Very polite"
+     ],
+     "lignes": [
+      [
+       "Close the door.",
+       "Close the door, please.",
+       "Could you close the door, please?"
+      ],
+      [
+       "Wait here.",
+       "Please wait here.",
+       "Could you wait here, please?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“Let's” ( means let us) plus base verb suggests doing something together: “Let's go to the beach!”.",
+     "pose": "explique",
+     "duree": 6.9,
+     "ecrit": "“Let's” (= let us) + base verb suggests doing something together: “Let's go to the beach!”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: “Let's not…”: “Let's not take the car.” To answer: “Yes, let's!”, “Good idea!”, “OK.” or “Sorry, I can't.”",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "Let's: making a suggestion",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "On signs, you see the imperative (“Keep left”, “Push”, “Pull”, “Mind the gap”) and also “No plus -ing” for things that are not allowed: “No smoking”, “No parking”.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "On signs, you see the imperative (“Keep left”, “Push”, “Pull”, “Mind the gap”) and also “No + -ing” for things that are not allowed: “No smoking”, “No parking”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careful: “No smoking” is a sign. In a sentence, say “Don't smoke here”, never “Don't smoking”.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "Signs and written instructions",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Close the door, please.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Positive plus please.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "Positive + please."
+    }
+   ],
+   "ecran": {
+    "phrase": "Close the door, please.",
+    "note": "Positive + please."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't forget your keys!",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Negative.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't forget your keys!",
+    "note": "Negative."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "First, cut the onions. Then add the tomatoes.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "A recipe.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "First, cut the onions. Then add the tomatoes.",
+    "note": "A recipe."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Watch out! The floor is wet.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "A warning.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Watch out! The floor is wet.",
+    "note": "A warning."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Come in and sit down. Help yourself to some juice.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "A welcome.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "Come in and sit down. Help yourself to some juice.",
+    "note": "A welcome."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Don't worry, it's not a problem.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Advice.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Don't worry, it's not a problem.",
+    "note": "Advice."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "An order goes down at the end: “Sit DOWN. ↘” A warm invitation goes up a little and is longer: “Come IN!”.",
+     "pose": "ecoute",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Sit DOWN. ↘. Come IN!",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "Your turn. Repeat after me: Sit DOWN. ↘. Come IN!.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "An order goes down at the end: “Sit DOWN. ↘” A warm invitation goes up a little and is longer: “Come IN!”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Don't” is ⟦dəʊnt⟧; in fast speech the t often disappears before a consonant: “Don't worry” sounds like ⟦dəʊn ˈwʌri⟧.",
+     "pose": "ecoute",
+     "duree": 7.7,
+     "ecrit": "“Don't” is /dəʊnt/; in fast speech the t often disappears before a consonant: “Don't worry” ≈ /dəʊn ˈwʌri/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Don't. Don't worry.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Don't” is /dəʊnt/; in fast speech the t often disappears before a consonant: “Don't worry” ≈ /dəʊn ˈwʌri/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Let's” is one syllable; “Let's go” means.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“Let's” /lets/ is one syllable; “Let's go” = /lets ˈɡəʊ/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Let's. Let's go.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Let's” /lets/ is one syllable; “Let's go” = /lets ˈɡəʊ/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Please” ends with a sound, not.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "“Please” /pliːz/ ends with a /z/ sound, not /s/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Please.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“Please” /pliːz/ ends with a /z/ sound, not /s/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Open. Open your books, please.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "open. Open your books, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Open means make something not closed.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "open means make something not closed."
+    }
+   ],
+   "ecran": {
+    "mot": "open",
+    "exemple": "Open your books, please.",
+    "sens": "make something not closed"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Close. Close the window, it's cold.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "close. Close the window, it's cold."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Close means make something not open.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "close means make something not open."
+    }
+   ],
+   "ecran": {
+    "mot": "close",
+    "exemple": "Close the window, it's cold.",
+    "sens": "make something not open"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Turn. Turn left at the lights.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "turn. Turn left at the lights."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Turn means change direction.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "turn means change direction."
+    }
+   ],
+   "ecran": {
+    "mot": "turn",
+    "exemple": "Turn left at the lights.",
+    "sens": "change direction"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Wait. Wait for me!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "wait. Wait for me!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wait means stay until someone comes or something happens.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "wait means stay until someone comes or something happens."
+    }
+   ],
+   "ecran": {
+    "mot": "wait",
+    "exemple": "Wait for me!",
+    "sens": "stay until someone comes or something happens"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Listen. Listen to the audio.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "listen. Listen to the audio."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Listen means pay attention to a sound.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "listen means pay attention to a sound."
+    }
+   ],
+   "ecran": {
+    "mot": "listen",
+    "exemple": "Listen to the audio.",
+    "sens": "pay attention to a sound"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Careful. Be careful on the stairs.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "careful. Be careful on the stairs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Careful means giving attention to avoid danger.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "careful means giving attention to avoid danger."
+    }
+   ],
+   "ecran": {
+    "mot": "careful",
+    "exemple": "Be careful on the stairs.",
+    "sens": "giving attention to avoid danger"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cut. Cut the bread, please.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cut. Cut the bread, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cut means make pieces with a knife.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cut means make pieces with a knife."
+    }
+   ],
+   "ecran": {
+    "mot": "cut",
+    "exemple": "Cut the bread, please.",
+    "sens": "make pieces with a knife"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Add. Add some salt.",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "add. Add some salt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Add means put something with something else.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "add means put something with something else."
+    }
+   ],
+   "ecran": {
+    "mot": "add",
+    "exemple": "Add some salt.",
+    "sens": "put something with something else"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Mix. Mix the flour and the eggs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "mix. Mix the flour and the eggs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Mix means put things together and turn them.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "mix means put things together and turn them."
+    }
+   ],
+   "ecran": {
+    "mot": "mix",
+    "exemple": "Mix the flour and the eggs.",
+    "sens": "put things together and turn them"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Worry. Don't worry!",
+     "pose": "explique",
+     "duree": 1.3,
+     "ecrit": "worry. Don't worry!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Worry means think about problems and feel nervous.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "worry means think about problems and feel nervous."
+    }
+   ],
+   "ecran": {
+    "mot": "worry",
+    "exemple": "Don't worry!",
+    "sens": "think about problems and feel nervous"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "To open the door, please.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Open the door, please.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The imperative is the base verb, with no “to”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "To open the door, please.",
+    "juste": "Open the door, please.",
+    "pourquoi": "The imperative is the base verb, with no “to”.",
+    "aide_fr": "L’impératif, c’est le verbe de base, sans « to »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "No touch!",
+     "pose": "explique",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't touch!",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: “Don't” plus verb.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Negative: “Don't” + verb."
+    }
+   ],
+   "ecran": {
+    "faux": "No touch!",
+    "juste": "Don't touch!",
+    "pourquoi": "Negative: “Don't” + verb.",
+    "aide_fr": "Négation : « Don't » + verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Not be late!",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't be late!",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With an adjective: “Don't be”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "Not be late!",
+    "juste": "Don't be late!",
+    "pourquoi": "With an adjective: “Don't be”.",
+    "aide_fr": "Avec un adjectif : « Don't be »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Don't to forget your passport.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Don't forget your passport.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No “to” after “Don't”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Don't to forget your passport.",
+    "juste": "Don't forget your passport.",
+    "pourquoi": "No “to” after “Don't”.",
+    "aide_fr": "Pas de « to » après « Don't »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Let's to go to the park.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Let's go to the park.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After “Let's”, use the base verb with no “to”.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "Let's to go to the park.",
+    "juste": "Let's go to the park.",
+    "pourquoi": "After “Let's”, use the base verb with no “to”.",
+    "aide_fr": "Après « Let's », verbe à la base sans « to »."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "On a video call from Douala, Laurelle's grandmother teaches her to make fried plantain. Laurelle is in Paris.",
+   "personnages": {
+    "Grandma": "voisine-ainee-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Grandma",
+     "dit": "OK, Laurelle. First, take two ripe plantains. Yellow and black, not green!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "ripe = ready to eat."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Got them. What next?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "“Got them” = I have them."
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Peel them and cut them into small pieces. Be careful with the knife!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Two instructions and a warning."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Done. Do I add salt now?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "“Done” = I finished."
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Yes, add a little salt. Then heat some oil in a pan.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "then = the next step."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "The oil is hot. Can I put the plantain in?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Asking permission."
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Yes, but don't put all the pieces in at the same time. And don't touch the oil!",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "Negative imperatives."
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Mmm, they smell delicious!",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "smell = have a smell."
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Turn them after three minutes. Finally, put them on some paper. Enjoy!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "finally = the last step."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Grandma": "voisine-ainee-pied",
+    "Laurelle": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Grandma",
+     "dit": "OK, Laurelle. First, take two ripe plantains. Yellow and black, not green!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Got them. What next?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Peel them and cut them into small pieces. Be careful with the knife!",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Laurelle",
+     "dit": "Done. Do I add salt now?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the negative imperative.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the negative imperative.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Open the window.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Don't open the window”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Open the window.",
+    "reponse": "Don't open the window.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the negative imperative.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be late.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Don't be late”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Be late.",
+    "reponse": "Don't be late.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the negative imperative.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sit here.",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Don't sit here”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Sit here.",
+    "reponse": "Don't sit here.",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with Be, Wash, Turn, Don't, Come or Do.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "… quiet! The baby is sleeping.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Be”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ quiet! The baby is sleeping.",
+    "reponse": "Be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… your hands before dinner.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Wash”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ your hands before dinner.",
+    "reponse": "Wash",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with Be, Wash, Turn, Don't, Come or Do.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… left at the bank.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Turn”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ left at the bank.",
+    "reponse": "Turn",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Imperative means base verb, no subject, no s: Open the door. The same for one or many people.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "Imperative = base verb, no subject, no s: Open the door. The same for one or many people."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: Don't plus verb (Don't touch!); with an adjective: Be careful! Don't be late!",
+     "pose": "presente",
+     "duree": 6.0,
+     "ecrit": "Negative: Don't + verb (Don't touch!); with an adjective: Be careful! Don't be late!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Add “please”; to be very polite, use a question: Could you?",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Add “please”; to be very polite, use a question: Could you…?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Let's plus verb to suggest (Let's go!); Let's not…; Let me… means I will do it.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Let's + verb to suggest (Let's go!); Let's not…; Let me… = I will do it."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Imperative = base verb, no subject, no s: Open the door. The same for one or many people.",
+     "Negative: Don't + verb (Don't touch!); with an adjective: Be careful! Don't be late!",
+     "Add “please”; to be very polite, use a question: Could you…?",
+     "Let's + verb to suggest (Let's go!); Let's not…; Let me… = I will do it."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-032/"
+}
