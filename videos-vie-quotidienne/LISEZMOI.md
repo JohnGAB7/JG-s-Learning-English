@@ -11,6 +11,6 @@ Six vidéos longues validées par JG pour publication (27/12, 01 h 29, 03 h 19 e
 | passe/ | The past in real life (26 min 46) | B1-137 |
 | say-it-your-way-passe/ | Say it your way: telling what happened (19 min 03) | B1-137 |
 
-Chaque dossier contient la vidéo (1920×1080, coupée en parts de 95 Mo : `cat <vidéo>.mp4.part* > <vidéo>.mp4`), les sous-titres anglais `-subtitles-en.srt`, les Shorts (`shorts/`, un par chapitre, 9:16, avec leurs sous-titres) et `youtube.md` (titre, description, chapitres). `SHA256SUMS` donne les sommes des fichiers entiers, à vérifier après recollage (`sha256sum -c SHA256SUMS`).
+Chaque dossier contient la vidéo (1920×1080, coupée en parts de 95 Mo : `cat <vidéo>.mp4.part* > <vidéo>.mp4`), les sous-titres anglais `-subtitles-en.srt`, les Shorts (`shorts/`, un par chapitre avec une scène, 9:16, avec leurs sous-titres ; pas de Short pour le bilan final ni pour l’ouverture et la fin des « Say it your way ») et `youtube.md` (titre, description, chapitres). `SHA256SUMS` donne les sommes des fichiers entiers, à vérifier après recollage (`sha256sum -c SHA256SUMS`).
 
 La ligne « Dernière leçon nécessaire » de chaque youtube.md donne la même condition. Branche à ne pas fusionner dans master.
