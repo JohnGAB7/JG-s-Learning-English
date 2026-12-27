@@ -1,0 +1,225 @@
+{
+ "id": "phrases-passe-06",
+ "serie": "English in Real Life",
+ "bloc": "phrases-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "Say it your way: telling what happened · A missed call",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 123.0,
+ "personnages_secondaires": {
+  "Ama": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 6. A missed call. Calling back.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 6 · A MISSED CALL"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Calling back",
+   "personnages": {
+    "apprenante": "",
+    "Ama": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Sorry I missed your call. I was driving.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "Ama",
+     "dit": "No problem! I just wanted to ask about Saturday.",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I saw your message, but I forgot to answer. Sorry!",
+     "pose": "gene",
+     "duree": 4.3
+    },
+    {
+     "qui": "Ama",
+     "dit": "Don't worry. It happens to everybody.",
+     "pose": "neutre",
+     "duree": 2.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Sorry I missed your call. I was in a meeting.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "I just wanted to say thank you.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I saw your message, but I forgot to reply.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "It happens to me all the time.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "Sorry I missed your call. I was ___.",
+       "Sorry I missed your call. I was in a meeting."
+      ],
+      [
+       "I just wanted to ___.",
+       "I just wanted to say thank you."
+      ],
+      [
+       "I saw your message, but I forgot to ___.",
+       "I saw your message, but I forgot to reply."
+      ],
+      [
+       "It happens to ___.",
+       "It happens to me all the time."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "apprenante": "",
+    "Ama": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Sorry I missed your call. I was driving.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.9
+    },
+    {
+     "qui": "Ama",
+     "dit": "No problem! I just wanted to ask about Saturday.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 5.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I saw your message, but I forgot to answer. Sorry!",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.8
+    },
+    {
+     "qui": "Ama",
+     "dit": "Don't worry. It happens to everybody.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Sorry I missed your call. I was ….",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: Sorry I missed your call. I was at the gym.",
+     "pose": "pouce",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "question": "Sorry I missed your call. I was ___.",
+    "reponse": "at the gym",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I just wanted to ….",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I just wanted to check you were okay.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "I just wanted to ___.",
+    "reponse": "check you were okay",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}
