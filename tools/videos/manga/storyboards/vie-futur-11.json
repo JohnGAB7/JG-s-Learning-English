@@ -1,0 +1,235 @@
+{
+ "id": "vie-futur-11",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Studies and career",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 105.0,
+ "personnages_secondaires": {
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 11. Studies and career. Career advice.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 11 · STUDIES AND CAREER"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Career advice",
+   "personnages": {
+    "apprenante": "",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Omar",
+     "dit": "Where do you see yourself in five years?",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "In five years, I'll be working abroad, I hope.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "Omar",
+     "dit": "And your English course?",
+     "pose": "neutre",
+     "duree": 1.7
+    },
+    {
+     "qui": "apprenante",
+     "dit": "By June, I'll have finished it. Then I'm going to take the exam.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "Omar",
+     "dit": "Impressive! You'll have improved a lot by then.",
+     "pose": "neutre",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll be working abroad. Future continuous: situation then.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "By June, I'll have finished it. Future perfect: done before a date.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm going to take the exam. Plan.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll be working abroad.",
+       "future continuous: situation then"
+      ],
+      [
+       "By June, I'll have finished it.",
+       "future perfect: done before a date"
+      ],
+      [
+       "I'm going to take the exam.",
+       "plan"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For an activity in progress at a future time: in five years, I'll be working abroad.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "For something finished before a deadline, use will have plus the past participle: by June, I'll have finished the course.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "will be + -ing: In 2030, I'll be living abroad. · will have + past participle: By June, I'll have finished.",
+    "titre": "Further into the future",
+    "aide_fr": "By + date = d'ici à ; will have + participe passé."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "By June, I will finish.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: By June, I'll have finished.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With by and a deadline, use will have plus past participle.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "With by and a deadline, use will have + past participle."
+    }
+   ],
+   "ecran": {
+    "faux": "By June, I will finish.",
+    "juste": "By June, I'll have finished.",
+    "pourquoi": "With by and a deadline, use will have + past participle.",
+    "aide_fr": "By + date limite : future perfect."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "By ten o'clock, we … (finish) dinner.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will have finished”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "By ten o'clock, we ___ (finish) dinner.",
+    "reponse": "will have finished",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Next year, she … (study) in Toronto.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will be studying”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "Next year, she ___ (study) in Toronto.",
+    "reponse": "will be studying",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

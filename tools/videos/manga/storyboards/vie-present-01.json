@@ -1,0 +1,316 @@
+{
+ "id": "vie-present-01",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Morning routine",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 152.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 1. Morning routine. Kitchen, 7 a.m.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 1 · MORNING ROUTINE"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Kitchen, 7 a.m.",
+   "personnages": {
+    "apprenante": "",
+    "john": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "You look tired. What time do you usually get up?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I usually get up at six. My alarm rings at six, and I always switch it off twice!",
+     "pose": "rire",
+     "duree": 7.7
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Does your sister get up early too?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "No, she doesn't. She works at night, so she sleeps until noon.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "And what are you doing now?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'm making coffee. Do you want some?",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "What time do you usually get up? Habit: do plus base verb.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "What time do you usually get up? Habit: do + base verb."
+    },
+    {
+     "qui": "john",
+     "dit": "My alarm rings at six. Habit: an s with he, she, it.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "My alarm rings at six. Habit: -s with he, she, it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I always switch it off. Always before the verb.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "She doesn't work during the day. Doesn't plus base verb, without an s.",
+     "pose": "explique",
+     "duree": 5.1,
+     "ecrit": "She doesn't work during the day. Doesn't + base verb, without -s."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm making coffee. Happening now.",
+     "pose": "explique",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "What time do you usually get up?",
+       "habit: do + base verb"
+      ],
+      [
+       "My alarm rings at six.",
+       "habit: -s with he, she, it"
+      ],
+      [
+       "I always switch it off.",
+       "always before the verb"
+      ],
+      [
+       "She doesn't work during the day.",
+       "doesn't + base verb, without -s"
+      ],
+      [
+       "I'm making coffee.",
+       "happening now"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For habits, use the present simple. With he, she and it, add an s: she works, he watches, she studies.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Frequency words go before the verb: I always get up early. But after the verb be: I'm always late.",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "he / she / it + s: she works. do / does + base verb. I always get up early.",
+    "titre": "Habits: present simple",
+    "aide_fr": "he, she, it : -s. Always, usually, never : avant le verbe."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He get up at six.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He gets up at six.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With he, she and it, the verb takes an s.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "With he, she and it, the verb takes -s."
+    }
+   ],
+   "ecran": {
+    "faux": "He get up at six.",
+    "juste": "He gets up at six.",
+    "pourquoi": "With he, she and it, the verb takes -s.",
+    "aide_fr": "Avec he, she, it, le verbe prend un -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I go always to work by bus.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I always go to work by bus.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Always, usually and never go before the main verb.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I go always to work by bus.",
+    "juste": "I always go to work by bus.",
+    "pourquoi": "Always, usually and never go before the main verb.",
+    "aide_fr": "Always, usually, never se placent avant le verbe."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right form.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the right form.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "My brother … (wash) the dishes every evening.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “washes”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My brother ___ (wash) the dishes every evening.",
+    "reponse": "washes",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… your mother … (drink) coffee in the morning?",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Does … drink”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ your mother ___ (drink) coffee in the morning?",
+    "reponse": "Does … drink",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the right form.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shh! The baby … (sleep).",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is sleeping”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Shh! The baby ___ (sleep).",
+    "reponse": "is sleeping",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

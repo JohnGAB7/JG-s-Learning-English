@@ -1,0 +1,262 @@
+{
+ "id": "phrases-futur-04",
+ "serie": "English in Real Life",
+ "bloc": "phrases-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "Say it your way: plans and the future · Promises",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 137.0,
+ "personnages_secondaires": {
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 4. Promises. Borrowing money.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 4 · PROMISES"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Borrowing money",
+   "personnages": {
+    "john": "",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Could you lend me twenty euros? I'll pay you back on Friday.",
+     "pose": "gene",
+     "duree": 5.1
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Sure, no problem.",
+     "pose": "neutre",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Thanks. I won't forget, I promise.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I know you won't. And don't forget my party!",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be there at eight. I'll bring some drinks.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'll pay you back next week.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "I won't be late, I promise.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be there at seven.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll bring a cake.",
+     "pose": "explique",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "I'll pay you back on ___.",
+       "I'll pay you back next week."
+      ],
+      [
+       "I won't forget, I promise.",
+       "I won't be late, I promise."
+      ],
+      [
+       "I'll be there at ___.",
+       "I'll be there at seven."
+      ],
+      [
+       "I'll bring ___.",
+       "I'll bring a cake."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "john": "",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Could you lend me twenty euros? I'll pay you back on Friday.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.6
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Sure, no problem.",
+     "pose": "neutre",
+     "duree": 1.3,
+     "pause": 2.8
+    },
+    {
+     "qui": "john",
+     "dit": "Thanks. I won't forget, I promise.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I know you won't. And don't forget my party!",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 5.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be there at eight. I'll bring some drinks.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 5.4
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I won't …, I promise.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I won't be late, I promise.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I won't ___, I promise.",
+    "reponse": "be late",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'll be there at ….",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'll be there at half past six.",
+     "pose": "pouce",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "question": "I'll be there at ___.",
+    "reponse": "half past six",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'll bring ….",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'll bring some fruit.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I'll bring ___.",
+    "reponse": "some fruit",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}

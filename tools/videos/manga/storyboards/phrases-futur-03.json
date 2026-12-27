@@ -1,0 +1,276 @@
+{
+ "id": "phrases-futur-03",
+ "serie": "English in Real Life",
+ "bloc": "phrases-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "Say it your way: plans and the future · Making an appointment",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 150.0,
+ "personnages_secondaires": {
+  "Receptionist": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 3. Making an appointment. Calling the dentist.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 3 · MAKING AN APPOINTMENT"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Calling the dentist",
+   "personnages": {
+    "apprenante": "",
+    "Receptionist": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Receptionist",
+     "dit": "Good morning, how can I help?",
+     "pose": "neutre",
+     "duree": 2.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'd like to make an appointment, please. Are you free on Thursday?",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "We have a slot at ten thirty.",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Sorry, I'm working until noon. Is the afternoon possible?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Three fifteen?",
+     "pose": "neutre",
+     "duree": 0.9
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Perfect. See you on Thursday at three fifteen.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'd like to make an appointment for next week.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Are you free on Monday morning?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Sorry, I'm in a meeting until two.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "See you on Friday at nine.",
+     "pose": "explique",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "I'd like to make an appointment.",
+       "I'd like to make an appointment for next week."
+      ],
+      [
+       "Are you free on ___?",
+       "Are you free on Monday morning?"
+      ],
+      [
+       "Sorry, I'm ___ until ___.",
+       "Sorry, I'm in a meeting until two."
+      ],
+      [
+       "See you on ___ at ___.",
+       "See you on Friday at nine."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "apprenante": "",
+    "Receptionist": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Good morning, how can I help?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'd like to make an appointment, please. Are you free on Thursday?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.6
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "We have a slot at ten thirty.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.5
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Sorry, I'm working until noon. Is the afternoon possible?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 5.4
+    },
+    {
+     "qui": "Receptionist",
+     "dit": "Three fifteen?",
+     "pose": "neutre",
+     "duree": 0.9,
+     "pause": 2.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Perfect. See you on Thursday at three fifteen.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Are you free on?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "ecrit": "Are you free on …?",
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: Are you free on Wednesday?",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "Are you free on ___?",
+    "reponse": "Wednesday",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sorry, I'm … until ….",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: Sorry, I'm at work until six.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "Sorry, I'm ___ until ___.",
+    "reponse": "at work … six",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "See you on … at ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: See you on Monday at ten.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "See you on ___ at ___.",
+    "reponse": "Monday … ten",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}

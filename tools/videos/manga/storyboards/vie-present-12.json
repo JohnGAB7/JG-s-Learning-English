@@ -1,0 +1,283 @@
+{
+ "id": "vie-present-12",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Plans and conditions",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 134.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 12. Plans and conditions. Planning a trip to Canada.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 12 · PLANS AND CONDITIONS"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Planning a trip to Canada",
+   "personnages": {
+    "john": "",
+    "apprenante": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When we arrive in Montreal, what do we do first?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "As soon as we land, I'll text the hotel. If it rains, we'll visit the museum.",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "apprenante",
+     "dit": "And if you heat maple water, it turns into syrup, right?",
+     "pose": "rire",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Exactly! We won't leave until we try some.",
+     "pose": "rire",
+     "duree": 3.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Great. I'll pack before I go to bed.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "When we arrive, …. Present after when (future idea).",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "As soon as we land, I'll text…. Present after as soon as.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "If it rains, we'll visit…. Present after if.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "If you heat it, it turns into syrup. General truth: if plus present, present.",
+     "pose": "explique",
+     "duree": 6.0,
+     "ecrit": "If you heat it, it turns into syrup. General truth: if + present, present."
+    },
+    {
+     "qui": "marvette",
+     "dit": "…until we try some. Present after until, before.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "When we arrive, …",
+       "present after when (future idea)"
+      ],
+      [
+       "As soon as we land, I'll text…",
+       "present after as soon as"
+      ],
+      [
+       "If it rains, we'll visit…",
+       "present after if"
+      ],
+      [
+       "If you heat it, it turns into syrup.",
+       "general truth: if + present, present"
+      ],
+      [
+       "…until we try some.",
+       "present after until, before"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "After when, if, as soon as, until, before and after, English uses the present, even for the future.",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "When I arrive, I'll call you. Never: when I will arrive. The future goes in the other part of the sentence.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "when / if / as soon as / until + present: When I arrive, I'll call you.",
+    "titre": "When, if, as soon as",
+    "aide_fr": "« Quand j'arriverai » = When I arrive."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I will arrive, I call you.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: When I arrive, I'll call you.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present after when; will in the main clause.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "When I will arrive, I call you.",
+    "juste": "When I arrive, I'll call you.",
+    "pourquoi": "Present after when; will in the main clause.",
+    "aide_fr": "Après when : présent ; le futur va dans l'autre partie."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'll wait until you will come.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll wait until you come.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present after until.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "faux": "I'll wait until you will come.",
+    "juste": "I'll wait until you come.",
+    "pourquoi": "Present after until.",
+    "aide_fr": "Après until : présent."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "As soon as she … (get) the results, she'll tell us.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “gets”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "As soon as she ___ (get) the results, she'll tell us.",
+    "reponse": "gets",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "If you … (mix) red and blue, you get purple.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “mix”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "If you ___ (mix) red and blue, you get purple.",
+    "reponse": "mix",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

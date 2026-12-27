@@ -1,0 +1,225 @@
+{
+ "id": "phrases-passe-05",
+ "serie": "English in Real Life",
+ "bloc": "phrases-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "Say it your way: telling what happened · Returning something",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 119.0,
+ "personnages_secondaires": {
+  "Thomas": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 5. Returning something. At the shop.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 5 · RETURNING SOMETHING"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the shop",
+   "personnages": {
+    "john": "",
+    "Thomas": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello. I bought this shirt here last week, but it's too small.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "Thomas",
+     "dit": "No problem. Did you keep the receipt?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Yes, here it is. I paid by card.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "Thomas",
+     "dit": "Perfect. Would you like a bigger size?",
+     "pose": "neutre",
+     "duree": 3.0
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "I bought this lamp here yesterday.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "It worked for a week, then it stopped.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I paid by cash.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Did you keep the box?",
+     "pose": "explique",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "I bought this ___ here ___.",
+       "I bought this lamp here yesterday."
+      ],
+      [
+       "It worked for ___, then it stopped.",
+       "It worked for a week, then it stopped."
+      ],
+      [
+       "I paid by ___.",
+       "I paid by cash."
+      ],
+      [
+       "Did you keep ___?",
+       "Did you keep the box?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "john": "",
+    "Thomas": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Hello. I bought this shirt here last week, but it's too small.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.6
+    },
+    {
+     "qui": "Thomas",
+     "dit": "No problem. Did you keep the receipt?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.5
+    },
+    {
+     "qui": "john",
+     "dit": "Yes, here it is. I paid by card.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.9
+    },
+    {
+     "qui": "Thomas",
+     "dit": "Perfect. Would you like a bigger size?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.5
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I bought this … here ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I bought this phone here two days ago.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "I bought this ___ here ___.",
+    "reponse": "phone … two days ago",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "It worked for …, then it stopped.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: It worked for a month, then it stopped.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "It worked for ___, then it stopped.",
+    "reponse": "a month",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}

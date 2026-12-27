@@ -145,6 +145,8 @@ POSES = {
     "apprenante": {"neutre": "explique", "presente": "explique", "ecoute": "reflechie", "reflechi": "reflechie", "gene": "inquiete"},
 }
 PREFIX = {"john": "john-", "marvette": "presentatrice-", "apprenante": "polyvalente-"}
+MIN_GAP = 760            # narrowest dialogue bubble between two characters (JG, 2026-12-25)
+BUBBLE_TEXT, SIDE_TEXT = 50, 40   # bubble text sizes (JG, 2026-12-25: "les bulles étaient généralement très petites"; before: 40 and 32)
 PLACEHOLDER = ["voisine-tresses-pied", "voisin-lunettes-pied", "voisine-ainee-pied", "voisin-chemise-jaune-pied"]
 
 
@@ -644,7 +646,7 @@ def draw_side(im, d, page, t, lt, li):
     panel(d, SIDE, C["mint"])
     line = page["lignes"][li]
     who = line["qui"]
-    bub = (SIDE[0] + 18, SIDE[1] + 18, SIDE[2] - 18, SIDE[1] + 250)    # largest bubble; the drawing stays below it
+    bub = (SIDE[0] + 18, SIDE[1] + 18, SIDE[2] - 18, SIDE[1] + 300)    # largest bubble; the drawing stays below it
     room = SIDE[3] - 8 - (bub[3] + 40)                       # the sprite lives below the bubble, never under it
     name = host_sprite(who, line.get("pose", "neutre")) if who in PREFIX else PLACEHOLDER[0]
     h = min(560 if who in PREFIX else 590, room)
@@ -664,10 +666,10 @@ def draw_side(im, d, page, t, lt, li):
         speed_lines(im, d, SIDE, (x + sp.width // 2, top + sp.height // 4), t)
     im.alpha_composite(sp, (x, top + bob))
     p = ease((t - lt[li][0]) / 0.25)
-    text = piece(line.get("ecrit", line["dit"]), t, lt[li])
-    bh = min(bub[3] - bub[1], bubble_height(text, bub[2] - bub[0], 32, "x"))
+    text = piece(line.get("ecrit", line["dit"]), t, lt[li], 56)
+    bh = min(bub[3] - bub[1], bubble_height(text, bub[2] - bub[0], SIDE_TEXT, "x"))
     bub = (bub[0], top - 34 - bh, bub[2], top - 34)                   # just above the head, short tail
-    bubble(d, bub, text, (x + sp.width // 2, top - 6), p, who=display_name(who), size=32)
+    bubble(d, bub, text, (x + sp.width // 2, top - 6), p, who=display_name(who), size=SIDE_TEXT)
 
 
 def draw_dialogue(im, d, page, t, lt, li, mapping):
@@ -686,6 +688,17 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     floor = 1000
     speaking = page["lignes"][li]["qui"]
     talking_now = lt[li][0] <= t <= lt[li][1]
+    if two and len(shown) == 2:
+        # JG, 2026-12-25: words came out of the bubble when two wide drawings (two hosts) left only a narrow gap.
+        # The pair is drawn smaller until the gap between them holds a readable bubble, whatever pose they take.
+        def widest(n: str, hh: int) -> int:
+            if n in PREFIX:
+                names = {host_sprite(n, l.get("pose", "neutre")) for l in page["lignes"] if l["qui"] == n} | {host_sprite(n, "neutre")}
+            else:
+                names = {cast.get(n) or mapping.get(n, PLACEHOLDER[shown.index(n) % len(PLACEHOLDER)])}
+            return max(sprite(x, hh).width for x in names)
+        while h > 520 and 1680 - widest(shown[0], h) - widest(shown[1], h) - 100 < MIN_GAP:
+            h -= 40
     pos, boxes = {}, {}
     for k, n in enumerate(shown):
         name = cast.get(n) or mapping.get(n, PLACEHOLDER[k % len(PLACEHOLDER)])
@@ -717,14 +730,14 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     cur = page["lignes"][li]
     sx, sy, sright = pos.get(cur["qui"], (960, 600, False))
     sb = boxes.get(cur["qui"], (sx - 100, sy - 60, sx + 100, floor))
-    text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 90)
+    text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 80)
     if two and len(shown) == 2:
         gx0 = boxes[shown[0]][2] + 50
         gx1 = boxes[shown[1]][0] - 50
-        bw = min(920, gx1 - gx0)
+        bw = min(1000, gx1 - gx0)
         bx0 = (gx0 + gx1 - bw) // 2
-        bh = bubble_height(text, bw, 40, "x")
-        by0 = max(190, sy - 50)
+        bh = bubble_height(text, bw, BUBBLE_TEXT, "x")
+        by0 = max(270 if page["type"] == "shadowing" else 190, sy - 50)
         bbox = (bx0, by0, bx0 + bw, by0 + bh)
         tail = (sx + 75, sy + 10) if not sright else (sx - 75, sy + 10)     # stops beside the face, never on it
         if cur["qui"] not in pos:                     # the voice of a host who is not in the scene: no tail
@@ -733,14 +746,15 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
         top = min(b[1] for b in boxes.values()) if boxes else 600
         bw = 960
         bx0 = max(80, min(sx - bw // 2, 1840 - bw))
-        bh = min(top - 50 - 190, bubble_height(text, bw, 40, "x"))
+        bh = min(top - 50 - 190, bubble_height(text, bw, BUBBLE_TEXT, "x"))
         bbox = (bx0, top - 50 - bh, bx0 + bw, top - 50)
         tail = (sx, sb[1] - 8) if cur["qui"] in pos else (bx0 + bw // 2, top - 52)
-    bubble(d, bbox, text, tail, ease((t - lt[li][0]) / 0.25), who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=40)
+    bubble(d, bbox, text, tail, ease((t - lt[li][0]) / 0.25), who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=BUBBLE_TEXT)
     if page["type"] == "shadowing" and cur.get("pause") and t > lt[li][1]:
         g = 6 * (1 + math.sin(t * 6))
-        d.rounded_rectangle((700 - g, 620 - g, 1220 + g, 710 + g), radius=50, fill=C["gold"], outline=C["ink"], width=4)
-        text_block(d, (700, 638), "Your turn: say it", "sans_b", 42, C["ink"], 520, align="center")
+        # at the top of the scene, never on the bubble the learner reads (JG, 2026-12-27)
+        d.rounded_rectangle((700 - g, 150 - g, 1220 + g, 240 + g), radius=50, fill=C["gold"], outline=C["ink"], width=4)
+        text_block(d, (700, 168), "Your turn: say it", "sans_b", 42, C["ink"], 520, align="center")
 
 
 def chrome(im, d, meta, g):
@@ -793,10 +807,10 @@ def draw_clip(page, t, lt, li, meta, g):
     d = ImageDraw.Draw(im)
     if page["lignes"] and lt[li][0] <= t <= lt[li][1] + 0.6:     # the voice over the clip, as a caption bubble
         cur = page["lignes"][li]
-        text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 90)
+        text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 80)
         bw = min(1300, max(520, int(font("sans", 40).getlength(text)) + 90))
-        bh = bubble_height(text, bw, 40, "x")
-        bubble(d, (960 - bw // 2, 990 - bh, 960 + bw // 2, 990), text, (960, 990), 1.0, who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=40)
+        bh = bubble_height(text, bw, BUBBLE_TEXT, "x")
+        bubble(d, (960 - bw // 2, 990 - bh, 960 + bw // 2, 990), text, (960, 990), 1.0, who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=BUBBLE_TEXT)
     chrome(im, d, meta, g)
     return im
 

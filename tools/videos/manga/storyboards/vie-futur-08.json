@@ -1,0 +1,203 @@
+{
+ "id": "vie-futur-08",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Sport",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 90.0,
+ "personnages_secondaires": {
+  "Bruno": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 8. Sport. Watching a match.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 8 · SPORT"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Watching a match",
+   "personnages": {
+    "john": "",
+    "Bruno": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Bruno",
+     "dit": "Who do you think will win tonight?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I think Lyon will win. They've got a better team.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Eighty-five minutes, and it's three nil for Lyon!",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Paris is going to lose, that's for sure.",
+     "pose": "rire",
+     "duree": 3.4
+    },
+    {
+     "qui": "Bruno",
+     "dit": "Next season, I'm going to buy a season ticket.",
+     "pose": "neutre",
+     "duree": 3.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I think Lyon will win. Opinion before the match.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Paris is going to lose. Evidence: 3-0 at 85 minutes.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm going to buy a season ticket. Plan.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I think Lyon will win.",
+       "opinion before the match"
+      ],
+      [
+       "Paris is going to lose.",
+       "evidence: 3-0 at 85 minutes"
+      ],
+      [
+       "I'm going to buy a season ticket.",
+       "plan"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Before the match, it's an opinion: I think Lyon will win.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "At eighty-five minutes, three nil, we can see it coming: Paris is going to lose.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Before the match: I think they'll win. · 3-0 at 85': They're going to win!",
+    "titre": "Opinion or evidence?",
+    "aide_fr": "Avant le match : will. Quand c'est presque sûr : going to."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Will or going to?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Will or going to?",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I hope our team … (win) the cup one day.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will win”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I hope our team ___ (win) the cup one day.",
+    "reponse": "will win",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Will or going to?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He's running so fast! He … (score)!",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “is going to score”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "He's running so fast! He ___ (score)!",
+    "reponse": "is going to score",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3
+ ]
+}

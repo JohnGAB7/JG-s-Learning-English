@@ -1,0 +1,257 @@
+{
+ "id": "vie-passe-07",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · Cooking disaster",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 116.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 7. Cooking disaster. A burnt dinner.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 7 · COOKING DISASTER"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A burnt dinner",
+   "personnages": {
+    "john": "",
+    "apprenante": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What's that smell? What did you do?",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I forgot the rice! I was answering an email and I didn't hear the timer.",
+     "pose": "gene",
+     "duree": 6.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Oh no. Did you add water?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I did, but I didn't add enough. Then I left it on high heat.",
+     "pose": "gene",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Never mind. We ordered pizza last time too!",
+     "pose": "rire",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "What did you do? Did plus do (two verbs!).",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "What did you do? Did + do (two verbs!)."
+    },
+    {
+     "qui": "john",
+     "dit": "I forgot the rice! Irregular: forget, so forgot.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I forgot the rice! Irregular: forget → forgot."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I was answering an email. In progress.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I didn't hear the timer. Didn't plus base verb.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "I didn't hear the timer. Didn't + base verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I left it on high heat. Irregular: leave, so left.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "I left it on high heat. Irregular: leave → left."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "What did you do?",
+       "did + do (two verbs!)"
+      ],
+      [
+       "I forgot the rice!",
+       "irregular: forget → forgot"
+      ],
+      [
+       "I was answering an email.",
+       "in progress"
+      ],
+      [
+       "I didn't hear the timer.",
+       "didn't + base verb"
+      ],
+      [
+       "I left it on high heat.",
+       "irregular: leave → left"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The most common verbs are irregular. In the kitchen: forget, forgot. Leave, left. Eat, ate. Drink, drank. Make, made.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "And with did: what did you do? Here, do is the main verb, so you need both: did and do.",
+     "pose": "explique",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "forget → forgot · leave → left · eat → ate · drink → drank · make → made",
+    "titre": "Irregular verbs of the kitchen",
+    "aide_fr": "Les verbes irréguliers les plus utiles s'apprennent par cœur."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What you did yesterday?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What did you do yesterday?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Question: did plus subject plus base verb.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "Question: did + subject + base verb."
+    }
+   ],
+   "ecran": {
+    "faux": "What you did yesterday?",
+    "juste": "What did you do yesterday?",
+    "pourquoi": "Question: did + subject + base verb.",
+    "aide_fr": "Question : did + sujet + base verbale."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the past simple.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the verb in the past simple.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "We … (eat) too much at dinner.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “ate”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We ___ (eat) too much at dinner.",
+    "reponse": "ate",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the verb in the past simple.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He … (make) a cake for her birthday.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “made”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "He ___ (make) a cake for her birthday.",
+    "reponse": "made",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "vie-passe-12",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · Then and now",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 124.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 12. Then and now. Back in the old neighbourhood.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 12 · THEN AND NOW"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Back in the old neighbourhood",
+   "personnages": {
+    "john": "",
+    "apprenante": ""
+   },
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you use to live here?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Yes, ten years ago. There used to be a cinema on this corner.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "And now it's a supermarket. Do you miss it?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A bit. But I'm used to the city now. I didn't like noise at first.",
+     "pose": "rire",
+     "duree": 6.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "And now you love it!",
+     "pose": "rire",
+     "duree": 2.1
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Did you use to live here? Question: did plus use to.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "Did you use to live here? Question: did + use to."
+    },
+    {
+     "qui": "john",
+     "dit": "There used to be a cinema. There used to be means autrefois il y avait.",
+     "pose": "explique",
+     "duree": 6.4,
+     "ecrit": "There used to be a cinema. There used to be = autrefois il y avait."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm used to the city now. Be used to means être habitué (present!).",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "I'm used to the city now. Be used to = être habitué (present!)."
+    },
+    {
+     "qui": "john",
+     "dit": "I didn't like noise at first. Finished: past simple.",
+     "pose": "explique",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "Did you use to live here?",
+       "question: did + use to"
+      ],
+      [
+       "There used to be a cinema.",
+       "there used to be = autrefois il y avait"
+      ],
+      [
+       "I'm used to the city now.",
+       "be used to = être habitué (present!)"
+      ],
+      [
+       "I didn't like noise at first.",
+       "finished: past simple"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Used to plus a verb is about the past: I used to live here. There used to be a cinema.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Be used to means être habitué, and it's followed by a noun or the i-n-g form: I'm used to the noise. I'm used to getting up early.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "Be used to means être habitué, and it's followed by a noun or -ing: I'm used to the noise. I'm used to getting up early."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I used to live here (autrefois). I'm used to the noise (je suis habitué).",
+    "titre": "Used to or be used to?",
+    "aide_fr": "Used to + verbe = autrefois ; be used to + nom / -ing = habitué."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was used to play football.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I used to play football.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Old habit: used to plus base verb, no be.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Old habit: used to + base verb, no be."
+    }
+   ],
+   "ecran": {
+    "faux": "I was used to play football.",
+    "juste": "I used to play football.",
+    "pourquoi": "Old habit: used to + base verb, no be.",
+    "aide_fr": "Autrefois : used to + base verbale."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Used to or be used to?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Used to or be used to?",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "There … be a bakery here.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “used to”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "There ___ be a bakery here.",
+    "reponse": "used to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Used to or be used to?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I've lived in Canada for years. I … the cold.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am used to”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I've lived in Canada for years. I ___ the cold.",
+    "reponse": "am used to",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

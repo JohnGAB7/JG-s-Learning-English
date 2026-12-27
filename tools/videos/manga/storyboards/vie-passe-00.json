@@ -1,0 +1,187 @@
+{
+ "id": "vie-passe-00",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 106.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I have seen Leo yesterday. He didn't went to work, there is two days.",
+     "pose": "inquiete",
+     "duree": 6.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Three mistakes in two short sentences, and all three are about the past.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "john",
+     "dit": "Today, we tell stories in English: our weekend, our childhood, our work, our travels, our little accidents.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "By the end, you will choose the right past every time, and tell your stories naturally.",
+     "pose": "pouce",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "The past in real life",
+    "niveau": "A1–B2",
+    "numero": 3
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Here's my week. I visited my parents on Sunday. I saw Leo two days ago. I was cooking when Kemi called.",
+     "pose": "montre",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "He used to live in Liège. When he arrived at the cinema, the film had started. And he's been to Canada twice.",
+     "pose": "presente",
+     "duree": 9.4
+    },
+    {
+     "qui": "john",
+     "dit": "Six sentences about the past, and five different forms. Let's see when to use each one.",
+     "pose": "reflechi",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "titre": "JOHN'S LAST WEEK",
+    "tableau": {
+     "entetes": [
+      "John says…",
+      "Which past?"
+     ],
+     "lignes": [
+      [
+       "I visited my parents on Sunday.",
+       "past simple: finished time"
+      ],
+      [
+       "I saw Leo two days ago.",
+       "irregular verb + ago"
+      ],
+      [
+       "I was cooking when Kemi called.",
+       "past continuous + past simple"
+      ],
+      [
+       "I used to live in Liège.",
+       "used to: old habit"
+      ],
+      [
+       "When I arrived, the film had started.",
+       "past perfect: earlier past"
+      ],
+      [
+       "I've been to Canada twice.",
+       "present perfect: no time given"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The past simple, I worked, I went, tells a finished action at a finished time: yesterday, last week, in 2019.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "The past continuous, I was working, shows an action in progress. And the past perfect, I had left, goes back to an even earlier past.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I went = finished. I was going = in progress. I had gone = before another past.",
+    "titre": "Map of the past",
+    "aide_fr": "Le passé composé français ≠ present perfect anglais."
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Be careful with French. J'ai vu looks like a present perfect, but with yesterday, last week or ago, English uses the past simple: I saw him yesterday.",
+     "pose": "montre",
+     "duree": 11.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Keep this map in mind. Now, let's tell the story of a whole week.",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "FIVE WAYS TO TALK ABOUT THE PAST",
+    "tableau": {
+     "entetes": [
+      "Use",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "finished action, time given",
+       "I called her yesterday."
+      ],
+      [
+       "in progress, interrupted",
+       "I was driving when it started."
+      ],
+      [
+       "old habit, not now",
+       "I used to smoke."
+      ],
+      [
+       "earlier past",
+       "The bus had left when I arrived."
+      ],
+      [
+       "experience, no time given",
+       "I've seen this film."
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "short": [
+  2
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "id": "vie-futur-10",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Feelings and hopes",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 105.0,
+ "personnages_secondaires": {
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 10. Feelings and hopes. Talking with a friend.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 10 · FEELINGS AND HOPES"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Talking with a friend",
+   "personnages": {
+    "john": "",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Daniel",
+     "dit": "Are you coming to my party on Saturday?",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'll probably come, but I'll definitely be late.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "Daniel",
+     "dit": "No problem. I hope you can stay for dinner.",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I hope so too. I probably won't stay very late, though.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I'm sure you'll love my new flat!",
+     "pose": "neutre",
+     "duree": 3.0
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll probably come. Probably after will.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I probably won't stay. Probably before won't.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "I hope you can stay. Hope plus present.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I hope you can stay. Hope + present."
+    },
+    {
+     "qui": "john",
+     "dit": "I'm sure you'll love it. I'm sure plus will.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "I'm sure you'll love it. I'm sure + will."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll probably come.",
+       "probably after will"
+      ],
+      [
+       "I probably won't stay.",
+       "probably before won't"
+      ],
+      [
+       "I hope you can stay.",
+       "hope + present"
+      ],
+      [
+       "I'm sure you'll love it.",
+       "I'm sure + will"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Probably and definitely go after will: I'll probably come. But before won't: I probably won't stay.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "After I hope, English often uses the present for the future: I hope it's sunny tomorrow.",
+     "pose": "explique",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll probably come. · I probably won't come. · I hope it's sunny tomorrow.",
+    "titre": "Probably, definitely, hope",
+    "aide_fr": "Probably : après will, mais avant won't."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I will come probably.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll probably come.",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Probably goes between will and the verb.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I will come probably.",
+    "juste": "I'll probably come.",
+    "pourquoi": "Probably goes between will and the verb.",
+    "aide_fr": "Probably se place entre will et le verbe."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the words in order.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Put the words in order.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "(definitely or I'll or be) … there.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "(definitely / I'll / be) … there.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “I'll definitely be”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "(definitely / I'll / be) ___ there.",
+    "reponse": "I'll definitely be",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Put the words in order.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "(won't or probably or she) … come.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "ecrit": "(won't / probably / she) … come.",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “She probably won't”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "(won't / probably / she) ___ come.",
+    "reponse": "She probably won't",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

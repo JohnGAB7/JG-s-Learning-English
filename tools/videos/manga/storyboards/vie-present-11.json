@@ -1,0 +1,203 @@
+{
+ "id": "vie-present-11",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Stories and news",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 103.0,
+ "personnages_secondaires": {
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 11. Stories and news. Telling a story.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 11 · STORIES AND NEWS"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Telling a story",
+   "personnages": {
+    "marvette": "",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Omar",
+     "dit": "Listen to this one. So, a man walks into a library and asks for a book about paranoia.",
+     "pose": "neutre",
+     "duree": 7.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "And what does the librarian say?",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "Omar",
+     "dit": "She whispers: it's right behind you!",
+     "pose": "neutre",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ha! Did you see the headline today? Prices rise again in Europe.",
+     "pose": "rire",
+     "duree": 5.1
+    },
+    {
+     "qui": "Omar",
+     "dit": "I know. And in the film I'm watching, the hero loses everything in the first scene.",
+     "pose": "neutre",
+     "duree": 6.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "A man walks into a library…. Jokes, lively stories.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Prices rise again. Newspaper headlines.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The hero loses everything. Summaries of films and books.",
+     "pose": "explique",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "A man walks into a library…",
+       "jokes, lively stories"
+      ],
+      [
+       "Prices rise again.",
+       "newspaper headlines"
+      ],
+      [
+       "The hero loses everything.",
+       "summaries of films and books"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "English often tells jokes and lively stories in the present simple. It makes the listener feel inside the story.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Headlines use it too, for recent news: Prices rise again. And so do summaries of films and books.",
+     "pose": "explique",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Jokes: a man walks into a bar… Headlines: Prices rise again. Films: the hero loses everything.",
+    "titre": "The present in stories",
+    "aide_fr": "Le présent rend un récit vivant."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Tell it in the present.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Tell it in the present.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "In the film, the hero … (find) a secret door.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “finds”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "In the film, the hero ___ (find) a secret door.",
+    "reponse": "finds",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Tell it in the present.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "So, this woman … (walk) into a shop and … (ask) for…",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “walks … asks”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "So, this woman ___ (walk) into a shop and ___ (ask) for…",
+    "reponse": "walks … asks",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3
+ ]
+}

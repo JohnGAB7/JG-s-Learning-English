@@ -1,0 +1,262 @@
+{
+ "id": "vie-passe-10",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · Feelings",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 106.0,
+ "personnages_secondaires": {
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 10. Feelings. Talking about a hard day.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 10 · FEELINGS"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Talking about a hard day",
+   "personnages": {
+    "john": "",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Omar",
+     "dit": "You look happy! Yesterday you were so stressed.",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I was! I had an exam and I was really nervous.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "Omar",
+     "dit": "How did it go?",
+     "pose": "neutre",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "It went well. I felt relieved when I finished.",
+     "pose": "rire",
+     "duree": 3.9
+    },
+    {
+     "qui": "Omar",
+     "dit": "Were you surprised?",
+     "pose": "neutre",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "A little. I didn't expect such easy questions.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "You were so stressed. Be: were with you, we, they.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "I was really nervous. Be: was with I, he, she, it.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "How did it go? Did plus go.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "How did it go? Did + go."
+    },
+    {
+     "qui": "john",
+     "dit": "I felt relieved. Irregular: feel, so felt.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "I felt relieved. Irregular: feel → felt."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Were you surprised? Question with be: no did.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "You were so stressed.",
+       "be: were with you, we, they"
+      ],
+      [
+       "I was really nervous.",
+       "be: was with I, he, she, it"
+      ],
+      [
+       "How did it go?",
+       "did + go"
+      ],
+      [
+       "I felt relieved.",
+       "irregular: feel → felt"
+      ],
+      [
+       "Were you surprised?",
+       "question with be: no did"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The verb be has two past forms: was for I, he, she and it; were for you, we and they.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "With be, no did: were you surprised? I wasn't nervous. Not: did you be.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I / he / she / it was · you / we / they were · Were you tired? (no did with be)",
+    "titre": "Was / were",
+    "aide_fr": "Avec be : pas de did. Were you…? / I wasn't…"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Did you be tired?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Were you tired?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With be, no did.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "Did you be tired?",
+    "juste": "Were you tired?",
+    "pourquoi": "With be, no did.",
+    "aide_fr": "Avec be : pas de did."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Was or were?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Was or were?",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "We … very happy with the result.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “were”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "We ___ very happy with the result.",
+    "reponse": "were",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Was or were?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… she at the party?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Was”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ she at the party?",
+    "reponse": "Was",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

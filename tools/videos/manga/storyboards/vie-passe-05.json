@@ -1,0 +1,254 @@
+{
+ "id": "vie-passe-05",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · A travel story",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 124.0,
+ "personnages_secondaires": {
+  "Bruno": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 5. A travel story. Telling a travel story.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 5 · A TRAVEL STORY"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Telling a travel story",
+   "personnages": {
+    "john": "",
+    "Bruno": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Bruno",
+     "dit": "So, how was Montreal?",
+     "pose": "neutre",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Amazing, but the first day was crazy. I was waiting for my bag when the alarm went off.",
+     "pose": "explique",
+     "duree": 7.7
+    },
+    {
+     "qui": "Bruno",
+     "dit": "No way! What were you doing when it happened?",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I was talking to my mother on the phone. Everybody ran outside.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "Bruno",
+     "dit": "And then?",
+     "pose": "neutre",
+     "duree": 0.9
+    },
+    {
+     "qui": "john",
+     "dit": "While we were standing in the snow, a man offered us hot chocolate!",
+     "pose": "rire",
+     "duree": 5.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I was waiting when the alarm went off. Long action plus short action.",
+     "pose": "explique",
+     "duree": 5.6,
+     "ecrit": "I was waiting when the alarm went off. Long action + short action."
+    },
+    {
+     "qui": "john",
+     "dit": "What were you doing? Action in progress at that moment.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Everybody ran outside. Short, finished action.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "While we were standing in the snow…. While plus past continuous.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "While we were standing in the snow…. While + past continuous."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I was waiting when the alarm went off.",
+       "long action + short action"
+      ],
+      [
+       "What were you doing?",
+       "action in progress at that moment"
+      ],
+      [
+       "Everybody ran outside.",
+       "short, finished action"
+      ],
+      [
+       "While we were standing in the snow…",
+       "while + past continuous"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The past continuous, was or were plus the i-n-g form, shows an action in progress: I was waiting for my bag.",
+     "pose": "presente",
+     "duree": 8.1,
+     "ecrit": "The past continuous, was or were plus -ing, shows an action in progress: I was waiting for my bag."
+    },
+    {
+     "qui": "john",
+     "dit": "Then a short action interrupts it, in the past simple: when the alarm went off. While goes with the long action: while we were standing in the snow.",
+     "pose": "explique",
+     "duree": 12.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "was / were + -ing = in progress. I was sleeping when the phone rang.",
+    "titre": "Past continuous",
+    "aide_fr": "L'imparfait (action en cours) = past continuous."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I was sleep when you called.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was sleeping when you called.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Past continuous: was plus the i-n-g form.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "Past continuous: was + -ing."
+    }
+   ],
+   "ecran": {
+    "faux": "I was sleep when you called.",
+    "juste": "I was sleeping when you called.",
+    "pourquoi": "Past continuous: was + -ing.",
+    "aide_fr": "Was / were + verbe en -ing."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Past simple or past continuous?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Past simple or past continuous?",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I … (walk) home when it started to rain.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was walking”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (walk) home when it started to rain.",
+    "reponse": "was walking",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Past simple or past continuous?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "While she was reading, the lights … (go) out.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “went”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "While she was reading, the lights ___ (go) out.",
+    "reponse": "went",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

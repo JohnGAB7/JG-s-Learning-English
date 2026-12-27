@@ -1,0 +1,318 @@
+{
+ "id": "vie-present-02",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Family",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 154.0,
+ "personnages_secondaires": {
+  "Grandma": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 2. Family. Sunday lunch at Grandma's.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 2 · FAMILY"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Sunday lunch at Grandma's",
+   "personnages": {
+    "apprenante": "",
+    "Grandma": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Grandma",
+     "dit": "So, Kemi, do you know my grandson Leo?",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes, I know him well. He has two children, right?",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "Grandma",
+     "dit": "That's right. They live in Canada now. I miss them so much.",
+     "pose": "neutre",
+     "duree": 5.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Where is Leo today?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "Grandma",
+     "dit": "He's having lunch with his wife's family. And look at his son on this photo: he's being very silly!",
+     "pose": "neutre",
+     "duree": 8.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Ha! He looks just like his father.",
+     "pose": "rire",
+     "duree": 3.0
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Do you know my grandson? Know: state verb, never the i-n-g form.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "Do you know my grandson? Know: state verb, never -ing."
+    },
+    {
+     "qui": "john",
+     "dit": "He has two children. Have means possess: state.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "He has two children. Have = possess: state."
+    },
+    {
+     "qui": "marvette",
+     "dit": "He's having lunch. Have means eat: action, so the i-n-g form is fine.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "He's having lunch. Have = eat: action, so -ing is fine."
+    },
+    {
+     "qui": "john",
+     "dit": "I miss them. Feeling: state verb.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "He's being silly. Be plus the i-n-g form: behaviour right now.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "He's being silly. Be + -ing: behaviour right now."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "Do you know my grandson?",
+       "know: state verb, never -ing"
+      ],
+      [
+       "He has two children.",
+       "have = possess: state"
+      ],
+      [
+       "He's having lunch.",
+       "have = eat: action, so -ing is fine"
+      ],
+      [
+       "I miss them.",
+       "feeling: state verb"
+      ],
+      [
+       "He's being silly.",
+       "be + -ing: behaviour right now"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Some verbs describe a state, not an action: know, like, love, want, need, understand, belong. They stay in the present simple, even right now.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "But some verbs have two meanings. I have a car is a state. I'm having lunch is an action. He's silly is his character. He's being silly is what he's doing now.",
+     "pose": "explique",
+     "duree": 13.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "know, like, want, need, belong: no -ing. I know her. Not: I'm knowing her.",
+    "titre": "State verbs",
+    "aide_fr": "Les verbes d'état n'ont pas de forme en -ing."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am knowing her since school.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I've known her since school.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Know is a state verb, and “since” needs the present perfect.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "I am knowing her since school.",
+    "juste": "I've known her since school.",
+    "pourquoi": "Know is a state verb, and “since” needs the present perfect.",
+    "aide_fr": "Know n'a pas de forme en -ing ; « depuis » se dit avec le present perfect."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "This bag is belonging to my mother.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: This bag belongs to my mother.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Belong is a state verb: present simple only.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "This bag is belonging to my mother.",
+    "juste": "This bag belongs to my mother.",
+    "pourquoi": "Belong is a state verb: present simple only.",
+    "aide_fr": "Belong est un verbe d'état : présent simple."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Present simple or present continuous?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Present simple or present continuous?",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "My cousin … (want) a new phone.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “wants”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "My cousin ___ (want) a new phone.",
+    "reponse": "wants",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Present simple or present continuous?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shh, we … (have) dinner!",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “are having”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Shh, we ___ (have) dinner!",
+    "reponse": "are having",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Present simple or present continuous?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … (not understand) this word.",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “don't understand”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (not understand) this word.",
+    "reponse": "don't understand",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

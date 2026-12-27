@@ -1,0 +1,260 @@
+{
+ "id": "phrases-futur-01",
+ "serie": "English in Real Life",
+ "bloc": "phrases-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "Say it your way: plans and the future · Your plans for the weekend",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 143.0,
+ "personnages_secondaires": {},
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 1. Your plans for the weekend. Friday evening.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 1 · YOUR PLANS FOR THE WEEKEND"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Friday evening",
+   "personnages": {
+    "apprenante": "",
+    "john": ""
+   },
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Any plans for the weekend?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'm going to relax at home on Saturday. On Sunday, I'm having lunch with my sister.",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Sounds nice. I'm thinking of going hiking.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Lucky you! Send me some photos.",
+     "pose": "rire",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I will. Have a good weekend!",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Make it yours. Here are the phrases from the scene, with other ideas.",
+     "pose": "presente",
+     "duree": 5.6
+    },
+    {
+     "qui": "john",
+     "dit": "Any plans for tonight?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm going to clean the flat on Saturday.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'm having dinner with friends.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm thinking of going to the beach.",
+     "pose": "explique",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "MAKE IT YOURS",
+    "tableau": {
+     "entetes": [
+      "Phrase",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "Any plans for ___?",
+       "Any plans for tonight?"
+      ],
+      [
+       "I'm going to ___ on ___.",
+       "I'm going to clean the flat on Saturday."
+      ],
+      [
+       "I'm having ___ with ___.",
+       "I'm having dinner with friends."
+      ],
+      [
+       "I'm thinking of ___.",
+       "I'm thinking of going to the beach."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "apprenante": "",
+    "john": ""
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Listen and repeat.",
+     "pose": "ecoute",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Any plans for the weekend?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I'm going to relax at home on Saturday. On Sunday, I'm having lunch with my sister.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "pause": 8.4
+    },
+    {
+     "qui": "john",
+     "dit": "Sounds nice. I'm thinking of going hiking.",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.5
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Lucky you! Send me some photos.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    },
+    {
+     "qui": "john",
+     "dit": "I will. Have a good weekend!",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 4.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Say it about your own life.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'm going to … on ….",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'm going to visit my parents on Sunday.",
+     "pose": "pouce",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "question": "I'm going to ___ on ___.",
+    "reponse": "visit my parents … Sunday",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm having … with ….",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'm having coffee with a friend.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I'm having ___ with ___.",
+    "reponse": "coffee … a friend",
+    "compte_a_rebours": 7
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Say it about your own life.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm thinking of ….",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 7
+    },
+    {
+     "qui": "marvette",
+     "dit": "For example: I'm thinking of learning the guitar.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "I'm thinking of ___.",
+    "reponse": "learning the guitar",
+    "compte_a_rebours": 7
+   }
+  }
+ ],
+ "short": [
+  1
+ ]
+}

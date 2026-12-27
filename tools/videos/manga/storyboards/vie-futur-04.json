@@ -1,0 +1,244 @@
+{
+ "id": "vie-futur-04",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Money and shopping",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 114.0,
+ "personnages_secondaires": {
+  "Thomas": "serveur-cafe-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 4. Money and shopping. At the bank, then in a shop.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 4 · MONEY AND SHOPPING"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the bank, then in a shop",
+   "personnages": {
+    "apprenante": "",
+    "Thomas": "serveur-cafe-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Thomas",
+     "dit": "This laptop is three hundred euros. It's our best price.",
+     "pose": "neutre",
+     "duree": 4.3
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Hmm. Okay, I'll take it.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "Thomas",
+     "dit": "Great choice. Will you pay by card?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Yes. And next month, I'm going to save two hundred euros, I promise myself!",
+     "pose": "rire",
+     "duree": 6.0
+    },
+    {
+     "qui": "Thomas",
+     "dit": "Good luck! The sale ends on Sunday, if your friends need one too.",
+     "pose": "neutre",
+     "duree": 5.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll take it. Decision in the shop.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Will you pay by card? Will in a question.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'm going to save 200 euros. Plan, intention.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "The sale ends on Sunday. Fixed date, schedule.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll take it.",
+       "decision in the shop"
+      ],
+      [
+       "Will you pay by card?",
+       "will in a question"
+      ],
+      [
+       "I'm going to save 200 euros.",
+       "plan, intention"
+      ],
+      [
+       "The sale ends on Sunday.",
+       "fixed date, schedule"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a shop, when you decide to buy: I'll take it. Not I take it.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "To promise: I'll pay you back tomorrow. And for a money plan you've already made: I'm going to save every month.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll take it. (decision) · I'll pay you back tomorrow. (promise) · I'm going to save. (plan)",
+    "titre": "In the shop",
+    "aide_fr": "« Je le prends » = I'll take it."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Okay, I take it.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Okay, I'll take it.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A decision at this moment uses will.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Okay, I take it.",
+    "juste": "Okay, I'll take it.",
+    "pourquoi": "A decision at this moment uses will.",
+    "aide_fr": "Décision au moment où l'on parle : I'll take it."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Can you lend me ten euros? I … (pay) you back tomorrow.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will pay”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Can you lend me ten euros? I ___ (pay) you back tomorrow.",
+    "reponse": "will pay",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … (buy) a car next year. I'm saving for it.",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am going to buy”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (buy) a car next year. I'm saving for it.",
+    "reponse": "am going to buy",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

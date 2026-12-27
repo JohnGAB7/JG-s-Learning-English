@@ -1,0 +1,257 @@
+{
+ "id": "vie-present-10",
+ "serie": "English in Real Life",
+ "bloc": "vie-present",
+ "niveau": "A1–B2",
+ "numero": 1,
+ "titre": "The present tenses in real life · Opinions and emotions",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 112.0,
+ "personnages_secondaires": {
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 10. Opinions and emotions. A discussion between friends.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 10 · OPINIONS AND EMOTIONS"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A discussion between friends",
+   "personnages": {
+    "john": "",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Daniel",
+     "dit": "What do you think of the new mayor?",
+     "pose": "neutre",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I think she's doing a good job. I agree with her plan for the parks.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Really? I'm thinking about it, but I'm not sure.",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "You're always saying that! You never decide.",
+     "pose": "rire",
+     "duree": 3.0
+    },
+    {
+     "qui": "Daniel",
+     "dit": "Okay, okay. I do like her ideas on transport.",
+     "pose": "neutre",
+     "duree": 3.9
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I think she's doing a good job. Think means opinion: state.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "I think she's doing a good job. Think = opinion: state."
+    },
+    {
+     "qui": "john",
+     "dit": "I'm thinking about it. Think means reflect: action.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "I'm thinking about it. Think = reflect: action."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I agree. Agree is a verb, no be.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "You're always saying that! Always plus the i-n-g form: annoyance.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "You're always saying that! Always + -ing: annoyance."
+    },
+    {
+     "qui": "marvette",
+     "dit": "I do like her ideas. Do for emphasis.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I think she's doing a good job.",
+       "think = opinion: state"
+      ],
+      [
+       "I'm thinking about it.",
+       "think = reflect: action"
+      ],
+      [
+       "I agree.",
+       "agree is a verb, no be"
+      ],
+      [
+       "You're always saying that!",
+       "always + -ing: annoyance"
+      ],
+      [
+       "I do like her ideas.",
+       "do for emphasis"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "For an opinion: I think. When your brain is working on a question: I'm thinking about it.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "And with always, the present continuous shows annoyance: you're always saying that! To insist, add do: I do like her ideas.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I think = opinion. I'm thinking = reflecting. I agree. You're always saying that!",
+    "titre": "Opinions",
+    "aide_fr": "« Je suis d'accord » = I agree, sans « am »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am agree with you.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I agree with you.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Agree is a verb: no am.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "I am agree with you.",
+    "juste": "I agree with you.",
+    "pourquoi": "Agree is a verb: no am.",
+    "aide_fr": "« Être d'accord » = to agree, sans be."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Choose.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "I … (think) English is easier than French.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “think”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (think) English is easier than French.",
+    "reponse": "think",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Choose.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Please be quiet, I … (think)!",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “am thinking”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Please be quiet, I ___ (think)!",
+    "reponse": "am thinking",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "id": "vie-futur-06",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Health",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 105.0,
+ "personnages_secondaires": {
+  "Doctor": "infirmiere-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 6. Health. At the doctor's.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 6 · HEALTH"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At the doctor's",
+   "personnages": {
+    "john": "",
+    "Doctor": "infirmiere-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Doctor",
+     "dit": "It's only a virus. You'll feel better in a few days.",
+     "pose": "neutre",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Good. Will I need antibiotics?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "Doctor",
+     "dit": "No, you won't. Just rest and drink a lot of water.",
+     "pose": "neutre",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "Okay. And from Monday, I'm going to walk to work every day.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "Doctor",
+     "dit": "Excellent. You won't regret it.",
+     "pose": "neutre",
+     "duree": 2.1
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "You'll feel better. Will: prediction, reassurance.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Will I need antibiotics? Will in a question.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "No, you won't. Short answer: won't.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'm going to walk to work. Resolution, plan.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "You'll feel better.",
+       "will: prediction, reassurance"
+      ],
+      [
+       "Will I need antibiotics?",
+       "will in a question"
+      ],
+      [
+       "No, you won't.",
+       "short answer: won't"
+      ],
+      [
+       "I'm going to walk to work.",
+       "resolution, plan"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The negative of will is won't: you won't need antibiotics. Be careful: won't is not want.",
+     "pose": "presente",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "Short answers: Will I need them? Yes, you will, or no, you won't. And a resolution is a plan: I'm going to walk to work.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll / you'll / she'll + verb · won't = will not · Will you…? — Yes, I will. / No, I won't.",
+    "titre": "Will: forms",
+    "aide_fr": "Won't = will not (et non « want »)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I don't will smoke anymore.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I won't smoke anymore.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "The negative is won't, never don't will.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I don't will smoke anymore.",
+    "juste": "I won't smoke anymore.",
+    "pourquoi": "The negative is won't, never don't will.",
+    "aide_fr": "Négation : won't (will not)."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Don't worry, it … (not hurt).",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “won't hurt”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "Don't worry, it ___ (not hurt).",
+    "reponse": "won't hurt",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… you … (be) at home tonight?",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Will … be”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "___ you ___ (be) at home tonight?",
+    "reponse": "Will … be",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

@@ -124,3 +124,8 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 | A1-001 | A1 | second | **validée par JG le 15/12/2026** (rendu Chatterbox, 8 min 15 + Short 1 min 03) | Anna, Karim |
 | A2-041 | A2 | second | **validée par JG le 15/12/2026** (rendu Chatterbox, 10 min 27 + Short 1 min 26) | Sophie, Daniel |
 | A1-002 à A1-040, A2-042 à A2-090 | A1, A2 | second | storyboards écrits (PR #65 à #72, #82) ; rendu après validation des pilotes par JG | casting.json |
+
+## 12. Séries « English in Real Life » et « Say it your way » (JG, 24/12/2026)
+
+- **English in Real Life** (JG, 22 h 10 et 22 h 17) : une vidéo longue par bloc de notions (le présent, le passé, le futur…), environ 30 min, qui applique toutes les règles et particularités de la notion à une douzaine de domaines de la vie (matin, famille, travail, courses, voyage, santé…). Chaque chapitre : scène, « Why this tense? », règle, erreur OOPS!, « Your turn ». Rythme validé par JG sur le chapitre test (23 h 46 : « Très bien »). Contenu : `tools/videos/manga/vie/<bloc>.py`, storyboards par `storyboard_vie.py` (un storyboard par chapitre, rendus en parallèle puis assemblés), branche `claude/vie-quotidienne-present`. Plan : `/mnt/project-files/videos-vie-quotidienne/PLAN-SERIE.md`.
+- **Say it your way** (JG, 23 h 46) : à côté, des vidéos sans aucune explication de grammaire, seulement des scènes de la vie courante et des tournures prêtes à réadapter à sa propre situation (« I usually ___ at ___ »), écoute, répétition et pause pour dire sa version. Contenu : `tools/videos/manga/vie/phrases_<bloc>.py`.

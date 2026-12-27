@@ -1,0 +1,244 @@
+{
+ "id": "vie-futur-09",
+ "serie": "English in Real Life",
+ "bloc": "vie-futur",
+ "niveau": "A1–B2",
+ "numero": 2,
+ "titre": "The future in real life · Phone and messages",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 101.0,
+ "personnages_secondaires": {
+  "Ama": "voisine-tresses-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 9. Phone and messages. A phone call.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 9 · PHONE AND MESSAGES"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A phone call",
+   "personnages": {
+    "apprenante": "",
+    "Ama": "voisine-tresses-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Ama",
+     "dit": "Hi! Can you talk now?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Not really. I'll call you back in five minutes.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ama",
+     "dit": "Okay. I'll be at home all evening.",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Perfect. I'll text you when I leave the office.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "Ama",
+     "dit": "Great, I'll be waiting!",
+     "pose": "neutre",
+     "duree": 1.7
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll call you back. Promise, decision now.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be at home all evening. Will be: state in the future.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I'll text you when I leave. Present after when.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "I'll be waiting. In progress at that time.",
+     "pose": "explique",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "I'll call you back.",
+       "promise, decision now"
+      ],
+      [
+       "I'll be at home all evening.",
+       "will be: state in the future"
+      ],
+      [
+       "I'll text you when I leave.",
+       "present after when"
+      ],
+      [
+       "I'll be waiting.",
+       "in progress at that time"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "French says je te rappelle, in the present. English needs will: I'll call you back.",
+     "pose": "presente",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "And after when: I'll text you when I leave, not when I will leave.",
+     "pose": "explique",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'll call you back. (not I call you back) · I'll text you when I arrive.",
+    "titre": "On the phone",
+    "aide_fr": "« Je te rappelle » = I'll call you back."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I call you back soon.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll call you back soon.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "A promise about the future needs will.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "I call you back soon.",
+    "juste": "I'll call you back soon.",
+    "pourquoi": "A promise about the future needs will.",
+    "aide_fr": "Promesse : will."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete.",
+     "pose": "presente",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "I'm busy. I … (call) you back later.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “will call”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "I'm busy. I ___ (call) you back later.",
+    "reponse": "will call",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'll text you when the train … (arrive).",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “arrives”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'll text you when the train ___ (arrive).",
+    "reponse": "arrives",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}
