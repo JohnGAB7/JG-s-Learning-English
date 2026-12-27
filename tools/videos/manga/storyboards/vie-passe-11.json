@@ -1,0 +1,250 @@
+{
+ "id": "vie-passe-11",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · Telling a story",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 121.0,
+ "personnages_secondaires": {
+  "Omar": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 11. Telling a story. Story time.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 11 · TELLING A STORY"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Story time",
+   "personnages": {
+    "marvette": "",
+    "Omar": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Omar",
+     "dit": "So, did you get to the concert on time?",
+     "pose": "neutre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "No! When I arrived, the concert had already started.",
+     "pose": "presente",
+     "duree": 3.9
+    },
+    {
+     "qui": "Omar",
+     "dit": "Oh no. What had happened?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I had left my ticket at home, so I went back to get it.",
+     "pose": "presente",
+     "duree": 6.0
+    },
+    {
+     "qui": "Omar",
+     "dit": "Classic! And was it good?",
+     "pose": "neutre",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Amazing. I'd never seen them live before.",
+     "pose": "rire",
+     "duree": 3.0
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "When I arrived, it had already started. Past perfect: before I arrived.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "I had left my ticket at home. Earlier action.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "So I went back. Next event: past simple.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "I'd never seen them live before. Experience before that moment.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "When I arrived, it had already started.",
+       "past perfect: before I arrived"
+      ],
+      [
+       "I had left my ticket at home.",
+       "earlier action"
+      ],
+      [
+       "So I went back.",
+       "next event: past simple"
+      ],
+      [
+       "I'd never seen them live before.",
+       "experience before that moment"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a story, when you go back to an earlier moment, use had plus the past participle: I had left my ticket at home.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "Compare: when I arrived, the film started means it started as I came in. When I arrived, the film had started means I missed the beginning.",
+     "pose": "explique",
+     "duree": 11.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "had + past participle = earlier past. When I arrived, the film had started.",
+    "titre": "The past perfect",
+    "aide_fr": "Plus-que-parfait = past perfect (had + participe)."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "When I arrived, the train already left.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The train had already left.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before another past action: past perfect.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "When I arrived, the train already left.",
+    "juste": "The train had already left.",
+    "pourquoi": "Before another past action: past perfect.",
+    "aide_fr": "Action antérieure : past perfect."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the past perfect.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with the past perfect.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "She was tired because she … (not sleep).",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “hadn't slept”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "She was tired because she ___ (not sleep).",
+    "reponse": "hadn't slept",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with the past perfect.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I … never … (eat) sushi before that day.",
+     "pose": "reflechi",
+     "duree": 3.9,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “had … eaten”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I ___ never ___ (eat) sushi before that day.",
+    "reponse": "had … eaten",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

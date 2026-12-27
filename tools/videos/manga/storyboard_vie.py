@@ -143,11 +143,11 @@ def build(block: str) -> list[dict]:
     n = len(m.CHAPITRES) + 1
     pages = [title_page(n, "Big check"),
              table_page(z["pieges"]["titre"].upper(), z["pieges"]["entetes"], z["pieges"]["lignes"], z["pieges"]["dit"])]
-    pages += your_turn("Quick check: put the verb in the right present.", z["quiz"])
+    pages += your_turn(z.get("consigne", "Quick check: put the verb in the right present."), z["quiz"])
     pages.append({"type": "a-retenir", "lignes": [line("marvette", t, "presente") for t in z["a_retenir"]],
                   "ecran": {"bandeau": "REMEMBER", "points": z["a_retenir"]}})
     end = sbm.end_page()
-    end["lignes"][0] = line("john", "Now it's your turn: write one sentence about your day in the comments, with both presents. We read every comment.", "explique")
+    end["lignes"][0] = line("john", z.get("fin", "Now it's your turn: write one sentence about your day in the comments, with both presents.") + " We read every comment.", "explique")
     pages.append(end)
     out.append(storyboard(b, f"{b['id']}-{n:02d}", f"{b['titre']} · Big check", pages, {}))
     return out

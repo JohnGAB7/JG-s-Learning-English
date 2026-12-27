@@ -1,0 +1,285 @@
+{
+ "id": "vie-passe-02",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · Childhood memories",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 148.0,
+ "personnages_secondaires": {
+  "Grandma": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 2. Childhood memories. Looking at old photos.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 2 · CHILDHOOD MEMORIES"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Looking at old photos",
+   "personnages": {
+    "apprenante": "",
+    "Grandma": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Grandma",
+     "dit": "Look at this photo! You used to have such long hair.",
+     "pose": "neutre",
+     "duree": 4.7
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Ha! And we used to spend every summer at your house.",
+     "pose": "rire",
+     "duree": 4.7
+    },
+    {
+     "qui": "Grandma",
+     "dit": "Yes. Every morning, you would wake up early and run to the garden.",
+     "pose": "neutre",
+     "duree": 5.6
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I didn't use to like vegetables, but I loved your tomatoes!",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "Grandma",
+     "dit": "I was born in this village, you know. Things were very different then.",
+     "pose": "neutre",
+     "duree": 5.6
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "You used to have long hair. Used to: true before, not now.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "We used to spend every summer…. Used to: old habit.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "You would wake up early. Would: repeated action in a story.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "I didn't use to like vegetables. Negative: didn't use to.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "I was born in this village. Born: always was or were.",
+     "pose": "explique",
+     "duree": 4.7,
+     "ecrit": "I was born in this village. Born: always was / were."
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "You used to have long hair.",
+       "used to: true before, not now"
+      ],
+      [
+       "We used to spend every summer…",
+       "used to: old habit"
+      ],
+      [
+       "You would wake up early.",
+       "would: repeated action in a story"
+      ],
+      [
+       "I didn't use to like vegetables.",
+       "negative: didn't use to"
+      ],
+      [
+       "I was born in this village.",
+       "born: always was / were"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Used to talks about habits and situations that were true in the past but are not true now: I used to play football.",
+     "pose": "presente",
+     "duree": 9.9
+    },
+    {
+     "qui": "john",
+     "dit": "In negatives and questions, it's use to, without d: I didn't use to like it. And for your birth, always the past: I was born in 1990.",
+     "pose": "explique",
+     "duree": 11.6
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I used to play football (not now). I didn't use to like it. I was born in 1990.",
+    "titre": "Used to",
+    "aide_fr": "Used to = « avant, je… » ; je suis né = I was born."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I am born in Douala.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I was born in Douala.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Born is always in the past: was or were.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "faux": "I am born in Douala.",
+    "juste": "I was born in Douala.",
+    "pourquoi": "Born is always in the past: was or were.",
+    "aide_fr": "Je suis né = I was born."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "As a kid, I use to swim.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: As a kid, I used to swim.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Used to always ends with -d.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "As a kid, I use to swim.",
+    "juste": "As a kid, I used to swim.",
+    "pourquoi": "Used to always ends with -d.",
+    "aide_fr": "Used to : toujours avec -d."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with used to.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with used to.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I … (live) in a small village. Now I live in Brussels.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “used to live”.",
+     "pose": "pouce",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "question": "I ___ (live) in a small village. Now I live in Brussels.",
+    "reponse": "used to live",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with used to.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He … (not like) coffee, but now he drinks three a day.",
+     "pose": "reflechi",
+     "duree": 5.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “didn't use to like”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "He ___ (not like) coffee, but now he drinks three a day.",
+    "reponse": "didn't use to like",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3,
+  4
+ ]
+}

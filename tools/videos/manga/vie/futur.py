@@ -509,6 +509,8 @@ CHAPITRES = [
 ]
 
 BILAN = {
+    "consigne": "Quick check: choose the right future.",
+    "fin": "Now it's your turn: write one sentence about your plans for next week in the comments.",
     "pieges": {
         "titre": "The traps of the future",
         "entetes": ["✗ Don't say", "✓ Say"],

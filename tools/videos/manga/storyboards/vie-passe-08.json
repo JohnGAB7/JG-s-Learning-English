@@ -1,0 +1,224 @@
+{
+ "id": "vie-passe-08",
+ "serie": "English in Real Life",
+ "bloc": "vie-passe",
+ "niveau": "A1–B2",
+ "numero": 3,
+ "titre": "The past in real life · The match",
+ "etat": "relu-auteur",
+ "duree_estimee_s": 98.0,
+ "personnages_secondaires": {
+  "Daniel": "voisin-lunettes-pied"
+ },
+ "pages": [
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Chapter 8. The match. Talking about last night's match.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "titre": "CHAPTER 8 · THE MATCH"
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Talking about last night's match",
+   "personnages": {
+    "john": "",
+    "Daniel": "voisin-lunettes-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Daniel",
+     "dit": "Did you watch the match last night?",
+     "pose": "neutre",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Yes! They were losing two nil at half-time.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "Daniel",
+     "dit": "And they won three two, right?",
+     "pose": "neutre",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Exactly. Leo scored in the last minute. Everybody was jumping!",
+     "pose": "rire",
+     "duree": 4.3
+    },
+    {
+     "qui": "Daniel",
+     "dit": "I missed it. I fell asleep before the second half!",
+     "pose": "neutre",
+     "duree": 4.3
+    }
+   ]
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Why this tense? Let's look at the scene again.",
+     "pose": "montre",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Did you watch the match? Question: did.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "They were losing at half-time. Situation at that moment.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "They won three two. Irregular: win, so won.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "They won three two. Irregular: win → won."
+    },
+    {
+     "qui": "john",
+     "dit": "Leo scored in the last minute. Short, finished action.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Everybody was jumping! Scene in progress.",
+     "pose": "explique",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "titre": "WHY THIS TENSE?",
+    "tableau": {
+     "entetes": [
+      "In the scene",
+      "Why?"
+     ],
+     "lignes": [
+      [
+       "Did you watch the match?",
+       "question: did"
+      ],
+      [
+       "They were losing at half-time.",
+       "situation at that moment"
+      ],
+      [
+       "They won three two.",
+       "irregular: win → won"
+      ],
+      [
+       "Leo scored in the last minute.",
+       "short, finished action"
+      ],
+      [
+       "Everybody was jumping!",
+       "scene in progress"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To tell a match or any story, the background is in the past continuous: they were losing, everybody was jumping.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "The events, one after the other, are in the past simple: Leo scored, they won.",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Background → past continuous: they were losing. Events → past simple: he scored, they won.",
+    "titre": "Telling a match",
+    "aide_fr": "Décor : past continuous. Événements : prétérit."
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete the story.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete the story.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "It … (rain) when the match started.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “was raining”.",
+     "pose": "pouce",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "question": "It ___ (rain) when the match started.",
+    "reponse": "was raining",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete the story.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the 90th minute, she … (score) the winning goal.",
+     "pose": "reflechi",
+     "duree": 4.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “scored”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "In the 90th minute, she ___ (score) the winning goal.",
+    "reponse": "scored",
+    "compte_a_rebours": 5
+   }
+  }
+ ],
+ "short": [
+  1,
+  3
+ ]
+}

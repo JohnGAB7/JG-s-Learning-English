@@ -632,7 +632,7 @@ Niveau A1–B2 · durée estimée 2 min 07 s · état : relu-auteur
 
 # VIE-FUTUR-13 · The future in real life · Big check
 
-Niveau A1–B2 · durée estimée 2 min 43 s · état : relu-auteur
+Niveau A1–B2 · durée estimée 2 min 42 s · état : relu-auteur
 
 ## Page 1 · partie
 - **Marvette** (presente) : Chapter 13. Big check.
@@ -645,7 +645,7 @@ Niveau A1–B2 · durée estimée 2 min 43 s · état : relu-auteur
 - *Écran* : `{"titre": "THE TRAPS OF THE FUTURE", "tableau": {"entetes": ["✗ Don't say", "✓ Say"], "lignes": [["Someone's at the door. I go!", "I'll go!"], ["I call you back.", "I'll call you back."], ["I'm going to take the fish.", "I'll have the fish."], ["Look! It will rain.", "It's going to rain."], ["If it `
 
 ## Page 3 · a-toi
-- **Marvette** (presente) : Your turn. Quick check: put the verb in the right present.
+- **Marvette** (presente) : Your turn. Quick check: choose the right future.
 - **John** (reflechi) : The phone's ringing. — I … (answer) it! [pause : 5]
 - **Marvette** (pouce) : The answer is “will answer”.
 - *Écran* : `{"question": "The phone's ringing. — I ___ (answer) it!", "reponse": "will answer", "compte_a_rebours": 5}`
@@ -679,7 +679,7 @@ Niveau A1–B2 · durée estimée 2 min 43 s · état : relu-auteur
 - *Écran* : `{"bandeau": "REMEMBER", "points": ["will = decision now, promise, offer, opinion (I think…).", "going to = plan already made, or evidence now.", "Present continuous = arrangement; present simple = timetable.", "After when, if, as soon as, until: present (or present perfect).", "will be + -ing = in p`
 
 ## Page 9 · fin
-- **John** (explique) : Now it's your turn: write one sentence about your day in the comments, with both presents. We read every comment.
+- **John** (explique) : Now it's your turn: write one sentence about your plans for next week in the comments. We read every comment.
 - **Marvette** (presente) : Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.
 - **John** (pouce) : If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.
 - **Marvette** (salue) : JG's Learning English. Clear English. For everyone.
