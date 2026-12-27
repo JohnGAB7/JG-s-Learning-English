@@ -880,6 +880,9 @@ def main() -> None:
     if short:                                      # TikTok / YouTube Shorts (JG, 2026-12-14, 12:14): pages marked Short
         sb["pages"] = [p for i, p in enumerate(sb["pages"]) if i in set(sb.get("short", []))]
         key_out = f"{key}-short"
+        if not sb["pages"]:                        # opening, final check, end: nothing to cut, no empty 3-second Short
+            print(f"{key}: no page marked Short, no Short rendered")
+            return
     else:
         key_out = key
     if not sheet:
