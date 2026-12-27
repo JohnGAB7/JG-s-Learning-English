@@ -737,7 +737,7 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
         bw = min(1000, gx1 - gx0)
         bx0 = (gx0 + gx1 - bw) // 2
         bh = bubble_height(text, bw, BUBBLE_TEXT, "x")
-        by0 = max(190, sy - 50)
+        by0 = max(270 if page["type"] == "shadowing" else 190, sy - 50)
         bbox = (bx0, by0, bx0 + bw, by0 + bh)
         tail = (sx + 75, sy + 10) if not sright else (sx - 75, sy + 10)     # stops beside the face, never on it
         if cur["qui"] not in pos:                     # the voice of a host who is not in the scene: no tail
@@ -752,8 +752,9 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     bubble(d, bbox, text, tail, ease((t - lt[li][0]) / 0.25), who=display_name(cur["qui"]) if cur["qui"] in CASTING["animateurs"] else cur["qui"], size=BUBBLE_TEXT)
     if page["type"] == "shadowing" and cur.get("pause") and t > lt[li][1]:
         g = 6 * (1 + math.sin(t * 6))
-        d.rounded_rectangle((700 - g, 620 - g, 1220 + g, 710 + g), radius=50, fill=C["gold"], outline=C["ink"], width=4)
-        text_block(d, (700, 638), "Your turn: say it", "sans_b", 42, C["ink"], 520, align="center")
+        # at the top of the scene, never on the bubble the learner reads (JG, 2026-12-27)
+        d.rounded_rectangle((700 - g, 150 - g, 1220 + g, 240 + g), radius=50, fill=C["gold"], outline=C["ink"], width=4)
+        text_block(d, (700, 168), "Your turn: say it", "sans_b", 42, C["ink"], 520, align="center")
 
 
 def chrome(im, d, meta, g):
