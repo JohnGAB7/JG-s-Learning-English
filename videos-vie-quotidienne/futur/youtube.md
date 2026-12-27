@@ -1,6 +1,7 @@
 # The future in real life — fiche YouTube (brouillon, à valider par JG)
 
 **Fichier :** `the-future-in-real-life.mp4` (24 min 16 s, 1920×1080) · **Sous-titres :** `the-future-in-real-life-subtitles-en.srt` · **Shorts :** `shorts/` (un par chapitre)
+**Dernière leçon nécessaire :** B1-110 « The future perfect (will have done) » (will, going to, présent pour le futur, future continuous et future perfect). JG (27/12) : publier cette vidéo seulement après la vidéo de cette leçon.
 **Playlist :** Speak English in Real Life · **Langue :** anglais · **Catégorie :** Éducation
 
 ## Titre

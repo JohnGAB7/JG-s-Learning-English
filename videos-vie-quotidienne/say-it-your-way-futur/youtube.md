@@ -1,6 +1,7 @@
 # Say it your way: plans and the future — fiche YouTube (brouillon, à valider par JG)
 
 **Fichier :** `say-it-your-way-plans-and-the-future.mp4` (21 min 18 s, 1920×1080) · **Sous-titres :** `say-it-your-way-plans-and-the-future-subtitles-en.srt` · **Shorts :** `shorts/` (un par chapitre)
+**Dernière leçon nécessaire :** B1-095 « The first conditional » (will, going to, présent après if / when). JG (27/12) : publier cette vidéo seulement après la vidéo de cette leçon.
 **Playlist :** Speak English in Real Life · **Langue :** anglais · **Catégorie :** Éducation
 
 ## Titre

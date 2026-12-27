@@ -1,6 +1,7 @@
 # The present tenses in real life — fiche YouTube (brouillon, à valider par JG)
 
 **Fichier :** `the-present-tenses-in-real-life.mp4` (28 min 55 s, 1920×1080) · **Sous-titres :** `the-present-tenses-in-real-life-subtitles-en.srt` · **Shorts :** `shorts/` (un par chapitre)
+**Dernière leçon nécessaire :** B1-095 « The first conditional » (present simple et continuous, present perfect, présent après if / when). JG (27/12) : publier cette vidéo seulement après la vidéo de cette leçon.
 **Playlist :** Speak English in Real Life · **Langue :** anglais · **Catégorie :** Éducation
 
 ## Titre
