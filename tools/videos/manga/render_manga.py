@@ -731,9 +731,9 @@ def draw_dialogue(im, d, page, t, lt, li, mapping):
     sx, sy, sright = pos.get(cur["qui"], (960, 600, False))
     sb = boxes.get(cur["qui"], (sx - 100, sy - 60, sx + 100, floor))
     text = piece(cur.get("ecrit", cur["dit"]), t, lt[li], 80)
-    if two and len(shown) == 2:
+    if two and len(shown) in (1, 2):              # one character ("One take" Shorts, 2026-12-29): bubble on the right
         gx0 = boxes[shown[0]][2] + 50
-        gx1 = boxes[shown[1]][0] - 50
+        gx1 = boxes[shown[1]][0] - 50 if len(shown) == 2 else 1840
         bw = min(1000, gx1 - gx0)
         bx0 = (gx0 + gx1 - bw) // 2
         bh = bubble_height(text, bw, BUBBLE_TEXT, "x")
@@ -854,8 +854,9 @@ def vertical(page, t, lt, meta, g, mapping, caption: str) -> Image.Image:
     text_block(d, (60, 150), meta["titre"], "serif_b", 76, C["teal"], SW - 120, max_lines=3, spacing=1.15, align="center")
     d.text((SW // 2, 110), f"English {meta['niveau']}", font=font("sans_b", 36), fill=C["teal2"], anchor="mm")
     if page["type"] == "fin-short":
-        text_block(d, (60, 760), "Full lesson, exercises and more: link in bio", "serif_b", 72, C["ink"], SW - 120, max_lines=4, align="center")
-        text_block(d, (60, 1180), "Follow for more English lessons!", "sans_b", 54, C["teal"], SW - 120, max_lines=2, align="center")
+        top, low = page.get("texte") or ("Full lesson, exercises and more: link in bio", "Follow for more English lessons!")
+        text_block(d, (60, 760), top, "serif_b", 72, C["ink"], SW - 120, max_lines=4, align="center")
+        text_block(d, (60, 1180), low, "sans_b", 54, C["teal"], SW - 120, max_lines=2, align="center")
     else:
         f = frame(page, t, lt, meta, g, mapping).convert("RGBA").resize((SW, int(SW * H / W)), Image.LANCZOS)
         im.alpha_composite(f, (0, 520))
@@ -921,7 +922,7 @@ def main() -> None:
             break
     if short:                                      # closing card: the full lesson, link in bio (no logo, no YouTube)
         dur = 3.0
-        timeline.append(({"type": "fin-short", "lignes": []}, t, t + dur, [(0.0, dur)]))
+        timeline.append(({"type": "fin-short", "lignes": [], "texte": sb.get("fin_short")}, t, t + dur, [(0.0, dur)]))  # "One take" Shorts: own end card
         audio.append(np.zeros(int(dur * SR), np.float32))
         t += dur
     total = t
