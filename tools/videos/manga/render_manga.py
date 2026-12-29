@@ -971,6 +971,8 @@ def main() -> None:
         page, s, e, lt = timeline[k]
         if short:
             cap = next((txt for a, b, txt in subs if a <= tt <= b), "")
+            if not cap and page["type"] == "shadowing":   # the sentence to repeat stays on screen during the pause
+                cap = next((txt for a, b, txt in reversed(subs) if s <= a and b <= tt), "")
             ff.stdin.write(vertical(page, tt - s, lt, meta, tt / total, mapping, cap).convert("RGB").tobytes())
         else:
             ff.stdin.write(frame(page, tt - s, lt, meta, tt / total, mapping).convert("RGB").tobytes())
