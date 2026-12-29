@@ -41,18 +41,13 @@ def build(key: str) -> dict:
     assert second != d["phrase"], key
     say = sbm.secs(d["phrase"])
     cast = {"john": ""}
-    rep = lambda n: [sbm.line("john", d["phrase"], "neutre", pause=round(say * 0.8, 1)) for _ in range(n)]
-    pages = [
-        {"type": "dialogue", "decor": d["decor"], "personnages": cast,
-         "lignes": [sbm.line("john", "Can you say this in one take?", "explique")]},
-        {"type": "shadowing", "personnages": cast, "lignes": rep(3)},
-        {"type": "dialogue", "decor": d["decor"], "personnages": cast,
-         "lignes": [sbm.line("john", f"Now change one word: {new}.", "explique")]},
-        {"type": "shadowing", "personnages": cast,
-         "lignes": [sbm.line("john", second, "neutre", pause=round(sbm.secs(second) * 0.8, 1))]},
-        {"type": "dialogue", "decor": d["decor"], "personnages": cast,
-         "lignes": [sbm.line("john", "Your turn: write your own sentence in the comments!", "pouce")]},
-    ]
+    rep = lambda n: [sbm.line("john", d["phrase"], "neutre", pause=round(say * 0.6, 1)) for _ in range(n)]
+    # one page: no gap between the steps, so the Short stays within 20 to 30 seconds
+    pages = [{"type": "shadowing", "personnages": cast,
+              "lignes": [sbm.line("john", "Can you say this in one take?", "explique")] + rep(3)
+              + [sbm.line("john", f"Now change one word: {new}.", "explique"),
+                 sbm.line("john", second, "neutre", pause=round(sbm.secs(second) * 0.6, 1)),
+                 sbm.line("john", "Your turn: write your own sentence in the comments!", "pouce")]}]
     sb = {"id": f"defi-{key}", "serie": "One take", "lecon": d["lecon"], "niveau": d["niveau"], "numero": int(d["lecon"][3:]),
           "titre": "Can you say this in one take?", "etat": "relu-auteur", "personnages_secondaires": {},
           "pages": pages, "short": list(range(len(pages))),

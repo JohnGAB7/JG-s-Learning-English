@@ -921,7 +921,7 @@ def main() -> None:
         if short and t > SHORT_MAX:
             break
     if short:                                      # closing card: the full lesson, link in bio (no logo, no YouTube)
-        dur = 3.0
+        dur = 2.0 if sb.get("fin_short") else 3.0   # "One take": the comment call was already spoken
         timeline.append(({"type": "fin-short", "lignes": [], "texte": sb.get("fin_short")}, t, t + dur, [(0.0, dur)]))  # "One take" Shorts: own end card
         audio.append(np.zeros(int(dur * SR), np.float32))
         t += dur
