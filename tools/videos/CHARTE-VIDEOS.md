@@ -129,3 +129,15 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 
 - **English in Real Life** (JG, 22 h 10 et 22 h 17) : une vidéo longue par bloc de notions (le présent, le passé, le futur…), environ 30 min, qui applique toutes les règles et particularités de la notion à une douzaine de domaines de la vie (matin, famille, travail, courses, voyage, santé…). Chaque chapitre : scène, « Why this tense? », règle, erreur OOPS!, « Your turn ». Rythme validé par JG sur le chapitre test (23 h 46 : « Très bien »). Contenu : `tools/videos/manga/vie/<bloc>.py`, storyboards par `storyboard_vie.py` (un storyboard par chapitre, rendus en parallèle puis assemblés), branche `claude/vie-quotidienne-present`. Plan : `/mnt/project-files/videos-vie-quotidienne/PLAN-SERIE.md`.
 - **Say it your way** (JG, 23 h 46) : à côté, des vidéos sans aucune explication de grammaire, seulement des scènes de la vie courante et des tournures prêtes à réadapter à sa propre situation (« I usually ___ at ___ »), écoute, répétition et pause pour dire sa version. Contenu : `tools/videos/manga/vie/phrases_<bloc>.py`.
+
+## 13. Shorts « One take » (JG, 29/12/2026, d'après ses statistiques TikTok Creator Insights)
+
+Nouveau modèle pour les Shorts d'anglais **pas encore publiés** (les Shorts A1-001 à A1-031 déjà programmés ne changent pas ; reprise à partir d'A1-032). Fabriqué par `tools/videos/manga/shorts_defi.py` (storyboards `defi-<id>`), rendu avec `render-videos.yml` (`parts=manga`), on garde seulement `defi-<id>-short.mp4` et `.srt`.
+
+- **20 à 30 secondes**, John seul, vertical 9:16, sans logo ni lien.
+- **Un défi dès la première seconde**, à l'écran et à la voix : « Can you say this in one take? ».
+- **Une seule phrase** tirée de la leçon (jamais inventée), dite **trois fois**, avec une pause pour répéter après chaque fois.
+- **Un mot qui change** (« Now change one word: seven. »), puis la nouvelle phrase, avec sa pause.
+- **Fin** : « Your turn: write your own sentence in the comments! », et la carte de fin le redit (pas de « link in bio »).
+- Titres et légendes : on peut employer les recherches fortes relevées du 21 au 27/12 (« EnglishLearning », « English vocabulary », « practicing english speaking »), seulement quand la leçon s'y prête. **À écarter** : les scripts générés par TikTok tels quels et les promesses du type « Steal my trick in 10 seconds ».
+- Essai : `defi-a1-006` (« I get up at six every day. » → « seven »), à montrer à JG avant de généraliser.
