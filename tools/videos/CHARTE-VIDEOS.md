@@ -132,7 +132,7 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 
 ## 13. Shorts « One take » (JG, 29/12/2026, d'après ses statistiques TikTok Creator Insights)
 
-Nouveau modèle pour les Shorts d'anglais **pas encore publiés** (les Shorts A1-001 à A1-031 déjà programmés ne changent pas ; reprise à partir d'A1-032). Fabriqué par `tools/videos/manga/shorts_defi.py` (storyboards `defi-<id>`), rendu avec `render-videos.yml` (`parts=manga`), on garde seulement `defi-<id>-short.mp4` et `.srt`.
+Nouveau modèle pour les Shorts d'anglais **pas encore publiés** (les Shorts A1-001 à A1-040 déjà programmés ne changent pas ; le format commence à A2-041). Fabriqué par `tools/videos/manga/shorts_defi.py` (storyboards `defi-<id>`), rendu avec `render-videos.yml` (`parts=manga`), on garde seulement `defi-<id>-short.mp4` et `.srt`.
 
 - **20 à 30 secondes**, John seul, vertical 9:16, sans logo ni lien.
 - **Un défi dès la première seconde**, à l'écran et à la voix : « Can you say this in one take? ».
