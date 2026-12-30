@@ -229,4 +229,23 @@ if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",()
     if(x.dataset.videoBadge){x.textContent=x.dataset.videoBadge;x.classList.remove("lesson-upcoming");x.classList.add("lesson-video");return;}
     const tpl=x.querySelector("template");if(tpl)x.replaceWith(tpl.content.cloneNode(true));
   });
+  /* Home: latest video lessons, re-checked against today's date (the page is rebuilt only twice a day). */
+  const rv=document.querySelector("[data-recent-videos]");
+  if(rv){
+    const now=Date.now(),cards=[...rv.querySelectorAll("[data-pub]")];
+    const pub=cards.filter(c=>Date.parse(c.dataset.pub)<=now).sort((a,b)=>Date.parse(b.dataset.pub)-Date.parse(a.dataset.pub));
+    cards.forEach(c=>{c.hidden=true;});
+    pub.slice(0,4).forEach((c,i)=>{c.hidden=false;rv.appendChild(c);c.classList.toggle("is-new",i===0);});
+    const nx=document.querySelector("[data-vid-next]");if(nx&&Date.parse(nx.dataset.vidNext)<=now)nx.hidden=true;
+  }
+});
+/* Light YouTube player: the real player loads only when the learner presses play (saves data on small phones). */
+if(typeof document!=="undefined")document.addEventListener("click",ev=>{
+  const b=ev.target.closest&&ev.target.closest("button.yt-lite[data-yt]");if(!b)return;
+  const f=document.createElement("iframe");
+  f.src="https://www.youtube.com/embed/"+encodeURIComponent(b.dataset.yt)+"?rel=0&autoplay=1";
+  f.title=b.getAttribute("aria-label")||"YouTube";
+  f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;
+  b.replaceWith(f);f.focus();
 });
