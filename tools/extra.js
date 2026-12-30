@@ -114,6 +114,18 @@ document.addEventListener("DOMContentLoaded",()=>{
   })();
 
 
+  const levelBar=document.querySelector('[data-studio-levels]');
+  if(levelBar){
+    const buttons=[...levelBar.querySelectorAll('[data-studio-level]')],key='jg-studio-level-v1';
+    const show=lv=>{
+      document.querySelectorAll('.studio-card[data-level]').forEach(card=>{card.hidden=!(lv==='all'||card.dataset.level===lv||card.dataset.level==='ALL');});
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.studioLevel===lv)));
+    };
+    let start='A1';try{start=localStorage.getItem(key)||'A1';}catch(e){}
+    if(!buttons.some(b=>b.dataset.studioLevel===start))start='A1';
+    buttons.forEach(b=>b.addEventListener('click',()=>{show(b.dataset.studioLevel);try{localStorage.setItem(key,b.dataset.studioLevel);}catch(e){}}));
+    levelBar.hidden=false;show(start);
+  }
   const studioCards=[...document.querySelectorAll('.studio-card[data-activity-id]')];
   if(studioCards.length){
     const progressKey='jg-studio-progress-v1',checklistKey='jg-studio-checklists-v1',vocabKey='jg-studio-vocab-drafts-v1';

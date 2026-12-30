@@ -397,3 +397,10 @@
 /* Library: shorter cards (the full introduction is on the lesson page) */
 .lesson-card>p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .pillars .pillar{min-width:0}
+/* Studios: one activity per level (2026-12-30) */
+.studio-set{display:flex;flex-direction:column;gap:18px;min-width:0}
+.studio-set>.studio-card{flex:1}
+.studio-level-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.studio-level-bar>span{font-weight:750;margin-right:4px}
+.studio-level-button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-weight:750;cursor:pointer;min-height:40px}
+.studio-level-button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
