@@ -17,6 +17,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from datetime import datetime, timezone
 from urllib.parse import quote
 
 import site_audio  # noqa: E402
@@ -211,8 +212,8 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
-<div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches-résumés (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
+<div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
 """
@@ -243,27 +244,65 @@ def word_say(word, sentence):
     return f"{word[0].upper() + word[1:]}. {say}" if re.fullmatch(r"[A-Za-z' ’-]+", word) else say
 
 
+CHANNEL = "https://www.youtube.com/@JGsLearningEnglish"
+FICHES = {k: v for k, v in json.loads((ROOT / "data" / "fiches.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def fiche_size(f):
+    return round((ROOT / "fiches" / f["file"]).stat().st_size / 1024)
+
+
+def day_label(iso):
+    """'3 January' / '3 janvier' from an ISO date-time."""
+    y, m, d = iso[:10].split("-")
+    return f"{int(d)} {(MOIS if LANG == 'fr' else MONTHS)[int(m) - 1]}"
+
+
+def yt_lite(vid, title):
+    """Light YouTube player: a thumbnail (about 20 KB) until the learner presses play, then the real player.
+    Saves about 1 MB per page on a small phone or a slow connection."""
+    return (f'<button class="yt-lite" type="button" data-yt="{vid}" aria-label="{t("Play the video", "Lire la vidéo")} : {e(title)}">'
+            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" srcset="https://i.ytimg.com/vi/{vid}/mqdefault.jpg 320w, https://i.ytimg.com/vi/{vid}/hqdefault.jpg 480w, https://i.ytimg.com/vi/{vid}/sddefault.jpg 640w" '
+            f'sizes="(max-width:600px) 100vw, 760px" width="480" height="270" loading="lazy" decoding="async" alt="" onerror="this.remove()">'
+            f'<span class="yt-lite-play" aria-hidden="true"></span></button>')
+
+
+def fiche_links(lesson, up="../../"):
+    items = FICHES.get(lesson or "", [])
+    if not items:
+        return ""
+    root = up + ("../" if LANG == "en" else "")  # the PDFs live once, in docs/fiches/
+    lis = "".join(f'<li><a href="{root}fiches/{f["file"]}" download>{e(f[LANG])}</a> <span class="muted">(PDF, {fiche_size(f)} {t("KB", "Ko")})</span></li>' for f in items)
+    return f'<div class="fiche-box"><strong>{t("One-page summary to download", "Fiche-résumé à télécharger")}</strong><ul>{lis}</ul></div>'
+
+
+def short_links():
+    return (f'<p class="short-links"><strong>{t("Short format", "Format court")}</strong> · '
+            f'{t("The Shorts of this lesson are on", "Les Shorts de cette leçon passent sur")} <a href="{CHANNEL}/shorts" target="_blank" rel="noopener">YouTube Shorts ↗</a>, '
+            f'{t("TikTok and Instagram (JG’s Learning English).", "TikTok et Instagram (JG’s Learning English).")}</p>')
+
+
 def video_slots(soon_text=None, lesson=None):
-    soon_text = soon_text or t("Video coming soon", "Vidéo bientôt disponible")
     yt = VIDEOS.get(lesson or "")
+    fiche = fiche_links(lesson)
     player = ""
     if yt:
         title = t("Video lesson", "Leçon en vidéo")
         player = (f'<section class="video-section" data-ws="listening" aria-label="{title}"><h2>{title}</h2>'
-                f'<figure class="video-slot video-slot-yt video-slot-main"><div class="video-frame video-frame-16x9">'
-                f'<iframe src="https://www.youtube.com/embed/{yt["id"]}?rel=0" title="{title} — YouTube" loading="lazy" '
-                f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
-                f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
-                f'<figcaption class="video-caption">{t("In English, with English subtitles. French notes appear on screen.", "En anglais, avec sous-titres anglais. Les notes en français apparaissent à l’écran.")} '
-                f'<a href="https://www.youtube.com/watch?v={yt["id"]}" target="_blank" rel="noopener">{t("Watch on YouTube ↗", "Voir sur YouTube ↗")}</a></figcaption></figure></section>')
+                  f'<figure class="video-slot video-slot-yt video-slot-main"><div class="video-frame video-frame-16x9">{yt_lite(yt["id"], title)}</div>'
+                  f'<figcaption class="video-caption">{t("In English, with English subtitles. French notes appear on screen.", "En anglais, avec sous-titres anglais. Les notes en français apparaissent à l’écran.")} '
+                  f'<a href="https://www.youtube.com/watch?v={yt["id"]}" target="_blank" rel="noopener">{t("Watch on YouTube ↗", "Voir sur YouTube ↗")}</a></figcaption></figure>'
+                  f'{short_links()}{fiche}</section>')
         if not yt.get("from"):
             return player
     # A scheduled video: the "coming soon" slot is replaced by the player, in the browser, once the date has passed.
     later = f' data-video-from="{yt["from"]}"' if yt else ""
-    return (f'<section class="video-section" data-ws="listening" aria-label="{t("Videos", "Vidéos")}"{later}><h2>{t("Videos", "Vidéos")}</h2><div class="video-grid">'
-            f'<figure class="video-slot video-slot-yt"><figcaption class="video-caption">YouTube · {t("explanation", "explication")}</figcaption><div class="video-frame video-frame-16x9 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
-            f'<figure class="video-slot video-slot-tt"><figcaption class="video-caption">{t("Short format · to imitate", "Format court · à imiter")}</figcaption><div class="video-frame video-frame-9x16 video-frame-soon"><span class="video-soon">{soon_text}</span></div></figure>'
-            f'</div><p class="muted"><small>{t("Videos will appear here as soon as they are published.", "Les vidéos apparaîtront ici dès leur publication.")}</small></p>{f"<template>{player}</template>" if player else ""}</section>')
+    when = (t(f"Video out on {day_label(yt['from'])}", f"Vidéo en ligne le {day_label(yt['from'])}") if yt
+            else (soon_text or t("Video coming soon", "Vidéo bientôt disponible")))
+    return (f'<section class="video-section video-section-soon" data-ws="listening" aria-label="{t("Video", "Vidéo")}"{later}><h2>{t("Video lesson", "Leçon en vidéo")}</h2>'
+            f'<div class="video-frame video-frame-16x9 video-frame-soon"><span class="video-soon">{when}</span></div>'
+            f'<p class="muted"><small>{t("The video appears here on its publication day. Until then, the written lesson below is complete.", "La vidéo apparaîtra ici le jour de sa sortie. D’ici là, la leçon écrite ci-dessous est complète.")}</small></p>{fiche}'
+            f'{f"<template>{player}</template>" if player else ""}</section>')
 
 
 def video_badge(n):
@@ -314,13 +353,56 @@ def search_index():
     ]
 
 
+def published_videos(now=None):
+    """Lessons whose long video is public at build time, newest first (a video with no date counts as already public)."""
+    now = now or datetime.now(timezone.utc)
+    out = []
+    for k, v in VIDEOS.items():
+        when = datetime.fromisoformat(v["from"]) if v.get("from") else None
+        out.append((k, v, when))
+    out.sort(key=lambda x: (x[2] or datetime(2000, 1, 1, tzinfo=timezone.utc), x[0]), reverse=True)
+    return [x for x in out if x[2] is None or x[2] <= now], [x for x in reversed(out) if x[2] and x[2] > now]
+
+
+def recent_videos():
+    """Home block: the latest lessons in video, newest first. The browser re-checks the dates so that the block
+    stays right between two builds (the site is rebuilt twice a day with the news)."""
+    by_id = {lid(n): n for n in NOTIONS}
+    pub, coming = published_videos()
+    cards = []
+    for rank, (k, v, when) in enumerate(pub + coming):
+        n = by_id.get(k)
+        if not n:
+            continue
+        hidden = "" if rank < 4 and rank < len(pub) else " hidden"
+        frm = f' data-pub="{v["from"]}"' if v.get("from") else ' data-pub="2000-01-01T00:00:00Z"'
+        new = " is-new" if rank == 0 and pub else ""
+        cards.append(f'<a class="card vid-card{new}" href="lessons/{k}/"{frm}{hidden}><span class="vid-thumb"><img src="https://i.ytimg.com/vi/{v["id"]}/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt="" onerror="this.remove()"><span class="yt-lite-play" aria-hidden="true"></span></span>'
+                     f'<span class="vid-meta"><span class="lesson-code">{n["niveau"]} · {n["n"]:03d}</span><span class="badge lesson-video vid-new">{t("New", "Nouveau")}</span></span>'
+                     f'<h3>{e(n["titre"])}</h3><span class="text-link">{t("Watch and practise", "Regarder et s’exercer")} →</span></a>')
+    if not cards:
+        return ""
+    nxt = coming[0] if coming else None
+    nxt_html = ""
+    if nxt and nxt[0] in by_id:
+        n = by_id[nxt[0]]
+        nxt_html = (f'<p class="vid-next" data-vid-next="{nxt[1]["from"]}">{t("Next video", "Prochaine vidéo")} : <a class="text-link" href="lessons/{nxt[0]}/">{n["niveau"]} · {n["n"]:03d} — {e(n["titre"])}</a>, '
+                    f'{t("on", "le")} {day_label(nxt[1]["from"])}.</p>')
+    fiches = (f'<p class="vid-fiches">{t("Short of data? Each lesson also exists as a written page that works offline once loaded, and some as a one-page PDF summary:", "Peu de données ? Chaque leçon existe aussi en page écrite, et certaines en fiche PDF d’une page :")} '
+              f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches-résumés")} →</a></p>') if FICHES else ""
+    return (f'<section class="section vid-section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Lessons in video", "Leçons en vidéo")}</span>'
+            f'<h2>{t("Today’s lesson, and the ones before.", "La leçon du jour, et les précédentes.")}</h2></div>'
+            f'<p>{t("A new video lesson every day, in order, from A1 upwards. Each one comes with its written lesson, its exercises and its words to hear.", "Une nouvelle leçon en vidéo chaque jour, dans l’ordre, à partir de l’A1. Chacune a sa leçon écrite, ses exercices corrigés et ses mots à écouter.")} '
+            f'<a class="text-link" href="{CHANNEL}" target="_blank" rel="noopener">{t("YouTube channel", "Chaîne YouTube")} ↗</a></p></div>'
+            f'<div class="vid-grid" data-recent-videos>{"".join(cards)}</div>{nxt_html}{fiches}</div></section>')
+
+
 # --------------------------------------------------------------------------- pages
 def build_home():
     counts = {c: sum(1 for n in NOTIONS if n["niveau"] == c) for c in NIV}
     lv = "".join(
         f'<a class="card path-card" data-number="{l["code"]}" href="path/#{l["code"].lower()}"><div class="card-top"><span class="icon-tile">{l["code"]}</span><span class="tag">{EN[l["code"]]}</span></div>'
         f'<h3>{e(NIVEAUX_DETAIL[l["code"]]["titre"])}</h3><p>{e(l["themes"])}</p><span class="text-link">{t("See the level", "Voir le niveau")} · {plural(counts[l["code"]], "lesson", "leçon")} →</span></a>' for l in NIVEAUX)
-    une = next(n for n in NOTIONS if n["n"] == 96)
     themes = "".join(
         f'<a class="card" href="speak/#universe-{i + 1:02d}"><div class="card-top"><span class="icon-tile">{i + 1:02d}</span><span class="tag">{t("Speak", "Parler")}</span></div><h3>{e(g)}</h3><p>{e(d)}</p><span class="text-link">{sum(1 for topic in SPEAKING["topics"] if topic["category_id"] == f"universe-{i+1:02d}")} {t("topics", "sujets")} →</span></a>'
         for i, (g, d, tp) in enumerate(THEMES[:3]))
@@ -337,15 +419,14 @@ def build_home():
 <p class="lead">{t("Complete lessons to understand each point, exercises with answers to make it stick, and a conversation lab to talk about your real life, at your own pace. Everything here is in English, so you learn by living the language.",
                    "Des leçons complètes, expliquées en français, pour comprendre chaque notion, des exercices corrigés pour la retenir et un laboratoire de conversation pour parler de ta vraie vie, à ton rythme. Envie d’immersion totale ? Le bouton EN, en haut, passe tout le site en anglais.")}</p>
 <div class="hero-actions"><a class="button button-primary" href="path/">{t("Discover the path", "Découvrir le parcours")} <span aria-hidden="true">→</span></a><a class="button button-light" href="lessons/">{t("Explore the lessons", "Explorer les leçons")}</a></div>
-<div class="hero-proof"><span><strong>{len(NIVEAUX)}</strong> {t("levels, from A1 to C1", "niveaux, de A1 à C1")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>{len(SPEAKING["topics"])}</strong> {t("speaking topics", "sujets pour parler")} · {ready_short}</span><span><strong>6</strong> {t("workshops · pilot activities", "ateliers · activités pilotes")}</span></div>
-</div><aside class="hero-note"><img class="hero-logo" src="{logo}" width="280" height="280" alt="{t("JG’s Learning English logo", "Logo JG’s Learning English")}"><strong>{t("One promise: really speak.", "Une promesse : parler vraiment.")}</strong><p>{t("Understand the rule, hear it, repeat it, then use it to talk about yourself. Every lesson links grammar, vocabulary and pronunciation.", "Comprendre la règle, l’entendre, la répéter, puis s’en servir pour parler de soi. Chaque leçon relie grammaire, vocabulaire et prononciation.")}</p></aside></div></section>
-<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")} {t("For now, each workshop offers one pilot activity.", "Pour l’instant, chaque atelier propose une activité pilote.")}</p></div>
-<div class="grid-ws">{workshops("")}</div></div></section>
+<div class="hero-proof"><span><strong>{len(NIVEAUX)}</strong> {t("levels, from A1 to C1", "niveaux, de A1 à C1")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>{len(SPEAKING["topics"])}</strong> {t("speaking topics", "sujets pour parler")} · {ready_short}</span><span><strong>{len(published_videos()[0])}</strong> {t("lessons in video so far", "leçons en vidéo à ce jour")}</span></div>
+</div><aside class="hero-note"><img class="hero-logo" src="{logo}" srcset="{logo.replace("512", "192")} 192w, {logo} 512w" sizes="(max-width:600px) 1px, 280px" width="280" height="280" loading="lazy" alt="{t("JG’s Learning English logo", "Logo JG’s Learning English")}"><strong>{t("One promise: really speak.", "Une promesse : parler vraiment.")}</strong><p>{t("Understand the rule, hear it, repeat it, then use it to talk about yourself. Every lesson links grammar, vocabulary and pronunciation.", "Comprendre la règle, l’entendre, la répéter, puis s’en servir pour parler de soi. Chaque leçon relie grammaire, vocabulaire et prononciation.")}</p></aside></div></section>
+{recent_videos()}
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Start here", "Commencer ici")}</span><h2>{t("Choose your level.", "Choisis ton niveau.")}</h2></div><p>{t("Not sure of your level? The free", "Pas sûr de ton niveau ? Le test gratuit")} <a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">EF SET ↗</a> {t("test measures it in about fifty minutes.", "le mesure en une cinquantaine de minutes.")}</p></div>
 <div class="grid-3 grid-levels">{lv}</div></div></section>
-<section class="section feature-section"><div class="container"><div class="feature-panel"><div class="feature-copy"><span class="eyebrow">{t("Featured", "À la une")} · B1 · {une["n"]}</span><span class="feature-kicker">{t("Imagine, dream, advise", "Imaginer, rêver, conseiller")}</span><h2>{e(une["titre"])}</h2><p>{e(une["intro"])} {t("“If I were you…”, “What would you do if…”: you hear this structure everywhere, in job interviews and among friends.", "« If I were you… », « What would you do if… » : on entend cette structure partout, en entretien comme entre amis.")}</p><div class="feature-meta"><span>{t("Rule and examples", "Règle et exemples")}</span><span>{t("5 words to hear", "5 mots à écouter")}</span><span>{t("Exercise with answers", "Exercice corrigé")}</span></div><a class="button button-primary" href="lessons/{lid(une)}/">{t("Explore the lesson", "Découvrir la leçon")} <span aria-hidden="true">→</span></a></div>
-<div class="feature-visual" aria-hidden="true"><div class="feature-visual-top"><span>SECOND CONDITIONAL</span><span>B1</span></div><div class="feature-sentence"><p><b>If</b> I <em>had</em> more time,</p><p>I <em>would</em> learn Spanish.</p><small>If + past simple → would + {t("base verb", "base verbale")}</small></div><div class="feature-visual-foot"><strong>If I were you…</strong><span>{t("giving advice", "donner un conseil")}</span></div></div></div></div></section>
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Speak English in Real Life</span><h2>{t("Talk about everyday life.", "Parler de la vie de tous les jours.")}</h2></div><p>{home_speak_intro}</p></div><div class="grid-3">{themes}</div><p style="margin-top:22px"><a class="button button-outline" href="speak/">{home_speak_link} →</a></p></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")} {t("For now, each workshop offers one pilot activity.", "Pour l’instant, chaque atelier propose une activité pilote.")}</p></div>
+<div class="grid-ws">{workshops("")}</div></div></section>
 <section class="section-tight"><div class="container"><div class="quote-panel"><div><span class="eyebrow">{e(SITE)}</span><h2>{t("One lesson at a time.", "Une leçon à la fois.")}</h2><p>{t("You don't need to know everything to start. One lesson, a little regularity and the wish to speak are enough.", "Pas besoin de tout savoir pour commencer. Une leçon, un peu de régularité et l’envie de parler suffisent.")}</p></div><a class="button button-primary" href="about/">{t("About the project", "À propos du projet")} →</a></div></div></section>{newsletter()}"""
     write("index.html", page(f"{SITE} — {t('Learn English. Speak your life.', 'Apprends l’anglais. Parle de ta vie.')}", body, 0, ""))
     write("search-index.json", json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
@@ -835,6 +916,31 @@ def build_studios():
             + f'<div class="quote-panel" style="margin-top:48px"><div><span class="eyebrow">{t("A learning loop", "Une boucle d’apprentissage")}</span><h2>{t("Learn it. Practise it. Retrieve it. Use it.", "Apprendre. S’entraîner. Retrouver. Utiliser.")}</h2><p>{t("A studio activity should never be an isolated click: it should send you back to a lesson, prepare you for a real conversation or strengthen your next review.", "Une activité de studio ne doit jamais être un clic isolé : elle doit te ramener vers une leçon, te préparer à une vraie conversation ou renforcer ta prochaine révision.")}</p></div><a class="button button-primary" href="../path/">{t("Explore the A1–C1 path", "Explorer le parcours A1–C1")} →</a></div></div></section>')
     write("studios/index.html", page(f"{t('Practice Studios', 'Studios d’entraînement')} — {SITE}", body, 1, "studios/", "studios/"))
 
+def build_fiches():
+    """fiches/: every one-page PDF summary, newest lesson first. The PDFs are copied once, into docs/fiches/."""
+    if LANG == "fr":
+        for items in FICHES.values():
+            for f in items:
+                write(f"fiches/{f['file']}", (ROOT / "fiches" / f["file"]).read_bytes())
+    by_id = {lid(n): n for n in NOTIONS}
+    root = "../" if LANG == "en" else ""
+    rows = ""
+    for k in sorted(FICHES, reverse=True):
+        n = by_id.get(k)
+        for f in FICHES[k]:
+            kind = t("Carousel", "Carrousel") if f.get("kind") == "carousel" else t("Evening summary", "Fiche du soir")
+            rows += (f'<article class="card fiche-card"><div class="card-top"><span class="lesson-code">{k.upper().replace("-", " · ")}</span><span class="tag">{kind}</span></div>'
+                     f'<h3>{e(f[LANG])}</h3><p class="muted">PDF · {fiche_size(f)} {t("KB", "Ko")}{f" · {date_en(f["date"])}" if f.get("date") else ""}</p>'
+                     f'<div class="card-bottom"><a class="button button-dark" href="../{root}fiches/{f["file"]}" download>{t("Download", "Télécharger")}</a>'
+                     f'{f' <a class="text-link" href="../lessons/{k}/">{t("The full lesson", "La leçon complète")} →</a>' if n else ""}</div></article>')
+    body = (hero_page([t("Summary sheets", "Fiches-résumés")], t("Light PDF · free", "PDF léger · gratuit"), t("Summary sheets", "Fiches-résumés"),
+                      t("One page per lesson, to keep on your phone and read without a connection. The video and the full lesson stay on the lesson page.",
+                        "Une page par leçon, à garder sur ton téléphone et à relire sans connexion. La vidéo et la leçon complète restent sur la page de la leçon."), 1)
+            + f'<section class="section"><div class="container"><div class="grid-3">{rows}</div></div></section>')
+    write("fiches/index.html", page(f"{t('Summary sheets', 'Fiches-résumés')} — {SITE}", body, 1, "fiches/", "",
+                                    t("Free one-page PDF summaries of the English lessons, light for any phone.", "Fiches-résumés PDF gratuites des leçons d’anglais, une page, légères pour tous les téléphones.")))
+
+
 def build_review():
     cards = []
     for n in NOTIONS:
@@ -1051,6 +1157,7 @@ def build_language(lang):
     for i, n in enumerate(NOTIONS):
         build_lesson(i, n)
     build_review()
+    build_fiches()
     build_news()
     build_about()
     build_account()
@@ -1081,7 +1188,7 @@ def build_legacy_redirects():
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "docs") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "docs", "fiches") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
