@@ -178,6 +178,7 @@
 .news-learning{margin:14px 0;padding:12px;background:var(--surface-2);border-radius:var(--radius-m)}
 .news-learning summary{cursor:pointer;font-weight:700}
 @media(max-width:700px){.speaking-unit>summary{align-items:flex-start}.speaking-unit-body{padding:14px}}
+.speaking-topic{min-width:0}.speaking-unit .words{min-width:480px}
 
 
 /* Site-wide search */
