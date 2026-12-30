@@ -146,9 +146,46 @@ PILOTS = {
 }
 }
 
+import json as _json
+from pathlib import Path as _Path
+
+UNITS_DIR = _Path(__file__).resolve().parent / "data" / "speak"
+_BILINGUAL = ("scenario", "grammar", "pronunciation", "roleplay", "free_speaking", "writing")
+
+
+def _localise(raw, lang):
+    """One bilingual unit file entry -> the unit for one language.
+
+    Text fields are [english, french]. Expressions and questions are [english, french translation];
+    the French page shows "english — french". Vocabulary rows are [expression, example, meaning, sens]."""
+    i = 0 if lang == "en" else 1
+    unit = {k: raw[k][i] for k in _BILINGUAL}
+    unit["outcomes"] = [x[i] for x in raw["outcomes"]]
+    unit["self_check"] = [x[i] for x in raw["self_check"]]
+    unit["dialogue"] = [list(x) for x in raw["dialogue"]]
+    unit["expressions"] = [x[0] if lang == "en" else f"{x[0]} — {x[1]}" for x in raw["expressions"]]
+    unit["questions"] = [x[0] if lang == "en" else f"{x[0]} — {x[1]}" for x in raw["questions"]]
+    unit["vocabulary"] = [[a, b, c if lang == "en" else d] for a, b, c, d in raw["vocabulary"]]
+    if raw.get("related"):
+        unit["related_lesson_ids"] = list(raw["related"])
+    return unit
+
+
+def load_units(lang):
+    """(topic id, level) -> unit, from every tools/data/speak/*.json file (lists of units)."""
+    units = {}
+    for path in sorted(UNITS_DIR.glob("*.json")):
+        for raw in _json.loads(path.read_text(encoding="utf-8")):
+            key = (raw["topic"], raw["level"])
+            assert key not in units, f"Duplicate Speak unit {key} in {path.name}"
+            units[key] = _localise(raw, lang)
+    return units
+
+
 def build_catalogue(themes, lang):
     additions = ADDITIONS[lang]
     pilots = PILOTS[lang]
+    units = load_units(lang)
     categories, topics = [], []
     for ci, (category_title, category_desc, base_topics) in enumerate(themes):
         category_id = f"universe-{ci+1:02d}"
@@ -174,6 +211,12 @@ def build_catalogue(themes, lang):
             topics.append({"id":topic_id,"category_id":category_id,"tag":tag,"title":title,"description":desc,
                            "keywords":[x.strip() for x in keywords.split("·")],
                            "levels":{level:{"status":"planned"} for level in LEVELS},"related_lesson_ids":[]})
+    known = {topic["id"] for topic in topics}
+    for (topic_id, level), unit in units.items():
+        assert topic_id in known and level in LEVELS, f"Unknown Speak unit {topic_id} {level}"
+        topic = next(x for x in topics if x["id"] == topic_id)
+        assert topic["levels"][level]["status"] == "planned", f"Speak unit {topic_id} {level} already exists"
+        topic["levels"][level] = {"status": "published", **unit}
     return {
         "version":1,"levels":list(LEVELS),
         "entry_point":{"id":"start-from-zero","title":"Start from zero" if lang=="en" else "Commencer de zéro",
@@ -197,4 +240,5 @@ def validate_catalogue(catalogue):
                 required={"scenario","outcomes","dialogue","expressions","vocabulary","grammar","pronunciation","questions","roleplay","free_speaking","writing","self_check"}
                 assert required.issubset(unit), f"Incomplete unit {topic['id']} {level}"
                 assert unit["dialogue"] and unit["vocabulary"] and unit["questions"]
+                assert all(isinstance(i, int) and 1 <= i <= 290 for i in unit.get("related_lesson_ids", []))
     return True

@@ -417,7 +417,7 @@ def build_home():
     speaking_count = len(SPEAKING["topics"])
     ready = sum(1 for topic in SPEAKING["topics"] for lv in SPEAKING["levels"] if topic["levels"][lv]["status"] == "published")
     ready_short = t(f"{ready} {'units' if ready > 1 else 'unit'} ready", f"{ready} {'unités prêtes' if ready > 1 else 'unité prête'}")
-    home_speak_intro = t(f"Waking up, hobbies, work, family… {speaking_count} topics to build fluency, with model dialogues and guided practice.", f"Le réveil, les loisirs, le travail, la famille… {speaking_count} sujets pour gagner en aisance, avec des dialogues modèles et des activités guidées.") + " " + t(f"{speaking_count} topics, {ready_short} for now: the others are being written.", f"{speaking_count} sujets, dont {ready_short} pour l’instant : les autres sont en cours d’écriture.")
+    home_speak_intro = t(f"Waking up, hobbies, work, family… {speaking_count} topics to build fluency, with model dialogues and guided practice.", f"Le réveil, les loisirs, le travail, la famille… {speaking_count} sujets pour gagner en aisance, avec des dialogues modèles et des activités guidées.") + " " + (t(f"Every topic already has a complete unit ({ready_short}); the other levels follow.", f"Chaque sujet a déjà son unité complète ({ready_short}) ; les autres niveaux suivent.") if all(any(topic["levels"][lv]["status"] == "published" for lv in SPEAKING["levels"]) for topic in SPEAKING["topics"]) else t(f"{speaking_count} topics, {ready_short} for now: the others are being written.", f"{speaking_count} sujets, dont {ready_short} pour l’instant : les autres sont en cours d’écriture."))
     home_speak_link = t(f"See all {speaking_count} topics", f"Voir les {speaking_count} sujets")
     body = f"""<section class="hero"><div class="hero-inner"><div>
 <p class="hero-greeting" lang="en">Hello and welcome to my world!</p>
@@ -473,7 +473,7 @@ def _speaking_unit(topic, level, unit):
     checks = "".join(f"<li>{e(x)}</li>" for x in unit["self_check"])
     speech = e(" ".join(line for _, line in unit["dialogue"]))
     key = topic["id"] + "-" + level.lower()
-    related = [n for n in NOTIONS if n["n"] in topic.get("related_lesson_ids", [])]
+    related = [n for n in NOTIONS if n["n"] in unit.get("related_lesson_ids", topic.get("related_lesson_ids", []))]
     related_html = "".join(f'<li><a href="../lessons/{lid(n)}/">{n["n"]} · {e(n["titre"])}</a></li>' for n in related)
     related_block = f'<h4>{t("Related grammar lessons", "Leçons de grammaire liées")}</h4><ul>{related_html}</ul>' if related else ""
     return (

@@ -23,11 +23,25 @@ contextual vocabulary, useful grammar, pronunciation focus, guided questions,
 role-play, personalisation, writing task and self-check. Media assets are
 separate: browser speech synthesis is not described as recorded human audio.
 
-The initial published pilots are A1 **Daily routine** and A2 **Food and dining
-out**. All other topic/level combinations remain planned until fully authored.
+The first pilots were A1 **Daily routine** and A2 **Food and dining out**
+(`PILOTS` in `tools/speaking.py`). Since 2026-12-30 (JG: "the site must be
+almost complete, only the videos may be missing") every topic has at least one
+complete unit. The other units live in `tools/data/speak/*.json` (one list of
+units per universe), with French and English in the same record:
+
+- text fields are `[english, french]`;
+- `expressions` and `questions` are `[english, french translation]` (the French
+  page shows "english — french");
+- `vocabulary` rows are `[expression, example, meaning in English, sens en français]`;
+- `dialogue` lines are `[speaker, English line]` (the same in both editions);
+- `related` lists the numbers of the lessons that teach the grammar used.
+
+A new level of a topic is a new record with the same `topic` and another
+`level`. Topic/level combinations without a record stay planned.
 
 ## Validation
 
 Run `python3 tools/validate_speaking.py` to check bilingual topic-ID parity,
-six universes, topic count and published-unit completeness. The normal site
+six universes, topic count, published-unit completeness, at least one unit per
+topic and the no-abbreviation rule (someone, something in full). The normal site
 build also validates each language catalogue.
