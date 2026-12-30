@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     cards.forEach(card=>{
       const text=(card.textContent+" "+(card.dataset.keywords||"")).toLocaleLowerCase();
       const category=card.dataset.category||"all";
-      card.hidden=!(text.includes(q)&&(f==="all"||f===category));
+      card.hidden=!(text.includes(q)&&(f==="all"||f===category||(f==="video"&&!!card.querySelector(".lesson-video"))));
       if(!card.hidden)visible++;
     });
     sections.forEach(sec=>{
