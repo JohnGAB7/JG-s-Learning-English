@@ -386,7 +386,7 @@ def recent_videos():
     nxt_html = ""
     if nxt and nxt[0] in by_id:
         n = by_id[nxt[0]]
-        nxt_html = (f'<p class="vid-next" data-vid-next="{nxt[1]["from"]}">{t("Next video", "Prochaine vidéo")} : <a class="text-link" href="lessons/{nxt[0]}/">{n["niveau"]} · {n["n"]:03d} — {e(n["titre"])}</a>, '
+        nxt_html = (f'<p class="vid-next" data-vid-next="{nxt[1]["from"]}">{t("Next video:", "Prochaine vidéo :")} <a class="text-link" href="lessons/{nxt[0]}/">{n["niveau"]} · {n["n"]:03d} — {e(n["titre"])}</a>, '
                     f'{t("on", "le")} {day_label(nxt[1]["from"])}.</p>')
     fiches = (f'<p class="vid-fiches">{t("Short of data? Each lesson also exists as a written page that works offline once loaded, and some as a one-page PDF summary:", "Peu de données ? Chaque leçon existe aussi en page écrite, et certaines en fiche PDF d’une page :")} '
               f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches-résumés")} →</a></p>') if FICHES else ""
