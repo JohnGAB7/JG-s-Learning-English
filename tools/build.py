@@ -432,7 +432,7 @@ def build_home():
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Start here", "Commencer ici")}</span><h2>{t("Choose your level.", "Choisis ton niveau.")}</h2></div><p>{t("Not sure of your level? The free", "Pas sûr de ton niveau ? Le test gratuit")} <a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">EF SET ↗</a> {t("test measures it in about fifty minutes.", "le mesure en une cinquantaine de minutes.")}</p></div>
 <div class="grid-3 grid-levels">{lv}</div></div></section>
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Speak English in Real Life</span><h2>{t("Talk about everyday life.", "Parler de la vie de tous les jours.")}</h2></div><p>{home_speak_intro}</p></div><div class="grid-3">{themes}</div><p style="margin-top:22px"><a class="button button-outline" href="speak/">{home_speak_link} →</a></p></div></section>
-<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")} {t("For now, each workshop offers one pilot activity.", "Pour l’instant, chaque atelier propose une activité pilote.")}</p></div>
+<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")} {t("Each workshop offers one activity per level, from A1 to C1.", "Chaque atelier propose une activité par niveau, de A1 à C1.")}</p></div>
 <div class="grid-ws">{workshops("")}</div></div></section>
 <section class="section-tight"><div class="container"><div class="quote-panel"><div><span class="eyebrow">{e(SITE)}</span><h2>{t("One lesson at a time.", "Une leçon à la fois.")}</h2><p>{t("You don't need to know everything to start. One lesson, a little regularity and the wish to speak are enough.", "Pas besoin de tout savoir pour commencer. Une leçon, un peu de régularité et l’envie de parler suffisent.")}</p></div><a class="button button-primary" href="about/">{t("About the project", "À propos du projet")} →</a></div></div></section>{newsletter()}"""
     write("index.html", page(f"{SITE} — {t('Learn English. Speak your life.', 'Apprends l’anglais. Parle de ta vie.')}", body, 0, ""))
@@ -724,30 +724,25 @@ def build_lesson(i, n):
 
 
 def build_studios():
-    """Build six practice experiences from the canonical lesson corpus."""
+    """Build the Practice Studios: one activity per Studio and per level (A1–C1), plus Memory & Review."""
     contract_errors = validate_activities(ACTIVITIES, NOTIONS)
     if contract_errors:
         raise ValueError("Invalid Studio activity contract: " + "; ".join(contract_errors))
-    activity_by_studio = {activity["studio_id"]: activity for activity in ACTIVITIES}
 
     def source_lesson(number):
         return next((item for item in NOTIONS if item.get("n") == number), None)
 
     def dialogue_for(item):
-        dialogue = (item or {}).get("dialogue") or {}
-        return dialogue.get("lignes") or []
+        return [line for line in (((item or {}).get("dialogue") or {}).get("lignes") or []) if len(line) >= 2]
 
     def lesson_link(item):
-        if not item:
-            return "../lessons/"
-        return f"../lessons/{lid(item)}/"
+        return f"../lessons/{lid(item)}/" if item else "../lessons/"
 
     def quiz_html(activity):
         quiz = activity["quiz"]
         key = activity["activity_id"]
         options = "".join(
-            f'<label><input type="radio" name="{e(key)}" value="{e(option["id"])}"> '
-            f'{e(t(option["en"], option["fr"]))}</label>'
+            f'<label><input type="radio" name="{e(key)}" value="{e(option["id"])}"> {e(t(option["en"], option["fr"]))}</label>'
             for option in quiz["options"]
         )
         return (
@@ -759,167 +754,120 @@ def build_studios():
             f'<p class="studio-feedback" data-quiz-feedback="{e(key)}" aria-live="polite"></p></div>'
         )
 
-    def activity_progress(activity):
-        key = e(activity["activity_id"])
-        return (
-            f'<p class="studio-progress" data-activity-status="{key}" role="status">'
-            f'{t("Not completed yet", "Pas encore terminée")}</p>'
-        )
-
     def completion_button(activity, label_en, label_fr):
-        key = e(activity["activity_id"])
+        return f'<button class="button button-outline" type="button" data-complete-activity="{e(activity["activity_id"])}" disabled>{t(label_en, label_fr)}</button>'
+
+    def checklist(activity, legend, items):
+        boxes = "".join(f'<label><input type="checkbox"> {e(x)}</label>' for x in items)
+        return f'<fieldset class="studio-self-check" data-activity-checklist="{activity["activity_id"]}"><legend>{legend}</legend>{boxes}</fieldset>'
+
+    def card(activity, number, studio_label, title, intro, body, lesson):
+        level = activity["level"]
+        meta = (f'<span>{t("Source lesson", "Leçon source")} {lesson["n"]:03d}</span><span>·</span>' if lesson else "") + f'<span>{t(activity["duration_en"], activity["duration_fr"])}</span>'
+        badge = (f'<span class="badge badge-level">{level}</span>' if level != "ALL" else f'<span class="badge badge-state">{t("All levels", "Tous niveaux")}</span>')
         return (
-            f'<button class="button button-outline" type="button" data-complete-activity="{key}" '
-            f'disabled>{t(label_en, label_fr)}</button>'
+            f'<article class="card ws-card studio-card" data-ws="{activity["studio_id"]}" data-level="{level}" data-activity-id="{activity["activity_id"]}" data-completion-rule="{activity["completion_rule"]}">'
+            f'<div class="studio-card-head"><span class="tag">{number} / {studio_label}</span>{badge}</div>'
+            f'<h3>{title}</h3><p>{intro}</p>'
+            f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(activity["outcome_en"], activity["outcome_fr"]))}</p>'
+            f'<div class="studio-activity-meta">{meta}</div>'
+            f'<p class="studio-progress" data-activity-status="{e(activity["activity_id"])}" role="status">{t("Not completed yet", "Pas encore terminée")}</p>'
+            f'{body}</article>'
         )
 
-    listening_activity = activity_by_studio["listening"]
-    listening_lesson = source_lesson(listening_activity["source_lesson_id"])
-    listening_lines = dialogue_for(listening_lesson)
-    listening_html = "".join(
-        f'<p><strong>{e(str(line[0]))}:</strong> {e(str(line[1]))}</p>'
-        for line in listening_lines if len(line) >= 2
+    def listening(activity):
+        lesson = source_lesson(activity["source_lesson_id"])
+        lines = dialogue_for(lesson)
+        voices = site_audio.cast([str(line[0]) for line in lines], "listening" if activity["level"] == "A2" else activity["activity_id"])
+        text = " ".join(str(line[1]) for line in lines)
+        turns = e(json.dumps([[voices[str(line[0])], str(line[1])] for line in lines], ensure_ascii=False))
+        transcript = "".join(f'<p><strong>{e(str(line[0]))}:</strong> {e(str(line[1]))}</p>' for line in lines)
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
+                f'<p>{t("Listen once without reading. Then answer the detail question below.", "Écoute une première fois sans lire. Réponds ensuite à la question de détail ci-dessous.")}</p>'
+                f'<button class="button button-primary" type="button" data-speak-text="{e(text)}" data-speak-turns="{turns}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
+                f'{quiz_html(activity)}'
+                f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{transcript}</div></details>'
+                f'<a class="text-link" href="{lesson_link(lesson)}">{t("Study the lesson behind this dialogue", "Étudier la leçon liée à ce dialogue")} →</a></div>'
+                f'<p class="studio-disclosure">{t("Press the button again to stop.", "Appuie de nouveau sur le bouton pour arrêter.")}</p>')
+        return card(activity, "01", "LISTENING", "Listening Studio", t("Train focused listening and confidence with a real lesson dialogue.", "Entraîne ton écoute ciblée et ta confiance avec un dialogue issu d’une leçon."), body, lesson)
+
+    def pronunciation(activity):
+        lesson = source_lesson(activity["source_lesson_id"])
+        line = str(dialogue_for(lesson)[0][1])
+        tips = "".join(f"<li>{e(str(point))}</li>" for point in ((lesson or {}).get("prononciation") or [])[:4])
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("Listen · mark · repeat", "Écoute · repère · répète")}</p>'
+                f'<p class="pronunciation-line" lang="en">{e(line)}</p>'
+                f'<div class="studio-button-row"><button class="button button-primary" type="button" data-speak-text="{e(line)}" data-speak-rate="0.82">{t("Slow model", "Modèle lent")}</button><button class="button button-outline" type="button" data-speak-text="{e(line)}" data-speak-rate="1">{t("Natural speed", "Vitesse naturelle")}</button></div>'
+                f'<p>{t("Repeat three times: first for accuracy, then for rhythm, then without looking.", "Répète trois fois : d’abord pour la précision, ensuite pour le rythme, enfin sans regarder.")}</p>'
+                f'<details><summary>{t("Pronunciation focus from the lesson", "Points de prononciation de la leçon")}</summary><ul class="studio-focus-list">{tips}</ul></details>'
+                + checklist(activity, t("My self-check", "Mon auto-évaluation"), [t("I stressed the key content words.", "J’ai accentué les mots porteurs de sens."), t("I kept the sentence groups smooth.", "J’ai gardé un rythme fluide entre les groupes de mots."), t("I repeated without reading the model.", "J’ai répété sans lire le modèle.")])
+                + f'<a class="text-link" href="{lesson_link(lesson)}">{t("Open the source lesson", "Ouvrir la leçon source")} →</a></div>'
+                f'{completion_button(activity, "Mark pronunciation practice complete", "Terminer la pratique de prononciation")}'
+                f'<p class="studio-completion-hint">{t("Complete all three checks to record this practice.", "Coche les trois critères pour valider cette pratique.")}</p>'
+                f'<p class="studio-disclosure">{t("This is guided self-assessment. The browser does not score your voice or accent.", "Il s’agit d’une auto-évaluation guidée. Le navigateur ne note pas ta voix ni ton accent.")}</p>')
+        return card(activity, "02", "PRONUNCIATION", "Pronunciation Lab", t("Move from hearing a model to producing a clearer, more controlled sentence.", "Passe de l’écoute d’un modèle à une production plus claire et mieux maîtrisée."), body, lesson)
+
+    def reading(activity):
+        lesson = source_lesson(activity["source_lesson_id"])
+        passage = "".join(f'<p><strong>{e(str(line[0]))}:</strong> {e(str(line[1]))}</p>' for line in dialogue_for(lesson))
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("Read for meaning", "Lire pour comprendre")}</p><h4>{e((lesson or {}).get("titre", ""))}</h4><div class="reading-passage" lang="en">{passage}</div>'
+                f'{quiz_html(activity)}'
+                f'<a class="text-link" href="{lesson_link(lesson)}">{t("Explore the language in its lesson", "Approfondir la langue dans la leçon")} →</a></div>')
+        return card(activity, "03", "READING", "Reading Room", t("Read a lesson dialogue carefully and locate a specific detail in context.", "Lis attentivement un dialogue de leçon et retrouve une information précise dans son contexte."), body, lesson)
+
+    def writing(activity):
+        lesson = source_lesson(activity["source_lesson_id"])
+        field = "studio-writing" if activity["activity_id"] == "writing-a2-041-recent-experience" else "studio-writing-" + activity["level"].lower()
+        lo, hi = activity["min_words"], activity["max_words"]
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("Writing brief", "Consigne d’écriture")}</p><h4>{e(t(activity["brief_en"], activity["brief_fr"]))}</h4>'
+                f'<p>{e(t(activity["task_en"], activity["task_fr"]))}</p>'
+                f'<label class="activity-label" for="{field}">{t("Your draft", "Ton brouillon")}</label><textarea id="{field}" class="activity-response" rows="7" maxlength="2400" placeholder="{e(activity["placeholder"])}" data-draft-field="{field}"></textarea>'
+                f'<p class="studio-word-count" data-word-count="{field}" data-min-words="{lo}" data-max-words="{hi}" role="status" aria-live="polite">0 / {hi} {t("words", "mots")} · {t(f"target: {lo}–{hi}", f"objectif : {lo}–{hi}")}</p>'
+                + checklist(activity, t("Before you finish", "Avant de terminer"), [t(en, fr) for en, fr in activity["checks"]])
+                + f'<button class="button button-outline" type="button" data-writing-save="{field}">{t("Save draft on this device", "Enregistrer le brouillon sur cet appareil")}</button><p class="studio-feedback" data-writing-feedback="{field}" aria-live="polite"></p>'
+                f'{completion_button(activity, "Mark writing task complete", "Terminer l’activité d’écriture")}'
+                f'<p class="studio-completion-hint">{t(f"Save a {lo}–{hi} word draft and complete every self-check to finish.", f"Enregistre un brouillon de {lo} à {hi} mots et coche chaque critère pour terminer.")}</p>'
+                f'<a class="text-link" href="{lesson_link(lesson)}">{t("Review the lesson for this task", "Réviser la leçon utile pour cette tâche")} →</a></div>'
+                f'<p class="studio-disclosure">{t("Your draft stays in this browser. It is not sent for automatic correction.", "Ton brouillon reste dans ce navigateur. Il n’est pas envoyé pour une correction automatique.")}</p>')
+        return card(activity, "04", "WRITING", "Writing Workshop", t("Write for a real purpose, then review your draft with a clear rubric.", "Écris avec un objectif réel, puis relis ton texte à l’aide d’une grille claire."), body, lesson)
+
+    def vocabulary(activity):
+        lesson = source_lesson(activity["source_lesson_id"])
+        words = [w for w in ((lesson or {}).get("mots") or []) if len(w) >= 3][:8]
+        items = "".join(f'<details class="studio-vocab-item"><summary>{e(str(w[0]))}</summary><p lang="en">{e(str(w[1]))}</p><p>{e(str(w[2]))}</p></details>' for w in words)
+        field = "studio-vocab-sentence" + ("" if activity["level"] == "B1" else "-" + activity["level"].lower())
+        example = str(words[0][1]) if words else ""
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("Active recall", "Rappel actif")} · {len(words)} {t("items", "éléments")}</p><p>{t("Try to explain each expression before opening it. Read the example aloud and make a new sentence of your own.", "Essaie d’expliquer chaque expression avant de l’ouvrir. Lis l’exemple à voix haute et crée ta propre phrase.")}</p>{items}'
+                f'<label class="activity-label" for="{field}">{t("Write one new sentence with a lesson expression", "Écris une nouvelle phrase avec une expression de la leçon")}</label><input id="{field}" class="activity-response" type="text" maxlength="240" data-vocab-sentence placeholder="{e(example)}">'
+                + checklist(activity, t("Check your sentence", "Vérifie ta phrase"), [t("I used a lesson expression accurately and checked the meaning in context.", "J’ai utilisé correctement une expression de la leçon et vérifié son sens en contexte.")])
+                + f'{completion_button(activity, "Mark vocabulary practice complete", "Terminer la pratique du vocabulaire")}'
+                f'<p class="studio-completion-hint">{t("Write a sentence of at least four words to demonstrate the expression in context.", "Écris une phrase d’au moins quatre mots pour utiliser l’expression en contexte.")}</p>'
+                f'<a class="text-link" href="{lesson_link(lesson)}">{t("Study the full lesson", "Étudier la leçon complète")} →</a></div>')
+        return card(activity, "05", "VOCABULARY", "Vocabulary &amp; Expressions", t("Build useful vocabulary from the lesson corpus, not from a disconnected word list.", "Développe ton vocabulaire à partir des leçons, pas d’une liste de mots déconnectée."), body, lesson)
+
+    def memory(activity):
+        body = (f'<div class="studio-task"><p class="eyebrow">{t("Your review system", "Ton système de révision")}</p>'
+                f'<ul class="studio-focus-list"><li>{t("Retrieve before revealing the answer.", "Retrouve la réponse avant de la révéler.")}</li><li>{t("Mark difficult words honestly.", "Signale honnêtement les mots difficiles.")}</li><li>{t("Mix levels and revisit related lessons.", "Mélange les niveaux et reviens aux leçons liées.")}</li></ul>'
+                f'<a class="button button-primary" href="../review/">{t("Open the review cards", "Ouvrir les cartes de révision")} →</a>'
+                f'{completion_button(activity, "I completed a review session", "J’ai terminé une séance de révision")}</div>')
+        return card(activity, "06", "MEMORY &amp; REVIEW", "Memory &amp; Review", t("Turn lesson vocabulary into repeated retrieval. Your local review history helps bring difficult words back.", "Transforme le vocabulaire des leçons en rappels réguliers. Ton historique local aide à faire revenir les mots difficiles."), body, None)
+
+    render = {"listening": listening, "pronunciation": pronunciation, "reading": reading, "writing": writing, "vocabulary": vocabulary, "memory": memory}
+    order = {lv: i for i, lv in enumerate(("A1", "A2", "B1", "B2", "C1", "ALL"))}
+    sets = "".join(
+        f'<div class="studio-set" id="{studio}">' + "".join(render[studio](a) for a in sorted((a for a in ACTIVITIES if a["studio_id"] == studio), key=lambda a: order[a["level"]])) + '</div>'
+        for studio in ("listening", "pronunciation", "reading", "writing", "vocabulary", "memory")
     )
-    listening_text = " ".join(str(line[1]) for line in listening_lines if len(line) >= 2)
-    _lv = site_audio.cast([str(line[0]) for line in listening_lines if len(line) >= 2], "listening")
-    listening_turns = e(json.dumps([[_lv[str(line[0])], str(line[1])] for line in listening_lines if len(line) >= 2], ensure_ascii=False))
-    listening_level = (listening_lesson or {}).get("niveau", "A2")
-    listening_number = (listening_lesson or {}).get("n", 41)
-
-    pronunciation_activity = activity_by_studio["pronunciation"]
-    pronunciation_lesson = source_lesson(pronunciation_activity["source_lesson_id"])
-    pronunciation_points = (pronunciation_lesson or {}).get("prononciation") or []
-    pronunciation_tips = "".join(f"<li>{e(str(point))}</li>" for point in pronunciation_points[:4])
-    pronunciation_line = next(
-        (str(line[1]) for line in dialogue_for(pronunciation_lesson) if len(line) >= 2),
-    )
-    pronunciation_level = (pronunciation_lesson or {}).get("niveau", "B1")
-    pronunciation_number = (pronunciation_lesson or {}).get("n", 91)
-
-    reading_activity = activity_by_studio["reading"]
-    reading_lesson = source_lesson(reading_activity["source_lesson_id"])
-    reading_lines = dialogue_for(reading_lesson)
-    reading_html = "".join(
-        f'<p><strong>{e(str(line[0]))}:</strong> {e(str(line[1]))}</p>'
-        for line in reading_lines if len(line) >= 2
-    )
-    reading_level = (reading_lesson or {}).get("niveau", "C1")
-    reading_number = (reading_lesson or {}).get("n", 221)
-    reading_title = (reading_lesson or {}).get("titre", "Reading in context")
-
-    writing_activity = activity_by_studio["writing"]
-    writing_lesson = source_lesson(writing_activity["source_lesson_id"])
-    writing_level = (writing_lesson or {}).get("niveau", "A2")
-    writing_number = (writing_lesson or {}).get("n", 41)
-
-    vocabulary_activity = activity_by_studio["vocabulary"]
-    vocabulary_lesson = source_lesson(vocabulary_activity["source_lesson_id"])
-    vocabulary_words = (vocabulary_lesson or {}).get("mots") or []
-    vocab_cards = "".join(
-        f'<details class="studio-vocab-item"><summary>{e(str(word[0]))}</summary><p lang="en">{e(str(word[1]))}</p><p>{e(str(word[2]))}</p></details>'
-        for word in vocabulary_words[:8] if len(word) >= 3
-    )
-    vocab_level = (vocabulary_lesson or {}).get("niveau", "B1")
-    vocab_number = (vocabulary_lesson or {}).get("n", 91)
-    vocab_count = min(len(vocabulary_words), 8)
-    memory_activity = activity_by_studio["memory"]
-
-    cards = (
-        f'<article class="card ws-card studio-card" id="listening" data-ws="listening" data-activity-id="{listening_activity["activity_id"]}" data-completion-rule="{listening_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">01 / LISTENING</span><span class="badge badge-level">{listening_level}</span></div>'
-        f'<h3>Listening Studio</h3><p>{t("Train focused listening and confidence with a real lesson dialogue.", "Entraîne ton écoute ciblée et ta confiance avec un dialogue issu d’une leçon.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(listening_activity["outcome_en"], listening_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {listening_number:03d}</span><span>·</span><span>{t(listening_activity["duration_en"], listening_activity["duration_fr"])}</span></div>'
-        f'{activity_progress(listening_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("First listen · no transcript", "Première écoute · sans transcription")}</p>'
-        f'<p>{t("Listen once without reading. Then answer the detail question below.", "Écoute une première fois sans lire. Réponds ensuite à la question de détail ci-dessous.")}</p>'
-        f'<button class="button button-primary" type="button" data-speak-text="{e(listening_text)}" data-speak-turns="{listening_turns}" data-speak-rate="0.88">{t("Play the dialogue", "Écouter le dialogue")} <span aria-hidden="true">▶</span></button>'
-        f'{quiz_html(listening_activity)}'
-        f'<details class="studio-reveal"><summary>{t("Reveal the transcript", "Afficher la transcription")}</summary><div class="dialogue-box" lang="en">{listening_html}</div></details>'
-        f'<a class="text-link" href="{lesson_link(listening_lesson)}">{t("Study the grammar behind this dialogue", "Étudier la notion grammaticale liée à ce dialogue")} →</a></div>'
-        f'<p class="studio-disclosure">{t("Press the button again to stop.", "Appuie de nouveau sur le bouton pour arrêter.")}</p></article>'
-
-        f'<article class="card ws-card studio-card" id="pronunciation" data-ws="pronunciation" data-activity-id="{pronunciation_activity["activity_id"]}" data-completion-rule="{pronunciation_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">02 / PRONUNCIATION</span><span class="badge badge-level">{pronunciation_level}</span></div>'
-        f'<h3>Pronunciation Lab</h3><p>{t("Move from hearing a model to producing a clearer, more controlled sentence.", "Passe de l’écoute d’un modèle à une production plus claire et mieux maîtrisée.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(pronunciation_activity["outcome_en"], pronunciation_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {pronunciation_number:03d}</span><span>·</span><span>{t(pronunciation_activity["duration_en"], pronunciation_activity["duration_fr"])}</span></div>'
-        f'{activity_progress(pronunciation_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("Listen · mark · repeat", "Écoute · repère · répète")}</p>'
-        f'<p class="pronunciation-line" lang="en">{e(pronunciation_line)}</p>'
-        f'<div class="studio-button-row"><button class="button button-primary" type="button" data-speak-text="{e(pronunciation_line)}" data-speak-rate="0.82">{t("Slow model", "Modèle lent")}</button><button class="button button-outline" type="button" data-speak-text="{e(pronunciation_line)}" data-speak-rate="1">{t("Natural speed", "Vitesse naturelle")}</button></div>'
-        f'<p>{t("Repeat three times: first for accuracy, then for rhythm, then without looking.", "Répète trois fois : d’abord pour la précision, ensuite pour le rythme, enfin sans regarder.")}</p>'
-        f'<details><summary>{t("Pronunciation focus from the lesson", "Points de prononciation de la leçon")}</summary><ul class="studio-focus-list">{pronunciation_tips}</ul></details>'
-        f'<fieldset class="studio-self-check" data-activity-checklist="{pronunciation_activity["activity_id"]}"><legend>{t("My self-check", "Mon auto-évaluation")}</legend>'
-        f'<label><input type="checkbox"> {t("I stressed the key content words.", "J’ai accentué les mots porteurs de sens.")}</label>'
-        f'<label><input type="checkbox"> {t("I kept the sentence groups smooth.", "J’ai gardé un rythme fluide entre les groupes de mots.")}</label>'
-        f'<label><input type="checkbox"> {t("I repeated without reading the model.", "J’ai répété sans lire le modèle.")}</label></fieldset>'
-        f'<a class="text-link" href="{lesson_link(pronunciation_lesson)}">{t("Open the source lesson", "Ouvrir la leçon source")} →</a></div>'
-        f'{completion_button(pronunciation_activity, "Mark pronunciation practice complete", "Terminer la pratique de prononciation")}'
-        f'<p class="studio-completion-hint">{t("Complete all three checks to record this practice.", "Coche les trois critères pour valider cette pratique.")}</p>'
-        f'<p class="studio-disclosure">{t("This is guided self-assessment. The browser does not score your voice or accent.", "Il s’agit d’une auto-évaluation guidée. Le navigateur ne note pas ta voix ni ton accent.")}</p></article>'
-
-        f'<article class="card ws-card studio-card" id="reading" data-ws="reading" data-activity-id="{reading_activity["activity_id"]}" data-completion-rule="{reading_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">03 / READING</span><span class="badge badge-level">{reading_level}</span></div>'
-        f'<h3>Reading Room</h3><p>{t("Read a lesson dialogue carefully and locate a specific detail in context.", "Lis attentivement un dialogue de leçon et retrouve une information précise dans son contexte.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(reading_activity["outcome_en"], reading_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {reading_number:03d}</span><span>·</span><span>{t(reading_activity["duration_en"], reading_activity["duration_fr"])}</span></div>'
-        f'{activity_progress(reading_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("Read for meaning", "Lire pour comprendre")}</p><h4>{e(reading_title)}</h4><div class="reading-passage" lang="en">{reading_html}</div>'
-        f'{quiz_html(reading_activity)}'
-        f'<a class="text-link" href="{lesson_link(reading_lesson)}">{t("Explore the language in its lesson", "Approfondir la langue dans la leçon")} →</a></div></article>'
-
-        f'<article class="card ws-card studio-card" id="writing" data-ws="writing" data-activity-id="{writing_activity["activity_id"]}" data-completion-rule="{writing_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">04 / WRITING</span><span class="badge badge-level">{writing_level}</span></div>'
-        f'<h3>Writing Workshop</h3><p>{t("Write for a real purpose, then review your draft with a clear rubric.", "Écris avec un objectif réel, puis relis ton texte à l’aide d’une grille claire.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(writing_activity["outcome_en"], writing_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {writing_number:03d}</span><span>·</span><span>{t(writing_activity["duration_en"], writing_activity["duration_fr"])}</span></div>'
-        f'{activity_progress(writing_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("Writing brief", "Consigne d’écriture")}</p><h4>{t("A short account of a recent experience", "Raconter une expérience récente")}</h4>'
-        f'<p>{t("Write 50–70 words about something you did recently. Include when it happened, what you did, who was involved and how you felt. Use the past simple accurately.", "Écris 50 à 70 mots sur une expérience récente. Précise quand elle a eu lieu, ce que tu as fait, avec qui et ce que tu as ressenti. Utilise correctement le past simple.")}</p>'
-        f'<label class="activity-label" for="studio-writing">{t("Your draft", "Ton brouillon")}</label><textarea id="studio-writing" class="activity-response" rows="7" maxlength="1600" placeholder="{t("Last weekend, I…", "Last weekend, I…")}" data-draft-field="studio-writing"></textarea>'
-        f'<p class="studio-word-count" data-word-count="studio-writing" data-min-words="50" data-max-words="70" role="status" aria-live="polite">0 / 70 {t("words", "mots")} · {t("target: 50–70", "objectif : 50–70")}</p>'
-        f'<fieldset class="studio-self-check" data-activity-checklist="{writing_activity["activity_id"]}"><legend>{t("Before you finish", "Avant de terminer")}</legend>'
-        f'<label><input type="checkbox"> {t("My text has a clear beginning, middle and end.", "Mon texte a un début, un développement et une fin clairs.")}</label>'
-        f'<label><input type="checkbox"> {t("I used past forms consistently.", "J’ai utilisé les formes du passé de manière cohérente.")}</label>'
-        f'<label><input type="checkbox"> {t("I checked irregular verbs and time expressions.", "J’ai vérifié les verbes irréguliers et les expressions de temps.")}</label>'
-        f'<label><input type="checkbox"> {t("I used linking words to guide the reader.", "J’ai utilisé des connecteurs pour guider le lecteur.")}</label></fieldset>'
-        f'<button class="button button-outline" type="button" data-writing-save="studio-writing">{t("Save draft on this device", "Enregistrer le brouillon sur cet appareil")}</button><p class="studio-feedback" data-writing-feedback="studio-writing" aria-live="polite"></p>'
-        f'{completion_button(writing_activity, "Mark writing task complete", "Terminer l’activité d’écriture")}'
-        f'<p class="studio-completion-hint">{t("Save a 50–70 word draft and complete every self-check to finish.", "Enregistre un brouillon de 50 à 70 mots et coche chaque critère pour terminer.")}</p>'
-        f'<a class="text-link" href="{lesson_link(writing_lesson)}">{t("Review the grammar for this task", "Réviser la grammaire utile pour cette tâche")} →</a></div>'
-        f'<p class="studio-disclosure">{t("Your draft stays in this browser. It is not sent for automatic correction.", "Ton brouillon reste dans ce navigateur. Il n’est pas envoyé pour une correction automatique.")}</p></article>'
-
-        f'<article class="card ws-card studio-card" id="vocabulary" data-ws="vocabulary" data-activity-id="{vocabulary_activity["activity_id"]}" data-completion-rule="{vocabulary_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">05 / VOCABULARY</span><span class="badge badge-level">{vocab_level}</span></div>'
-        f'<h3>Vocabulary &amp; Expressions</h3><p>{t("Build useful vocabulary from the lesson corpus, not from a disconnected word list.", "Développe ton vocabulaire à partir des leçons, pas d’une liste de mots déconnectée.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(vocabulary_activity["outcome_en"], vocabulary_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t("Source lesson", "Leçon source")} {vocab_number:03d}</span><span>·</span><span>{t(vocabulary_activity["duration_en"], vocabulary_activity["duration_fr"])} · {vocab_count} {t("items", "éléments")}</span></div>'
-        f'{activity_progress(vocabulary_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("Active recall", "Rappel actif")}</p><p>{t("Try to explain each expression before opening it. Read the example aloud and make a new sentence of your own.", "Essaie d’expliquer chaque expression avant de l’ouvrir. Lis l’exemple à voix haute et crée ta propre phrase.")}</p>{vocab_cards}'
-        f'<label class="activity-label" for="studio-vocab-sentence">{t("Write one new sentence with a lesson expression", "Écris une nouvelle phrase avec une expression de la leçon")}</label><input id="studio-vocab-sentence" class="activity-response" type="text" maxlength="240" data-vocab-sentence placeholder="{t("I have gained experience...", "I have gained experience...")}">'
-        f'<fieldset class="studio-self-check" data-activity-checklist="{vocabulary_activity["activity_id"]}"><legend>{t("Check your sentence", "Vérifie ta phrase")}</legend><label><input type="checkbox"> {t("I used a lesson expression accurately and checked the meaning in context.", "J’ai utilisé correctement une expression de la leçon et vérifié son sens en contexte.")}</label></fieldset>'
-        f'{completion_button(vocabulary_activity, "Mark vocabulary practice complete", "Terminer la pratique du vocabulaire")}'
-        f'<p class="studio-completion-hint">{t("Write a sentence of at least four words to demonstrate the expression in context.", "Écris une phrase d’au moins quatre mots pour utiliser l’expression en contexte.")}</p>'
-        f'<a class="text-link" href="{lesson_link(vocabulary_lesson)}">{t("Study the full lesson", "Étudier la leçon complète")} →</a></div></article>'
-
-        f'<article class="card ws-card studio-card" id="memory" data-ws="memory" data-activity-id="{memory_activity["activity_id"]}" data-completion-rule="{memory_activity["completion_rule"]}">'
-        f'<div class="studio-card-head"><span class="tag">06 / MEMORY &amp; REVIEW</span><span class="badge badge-state">{t("Available", "Disponible")}</span></div>'
-        f'<h3>Memory &amp; Review</h3><p>{t("Turn lesson vocabulary into repeated retrieval. Your local review history helps bring difficult words back.", "Transforme le vocabulaire des leçons en rappels réguliers. Ton historique local aide à faire revenir les mots difficiles.")}</p>'
-        f'<p class="studio-outcome"><strong>{t("You will practise:", "Objectif :")}</strong> {e(t(memory_activity["outcome_en"], memory_activity["outcome_fr"]))}</p>'
-        f'<div class="studio-activity-meta"><span>{t(memory_activity["duration_en"], memory_activity["duration_fr"])}</span></div>'
-        f'{activity_progress(memory_activity)}'
-        f'<div class="studio-task"><p class="eyebrow">{t("Your review system", "Ton système de révision")}</p>'
-        f'<ul class="studio-focus-list"><li>{t("Retrieve before revealing the answer.", "Retrouve la réponse avant de la révéler.")}</li><li>{t("Mark difficult words honestly.", "Signale honnêtement les mots difficiles.")}</li><li>{t("Mix levels and revisit related lessons.", "Mélange les niveaux et reviens aux leçons liées.")}</li></ul>'
-        f'<a class="button button-primary" href="../review/">{t("Open the review cards", "Ouvrir les cartes de révision")} →</a>'
-        f'{completion_button(memory_activity, "I completed a review session", "J’ai terminé une séance de révision")}'
-        f'</div></article>'
-    )
+    total = len(ACTIVITIES)
+    levels = "".join(f'<button type="button" class="studio-level-button" data-studio-level="{lv}" aria-pressed="false">{lv}</button>' for lv in ("A1", "A2", "B1", "B2", "C1"))
+    level_bar = (f'<div class="studio-level-bar" data-studio-levels hidden><span>{t("My level:", "Mon niveau :")}</span>{levels}'
+                 f'<button type="button" class="studio-level-button" data-studio-level="all" aria-pressed="false">{t("All", "Tous")}</button></div>')
 
     body = (hero_page([t("Studios", "Studios")], t("Six ways to make English yours", "Six façons de t’approprier l’anglais"),
                       t("Practise deliberately. <em>Make every skill usable.</em>", "Entraîne-toi avec méthode. <em>Rends chaque compétence vivante.</em>"),
-                      t("Six focused practice spaces grounded in the lesson library. Start with one short task, check your understanding, then return to the source lesson or review cards to deepen what you have learnt.", "Six espaces d’entraînement ciblés, ancrés dans la bibliothèque de leçons. Commence par une activité courte, vérifie ta compréhension, puis retourne à la leçon source ou aux cartes de révision pour approfondir."), 1)
-            + f'<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("The practice studios", "Les studios d’entraînement")}</span><h2>{t("One skill at a time. A stronger English.", "Une compétence à la fois. Un anglais plus solide.")}</h2></div><p>{t("Activities are linked to the canonical lesson library. They are first practice modules, not a complete graded catalogue for every level.", "Les activités sont reliées aux leçons du site. Ce sont des premiers modules d’entraînement, pas encore un catalogue complet pour tous les niveaux.")}</p></div><div class="studio-progress-overview" data-studio-overview><div><strong data-studio-progress-count>0 / 6</strong><span>{t("activities completed", "activités terminées")}</span></div><progress max="6" value="0" data-studio-progress-bar aria-label="{t("Studio activities completed", "Activités Studio terminées")}"></progress><small data-studio-storage-status role="status">{t("Progress is saved only in this browser.", "La progression est enregistrée uniquement dans ce navigateur.")}</small></div><div class="grid-ws">{cards}</div>'
+                      t("Six focused practice spaces grounded in the lesson library, with one activity per level from A1 to C1. Choose your level, do one short task, check your understanding, then return to the source lesson or the review cards.", "Six espaces d’entraînement ciblés, ancrés dans la bibliothèque de leçons, avec une activité par niveau de A1 à C1. Choisis ton niveau, fais une activité courte, vérifie ta compréhension, puis retourne à la leçon source ou aux cartes de révision."), 1)
+            + f'<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("The practice studios", "Les studios d’entraînement")}</span><h2>{t("One skill at a time. A stronger English.", "Une compétence à la fois. Un anglais plus solide.")}</h2></div><p>{t(f"{total} activities: five levels for listening, pronunciation, reading, writing and vocabulary, plus the review cards. Each one is linked to a lesson of the site.", f"{total} activités : cinq niveaux pour l’écoute, la prononciation, la lecture, l’écriture et le vocabulaire, plus les cartes de révision. Chacune est reliée à une leçon du site.")}</p></div>'
+            + f'{level_bar}<div class="studio-progress-overview" data-studio-overview><div><strong data-studio-progress-count>0 / {total}</strong><span>{t("activities completed", "activités terminées")}</span></div><progress max="{total}" value="0" data-studio-progress-bar aria-label="{t("Studio activities completed", "Activités Studio terminées")}"></progress><small data-studio-storage-status role="status">{t("Progress is saved only in this browser.", "La progression est enregistrée uniquement dans ce navigateur.")}</small></div><div class="grid-ws">{sets}</div>'
             + f'<div class="quote-panel" style="margin-top:48px"><div><span class="eyebrow">{t("A learning loop", "Une boucle d’apprentissage")}</span><h2>{t("Learn it. Practise it. Retrieve it. Use it.", "Apprendre. S’entraîner. Retrouver. Utiliser.")}</h2><p>{t("A studio activity should never be an isolated click: it should send you back to a lesson, prepare you for a real conversation or strengthen your next review.", "Une activité de studio ne doit jamais être un clic isolé : elle doit te ramener vers une leçon, te préparer à une vraie conversation ou renforcer ta prochaine révision.")}</p></div><a class="button button-primary" href="../path/">{t("Explore the A1–C1 path", "Explorer le parcours A1–C1")} →</a></div></div></section>')
     write("studios/index.html", page(f"{t('Practice Studios', 'Studios d’entraînement')} — {SITE}", body, 1, "studios/", "studios/"))
 
