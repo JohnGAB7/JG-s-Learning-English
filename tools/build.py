@@ -212,8 +212,8 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches-résumés (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
-<div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@jgs.learning.english" target="_blank" rel="noopener">TikTok ↗</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumés (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
+<div><h3>{t("Useful tools", "Outils utiles")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@jgs.learning.english" target="_blank" rel="noopener">TikTok ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
 """
@@ -269,13 +269,19 @@ def yt_lite(vid, title):
             f'<span class="yt-lite-play" aria-hidden="true"></span></button>')
 
 
+def all_sheets(k):
+    """The lesson's own summary sheet (tools/fiches/lecons/, made by fiches_lecons.py) first, then evening and carousel sheets."""
+    own = [{"file": f"lecons/{k}.pdf", "fr": "Fiche résumé de la leçon (en anglais)", "en": "Summary sheet of the lesson", "kind": "lesson"}] if (ROOT / "fiches" / "lecons" / f"{k}.pdf").exists() else []
+    return own + FICHES.get(k, [])
+
+
 def fiche_links(lesson, up="../../"):
-    items = FICHES.get(lesson or "", [])
+    items = all_sheets(lesson or "")
     if not items:
         return ""
     root = up + ("../" if LANG == "en" else "")  # the PDFs live once, in docs/fiches/
     lis = "".join(f'<li><a href="{root}fiches/{f["file"]}" download>{e(f[LANG])}</a> <span class="muted">(PDF, {fiche_size(f)} {t("KB", "Ko")})</span></li>' for f in items)
-    return f'<div class="fiche-box"><strong>{t("One-page summary to download", "Fiche-résumé à télécharger")}</strong><ul>{lis}</ul></div>'
+    return f'<div class="fiche-box"><strong>{t("Summary sheet to download", "Fiche résumé à télécharger")}</strong><ul>{lis}</ul></div>'
 
 
 def short_links():
@@ -324,7 +330,7 @@ def newsletter():
     if not NEWSLETTER_FORM:
         return ""
     return (f'<section class="section-tight"><div class="container"><div class="quote-panel newsletter"><div><span class="eyebrow">Grandir chaque jour</span><h2>{t("A little English in your inbox.", "Un peu d’anglais dans ta boîte mail.")}</h2>'
-            f'<p>{t("The free newsletter (in French): verified news, a concept from your field and an English point with its exercise, at the pace you choose. Reply STOP to leave.", "La newsletter gratuite : des actualités vérifiées, un concept de ton domaine et une notion d’anglais avec son exercice, au rythme que tu choisis. Réponds STOP pour la quitter.")}</p></div>'
+            f'<p>{t("The newsletter (in French): verified news, a concept from your field and an English point with its exercise, at the pace you choose. Reply STOP to leave.", "La newsletter : des actualités vérifiées, un concept de ton domaine et une notion d’anglais avec son exercice, au rythme que tu choisis. Réponds STOP pour la quitter.")}</p></div>'
             f'<a class="button button-primary" href="{e(NEWSLETTER_FORM)}" target="_blank" rel="noopener">{t("Sign up", "S’inscrire")} ↗</a></div></div></section>')
 
 
@@ -396,7 +402,7 @@ def recent_videos():
         nxt_html = (f'<p class="vid-next" data-vid-next="{nxt[1]["from"]}">{t("Next video:", "Prochaine vidéo :")} <a class="text-link" href="lessons/{nxt[0]}/">{n["niveau"]} · {n["n"]:03d} — {e(n["titre"])}</a>, '
                     f'{t("on", "le")} {day_label(nxt[1]["from"])}.</p>')
     fiches = (f'<p class="vid-fiches">{t("Short of data? Each lesson also exists as a written page that works offline once loaded, and some as a one-page PDF summary:", "Peu de données ? Chaque leçon existe aussi en page écrite, et certaines en fiche PDF d’une page :")} '
-              f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches-résumés")} →</a></p>') if FICHES else ""
+              f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches résumés")} →</a></p>') if FICHES else ""
     return (f'<section class="section vid-section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Lessons in video", "Leçons en vidéo")}</span>'
             f'<h2>{t("Today’s lesson, and the ones before.", "La leçon du jour, et les précédentes.")}</h2></div>'
             f'<p>{t("A new video lesson every day, in order, from A1 upwards. Each one comes with its written lesson, its exercises and its words to hear.", "Une nouvelle leçon en vidéo chaque jour, dans l’ordre, à partir de l’A1. Chacune a sa leçon écrite, ses exercices corrigés et ses mots à écouter.")} '
@@ -429,7 +435,7 @@ def build_home():
 <div class="hero-proof"><span><strong>{len(NIVEAUX)}</strong> {t("levels, from A1 to C1", "niveaux, de A1 à C1")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>{len(SPEAKING["topics"])}</strong> {t("speaking topics", "sujets pour parler")} · {ready_short}</span><span><strong>{len(published_videos()[0])}</strong> {t("lessons in video so far", "leçons en vidéo à ce jour")}</span></div>
 </div><aside class="hero-note"><img class="hero-logo" src="{logo}" srcset="{logo.replace("512", "192")} 192w, {logo} 512w" sizes="(max-width:600px) 1px, 280px" width="280" height="280" loading="lazy" alt="{t("JG’s Learning English logo", "Logo JG’s Learning English")}"><strong>{t("One promise: really speak.", "Une promesse : parler vraiment.")}</strong><p>{t("Understand the rule, hear it, repeat it, then use it to talk about yourself. Every lesson links grammar, vocabulary and pronunciation.", "Comprendre la règle, l’entendre, la répéter, puis s’en servir pour parler de soi. Chaque leçon relie grammaire, vocabulaire et prononciation.")}</p></aside></div></section>
 {recent_videos()}
-<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Start here", "Commencer ici")}</span><h2>{t("Choose your level.", "Choisis ton niveau.")}</h2></div><p>{t("Not sure of your level? The free", "Pas sûr de ton niveau ? Le test gratuit")} <a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">EF SET ↗</a> {t("test measures it in about fifty minutes.", "le mesure en une cinquantaine de minutes.")}</p></div>
+<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Start here", "Commencer ici")}</span><h2>{t("Choose your level.", "Choisis ton niveau.")}</h2></div><p>{t("Not sure of your level? The", "Pas sûr de ton niveau ? Le test")} <a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">EF SET ↗</a> {t("test measures it in about fifty minutes.", "le mesure en une cinquantaine de minutes.")}</p></div>
 <div class="grid-3 grid-levels">{lv}</div></div></section>
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Speak English in Real Life</span><h2>{t("Talk about everyday life.", "Parler de la vie de tous les jours.")}</h2></div><p>{home_speak_intro}</p></div><div class="grid-3">{themes}</div><p style="margin-top:22px"><a class="button button-outline" href="speak/">{home_speak_link} →</a></p></div></section>
 <section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Six workshops", "Six ateliers")}</span><h2>{t("One environment, six ways to learn.", "Un seul univers, six façons d’apprendre.")}</h2></div><p>{t("Each workshop has its own colour. You will find the same colour on the cards, the lesson sections and the exercises that belong to it.", "Chaque atelier a sa couleur. Tu la retrouves sur les cartes, les rubriques des leçons et les exercices qui lui appartiennent.")} {t("Each workshop offers one activity per level, from A1 to C1.", "Chaque atelier propose une activité par niveau, de A1 à C1.")}</p></div>
@@ -872,28 +878,42 @@ def build_studios():
     write("studios/index.html", page(f"{t('Practice Studios', 'Studios d’entraînement')} — {SITE}", body, 1, "studios/", "studios/"))
 
 def build_fiches():
-    """fiches/: every one-page PDF summary, newest lesson first. The PDFs are copied once, into docs/fiches/."""
+    """fiches/: the summary sheet of every lesson, by level, plus the evening and carousel sheets.
+    The PDFs are copied once, into docs/fiches/ (the English pages link to the same files)."""
+    root = "../" if LANG == "en" else ""
     if LANG == "fr":
         for items in FICHES.values():
             for f in items:
                 write(f"fiches/{f['file']}", (ROOT / "fiches" / f["file"]).read_bytes())
+        for pdf in sorted((ROOT / "fiches" / "lecons").glob("*.pdf")):
+            write(f"fiches/lecons/{pdf.name}", pdf.read_bytes())
     by_id = {lid(n): n for n in NOTIONS}
-    root = "../" if LANG == "en" else ""
-    rows = ""
+    extra = ""
     for k in sorted(FICHES, reverse=True):
         n = by_id.get(k)
         for f in FICHES[k]:
-            kind = t("Carousel", "Carrousel") if f.get("kind") == "carousel" else t("Evening summary", "Fiche du soir")
-            rows += (f'<article class="card fiche-card"><div class="card-top"><span class="lesson-code">{k.upper().replace("-", " · ")}</span><span class="tag">{kind}</span></div>'
-                     f'<h3>{e(f[LANG])}</h3><p class="muted">PDF · {fiche_size(f)} {t("KB", "Ko")}{f" · {date_en(f["date"])}" if f.get("date") else ""}</p>'
-                     f'<div class="card-bottom"><a class="button button-dark" href="../{root}fiches/{f["file"]}" download>{t("Download", "Télécharger")}</a>'
-                     f'{f' <a class="text-link" href="../lessons/{k}/">{t("The full lesson", "La leçon complète")} →</a>' if n else ""}</div></article>')
-    body = (hero_page([t("Summary sheets", "Fiches-résumés")], t("Light PDF · free", "PDF léger · gratuit"), t("Summary sheets", "Fiches-résumés"),
-                      t("One page per lesson, to keep on your phone and read without a connection. The video and the full lesson stay on the lesson page.",
-                        "Une page par leçon, à garder sur ton téléphone et à relire sans connexion. La vidéo et la leçon complète restent sur la page de la leçon."), 1)
-            + f'<section class="section"><div class="container"><div class="grid-3">{rows}</div></div></section>')
-    write("fiches/index.html", page(f"{t('Summary sheets', 'Fiches-résumés')} — {SITE}", body, 1, "fiches/", "",
-                                    t("Free one-page PDF summaries of the English lessons, light for any phone.", "Fiches-résumés PDF gratuites des leçons d’anglais, une page, légères pour tous les téléphones.")))
+            kind = t("Carousel", "Carrousel") if f.get("kind") == "carousel" else t("Summary sheet", "Fiche résumé")
+            extra += (f'<article class="card fiche-card"><div class="card-top"><span class="lesson-code">{k.upper().replace("-", " · ")}</span><span class="tag">{kind}</span></div>'
+                      f'<h3>{e(f[LANG])}</h3><p class="muted">PDF · {fiche_size(f)} {t("KB", "Ko")}{f" · {date_en(f["date"])}" if f.get("date") else ""}</p>'
+                      f'<div class="card-bottom"><a class="button button-dark" href="../{root}fiches/{f["file"]}" download>{t("Download", "Télécharger")}</a>'
+                      f'{f' <a class="text-link" href="../lessons/{k}/">{t("The full lesson", "La leçon complète")} →</a>' if n else ""}</div></article>')
+    levels = ""
+    for c in NIV:
+        rows = "".join(
+            f'<li><a href="../{root}fiches/lecons/{lid(n)}.pdf" download><span class="lesson-code">{c} · {n["n"]:03d}</span> {e(n["titre"])}</a> '
+            f'<span class="muted">PDF · {round((ROOT / "fiches" / "lecons" / f"{lid(n)}.pdf").stat().st_size / 1024)} {t("KB", "Ko")}</span> · <a class="text-link" href="../lessons/{lid(n)}/">{t("lesson", "leçon")} →</a></li>'
+            for n in NOTIONS if n["niveau"] == c and (ROOT / "fiches" / "lecons" / f"{lid(n)}.pdf").exists())
+        if rows:
+            levels += (f'<details class="fold" data-fold id="{c.lower()}"{" open" if c == "A1" else ""}><summary>{c} · {e(EN[c])} — {rows.count("<li>")} {t("sheets", "fiches")}</summary>'
+                       f'<ul class="sheet-list">{rows}</ul></details>')
+    body = (hero_page([t("Summary sheets", "Fiches résumés")], t("Light PDF · one page", "PDF léger · une page"), t("Summary sheets", "Fiches résumés"),
+                      t("One page per lesson, to keep on your phone and read without a connection: the rule, the key points, the common mistakes and a short exercise with its answers. The video and the full lesson stay on the lesson page.",
+                        "Une page par leçon, à garder sur ton téléphone et à relire sans connexion : la règle, l’essentiel, les erreurs fréquentes et un petit exercice avec ses réponses. Les fiches sont en anglais ; la vidéo et la leçon complète restent sur la page de la leçon."), 1)
+            + f'<section class="section"><div class="container">'
+            + (f'<div class="section-head"><div><span class="eyebrow">{t("Carousels and summary sheets", "Carrousels et fiches résumés")}</span><h2>{t("Seen on social media", "Vues sur les réseaux")}</h2></div></div><div class="grid-3">{extra}</div>' if extra else "")
+            + f'<div class="section-head" style="margin-top:56px"><div><span class="eyebrow">{t("Every lesson", "Toutes les leçons")}</span><h2>{t("One sheet per lesson", "Une fiche par leçon")}</h2></div></div>{levels}</div></section>')
+    write("fiches/index.html", page(f"{t('Summary sheets', 'Fiches résumés')} — {SITE}", body, 1, "fiches/", "",
+                                    t("One-page PDF summary of every English lesson, from A1 to C1, light for any phone.", "Fiche résumé PDF d’une page pour chaque leçon d’anglais, de A1 à C1, légère pour tous les téléphones.")))
 
 
 def build_review():
@@ -916,8 +936,8 @@ def build_review():
             + f'<div class="fc-actions"><button class="button button-outline" type="button" data-fc-speak data-speak-text="">▶ {t("Listen", "Écouter")}</button><button class="button button-outline" type="button" data-fc-flip>{t("Flip", "Retourner")}</button><button class="button button-outline" type="button" data-fc-again>{t("Again", "À revoir")}</button><button class="button button-primary" type="button" data-fc-know>{t("I know it", "Je sais")}</button></div><p class="muted" data-fc-score role="status"></p></div>'
             + f'<div class="fc-end" data-fc-end hidden><p data-fc-endtext role="status"></p><button class="button button-primary" type="button" data-fc-more>{t("Learn 10 more words", "Apprendre 10 mots de plus")}</button></div>'
             + f'<p class="muted"><small>{t("Ten new words a day are suggested. Your cards are saved in this browser.", "Dix mots nouveaux par jour sont proposés. Tes cartes sont enregistrées dans ce navigateur.")}</small></p></div></section>'
-            + f'<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Go further", "Aller plus loin")}</span><h2>{t("Free and reliable tools.", "Des outils gratuits et fiables.")}</h2></div><p>{t("To go beyond the lessons without spending money.", "Pour aller au-delà des leçons sans dépenser d’argent.")}</p></div><div class="grid-3">'
-            + f'<article class="card"><div class="card-top"><span class="icon-tile">◎</span><span class="tag">{t("Level", "Niveau")}</span></div><h3>{t("Test your level", "Tester son niveau")}</h3><p>{t("The free EF SET test places you from A1 to C2 in about fifty minutes.", "Le test gratuit EF SET te situe de A1 à C2 en une cinquantaine de minutes.")}</p><a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">efset.org ↗</a></article>'
+            + f'<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Go further", "Aller plus loin")}</span><h2>{t("Reliable tools.", "Des outils fiables.")}</h2></div><p>{t("To go beyond the lessons without spending money.", "Pour aller au-delà des leçons sans dépenser d’argent.")}</p></div><div class="grid-3">'
+            + f'<article class="card"><div class="card-top"><span class="icon-tile">◎</span><span class="tag">{t("Level", "Niveau")}</span></div><h3>{t("Test your level", "Tester son niveau")}</h3><p>{t("The EF SET test places you from A1 to C2 in about fifty minutes.", "Le test EF SET te situe de A1 à C2 en une cinquantaine de minutes.")}</p><a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">efset.org ↗</a></article>'
             + f'<article class="card" data-ws="pronunciation"><div class="card-top"><span class="icon-tile">🔊</span><span class="tag">{t("Pronunciation", "Prononciation")}</span></div><h3>{t("Hear a word", "Écouter un mot")}</h3><p>{t("The Cambridge Dictionary gives the British and American audio for every word.", "Le Cambridge Dictionary donne l’audio britannique et américain de chaque mot.")}</p><a class="text-link" href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">dictionary.cambridge.org ↗</a></article>'
             + f'<article class="card" data-ws="memory"><div class="card-top"><span class="icon-tile">↻</span><span class="tag">{t("Memory", "Mémoire")}</span></div><h3>{t("Anki cards", "Cartes Anki")}</h3><p>{t("Use the review cards on this site. No weekly Anki or Quizlet email is currently distributed.", "Utilise les cartes de révision du site. Aucun e-mail hebdomadaire Anki ou Quizlet n’est actuellement distribué.")}</p><a class="text-link" href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net ↗</a></article></div></div></section>'
             + f'<script>window.REVIEW_CARDS={data};</script>')
@@ -1006,10 +1026,10 @@ def build_about():
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
             + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No advertising cookies, no tracking. Your theme, your news tab and your progress are saved in your own browser. An account is optional: it only keeps your email address and the list of activities you have completed, so you can find them on another device (see “My account”).", "Aucun cookie publicitaire, aucun pistage. Ton thème, ton onglet d’actualités et ta progression sont enregistrés dans ton propre navigateur. Le compte est facultatif : il ne garde que ton adresse e-mail et la liste des activités terminées, pour les retrouver sur un autre appareil (voir « Mon compte »).")}</li>'
-            + f'<li><strong>{t("Free.", "Gratuit.")}</strong> {t("The lessons are free, and so are the recommended tools.", "Les leçons sont gratuites, tout comme les outils recommandés.")}</li>'
-            + f'<li><strong>{t("For every phone.", "Pour tous les téléphones.")}</strong> {t("Learning should never depend on a big data plan. The written lessons are light; a video only loads when you press play; the one-page PDF summaries can be read without a connection.", "Apprendre ne doit jamais dépendre d’un gros forfait. Les leçons écrites sont légères ; une vidéo ne se charge que quand tu appuies dessus ; les fiches-résumés PDF d’une page se relisent sans connexion.")} <a class="text-link" href="../fiches/">{t("Summary sheets", "Fiches-résumés")} →</a></li></ul>'
+
+            + f'<li><strong>{t("For every phone.", "Pour tous les téléphones.")}</strong> {t("Learning should never depend on a big data plan. The written lessons are light; a video only loads when you press play; the one-page PDF summaries can be read without a connection.", "Apprendre ne doit jamais dépendre d’un gros forfait. Les leçons écrites sont légères ; une vidéo ne se charge que quand tu appuies dessus ; les fiches résumés PDF d’une page se relisent sans connexion.")} <a class="text-link" href="../fiches/">{t("Summary sheets", "Fiches résumés")} →</a></li></ul>'
             + f'<h2>{t("Follow the lessons", "Suivre les leçons")}</h2><p>{t("A new lesson every day on", "Une nouvelle leçon chaque jour sur")} <a class="text-link" href="{CHANNEL}" target="_blank" rel="noopener">YouTube ↗</a>, '
-            + f'{t("with its Shorts on YouTube Shorts,", "avec ses Shorts sur YouTube Shorts,")} {socials_inline()}. {t("The free newsletter “Grandir chaque jour” (in French) brings a little English to your inbox.", "La newsletter gratuite « Grandir chaque jour » apporte un peu d’anglais dans ta boîte mail.")}'
+            + f'{t("with its Shorts on YouTube Shorts,", "avec ses Shorts sur YouTube Shorts,")} {socials_inline()}. {t("The newsletter “Grandir chaque jour” (in French) brings a little English to your inbox.", "La newsletter « Grandir chaque jour » apporte un peu d’anglais dans ta boîte mail.")}'
             + (f' <a class="text-link" href="{e(NEWSLETTER_FORM)}" target="_blank" rel="noopener">{t("Sign up", "S’inscrire")} ↗</a>' if NEWSLETTER_FORM else "") + '</p></div></div></section>')
     write("about/index.html", page(f"{t('About', 'À propos')} — {SITE}", body, 1, "about/", "about/"))
 
@@ -1017,11 +1037,11 @@ def build_about():
 def build_account():
     """Sign-in page (Supabase magic link). Progress itself is shown in My space (space/)."""
     body = (hero_page([t("Sign in", "Connexion")], t("Your account", "Ton compte"), t("Keep your progress on every device.", "Garde ta progression sur tous tes appareils."),
-                      t("Free, no password: you receive a sign-in link by email.", "Gratuit, sans mot de passe : tu reçois un lien de connexion par e-mail."), 1)
+                      t("No password: you receive a sign-in link by email.", "Sans mot de passe : tu reçois un lien de connexion par e-mail."), 1)
             + '<section class="section section-tight" id="connexion"><div class="container"><div class="narrow lesson-content account" data-account>'
             + f'<h2>{t("Sign in to keep your progress", "Connecte-toi pour garder ta progression")}</h2>'
             + f'<div class="account-warning" data-account-warning role="note"><strong>⚠ {t("Your progress is only saved on this device.", "Ta progression n’est enregistrée que sur cet appareil.")}</strong> '
-            + f'{t("If you clear your browser, change phone or use another computer, it is lost. Sign in (free, no password) to save it and find it on all your devices.", "Si tu vides ton navigateur, changes de téléphone ou utilises un autre ordinateur, elle est perdue. Connecte-toi (gratuit, sans mot de passe) pour la sauvegarder et la retrouver sur tous tes appareils.")}</div>'
+            + f'{t("If you clear your browser, change phone or use another computer, it is lost. Sign in (no password) to save it and find it on all your devices.", "Si tu vides ton navigateur, changes de téléphone ou utilises un autre ordinateur, elle est perdue. Connecte-toi (sans mot de passe) pour la sauvegarder et la retrouver sur tous tes appareils.")}</div>'
             + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
             + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
             + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
@@ -1048,7 +1068,7 @@ def build_account():
             + f'<p class="muted">{t("Contact:", "Contact :")} <a href="mailto:{CONTACT}">{CONTACT}</a>. {t("To erase what is stored on this device only, clear this site’s data in your browser settings.", "Pour effacer ce qui est stocké sur cet appareil seulement, supprime les données de ce site dans les réglages de ton navigateur.")}</p></div>'
             + '</div></div></section>')
     write("account/index.html", page(f"{t('Sign in', 'Connexion')} — {SITE}", body, 1, "account/", "",
-                                     t("Sign in for free, with no password, to keep your learning progress on every device.", "Connecte-toi gratuitement, sans mot de passe, pour garder ta progression sur tous tes appareils.")))
+                                     t("Sign in, with no password, to keep your learning progress on every device.", "Connecte-toi, sans mot de passe, pour garder ta progression sur tous tes appareils.")))
 
 
 def build_space():

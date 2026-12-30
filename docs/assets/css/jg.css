@@ -404,3 +404,7 @@
 .studio-level-bar>span{font-weight:750;margin-right:4px}
 .studio-level-button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-weight:750;cursor:pointer;min-height:40px}
 .studio-level-button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.sheet-list{list-style:none;padding:0;margin:0 0 18px;columns:2;column-gap:36px}
+.sheet-list li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.sheet-list .lesson-code{margin-right:6px}
+@media(max-width:700px){.sheet-list{columns:1}}
