@@ -391,3 +391,8 @@
   .hero-inner{padding-bottom:48px}
 }
 .fiche-card .card-bottom{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+/* Footer language link was light grey on the light footer (2026-12-30) */
+.footer p a.text-link{color:var(--teal)}
+/* Library: shorter cards (the full introduction is on the lesson page) */
+.lesson-card>p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.pillars .pillar{min-width:0}

@@ -213,7 +213,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
 <div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches-résumés (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
-<div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a></div></div>
+<div><h3>{t("Free tools", "Outils gratuits")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
 """
@@ -245,6 +245,8 @@ def word_say(word, sentence):
 
 
 CHANNEL = "https://www.youtube.com/@JGsLearningEnglish"
+INSTAGRAM = "https://www.instagram.com/jgs.learning.english/"
+TIKTOK = ""  # to fill in once the account name is confirmed
 FICHES = {k: v for k, v in json.loads((ROOT / "data" / "fiches.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
@@ -279,7 +281,12 @@ def fiche_links(lesson, up="../../"):
 def short_links():
     return (f'<p class="short-links"><strong>{t("Short format", "Format court")}</strong> · '
             f'{t("The Shorts of this lesson are on", "Les Shorts de cette leçon passent sur")} <a href="{CHANNEL}/shorts" target="_blank" rel="noopener">YouTube Shorts ↗</a>, '
-            f'{t("TikTok and Instagram (JG’s Learning English).", "TikTok et Instagram (JG’s Learning English).")}</p>')
+            f'{socials_inline()}.</p>')
+
+
+def socials_inline():
+    tt = f'<a href="{TIKTOK}" target="_blank" rel="noopener">TikTok ↗</a>' if TIKTOK else "TikTok"
+    return f'{tt} {t("and", "et")} <a href="{INSTAGRAM}" target="_blank" rel="noopener">Instagram ↗</a>'
 
 
 def video_slots(soon_text=None, lesson=None):
@@ -324,7 +331,7 @@ def newsletter():
 def lesson_card(n, up):
     return (f'<article class="card lesson-card" data-lesson data-category="{n["niveau"].lower()}" data-keywords="{e(" ".join(w for w, _, _ in n["mots"]))}">'
             f'<div class="card-top"><span class="lesson-code">{n["niveau"]} · {n["n"]:03d}</span></div><h3>{e(n["titre"])}</h3><p>{e(n["intro"])}</p>'
-            f'<div class="card-badges"><span class="badge badge-level">{n["niveau"]} · {EN[n["niveau"]]}</span><span class="badge badge-state badge-state-lesson">{t("Lesson available", "Leçon disponible")}</span>{video_badge(n)}</div>'
+            f'<div class="card-badges"><span class="badge badge-level">{n["niveau"]} · {EN[n["niveau"]]}</span>{video_badge(n)}</div>'
             f'<div class="card-bottom"><a class="text-link" href="{up}lessons/{lid(n)}/">{t("Open the lesson", "Ouvrir la leçon")} →</a></div></article>')
 
 
@@ -571,7 +578,7 @@ def build_library():
     body = (hero_page([t("Lessons", "Leçons")], t("Library", "Bibliothèque"), t("Find a lesson, pick up where you like.", "Trouve une leçon, reprends où tu veux."),
                       t(f"The programme has 290 lessons, from A1 to C1. {"All of them are online" if len(NOTIONS) >= 290 else f"{len(NOTIONS)} are online"}, with the same numbers as in the “Grandir chaque jour” newsletter.",
                         f"Le programme compte 290 leçons, de A1 à C1. {"Elles sont toutes en ligne" if len(NOTIONS) >= 290 else f"{len(NOTIONS)} sont en ligne"}, avec les mêmes numéros que dans la newsletter « Grandir chaque jour »."), 1)
-            + f'<section class="section"><div class="container"><div class="catalog-tools"><input class="search-input" type="search" placeholder="{t("Search a lesson or a word (passive, used to, afford…)", "Chercher une leçon ou un mot (passif, used to, afford…)")}" data-search aria-label="{t("Search a lesson", "Chercher une leçon")}"><select class="filter-select" data-filter aria-label="{t("Filter by level", "Filtrer par niveau")}"><option value="all">{t("All levels", "Tous les niveaux")}</option>{opts}</select></div>'
+            + f'<section class="section"><div class="container"><div class="catalog-tools"><input class="search-input" type="search" placeholder="{t("Search a lesson or a word (passive, used to, afford…)", "Chercher une leçon ou un mot (passif, used to, afford…)")}" data-search aria-label="{t("Search a lesson", "Chercher une leçon")}"><select class="filter-select" data-filter aria-label="{t("Filter by level", "Filtrer par niveau")}"><option value="all">{t("All levels", "Tous les niveaux")}</option>{opts}<option value="video">{t("Lessons in video", "Leçons en vidéo")}</option></select></div>'
             + f'<p class="empty-state" data-empty hidden>{t("No lesson matches. Try another word, or choose all levels.", "Aucune leçon ne correspond. Essaie un autre mot ou choisis tous les niveaux.")}</p>'
             + "".join(secs) + "</div></section>")
     write("lessons/index.html", page(f"{t('Lesson library', 'Bibliothèque des leçons')} — {SITE}", body, 1, "lessons/", "lessons/"))
@@ -1042,15 +1049,20 @@ def build_about():
     body = (hero_page([t("About", "À propos")], t("The project", "Le projet"), t("A library, not an inbox.", "Une bibliothèque, pas une boîte mail."),
                       t("The English lessons of the “Grandir chaque jour” newsletter were getting lost in emails. Here, every lesson has its own page, always available; the email keeps the exercises, the answers and the reminders.",
                         "Les leçons d’anglais de la newsletter « Grandir chaque jour » se perdaient dans les e-mails. Ici, chaque leçon a sa page, toujours disponible ; l’e-mail garde les exercices, les corrigés et les rappels."), 1)
-            + '<section class="section"><div class="container"><div class="pillars">'
+            + '<section class="section"><div class="container"><div class="pillars pillars-4">'
             + f'<div class="pillar"><span class="pillar-number">01</span><h2>{t("A guided path", "Un parcours guidé")}</h2><p>{t("The content follows the Common European Framework of Reference (CEFR), from A1 to C1, and keeps the numbers of the lessons already sent.", "Le contenu suit le Cadre européen commun de référence (CECRL), de A1 à C1, et garde les numéros des leçons déjà envoyées.")}</p></div>'
             + f'<div class="pillar"><span class="pillar-number">02</span><h2>{t("Your language, your choice", "Ta langue, ton choix")}</h2><p>{t("This English version explains everything in English. The French version (FR button) explains the same lessons in French.", "Les explications sont en français, les exemples en anglais. Le bouton EN donne la version entièrement en anglais, pour l’immersion totale.")}</p></div>'
             + f'<div class="pillar"><span class="pillar-number">03</span><h2>{t("Remember for the long term", "Retenir sur la durée")}</h2><p>{t("The review cards come back after 3, 7 and 30 days: that is how a word stays in your memory.", "Les cartes de révision reviennent après 3, 7 et 30 jours : c’est ainsi qu’un mot reste en mémoire.")}</p></div>'
+            + f'<div class="pillar"><span class="pillar-number">04</span><h2>{t("A video for every lesson", "Une vidéo par leçon")}</h2><p>{t("Each lesson gets its own video in English, one a day in order, from A1 upwards, with its Shorts to practise in a few seconds.", "Chaque leçon a sa vidéo en anglais, une par jour dans l’ordre à partir de l’A1, avec ses Shorts pour s’entraîner en quelques secondes.")}</p></div>'
             + f'</div><div class="narrow lesson-content" style="margin-top:56px"><h2>{t("Our commitments", "Nos engagements")}</h2><ul>'
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
             + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No advertising cookies, no tracking. Your theme, your news tab and your progress are saved in your own browser. An account is optional: it only keeps your email address and the list of activities you have completed, so you can find them on another device (see “My account”).", "Aucun cookie publicitaire, aucun pistage. Ton thème, ton onglet d’actualités et ta progression sont enregistrés dans ton propre navigateur. Le compte est facultatif : il ne garde que ton adresse e-mail et la liste des activités terminées, pour les retrouver sur un autre appareil (voir « Mon compte »).")}</li>'
-            + f'<li><strong>{t("Free.", "Gratuit.")}</strong> {t("The lessons are free, and so are the recommended tools.", "Les leçons sont gratuites, tout comme les outils recommandés.")}</li></ul></div></div></section>')
+            + f'<li><strong>{t("Free.", "Gratuit.")}</strong> {t("The lessons are free, and so are the recommended tools.", "Les leçons sont gratuites, tout comme les outils recommandés.")}</li>'
+            + f'<li><strong>{t("For every phone.", "Pour tous les téléphones.")}</strong> {t("Learning should never depend on a big data plan. The written lessons are light; a video only loads when you press play; the one-page PDF summaries can be read without a connection.", "Apprendre ne doit jamais dépendre d’un gros forfait. Les leçons écrites sont légères ; une vidéo ne se charge que quand tu appuies dessus ; les fiches-résumés PDF d’une page se relisent sans connexion.")} <a class="text-link" href="../fiches/">{t("Summary sheets", "Fiches-résumés")} →</a></li></ul>'
+            + f'<h2>{t("Follow the lessons", "Suivre les leçons")}</h2><p>{t("A new lesson every day on", "Une nouvelle leçon chaque jour sur")} <a class="text-link" href="{CHANNEL}" target="_blank" rel="noopener">YouTube ↗</a>, '
+            + f'{t("with its Shorts on YouTube Shorts,", "avec ses Shorts sur YouTube Shorts,")} {socials_inline()}. {t("The free newsletter “Grandir chaque jour” (in French) brings a little English to your inbox.", "La newsletter gratuite « Grandir chaque jour » apporte un peu d’anglais dans ta boîte mail.")}'
+            + (f' <a class="text-link" href="{e(NEWSLETTER_FORM)}" target="_blank" rel="noopener">{t("Sign up", "S’inscrire")} ↗</a>' if NEWSLETTER_FORM else "") + '</p></div></div></section>')
     write("about/index.html", page(f"{t('About', 'À propos')} — {SITE}", body, 1, "about/", "about/"))
 
 
