@@ -25,8 +25,7 @@ separate: browser speech synthesis is not described as recorded human audio.
 
 The first pilots were A1 **Daily routine** and A2 **Food and dining out**
 (`PILOTS` in `tools/speaking.py`). Since 2026-12-30 (JG: "the site must be
-almost complete, only the videos may be missing") every topic has at least one
-complete unit. The other units live in `tools/data/speak/*.json` (one list of
+almost complete, only the videos may be missing") all 42 topics have a complete unit at every level A1–C1 (210 units). The other units live in `tools/data/speak/*.json` (one list of
 units per universe), with French and English in the same record:
 
 - text fields are `[english, french]`;
