@@ -978,7 +978,7 @@ def news_card(it):
             + (f'<p>{e(it["resume"])}</p>' if it.get("resume") else "")
             + (f'<p class="muted"><strong>{t("Why it matters:", "Pourquoi c’est important :")}</strong> {e(it["pourquoi"])}</p>' if it.get("pourquoi") else "")
             + learning
-            + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source: ", "Lire la source : ")}{e(it["source"])}{lang_note} ↗</a></article>')
+            + f'<a class="text-link" href="{e(it["url"])}" target="_blank" rel="noopener">{t("Read the source: ", "Lire la source : ")}{e(news_source(it["source"]))}{lang_note} ↗</a></article>')
 
 
 def build_news():
