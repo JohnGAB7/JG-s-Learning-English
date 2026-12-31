@@ -267,13 +267,45 @@ document.addEventListener("DOMContentLoaded",()=>{
     apply();
   }
 
+  /* Role-play in two attempts: the checklist is built when a unit is first opened, so the page stays light. */
+  document.querySelectorAll("[data-roleplay]").forEach((box,n)=>{
+    const FR=document.documentElement.lang==="fr",lv=box.dataset.roleplay,unit=box.closest("details");
+    const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text)x.textContent=text;if(cls)x.className=cls;return x;};
+    const build=()=>{
+      if(box.childElementCount)return;
+      const rules=FR?["J’ai suivi la situation jusqu’au bout.","J’ai utilisé au moins trois expressions de l’unité.","J’ai appliqué le point de grammaire de l’unité.","J’ai donné des détails précis (heure, lieu, exemple…).","J’ai posé au moins une question."]
+        :["I followed the situation to the end.","I used at least three expressions from the unit.","I used the grammar point of the unit.","I gave precise details (a time, a place, an example…).","I asked at least one question."];
+      rules.push(lv==="A1"||lv==="A2"?(FR?"J’ai vérifié mes petits mots et mes terminaisons : a, an, the, -s.":"I checked the small words and endings: a, an, the, -s."):(FR?"Je me suis corrigé d’un mot, sans m’arrêter.":"I corrected myself in one word, without stopping."));
+      rules.push(FR?"J’ai répondu à la question surprise, puis je suis revenu au sujet.":"I answered the surprise question, then came back to the subject.");
+      const last=rules.length-1,wrap=el("div","","table-wrap"),table=el("table","","words roleplay-table"),head=el("tr"),body=el("tbody"),thead=el("thead");
+      [FR?"Fais le point":"Check yourself",FR?"Essai 1":"Attempt 1",FR?"Essai 2":"Attempt 2"].forEach(h=>{const th=el("th",h);th.scope="col";head.append(th);});
+      thead.append(head);
+      rules.forEach((r,i)=>{const tr=el("tr"),th=el("th",r);th.scope="row";tr.append(th);
+        [1,2].forEach(k=>{const td=el("td");if(i===last&&k===1)td.textContent="—";else{const c=el("input");c.type="checkbox";c.dataset.attempt=k;c.setAttribute("aria-label",(FR?"Essai ":"Attempt ")+k+(FR?" : ":": ")+r);td.append(c);}tr.append(td);});
+        body.append(tr);});
+      table.append(thead,body);wrap.append(table);
+      const score=el("p","","roleplay-score");score.setAttribute("aria-live","polite");
+      const update=()=>{const c=k=>table.querySelectorAll('input[data-attempt="'+k+'"]:checked').length,a=c(1),b=c(2);
+        score.textContent=!a&&!b?"":(FR?"Essai 1 : ":"Attempt 1: ")+a+" / "+last+" · "+(FR?"Essai 2 : ":"Attempt 2: ")+b+" / "+(last+1)+(b>a?(FR?". Tu progresses !":". You are improving!"):"");};
+      table.addEventListener("change",update);
+      const bank=[...document.querySelectorAll('[data-surprise="'+lv+'"]')],back=document.querySelector('[data-return="'+lv+'"]');
+      const ask=el("button",FR?"🎲 Écouter une question surprise":"🎲 Hear a surprise question","button button-outline"),show=el("details","","roleplay-question"),text=el("p");
+      ask.type="button";text.lang="en";show.hidden=true;show.append(el("summary",FR?"Voir la question":"Show the question"),text);
+      let i=n%Math.max(1,bank.length);
+      ask.addEventListener("click",()=>{if(!bank.length)return;const b=bank[i++%bank.length];text.textContent=b.dataset.speakText;show.open=false;show.hidden=false;b.click();});
+      const tip=el("p",FR?"Pour revenir à ton sujet : ":"To come back to your subject: "),tipEn=el("span",back?back.textContent:"");tipEn.lang="en";tip.append(tipEn);
+      box.append(wrap,score,ask,show,tip);
+    };
+    if(!unit||unit.open)build();else unit.addEventListener("toggle",build,{once:true});
+  });
+
   document.querySelectorAll("[data-save-response]").forEach(button=>{
     const key=button.dataset.saveResponse;
     const field=document.getElementById("response-"+key);
     const feedback=document.querySelector('[data-save-feedback="'+key+'"]');
     try{if(field)field.value=localStorage.getItem("jg-speaking-"+key)||"";}catch(e){}
     button.addEventListener("click",()=>{
-      try{localStorage.setItem("jg-speaking-"+key,field?.value||"");if(feedback)feedback.textContent="Saved on this device.";}
+      try{localStorage.setItem("jg-speaking-"+key,field?.value||"");if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Enregistré sur cet appareil.":"Saved on this device.";}
       catch(e){if(feedback)feedback.textContent=document.documentElement.lang==="fr"?"Impossible d’enregistrer dans ce navigateur.":"Could not save in this browser.";}
     });
   });
@@ -287,7 +319,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       let done=false;try{done=localStorage.getItem(storageKey)==="1";}catch(e){}
       button.textContent=done?button.dataset.completedLabel:button.dataset.completeLabel;
       button.setAttribute("aria-pressed",String(done));
-      if(feedback)feedback.textContent=done?"Progress saved on this device.":"";
+      if(feedback)feedback.textContent=done?(document.documentElement.lang==="fr"?"Progression enregistrée sur cet appareil.":"Progress saved on this device."):"";
     };
     refresh();
     button.addEventListener("click",()=>{

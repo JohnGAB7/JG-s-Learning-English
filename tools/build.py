@@ -24,6 +24,7 @@ import site_audio  # noqa: E402
 from spoken import spoken  # noqa: E402
 import validate_lessons  # noqa: E402
 from speaking import build_catalogue, validate_catalogue  # noqa: E402
+from roleplay import RETURNS, SURPRISES  # noqa: E402
 from studios import ACTIVITIES, validate_activities  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
@@ -507,7 +508,7 @@ def _speaking_unit(topic, level, unit):
         f'<h4>{t("Useful grammar", "Grammaire utile")}</h4><p>{e(unit["grammar"])}</p>{related_block}'
         f'<h4>{t("Pronunciation focus", "Point de prononciation")}</h4><p>{e(unit["pronunciation"])}</p>'
         f'<h4>{t("Guided speaking", "Expression orale guidée")}</h4><ol>{questions}</ol>'
-        f'<h4>{t("Role-play", "Jeu de rôle")}</h4><p>{e(unit["roleplay"])}</p>'
+        f'<h4>{t("Role-play in two attempts", "Jeu de rôle en deux essais")}</h4><p>{e(unit["roleplay"])}</p><div class="roleplay" data-roleplay="{level}"></div>'
         f'<h4>{t("Free speaking", "Expression orale libre")}</h4><p>{e(unit["free_speaking"])}</p>'
         f'<h4>{t("Make it personal", "Personnalise ta réponse")}</h4><label class="activity-label" for="response-{key}">{t("Write notes for your answer", "Note les idées de ta réponse")}</label>'
         f'<textarea id="response-{key}" class="activity-response" rows="4" placeholder="{t("Use your own details…", "Utilise tes propres informations…")}"></textarea>'
@@ -517,6 +518,29 @@ def _speaking_unit(topic, level, unit):
         f'<h4>{t("Self-check", "Autoévaluation")}</h4><ul>{checks}</ul>'
         f'<button class="button button-primary" type="button" data-complete-unit="{key}" data-complete-label="{t("Mark this unit complete", "Marquer cette unité comme terminée")}" data-completed-label="{t("✓ Completed", "✓ Terminée")}">{t("Mark this unit complete", "Marquer cette unité comme terminée")}</button>'
         f'<p class="save-feedback" data-complete-feedback="{key}" aria-live="polite"></p></div></details>'
+    )
+
+
+def _roleplay_method():
+    """The two-attempt method, once per page, with the surprise questions every unit draws from."""
+    steps = [
+        (t("Attempt 1: just speak", "Essai 1 : parle, c’est tout"),
+         t("Play the scene for two minutes without your notes. Mistakes are welcome: they show you what to work on.", "Joue la scène pendant deux minutes sans tes notes. Les erreurs sont les bienvenues : elles montrent quoi travailler.")),
+        (t("Check, then choose one thing", "Fais le point, puis choisis une priorité"),
+         t("Tick what you really did. Reread the expressions and the grammar point of the unit.", "Coche ce que tu as vraiment fait. Relis les expressions et le point de grammaire de l’unité.")),
+        (t("Attempt 2: same scene, with the rules", "Essai 2 : la même scène, avec les règles"),
+         t("Speak more slowly and calmly. Your partner, or the site, asks one surprise question: answer it in a sentence or two, then come back to your subject.", "Parle plus lentement, calmement. Ton partenaire, ou le site, pose une question surprise : réponds en une ou deux phrases, puis reviens à ton sujet.")),
+    ]
+    cards = "".join(f'<article class="card"><h3>{e(a)}</h3><p>{e(b)}</p></article>' for a, b in steps)
+    levels = ""
+    for lv in SPEAKING["levels"]:
+        asks = "".join(f'<li><span lang="en">{e(q)}</span> <button class="phrase-audio" type="button" data-speak-text="{e(q)}" data-surprise="{lv}" aria-label="{t("Listen to this question", "Écouter cette question")}">▶</button></li>' for q in SURPRISES[lv])
+        backs = " · ".join(e(x) for x in RETURNS[lv])
+        levels += f'<h4>{lv}</h4><ul>{asks}</ul><p><strong>{t("To come back to your subject:", "Pour revenir à ton sujet :")}</strong> <span lang="en" data-return="{lv}">{backs}</span></p>'
+    return (
+        f'<section class="section band" id="two-attempts"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Method", "Méthode")}</span><h2>{t("Play every scene twice.", "Joue chaque scène deux fois.")}</h2></div>'
+        f'<p>{t("Every unit ends with a role-play in two attempts, alone or with a partner.", "Chaque unité contient un jeu de rôle en deux essais, seul ou à deux.")}</p></div><div class="grid-3">{cards}</div>'
+        f'<details class="fold roleplay-bank"><summary>{t("See all the surprise questions", "Voir toutes les questions surprises")}</summary>{levels}</details></div></section>'
     )
 
 
@@ -575,7 +599,7 @@ def build_speak():
                   t("Don’t just learn English. <em>Live it.</em>", "N’apprends pas seulement l’anglais. <em>Vis-le.</em>"),
                   t("A practical conversation lab built around real situations. Start from zero, choose a topic, practise with model language and gradually make the conversation your own.",
                     "Un laboratoire de conversation autour de situations réelles. Commence de zéro, choisis un sujet, appuie-toi sur des modèles puis construis progressivement tes propres réponses."), 1)
-        + zero + filters + "".join(groups)
+        + zero + _roleplay_method() + filters + "".join(groups)
         + f'<section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Progression", "Progression")}</span><h2>{t("Same situation, richer language.", "Même situation, langue plus riche.")}</h2></div><p>{t("Revisit familiar topics as your ability grows.", "Reviens sur les mêmes sujets à mesure que tu progresses.")}</p></div><div class="grid-4">{prog}</div></div></section>'
     )
     write("speak/index.html", page(f"{t('Speak', 'Parler')} — Speak English in Real Life — {SITE}", body, 1, "speak/", "speak/"))
