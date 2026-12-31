@@ -24,7 +24,7 @@ import site_audio  # noqa: E402
 from spoken import spoken  # noqa: E402
 import validate_lessons  # noqa: E402
 from speaking import build_catalogue, validate_catalogue  # noqa: E402
-from roleplay import RETURNS, SURPRISES  # noqa: E402
+from roleplay import BUY_TIME, RETURNS, SURPRISES  # noqa: E402
 from studios import ACTIVITIES, validate_activities  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
@@ -525,18 +525,18 @@ def _roleplay_method():
     """The two-attempt method, once per page, with the surprise questions every unit draws from."""
     steps = [
         (t("Attempt 1: just speak", "Essai 1 : parle, c’est tout"),
-         t("Play the scene for two minutes without your notes. Mistakes are welcome: they show you what to work on.", "Joue la scène pendant deux minutes sans tes notes. Les erreurs sont les bienvenues : elles montrent quoi travailler.")),
+         t("Play the scene for two minutes. Prepare five key words, not full sentences. Mistakes are welcome: they show you what to work on.", "Joue la scène pendant deux minutes. Prépare cinq mots-clés, pas des phrases entières. Les erreurs sont les bienvenues : elles montrent quoi travailler.")),
         (t("Check, then choose one thing", "Fais le point, puis choisis une priorité"),
-         t("Tick what you really did. Reread the expressions and the grammar point of the unit.", "Coche ce que tu as vraiment fait. Relis les expressions et le point de grammaire de l’unité.")),
+         t("Tick what you really did. Reread the expressions and the grammar point of the unit. With a partner, swap roles once: you will hear other ways to say it.", "Coche ce que tu as vraiment fait. Relis les expressions et le point de grammaire de l’unité. À deux, échangez une fois les rôles : tu entendras d’autres façons de le dire.")),
         (t("Attempt 2: same scene, with the rules", "Essai 2 : la même scène, avec les règles"),
-         t("Speak more slowly and calmly. Your partner, or the site, asks one surprise question: answer it in a sentence or two, then come back to your subject.", "Parle plus lentement, calmement. Ton partenaire, ou le site, pose une question surprise : réponds en une ou deux phrases, puis reviens à ton sujet.")),
+         t("Speak more slowly and calmly. Your partner, or the site, asks one surprise question: answer it in a sentence or two, then come back to your subject. When someone corrects you, say the correct sentence aloud at once.", "Parle plus lentement, calmement. Ton partenaire, ou le site, pose une question surprise : réponds en une ou deux phrases, puis reviens à ton sujet. Quand on te corrige, répète tout de suite la phrase juste à voix haute.")),
     ]
     cards = "".join(f'<article class="card"><h3>{e(a)}</h3><p>{e(b)}</p></article>' for a, b in steps)
     levels = ""
     for lv in SPEAKING["levels"]:
         asks = "".join(f'<li><span lang="en">{e(q)}</span> <button class="phrase-audio" type="button" data-speak-text="{e(q)}" data-surprise="{lv}" aria-label="{t("Listen to this question", "Écouter cette question")}">▶</button></li>' for q in SURPRISES[lv])
         backs = " · ".join(e(x) for x in RETURNS[lv])
-        levels += f'<h4>{lv}</h4><ul>{asks}</ul><p><strong>{t("To come back to your subject:", "Pour revenir à ton sujet :")}</strong> <span lang="en" data-return="{lv}">{backs}</span></p>'
+        levels += f'<h4>{lv}</h4><ul>{asks}</ul><p><strong>{t("To come back to your subject:", "Pour revenir à ton sujet :")}</strong> <span lang="en" data-return="{lv}">{backs}</span></p><p><strong>{t("To win time:", "Pour gagner du temps :")}</strong> <span lang="en" data-buy="{lv}">{" · ".join(e(x) for x in BUY_TIME[lv])}</span></p>'
     return (
         f'<section class="section band" id="two-attempts"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Method", "Méthode")}</span><h2>{t("Play every scene twice.", "Joue chaque scène deux fois.")}</h2></div>'
         f'<p>{t("Every unit ends with a role-play in two attempts, alone or with a partner.", "Chaque unité contient un jeu de rôle en deux essais, seul ou à deux.")}</p></div><div class="grid-3">{cards}</div>'
