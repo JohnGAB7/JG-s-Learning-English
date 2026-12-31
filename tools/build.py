@@ -79,6 +79,20 @@ def load(lang):
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def news_source(text) -> str:
+    """Source as shown on a card: the import writes 'Al Jazeera, 1er décembre'; the English page says '1 December'."""
+    if LANG == "fr":
+        return text
+    text = re.sub(r"\b(\d+)(?:er)? (" + "|".join(MOIS) + r")\b", lambda m: f"{m[1]} {MONTHS[MOIS.index(m[2])]}", text)
+    return text.replace("(avec ", "(with ").replace("(direct)", "(live)").replace("Commission européenne", "European Commission")
+
+
+def jour_du_mois(d) -> str:
+    """'1er' for the first day of the month in French, the plain number otherwise."""
+    return "1er" if LANG == "fr" and int(d) == 1 else str(int(d))
+
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 OLD_DIRS = ("en", "parcours", "parler", "lecons", "ateliers", "reviser", "actualites", "a-propos", "apropos")
 # Inherited theme colours → palette variables (keeps tools/theme/ identical to its source).
@@ -148,7 +162,7 @@ def cambridge(word):
 
 def date_en(iso):
     y, m, d = iso.split("-")
-    return f"{int(d)} {(MOIS if LANG == 'fr' else MONTHS)[int(m) - 1]} {y}"
+    return f"{jour_du_mois(d)} {(MOIS if LANG == 'fr' else MONTHS)[int(m) - 1]} {y}"
 
 
 def write(rel, content):
@@ -212,7 +226,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumés (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumé (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
 <div><h3>{t("Useful tools", "Outils utiles")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@jgs.learning.english" target="_blank" rel="noopener">TikTok ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
@@ -257,7 +271,7 @@ def fiche_size(f):
 def day_label(iso):
     """'3 January' / '3 janvier' from an ISO date-time."""
     y, m, d = iso[:10].split("-")
-    return f"{int(d)} {(MOIS if LANG == 'fr' else MONTHS)[int(m) - 1]}"
+    return f"{jour_du_mois(d)} {(MOIS if LANG == 'fr' else MONTHS)[int(m) - 1]}"
 
 
 def yt_lite(vid, title):
@@ -402,7 +416,7 @@ def recent_videos():
         nxt_html = (f'<p class="vid-next" data-vid-next="{nxt[1]["from"]}">{t("Next video:", "Prochaine vidéo :")} <a class="text-link" href="lessons/{nxt[0]}/">{n["niveau"]} · {n["n"]:03d} — {e(n["titre"])}</a>, '
                     f'{t("on", "le")} {day_label(nxt[1]["from"])}.</p>')
     fiches = (f'<p class="vid-fiches">{t("Short of data? Each lesson also exists as a written page that works offline once loaded, and some as a one-page PDF summary:", "Peu de données ? Chaque leçon existe aussi en page écrite, et certaines en fiche PDF d’une page :")} '
-              f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches résumés")} →</a></p>') if FICHES else ""
+              f'<a class="text-link" href="fiches/">{t("the summary sheets", "les fiches résumé")} →</a></p>') if FICHES else ""
     return (f'<section class="section vid-section"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Lessons in video", "Leçons en vidéo")}</span>'
             f'<h2>{t("Today’s lesson, and the ones before.", "La leçon du jour, et les précédentes.")}</h2></div>'
             f'<p>{t("A new video lesson every day, in order, from A1 upwards. Each one comes with its written lesson, its exercises and its words to hear.", "Une nouvelle leçon en vidéo chaque jour, dans l’ordre, à partir de l’A1. Chacune a sa leçon écrite, ses exercices corrigés et ses mots à écouter.")} '
@@ -832,7 +846,7 @@ def build_studios():
                 + checklist(activity, t("Before you finish", "Avant de terminer"), [t(en, fr) for en, fr in activity["checks"]])
                 + f'<button class="button button-outline" type="button" data-writing-save="{field}">{t("Save draft on this device", "Enregistrer le brouillon sur cet appareil")}</button><p class="studio-feedback" data-writing-feedback="{field}" aria-live="polite"></p>'
                 f'{completion_button(activity, "Mark writing task complete", "Terminer l’activité d’écriture")}'
-                f'<p class="studio-completion-hint">{t(f"Save a {lo}–{hi} word draft and complete every self-check to finish.", f"Enregistre un brouillon de {lo} à {hi} mots et coche chaque critère pour terminer.")}</p>'
+                f'<p class="studio-completion-hint">{t(f"Save {'an' if str(lo)[0] == '8' else 'a'} {lo}–{hi}-word draft and complete every self-check to finish.", f"Enregistre un brouillon de {lo} à {hi} mots et coche chaque critère pour terminer.")}</p>'
                 f'<a class="text-link" href="{lesson_link(lesson)}">{t("Review the lesson for this task", "Réviser la leçon utile pour cette tâche")} →</a></div>'
                 f'<p class="studio-disclosure">{t("Your draft stays in this browser. It is not sent for automatic correction.", "Ton brouillon reste dans ce navigateur. Il n’est pas envoyé pour une correction automatique.")}</p>')
         return card(activity, "04", "WRITING", "Writing Workshop", t("Write for a real purpose, then review your draft with a clear rubric.", "Écris avec un objectif réel, puis relis ton texte à l’aide d’une grille claire."), body, lesson)
@@ -906,13 +920,13 @@ def build_fiches():
         if rows:
             levels += (f'<details class="fold" data-fold id="{c.lower()}"{" open" if c == "A1" else ""}><summary>{c} · {e(EN[c])} — {rows.count("<li>")} {t("sheets", "fiches")}</summary>'
                        f'<ul class="sheet-list">{rows}</ul></details>')
-    body = (hero_page([t("Summary sheets", "Fiches résumés")], t("Light PDF · one page", "PDF léger · une page"), t("Summary sheets", "Fiches résumés"),
+    body = (hero_page([t("Summary sheets", "Fiches résumé")], t("Light PDF · one page", "PDF léger · une page"), t("Summary sheets", "Fiches résumé"),
                       t("One page per lesson, to keep on your phone and read without a connection: the rule, the key points, the common mistakes and a short exercise with its answers. The video and the full lesson stay on the lesson page.",
                         "Une page par leçon, à garder sur ton téléphone et à relire sans connexion : la règle, l’essentiel, les erreurs fréquentes et un petit exercice avec ses réponses. Les fiches sont en anglais ; la vidéo et la leçon complète restent sur la page de la leçon."), 1)
             + f'<section class="section"><div class="container">'
-            + (f'<div class="section-head"><div><span class="eyebrow">{t("Carousels and summary sheets", "Carrousels et fiches résumés")}</span><h2>{t("Seen on social media", "Vues sur les réseaux")}</h2></div></div><div class="grid-3">{extra}</div>' if extra else "")
+            + (f'<div class="section-head"><div><span class="eyebrow">{t("Carousels and summary sheets", "Carrousels et fiches résumé")}</span><h2>{t("Seen on social media", "Vues sur les réseaux")}</h2></div></div><div class="grid-3">{extra}</div>' if extra else "")
             + f'<div class="section-head" style="margin-top:56px"><div><span class="eyebrow">{t("Every lesson", "Toutes les leçons")}</span><h2>{t("One sheet per lesson", "Une fiche par leçon")}</h2></div></div>{levels}</div></section>')
-    write("fiches/index.html", page(f"{t('Summary sheets', 'Fiches résumés')} — {SITE}", body, 1, "fiches/", "",
+    write("fiches/index.html", page(f"{t('Summary sheets', 'Fiches résumé')} — {SITE}", body, 1, "fiches/", "",
                                     t("One-page PDF summary of every English lesson, from A1 to C1, light for any phone.", "Fiche résumé PDF d’une page pour chaque leçon d’anglais, de A1 à C1, légère pour tous les téléphones.")))
 
 
@@ -1020,14 +1034,14 @@ def build_about():
             + '<section class="section"><div class="container"><div class="pillars pillars-4">'
             + f'<div class="pillar"><span class="pillar-number">01</span><h2>{t("A guided path", "Un parcours guidé")}</h2><p>{t("The content follows the Common European Framework of Reference (CEFR), from A1 to C1, and keeps the numbers of the lessons already sent.", "Le contenu suit le Cadre européen commun de référence (CECRL), de A1 à C1, et garde les numéros des leçons déjà envoyées.")}</p></div>'
             + f'<div class="pillar"><span class="pillar-number">02</span><h2>{t("Your language, your choice", "Ta langue, ton choix")}</h2><p>{t("This English version explains everything in English. The French version (FR button) explains the same lessons in French.", "Les explications sont en français, les exemples en anglais. Le bouton EN donne la version entièrement en anglais, pour l’immersion totale.")}</p></div>'
-            + f'<div class="pillar"><span class="pillar-number">03</span><h2>{t("Remember for the long term", "Retenir sur la durée")}</h2><p>{t("The review cards come back after 3, 7 and 30 days: that is how a word stays in your memory.", "Les cartes de révision reviennent après 3, 7 et 30 jours : c’est ainsi qu’un mot reste en mémoire.")}</p></div>'
+            + f'<div class="pillar"><span class="pillar-number">03</span><h2>{t("Remember for the long term", "Retenir sur la durée")}</h2><p>{t("The review cards come back after 3, 7, 30 then 90 days: that is how a word stays in your memory.", "Les cartes de révision reviennent après 3, 7, 30 puis 90 jours : c’est ainsi qu’un mot reste en mémoire.")}</p></div>'
             + f'<div class="pillar"><span class="pillar-number">04</span><h2>{t("A video for every lesson", "Une vidéo par leçon")}</h2><p>{t("Each lesson gets its own video in English, one a day in order, from A1 upwards, with its Shorts to practise in a few seconds.", "Chaque leçon a sa vidéo en anglais, une par jour dans l’ordre à partir de l’A1, avec ses Shorts pour s’entraîner en quelques secondes.")}</p></div>'
             + f'</div><div class="narrow lesson-content" style="margin-top:56px"><h2>{t("Our commitments", "Nos engagements")}</h2><ul>'
             + f'<li><strong>{t("Accuracy.", "Exactitude.")}</strong> {t("Every word links to the Cambridge Dictionary; every news item links to its original article.", "Chaque mot renvoie au Cambridge Dictionary ; chaque actualité renvoie à son article d’origine.")}</li>'
             + f'<li><strong>{t("Transparency.", "Transparence.")}</strong> {t("The content is written with the help of Claude (AI) and reviewed. Found a mistake? Reply to the newsletter and it will be corrected.", "Le contenu est rédigé avec l’aide de Claude (IA) et relu. Une erreur ? Réponds à la newsletter et elle sera corrigée.")}</li>'
             + f'<li><strong>{t("Privacy.", "Confidentialité.")}</strong> {t("No advertising cookies, no tracking. Your theme, your news tab and your progress are saved in your own browser. An account is optional: it only keeps your email address and the list of activities you have completed, so you can find them on another device (see “My account”).", "Aucun cookie publicitaire, aucun pistage. Ton thème, ton onglet d’actualités et ta progression sont enregistrés dans ton propre navigateur. Le compte est facultatif : il ne garde que ton adresse e-mail et la liste des activités terminées, pour les retrouver sur un autre appareil (voir « Mon compte »).")}</li>'
 
-            + f'<li><strong>{t("For every phone.", "Pour tous les téléphones.")}</strong> {t("Learning should never depend on a big data plan. The written lessons are light; a video only loads when you press play; the one-page PDF summaries can be read without a connection.", "Apprendre ne doit jamais dépendre d’un gros forfait. Les leçons écrites sont légères ; une vidéo ne se charge que quand tu appuies dessus ; les fiches résumés PDF d’une page se relisent sans connexion.")} <a class="text-link" href="../fiches/">{t("Summary sheets", "Fiches résumés")} →</a></li></ul>'
+            + f'<li><strong>{t("For every phone.", "Pour tous les téléphones.")}</strong> {t("Learning should never depend on a big data plan. The written lessons are light; a video only loads when you press play; the one-page PDF summaries can be read without a connection.", "Apprendre ne doit jamais dépendre d’un gros forfait. Les leçons écrites sont légères ; une vidéo ne se charge que quand tu appuies dessus ; les fiches résumé PDF d’une page se relisent sans connexion.")} <a class="text-link" href="../fiches/">{t("Summary sheets", "Fiches résumé")} →</a></li></ul>'
             + f'<h2>{t("Follow the lessons", "Suivre les leçons")}</h2><p>{t("A new lesson every day on", "Une nouvelle leçon chaque jour sur")} <a class="text-link" href="{CHANNEL}" target="_blank" rel="noopener">YouTube ↗</a>, '
             + f'{t("with its Shorts on YouTube Shorts,", "avec ses Shorts sur YouTube Shorts,")} {socials_inline()}. {t("The newsletter “Grandir chaque jour” (in French) brings a little English to your inbox.", "La newsletter « Grandir chaque jour » apporte un peu d’anglais dans ta boîte mail.")}'
             + (f' <a class="text-link" href="{e(NEWSLETTER_FORM)}" target="_blank" rel="noopener">{t("Sign up", "S’inscrire")} ↗</a>' if NEWSLETTER_FORM else "") + '</p></div></div></section>')
