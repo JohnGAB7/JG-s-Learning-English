@@ -664,7 +664,8 @@ document.addEventListener("DOMContentLoaded",()=>{
       let i=n%Math.max(1,bank.length);
       ask.addEventListener("click",()=>{if(!bank.length)return;const b=bank[i++%bank.length];text.textContent=b.dataset.speakText;show.open=false;show.hidden=false;b.click();});
       const tip=el("p",FR?"Pour revenir à ton sujet : ":"To come back to your subject: "),tipEn=el("span",back?back.textContent:"");tipEn.lang="en";tip.append(tipEn);
-      box.append(wrap,score,ask,show,tip);
+      const buy=document.querySelector('[data-buy="'+lv+'"]'),tip2=el("p",FR?"Pour gagner du temps : ":"To win time: "),tip2En=el("span",buy?buy.textContent:"");tip2En.lang="en";tip2.append(tip2En);
+      box.append(wrap,score,ask,show,tip,tip2);
     };
     if(!unit||unit.open)build();else unit.addEventListener("toggle",build,{once:true});
   });

@@ -185,5 +185,5 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 
 ## Speaking method (2026-12-31, asked by JG)
 - **Role-play in two attempts**: in every Speak unit, attempt 1 is free, the learner ticks what was done and chooses one priority, attempt 2 replays the scene with the unit's rules and one surprise question, then comes back to the subject. Surprise questions and "come back" sentences per level: `tools/roleplay.py`; the checklist is built by `tools/extra.js` (`data-roleplay`), so a new unit gets it automatically.
-- Common mistakes of French speakers added to lessons A1-011, 012, 021 and A2-042, 044 (no longer / not … any more), 053 (already is not "no longer"), 061, 071, 090 ("Think in English instead of translating").
+- Common mistakes of French speakers added to lessons A1-011, 012, 021 and A2-042, 044 (no longer / not … any more), 053 (already is not "no longer"), 061, 071, 090 ("Think in English instead of translating"); then A1-009, 018, 024, A2-051, B1-091, 101, 116, 124, 129 and B2-197 ("Other candidates have more experience. Why should we choose you?").
 - Accents: the recorded voices are only US and UK. Never claim a Scottish, Irish or Canadian recording. Nothing personal about JG on the site.

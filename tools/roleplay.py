@@ -28,3 +28,11 @@ RETURNS = {
     "B2": ["That's a good point, but let me come back to…", "We're getting off the subject. The main thing is…"],
     "C1": ["I'd happily get into that, but to return to my point, …", "Let's park that for a moment and go back to…"],
 }
+# sentences that win a few seconds or ask again, instead of repeating words or giving up
+BUY_TIME = {
+    "A1": ["Let me think…", "Sorry, can you repeat that, please?"],
+    "A2": ["Let me think for a second.", "Sorry, I didn't catch the end. Could you say that again?"],
+    "B1": ["How can I put it?", "What I mean is…", "Sorry, do you mean that…?"],
+    "B2": ["That's a fair question. Let me think for a second.", "Let me put it another way."],
+    "C1": ["That's a tricky one. Let me take a step back.", "If I've understood you correctly, you're asking whether…"],
+}
