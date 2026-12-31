@@ -38,6 +38,11 @@ units per universe), with French and English in the same record:
 A new level of a topic is a new record with the same `topic` and another
 `level`. Topic/level combinations without a record stay planned.
 
+## Role-play in two attempts (2026-12-31)
+
+The `roleplay` text of a unit is only the situation. The page adds the method: attempt 1, checklist, attempt 2
+with a surprise question. The questions per level are in `tools/roleplay.py`; run `tools/site_audio.py` after changing one.
+
 ## Validation
 
 Run `python3 tools/validate_speaking.py` to check bilingual topic-ID parity,
