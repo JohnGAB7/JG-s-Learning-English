@@ -271,7 +271,7 @@ if(typeof document!=="undefined")document.addEventListener("DOMContentLoaded",()
   boxes[boxes.length-1].after(total);showTotal();
 });
 
-/* ---- Review cards: 3, 7 then 30 days ---------------------------------------
+/* ---- Review cards: 3, 7, 30 then 90 days ---------------------------------------
    jg-review-v2 = {word: {s: step, d: "YYYY-MM-DD" next review}}. A missed word comes back in the same session
    and starts again at step 0. Scores from the first version (jg-review) are carried over once. */
 const JGReview=(function(){
