@@ -37,6 +37,7 @@ def find(text, wait=25):
                     return (x1 + x2) // 2, (y1 + y2) // 2
         time.sleep(1)
     shot("missing")
+    save_log()
     raise SystemExit(f"Not found on the screen: {text}")
 
 
@@ -50,6 +51,14 @@ def shot(name):
     global shots
     shots += 1
     (OUT / f"{shots:02d}-{name}.png").write_bytes(adb("exec-out", "screencap", "-p", binary=True))
+
+
+def save_log():
+    log = adb("logcat", "-d")
+    lines = [x for x in log.splitlines() if re.search(r"ReactNative|AndroidRuntime|FATAL|jgslearning|ExoPlayer|DEBUG|SoLoader|libc ", x)]
+    (OUT / "log.txt").write_text("\n".join(lines))
+    print("\n".join([x for x in lines if re.search(r" [EF] ", x)][:60]))
+    return log
 
 
 def main():
@@ -77,8 +86,7 @@ def main():
     adb("shell", "am", "force-stop", APP); adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("Your goal today", 40); shot("offline-today")
     tap("^Lessons"); shot("lessons"); tap("Summary sheets"); tap("^Sheet A1 1"); find("Key points"); shot("offline-sheet"); adb("shell", "input", "keyevent", "4"); time.sleep(1); tap("^Speak"); shot("speak"); tap("^My words"); shot("words"); tap("^Me"); shot("me")
-    log = adb("logcat", "-d")
-    (OUT / "log.txt").write_text("\n".join(x for x in log.splitlines() if re.search(r"ReactNative|AndroidRuntime|FATAL|jgslearning|ExoPlayer", x)))
+    log = save_log()
     if f"Process: {APP}" in log or "FATAL EXCEPTION" in log:
         raise SystemExit("The app stopped: see log.txt")
     print("OK: every screen opened")
