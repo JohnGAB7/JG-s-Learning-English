@@ -90,10 +90,10 @@ def main():
     find("Your goal today"); shot("today")
     print("reminder:", "jgslearningenglish" in adb("shell", "dumpsys", "alarm"))
     tap("Your next lesson"); find("Understand"); shot("lesson")
-    tap("^Start"); tap("^Continue"); shot("section")
-    adb("shell", "input", "keyevent", "4"); time.sleep(1); shot("back-asks"); tap("^Leave")
-    tap("Listen and act"); shot("dialogue"); tap("^Anna"); time.sleep(1)
-    tap("^Speak")
+    tap("^Start$"); tap("^Continue$"); shot("section")
+    adb("shell", "input", "keyevent", "4"); time.sleep(1); shot("back-asks"); tap("^Leave$")
+    tap("Listen and act"); shot("dialogue"); tap("^Anna$"); time.sleep(1)
+    tap("^Speak$")
     if seen("(?i)while using"):
         tap("(?i)while using")
     time.sleep(2); shot("recording"); tap("I have finished"); tap("Listen to myself"); shot("recorded")
@@ -106,12 +106,12 @@ def main():
     for _ in range(3):
         adb("shell", "input", "swipe", "540", "1700", "540", "500", "300"); time.sleep(1)
     tap("Download as PDF"); time.sleep(8); shot("save-pdf"); back()
-    tap("^(. )?Share"); time.sleep(4); shot("share-pdf"); back()
+    tap("^(. )?Share$"); time.sleep(4); shot("share-pdf"); back()
     # Without a connection: a level A1 sound must still play.
     adb("shell", "svc", "wifi", "disable"); adb("shell", "svc", "data", "disable"); time.sleep(3)
     adb("shell", "am", "force-stop", APP); adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("Your goal today", 40); shot("offline-today")
-    tap("^Lessons"); shot("lessons"); tap("Summary sheets"); tap("^Sheet A1 1"); find("Key points"); shot("offline-sheet"); adb("shell", "input", "keyevent", "4"); time.sleep(1); tap("^Speak"); shot("speak"); tap("^My words"); shot("words"); tap("^Me"); shot("me")
+    tap("^Lessons$|^Lessons,"); shot("lessons"); tap("^Sheets$"); tap("^Sheet A1 1\\."); find("Key points"); shot("offline-sheet"); adb("shell", "input", "keyevent", "4"); time.sleep(1); tap("^Speak$|^Speak,"); shot("speak"); tap("^Me$|^Me,"); shot("me")
     log = save_log()
     if f"Process: {APP}" in log or "FATAL EXCEPTION" in log:
         raise SystemExit("The app stopped: see log.txt")

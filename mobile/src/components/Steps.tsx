@@ -23,11 +23,11 @@ export function Goals({ step }: { step: Extract<Step, { kind: 'goals' }> }) {
 }
 
 function Table({ table }: { table: NonNullable<Lesson['sections'][number]['table']> }) {
-  const c = useTheme(), cols = table.head.length, wide = cols > 3, cell = wide ? { width: 124 } : { flex: 1 };
+  const c = useTheme(), cols = table.head.length, wide = cols > 3, cell = { padding: 11, ...(wide ? { width: 124 } : { flex: 1 }) };   // the text sits in its own box: measured directly as a flex item, Android gives it too much height
   const body = (
-    <View style={{ borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: c.line, minWidth: '100%' }}>
-      {table.head.some(Boolean) ? <View style={{ flexDirection: 'row', backgroundColor: c.sageSoft }}>{table.head.map((h, i) => <T key={i} look="label" color="ink" style={[cell, { padding: 11 }]}>{h}</T>)}</View> : null}
-      {table.rows.map((r, i) => <View key={i} style={{ flexDirection: 'row', backgroundColor: c.card, borderTopWidth: i || table.head.some(Boolean) ? 1 : 0, borderColor: c.line }}>{r.map((x, j) => <T key={j} style={[cell, { padding: 11, fontSize: 15, lineHeight: 21, fontFamily: j ? SANS : SEMI }]}>{x}</T>)}</View>)}
+    <View style={{ borderRadius: 14, overflow: 'hidden', borderWidth: 1, borderColor: c.line }}>
+      {table.head.some(Boolean) ? <View style={{ flexDirection: 'row', backgroundColor: c.sageSoft }}>{table.head.map((h, i) => <View key={i} style={cell}><T look="label" color="ink">{h}</T></View>)}</View> : null}
+      {table.rows.map((r, i) => <View key={i} style={{ flexDirection: 'row', backgroundColor: c.card, borderTopWidth: i || table.head.some(Boolean) ? 1 : 0, borderColor: c.line }}>{r.map((x, j) => <View key={j} style={cell}><T style={{ fontSize: 15, lineHeight: 21, fontFamily: j ? SANS : SEMI }}>{x}</T></View>)}</View>)}
     </View>
   );
   return wide ? <ScrollView horizontal showsHorizontalScrollIndicator>{body}</ScrollView> : body;
