@@ -99,8 +99,4 @@
     const more=el("a","text-link",FR?"En savoir plus":"Learn more");more.href=HOME+"account/#privacy";q.append(row,more);box.querySelector(".container").append(q);
   }
   count().catch(()=>{});
-
-  /* iPhone: the sign-in link opens in Safari, which does not share its storage with the app. Say so instead of failing silently. */
-  const form=document.querySelector("[data-account-form]");
-  if(form&&ios){const p=el("p","account-warning",FR?"Sur iPhone et iPad, le lien reçu par e-mail s’ouvre dans Safari et ne connecte pas encore l’application. Ta progression reste enregistrée ici, dans l’application.":"On iPhone and iPad, the link sent by email opens in Safari and does not sign the app in yet. Your progress is still saved here, in the app.");form.before(p);}
 })();

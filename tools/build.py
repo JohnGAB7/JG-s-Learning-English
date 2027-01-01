@@ -1076,7 +1076,7 @@ def build_about():
 def build_account():
     """Sign-in page (Supabase magic link). Progress itself is shown in My space (space/)."""
     body = (hero_page([t("Sign in", "Connexion")], t("Your account", "Ton compte"), t("Keep your progress on every device.", "Garde ta progression sur tous tes appareils."),
-                      t("No password: you receive a sign-in link by email.", "Sans mot de passe : tu reçois un lien de connexion par e-mail."), 1)
+                      t("No password: you receive a sign-in code by email.", "Sans mot de passe : tu reçois un code de connexion par e-mail."), 1)
             + '<section class="section section-tight" id="connexion"><div class="container"><div class="narrow lesson-content account" data-account>'
             + f'<h2>{t("Sign in to keep your progress", "Connecte-toi pour garder ta progression")}</h2>'
             + f'<div class="account-warning" data-account-warning role="note"><strong>⚠ {t("Your progress is only saved on this device.", "Ta progression n’est enregistrée que sur cet appareil.")}</strong> '
@@ -1084,8 +1084,13 @@ def build_account():
             + f'<p class="account-status" data-account-status role="status" aria-live="polite">{t("This page needs JavaScript to sign in.", "Cette page a besoin de JavaScript pour se connecter.")}</p>'
             + f'<form class="account-form" data-account-form hidden><label for="account-email">{t("Your email address", "Ton adresse e-mail")}</label>'
             + f'<input id="account-email" type="email" autocomplete="email" required placeholder="{t("you@example.com", "toi@exemple.com")}">'
-            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in link", "Recevoir un lien de connexion")}</button>'
-            + f'<p class="account-hint">{t("No password: we email you a link. Open it on the device you want to use.", "Pas de mot de passe : tu reçois un lien par e-mail. Ouvre-le sur l’appareil que tu veux utiliser.")}</p></form>'
+            + f'<button class="button button-primary" type="submit">{t("Send me a sign-in code", "Recevoir un code de connexion")}</button>'
+            + f'<p class="account-hint">{t("No password: we email you a code to type here.", "Pas de mot de passe : tu reçois par e-mail un code à taper ici.")}</p></form>'
+            + f'<form class="account-form" data-account-code hidden><label for="account-code">{t("Code sent to", "Code envoyé à")} <strong data-account-sent></strong></label>'
+            + f'<input id="account-code" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{{6,12}}" maxlength="12" required>'
+            + f'<button class="button button-primary" type="submit">{t("Sign in", "Se connecter")}</button>'
+            + f'<p class="account-hint">{t("You can read the email on another device: type the code here and do not open the link, which only signs in the device that opens it.", "Tu peux lire l’e-mail sur un autre appareil : tape le code ici, sans ouvrir le lien, qui ne connecte que l’appareil où il s’ouvre.")}</p>'
+            + f'<p><button class="button" type="button" data-account-again>{t("Send a new code or change the address", "Recevoir un nouveau code ou changer d’adresse")}</button></p></form>'
             + f'<div class="account-signed" data-account-signed hidden><p>{t("Signed in as", "Connecté·e avec")} <strong data-account-email></strong></p>'
             + f'<p><a class="button button-primary" href="../space/">{t("See my progress →", "Voir mes progrès →")}</a></p>'
             + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
@@ -1098,7 +1103,7 @@ def build_account():
             + f'<p>{t("Your notes, writing drafts and review scores stay in this browser only: they are never sent to the account.", "Tes notes, brouillons d’écriture et scores de révision restent uniquement dans ce navigateur : ils ne sont jamais envoyés sur le compte.")}</p>'
             + '</details>'
             + f'<h3 id="privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</h3><ul>'
-            + f'<li>{t("Stored: your email address (to send the sign-in link) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le lien de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
+            + f'<li>{t("Stored: your email address (to send the sign-in code) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le code de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
             + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
             + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
             + f'<li>{t("How long: your data is kept as long as your account exists. When you ask for deletion, the account and all its progress are erased within 30 days.", "Durée de conservation : tes données sont gardées tant que ton compte existe. Quand tu demandes la suppression, le compte et toute sa progression sont effacés sous 30 jours.")}</li></ul>'
