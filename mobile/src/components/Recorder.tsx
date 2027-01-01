@@ -1,25 +1,28 @@
 import { RecordingPresets, requestRecordingPermissionsAsync, setAudioModeAsync, useAudioRecorder } from 'expo-audio';
+import { File } from 'expo-file-system';
 import { useEffect, useRef, useState } from 'react';
-import { View } from 'react-native';
+import { Platform, View } from 'react-native';
 import { playFile, quietMode, stop, usePlaying } from '../lib/audio';
 import { useT } from '../lib/i18n';
 import { Button, T } from './ui';
 
-/** Records the learner's voice and plays it back. The file stays in the phone's temporary memory. */
+const erase = (uri: string | null) => { if (uri && Platform.OS !== 'web') try { const f = new File(uri); if (f.exists) f.delete(); } catch { /* already gone */ } };
+
+/** Records the learner's voice and plays it back. The file is erased at the next recording, or when the screen closes. */
 export function Recorder({ id, onDone }: { id: string; onDone?: () => void }) {
   const t = useT(), rec = useAudioRecorder(RecordingPresets.HIGH_QUALITY), playing = usePlaying();
   const [on, setOn] = useState(false), [uri, setUri] = useState<string | null>(null), [refused, setRefused] = useState(false);
-  const live = useRef(false), timer = useRef<ReturnType<typeof setTimeout>>(undefined);
-  useEffect(() => { setUri(null); }, [id]);
+  const live = useRef(false), timer = useRef<ReturnType<typeof setTimeout>>(undefined), file = useRef<string | null>(null);
+  useEffect(() => { setUri(null); return () => { erase(file.current); file.current = null; }; }, [id]);
   useEffect(() => () => { clearTimeout(timer.current); if (live.current) { live.current = false; quietMode(); } }, []);
   const end = async () => {
     if (!live.current) return;
     live.current = false; clearTimeout(timer.current); setOn(false);
     await rec.stop(); await quietMode();
-    setUri(rec.uri); onDone?.();
+    file.current = rec.uri; setUri(rec.uri); onDone?.();
   };
   const start = async () => {
-    stop();
+    stop(); erase(file.current); file.current = null; setUri(null);
     if (!(await requestRecordingPermissionsAsync()).granted) { setRefused(true); return; }
     setRefused(false);
     await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
