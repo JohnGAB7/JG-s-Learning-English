@@ -129,3 +129,9 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 
 - **English in Real Life** (JG, 22 h 10 et 22 h 17) : une vidéo longue par bloc de notions (le présent, le passé, le futur…), environ 30 min, qui applique toutes les règles et particularités de la notion à une douzaine de domaines de la vie (matin, famille, travail, courses, voyage, santé…). Chaque chapitre : scène, « Why this tense? », règle, erreur OOPS!, « Your turn ». Rythme validé par JG sur le chapitre test (23 h 46 : « Très bien »). Contenu : `tools/videos/manga/vie/<bloc>.py`, storyboards par `storyboard_vie.py` (un storyboard par chapitre, rendus en parallèle puis assemblés), branche `claude/vie-quotidienne-present`. Plan : `/mnt/project-files/videos-vie-quotidienne/PLAN-SERIE.md`.
 - **Say it your way** (JG, 23 h 46) : à côté, des vidéos sans aucune explication de grammaire, seulement des scènes de la vie courante et des tournures prêtes à réadapter à sa propre situation (« I usually ___ at ___ »), écoute, répétition et pause pour dire sa version. Contenu : `tools/videos/manga/vie/phrases_<bloc>.py`.
+
+## 13. Carrousels avec voix : rythme entre les images (JG, 01/01/2027)
+
+- JG (01/01/2027, 8 h 01 Bruxelles) trouve l'attente entre les images des carrousels trop longue : l'image suivante apparaît **1 à 2 s après la fin de la voix** (environ la moitié de l'attente d'avant), pour **chaque image**, pas seulement la première. Retenu : 1,5 s.
+- La pause de réflexion de l'image d'exercice (« À toi » / « Your turn ») reste telle quelle (15 s dans Actu-Basics).
+- Vaut pour tous les carrousels rendus à partir du 01/01/2027, sur toutes les chaînes. Même règle dans Actu-Basics : `outils/carrousels/video.py` (PR JohnGAB7/Actu-Basics#524, DEC-138).
