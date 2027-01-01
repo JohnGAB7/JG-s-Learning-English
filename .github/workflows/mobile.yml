@@ -1,7 +1,10 @@
 name: Mobile app (test build)
-# Manual only. Builds an installable Android test file and checks that the iPhone project compiles. Nothing is published.
+# Runs by hand, or when this file changes on the preparation branch (a manual run needs the file on master). Builds an installable Android test file and checks that the iPhone project compiles. Nothing is published.
 on:
   workflow_dispatch:
+  push:
+    branches: [claude/application-magasins]
+    paths: [.github/workflows/mobile.yml]
 permissions:
   contents: read
 concurrency: { group: mobile, cancel-in-progress: true }

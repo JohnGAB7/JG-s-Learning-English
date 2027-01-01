@@ -200,6 +200,6 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - **What**: `mobile/` is a Capacitor project that puts the generated site inside a real Android and iPhone app. `npm ci`, then `npm run sync` (copies `docs/` into `www/`, without the news, the sheets and the sounds above A1, then into `android/` and `ios/`). Run it again after every site build; `www/` is never committed.
 - **Only in the app** (`mobile/src/native.js`): sounds kept on the phone, daily reminder, voice recorder in the Speak units, Android back button. The recording never leaves the phone. Links to the news, the sheets and YouTube open outside.
 - **App ID** `com.jgslearningenglish.app`: permanent after the first release. Listing texts, pictures and privacy answers: `mobile/store/`.
-- **Test build**: `.github/workflows/mobile.yml`, manual only, publishes nothing. Not run without JG's explicit agreement.
+- **Test build**: `.github/workflows/mobile.yml`, publishes nothing. JG agreed to this test build on 2027-01-01. It runs by hand, or when the workflow file itself changes on `claude/application-magasins`.
 - **Before going live**: JG sets the SMTP and both email templates; `tools/app/account_delete.sql` is applied to Supabase (both stores require account deletion in the app).
 - **Only JG** opens the developer accounts, pays, keeps the signing key and sends the app. Never commit a key or a certificate.
