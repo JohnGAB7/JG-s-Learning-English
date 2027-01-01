@@ -40,3 +40,10 @@ export function nextLesson(s: State, all: LessonInfo[]): LessonInfo {
   const from = LEVELS.indexOf(s.level);
   return all.find((x) => LEVELS.indexOf(x.level) >= from && !s.lessons[x.id]) ?? all.find((x) => !s.lessons[x.id]) ?? all[0];
 }
+
+/** The summary sheet of a lesson: same content as the PDF made by tools/fiches_lecons.py, in the chosen language. */
+export function sheet(l: Lesson) {
+  const gaps = (x: Lesson['exercises'][number]) => x.items.filter(([q, a]) => q.includes('___') && q.length < 90 && a.length < 40);
+  const ex = l.exercises.find((x) => gaps(x).length >= 2);
+  return { formula: l.formula, keep: l.keep.slice(0, 4), mistakes: l.mistakes.slice(0, 3), brief: (ex ?? l.exercises[0]).brief, items: ex ? gaps(ex).slice(0, 3) : l.exercises[0].items.slice(0, 2) };
+}

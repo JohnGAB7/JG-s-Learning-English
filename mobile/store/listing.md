@@ -40,6 +40,7 @@ LES LEÇONS
 
 RÉVISER
 • Des cartes de vocabulaire qui reviennent après 3, 7, 30 puis 90 jours.
+• Une fiche résumé par leçon, à relire partout.
 • Un objectif quotidien à ta mesure et un rappel, à l’heure que tu choisis.
 
 SANS CONNEXION
@@ -75,6 +76,7 @@ LISTEN AND SPEAK
 
 REVIEW
 • Vocabulary cards that come back after 3, 7, 30 and then 90 days.
+• A summary sheet for every lesson, to read again anywhere.
 • A daily goal that suits you and a reminder at the time you choose.
 
 OFFLINE

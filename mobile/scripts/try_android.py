@@ -76,7 +76,7 @@ def main():
     adb("shell", "svc", "wifi", "disable"); adb("shell", "svc", "data", "disable"); time.sleep(3)
     adb("shell", "am", "force-stop", APP); adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("Your goal today", 40); shot("offline-today")
-    tap("^Lessons"); shot("lessons"); tap("^Speak"); shot("speak"); tap("^My words"); shot("words"); tap("^Me"); shot("me")
+    tap("^Lessons"); shot("lessons"); tap("Summary sheets"); tap("^Sheet A1 1"); find("Key points"); shot("offline-sheet"); adb("shell", "input", "keyevent", "4"); time.sleep(1); tap("^Speak"); shot("speak"); tap("^My words"); shot("words"); tap("^Me"); shot("me")
     log = adb("logcat", "-d")
     (OUT / "log.txt").write_text("\n".join(x for x in log.splitlines() if re.search(r"ReactNative|AndroidRuntime|FATAL|jgslearning|ExoPlayer", x)))
     if f"Process: {APP}" in log or "FATAL EXCEPTION" in log:

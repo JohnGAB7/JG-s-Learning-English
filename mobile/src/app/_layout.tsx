@@ -28,6 +28,7 @@ export default function Layout() {
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="lesson/[id]" />
           <Stack.Screen name="lesson/play" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
+          <Stack.Screen name="sheet/[id]" />
           <Stack.Screen name="talk/[topic]" />
           <Stack.Screen name="talk/play" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
           <Stack.Screen name="cards" options={{ animation: 'slide_from_bottom' }} />

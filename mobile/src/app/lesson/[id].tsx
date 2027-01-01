@@ -7,7 +7,7 @@ import { lesson, PARTS, useIndex } from '../../lib/content';
 import { useT } from '../../lib/i18n';
 import { steps } from '../../lib/steps';
 import { PartId, set, useStore } from '../../lib/store';
-import { useTheme } from '../../lib/theme';
+import { SHEET, useTheme } from '../../lib/theme';
 
 export const usePartNames = (): Record<PartId, [string, string, IconName]> => {
   const t = useT();
@@ -43,6 +43,7 @@ export default function LessonHome() {
             </Row>
           </Card>);
       })}</View>
+      <Card tone="main" onPress={() => router.push({ pathname: '/sheet/[id]', params: { id } })}><Row gap={14}><Icon name="file-text" color={SHEET.gold} /><View style={{ flex: 1 }}><T look="strong" color={SHEET.text}>{t('Fiche résumé', 'Summary sheet')}</T><T look="small" color={SHEET.soft}>{t('Toute la leçon sur une page', 'The whole lesson on one page')}</T></View><Icon name="chevron-right" color={SHEET.text} /></Row></Card>
       <Card tone="soft">
         {kept ? <Row><Icon name="check-circle" color={c.good} /><T style={{ flex: 1 }}>{t('Cette leçon marche sans connexion.', 'This lesson works without a connection.')}</T></Row>
           : <><T look="small">{failed ? t('Il manque encore des sons. Vérifie ta connexion et réessaie.', 'Some sounds are still missing. Check your connection and try again.') : t('Le texte est déjà dans ton téléphone. Ajoute les sons pour tout avoir sans connexion.', 'The text is already in your phone. Add the sounds to have everything without a connection.')}</T>

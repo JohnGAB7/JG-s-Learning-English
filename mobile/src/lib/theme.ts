@@ -20,3 +20,5 @@ export function useTheme(): Theme {
 export const SERIF = 'SourceSerif4_600SemiBold';
 export const SANS = 'Inter_400Regular';
 export const SEMI = 'Inter_600SemiBold';
+/** The summary sheets keep the deep green and gold of the printed ones, in light and in dark. */
+export const SHEET = { bg: '#123A31', box: '#1D473D', deep: '#0C2A23', text: '#F6F1E6', soft: '#CFD8CF', gold: '#D9B862', bad: '#FF9C9E', good: '#8DD3A0' };
