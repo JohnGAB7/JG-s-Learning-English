@@ -196,10 +196,15 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - **Counting (JG, 2027-01-01)**: one question at the first launch, because Belgium's data protection authority does not exempt visitor counting. After a yes, the phone adds 1 to a daily total (`installed`, `back_1`, `back_7`, `back_30`; table and function in `tools/app/app_counts.sql`). No identifier, never before a yes, the choice can be changed on `account/#privacy`; preview addresses never count. Totals only include people who agreed: say so whenever they are quoted. Do not add another event or any identifier without JG's decision and an updated privacy text.
 - **Sign-in by code**: on iPhone a link opened from an email goes to Safari, which shares no storage with the app, so the account page also accepts the code of the email (`verifyOtp`). It needs `{{ .Token }}` in the Supabase templates "Magic link or OTP" and "Confirm sign up", and custom SMTP: the built-in mailer only writes to members of the Supabase organisation.
 
-## Store apps, Google Play and App Store (asked by JG, 2027-01-01; in preparation, nothing published)
-- **What**: `mobile/` is a Capacitor project that puts the generated site inside a real Android and iPhone app. `npm ci`, then `npm run sync` (copies `docs/` into `www/`, without the news, the sheets and the sounds above A1, then into `android/` and `ios/`). Run it again after every site build; `www/` is never committed.
-- **Only in the app** (`mobile/src/native.js`): sounds kept on the phone, daily reminder, voice recorder in the Speak units, Android back button. The recording never leaves the phone. Links to the news, the sheets and YouTube open outside.
+## Phone app for Google Play (asked by JG, 2027-01-01; in preparation, nothing published)
+- **JG's decisions (2027-01-01)**: "a real application, not a repackaged site", and **Android only first**. The iPhone version and the Apple account wait.
+- **What**: `mobile/` is a native app (Expo / React Native, TypeScript) with its own screens: Today, Lessons, Speak, My words, Me. It never shows pages of the site. Keep it so.
+- **Content**: `python3 tools/app_content.py` turns the same lessons and Speak units into `mobile/src/content/` (never committed, never edited by hand), with the site's own correction code (`JGGrade` in `tools/practice.js`). Correct a lesson in `tools/data/`, never in the app.
+- **A lesson** has six parts of a few minutes (`mobile/src/lib/steps.ts`): understand, avoid the traps, listen and act, words, practise, look back. One idea or one question per screen; missed questions come back once at the end.
+- **On the phone**: every text and the A1 sounds are inside; other sounds are kept after the first play, per lesson or per level. Recordings, drafts, words and reminders never leave the phone. No usage statistics in the app.
+- **Account**: same Supabase project and item ids as the site (`lesson:<id>`, `speak:<topic>-<level>`), sign-in with the code sent by email.
+- **Every text is written in French and English side by side**: `t('…', '…')`. Never "gratuit" or "free" in the interface.
+- **Try it**: in `mobile/`, `npm ci`, `npm run types`, `npm run web` (preview in a browser). `.github/workflows/mobile.yml` builds the Android test file and goes through the app on a virtual phone (`scripts/try_android.py`). JG agreed to these builds on 2027-01-01. They publish nothing.
 - **App ID** `com.jgslearningenglish.app`: permanent after the first release. Listing texts, pictures and privacy answers: `mobile/store/`.
-- **Test build**: `.github/workflows/mobile.yml`, publishes nothing. JG agreed to this test build on 2027-01-01. It runs by hand, or when the workflow file itself changes on `claude/application-magasins`.
-- **Before going live**: JG sets the SMTP and both email templates; `tools/app/account_delete.sql` is applied to Supabase (both stores require account deletion in the app).
-- **Only JG** opens the developer accounts, pays, keeps the signing key and sends the app. Never commit a key or a certificate.
+- **Before going live**: JG sets the SMTP and both email templates; `tools/app/account_delete.sql` is applied to Supabase (Google requires account deletion in the app).
+- **Only JG** opens the developer account, pays, keeps the signing key and sends the app. Never commit a key.

@@ -133,14 +133,14 @@
         var email = (form.querySelector("input[type=email]").value || "").trim();
         if (!email) return;
         var btn = form.querySelector("button"); btn.disabled = true;
-        sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: window.JGApp ? window.JGApp.site + (FR ? "" : "en/") + "account/" : location.origin + location.pathname, shouldCreateUser: true } }).then(function (r) {
+        sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true } }).then(function (r) {
           btn.disabled = false;
           if (r.error) say(tr("We couldn't send the link. Check the address, or try again in a few minutes.", "Impossible d'envoyer le lien. Vérifie l'adresse ou réessaie dans quelques minutes."), "error");
           else { sentTo = email; codeForm.hidden = false; codeForm.querySelector("input").focus();
             say(tr("Check your inbox: type the code from our email below.", "Regarde ta boîte mail : tape ci-dessous le code reçu par e-mail."), "ok"); }
         });
       });
-      /* The code works everywhere, also in an installed app, where the link of the email would open the browser instead. */
+      /* The code works everywhere, also in the installed site, where the link of the email would open the browser instead. */
       codeForm.addEventListener("submit", function (ev) {
         ev.preventDefault();
         var code = (codeForm.querySelector("input").value || "").replace(/\D/g, ""), btn = codeForm.querySelector("button");

@@ -1,0 +1,15 @@
+import { router } from 'expo-router';
+import { Card, Head, Points, Screen, T } from '../components/ui';
+import { useT } from '../lib/i18n';
+export default function Privacy() {
+  const t = useT();
+  return (
+    <Screen>
+      <Head title={t('Confidentialité', 'Privacy')} onBack={() => router.back()} /><T look="big">{t('Tes données restent à toi', 'Your data stays yours')}</T>
+      <Card><T look="head">{t('Sur ce téléphone', 'On this phone')}</T><Points items={[t('Ta progression, tes mots, tes textes et tes réglages.', 'Your progress, your words, your texts and your settings.'), t('Ta voix : chaque enregistrement reste dans la mémoire temporaire du téléphone et n’est envoyé nulle part.', 'Your voice: each recording stays in the phone’s temporary memory and is sent nowhere.'), t('L’heure de ton rappel.', 'The time of your reminder.')]} /></Card>
+      <Card><T look="head">{t('Si tu crées un compte', 'If you create an account')}</T><T>{t('Nous gardons ton adresse e-mail et la liste des leçons et dialogues terminés, dans l’Union européenne (Supabase). Tu peux tout supprimer depuis « Mon compte ».', 'We keep your email address and the list of finished lessons and dialogues, in the European Union (Supabase). You can delete everything from “My account”.')}</T></Card>
+      <Card><T look="head">{t('Ce qu’il n’y a pas', 'What there is not')}</T><T>{t('Ni publicité, ni pistage, ni mesure d’utilisation dans l’application.', 'No advertising, no tracking and no usage statistics in the app.')}</T></Card>
+      <T look="small">{t('Les sons des niveaux A2 à C1 sont téléchargés depuis notre site, chez Cloudflare. Une question : jgsteam.official@gmail.com', 'Sounds of levels A2 to C1 are downloaded from our site, hosted by Cloudflare. A question: jgsteam.official@gmail.com')}</T>
+    </Screen>
+  );
+}

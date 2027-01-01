@@ -1,0 +1,42 @@
+import { Lang, Level, LEVELS, PartId, State, useStore } from './store';
+
+export type Said = { en: string; say: string; clips: string[] };
+export type Line = Said & { who: string; tr?: string };
+export type Word = { w: string; ex: string; def: string; trap?: string; say?: string; clips?: string[] };
+export type Lesson = {
+  id: string; n: number; level: Level; title: string; intro: string; goals: string[]; warmup: string[];
+  sections: { title: string; text: string[]; table: { head: string[]; rows: string[][] } | null; examples: (Said & { note: string })[]; note: string }[];
+  formula: string; sound: string[]; mistakes: { wrong: string; right: string; why: string }[]; nuances: { ok: string; better: string; why: string }[];
+  dialogue: { scene: string; lines: Line[] }; words: Word[]; exercises: { title: string; brief: string; items: [string, string][] }[];
+  mission: { scene: string; lines: (Said & { tr: string })[]; todo: string[] } | null; can: string[]; homework: string; keep: string[]; links: number[];
+};
+export type Pair = { en: string; tr: string };
+export type Talk = {
+  level: Level; scene: string; goals: string[]; lines: Line[]; phrases: Pair[]; words: Word[]; grammar: string; sound: string;
+  questions: Pair[]; roleplay: string; free: string; writing: string; can: string[];
+};
+export type LessonInfo = { id: string; n: number; level: Level; title: string; goal: string; words: string[] };
+export type TopicInfo = { id: string; universe: string; title: string; about: string; levels: Level[] };
+export type Index = { lessons: LessonInfo[]; topics: TopicInfo[]; universes: { id: string; title: string; about: string }[] };
+
+type Loaders = Record<Lang, { index: () => Index; lessons: Record<string, () => Lesson>; topics: Record<string, () => Partial<Record<Level, Talk>>> }>;
+const load: Loaders = require('../content/load.js');
+export const roleplay: Record<Level, { surprises: string[]; returns: string[]; time: string[] }> = require('../content/roleplay.json');
+
+export const index = (lang: Lang) => load[lang].index();
+export const lesson = (lang: Lang, id: string): Lesson | undefined => load[lang].lessons[id]?.();
+export const topic = (lang: Lang, id: string) => load[lang].topics[id]?.();
+export function useIndex() { return index(useStore((s) => s.lang)); }
+
+export const PARTS: PartId[] = ['learn', 'traps', 'listen', 'words', 'practise', 'recap'];
+export const LEVEL_NAME: Record<Level, [string, string]> = {
+  A1: ['Je découvre', 'I am starting'], A2: ['Je me débrouille', 'I get by'], B1: ['Je deviens autonome', 'I manage on my own'],
+  B2: ['Je m’exprime avec aisance', 'I speak with ease'], C1: ['Je maîtrise les nuances', 'I master the nuances'],
+};
+
+/** First lesson not finished, from the chosen level on. The last opened lesson comes first while it is unfinished. */
+export function nextLesson(s: State, all: LessonInfo[]): LessonInfo {
+  if (s.last && !s.lessons[s.last]) { const open = all.find((x) => x.id === s.last); if (open) return open; }
+  const from = LEVELS.indexOf(s.level);
+  return all.find((x) => LEVELS.indexOf(x.level) >= from && !s.lessons[x.id]) ?? all.find((x) => !s.lessons[x.id]) ?? all[0];
+}

@@ -19,7 +19,7 @@
     Promise.all(["","review/","space/","lessons/"].map(p=>fetch(HOME+p).then(r=>{if(!r.ok)throw 0;return r.text();}))).then(()=>store.set("jg-app-warm",html.lang)).catch(()=>{});
   };
   const first=()=>{fetch(location.href).catch(()=>{});warm();}; // the page read during the very first visit is saved too
-  if(!window.JGApp&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
+  if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
     addEventListener("load",()=>{navigator.serviceWorker.register(ROOT+"sw.js",{scope:ROOT,updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(()=>{
       if(navigator.serviceWorker.controller)warm();else navigator.serviceWorker.addEventListener("controllerchange",first,{once:true});}).catch(()=>{});});
   }
