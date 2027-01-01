@@ -99,10 +99,14 @@
   var root = document.querySelector("[data-account]");
   if (root) {
     var $ = function (sel) { return root.querySelector(sel); };
-    var status = $("[data-account-status]"), form = $("[data-account-form]"), signed = $("[data-account-signed]"), codeForm = $("[data-account-code]"), sentTo = "";
+    var status = $("[data-account-status]"), form = $("[data-account-form]"), signed = $("[data-account-signed]"), codeForm = $("[data-account-code]"), SENT = "jg-account-sent";
+    /* Address the code was sent to: kept in this tab for an hour, because a phone may reload the page while the learner reads the email. */
+    var sentTo = function () { try { var v = JSON.parse(sessionStorage.getItem(SENT) || "null"); return v && Date.now() - v.at < 36e5 ? v.email : ""; } catch (e) { return sentTo.last || ""; } };
+    var remember = function (email) { sentTo.last = email; try { if (email) sessionStorage.setItem(SENT, JSON.stringify({ email: email, at: Date.now() })); else sessionStorage.removeItem(SENT); } catch (e) {} };
+    var askCode = function (email) { codeForm.hidden = false; form.hidden = true; $("[data-account-sent]").textContent = email; };
     var say = function (txt, state) { status.textContent = txt; status.dataset.state = state || ""; };
     var show = function (user) {
-      form.hidden = !!user; signed.hidden = !user; if (user) codeForm.hidden = true; var warn = $("[data-account-warning]"); if (warn) warn.hidden = !!user;
+      form.hidden = !!user; signed.hidden = !user; codeForm.hidden = true; var warn = $("[data-account-warning]"); if (warn) warn.hidden = !!user;
       if (user) $("[data-account-email]").textContent = user.email || "";
     };
     say(tr("Checking your account…", "Vérification de ton compte…"));
@@ -122,7 +126,9 @@
       sb.auth.getSession().then(function (r) {
         var user = r.data && r.data.session && r.data.session.user;
         show(user);
-        if (user) doSync(user); else say(tr("You are not signed in. Your progress is saved in this browser only.", "Tu n'es pas connecté·e. Ta progression est enregistrée dans ce navigateur seulement."));
+        if (user) return doSync(user);
+        if (sentTo()) askCode(sentTo());
+        say(tr("You are not signed in. Your progress is saved in this browser only.", "Tu n'es pas connecté·e. Ta progression est enregistrée dans ce navigateur seulement."));
       });
       sb.auth.onAuthStateChange(function (event, session) {
         if (event === "SIGNED_IN" && session) { show(session.user); doSync(session.user); }
@@ -135,23 +141,24 @@
         var btn = form.querySelector("button"); btn.disabled = true;
         sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true } }).then(function (r) {
           btn.disabled = false;
-          if (r.error) say(tr("We couldn't send the link. Check the address, or try again in a few minutes.", "Impossible d'envoyer le lien. Vérifie l'adresse ou réessaie dans quelques minutes."), "error");
-          else { sentTo = email; codeForm.hidden = false; codeForm.querySelector("input").focus();
-            say(tr("Check your inbox: type the code from our email below.", "Regarde ta boîte mail : tape ci-dessous le code reçu par e-mail."), "ok"); }
+          if (r.error) say(tr("We couldn't send the email. Check the address, or try again in a few minutes.", "Impossible d'envoyer l'e-mail. Vérifie l'adresse ou réessaie dans quelques minutes."), "error");
+          else { remember(email); askCode(email); codeForm.querySelector("input").focus();
+            say(tr("The email is on its way. Look in your spam folder too.", "L'e-mail est parti. Regarde aussi dans les indésirables."), "ok"); }
         });
       });
-      /* The code works everywhere, also in the installed site, where the link of the email would open the browser instead. */
+      /* The code can be read on any device and typed here; the link of the email only signs in the browser that opens it. */
       codeForm.addEventListener("submit", function (ev) {
         ev.preventDefault();
-        var code = (codeForm.querySelector("input").value || "").replace(/\D/g, ""), btn = codeForm.querySelector("button");
-        if (!code || !sentTo) return;
+        var code = (codeForm.querySelector("input").value || "").replace(/\D/g, ""), btn = codeForm.querySelector("button"), email = $("[data-account-sent]").textContent;
+        if (!code || !email) return;
         btn.disabled = true;
-        sb.auth.verifyOtp({ email: sentTo, token: code, type: "email" }).then(function (r) {
+        sb.auth.verifyOtp({ email: email, token: code, type: "email" }).then(function (r) {
           btn.disabled = false;
-          if (r.error) say(tr("This code is wrong or too old. Check it, or ask for a new one.", "Ce code est faux ou trop ancien. Vérifie-le ou demandes-en un nouveau."), "error");
-          else { codeForm.hidden = true; codeForm.reset(); }
+          if (r.error) say(tr("This code is wrong, too old or already used (opening the link uses it too). Check it, or ask for a new one.", "Ce code est faux, trop ancien ou déjà utilisé (ouvrir le lien l'utilise aussi). Vérifie-le ou demandes-en un nouveau."), "error");
+          else { remember(""); codeForm.reset(); }
         });
       });
+      $("[data-account-again]").addEventListener("click", function () { remember(""); codeForm.hidden = true; codeForm.reset(); form.hidden = false; say(""); });
       var del = $("[data-account-delete]"), sure = $("[data-account-delete-sure]");
       del.addEventListener("click", function () { sure.hidden = false; del.hidden = true; });
       $("[data-account-delete-no]").addEventListener("click", function () { sure.hidden = true; del.hidden = false; });
