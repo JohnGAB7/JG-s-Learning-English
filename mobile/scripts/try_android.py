@@ -97,7 +97,9 @@ def main():
     if seen("(?i)while using"):
         tap("(?i)while using")
     time.sleep(2); shot("recording"); tap("I have finished"); tap("Listen to myself"); shot("recorded")
-    adb("shell", "input", "keyevent", "4"); time.sleep(1); adb("shell", "input", "keyevent", "4"); time.sleep(1)
+    adb("shell", "input", "keyevent", "4"); time.sleep(2)
+    if seen("^Leave$"):
+        tap("^Leave$")
     # Lesson video in YouTube's player, and the PDF of the summary sheet.
     back = lambda: (adb("shell", "input", "keyevent", "4"), time.sleep(2))
     tap("Lesson video"); time.sleep(12); shot("video"); back()
