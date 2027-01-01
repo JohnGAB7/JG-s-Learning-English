@@ -212,11 +212,11 @@ def page(title, body, depth, rel, current="", desc=""):
 <meta name="description" content="{e(desc or default_desc)}">
 <meta name="theme-color" content="#173A36"><title>{e(title)}</title>
 <link rel="alternate" hreflang="fr" href="{base}{rel}"><link rel="alternate" hreflang="en" href="{base}en/{rel}">
-<link rel="icon" href="{aup}assets/img/favicon.ico" sizes="any"><link rel="icon" href="{aup}assets/img/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="{aup}assets/img/apple-touch-icon.png">
+<link rel="icon" href="{aup}assets/img/favicon.ico" sizes="any"><link rel="icon" href="{aup}assets/img/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="{aup}assets/img/app-ios-180.png"><link rel="manifest" href="{aup}manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="JG’s English">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Inter:wght@400;500;600;700;850&display=swap">
 <link rel="stylesheet" href="{aup}assets/css/tokens.css"><link rel="stylesheet" href="{aup}assets/css/main.css"><link rel="stylesheet" href="{aup}assets/css/premium.css"><link rel="stylesheet" href="{aup}assets/css/palette.css"><link rel="stylesheet" href="{aup}assets/css/jg.css"><link rel="stylesheet" href="{aup}assets/css/print.css" media="print">
-<script>(function(){{try{{var t=localStorage.getItem("jg-learning-theme")||localStorage.getItem("ab-theme");if(t==="dark"||t==="light"){{document.documentElement.setAttribute("data-theme",t);}}}}catch(e){{}}}})();</script>
+<script>(function(){{try{{var t=localStorage.getItem("jg-learning-theme")||localStorage.getItem("ab-theme");if(t==="dark"||t==="light"){{document.documentElement.setAttribute("data-theme",t);}}}}catch(e){{}}if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("is-app");}})();</script>
 </head>
 <body><a class="skip-link" href="#content">{t("Skip to content", "Aller au contenu")}</a>
 <header class="site-header"><div class="nav-wrap">
@@ -227,7 +227,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumé (PDF)")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumé (PDF)")}</a><a class="install-link" href="{up}app/">{t("Install the app", "Installer l’application")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
 <div><h3>{t("Useful tools", "Outils utiles")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@jgs.learning.english" target="_blank" rel="noopener">TikTok ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
@@ -440,7 +440,7 @@ def build_home():
     ready_short = t(f"{ready} {'units' if ready > 1 else 'unit'} ready", f"{ready} {'unités prêtes' if ready > 1 else 'unité prête'}")
     home_speak_intro = t(f"Waking up, hobbies, work, family… {speaking_count} topics to build fluency, with model dialogues and guided practice.", f"Le réveil, les loisirs, le travail, la famille… {speaking_count} sujets pour gagner en aisance, avec des dialogues modèles et des activités guidées.") + " " + (t("Every topic has a complete unit at each level, from A1 to C1.", "Chaque sujet a une unité complète à chaque niveau, de A1 à C1.") if all(topic["levels"][lv]["status"] == "published" for topic in SPEAKING["topics"] for lv in SPEAKING["levels"]) else t(f"Every topic already has a complete unit ({ready_short}); the other levels follow.", f"Chaque sujet a déjà son unité complète ({ready_short}) ; les autres niveaux suivent.") if all(any(topic["levels"][lv]["status"] == "published" for lv in SPEAKING["levels"]) for topic in SPEAKING["topics"]) else t(f"{speaking_count} topics, {ready_short} for now: the others are being written.", f"{speaking_count} sujets, dont {ready_short} pour l’instant : les autres sont en cours d’écriture."))
     home_speak_link = t(f"See all {speaking_count} topics", f"Voir les {speaking_count} sujets")
-    body = f"""<section class="hero"><div class="hero-inner"><div>
+    body = f"""{app_today()}<section class="hero"><div class="hero-inner"><div>
 <p class="hero-greeting" lang="en">Hello and welcome to my world!</p>
 <span class="eyebrow">{t("English · from A1 to C1", "Anglais · de A1 à C1")}</span>
 <h1>{t("Learn English. <span>Speak your life.</span>", "Apprends l’anglais. <span>Parle de ta vie.</span>")}</h1>
@@ -450,6 +450,7 @@ def build_home():
 <div class="hero-proof"><span><strong>{len(NIVEAUX)}</strong> {t("levels, from A1 to C1", "niveaux, de A1 à C1")}</span><span><strong>{len(NOTIONS)}</strong> {t("lessons online", "leçons en ligne")}</span><span><strong>{len(SPEAKING["topics"])}</strong> {t("speaking topics", "sujets pour parler")} · {ready_short}</span><span><strong>{len(published_videos()[0])}</strong> {t("lessons in video so far", "leçons en vidéo à ce jour")}</span></div>
 </div><aside class="hero-note"><img class="hero-logo" src="{logo}" srcset="{logo.replace("512", "192")} 192w, {logo} 512w" sizes="(max-width:600px) 1px, 280px" width="280" height="280" loading="lazy" alt="{t("JG’s Learning English logo", "Logo JG’s Learning English")}"><strong>{t("One promise: really speak.", "Une promesse : parler vraiment.")}</strong><p>{t("Understand the rule, hear it, repeat it, then use it to talk about yourself. Every lesson links grammar, vocabulary and pronunciation.", "Comprendre la règle, l’entendre, la répéter, puis s’en servir pour parler de soi. Chaque leçon relie grammaire, vocabulaire et prononciation.")}</p></aside></div></section>
 {recent_videos()}
+{install_band()}
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">{t("Start here", "Commencer ici")}</span><h2>{t("Choose your level.", "Choisis ton niveau.")}</h2></div><p>{t("Not sure of your level? The", "Pas sûr de ton niveau ? Le test")} <a class="text-link" href="https://www.efset.org/" target="_blank" rel="noopener">EF SET ↗</a> {t("test measures it in about fifty minutes.", "le mesure en une cinquantaine de minutes.")}</p></div>
 <div class="grid-3 grid-levels">{lv}</div></div></section>
 <section class="section band"><div class="container"><div class="section-head"><div><span class="eyebrow">Speak English in Real Life</span><h2>{t("Talk about everyday life.", "Parler de la vie de tous les jours.")}</h2></div><p>{home_speak_intro}</p></div><div class="grid-3">{themes}</div><p style="margin-top:22px"><a class="button button-outline" href="speak/">{home_speak_link} →</a></p></div></section>
@@ -1101,6 +1102,8 @@ def build_account():
             + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
             + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
             + f'<li>{t("How long: your data is kept as long as your account exists. When you ask for deletion, the account and all its progress are erased within 30 days.", "Durée de conservation : tes données sont gardées tant que ton compte existe. Quand tu demandes la suppression, le compte et toute sa progression sont effacés sous 30 jours.")}</li></ul>'
+            + f'<h3>{t("Counting in the installed app", "Comptage dans l’application installée")}</h3><p>{t("Only if you say yes at the first launch, the app adds 1 to a daily total when it is installed, then if you come back after 1, 7 and 30 days. The dates stay on your phone. The total contains no name, no identifier and no address, and serves only to know whether the app is useful. As with any request on the internet, our host Supabase sees your IP address in its technical logs; we do not use it to count.", "Seulement si tu dis oui au premier lancement, l’application ajoute 1 à un total par jour quand elle est installée, puis si tu reviens après 1, 7 et 30 jours. Les dates restent sur ton téléphone. Le total ne contient ni nom, ni identifiant, ni adresse, et sert seulement à savoir si l’application est utile. Comme pour toute requête sur internet, notre hébergeur Supabase voit ton adresse IP dans ses journaux techniques ; nous ne l’utilisons pas pour compter.")}</p>'
+            + f'<div data-app-count hidden><p><strong data-app-count-state role="status"></strong></p><p><button class="button button-outline" type="button"></button></p></div>'
             + f'<div class="account-delete"><p><strong>{t("Delete your account", "Supprimer ton compte")}</strong><br>{t("Send an email from the address you use to sign in. No justification needed; you will get a confirmation once it is done.", "Envoie un e-mail depuis l’adresse avec laquelle tu te connectes. Aucune justification n’est demandée ; tu reçois une confirmation une fois la suppression faite.")}</p>'
             + f'<p><a class="button button-outline" href="mailto:{CONTACT}?subject={quote(t("Delete my account", "Supprimer mon compte"))}">{t("Ask for deletion by email", "Demander la suppression par e-mail")}</a></p>'
             + f'<p class="muted">{t("Contact:", "Contact :")} <a href="mailto:{CONTACT}">{CONTACT}</a>. {t("To erase what is stored on this device only, clear this site’s data in your browser settings.", "Pour effacer ce qui est stocké sur cet appareil seulement, supprime les données de ce site dans les réglages de ton navigateur.")}</p></div>'
@@ -1150,17 +1153,77 @@ def build_space():
                                    t("Your learning progress: lessons finished by level, Studios, Speak units and what to do next.", "Ta progression : leçons terminées par niveau, Ateliers, unités Speak et prochaine étape.")))
 
 
+def app_today():
+    """First block of the home page inside the installed app (hidden on the site; filled by tools/app/app.js)."""
+    return (f'<section class="app-today" data-app-today hidden><div class="container"><span class="eyebrow">{t("Today", "Aujourd’hui")}</span><h2>{t("Ready for some English?", "Un peu d’anglais ?")}</h2><div class="app-today-grid">'
+            f'<a class="is-main" href="lessons/a1-001/" data-app-lesson><strong>{t("Start with A1 · 001", "Commencer par A1 · 001")}</strong><span>{t("Your lesson, its exercises and its words to hear", "Ta leçon, ses exercices et ses mots à écouter")}</span></a>'
+            f'<a href="review/" data-app-words><strong>{t("Review words", "Réviser des mots")}</strong><span>{t("A few cards, a few minutes", "Quelques cartes, quelques minutes")}</span></a>'
+            f'<a href="speak/"><strong>{t("Speak", "Parler")}</strong><span>{t("One topic, said out loud", "Un sujet, à voix haute")}</span></a></div></div></section>')
+
+
+def install_band():
+    """Home page invitation (hidden inside the app). The button opens the phone's install window when there is one, else the steps."""
+    img = t("../", "") + "assets/img/app-192.png"
+    return (f'<section class="section-tight install-band"><div class="container"><div class="quote-panel"><img src="{img}" width="96" height="96" loading="lazy" alt="">'
+            f'<div><span class="eyebrow">{t("On your phone", "Sur ton téléphone")}</span><h2>{t("Keep your English within reach.", "Garde ton anglais à portée de main.")}</h2>'
+            f'<p>{t("Put the site on your home screen, with its own icon. Lessons you have already opened can be read again without a connection.", "Mets le site sur ton écran d’accueil, avec son icône. Les leçons déjà ouvertes se relisent sans connexion.")}</p></div>'
+            f'<a class="button button-primary" href="app/" data-install>{t("Install the app", "Installer l’application")}</a></div></div></section>')
+
+
+def build_app():
+    """app/: how to install, per device. offline/: shown by the service worker when a page is not saved on the phone."""
+    shared = t("../../", "../")
+    step = lambda items: "<ol>" + "".join(f"<li>{x}</li>" for x in items) + "</ol>"
+    ios = step([t("Open this page in <strong>Safari</strong>.", "Ouvre cette page dans <strong>Safari</strong>."),
+                t("Tap the <strong>three dots</strong> next to the address, then <strong>Share</strong>. On an older iPhone, tap the Share button (a square with an arrow pointing up) at the bottom of the screen.",
+                  "Touche les <strong>trois points</strong> à côté de l’adresse, puis <strong>Partager</strong>. Sur un iPhone plus ancien, touche le bouton Partager (un carré avec une flèche vers le haut) en bas de l’écran."),
+                t("Scroll down and tap <strong>Add to Home Screen</strong>.", "Fais défiler et touche <strong>Sur l’écran d’accueil</strong>."),
+                t("Leave <strong>Open as Web App</strong> switched on if you see it, then tap <strong>Add</strong>.", "Laisse l’option d’ouverture en <strong>app web</strong> activée si elle apparaît, puis touche <strong>Ajouter</strong>.")])
+    android = step([t("Open this page in <strong>Chrome</strong>.", "Ouvre cette page dans <strong>Chrome</strong>."),
+                    t("Tap the <strong>three dots</strong> at the top right.", "Touche les <strong>trois points</strong> en haut à droite."),
+                    t("Tap <strong>Add to home screen</strong>, then <strong>Install</strong>.", "Touche <strong>Ajouter à l’écran d’accueil</strong>, puis <strong>Installer</strong>.")])
+    computer = step([t("Open this page in <strong>Chrome</strong> or <strong>Edge</strong>.", "Ouvre cette page dans <strong>Chrome</strong> ou <strong>Edge</strong>."),
+                     t("Click the install icon at the right-hand end of the address bar, then <strong>Install</strong>.", "Clique sur l’icône d’installation, à droite dans la barre d’adresse, puis sur <strong>Installer</strong>.")])
+    steps = "".join(f'<details data-install-steps="{k}"><summary>{n}</summary>{s}</details>' for k, n, s in
+                    (("android", t("Android phone", "Téléphone Android"), android), ("ios", "iPhone, iPad", ios), ("computer", t("Computer", "Ordinateur"), computer)))
+    body = (hero_page([t("App", "Application")], t("The app", "L’application"), t("Your English, one tap away.", "Ton anglais, à un geste."),
+                      t("The same site, with its own icon and the whole screen. Nothing to download from a store.", "Le même site, avec son icône et tout l’écran. Rien à télécharger dans un magasin d’applications."), 1)
+            + '<section class="section section-tight"><div class="container"><div class="narrow lesson-content">'
+            + f'<div class="install-head"><img src="{shared}assets/img/app-192.png" width="96" height="96" alt="{t("App icon", "Icône de l’application")}"><div><p><strong>{e(SITE)}</strong></p>'
+            + f'<p data-install-now hidden><button class="button button-primary" type="button" data-install>{t("Install the app", "Installer l’application")}</button></p>'
+            + f'<p data-install-done role="status" hidden>{t("Done: look for the icon on your home screen.", "C’est fait : cherche l’icône sur ton écran d’accueil.")}</p></div></div>'
+            + f'<h2>{t("How to install it", "Comment l’installer")}</h2>'
+            + f'<p>{t("If you came here from Instagram, TikTok or Facebook, first open this page in your phone’s own browser.", "Si tu arrives d’Instagram, de TikTok ou de Facebook, ouvre d’abord cette page dans le navigateur de ton téléphone.")}</p>'
+            + f'<div class="install-steps"><div>{steps}</div></div>'
+            + f'<h2>{t("Good to know", "Bon à savoir")}</h2><ul>'
+            + f'<li>{t("Lessons you have opened and sentences you have played stay available without a connection. Videos need one.", "Les leçons déjà ouvertes et les phrases déjà écoutées restent disponibles sans connexion. Les vidéos en ont besoin.")}</li>'
+            + f'<li>{t("The app updates itself: there is nothing to do.", "L’application se met à jour toute seule : tu n’as rien à faire.")}</li>'
+            + f'<li>{t("On iPhone and iPad, the app keeps its own progress, separate from Safari: what you finished in Safari does not appear in it.", "Sur iPhone et iPad, l’application garde sa propre progression, séparée de Safari : ce que tu as terminé dans Safari n’y apparaît pas.")}</li>'
+            + f'<li>{t("To remove it, press and hold the icon and delete it, like any other app.", "Pour l’enlever, appuie longtemps sur l’icône et supprime-la, comme une autre application.")}</li></ul>'
+            + '</div></div></section>')
+    write("app/index.html", page(f"{t('Install the app', 'Installer l’application')} — {SITE}", body, 1, "app/", "",
+                                 t("Put JG’s Learning English on your phone’s home screen: steps for Android, iPhone and computer.", "Mets JG’s Learning English sur l’écran d’accueil de ton téléphone : étapes pour Android, iPhone et ordinateur.")))
+    body = (f'<section class="section"><div class="container"><div class="narrow lesson-content"><span class="eyebrow">{t("No connection", "Pas de connexion")}</span><h1>{t("This page is not saved on your phone yet.", "Cette page n’est pas encore enregistrée sur ton téléphone.")}</h1>'
+            + f'<p>{t("It will open as soon as the connection is back. Meanwhile, here are the pages you can read now.", "Elle s’ouvrira dès que la connexion revient. En attendant, voici les pages que tu peux lire maintenant.")}</p>'
+            + f'<p><button class="button button-primary" type="button" data-offline-retry>{t("Try again", "Réessayer")}</button></p><ul data-offline-list></ul>'
+            + f'<p class="muted" data-offline-empty>{t("No page saved yet: open a lesson while you are connected and it will be here.", "Aucune page enregistrée pour l’instant : ouvre une leçon quand tu es connecté·e, et tu la retrouveras ici.")}</p></div></div></section>')
+    write("offline/index.html", page(f"{t('No connection', 'Pas de connexion')} — {SITE}", body, 1, "offline/", "", t("Page shown when the phone has no connection.", "Page affichée quand le téléphone n’a pas de connexion.")))
+
+
 def build_assets():
     th = ROOT / "theme"
     write("assets/css/tokens.css", clean((th / "tokens.css").read_text(encoding="utf-8")))
     for f in ("main.css", "premium.css", "print.css"):
         write(f"assets/css/{f}", clean(remap((th / f).read_text(encoding="utf-8"))))
     write("assets/css/palette.css", (ROOT / "palette.css").read_text(encoding="utf-8"))
-    write("assets/css/jg.css", (ROOT / "extra.css").read_text(encoding="utf-8"))
-    write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "practice.js").read_text(encoding="utf-8") + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8"))
+    write("assets/css/jg.css", (ROOT / "extra.css").read_text(encoding="utf-8") + (ROOT / "app" / "app.css").read_text(encoding="utf-8"))
+    write("assets/js/site.js", clean((th / "site.js").read_text(encoding="utf-8")) + "\n" + (ROOT / "practice.js").read_text(encoding="utf-8") + "\n" + (ROOT / "extra.js").read_text(encoding="utf-8")
+          + "\n" + (ROOT / "app" / "app.js").read_text(encoding="utf-8"))
     write("assets/js/account.js", (ROOT / "account.js").read_text(encoding="utf-8"))
     for img in sorted((ROOT / "brand").iterdir()):
         write(f"assets/img/{img.name}", img.read_bytes())
+    for f in ("manifest.webmanifest", "sw.js"):  # at the root: a service worker only covers its own folder and below
+        write(f, (ROOT / "app" / f).read_text(encoding="utf-8"))
     write(".nojekyll", "")
 
 
@@ -1180,6 +1243,7 @@ def build_language(lang):
     build_about()
     build_account()
     build_space()
+    build_app()
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
@@ -1206,7 +1270,7 @@ def build_legacy_redirects():
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "docs", "fiches") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "app", "offline", "docs", "fiches") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")
