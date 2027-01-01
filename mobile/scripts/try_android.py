@@ -13,6 +13,7 @@ from pathlib import Path
 APP, OUT = "com.jgslearningenglish.app", Path("try")
 OUT.mkdir(exist_ok=True)
 shots = 0
+missing = []
 
 
 def adb(*a, binary=False):
@@ -25,11 +26,11 @@ def screen():
     return html.unescape(adb("shell", "cat", "/sdcard/ui.xml")).replace("\u00a0", " ")
 
 
-def find(text, wait=25):
+def find(text, wait=15):
     end = time.time() + wait
     while time.time() < end:
         for node in re.findall(r"<node [^>]*>", screen()):
-            label = " ".join(re.findall(r'(?:text|content-desc)="([^"]*)"', node))
+            label = " ".join(re.findall(r'(?:text|content-desc)="([^"]*)"', node)).strip()
             box = re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', node)
             if re.search(text, label) and box:
                 x1, y1, x2, y2 = map(int, box.groups())
@@ -37,12 +38,15 @@ def find(text, wait=25):
                     return (x1 + x2) // 2, (y1 + y2) // 2
         time.sleep(1)
     shot("missing")
-    save_log()
-    raise SystemExit(f"Not found on the screen: {text}")
+    missing.append(text)         # go on with the other screens; the run fails at the end
+    print("Not found on the screen:", text)
 
 
 def tap(text):
-    x, y = find(text)
+    at = find(text)
+    if not at:
+        return
+    x, y = at
     adb("shell", "input", "tap", str(x), str(y))
     time.sleep(1.5)
 
@@ -81,8 +85,8 @@ def main():
         adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("^(Continuer|Continue)", 60); shot("welcome")
     tap("^(English)"); tap("^Continue"); tap("^Continue"); tap("19:00"); tap("^Start")
-    if seen("^ALLOW|^Allow"):
-        tap("^ALLOW|^Allow")
+    if seen("(?i)^allow$"):
+        tap("(?i)^allow$")
     find("Your goal today"); shot("today")
     print("reminder:", "jgslearningenglish" in adb("shell", "dumpsys", "alarm"))
     tap("Your next lesson"); find("Understand"); shot("lesson")
@@ -111,6 +115,8 @@ def main():
     log = save_log()
     if f"Process: {APP}" in log or "FATAL EXCEPTION" in log:
         raise SystemExit("The app stopped: see log.txt")
+    if missing:
+        raise SystemExit(f"Not found: {missing}")
     print("OK: every screen opened")
 
 
