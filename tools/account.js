@@ -99,10 +99,10 @@
   var root = document.querySelector("[data-account]");
   if (root) {
     var $ = function (sel) { return root.querySelector(sel); };
-    var status = $("[data-account-status]"), form = $("[data-account-form]"), signed = $("[data-account-signed]");
+    var status = $("[data-account-status]"), form = $("[data-account-form]"), signed = $("[data-account-signed]"), codeForm = $("[data-account-code]"), sentTo = "";
     var say = function (txt, state) { status.textContent = txt; status.dataset.state = state || ""; };
     var show = function (user) {
-      form.hidden = !!user; signed.hidden = !user; var warn = $("[data-account-warning]"); if (warn) warn.hidden = !!user;
+      form.hidden = !!user; signed.hidden = !user; if (user) codeForm.hidden = true; var warn = $("[data-account-warning]"); if (warn) warn.hidden = !!user;
       if (user) $("[data-account-email]").textContent = user.email || "";
     };
     say(tr("Checking your account…", "Vérification de ton compte…"));
@@ -126,17 +126,42 @@
       });
       sb.auth.onAuthStateChange(function (event, session) {
         if (event === "SIGNED_IN" && session) { show(session.user); doSync(session.user); }
-        if (event === "SIGNED_OUT") { show(null); say(tr("Signed out. Your progress stays in this browser.", "Déconnecté·e. Ta progression reste dans ce navigateur.")); }
+        if (event === "SIGNED_OUT" && !signed.hidden) { show(null); say(tr("Signed out. Your progress stays in this browser.", "Déconnecté·e. Ta progression reste dans ce navigateur.")); }
       });
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
         var email = (form.querySelector("input[type=email]").value || "").trim();
         if (!email) return;
         var btn = form.querySelector("button"); btn.disabled = true;
-        sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true } }).then(function (r) {
+        sb.auth.signInWithOtp({ email: email, options: { emailRedirectTo: window.JGApp ? window.JGApp.site + (FR ? "" : "en/") + "account/" : location.origin + location.pathname, shouldCreateUser: true } }).then(function (r) {
           btn.disabled = false;
           if (r.error) say(tr("We couldn't send the link. Check the address, or try again in a few minutes.", "Impossible d'envoyer le lien. Vérifie l'adresse ou réessaie dans quelques minutes."), "error");
-          else say(tr("Check your inbox: we sent you a sign-in link. Open it on this device.", "Regarde ta boîte mail : un lien de connexion t'a été envoyé. Ouvre-le sur cet appareil."), "ok");
+          else { sentTo = email; codeForm.hidden = false; codeForm.querySelector("input").focus();
+            say(tr("Check your inbox: type the code from our email below.", "Regarde ta boîte mail : tape ci-dessous le code reçu par e-mail."), "ok"); }
+        });
+      });
+      /* The code works everywhere, also in an installed app, where the link of the email would open the browser instead. */
+      codeForm.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var code = (codeForm.querySelector("input").value || "").replace(/\D/g, ""), btn = codeForm.querySelector("button");
+        if (!code || !sentTo) return;
+        btn.disabled = true;
+        sb.auth.verifyOtp({ email: sentTo, token: code, type: "email" }).then(function (r) {
+          btn.disabled = false;
+          if (r.error) say(tr("This code is wrong or too old. Check it, or ask for a new one.", "Ce code est faux ou trop ancien. Vérifie-le ou demandes-en un nouveau."), "error");
+          else { codeForm.hidden = true; codeForm.reset(); }
+        });
+      });
+      var del = $("[data-account-delete]"), sure = $("[data-account-delete-sure]");
+      del.addEventListener("click", function () { sure.hidden = false; del.hidden = true; });
+      $("[data-account-delete-no]").addEventListener("click", function () { sure.hidden = true; del.hidden = false; });
+      $("[data-account-delete-yes]").addEventListener("click", function (ev) {
+        var btn = ev.currentTarget; btn.disabled = true;
+        sb.rpc("delete_my_account").then(function (r) {
+          btn.disabled = false;
+          if (r.error) { say(tr("The account could not be deleted. Try again, or write to us.", "Le compte n'a pas pu être supprimé. Réessaie ou écris-nous."), "error"); return; }
+          sb.auth.signOut({ scope: "local" }).then(function () { sure.hidden = true; del.hidden = false; show(null);
+            say(tr("Your account and its progress have been deleted. What is saved on this device stays here.", "Ton compte et sa progression sont supprimés. Ce qui est enregistré sur cet appareil y reste."), "ok"); });
         });
       });
       $("[data-account-sync]").addEventListener("click", function () { sb.auth.getUser().then(function (r) { if (r.data && r.data.user) doSync(r.data.user); }); });

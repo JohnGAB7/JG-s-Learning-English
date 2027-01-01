@@ -19,7 +19,7 @@
     Promise.all(["","review/","space/","lessons/"].map(p=>fetch(HOME+p).then(r=>{if(!r.ok)throw 0;return r.text();}))).then(()=>store.set("jg-app-warm",html.lang)).catch(()=>{});
   };
   const first=()=>{fetch(location.href).catch(()=>{});warm();}; // the page read during the very first visit is saved too
-  if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
+  if(!window.JGApp&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
     addEventListener("load",()=>{navigator.serviceWorker.register(ROOT+"sw.js",{scope:ROOT,updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(()=>{
       if(navigator.serviceWorker.controller)warm();else navigator.serviceWorker.addEventListener("controllerchange",first,{once:true});}).catch(()=>{});});
   }
@@ -99,8 +99,4 @@
     const more=el("a","text-link",FR?"En savoir plus":"Learn more");more.href=HOME+"account/#privacy";q.append(row,more);box.querySelector(".container").append(q);
   }
   count().catch(()=>{});
-
-  /* iPhone: the sign-in link opens in Safari, which does not share its storage with the app. Say so instead of failing silently. */
-  const form=document.querySelector("[data-account-form]");
-  if(form&&ios){const p=el("p","account-warning",FR?"Sur iPhone et iPad, le lien reçu par e-mail s’ouvre dans Safari et ne connecte pas encore l’application. Ta progression reste enregistrée ici, dans l’application.":"On iPhone and iPad, the link sent by email opens in Safari and does not sign the app in yet. Your progress is still saved here, in the app.");form.before(p);}
 })();

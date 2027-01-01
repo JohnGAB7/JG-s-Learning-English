@@ -1,0 +1,12 @@
+node_modules/
+www/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor*.json
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+# Never commit a signing key
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision

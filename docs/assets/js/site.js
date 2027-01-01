@@ -452,9 +452,9 @@ document.addEventListener("DOMContentLoaded",()=>{
     const wait=ms=>new Promise(r=>setTimeout(r,ms));
     /* One audio element reused for every clip: phones only allow sound from an element started by a tap,
        so creating a new Audio() per sentence went silent after the first clips. */
-    const playClip=(id,my)=>new Promise(res=>{const t0=Date.now();
+    const playClip=async(id,my)=>{const src=window.JGApp?await window.JGApp.clip(id):audioBase+id+".mp3";if(run!==my)return -1;return new Promise(res=>{const t0=Date.now();
       player.onended=()=>res(Date.now()-t0);player.onerror=()=>res(-1);
-      player.src=audioBase+id+".mp3";const pr=player.play();if(pr&&pr.catch)pr.catch(()=>{if(run===my)res(-1);});});
+      player.src=src;const pr=player.play();if(pr&&pr.catch)pr.catch(()=>{if(run===my)res(-1);});});};
     const speakText=(text,rate)=>new Promise(res=>{if(!synth)return res(-1);const u=new SpeechSynthesisUtterance(text);
       u.lang=voice?voice.lang:"en-GB";if(voice)u.voice=voice;u.rate=rate;const t0=Date.now();u.onend=()=>res(Date.now()-t0);u.onerror=()=>res(-1);synth.speak(u);});
     const split=text=>text.split(/(?<=[.!?…])\s+/).filter(x=>/[A-Za-z]/.test(x));
@@ -781,7 +781,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     Promise.all(["","review/","space/","lessons/"].map(p=>fetch(HOME+p).then(r=>{if(!r.ok)throw 0;return r.text();}))).then(()=>store.set("jg-app-warm",html.lang)).catch(()=>{});
   };
   const first=()=>{fetch(location.href).catch(()=>{});warm();}; // the page read during the very first visit is saved too
-  if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
+  if(!window.JGApp&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){
     addEventListener("load",()=>{navigator.serviceWorker.register(ROOT+"sw.js",{scope:ROOT,updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(()=>{
       if(navigator.serviceWorker.controller)warm();else navigator.serviceWorker.addEventListener("controllerchange",first,{once:true});}).catch(()=>{});});
   }
@@ -861,8 +861,4 @@ document.addEventListener("DOMContentLoaded",()=>{
     const more=el("a","text-link",FR?"En savoir plus":"Learn more");more.href=HOME+"account/#privacy";q.append(row,more);box.querySelector(".container").append(q);
   }
   count().catch(()=>{});
-
-  /* iPhone: the sign-in link opens in Safari, which does not share its storage with the app. Say so instead of failing silently. */
-  const form=document.querySelector("[data-account-form]");
-  if(form&&ios){const p=el("p","account-warning",FR?"Sur iPhone et iPad, le lien reçu par e-mail s’ouvre dans Safari et ne connecte pas encore l’application. Ta progression reste enregistrée ici, dans l’application.":"On iPhone and iPad, the link sent by email opens in Safari and does not sign the app in yet. Your progress is still saved here, in the app.");form.before(p);}
 })();

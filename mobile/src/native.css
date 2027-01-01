@@ -1,0 +1,12 @@
+/* Store app only */
+.is-native .site-header{padding-top:env(safe-area-inset-top)}
+.is-native .nav-links{top:calc(72px + env(safe-area-inset-top))!important}
+.app-box{margin:26px 0;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.app-box h2,.app-box h4{margin:0 0 12px}
+.app-box-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.app-box input[type=time]{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface-2);color:var(--text)}
+.app-box audio{width:100%;max-width:420px}
+.app-box p{margin:12px 0 0}.app-keep{margin:0 0 22px}
+.is-native .lesson-aside .app-keep{margin:10px 0 0}
+.is-native [onclick*="print"],.is-native [data-print]{display:none!important}
+.app-box [hidden]{display:none!important}
