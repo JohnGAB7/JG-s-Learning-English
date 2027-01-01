@@ -761,7 +761,7 @@ document.addEventListener("DOMContentLoaded",()=>{
 })();
 
 /* ---- Installable app: service worker, install button, bottom bar and "today" card (source: tools/app/app.js) ----
-   html.is-app is set in the page head when the site is opened from its icon. No measurement, nothing is sent. */
+   html.is-app is set in the page head when the site is opened from its icon. The anonymous count (see "Counting") is sent only after a yes. */
 (function(){
   const html=document.documentElement,FR=html.lang==="fr",IN_APP=html.classList.contains("is-app");
   const siteJs=document.querySelector('script[src$="js/site.js"]');
@@ -807,6 +807,24 @@ document.addEventListener("DOMContentLoaded",()=>{
   })().catch(()=>{});
   document.querySelector("[data-offline-retry]")?.addEventListener("click",()=>{const u=new URL(ROOT+(new URLSearchParams(location.search).get("from")||""));location.href=u.href.startsWith(ROOT)?u.href:HOME;});
 
+  /* Counting: only if the learner said yes (jg-app-count = {ok, since, sent}). The dates stay on the phone; what leaves it is
+     one word among installed, back_1, back_7, back_30, each sent once and added to a total per day (tools/app/app_counts.sql). */
+  const COUNT="jg-app-count",DAYS={back_1:1,back_7:7,back_30:30};
+  const counting=()=>{const c=json(COUNT);return typeof c.ok==="boolean"?c:null;};
+  const preview=/\.jg-s-learning-english\.pages\.dev$/.test(location.hostname); // trial addresses never count
+  const count=async()=>{const c=counting();if(!IN_APP||!c||!c.ok||preview||!navigator.onLine)return;
+    const age=(Date.now()-Date.parse(c.since))/864e5;
+    for(const ev of ["installed",...Object.keys(DAYS).filter(k=>age>=DAYS[k])]){if((c.sent||[]).includes(ev))continue;
+      const r=await fetch("https://fowrmohjqkufxujvucdy.supabase.co/rest/v1/rpc/app_count",{method:"POST",credentials:"omit",referrerPolicy:"no-referrer",headers:{apikey:"sb_publishable_ySV0X4QP1PeW4bG1J5I87w_E-7Jzx1p","Content-Type":"application/json"},body:JSON.stringify({p_event:ev})});
+      if(!r.ok)return;const now=counting();if(!now||!now.ok)return;now.sent=[...(now.sent||[]),ev];c.sent=now.sent;store.set(COUNT,JSON.stringify(now));}};
+  const choose=ok=>{const c=counting()||{};store.set(COUNT,JSON.stringify(ok?{ok,since:c.since||new Date().toISOString(),sent:c.sent||[]}:{ok,since:c.since,sent:c.sent}));paintChoice();if(ok)count().catch(()=>{});};
+  const choice=document.querySelector("[data-app-count]");
+  const paintChoice=()=>{if(!choice)return;const c=counting(),on=!!(c&&c.ok);choice.hidden=!(IN_APP||c);
+    choice.querySelector("[data-app-count-state]").textContent=on?(FR?"Tu as accepté d’être compté·e.":"You agreed to be counted."):(FR?"Tu n’es pas compté·e.":"You are not counted.");
+    choice.querySelector("button").textContent=on?(FR?"Ne plus me compter":"Stop counting me"):(FR?"Accepter d’être compté·e":"Agree to be counted");};
+  choice?.querySelector("button").addEventListener("click",()=>choose(!(counting()||{}).ok));
+  paintChoice();
+
   if(!IN_APP)return;
   document.querySelector('meta[name="viewport"]')?.setAttribute("content","width=device-width,initial-scale=1,viewport-fit=cover");
 
@@ -833,6 +851,16 @@ document.addEventListener("DOMContentLoaded",()=>{
     if(due)words.querySelector("strong").textContent=FR?due+(due>1?" mots à revoir":" mot à revoir"):due+(due>1?" words to review":" word to review");
     box.hidden=false;html.classList.add("has-today");
   }
+
+  /* First launch: one question, two equal buttons, never asked again. */
+  if(box&&!counting()){
+    const q=el("section","app-question");q.setAttribute("aria-label",FR?"Question sur la mesure":"Question about counting");
+    q.append(el("strong","",FR?"Veux-tu nous aider à compter ?":"Will you help us count?"),
+      el("p","",FR?"Nous aimerions savoir combien de personnes installent l’application et y reviennent. Si tu dis oui, ton téléphone ajoute 1 à un total : à l’installation, puis si tu reviens après 1, 7 et 30 jours. Ni nom, ni identifiant.":"We would like to know how many people install the app and come back to it. If you say yes, your phone adds 1 to a total: when you install, then if you come back after 1, 7 and 30 days. No name, no identifier."));
+    const row=el("div","app-question-row");[[FR?"Non merci":"No thanks",false],[FR?"Oui":"Yes",true]].forEach(([label,ok])=>{const b=el("button","button button-outline",label);b.type="button";b.addEventListener("click",()=>{choose(ok);q.remove();});row.append(b);});
+    const more=el("a","text-link",FR?"En savoir plus":"Learn more");more.href=HOME+"account/#privacy";q.append(row,more);box.querySelector(".container").append(q);
+  }
+  count().catch(()=>{});
 
   /* iPhone: the sign-in link opens in Safari, which does not share its storage with the app. Say so instead of failing silently. */
   const form=document.querySelector("[data-account-form]");
