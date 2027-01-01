@@ -1,0 +1,27 @@
+
+/* ----- Installable app (tools/app/): html.is-app = opened from its icon */
+.app-tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;justify-content:center;background:var(--surface);border-top:1px solid var(--line);padding:6px max(8px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+.app-tabs a{flex:1;max-width:130px;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--muted);text-decoration:none;font-size:.72rem;font-weight:600;border-radius:12px}
+.app-tabs svg{width:23px;height:23px}
+.app-tabs a[aria-current=page]{color:var(--teal);background:var(--surface-2)}
+.app-tabs a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.is-app body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+.is-app .install-band,.is-app .install-link,.has-today .hero{display:none}
+.app-today{padding:26px 0 6px}
+.has-today .vid-section{padding-top:44px}
+.app-today h2{font-size:1.9rem;margin:4px 0 18px}
+.app-today-grid{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.app-today-grid a{display:block;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--text);text-decoration:none}
+.app-today-grid strong{display:block;font-size:1.06rem;color:var(--ink)}
+.app-today-grid span{color:var(--muted);font-size:.92rem}
+.app-today-grid a.is-main{background:var(--forest);border-color:var(--forest)}
+.app-today-grid a.is-main strong{color:var(--on-dark)}.app-today-grid a.is-main span{color:var(--on-dark-muted)}
+.install-band .quote-panel img{border-radius:22px;flex:none}
+.install-steps details{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:0 20px;margin:12px 0}
+.install-steps summary{cursor:pointer;font-weight:700;padding:16px 0}
+.install-steps details>:last-child{margin-bottom:18px}
+.install-head{display:flex;gap:20px;align-items:center;margin-bottom:28px}
+.install-head img{border-radius:22px;flex:none}
+.install-head p{margin:0 0 10px}
+@media(max-width:700px){.app-today-grid{grid-template-columns:1fr}.install-band .quote-panel img{width:72px;height:72px}}
+@media print{.app-tabs,.install-band{display:none}}
