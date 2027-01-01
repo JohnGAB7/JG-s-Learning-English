@@ -8,6 +8,7 @@ import { useT } from '../../lib/i18n';
 import { steps } from '../../lib/steps';
 import { PartId, set, useStore } from '../../lib/store';
 import { SHEET, useTheme } from '../../lib/theme';
+import { useVideos } from '../../lib/videos';
 
 export const usePartNames = (): Record<PartId, [string, string, IconName]> => {
   const t = useT();
@@ -20,7 +21,7 @@ export const usePartNames = (): Record<PartId, [string, string, IconName]> => {
 
 export default function LessonHome() {
   const { id } = useLocalSearchParams<{ id: string }>(), t = useT(), c = useTheme(), s = useStore((x) => x), names = usePartNames(), all = useIndex().lessons;
-  const l = lesson(s.lang, id);
+  const l = lesson(s.lang, id), video = useVideos()[id];
   useEffect(() => { if (l) set({ last: id }); }, [id]);
   const clips = useMemo(() => (l ? lessonClips(l) : []), [l]), [kept, setKept] = useState(() => allKept(clips)), [load, setLoad] = useState<[number, number] | null>(null), [failed, setFailed] = useState(false);
   useEffect(() => setKept(allKept(clips)), [clips]);
@@ -32,6 +33,7 @@ export default function LessonHome() {
     <Screen footer={<Button title={!todo ? t('Refaire l’entraînement', 'Practise again') : Object.keys(parts).length ? t('Continuer', 'Continue') : t('Commencer', 'Start')} onPress={() => open(todo ?? 'practise')} />}>
       <Head title={`${l.level} · ${t('leçon', 'lesson')} ${l.n}`} onBack={() => router.back()} right={s.lessons[id] ? <Icon name="check-circle" color={c.good} /> : null} />
       <T look="big">{l.title}</T><T>{l.intro}</T>
+      {video ? <Card onPress={() => router.push({ pathname: '/video/[id]', params: { id } })}><Row gap={14}><Icon name="play-circle" size={24} color={c.goldInk} /><View style={{ flex: 1 }}><T look="strong" color="ink">{t('Vidéo de la leçon', 'Lesson video')}</T><T look="small">{t('Avec une connexion', 'With a connection')}</T></View><Icon name="chevron-right" /></Row></Card> : null}
       <View style={{ gap: 10 }}>{PARTS.map((p) => {
         const r = parts[p], n = p === 'practise' || p === 'traps' ? steps(l, p, t).length : 0;
         return (

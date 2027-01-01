@@ -40,7 +40,8 @@ LES LEÇONS
 
 RÉVISER
 • Des cartes de vocabulaire qui reviennent après 3, 7, 30 puis 90 jours.
-• Une fiche résumé par leçon, à relire partout.
+• Une fiche résumé par leçon, à relire partout ou à garder en PDF.
+• Les vidéos de la chaîne, à regarder dans l’application.
 • Un objectif quotidien à ta mesure et un rappel, à l’heure que tu choisis.
 
 SANS CONNEXION
@@ -51,7 +52,7 @@ TON ESPACE
 • Ta progression par niveau et la prochaine leçon.
 • Le compte n’est pas obligatoire. Il sert à retrouver ta progression sur un autre appareil, avec un code reçu par e-mail. Tu peux le supprimer depuis l’application.
 
-Pas de publicité, pas de pistage.
+Nous n’ajoutons ni publicité ni pistage. Les vidéos passent par YouTube.
 
 ## Google Play, English
 
@@ -76,7 +77,8 @@ LISTEN AND SPEAK
 
 REVIEW
 • Vocabulary cards that come back after 3, 7, 30 and then 90 days.
-• A summary sheet for every lesson, to read again anywhere.
+• A summary sheet for every lesson, to read anywhere or keep as a PDF.
+• The videos of the channel, to watch in the app.
 • A daily goal that suits you and a reminder at the time you choose.
 
 OFFLINE
@@ -87,7 +89,7 @@ MY SPACE
 • Your progress by level and your next lesson.
 • An account is optional. It brings your progress to another device, with a code sent by e-mail. You can delete it in the app.
 
-No advertising, no tracking.
+We add no advertising and no tracking. Videos are played by YouTube.
 
 ## Pictures
 

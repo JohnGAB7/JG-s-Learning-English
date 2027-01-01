@@ -1,10 +1,11 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { Platform, Pressable, View } from 'react-native';
 import { Button, Head, Icon, Row, Screen, T } from '../../components/ui';
 import { lesson, sheet, useIndex } from '../../lib/content';
 import { tick } from '../../lib/feel';
 import { useT } from '../../lib/i18n';
+import { savePdf, sharePdf } from '../../lib/pdf';
 import { useStore } from '../../lib/store';
 import { SERIF, SHEET } from '../../lib/theme';
 
@@ -15,10 +16,11 @@ export default function Sheet() {
 }
 
 function One({ id }: { id: string }) {
-  const t = useT(), lang = useStore((s) => s.lang), all = useIndex().lessons, l = lesson(lang, id), [seen, setSeen] = useState(false);
+  const t = useT(), lang = useStore((s) => s.lang), all = useIndex().lessons, l = lesson(lang, id), [seen, setSeen] = useState(false), [busy, setBusy] = useState(''), [failed, setFailed] = useState(false);
   if (!l) return <Screen><Head onBack={() => router.back()} /><T>{t('Cette fiche n’existe pas.', 'This sheet does not exist.')}</T></Screen>;
   const f = sheet(l), at = all.findIndex((x) => x.id === id);
   const go = (n: number) => router.replace({ pathname: '/sheet/[id]', params: { id: all[n].id } });
+  const pdf = async (what: 'save' | 'share') => { setBusy(what); setFailed(false); await (what === 'save' ? savePdf : sharePdf)(l, lang).catch(() => setFailed(true)); setBusy(''); };
   const label = (x: string) => <T look="label" color={SHEET.gold}>{x}</T>;
   return (
     <Screen footer={<Row gap={10}>
@@ -43,6 +45,12 @@ function One({ id }: { id: string }) {
           <Pressable accessibilityRole="button" onPress={() => { tick(); setSeen(!seen); }} style={{ minHeight: 44, justifyContent: 'center' }}><T look="strong" color={SHEET.gold}>{seen ? t('Cacher les réponses', 'Hide the answers') : t('Voir les réponses', 'Show the answers')}</T></Pressable>
         </View>
       </View>
+      {Platform.OS === 'web' ? null : <View style={{ gap: 10 }}>
+        <Button icon="download" busy={busy === 'save'} disabled={!!busy} title={t('Télécharger en PDF', 'Download as PDF')} onPress={() => pdf('save')} />
+        <T look="small" center>{t('Choisis « Enregistrer au format PDF », puis le dossier.', 'Choose “Save as PDF”, then the folder.')}</T>
+        <Button kind="line" icon="share-2" busy={busy === 'share'} disabled={!!busy} title={t('Partager', 'Share')} onPress={() => pdf('share')} />
+        {failed ? <T center color="bad">{t('Le PDF n’a pas pu être préparé. Réessaie.', 'The PDF could not be made. Try again.')}</T> : null}
+      </View>}
       <Button kind="line" icon="book-open" title={t('Ouvrir la leçon', 'Open the lesson')} onPress={() => router.push({ pathname: '/lesson/[id]', params: { id } })} />
     </Screen>
   );

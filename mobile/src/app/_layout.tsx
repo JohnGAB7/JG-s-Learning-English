@@ -10,13 +10,14 @@ import { sync } from '../lib/account';
 import { quietMode } from '../lib/audio';
 import { useStore } from '../lib/store';
 import { useTheme } from '../lib/theme';
+import { refreshVideos } from '../lib/videos';
 
 SplashScreen.preventAutoHideAsync();
 
 export default function Layout() {
   const c = useTheme(), ready = useStore((s) => s.ready);
   const [fonts, failed] = useFonts({ Inter_400Regular, Inter_600SemiBold, SourceSerif4_600SemiBold });
-  useEffect(() => { quietMode().catch(() => {}); sync(); }, []);
+  useEffect(() => { quietMode().catch(() => {}); sync(); refreshVideos(); }, []);
   useEffect(() => { if (fonts || failed) SplashScreen.hideAsync(); }, [fonts, failed]);
   if (!fonts && !failed) return null;
   return (
@@ -29,6 +30,7 @@ export default function Layout() {
           <Stack.Screen name="lesson/[id]" />
           <Stack.Screen name="lesson/play" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
           <Stack.Screen name="sheet/[id]" />
+          <Stack.Screen name="video/[id]" />
           <Stack.Screen name="talk/[topic]" />
           <Stack.Screen name="talk/play" options={{ animation: 'slide_from_bottom', gestureEnabled: false }} />
           <Stack.Screen name="cards" options={{ animation: 'slide_from_bottom' }} />

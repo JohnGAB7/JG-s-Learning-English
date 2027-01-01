@@ -47,6 +47,14 @@ def tap(text):
     time.sleep(1.5)
 
 
+def seen(text, wait=8):
+    end = time.time() + wait
+    while time.time() < end:
+        if any(re.search(text, x) for x in re.findall(r'(?:text|content-desc)="([^"]*)"', screen())):
+            return True
+    return False
+
+
 def shot(name):
     global shots
     shots += 1
@@ -66,10 +74,15 @@ def main():
     adb("logcat", "-c")
     start = adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     print(start)
+    for _ in range(3):           # just after the phone has started, its home screen can come back in front
+        time.sleep(4)
+        if APP in adb("shell", "dumpsys", "activity", "activities").split("ResumedActivity", 1)[-1][:200]:
+            break
+        adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")
     find("^(Continuer|Continue)", 60); shot("welcome")
     tap("^(English)"); tap("^Continue"); tap("^Continue"); tap("19:00"); tap("^Start")
-    if "Allow" in screen():
-        tap("^Allow")
+    if seen("^ALLOW|^Allow"):
+        tap("^ALLOW|^Allow")
     find("Your goal today"); shot("today")
     print("reminder:", "jgslearningenglish" in adb("shell", "dumpsys", "alarm"))
     tap("Your next lesson"); find("Understand"); shot("lesson")
@@ -77,10 +90,19 @@ def main():
     adb("shell", "input", "keyevent", "4"); time.sleep(1); shot("back-asks"); tap("^Leave")
     tap("Listen and act"); shot("dialogue"); tap("^Anna"); time.sleep(1)
     tap("^Speak")
-    if "While using" in screen():
-        tap("While using")
+    if seen("(?i)while using"):
+        tap("(?i)while using")
     time.sleep(2); shot("recording"); tap("I have finished"); tap("Listen to myself"); shot("recorded")
     adb("shell", "input", "keyevent", "4"); time.sleep(1); adb("shell", "input", "keyevent", "4"); time.sleep(1)
+    # Lesson video in YouTube's player, and the PDF of the summary sheet.
+    back = lambda: (adb("shell", "input", "keyevent", "4"), time.sleep(2))
+    tap("Lesson video"); time.sleep(12); shot("video"); back()
+    adb("shell", "input", "swipe", "540", "1700", "540", "700", "400"); time.sleep(1)
+    tap("The whole lesson on one page"); time.sleep(1)
+    for _ in range(3):
+        adb("shell", "input", "swipe", "540", "1700", "540", "500", "300"); time.sleep(1)
+    tap("Download as PDF"); time.sleep(8); shot("save-pdf"); back()
+    tap("^(. )?Share"); time.sleep(4); shot("share-pdf"); back()
     # Without a connection: a level A1 sound must still play.
     adb("shell", "svc", "wifi", "disable"); adb("shell", "svc", "data", "disable"); time.sleep(3)
     adb("shell", "am", "force-stop", APP); adb("shell", "am", "start", "-W", "-n", f"{APP}/.MainActivity")

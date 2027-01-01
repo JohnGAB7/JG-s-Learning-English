@@ -8,6 +8,7 @@ The sounds of level A1 go inside the app; the others are downloaded from the sit
 """
 from __future__ import annotations
 
+import base64
 import json
 import re
 import shutil
@@ -86,6 +87,12 @@ def unit(topic: dict, level: str, u: dict) -> dict:
     }
 
 
+def videos() -> dict:
+    """Lesson id -> [YouTube id, date from which the video is public, or '']. The same list is on the site (assets/videos.json), where the app looks for new ones."""
+    data = json.loads((ROOT / "data" / "videos.json").read_text(encoding="utf-8"))
+    return {k: [v, ""] if isinstance(v, str) else [v["id"], v.get("from", "")] for k, v in data.items() if not k.startswith("_")}
+
+
 def put(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -120,6 +127,9 @@ def main() -> int:
     for i in sorted(inside):
         shutil.copyfile(site_audio.CLIPS / f"{i}.mp3", sounds / f"s{i}.mp3")       # Android names must start with a letter
     (OUT / "sounds.js").write_text("// Made by tools/app_content.py: the sounds of level A1, inside the app.\nmodule.exports = {\n" + "".join(f"  '{i}': require('./sounds/s{i}.mp3'),\n" for i in sorted(inside)) + "};\n", encoding="utf-8")
+    put(OUT / "videos.json", videos())
+    logo = base64.b64encode((ROOT / "brand" / "logo-dark-96.png").read_bytes()).decode()
+    (OUT / "logo.js").write_text(f"// Made by tools/app_content.py: the logo of the PDF sheets.\nmodule.exports = 'data:image/png;base64,{logo}';\n", encoding="utf-8")
     # The app corrects exercises with the very same code as the site.
     src = (ROOT / "practice.js").read_text(encoding="utf-8")
     grade = src[src.index("const JGGrade="):src.index("if(typeof module!==")]
