@@ -135,3 +135,9 @@ Prénoms des secondaires : prénoms seuls (section 4), fixés à la première ap
 - JG (01/01/2027, 8 h 01 Bruxelles) trouve l'attente entre les images des carrousels trop longue : l'image suivante apparaît **1 à 2 s après la fin de la voix** (environ la moitié de l'attente d'avant), pour **chaque image**, pas seulement la première. Retenu : 1,5 s.
 - La pause de réflexion de l'image d'exercice (« À toi » / « Your turn ») reste telle quelle (15 s dans Actu-Basics).
 - Vaut pour tous les carrousels rendus à partir du 01/01/2027, sur toutes les chaînes. Même règle dans Actu-Basics : `outils/carrousels/video.py` (PR JohnGAB7/Actu-Basics#524, DEC-138).
+
+## 14. Précision avant tout (JG, 02/01/2027)
+
+- JG : « Je voudrais qu'on soit très précis, nous ne sommes pas là pour tromper les gens. » Vaut pour les vidéos, Shorts, carrousels, titres, légendes et miniatures.
+- On ne met ❌, « Nope », « OOPS! » ou une phrase barrée que sur une phrase vraiment fausse dans le sens donné, vérifiée dans un dictionnaire ou une grammaire de référence. Une forme seulement moins courante, régionale, ou qui a un autre sens se présente comme telle : « usual: … / also possible when … ».
+- Cas d'origine : A1-017 présentait « I'm in the bus » comme une faute. À dire : « I'm on the bus » est la forme habituelle pour un passager ; « in the bus » insiste sur l'intérieur du véhicule (« It was raining, so we waited in the bus »). À appliquer aussi au futur storyboard A2-085 (question « There was a lot of noise ___ the bus » et erreur « I got out of the train » à remplacer, comme sur le site).
