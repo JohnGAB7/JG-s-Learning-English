@@ -47,6 +47,7 @@ Each notion gets an independent canonical URL and must contain:
 - Short examples with a brief English note
 - Five contextualized vocabulary words, each with Cambridge Dictionary audio/pronunciation link when available
 - Typical mistakes / pitfalls
+- Precision (JG, 2027-01-02: "Je voudrais qu'on soit très précis, nous ne sommes pas là pour tromper les gens"): show a form as wrong (❌, ✗, "Nope", OOPS, a "correct the mistake" exercise) only when it really is wrong in the meaning given. Check it in a dictionary or grammar first. A form that is only less usual, regional, or has another meaning is presented as such ("usual: … / also possible when …"). Applies to lessons, exercises, summary sheets, videos, Shorts, carousels, captions and newsletters. Case that led to the rule: "in the bus" is not a mistake; "on the bus" is the usual form for a passenger, "in the bus" stresses the inside of the vehicle.
 - Active-recall exercises and progressive practice
 - Collapsible answer key and explanation
 - Related lessons and spaced-revision links
