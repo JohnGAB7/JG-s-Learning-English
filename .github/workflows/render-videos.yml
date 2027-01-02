@@ -12,7 +12,7 @@ on:
         description: Lesson ids, space-separated (e.g. a1-003 a2-043)
         required: true
       parts:
-        description: "What to render: all, long, short, manga (new manga engine), or pixabay (image search: ids = searches 'name | english keywords | type' separated by ';', candidates pushed to the ref branch)"
+        description: "What to render: all, long, short, manga (new manga engine), manga-short (its Short only), or pixabay (image search: ids = searches 'name | english keywords | type' separated by ';', candidates pushed to the ref branch)"
         default: all
         required: true
 permissions:
@@ -92,13 +92,13 @@ jobs:
       # Chatterbox for John and Marvette (JG, 2026-12-14, 15:41), in its own environment as in Actu-Basics
       # (torch for the processor, Chatterbox from GitHub, MIT licence). Environment and Hugging Face models cached.
       - uses: actions/setup-python@v5
-        if: inputs.parts == 'manga'
+        if: startsWith(inputs.parts, 'manga')
         id: py311
         with:
           python-version: "3.11"
           update-environment: false
       - name: Chatterbox models (Hugging Face cache)
-        if: inputs.parts == 'manga'
+        if: startsWith(inputs.parts, 'manga')
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
@@ -106,7 +106,7 @@ jobs:
       # torch 2.6.0 for the processor first (the version Chatterbox pins), so pip never pulls the CUDA build,
       # which filled the runner's disk on 2026-12-14.
       - name: Install Chatterbox
-        if: inputs.parts == 'manga'
+        if: startsWith(inputs.parts, 'manga')
         run: |
           v="$RUNNER_TEMP/venv-chatterbox"
           "${{ steps.py311.outputs.python-path }}" -m venv "$v"
@@ -117,6 +117,9 @@ jobs:
       - name: Manga video (JG, 2026-12-14)
         if: inputs.parts == 'manga'
         run: python3 tools/videos/manga/render_manga.py ${{ matrix.id }} && python3 tools/videos/manga/render_manga.py ${{ matrix.id }} --short
+      - name: Manga Short only (2027-01-02, replacing a Short without rendering the long video again)
+        if: inputs.parts == 'manga-short'
+        run: python3 tools/videos/manga/render_manga.py ${{ matrix.id }} --short
       - name: Long video
         if: inputs.parts == 'all' || inputs.parts == 'long'
         working-directory: tools/videos
