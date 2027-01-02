@@ -226,36 +226,14 @@
   "the late Mr Sow: calm tone, with the main stress on the name."
  ],
  "erreurs": [
-  [
-   "My grandfather passed out last year. (meaning he died)",
-   "My grandfather passed away last year.",
-   "Pass out = faint."
-  ],
-  [
-   "The late Mr Sow will arrive at noon.",
-   "Mr Sow is late; he will arrive at noon.",
-   "The late + name = dead."
-  ],
-  [
-   "It isn't uncommon that people forget.",
-   "It isn't uncommon for people to forget.",
-   "Pattern for… to."
-  ],
-  [
-   "I am not agree, but it's not bad.",
-   "I don't agree, but it's not bad.",
-   "Agree is a verb."
-  ],
-  [
-   "I don't know nobody here.",
-   "I don't know anybody here. / I know nobody here.",
-   "One negative only."
-  ],
-  [
-   "They thanked him last week. (meaning they dismissed him)",
-   "They let him go last week. / They dismissed him last week.",
-   "Thank never means dismiss."
-  ]
+  ["My grandfather passed out last year. (meaning he died)", "My grandfather passed away last year.", "Pass out = faint."],
+  ["The late Mr Sow will arrive at noon.", "Mr Sow is late; he will arrive at noon.", "The late + name = dead."],
+  ["I am not agree, but it's not bad.", "I don't agree, but it's not bad.", "Agree is a verb."],
+  ["I don't know nobody here.", "I don't know anybody here. / I know nobody here.", "One negative only."],
+  ["They thanked him last week. (meaning they dismissed him)", "They let him go last week. / They dismissed him last week.", "Thank never means dismiss."]
+ ],
+ "nuances": [
+  ["It isn't uncommon that people forget.", "It isn't uncommon for people to forget.", "That is found; the usual structure is for… to."]
  ],
  "dialogue": {
   "contexte": "In Aberdeen, Rosalie tells her husband Callum about a flat she has visited.",
@@ -434,8 +412,8 @@
      "I don't know anything about it. / I know nothing about it."
     ],
     [
-     "It's not uncommon that trains stop here.",
-     "It's not uncommon for trains to stop here."
+     "We had to let go him.",
+     "We had to let him go."
     ]
    ]
   },

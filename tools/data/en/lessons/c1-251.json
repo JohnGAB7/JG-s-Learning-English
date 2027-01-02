@@ -210,36 +210,14 @@
   "quote /kwəʊt/; schedule /ˈʃedjuːl/ (UK) or /ˈskedʒuːl/ (US)."
  ],
  "erreurs": [
-  [
-   "This will permit you to save time.",
-   "This will enable you to save time. / This will allow you to save time.",
-   "Permit = officially authorise."
-  ],
-  [
-   "We propose you a new system.",
-   "We propose a new system. / We are offering you a new system.",
-   "Propose does not take two objects."
-  ],
-  [
-   "The delay is of six weeks. (meaning the time needed)",
-   "The turnaround time is six weeks. / It will take six weeks.",
-   "Delay means lateness."
-  ],
-  [
-   "a devis of €3,000",
-   "a quote for €3,000",
-   "A price offer = quote."
-  ],
-  [
-   "We dispose of ten engineers.",
-   "We have ten engineers.",
-   "Dispose of = throw away!"
-  ],
-  [
-   "In waiting for your answer,…",
-   "We look forward to hearing from you.",
-   "Fixed English formula."
-  ]
+  ["We propose you a new system.", "We propose a new system. / We are offering you a new system.", "Propose does not take two objects."],
+  ["The delay is of six weeks. (meaning the time needed)", "The turnaround time is six weeks. / It will take six weeks.", "Delay means lateness."],
+  ["a devis of €3,000", "a quote for €3,000", "A price offer = quote."],
+  ["We dispose of ten engineers.", "We have ten engineers.", "Dispose of = throw away!"],
+  ["In waiting for your answer,…", "We look forward to hearing from you.", "Fixed English formula."]
+ ],
+ "nuances": [
+  ["This will permit you to save time.", "This will enable you to save time. / This will allow you to save time.", "Permit is correct but very formal, often about permission; enable and allow are more natural."]
  ],
  "dialogue": {
   "contexte": "In Lomé, Akouvi and Rupert are preparing a proposal for a hospital.",
@@ -370,7 +348,7 @@
    "consigne": "Choose.",
    "items": [
     [
-     "This tool will (enable / permit) your team to work offline.",
+     "This tool will (enable / able) your team to work offline.",
      "enable"
     ],
     [

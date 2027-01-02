@@ -210,36 +210,17 @@
   "Évite la voix montante à la fin de ta réponse : elle demande la permission."
  ],
  "erreurs": [
-  [
-   "Can you repeat, please? I have not understood.",
-   "Sorry, could you say that again, please?",
-   "Plus naturel et poli."
-  ],
-  [
-   "I can't answer to this question.",
-   "I can't answer this question.",
-   "Answer sans to (verbe)."
-  ],
-  [
-   "Like I said before, but you don't listen…",
-   "Perhaps I didn't explain that clearly.",
-   "N'accuse pas."
-  ],
-  [
-   "No comment.",
-   "I'm not in a position to comment on that.",
-   "« No comment » semble coupable."
-  ],
-  [
-   "I will come back to you with the answer.",
-   "I'll get back to you with the answer.",
-   "Recontacter = get back to someone."
-  ],
-  [
-   "It depends of the budget.",
-   "It depends on the budget.",
-   "Depend on."
-  ]
+  ["I can't answer to this question.", "I can't answer this question.", "Answer sans to (verbe)."],
+  ["It depends of the budget.", "It depends on the budget.", "Depend on."],
+  ["I don't know what is the exact cost.", "I don't know what the exact cost is.", "Question indirecte : sujet + verbe."],
+  ["I'm not in position to comment.", "I'm not in a position to comment.", "In A position to."],
+  ["Let me to think about that.", "Let me think about that.", "Let + personne + verbe sans to."]
+ ],
+ "nuances": [
+  ["Can you repeat, please? I have not understood.", "Sorry, could you say that again, please?", "Correct ; la seconde est plus naturelle et plus polie."],
+  ["Like I said before, but you don't listen…", "Perhaps I didn't explain that clearly.", "Courant à l'oral, mais le ton accuse."],
+  ["No comment.", "I'm not in a position to comment on that.", "Correct, mais « No comment » peut paraître fermé ou coupable."],
+  ["I will come back to you with the answer.", "I'll get back to you with the answer.", "Les deux s'emploient ; get back to someone est le plus courant pour « recontacter »."]
  ],
  "dialogue": {
   "contexte": "Réunion publique à Sherbrooke : Violette présente un projet de piscine ; un habitant, M. Harker, se lève.",
