@@ -196,3 +196,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - **Never delete `sw.js`** once it is online: to withdraw the app, replace its content with the lines given at its top.
 - **Counting (JG, 2027-01-01)**: one question at the first launch, because Belgium's data protection authority does not exempt visitor counting. After a yes, the phone adds 1 to a daily total (`installed`, `back_1`, `back_7`, `back_30`; table and function in `tools/app/app_counts.sql`). No identifier, never before a yes, the choice can be changed on `account/#privacy`; preview addresses never count. Totals only include people who agreed: say so whenever they are quoted. Do not add another event or any identifier without JG's decision and an updated privacy text.
 - **Known limit**: on iPhone the sign-in link opens in Safari, which shares no storage with the app, so the app cannot be signed in there yet (a code typed in the app would solve it).
+
+## Lessons sent to the phone app (2027-01-02, JG: "une application correcte, à jour")
+- `tools/build.py` also writes `docs/assets/app/v1/` (lessons and Speak units, by `tools/app_content.py`) and `docs/assets/videos.json`. The phone app (PR #173, not published yet) fetches from there the lessons corrected since it was made. So a lesson corrected in `tools/data/`, built and merged also reaches the phones, without a new version of the app.
+- Nothing more to do when correcting a lesson. Never remove or rename `assets/app/v1/`: installed apps read it. A change of format goes to `v2/`, beside it.
