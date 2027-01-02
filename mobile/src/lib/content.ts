@@ -1,3 +1,4 @@
+import { corrected, onCorrection } from './updates';
 import { Lang, Level, LEVELS, PartId, State, useStore } from './store';
 
 export type Said = { en: string; say: string; clips: string[] };
@@ -23,9 +24,15 @@ type Loaders = Record<Lang, { index: () => Index; lessons: Record<string, () => 
 const load: Loaders = require('../content/load.js');
 export const roleplay: Record<Level, { surprises: string[]; returns: string[]; time: string[] }> = require('../content/roleplay.json');
 
-export const index = (lang: Lang) => load[lang].index();
-export const lesson = (lang: Lang, id: string): Lesson | undefined => load[lang].lessons[id]?.();
-export const topic = (lang: Lang, id: string) => load[lang].topics[id]?.();
+const lists: Partial<Record<Lang, Index>> = {};
+onCorrection(() => { delete lists.fr; delete lists.en; });
+/** Titles, goals and words of every lesson, with those of the corrected lessons. */
+export const index = (lang: Lang): Index => lists[lang] ??= (() => {
+  const own = load[lang].index();
+  return { ...own, lessons: own.lessons.map((x) => { const l = corrected<Lesson>(lang, x.id); return l ? { id: x.id, n: x.n, level: x.level, title: l.title, goal: l.goals[0], words: l.words.map((w) => w.w) } : x; }) };
+})();
+export const lesson = (lang: Lang, id: string): Lesson | undefined => load[lang].lessons[id] && (corrected<Lesson>(lang, id) ?? load[lang].lessons[id]());
+export const topic = (lang: Lang, id: string) => load[lang].topics[id] && (corrected<Partial<Record<Level, Talk>>>(lang, id) ?? load[lang].topics[id]());
 export function useIndex() { return index(useStore((s) => s.lang)); }
 
 export const PARTS: PartId[] = ['learn', 'traps', 'listen', 'words', 'practise', 'recap'];

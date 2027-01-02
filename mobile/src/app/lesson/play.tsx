@@ -97,7 +97,7 @@ function Player({ id, part }: { id: string; part: PartId }) {
           {!verdict || step.kind === 'tiles' ? <T look="strong" lang="en" color="ink">{step.answer}</T> : null}
           {why ? <T look="small" color="text">{why}</T> : null}
           <Button title={t('Continuer', 'Continue')} onPress={next} />
-          {!verdict && step.kind === 'text' && value.trim() && !now.again ? <Button kind="plain" title={t('La mienne est juste aussi', 'Mine is right too')} onPress={mineToo} /> : null}
+          {!verdict && (step.kind === 'text' || (step.kind === 'tiles' && !step.sound)) && value.trim() && !now.again ? <Button kind="plain" title={t('La mienne est juste aussi', 'Mine is right too')} onPress={mineToo} /> : null}
         </Animated.View>
       ) : (
         <View style={foot}>{asked && step.kind !== 'match' ? <Button title={t('Vérifier', 'Check')} disabled={!value.trim()} onPress={check} /> : <Button title={at + 1 >= queue.length ? t('Terminer', 'Finish') : t('Continuer', 'Continue')} disabled={step.kind === 'match' && !value} onPress={next} />}</View>

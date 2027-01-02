@@ -9,6 +9,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { sync } from '../lib/account';
 import { quietMode } from '../lib/audio';
 import { useStore } from '../lib/store';
+import { refreshContent } from '../lib/updates';
 import { useTheme } from '../lib/theme';
 import { refreshVideos } from '../lib/videos';
 
@@ -17,7 +18,7 @@ SplashScreen.preventAutoHideAsync();
 export default function Layout() {
   const c = useTheme(), ready = useStore((s) => s.ready);
   const [fonts, failed] = useFonts({ Inter_400Regular, Inter_600SemiBold, SourceSerif4_600SemiBold });
-  useEffect(() => { quietMode().catch(() => {}); sync(); refreshVideos(); }, []);
+  useEffect(() => { quietMode().catch(() => {}); sync(); refreshVideos(); refreshContent(); }, []);
   useEffect(() => { if (fonts || failed) SplashScreen.hideAsync(); }, [fonts, failed]);
   if (!fonts && !failed) return null;
   return (

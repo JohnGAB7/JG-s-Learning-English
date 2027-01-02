@@ -4,11 +4,13 @@
     python3 tools/app_content.py      # writes mobile/src/content/ (never committed, never edited by hand)
 
 One small file per lesson and per Speak topic, in French and in English, with the recorded clips of every sentence.
-The sounds of level A1 go inside the app; the others are downloaded from the site lesson by lesson.
+tools/build.py also calls publish(): the same content goes on the site (assets/app/), where the app fetches the lessons
+corrected since it was made. The sounds of level A1 go inside the app; the others are downloaded from the site lesson by lesson.
 """
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import re
 import shutil
@@ -95,23 +97,53 @@ def videos() -> dict:
 
 def put(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    path.write_text(dump(data), encoding="utf-8")
+
+
+def dump(data) -> str:
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+
+
+def mark(data) -> str:
+    """Short fingerprint: tells the app that a lesson has changed."""
+    return hashlib.sha256(dump(data).encode()).hexdigest()[:10]
+
+
+def everything(lang: str) -> tuple[list[dict], dict, dict]:
+    """(lessons in order, catalogue of Speak, topic id -> units)."""
+    lessons = [lesson(json.loads(p.read_text(encoding="utf-8"))) for p in sorted((ROOT / "data" / lang / "lessons").glob("*.json"), key=lambda p: int(p.stem[3:]))]
+    cat = speaking.build_catalogue(load_themes(lang), lang)
+    return lessons, cat, {t["id"]: {lv: unit(t, lv, u) for lv, u in t["levels"].items() if u["status"] == "published"} for t in cat["topics"]}
+
+
+def publish(out: Path) -> None:
+    """Content for the apps already installed: packs of ten lessons or topics, and list.json with the fingerprint of each one.
+    The folder v1 is the format: an app that reads v1 must always find it there. A change of format goes to v2, beside it."""
+    listing = {}
+    for lang in ("fr", "en"):
+        lessons, _, topics = everything(lang)
+        for kind, items in (("l", [(x["id"], x) for x in lessons]), ("t", sorted(topics.items()))):
+            for i in range(0, len(items), 10):
+                name = f"{lang}-{kind}{i // 10 + 1:02d}"
+                put(out / "v1" / f"{name}.json", dict(items[i:i + 10]))
+                listing[name] = {k: mark(v) for k, v in items[i:i + 10]}
+    put(out / "v1" / "list.json", listing)
 
 
 def main() -> int:
     shutil.rmtree(OUT, ignore_errors=True)
     OUT.mkdir(parents=True)
-    index, loaders = {}, []
+    index, loaders, marks = {}, [], {}
     for lang in ("fr", "en"):
         lessons = []
-        for path in sorted((ROOT / "data" / lang / "lessons").glob("*.json"), key=lambda p: int(p.stem[3:])):
-            one = lesson(json.loads(path.read_text(encoding="utf-8")))
+        whole, cat, units_of = everything(lang)
+        marks[lang] = {x["id"]: mark(x) for x in whole} | {k: mark(v) for k, v in units_of.items()}
+        for one in whole:
             put(OUT / lang / "lessons" / f"{one['id']}.json", one)
             lessons.append({k: one[k] for k in ("id", "n", "level", "title")} | {"goal": one["goals"][0], "words": [w["w"] for w in one["words"]]})
-        cat = speaking.build_catalogue(load_themes(lang), lang)
         topics = []
         for t in cat["topics"]:
-            units = {lv: unit(t, lv, u) for lv, u in t["levels"].items() if u["status"] == "published"}
+            units = units_of[t["id"]]
             put(OUT / lang / "topics" / f"{t['id']}.json", units)
             topics.append({"id": t["id"], "universe": t["category_id"], "title": t["title"], "about": t["description"], "levels": list(units)})
         index[lang] = {"lessons": lessons, "topics": topics, "universes": [{"id": c["id"], "title": c["title"], "about": c["description"]} for c in cat["categories"]]}
@@ -127,6 +159,7 @@ def main() -> int:
     for i in sorted(inside):
         shutil.copyfile(site_audio.CLIPS / f"{i}.mp3", sounds / f"s{i}.mp3")       # Android names must start with a letter
     (OUT / "sounds.js").write_text("// Made by tools/app_content.py: the sounds of level A1, inside the app.\nmodule.exports = {\n" + "".join(f"  '{i}': require('./sounds/s{i}.mp3'),\n" for i in sorted(inside)) + "};\n", encoding="utf-8")
+    put(OUT / "marks.json", marks)
     put(OUT / "videos.json", videos())
     logo = base64.b64encode((ROOT / "brand" / "logo-dark-96.png").read_bytes()).decode()
     (OUT / "logo.js").write_text(f"// Made by tools/app_content.py: the logo of the PDF sheets.\nmodule.exports = 'data:image/png;base64,{logo}';\n", encoding="utf-8")

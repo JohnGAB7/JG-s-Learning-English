@@ -20,6 +20,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import quote
 
+import app_content  # noqa: E402
 import site_audio  # noqa: E402
 from spoken import spoken  # noqa: E402
 import validate_lessons  # noqa: E402
@@ -1311,6 +1312,7 @@ def main():
     build_language("fr")
     build_language("en")
     build_legacy_redirects()
+    app_content.publish(DOCS / "assets" / "app")
     print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
     files = sum(1 for p in DOCS.rglob("*") if p.is_file())
     assert files < 19500, f"{files} files in docs/: Cloudflare Pages (free plan) refuses more than 20,000"
