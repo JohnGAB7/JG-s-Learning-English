@@ -1,5 +1,5 @@
 name: Mobile app (test build)
-# Runs by hand, or when this file changes on the preparation branch (a manual run needs the file on master).
+# Runs by hand, or when this file changes on the preparation branch (a manual run needs the file on master). Lessons as of 2 January 2027.
 # Builds an installable Android test file and opens the app on a virtual phone. Nothing is published.
 on:
   workflow_dispatch:
