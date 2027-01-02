@@ -26,7 +26,7 @@
 "titre": "Cause + noun: because of, due to, owing to, thanks to",
 "texte": [
 "Before a noun or pronoun, don't use “because” alone: use “because of”. “Due to” and “owing to” have the same meaning in a more formal register (announcements, reports).",
-"“Thanks to” introduces a positive cause. Don't use it for a negative cause, except ironically.",
+"“Thanks to” introduces a positive cause. For a negative cause, prefer “because of”: “thanks to” often sounds ironic there.",
 "In careful English, “due to” traditionally follows the verb be: “The delay was due to the storm”. Today, “Due to the storm, the flight was delayed” is very common and accepted."
 ],
 "tableau": {
@@ -101,14 +101,16 @@
 "“owing” is /ˈəʊɪŋ/, like “go” + “ing”."
 ],
 "erreurs": [
-["The flight was cancelled because the storm.", "The flight was cancelled because of the storm.", "Before a noun: because of."],
-["Because of it was late, we left.", "Because it was late, we left.", "Before a clause: because alone."],
-["Thanks to the traffic, I was late.", "Because of the traffic, I was late.", "thanks to = positive cause."],
-["I was tired, therefore I went to bed.", "I was tired, so I went to bed. / I was tired. Therefore, I went to bed.", "therefore starts a new sentence (or follows a semicolon); in speech: so."],
-["It's why I called you.", "That's why I called you.", "The fixed phrase is that's why."],
-["I didn't go so I was ill.", "I didn't go because I was ill.", "Reversed logic: the cause follows because."],
-["As a result the strike, the shops closed.", "As a result of the strike, the shops closed.", "Before a noun: as a result of."]
-],
+  ["The flight was cancelled because the storm.", "The flight was cancelled because of the storm.", "Before a noun: because of."],
+  ["Because of it was late, we left.", "Because it was late, we left.", "Before a clause: because alone."],
+  ["It's why I called you.", "That's why I called you.", "The fixed phrase is that's why."],
+  ["I didn't go so I was ill.", "I didn't go because I was ill.", "Reversed logic: the cause follows because."],
+  ["As a result the strike, the shops closed.", "As a result of the strike, the shops closed.", "Before a noun: as a result of."]
+ ],
+ "nuances": [
+  ["Thanks to the traffic, I was late.", "Because of the traffic, I was late.", "Thanks to usually introduces a positive cause; with a negative one, the sentence sounds ironic."],
+  ["I was tired, therefore I went to bed.", "I was tired, so I went to bed. / I was tired. Therefore, I went to bed.", "In careful writing, therefore starts a new sentence or follows a semicolon; in speech, so is more natural."]
+ ],
 "dialogue": {
 "contexte": "A phone meeting between Paul, a logistics manager in Antwerp, and his client Mrs Eyenga in Douala.",
 "lignes": [
@@ -173,7 +175,7 @@
 "consigne": "Each sentence has one mistake. Write it correctly.",
 "items": [
 ["I stayed home because the rain.", "I stayed home because of the rain."],
-["Thanks to the bad weather, we cancelled the picnic.", "Because of the bad weather, we cancelled the picnic."],
+["Because the bad weather, we cancelled the picnic.", "Because of the bad weather, we cancelled the picnic."],
 ["It's why I'm learning English.", "That's why I'm learning English."],
 ["Because of he was ill, he didn't come.", "Because he was ill, he didn't come."]
 ]

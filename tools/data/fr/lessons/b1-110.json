@@ -75,7 +75,7 @@
    "titre": "By, by the time, until : attention",
    "texte": [
     "By = au plus tard à, d'ici : l'action sera faite à ce moment-là ou avant. « I'll have finished by five » (à cinq heures au plus tard, ce sera fait).",
-    "Until (jusqu'à) indique une action qui dure jusqu'à un moment ; il va avec un futur simple ou continu, pas avec le futur antérieur : « I'll be working until five » (je travaillerai jusqu'à cinq heures).",
+    "Until (jusqu'à) indique une action qui dure jusqu'à un moment ; il va avec un futur simple ou continu, pas avec le futur antérieur à l'affirmative : « I'll be working until five » (je travaillerai jusqu'à cinq heures). À la négative, c'est possible : « I won't have finished until six » (je n'aurai pas fini avant six heures).",
     "By the time + présent simple (pas will) : « By the time you read this email, I'll have left the company. » Le français met un futur (« quand tu liras »), l'anglais un présent."
    ],
    "tableau": {
@@ -157,36 +157,15 @@
   "Les participes réguliers en -ed se prononcent /t/, /d/ ou /ɪd/ : finished /ˈfɪnɪʃt/, moved /muːvd/, started /ˈstɑːtɪd/."
  ],
  "erreurs": [
-  [
-   "By Friday I will finish the report.",
-   "By Friday I will have finished the report.",
-   "Action terminée avant un moment futur : will have + participe."
-  ],
-  [
-   "I'll have finished until six.",
-   "I'll have finished by six.",
-   "Futur antérieur + by (au plus tard), pas until."
-  ],
-  [
-   "By the time you will arrive, we'll have eaten.",
-   "By the time you arrive, we'll have eaten.",
-   "Après by the time : présent simple."
-  ],
-  [
-   "Next year I will work here for ten years.",
-   "Next year I will have worked here for ten years.",
-   "Bilan d'une durée jusqu'à un moment futur : futur antérieur."
-  ],
-  [
-   "She will have finish by noon.",
-   "She will have finished by noon.",
-   "Après have, le participe passé."
-  ],
-  [
-   "Will you have finished by Monday? – Yes, I will have finished.",
-   "Will you have finished by Monday? – Yes, I will.",
-   "Réponse courte : Yes, I will (sans have)."
-  ]
+  ["I'll have finished until six.", "I'll have finished by six.", "Futur antérieur + by (au plus tard), pas until."],
+  ["By the time you will arrive, we'll have eaten.", "By the time you arrive, we'll have eaten.", "Après by the time : présent simple."],
+  ["Next year I will work here for ten years.", "Next year I will have worked here for ten years.", "Bilan d'une durée jusqu'à un moment futur : futur antérieur."],
+  ["She will have finish by noon.", "She will have finished by noon.", "Après have, le participe passé."],
+  ["By noon, she will has left.", "By noon, she will have left.", "Après will : have, à toutes les personnes (jamais has)."]
+ ],
+ "nuances": [
+  ["I'll finish the report by Friday.", "I'll have finished the report by Friday.", "Les deux sont corrects : I'll finish = je promets de le finir avant vendredi ; I'll have finished = vendredi, ce sera déjà fait."],
+  ["Will you have finished by Monday? – Yes, I will have finished.", "Will you have finished by Monday? – Yes, I will.", "La réponse longue est correcte, mais la réponse courte habituelle est Yes, I will."]
  ],
  "dialogue": {
   "contexte": "Bruxelles, dans une start-up. La cheffe de projet, Nathalie, fait le point avec son développeur, Brice, arrivé de Yaoundé l'an dernier, à trois semaines d'un lancement.",
@@ -356,7 +335,7 @@
    "consigne": "Chaque phrase contient une erreur. Corrige-la.",
    "items": [
     [
-     "By next week, I will finish this book.",
+     "By next week, I will have finish this book.",
      "By next week, I will have finished this book."
     ],
     [
@@ -409,7 +388,7 @@
  "a_retenir": [
   "Forme : will have + participe passé ; négation won't have + participe.",
   "Usage : une action sera terminée avant un moment du futur.",
-  "Avec by (au plus tard), by the time + présent, in + durée — jamais until.",
+  "Avec by (au plus tard), by the time + présent, in + durée ; pas until (sauf à la négative : I won't have finished until six).",
   "Bilan de durée : Next year I'll have worked here for ten years.",
   "Réponse courte : Yes, I will. / No, I won't."
  ],

@@ -205,36 +205,14 @@
   "read se prononce /riːd/ au présent, /red/ au passé : I read /red/ it yesterday."
  ],
  "erreurs": [
-  [
-   "I read an interesting new.",
-   "I read an interesting piece of news. / I read some interesting news.",
-   "News est indénombrable."
-  ],
-  [
-   "The news are bad.",
-   "The news is bad.",
-   "News prend un verbe au singulier."
-  ],
-  [
-   "According to me, the article is false.",
-   "In my opinion, the article is false.",
-   "According to + une autre source."
-  ],
-  [
-   "The journal says that prices are rising.",
-   "The newspaper says that prices are rising.",
-   "A journal = revue spécialisée ou journal intime."
-  ],
-  [
-   "I read it on the newspaper.",
-   "I read it in the newspaper.",
-   "In the newspaper, on the website."
-  ],
-  [
-   "The article speaks about a strike.",
-   "The article is about a strike.",
-   "Un article is about ; les personnes speak."
-  ]
+  ["I read an interesting new.", "I read an interesting piece of news. / I read some interesting news.", "News est indénombrable."],
+  ["The news are bad.", "The news is bad.", "News prend un verbe au singulier."],
+  ["According to me, the article is false.", "In my opinion, the article is false.", "According to + une autre source."],
+  ["The journal says that prices are rising.", "The newspaper says that prices are rising.", "A journal = revue spécialisée ou journal intime."],
+  ["I read it on the newspaper.", "I read it in the newspaper.", "In the newspaper, on the website."]
+ ],
+ "nuances": [
+  ["The article speaks about a strike.", "The article is about a strike. / The article talks about a strike.", "Speak about / of avec un article est possible mais rare ; on dit surtout is about."]
  ],
  "dialogue": {
   "contexte": "À la bibliothèque de Lille, Oumar et Jeanne lisent un journal en ligne pour leur cours.",
@@ -439,7 +417,7 @@
      "I saw it in the newspaper."
     ],
     [
-     "This article speaks of a new hospital.",
+     "This article is on about a new hospital.",
      "This article is about a new hospital."
     ]
    ]

@@ -334,41 +334,15 @@
   "Même règle pour « set-up », « hand-over », « lay-offs » : nom accentué au début, verbe accentué sur la particule."
  ],
  "erreurs": [
-  [
-   "We need to advance the meeting.",
-   "We need to bring the meeting forward.",
-   "« Avancer une réunion » = bring forward."
-  ],
-  [
-   "I'll deal it with.",
-   "I'll deal with it.",
-   "deal with est inséparable."
-  ],
-  [
-   "I'll come back to you tomorrow.",
-   "I'll get back to you tomorrow.",
-   "« Revenir vers vous » (répondre) = get back to you."
-  ],
-  [
-   "The meeting was called out.",
-   "The meeting was called off.",
-   "Annuler = call off."
-  ],
-  [
-   "Can you set it the meeting up?",
-   "Can you set the meeting up? / Can you set it up?",
-   "Un seul complément : le nom ou le pronom."
-  ],
-  [
-   "She postulated for the job.",
-   "She applied for the job.",
-   "« Postuler » = apply for (postulate = poser comme hypothèse)."
-  ],
-  [
-   "We hand on our reports every Friday.",
-   "We hand in our reports every Friday.",
-   "Rendre un document = hand in."
-  ]
+  ["I'll deal it with.", "I'll deal with it.", "deal with est inséparable."],
+  ["The meeting was called out.", "The meeting was called off.", "Annuler = call off."],
+  ["Can you set it the meeting up?", "Can you set the meeting up? / Can you set it up?", "Un seul complément : le nom ou le pronom."],
+  ["She postulated for the job.", "She applied for the job.", "« Postuler » = apply for (postulate = poser comme hypothèse)."],
+  ["We hand on our reports every Friday.", "We hand in our reports every Friday.", "Rendre un document = hand in."]
+ ],
+ "nuances": [
+  ["We need to advance the meeting.", "We need to bring the meeting forward.", "Advance a meeting / a date existe, mais c'est formel et rare ; au travail, on dit bring forward (GB) ou move up (US)."],
+  ["I'll come back to you tomorrow.", "I'll get back to you tomorrow.", "« Revenir vers vous » (répondre) = get back to you, le plus courant ; come back to you s'entend aussi au travail."]
  ],
  "dialogue": {
   "contexte": "Réunion d'équipe en visioconférence entre Montréal et Douala. Sandra, responsable de projet, fait le point avec Eric et Nadine.",
@@ -560,11 +534,11 @@
    "consigne": "Chaque phrase contient une erreur. Réécris-la correctement.",
    "items": [
     [
-     "We must advance the meeting to 10 a.m.",
-     "We must bring the meeting forward to 10 a.m."
+     "We must bring forward it to 10 a.m.",
+     "We must bring it forward to 10 a.m."
     ],
     [
-     "I'll come back to you with an answer.",
+     "I'll get back you with an answer.",
      "I'll get back to you with an answer."
     ],
     [

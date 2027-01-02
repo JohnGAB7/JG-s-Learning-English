@@ -208,41 +208,15 @@
   "Le 'd contracté de would et de had est fréquent au discours indirect : « He said he'd call » (= would), « He said he'd left » (= had). Le mot suivant permet de choisir."
  ],
  "erreurs": [
-  [
-   "She said me that she was tired.",
-   "She told me that she was tired. / She said that she was tired.",
-   "Say n'est jamais suivi directement de la personne : tell me ou say (to me)."
-  ],
-  [
-   "He told that he was busy.",
-   "He told me that he was busy. / He said that he was busy.",
-   "Tell doit être suivi de la personne."
-  ],
-  [
-   "She said she will call me.",
-   "She said she would call me.",
-   "Après said : will → would."
-  ],
-  [
-   "He said he has finished.",
-   "He said he had finished.",
-   "Après said : present perfect → past perfect."
-  ],
-  [
-   "She said that she can't come tomorrow (rapporté la semaine suivante).",
-   "She said that she couldn't come the next day.",
-   "Can → could et tomorrow → the next day."
-  ],
-  [
-   "He said: he was hungry.",
-   "He said (that) he was hungry.",
-   "Pas de deux-points ni de guillemets au discours indirect."
-  ],
-  [
-   "My teacher told to us that the test was easy.",
-   "My teacher told us that the test was easy.",
-   "Tell + personne, sans to."
-  ]
+  ["She said me that she was tired.", "She told me that she was tired. / She said that she was tired.", "Say n'est jamais suivi directement de la personne : tell me ou say (to me)."],
+  ["He told that he was busy.", "He told me that he was busy. / He said that he was busy.", "Tell doit être suivi de la personne."],
+  ["She said that she can't come tomorrow (rapporté la semaine suivante).", "She said that she couldn't come the next day.", "Can → could et tomorrow → the next day."],
+  ["He said: he was hungry.", "He said (that) he was hungry.", "Pas de deux-points ni de guillemets au discours indirect."],
+  ["My teacher told to us that the test was easy.", "My teacher told us that the test was easy.", "Tell + personne, sans to."]
+ ],
+ "nuances": [
+  ["She said she will call me.", "She said she would call me.", "Après said : will → would en général. She said she will call me est possible si l'appel est encore à venir."],
+  ["He said he has finished.", "He said he had finished.", "Après said : has → had en général. He said he has finished est possible si c'est tout récent et toujours vrai."]
  ],
  "dialogue": {
   "contexte": "Un bureau à Lausanne, le lundi matin. Nadia raconte à sa collègue Claire l'appel qu'elle a reçu d'un client canadien vendredi.",
@@ -424,8 +398,8 @@
      "She told me that she would come. / She said that she would come."
     ],
     [
-     "They said they will help us.",
-     "They said they would help us."
+     "They told they would help us.",
+     "They told us they would help us. / They said they would help us."
     ],
     [
      "He told to me that he had finished.",
@@ -468,7 +442,7 @@
  ],
  "a_retenir": [
   "tell + personne (told me) ; say sans personne (said that) ou say to + personne.",
-  "Après un verbe introducteur au passé : les temps reculent (is → was, will → would, has done → had done, can → could).",
+  "Après un verbe introducteur au passé : les temps reculent en général (is → was, will → would, has done → had done, can → could).",
   "Pronoms, possessifs et repères changent selon qui rapporte (tomorrow → the next day, here → there).",
   "Verbe introducteur au présent (says) : pas de recul.",
   "Information toujours vraie : recul facultatif."
