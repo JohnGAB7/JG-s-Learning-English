@@ -214,36 +214,15 @@
   "we'd /wiːd/ and we'll /wiːl/: keep them clearly different, because they do not promise the same thing."
  ],
  "erreurs": [
-  [
-   "If you would lower the price, we would sign.",
-   "If you lowered the price, we would sign.",
-   "No would after if in an ordinary condition."
-  ],
-  [
-   "Provided than you pay now…",
-   "Provided that you pay now…",
-   "Provided THAT."
-  ],
-  [
-   "We can't go under of €900.",
-   "We can't go below €900.",
-   "Go below + amount."
-  ],
-  [
-   "I'm agree with this price.",
-   "I agree to this price.",
-   "Agree TO a proposal; agree WITH a person."
-  ],
-  [
-   "We'll accept unless you don't pay in advance.",
-   "We'll accept as long as you pay in advance. / We won't accept unless you pay in advance.",
-   "Unless = if not: no double negative."
-  ],
-  [
-   "Let's cut the pear in two.",
-   "Let's meet halfway. / Let's split the difference.",
-   "A French image; English says meet halfway."
-  ]
+  ["Provided than you pay now…", "Provided that you pay now…", "Provided THAT."],
+  ["We can't go under of €900.", "We can't go below €900.", "Go below + amount."],
+  ["I'm agree with this price.", "I agree to this price.", "Agree TO a proposal; agree WITH a person."],
+  ["Let's cut the pear in two.", "Let's meet halfway. / Let's split the difference.", "A French image; English says meet halfway."],
+  ["Our offer depends of the quantity.", "Our offer depends on the quantity.", "Depend ON."]
+ ],
+ "nuances": [
+  ["If you would lower the price, we would sign.", "If you lowered the price, we would sign.", "If + past simple is the standard form. If you would… is used for a polite request (“if you were willing to…”) and often in spoken American English."],
+  ["We'll accept unless you don't pay in advance.", "We'll accept as long as you pay in advance.", "The first has the same meaning, but unless + a negative is hard to follow: prefer as long as or if."]
  ],
  "dialogue": {
   "contexte": "In Laval, Prosper wants to rent premises from Mrs Keating for his bicycle repair workshop.",
@@ -432,8 +411,8 @@
    "consigne": "Each sentence has one mistake.",
    "items": [
     [
-     "If you would pay cash, I would lower the price.",
-     "If you paid cash, I would lower the price."
+     "If you pay cash, I would lowered the price.",
+     "If you pay cash, I will lower the price. / If you pay cash, I'll lower the price. / If you paid cash, I would lower the price."
     ],
     [
      "I'm agree to your conditions.",
