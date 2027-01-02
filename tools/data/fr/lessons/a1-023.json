@@ -100,15 +100,17 @@
  "« niece » /niːs/ rime avec « piece » ; « nephew » /ˈnefjuː/ a l’accent sur la première syllabe."
 ],
 "erreurs": [
- ["I have three childs.", "I have three children.", "Pluriel irrégulier : child → children."],
- ["My parents are all at the wedding: my uncles, my cousins…", "My relatives are all at the wedding.", "« Parents » = père et mère seulement ; la famille au sens large = relatives."],
- ["She is my cousine.", "She's my cousin.", "« Cousin » est le même mot au masculin et au féminin."],
- ["the brother of my mother", "my mother's brother / my uncle", "Pour un lien de famille, on utilise le génitif ’s."],
- ["I am only child.", "I'm an only child.", "Il faut l’article « an »."],
- ["He's my niece.", "He's my nephew.", "Neveu = nephew ; nièce = niece."],
- ["How many brothers do you have got?", "How many brothers have you got? / How many brothers do you have?", "On ne mélange pas « do » et « have got »."],
- ["my grandparents's house", "my grandparents' house", "Après un pluriel en -s, on ajoute seulement l’apostrophe."]
-],
+  ["I have three childs.", "I have three children.", "Pluriel irrégulier : child → children."],
+  ["My parents are all at the wedding: my uncles, my cousins…", "My relatives are all at the wedding.", "« Parents » = père et mère seulement ; la famille au sens large = relatives."],
+  ["She is my cousine.", "She's my cousin.", "« Cousin » est le même mot au masculin et au féminin."],
+  ["I am only child.", "I'm an only child.", "Il faut l’article « an »."],
+  ["He's my niece.", "He's my nephew.", "Neveu = nephew ; nièce = niece."],
+  ["How many brothers do you have got?", "How many brothers have you got? / How many brothers do you have?", "On ne mélange pas « do » et « have got »."],
+  ["my grandparents's house", "my grandparents' house", "Après un pluriel en -s, on ajoute seulement l’apostrophe."]
+ ],
+ "nuances": [
+  ["the brother of my mother", "my mother's brother / my uncle", "Grammaticalement possible, mais peu naturel : pour un lien de famille, on utilise presque toujours le génitif ’s."]
+ ],
 "dialogue": {
  "contexte": "À Bruxelles, Inès montre des photos de famille à son collègue Kofi.",
  "lignes": [
@@ -173,7 +175,7 @@
   "consigne": "Traduis en anglais.",
   "items": [
    ["J’ai trois enfants.", "I've got three children. / I have three children."],
-   ["Nous avons de la famille à Douala.", "We have relatives in Douala."],
+   ["Nous avons de la famille à Douala.", "We have relatives in Douala. / We have family in Douala."],
    ["Je suis enfant unique.", "I'm an only child."],
    ["Ma belle-mère (la mère de mon mari) est très gentille.", "My mother-in-law is very kind."],
    ["Tu as des frères et sœurs ?", "Have you got any brothers or sisters? / Do you have any brothers or sisters?"]
