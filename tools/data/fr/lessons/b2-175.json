@@ -239,36 +239,16 @@
   "close friend /kləʊs/ : l'adjectif a un s sourd, le verbe to close un /z/."
  ],
  "erreurs": [
-  [
-   "There was a strong rain last night.",
-   "There was heavy rain last night.",
-   "Heavy rain, sans article en général."
-  ],
-  [
-   "I have a big experience in sales.",
-   "I have a lot of experience in sales. / I have extensive experience in sales.",
-   "Experience est indénombrable ici."
-  ],
-  [
-   "He's a big smoker.",
-   "He's a heavy smoker.",
-   "Collocation : heavy smoker."
-  ],
-  [
-   "The museum has a large choice of books.",
-   "The museum has a wide choice of books.",
-   "Wide choice, wide range."
-  ],
-  [
-   "We need a good sense to solve this. (= le bon sens)",
-   "We need common sense to solve this.",
-   "Le bon sens : common sense."
-  ],
-  [
-   "She drove at a big speed.",
-   "She drove at high speed.",
-   "High speed."
-  ]
+  ["I have a big experience in sales.", "I have a lot of experience in sales. / I have extensive experience in sales.", "Experience est indénombrable ici."],
+  ["We need a good sense to solve this. (= le bon sens)", "We need common sense to solve this.", "Le bon sens : common sense (ou good sense, sans article)."],
+  ["She drove at a big speed.", "She drove at high speed.", "High speed."],
+  ["The traffic is very strong today.", "The traffic is very heavy today.", "Traffic va avec heavy."],
+  ["She's a near friend of mine.", "She's a close friend of mine.", "Un ami proche : a close friend."]
+ ],
+ "nuances": [
+  ["There was strong rain last night.", "There was heavy rain last night.", "Heavy rain est l'expression habituelle ; strong rain se comprend, mais reste rare."],
+  ["He's a big smoker.", "He's a heavy smoker.", "Les deux se disent ; heavy smoker est l'expression la plus courante, surtout à l'écrit."],
+  ["The museum has a large choice of books.", "The museum has a wide choice of books.", "Les deux sont corrects ; wide choice et wide range sont très courants."]
  ],
  "dialogue": {
   "contexte": "À la radio locale de Moncton, Julien prépare la météo et les infos avec Fiona.",
@@ -403,7 +383,7 @@
    "consigne": "Choisis l'adjectif naturel.",
    "items": [
     [
-     "The film was a (big / great) success.",
+     "The film was a (strong / great) success.",
      "great"
     ],
     [
@@ -463,8 +443,8 @@
      "He is a heavy smoker."
     ],
     [
-     "We had strong rain all night.",
-     "We had heavy rain all night."
+     "The traffic was strong this morning.",
+     "The traffic was heavy this morning."
     ],
     [
      "The train travels at a big speed.",
