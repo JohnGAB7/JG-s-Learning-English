@@ -20,6 +20,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import quote
 
+import app_content  # noqa: E402
 import site_audio  # noqa: E402
 from spoken import spoken  # noqa: E402
 import validate_lessons  # noqa: E402
@@ -458,6 +459,8 @@ def build_home():
 <div class="grid-ws">{workshops("")}</div></div></section>
 <section class="section-tight"><div class="container"><div class="quote-panel"><div><span class="eyebrow">{e(SITE)}</span><h2>{t("One lesson at a time.", "Une leçon à la fois.")}</h2><p>{t("You don't need to know everything to start. One lesson, a little regularity and the wish to speak are enough.", "Pas besoin de tout savoir pour commencer. Une leçon, un peu de régularité et l’envie de parler suffisent.")}</p></div><a class="button button-primary" href="about/">{t("About the project", "À propos du projet")} →</a></div></div></section>{newsletter()}"""
     write("index.html", page(f"{SITE} — {t('Learn English. Speak your life.', 'Apprends l’anglais. Parle de ta vie.')}", body, 0, ""))
+    if LANG == "fr":      # read by the phone app to learn about new videos
+        write("assets/videos.json", json.dumps({k: [v["id"], v.get("from", "")] for k, v in VIDEOS.items()}, separators=(",", ":")))
     write("search-index.json", json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
 
 
@@ -1283,6 +1286,7 @@ def main():
     build_language("fr")
     build_language("en")
     build_legacy_redirects()
+    app_content.publish(DOCS / "assets" / "app")
     print(f"OK: recorded voice wired on {site_audio.wire(DOCS)} button(s)")
     files = sum(1 for p in DOCS.rglob("*") if p.is_file())
     assert files < 19500, f"{files} files in docs/: Cloudflare Pages (free plan) refuses more than 20,000"
