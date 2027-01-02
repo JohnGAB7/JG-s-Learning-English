@@ -1,0 +1,910 @@
+{
+ "id": "a1-006",
+ "niveau": "A1",
+ "numero": 6,
+ "titre": "The present simple",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 510.0,
+ "personnages_secondaires": {
+  "Journalist": "voisine-tresses-pied",
+  "Mrs Ngo": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "A journalist from a radio station in Yaoundé interviews a baker about her working day.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "She work in Paris.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: The present simple.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: She works in Paris.",
+     "pose": "pouce",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "The present simple",
+    "niveau": "A1",
+    "numero": 6
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In the present simple, the verb keeps its base form (the dictionary form, without “to”) with every subject except one: with he, she, it (and any singular subject like “my sister” or “the shop”), add -s.",
+     "pose": "presente",
+     "duree": 15.4
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I or you or we or they plus verb, he or she or it plus verb-s, don't or doesn't plus verb, Do or Does plus subject plus verb?",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "Look at the board. I / you / we / they + verb · he / she / it + verb-s · don't / doesn't + verb · Do / Does + subject + verb?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I / you / we / they + verb · he / she / it + verb-s · don't / doesn't + verb · Do / Does + subject + verb?",
+    "titre": "Positive sentences: remember the -s",
+    "aide_fr": "La forme affirmative : attention au -s"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I have. You have. It has. We have. They have.",
+     "pose": "montre",
+     "duree": 4.3,
+     "ecrit": "I have. you have. it has. we have. they have."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Subject",
+     "work",
+     "live",
+     "have"
+    ],
+    "lignes": [
+     [
+      "I",
+      "I work",
+      "I live",
+      "I have"
+     ],
+     [
+      "you",
+      "you work",
+      "you live",
+      "you have"
+     ],
+     [
+      "he / she / it",
+      "she works",
+      "he lives",
+      "it has"
+     ],
+     [
+      "we",
+      "we work",
+      "we live",
+      "we have"
+     ],
+     [
+      "they",
+      "they work",
+      "they live",
+      "they have"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Most verbs just add -s. But some endings change the spelling, like plural nouns (lesson 12).",
+     "pose": "explique",
+     "duree": 6.9
+    },
+    {
+     "qui": "john",
+     "dit": "“Says” sounds like ⟦sez⟧ and “does” like ⟦dʌz⟧: the vowel changes when you speak.",
+     "pose": "reflechi",
+     "duree": 6.0,
+     "ecrit": "“says” sounds like /sez/ and “does” like /dʌz/: the vowel changes when you speak."
+    }
+   ],
+   "ecran": {
+    "titre": "Spelling for he / she / it",
+    "tableau": {
+     "entetes": [
+      "Verb ending",
+      "Rule",
+      "Examples"
+     ],
+     "lignes": [
+      [
+       "most verbs",
+       "+ s",
+       "work → works, read → reads, play → plays"
+      ],
+      [
+       "-s, -ss, -sh, -ch, -x, -z",
+       "+ es",
+       "miss → misses, wash → washes, watch → watches, fix → fixes"
+      ],
+      [
+       "-o",
+       "+ es",
+       "go → goes, do → does"
+      ],
+      [
+       "consonant + y",
+       "y → ies",
+       "study → studies, try → tries, carry → carries"
+      ],
+      [
+       "vowel + y",
+       "+ s",
+       "play → plays, buy → buys, say → says"
+      ],
+      [
+       "have",
+       "irregular",
+       "have → has"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "“To be” and “have got” don't need help, but a normal verb needs an auxiliary in negatives and questions: do (or does with he or she or it). The main verb goes back to its base form, without -s: “does” already shows he or she or it.",
+     "pose": "explique",
+     "duree": 20.1,
+     "ecrit": "“To be” and “have got” don't need help, but a normal verb needs an auxiliary in negatives and questions: do (or does with he / she / it). The main verb goes back to its base form, without -s: “does” already shows he / she / it."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: subject plus don't or doesn't plus base verb. Question: Do or Does plus subject plus base verb? Short answer: Yes, I do. Or No, she doesn't. (Don't repeat the main verb.)",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "Negative: subject + don't / doesn't + base verb. Question: Do / Does + subject + base verb? Short answer: Yes, I do. / No, she doesn't. (Don't repeat the main verb.)"
+    },
+    {
+     "qui": "john",
+     "dit": "“Do” can be an auxiliary and a main verb in the same sentence: What do you do? ( means What is your job?), She doesn't do her homework.",
+     "pose": "reflechi",
+     "duree": 11.6,
+     "ecrit": "“Do” can be an auxiliary and a main verb in the same sentence: What do you do? (= What is your job?), She doesn't do her homework."
+    }
+   ],
+   "ecran": {
+    "titre": "Negatives and questions with do / does",
+    "tableau": {
+     "entetes": [
+      "",
+      "I / you / we / they",
+      "he / she / it"
+     ],
+     "lignes": [
+      [
+       "Negative",
+       "I don't (do not) eat meat.",
+       "She doesn't (does not) eat meat."
+      ],
+      [
+       "Question",
+       "Do you eat meat?",
+       "Does she eat meat?"
+      ],
+      [
+       "Short answer (yes)",
+       "Yes, I do.",
+       "Yes, she does."
+      ],
+      [
+       "Short answer (no)",
+       "No, I don't.",
+       "No, she doesn't."
+      ],
+      [
+       "Wh- question",
+       "Where do you work?",
+       "What does he do?"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "1. Habits and routines, often with a time or frequency word: every day, every week, on Mondays, at the weekend, always, usually, often, sometimes, never (adverbs of frequency: lesson 7).",
+     "pose": "explique",
+     "duree": 12.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "2. Facts and general truths: things that are always true.",
+     "pose": "explique",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "titre": "When to use the present simple",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Some languages use one present tense for “I work” (habit) and “I am working” (now). English has two: the present simple for habits and permanent things (I work in Brussels), and the present continuous for what is happening now (I'm working now, lesson 8). Saying “I work” about this moment is a common mistake.",
+     "pose": "explique",
+     "duree": 23.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Also, English doesn't use the present simple for a period that started in the past and continues now: don't say “I live here since three years”. You will learn the right form at A2 or B1. For now, just remember: “since” and “for” plus a period don't go with the present simple.",
+     "pose": "explique",
+     "duree": 22.3,
+     "ecrit": "Also, English doesn't use the present simple for a period that started in the past and continues now: don't say “I live here since three years”. You will learn the right form at A2 / B1. For now, just remember: “since” and “for” + a period don't go with the present simple."
+    }
+   ],
+   "ecran": {
+    "titre": "Present simple or not?",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I work in a bank.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "I, so base form.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "I → base form."
+    }
+   ],
+   "ecran": {
+    "phrase": "I work in a bank.",
+    "note": "I → base form."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My sister lives in Québec.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Singular subject, so -s.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Singular subject → -s."
+    }
+   ],
+   "ecran": {
+    "phrase": "My sister lives in Québec.",
+    "note": "Singular subject → -s."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The shop opens at nine.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "“The shop” means it, so -s.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "“The shop” = it → -s."
+    }
+   ],
+   "ecran": {
+    "phrase": "The shop opens at nine.",
+    "note": "“The shop” = it → -s."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "The final -s sounds like an s sound after p, t, k, f sounds: works, stops, laughs.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "The final -s sounds like /s/ after p, t, k, f sounds: works /wɜːks/, stops, laughs."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "The final -s sounds like /s/ after p, t, k, f sounds: works /wɜːks/, stops, laughs."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It sounds like a z sound after a vowel or a voiced sound: lives, plays, reads.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "It sounds like /z/ after a vowel or a voiced sound: lives /lɪvz/, plays /pleɪz/, reads /riːdz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "It sounds like /z/ after a vowel or a voiced sound: lives /lɪvz/, plays /pleɪz/, reads /riːdz/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "It sounds like an extra syllable, iz (one extra syllable) after s, z, sh, ch, j, x sounds: watches, misses, washes, changes.",
+     "pose": "ecoute",
+     "duree": 8.6,
+     "ecrit": "It sounds like /ɪz/ (one extra syllable) after s, z, sh, ch, j, x sounds: watches /ˈwɒtʃɪz/, misses, washes, changes."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 3
+    }
+   ],
+   "ecran": {
+    "conseil": "It sounds like /ɪz/ (one extra syllable) after s, z, sh, ch, j, x sounds: watches /ˈwɒtʃɪz/, misses, washes, changes."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Work. My father works in a hospital.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "work. My father works in a hospital."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Work means do a job.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "work means do a job."
+    }
+   ],
+   "ecran": {
+    "mot": "work",
+    "exemple": "My father works in a hospital.",
+    "sens": "do a job"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Start. Classes start at eight.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "start. Classes start at eight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Start means begin.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "start means begin."
+    }
+   ],
+   "ecran": {
+    "mot": "start",
+    "exemple": "Classes start at eight.",
+    "sens": "begin"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Finish. I finish work at five.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "finish. I finish work at five."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Finish means come to the end of something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "finish means come to the end of something."
+    }
+   ],
+   "ecran": {
+    "mot": "finish",
+    "exemple": "I finish work at five.",
+    "sens": "come to the end of something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Get up. She gets up at six.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "get up. She gets up at six."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Get up means leave your bed in the morning.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "get up means leave your bed in the morning."
+    }
+   ],
+   "ecran": {
+    "mot": "get up",
+    "exemple": "She gets up at six.",
+    "sens": "leave your bed in the morning"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Speak. Do you speak Spanish?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "speak. Do you speak Spanish?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Speak means use a language; talk.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "speak means use a language; talk."
+    }
+   ],
+   "ecran": {
+    "mot": "speak",
+    "exemple": "Do you speak Spanish?",
+    "sens": "use a language; talk"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She work in Paris.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She works in Paris.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "He or she or it, so verb plus -s.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "He / she / it → verb + -s."
+    }
+   ],
+   "ecran": {
+    "faux": "She work in Paris.",
+    "juste": "She works in Paris.",
+    "pourquoi": "He / she / it → verb + -s.",
+    "aide_fr": "He / she / it → verbe + -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He doesn't works on Sunday.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He doesn't work on Sunday.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After doesn't, use the base verb, no -s.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "He doesn't works on Sunday.",
+    "juste": "He doesn't work on Sunday.",
+    "pourquoi": "After doesn't, use the base verb, no -s.",
+    "aide_fr": "Après doesn't, le verbe est à la base, sans -s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Does she likes tea?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Does she like tea?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "After does, use the base verb.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Does she likes tea?",
+    "juste": "Does she like tea?",
+    "pourquoi": "After does, use the base verb.",
+    "aide_fr": "Après does, le verbe est à la base."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "A journalist from a radio station in Yaoundé interviews a baker about her working day.",
+   "personnages": {
+    "Journalist": "voisine-tresses-pied",
+    "Mrs Ngo": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Journalist",
+     "dit": "Good morning, Mrs Ngo. What time do you start work?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Wh- question with do."
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "I start at four in the morning. I make the bread with my son.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "A daily routine."
+    },
+    {
+     "qui": "Journalist",
+     "dit": "Does your son work here every day?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Does + subject + base verb."
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "studies, comes: -s with he."
+    },
+    {
+     "qui": "Journalist",
+     "dit": "And when does the shop open?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A timetable question."
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "It opens at six and closes at seven in the evening.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "opens, closes: -s with it."
+    },
+    {
+     "qui": "Journalist",
+     "dit": "Do you like your job?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A question about likes."
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "Yes, I do! I love the smell of fresh bread, and my customers know me well.",
+     "pose": "neutre",
+     "duree": 6.9,
+     "note": "Short answer; state verbs love and know."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Journalist": "voisine-tresses-pied",
+    "Mrs Ngo": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Journalist",
+     "dit": "Good morning, Mrs Ngo. What time do you start work?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "I start at four in the morning. I make the bread with my son.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Journalist",
+     "dit": "Does your son work here every day?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mrs Ngo",
+     "dit": "No, he doesn't. He studies at university, so he only comes at the weekend.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the verb for he / she / it.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write the verb for he or she or it.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Your turn. Write the verb for he / she / it."
+    },
+    {
+     "qui": "john",
+     "dit": "Work",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "work",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “works”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "work",
+    "reponse": "works",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the verb for he / she / it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Watch",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "watch",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “watches”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "watch",
+    "reponse": "watches",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write the verb for he / she / it.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Study",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "study",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “studies”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "study",
+    "reponse": "studies",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "He or she or it plus verb-s (works, watches, studies, has, goes, does).",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "He / she / it + verb-s (works, watches, studies, has, goes, does)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Negative: don't or doesn't plus base verb. Question: Do or Does plus subject plus base verb? The -s moves to does.",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "Negative: don't / doesn't + base verb. Question: Do / Does + subject + base verb? The -s moves to does."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short answer: Yes, I do. Or No, she doesn't.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "Short answer: Yes, I do. / No, she doesn't."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Uses: habits, general truths, permanent situations, likes and states, timetables.",
+     "pose": "presente",
+     "duree": 4.3
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "He / she / it + verb-s (works, watches, studies, has, goes, does).",
+     "Negative: don't / doesn't + base verb. Question: Do / Does + subject + base verb? The -s moves to does.",
+     "Short answer: Yes, I do. / No, she doesn't.",
+     "Uses: habits, general truths, permanent situations, likes and states, timetables."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Your turn: write one sentence with today's rule in the comments. We read your comments.",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "The full exercises and a small homework are on the website. The link is in the description.",
+     "pose": "presente",
+     "duree": 7.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this helped you, like the video, share it and subscribe for the next lesson.",
+     "pose": "pouce",
+     "duree": 6.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-006/",
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  18,
+  21
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-006/"
+}
