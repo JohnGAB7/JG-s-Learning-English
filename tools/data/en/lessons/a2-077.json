@@ -96,15 +96,17 @@
  "To say an address: @ = “at”, . = “dot”, - = “hyphen” or “dash”, _ = “underscore”: anna.diallo@mail.com = “anna dot diallo at mail dot com”."
 ],
 "erreurs": [
- ["I write you to ask a question.", "I'm writing to ask a question.", "Fixed phrase in the present continuous, with no “you”."],
- ["Please find in attachment my CV.", "Please find attached my CV. / I've attached my CV.", "Use “attached”."],
- ["I wait for your answer.", "I look forward to hearing from you.", "The polite closing phrase."],
- ["I look forward to hear from you.", "I look forward to hearing from you.", "“Look forward to” + -ing."],
- ["Dear Madam Smith,", "Dear Ms Smith,", "With a name: Ms / Mrs / Mr + family name."],
- ["Cordially,", "Kind regards, / Best regards,", "“Cordially” is not a normal English sign-off."],
- ["Hello Mister,", "Dear Sir or Madam, / Hello Mr Brown,", "Don't use “Mister” alone; Mr + name."],
- ["Dear John. I hope you are fine.", "Dear John, I hope you're well.", "Comma after the greeting; “I hope you're well” is more natural."]
-],
+  ["I write you to ask a question.", "I'm writing to ask a question.", "Fixed phrase in the present continuous, with no “you”."],
+  ["Please find in attachment my CV.", "Please find attached my CV. / I've attached my CV.", "Use “attached”."],
+  ["I wait for your answer.", "I look forward to hearing from you.", "The polite closing phrase."],
+  ["I look forward to hear from you.", "I look forward to hearing from you.", "“Look forward to” + -ing."],
+  ["Dear Madam Smith,", "Dear Ms Smith,", "With a name: Ms / Mrs / Mr + family name."],
+  ["Hello Mister,", "Dear Sir or Madam, / Hello Mr Brown,", "Don't use “Mister” alone; Mr + name."]
+ ],
+ "nuances": [
+  ["Cordially,", "Kind regards, / Best regards,", "“Cordially” exists, mainly in American English, but it is old-fashioned and very formal; the usual ending is Kind regards."],
+  ["Dear John, I hope you are fine.", "Dear John, I hope you're well.", "“I hope you are fine” is correct; “I hope you're well” is the usual phrase. After the greeting: a comma (or a colon in a formal American letter), not a full stop."]
+ ],
 "dialogue": {
  "contexte": "In an office in Brussels, Ahmed helps his colleague Julie write an email in English to a hotel in Dublin.",
  "lignes": [
@@ -117,7 +119,7 @@
   ["Julie", "“Could you tell me if breakfast is included?”", "A polite question."],
   ["Ahmed", "Great. And finish with “I look forward to hearing from you. Kind regards.”", "Closing + sign-off."],
   ["Julie", "Not “Cordially”?", "A common mistake."],
-  ["Ahmed", "No, nobody says that! “Kind regards” is perfect.", "The natural sign-off."]
+  ["Ahmed", "It exists, but it's very rare. “Kind regards” is perfect.", "The natural sign-off."]
  ]
 },
 "mots": [
@@ -174,7 +176,7 @@
    ["Please find in attachment the document.", "Please find attached the document. / I've attached the document."],
    ["I look forward to hear from you.", "I look forward to hearing from you."],
    ["Thank you for your mail of yesterday.", "Thank you for your email yesterday. / Thank you for yesterday's email."],
-   ["Cordially, Claire Dupont", "Kind regards, Claire Dupont"]
+   ["Kinds regards, Claire Dupont", "Kind regards, Claire Dupont"]
   ]
  },
  {
@@ -190,7 +192,7 @@
  "Formal: Dear Mr / Ms + family name, or Dear Sir or Madam; Kind regards / Yours sincerely / Yours faithfully.",
  "Friendly: Hi + first name; See you soon / Love / Cheers.",
  "Key phrases: Could you…? · I've attached… · Please let me know if… · I look forward to hearing from you (+ -ing).",
- "Never: I write you, in attachment, Cordially, Dear Madam Smith."
+ "Avoid: I write you to…, in attachment, Dear Madam Smith. “Cordially”: rare and old-fashioned."
 ],
 "liens": [34, 57, 75, 78, 128],
 "refs": ["cam-using", "bc-capitals"]

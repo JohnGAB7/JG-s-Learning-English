@@ -99,15 +99,17 @@
  "“walk” /wɔːk/: the l is silent; don’t confuse it with “work” /wɜːk/."
 ],
 "erreurs": [
- ["I go to work with the bus.", "I go to work by bus.", "In general: by + transport, no article."],
- ["I came by foot.", "I came on foot. / I walked.", "Walking = on foot."],
- ["I came by my car.", "I came in my car. / I drove.", "With a possessive: in my car."],
- ["I went down the bus at the station.", "I got off the bus at the station.", "Leave a bus = get off."],
- ["I'm waiting the bus.", "I'm waiting for the bus.", "wait for."],
- ["It lasts one hour to go to Douala.", "It takes an hour to get to Douala.", "Journey time: It takes…"],
- ["I lost the train.", "I missed the train.", "Too late = miss."],
- ["I got off the taxi.", "I got out of the taxi.", "Car, taxi: get out of. Train, bus, plane: get off is the usual form."]
-],
+  ["I go to work with the bus.", "I go to work by bus.", "In general: by + transport, no article."],
+  ["I came by my car.", "I came in my car. / I drove.", "With a possessive: in my car."],
+  ["I went down the bus at the station.", "I got off the bus at the station.", "Leave a bus = get off."],
+  ["I'm waiting the bus.", "I'm waiting for the bus.", "wait for."],
+  ["It lasts one hour to go to Douala.", "It takes an hour to get to Douala.", "Journey time: It takes…"],
+  ["I lost the train.", "I missed the train.", "Too late = miss."],
+  ["I got off the taxi.", "I got out of the taxi.", "Car, taxi: get out of. Train, bus, plane: get off is the usual form."]
+ ],
+ "nuances": [
+  ["I came by foot.", "I came on foot. / I walked.", "“by foot” is heard, especially in the US; the usual form is on foot."]
+ ],
 "dialogue": {
  "contexte": "In Montreal, Bruno, a Belgian student who has just arrived, asks his neighbour Jasmine for information.",
  "lignes": [
@@ -141,8 +143,8 @@
   "consigne": "Complete with by, on or in.",
   "items": [
    ["I usually go to work ___ train.", "by"],
-   ["We came ___ foot.", "on"],
-   ["I met my neighbour ___ the bus this morning.", "on"],
+   ["We came ___ foot.", "on (by foot: less common)"],
+   ["I met my neighbour ___ the bus this morning.", "on (the usual form for a passenger)"],
    ["She came ___ her new car.", "in"],
    ["They travelled to Kinshasa ___ plane.", "by"],
    ["I left my umbrella ___ the taxi.", "in"]

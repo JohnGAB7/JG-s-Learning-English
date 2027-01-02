@@ -98,15 +98,17 @@
  "« queue » (file d’attente) se dit /kjuː/, comme la lettre Q."
 ],
 "erreurs": [
- ["I'd like to reserve a chamber.", "I'd like to book a room.", "« chamber » est vieilli ou spécialisé ; une chambre d’hôtel = a room. « book » est plus courant que « reserve »."],
- ["I have two luggages.", "I have two bags. / I have two pieces of luggage.", "« luggage » est indénombrable."],
- ["Is the breakfast comprised?", "Is breakfast included?", "Compris = included."],
- ["The shower doesn't function.", "The shower doesn't work. / The shower isn't working.", "Pour un appareil, on dit « work »."],
- ["Our flight has a delay of two hours.", "Our flight is delayed by two hours. / Our flight is two hours late.", "Tournure naturelle : be delayed."],
- ["I'd like a return-trip for Oxford.", "A return to Oxford, please.", "Aller-retour = a return (GB) / a round-trip (US) ; destination avec « to »."],
- ["Good travel!", "Have a good trip! / Have a safe journey!", "Bon voyage = Have a good trip!"],
- ["Can I change of room?", "Could I change rooms?", "Pas de « of » ; « rooms » au pluriel."]
-],
+  ["I'd like to reserve a chamber.", "I'd like to book a room.", "« chamber » est vieilli ou spécialisé ; une chambre d’hôtel = a room. « book » est plus courant que « reserve »."],
+  ["I have two luggages.", "I have two bags. / I have two pieces of luggage.", "« luggage » est indénombrable."],
+  ["Is the breakfast comprised?", "Is breakfast included?", "Compris = included."],
+  ["I'd like a return-trip for Oxford.", "A return to Oxford, please.", "Aller-retour = a return (GB) / a round-trip (US) ; destination avec « to »."],
+  ["Good travel!", "Have a good trip! / Have a safe journey!", "Bon voyage = Have a good trip!"],
+  ["Can I change of room?", "Could I change rooms?", "Pas de « of » ; « rooms » au pluriel."]
+ ],
+ "nuances": [
+  ["The shower doesn't function.", "The shower doesn't work. / The shower isn't working.", "« function » est correct mais technique ou soutenu ; dans la conversation, on dit work."],
+  ["Our flight has a delay of two hours.", "Our flight is delayed by two hours. / Our flight is two hours late.", "La première phrase est correcte ; la tournure la plus naturelle est be delayed."]
+ ],
 "dialogue": {
  "contexte": "Amina, de Yaoundé, arrive le soir dans un hôtel de Londres après un vol retardé.",
  "lignes": [
