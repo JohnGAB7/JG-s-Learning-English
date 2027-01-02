@@ -68,7 +68,7 @@
   "tableau": {
    "entetes": ["Pièce", "Meubles et équipements", "Français"],
    "lignes": [
-    ["living room", "a sofa · an armchair · a coffee table · a TV · a lamp · a carpet", "canapé · fauteuil · table basse · télé · lampe · tapis"],
+    ["living room", "a sofa · an armchair · a coffee table · a TV · a lamp · a carpet", "canapé · fauteuil · table basse · télé · lampe · tapis, moquette"],
     ["kitchen", "a fridge · a cooker (US stove) · a sink · a cupboard · a table", "réfrigérateur · cuisinière · évier · placard · table"],
     ["bedroom", "a bed · a wardrobe · a desk · a mirror · a chair", "lit · armoire · bureau · miroir · chaise"],
     ["bathroom", "a shower · a bath (US bathtub) · a washbasin · a towel", "douche · baignoire · lavabo · serviette"]
@@ -95,7 +95,7 @@
  {
   "titre": "« At home », « go home »",
   "texte": [
-   "« At home » = à la maison, chez soi : « I'm at home. » On ne dit pas « at the house » pour parler de chez soi.",
+   "« At home » = à la maison, chez soi : « I'm at home. » Pour parler de chez soi, on ne dit pas normalement « at the house ».",
    "Avec un verbe de mouvement, « home » s’utilise sans préposition : « go home », « come home », « get home » (rentrer, arriver chez soi). Jamais « go to home ».",
    "Pour aller chez quelqu’un : « at Paul's » / « to Paul's » (chez Paul), ou « at Paul's house / flat »."
   ],
@@ -116,7 +116,7 @@
 ],
 "erreurs": [
  ["I go to home.", "I go home.", "Pas de préposition entre un verbe de mouvement et « home »."],
- ["I'm at the house tonight.", "I'm at home tonight.", "Chez soi = at home."],
+ ["I'm at the house tonight. (chez moi)", "I'm at home tonight.", "Chez soi = at home."],
  ["There are many furnitures.", "There's a lot of furniture.", "« Furniture » est indénombrable."],
  ["My flat is at the first floor.", "My flat is on the first floor.", "Avec un étage : « on »."],
  ["I sleep in my chamber.", "I sleep in my bedroom.", "Une chambre à coucher = a bedroom."],
