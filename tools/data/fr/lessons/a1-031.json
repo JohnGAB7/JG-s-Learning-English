@@ -95,15 +95,17 @@
  "Dans une offre, l’intonation monte à la fin : « Would you like some TEA? ↗ »."
 ],
 "erreurs": [
- ["There is some milk?", "Is there any milk?", "Question : inversion et « any »."],
- ["I haven't got some money.", "I haven't got any money.", "Au négatif : « any »."],
- ["I'd like a water.", "I'd like some water. / I'd like a glass of water.", "« Water » est indénombrable."],
- ["I don't have no time.", "I don't have any time. / I have no time.", "Une seule négation en anglais."],
- ["I want some of bread.", "I want some bread.", "Pas de « of » directement devant le nom."],
- ["There are any apples.", "There are some apples. / There aren't any apples.", "« Any » ne s’utilise pas ainsi à l’affirmatif."],
- ["Can I have any water, please?", "Can I have some water, please?", "Pour une demande polie : « some »."],
- ["I've got a friends in Brussels.", "I've got some friends in Brussels.", "« A » seulement devant un singulier."]
-],
+  ["There is some milk?", "Is there any milk?", "Question : inversion et « any »."],
+  ["I haven't got some money.", "I haven't got any money.", "Au négatif : « any »."],
+  ["I don't have no time.", "I don't have any time. / I have no time.", "Une seule négation en anglais."],
+  ["I want some of bread.", "I want some bread.", "Pas de « of » directement devant le nom."],
+  ["There are any apples.", "There are some apples. / There aren't any apples.", "« Any » ne s’utilise pas ainsi à l’affirmatif."],
+  ["I've got a friends in Brussels.", "I've got some friends in Brussels.", "« A » seulement devant un singulier."]
+ ],
+ "nuances": [
+  ["I'd like a water, please.", "I'd like some water, please. / I'd like a glass of water, please.", "Au café, « a water » = un verre ou une bouteille d’eau : c’est courant à l’oral. Ailleurs, « water » est indénombrable."],
+  ["Would you like any coffee?", "Would you like some coffee?", "« Any » est possible, mais « some » est plus accueillant : on s’attend à un oui."]
+ ],
 "dialogue": {
  "contexte": "À Liège, Thomas et sa colocataire Aminata préparent des crêpes pour des amis.",
  "lignes": [

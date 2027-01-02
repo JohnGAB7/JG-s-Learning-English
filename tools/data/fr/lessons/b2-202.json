@@ -224,36 +224,15 @@
   "paraphrase /ˈpærəfreɪz/ : accent au début."
  ],
  "erreurs": [
-  [
-   "The text speaks about pollution.",
-   "The text is about pollution. / The text deals with pollution.",
-   "Un texte ne parle pas en anglais."
-  ],
-  [
-   "According to me, the author is right. (dans un résumé)",
-   "The author argues that cities should act.",
-   "Aucun avis personnel dans un résumé."
-  ],
-  [
-   "The author tells that…",
-   "The author says that… / The author states that…",
-   "Tell exige une personne."
-  ],
-  [
-   "I made a resume of the article.",
-   "I wrote a summary of the article.",
-   "Resume = reprendre ; résumé = CV (américain)."
-  ],
-  [
-   "In the text it is written that…",
-   "The article states that…",
-   "Tournure lourde."
-  ],
-  [
-   "The author argues that taxes too high.",
-   "The author argues that taxes are too high.",
-   "Il faut un verbe après that."
-  ]
+  ["According to me, the author is right. (dans un résumé)", "The author argues that cities should act.", "Aucun avis personnel dans un résumé."],
+  ["The author tells that…", "The author says that… / The author states that…", "Tell exige une personne."],
+  ["I made a resume of the article.", "I wrote a summary of the article.", "Resume = reprendre ; résumé = CV (américain)."],
+  ["The author argues that taxes too high.", "The author argues that taxes are too high.", "Il faut un verbe après that."],
+  ["The text deals about pollution.", "The text deals with pollution.", "Deal WITH."]
+ ],
+ "nuances": [
+  ["The text speaks about pollution.", "The text is about pollution. / The text deals with pollution.", "La première se comprend et s'emploie parfois ; be about et deal with sont bien plus naturels."],
+  ["In the text it is written that…", "The article states that…", "La première est correcte, mais lourde."]
  ],
  "dialogue": {
   "contexte": "À la bibliothèque universitaire de Dschang, Edwige aide Peter à résumer un article.",
@@ -446,7 +425,7 @@
    "consigne": "Chaque phrase contient une erreur.",
    "items": [
     [
-     "The article speaks about the sea.",
+     "The article treats about the sea.",
      "The article is about the sea. / The article deals with the sea."
     ],
     [

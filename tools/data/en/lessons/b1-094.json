@@ -45,7 +45,7 @@
   },
   {
    "titre": "Other uses of will",
-   "texte": ["We also use will for actions we do with words: offering help, promising, threatening, refusing, asking for a favour. Going to is not possible here.", "Shall I / Shall we…? (mainly British English) makes offers and suggestions or asks for advice: “Shall I open the window?”, “Shall we go?”", "Won't can also show refusal, even for things: “The car won't start.”"],
+   "texte": ["We also use will for actions we do with words: offering help, promising, threatening, refusing, asking for a favour. Going to doesn't have the same effect here: it announces a plan, not an offer or a promise made now.", "Shall I / Shall we…? (mainly British English) makes offers and suggestions or asks for advice: “Shall I open the window?”, “Shall we go?”", "Won't can also show refusal, even for things: “The car won't start.”"],
    "tableau": {
     "entetes": ["Function", "Example", "Meaning"],
     "lignes": [
@@ -83,15 +83,16 @@
   "Shall is weak in “Shall we go?”: /ʃəl wi ˈɡəʊ/."
  ],
  "erreurs": [
-  ["The phone is ringing. – I'm going to answer it.", "The phone is ringing. – I'll answer it.", "A decision made at that moment: will."],
   ["I will call you when I will arrive.", "I'll call you when I arrive.", "After when, as soon as, if: present simple."],
-  ["Look at the sky! It will rain.", "Look at the sky! It's going to rain.", "A prediction from visible evidence: going to."],
   ["She will probably not to come.", "She probably won't come.", "No to after will; probably goes before won't."],
   ["I go to the dentist tomorrow at 10.", "I'm going to the dentist tomorrow at 10.", "A fixed appointment: present continuous, not present simple."],
-  ["Do you help me? It's heavy.", "Will you help me? It's heavy.", "To ask for a favour: Will you…? / Can you…?"]
+  ["Do you help me? It's heavy.", "Will you help me? It's heavy.", "To ask for a favour: Will you…? / Can you…?"],
+  ["The phone is ringing. – I answer it.", "The phone is ringing. – I'll answer it.", "A decision made at that moment: will, not the present simple."]
  ],
  "nuances": [
-  ["I think he won't come.", "I don't think he'll come.", "English usually puts the negative on think: more natural and softer."]
+  ["I think he won't come.", "I don't think he'll come.", "English usually puts the negative on think: more natural and softer."],
+  ["The phone is ringing. – I'm going to answer it.", "The phone is ringing. – I'll answer it.", "For a decision made at that moment, will is the natural form; going to suggests you had already decided."],
+  ["Look at the sky! It will rain.", "Look at the sky! It's going to rain.", "When you can see the evidence now, going to is the natural form; will is more for an opinion or a forecast."]
  ],
  "dialogue": {
   "contexte": "Ottawa, a Friday evening. Sarah and her flatmate Jean-Paul, from Bafoussam, organise their Saturday.",
@@ -136,7 +137,7 @@
     ["I've bought a ticket. I ___ see the match on Saturday.", "am going to ('m going to)"],
     ["It's dark in here. – I ___ turn on the light.", "'ll (will)"],
     ["She's very pale. I think she ___ faint.", "is going to"],
-    ["Don't worry, I ___ tell anyone.", "won't"],
+    ["Don't worry, I ___ tell anyone.", "won't / 'm not going to"],
     ["We ___ get married next June. We've booked the hall.", "are going to"]
    ]
   },
@@ -154,10 +155,10 @@
    "titre": "4. Correct the mistakes",
    "consigne": "Each sentence has one mistake. Write it correctly.",
    "items": [
-    ["I think it won't rain tomorrow.", "I don't think it'll rain tomorrow."],
+    ["I don't think it rains tomorrow.", "I don't think it'll rain tomorrow."],
     ["As soon as I will know, I'll tell you.", "As soon as I know, I'll tell you."],
     ["She will to visit us next week.", "She will visit us next week. / She's going to visit us next week."],
-    ["Wait, I'm going to help you with that box!", "Wait, I'll help you with that box!"]
+    ["Wait, I help you with that box!", "Wait, I'll help you with that box!"]
    ]
   },
   {
@@ -182,7 +183,7 @@
   "Decision made now, offer, promise, request, refusal → will.",
   "Plan already decided → be going to; fixed arrangement → present continuous.",
   "Prediction: opinion → will (I think…, probably); visible evidence → going to.",
-  "After when, if, as soon as, before, until: present simple, never will.",
+  "After when, if, as soon as, before, until: present simple, not will (to talk about the future).",
   "Ask yourself: was this decided before I started speaking?"
  ],
  "liens": [

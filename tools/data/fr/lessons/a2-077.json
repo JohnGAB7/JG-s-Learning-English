@@ -7,7 +7,7 @@
  "Organiser un e-mail : objet, salutation, introduction, message, conclusion, formule finale.",
  "Choisir la salutation et la formule finale selon le registre (Hi Tom / Dear Ms Martin ; Best wishes / Kind regards).",
  "Utiliser les phrases clés : I'm writing to…, Could you…?, I've attached…, I look forward to hearing from you.",
- "Éviter les calques du français (« I write you », « in attachment », « Cordially »)."
+ "Éviter les calques du français (« I write you to… », « in attachment », « Cordially »)."
 ],
 "sections": [
  {
@@ -96,15 +96,17 @@
  "Pour dicter une adresse : @ = « at », . = « dot », - = « hyphen » ou « dash », _ = « underscore » : anna.diallo@mail.com = « anna dot diallo at mail dot com »."
 ],
 "erreurs": [
- ["I write you to ask a question.", "I'm writing to ask a question.", "Formule fixe au présent continu, sans « you »."],
- ["Please find in attachment my CV.", "Please find attached my CV. / I've attached my CV.", "« En pièce jointe » = attached."],
- ["I wait for your answer.", "I look forward to hearing from you.", "Formule de conclusion polie."],
- ["I look forward to hear from you.", "I look forward to hearing from you.", "« Look forward to » + -ing."],
- ["Dear Madam Smith,", "Dear Ms Smith,", "Avec un nom : Ms / Mrs / Mr + nom de famille."],
- ["Cordially,", "Kind regards, / Best regards,", "« Cordialement » ne se traduit pas mot à mot."],
- ["Hello Mister,", "Dear Sir or Madam, / Hello Mr Brown,", "« Mister » seul ne s’utilise pas ; Mr + nom."],
- ["Dear John. I hope you are fine.", "Dear John, I hope you're well.", "Virgule après la salutation ; « I hope you're well » est plus naturel."]
-],
+  ["I write you to ask a question.", "I'm writing to ask a question.", "Formule fixe au présent continu, sans « you »."],
+  ["Please find in attachment my CV.", "Please find attached my CV. / I've attached my CV.", "« En pièce jointe » = attached."],
+  ["I wait for your answer.", "I look forward to hearing from you.", "Formule de conclusion polie."],
+  ["I look forward to hear from you.", "I look forward to hearing from you.", "« Look forward to » + -ing."],
+  ["Dear Madam Smith,", "Dear Ms Smith,", "Avec un nom : Ms / Mrs / Mr + nom de famille."],
+  ["Hello Mister,", "Dear Sir or Madam, / Hello Mr Brown,", "« Mister » seul ne s’utilise pas ; Mr + nom."]
+ ],
+ "nuances": [
+  ["Cordially,", "Kind regards, / Best regards,", "« Cordially » existe, surtout aux États-Unis, mais il est vieilli et très formel ; pour « Cordialement », écris Kind regards."],
+  ["Dear John, I hope you are fine.", "Dear John, I hope you're well.", "« I hope you are fine » est correct ; « I hope you're well » est la formule habituelle. Après la salutation : une virgule (ou deux-points dans une lettre américaine formelle), pas un point."]
+ ],
 "dialogue": {
  "contexte": "Dans un bureau à Bruxelles, Ahmed aide sa collègue Julie à écrire un e-mail en anglais à un hôtel de Dublin.",
  "lignes": [
@@ -117,7 +119,7 @@
   ["Julie", "“Could you tell me if breakfast is included?”", "« Pourriez-vous me dire si le petit déjeuner est compris ? »"],
   ["Ahmed", "Great. And finish with “I look forward to hearing from you. Kind regards.”", "Super. Et termine par « Dans l’attente de votre réponse. Cordialement. »"],
   ["Julie", "Not “Cordially”?", "Pas « Cordially » ?"],
-  ["Ahmed", "No, nobody says that! “Kind regards” is perfect.", "Non, personne ne dit ça ! « Kind regards » est parfait."]
+  ["Ahmed", "It exists, but it's very rare. “Kind regards” is perfect.", "Ça existe, mais c'est très rare. « Kind regards » est parfait."]
  ]
 },
 "mots": [
@@ -190,7 +192,7 @@
  "Formel : Dear Mr / Ms + nom, ou Dear Sir or Madam ; Kind regards / Yours sincerely / Yours faithfully.",
  "Amical : Hi + prénom ; See you soon / Love / Cheers.",
  "Formules clés : Could you…? · I've attached… · Please let me know if… · I look forward to hearing from you (+ -ing).",
- "Jamais : I write you, in attachment, Cordially, Dear Madam Smith."
+ "À éviter : I write you to…, in attachment, Dear Madam Smith. « Cordially » : rare et vieilli."
 ],
 "liens": [34, 57, 75, 78, 128],
 "refs": ["cam-using", "bc-capitals"]

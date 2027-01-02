@@ -15,7 +15,7 @@
    "texte": [
     "Pour mettre « to be » à la forme négative, on ajoute simplement « not » après le verbe : I am not, she is not, they are not. Il n'y a pas d'auxiliaire « do » avec « to be ».",
     "À l'oral, on utilise les formes courtes. Pour is et are, il en existe deux : on contracte soit le sujet et le verbe (she's not, they're not), soit le verbe et not (she isn't, they aren't). Les deux sont correctes et fréquentes ; « 's not / 're not » insiste un peu plus sur la négation.",
-    "Avec « I », il n'y a qu'une forme courte : I'm not. La forme « amn't » n'existe pas en anglais standard."
+    "Avec « I », il n'y a qu'une forme courte : I'm not. La forme « amn't » s'entend en Écosse et en Irlande, mais pas en anglais standard."
    ],
    "tableau": {
     "entetes": ["Sujet", "Forme pleine", "Forme courte 1", "Forme courte 2"],
@@ -38,7 +38,7 @@
    "titre": "La question fermée : on inverse",
    "texte": [
     "Pour poser une question dont la réponse est oui ou non, on place le verbe avant le sujet : You are French → Are you French? Pas besoin de « do », ni d'équivalent de « est-ce que ».",
-    "En français oral, on peut poser une question avec l'intonation seule (« Tu es prêt ? »). En anglais, « You are ready? » existe seulement pour exprimer la surprise ; la question normale est « Are you ready? »."
+    "En français oral, on peut poser une question avec l'intonation seule (« Tu es prêt ? »). En anglais, « You are ready? » existe surtout pour exprimer la surprise ou vérifier une information ; la question normale est « Are you ready? »."
    ],
    "tableau": {
     "entetes": ["Affirmation", "Question", "Traduction"],
@@ -59,7 +59,7 @@
   {
    "titre": "Les réponses courtes",
    "texte": [
-    "En anglais, répondre seulement « Yes » ou « No » paraît sec. On ajoute une réponse courte : Yes / No + sujet pronom + verbe. On reprend le verbe de la question.",
+    "En anglais, répondre seulement « Yes » ou « No » peut paraître sec. On ajoute une réponse courte : Yes / No + sujet pronom + verbe. On reprend le verbe de la question.",
     "Règle importante : dans une réponse courte affirmative, on n'utilise jamais de contraction. On dit « Yes, I am », « Yes, she is », jamais « Yes, I'm » ou « Yes, she's ». À la forme négative, la contraction est normale : No, I'm not. No, he isn't."
    ],
    "tableau": {
@@ -72,7 +72,7 @@
      ["Are they ready?", "Yes, they are.", "No, they aren't. / No, they're not."]
     ]
    },
-   "note": "Dans la réponse, on remplace le nom par un pronom : Is your brother at home? — Yes, he is (pas « Yes, my brother is »)."
+   "note": "Dans la réponse, on remplace d'habitude le nom par un pronom : Is your brother at home? — Yes, he is (plutôt que « Yes, my brother is »)."
   },
   {
    "titre": "Les questions avec un mot interrogatif",
@@ -91,7 +91,7 @@
   {
    "titre": "Pièges : « to be » ou « do » ?",
    "texte": [
-    "On ne mélange jamais « to be » et « do » : « Do you are…? » ou « I don't be… » n'existent pas. Avec « to be », on inverse ou on ajoute not, c'est tout.",
+    "Au présent, on ne mélange pas « to be » et « do » : « Do you are…? » ou « I don't be… » sont faux. Avec « to be », on inverse ou on ajoute not. Une exception : l'impératif négatif, « Don't be late! » (Ne sois pas en retard !).",
     "Certains mots qui sont des adjectifs en français sont des verbes en anglais, et inversement. Le cas le plus fréquent : « d'accord » se dit avec le verbe « agree », donc « I agree » et « Do you agree? », jamais « I am agree » ou « Are you agree? ». À l'inverse, « avoir peur, avoir raison » se disent avec be : Are you afraid? Are you right?"
    ],
    "exemples": [
@@ -110,12 +110,14 @@
  ],
  "erreurs": [
   ["Yes, I'm.", "Yes, I am.", "Pas de contraction dans une réponse courte affirmative."],
-  ["I amn't hungry.", "I'm not hungry.", "Avec I, une seule forme courte : I'm not."],
+  ["I amn't hungry.", "I'm not hungry.", "Avec I, la forme courte standard est I'm not (« amn't » est régional : Écosse, Irlande)."],
   ["Do you are ready?", "Are you ready?", "Avec « to be », pas de do : on inverse le sujet et le verbe."],
-  ["You are French?", "Are you French?", "La question normale se fait par inversion, pas seulement par l'intonation."],
   ["Are you agree?", "Do you agree?", "« Agree » est un verbe, pas un adjectif."],
-  ["Where you are?", "Where are you?", "Après le mot interrogatif, le verbe vient avant le sujet."],
-  ["Is your brother at home? — Yes, my brother is.", "Yes, he is.", "Dans la réponse courte, on utilise un pronom."]
+  ["Where you are?", "Where are you?", "Après le mot interrogatif, le verbe vient avant le sujet."]
+ ],
+ "nuances": [
+  ["You are French?", "Are you French?", "Possible à l'oral pour montrer sa surprise ou vérifier une information. Pour une question neutre, on inverse."],
+  ["Is your brother at home? — Yes, my brother is.", "Yes, he is.", "Grammaticalement correct, mais on répète rarement le nom : le pronom est bien plus naturel."]
  ],
  "dialogue": {
   "contexte": "Deux collègues parlent au téléphone avant une réunion à Paris.",
@@ -182,7 +184,7 @@
     ["Yes, she's.", "Yes, she is."],
     ["Where you are from?", "Where are you from?"],
     ["Do you are a student?", "Are you a student?"],
-    ["I amn't sure.", "I'm not sure."],
+    ["I not am sure.", "I'm not sure."],
     ["Are you agree with me?", "Do you agree with me?"]
    ]
   },
@@ -206,7 +208,7 @@
  ],
  "a_retenir": [
   "Négation : am / is / are + not → I'm not, she isn't (she's not), they aren't (they're not).",
-  "Question fermée : on inverse → Are you ready? Is it far? Jamais de « do » avec « to be ».",
+  "Question fermée : on inverse → Are you ready? Is it far? Pas de « do » dans les questions avec « to be ».",
   "Réponse courte : Yes, I am / No, I'm not ; jamais de contraction après Yes.",
   "Question ouverte : Wh- + be + sujet → Where are you? What's your name?",
   "« Agree » est un verbe : I agree, Do you agree?"

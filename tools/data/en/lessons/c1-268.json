@@ -202,36 +202,15 @@
   "Read the last sentence aloud: a good kicker lands on a strong word."
  ],
  "erreurs": [
-  [
-   "I read it in the journal.",
-   "I read it in the newspaper.",
-   "A journal is academic or private."
-  ],
-  [
-   "The journalist gives his advice on the tax. (what he thinks)",
-   "The journalist gives his opinion on the tax.",
-   "Advice = recommendations."
-  ],
-  [
-   "According to me, the author is wrong.",
-   "In my view, the author is wrong.",
-   "Never according to me."
-  ],
-  [
-   "The author makes proof of humour.",
-   "The author shows a sense of humour.",
-   "Not idiomatic."
-  ],
-  [
-   "This article treats of robots.",
-   "This article deals with robots. / This article is about robots.",
-   "Deal with."
-  ],
-  [
-   "The author exaggerates, so he is a liar.",
-   "The author exaggerates for comic effect.",
-   "Hyperbole is a device."
-  ]
+  ["I read it in the journal. (= the daily paper)", "I read it in the newspaper.", "A journal is academic or private."],
+  ["The journalist gives his advice on the tax. (what he thinks)", "The journalist gives his opinion on the tax.", "Advice = recommendations."],
+  ["According to me, the author is wrong.", "In my view, the author is wrong.", "According to quotes someone else; according to me is rare and unnatural."],
+  ["The author makes proof of humour.", "The author shows a sense of humour.", "Not idiomatic."],
+  ["The author remembers us that trees matter.", "The author reminds us that trees matter.", "Make someone remember = remind."]
+ ],
+ "nuances": [
+  ["The author exaggerates, so he is a liar.", "The author exaggerates for comic effect.", "The English is correct, but hyperbole is a device, not a lie."],
+  ["This article treats of robots.", "This article deals with robots. / This article is about robots.", "Treat of exists, but it is very formal and dated."]
  ],
  "dialogue": {
   "contexte": "Brussels, outside a café: Noémie and Lachlan, an Australian, are sharing a newspaper.",

@@ -82,12 +82,13 @@
   ["I live in Toronto since 2018.", "I've lived / I've been living in Toronto since 2018.", "« Depuis » + présent français = present perfect anglais."],
   ["I've seen him yesterday.", "I saw him yesterday.", "Moment passé précis : prétérit."],
   ["I'm just coming to finish the report.", "I've just finished the report.", "« Je viens de » = have just + participe passé."],
-  ["He always interrupts me! It's so annoying.", "He's always interrupting me! It's so annoying.", "Pour exprimer l'agacement, présent continu + always."],
-  ["I'm knowing the answer.", "I know the answer.", "« Know » est un verbe d'état : pas de continu."]
+  ["I'm knowing the answer.", "I know the answer.", "« Know » est un verbe d'état : pas de continu."],
+  ["She has left two minutes ago.", "She left two minutes ago.", "Ago = moment passé précis : prétérit."]
  ],
  "nuances": [
   ["Will you use the printer this afternoon? (question neutre)", "Will you be using the printer this afternoon?", "Question neutre. « Will you be using…? » est plus poli pour s’informer des projets de quelqu’un."],
-  ["By next year I will finish my degree.", "By next year I will have finished my degree.", "Possible, mais pour insister sur l’achèvement avant une date future, le future perfect est plus clair."]
+  ["By next year I will finish my degree.", "By next year I will have finished my degree.", "Possible, mais pour insister sur l’achèvement avant une date future, le future perfect est plus clair."],
+  ["He always interrupts me! It's so annoying.", "He's always interrupting me! It's so annoying.", "Les deux sont corrects ; always + continu exprime l'agacement par lui-même."]
  ],
  "dialogue": {
   "contexte": "À Lille, Mathilde va voir sa responsable, Joanne, pour parler d'une possible formation.",
@@ -130,10 +131,10 @@
    "consigne": "Choisis la forme qui convient.",
    "items": [
     ["I (have read / have been reading) three of her novels.", "have read"],
-    ["I'm tired because I (have driven / have been driving) all day.", "have been driving"],
+    ["I'm tired because I (am driving / have been driving) all day.", "have been driving"],
     ["The president (has arrived / arrived) in Ottawa. He (has landed / landed) at 9 a.m.", "has arrived ; landed"],
     ["(Will you use / Will you be using) the meeting room this afternoon? I'd like to book it.", "Will you be using"],
-    ["By 2030, the city (will build / will have built) a new metro line.", "will have built"]
+    ["By 2030, the city (has built / will have built) a new metro line.", "will have built"]
    ]
   },
   {
@@ -153,7 +154,7 @@
     ["We know each other since primary school.", "We've known each other since primary school."],
     ["I've met her in Brussels in 2019.", "I met her in Brussels in 2019."],
     ["She's knowing a lot about tax law.", "She knows a lot about tax law."],
-    ["By Friday I will finish all the tests.", "By Friday I will have finished all the tests."]
+    ["By Friday I will have finish all the tests.", "By Friday I will have finished all the tests."]
    ]
   },
   {

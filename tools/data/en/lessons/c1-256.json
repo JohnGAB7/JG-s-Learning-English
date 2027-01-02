@@ -222,36 +222,16 @@
   "Count to five in your head after a question."
  ],
  "erreurs": [
-  [
-   "I animate workshops.",
-   "I run workshops. / I facilitate workshops.",
-   "You run or facilitate a workshop."
-  ],
-  [
-   "Make groups of three persons.",
-   "Get into groups of three.",
-   "Natural phrase; persons is legal language."
-  ],
-  [
-   "Have you understood? Yes? OK.",
-   "So, what are you going to do first?",
-   "Check with a real question."
-  ],
-  [
-   "It rests us ten minutes.",
-   "We have ten minutes left.",
-   "Remaining time = we have… left."
-  ],
-  [
-   "Let's do a tour of table.",
-   "Let's go round the table.",
-   "Each person speaks in turn."
-  ],
-  [
-   "I will precise the rules.",
-   "I will clarify the rules.",
-   "Precise is an adjective."
-  ]
+  ["I animate workshops.", "I run workshops. / I facilitate workshops.", "You run or facilitate a workshop."],
+  ["It rests us ten minutes.", "We have ten minutes left.", "Remaining time = we have… left."],
+  ["Let's do a tour of table.", "Let's go round the table.", "Each person speaks in turn."],
+  ["I will precise the rules.", "I will clarify the rules.", "Precise is an adjective."],
+  ["Discuss about the problem in pairs.", "Discuss the problem in pairs.", "Discuss without about."],
+  ["Feel free of asking questions.", "Feel free to ask questions.", "Feel free TO + verb."]
+ ],
+ "nuances": [
+  ["Make groups of three persons.", "Get into groups of three.", "Understandable; persons is mostly legal or official, and get into groups is the usual phrase."],
+  ["Have you understood? Yes? OK.", "So, what are you going to do first?", "Correct, but a real question checks better than yes or no."]
  ],
  "dialogue": {
   "contexte": "In Namur, Bérénice is running a workshop for volunteers with Joel.",

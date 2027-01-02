@@ -207,41 +207,15 @@
   "Read your letter aloud: where you run out of breath, the sentence is too long."
  ],
  "erreurs": [
-  [
-   "I permit myself to write you.",
-   "I am writing to apply for…",
-   "This is a word-for-word translation of a French formula."
-  ],
-  [
-   "I am actually employed by a bank.",
-   "I am currently employed by a bank.",
-   "Actually = in fact."
-  ],
-  [
-   "I'd like to join your team because I'm the best.",
-   "My experience in customer care would allow me to contribute to your team.",
-   "Evidence, not boasting; no contractions."
-  ],
-  [
-   "Dear Mr Paul, (Paul = first name)",
-   "Dear Mr Mbarga,",
-   "Mr + surname."
-  ],
-  [
-   "I dispose of a driving licence.",
-   "I have a driving licence. / I hold a driving licence.",
-   "Dispose of = get rid of."
-  ],
-  [
-   "In the attached file my CV.",
-   "Please find my CV attached. / I have attached my CV.",
-   "A complete sentence is needed."
-  ],
-  [
-   "I await your answer with impatience.",
-   "I look forward to hearing from you.",
-   "Impatience sounds negative in English."
-  ]
+  ["I permit myself to write you.", "I am writing to apply for…", "This is a word-for-word translation of a French formula."],
+  ["I am actually employed by a bank.", "I am currently employed by a bank.", "Actually = in fact."],
+  ["Dear Mr Paul, (Paul = first name)", "Dear Mr Mbarga,", "Mr + surname."],
+  ["I dispose of a driving licence.", "I have a driving licence. / I hold a driving licence.", "Dispose of = get rid of."],
+  ["In the attached file my CV.", "Please find my CV attached. / I have attached my CV.", "A complete sentence is needed."]
+ ],
+ "nuances": [
+  ["I'd like to join your team because I'm the best.", "My experience in customer care would allow me to contribute to your team.", "The English is correct, but a letter convinces with evidence, not boasting; avoid contractions too."],
+  ["I await your answer with impatience.", "I look forward to hearing from you.", "The first is grammatical, but it sounds as if you are losing patience."]
  ],
  "dialogue": {
   "contexte": "In Reims, Thierry shows his letter to his friend Bronwen, a Welsh recruiter.",

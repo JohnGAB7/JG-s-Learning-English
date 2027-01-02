@@ -210,36 +210,17 @@
   "Avoid a rising voice at the end of your answer: it asks for permission."
  ],
  "erreurs": [
-  [
-   "Can you repeat, please? I have not understood.",
-   "Sorry, could you say that again, please?",
-   "More natural and polite."
-  ],
-  [
-   "I can't answer to this question.",
-   "I can't answer this question.",
-   "Verb answer takes no to."
-  ],
-  [
-   "Like I said before, but you don't listen…",
-   "Perhaps I didn't explain that clearly.",
-   "Do not accuse."
-  ],
-  [
-   "No comment.",
-   "I'm not in a position to comment on that.",
-   "“No comment” sounds guilty."
-  ],
-  [
-   "I will come back to you with the answer.",
-   "I'll get back to you with the answer.",
-   "Contact again = get back to someone."
-  ],
-  [
-   "It depends of the budget.",
-   "It depends on the budget.",
-   "Depend on."
-  ]
+  ["I can't answer to this question.", "I can't answer this question.", "Verb answer takes no to."],
+  ["It depends of the budget.", "It depends on the budget.", "Depend on."],
+  ["I don't know what is the exact cost.", "I don't know what the exact cost is.", "Indirect question: subject + verb."],
+  ["I'm not in position to comment.", "I'm not in a position to comment.", "In A position to."],
+  ["Let me to think about that.", "Let me think about that.", "Let + person + verb without to."]
+ ],
+ "nuances": [
+  ["Can you repeat, please? I have not understood.", "Sorry, could you say that again, please?", "Correct; the second is more natural and more polite."],
+  ["Like I said before, but you don't listen…", "Perhaps I didn't explain that clearly.", "Common in speech, but the tone accuses."],
+  ["No comment.", "I'm not in a position to comment on that.", "Correct, but “No comment” can sound closed or guilty."],
+  ["I will come back to you with the answer.", "I'll get back to you with the answer.", "Both are used; get back to someone is the most common."]
  ],
  "dialogue": {
   "contexte": "Public meeting in Sherbrooke: Violette is presenting a swimming-pool project; a resident, Mr Harker, stands up.",

@@ -87,14 +87,17 @@
 "« Not yet » se dit avec une intonation descendante, souvent accentuée sur yet : not YET."
 ],
 "erreurs": [
-["I come from finishing my work.", "I've just finished my work.", "« venir de » = have just + participe passé."],
-["I've finished already my homework.", "I've already finished my homework.", "already se place entre have et le participe (ou en fin de phrase)."],
-["I haven't yet finished.", "I haven't finished yet.", "yet se met en fin de phrase (la forme du milieu est très formelle)."],
-["I've finished yet.", "I've already finished.", "Phrase affirmative : already, pas yet."],
-["Have you already seen him yesterday?", "Did you see him yesterday?", "Avec yesterday : prétérit."],
-["She has just leave.", "She has just left.", "Après have / has : participe passé."],
-["I still didn't receive it.", "I still haven't received it.", "Anglais britannique : still + haven't + participe."], ["I already live in Lyon. (= je n'y habite plus)", "I no longer live in Lyon.", "already = déjà ; « ne… plus » = no longer ou not … any more (leçon 44)."]
-],
+  ["I come from finishing my work.", "I've just finished my work.", "« venir de » = have just + participe passé."],
+  ["I've finished already my homework.", "I've already finished my homework.", "already se place entre have et le participe (ou en fin de phrase)."],
+  ["I've finished yet.", "I've already finished.", "Phrase affirmative : already, pas yet."],
+  ["Have you already seen him yesterday?", "Did you see him yesterday?", "Avec yesterday : prétérit."],
+  ["She has just leave.", "She has just left.", "Après have / has : participe passé."],
+  ["I already live in Lyon. (= je n'y habite plus)", "I no longer live in Lyon.", "already = déjà ; « ne… plus » = no longer ou not … any more (leçon 44)."]
+ ],
+ "nuances": [
+  ["I haven't yet finished.", "I haven't finished yet.", "Les deux sont corrects ; « yet » au milieu est plus formel."],
+  ["I still didn't receive it.", "I still haven't received it.", "La première s'entend en anglais américain ; en anglais britannique, on met le present perfect."]
+ ],
 "dialogue": {
 "contexte": "La veille d'un déménagement à Lyon, Awa et son compagnon Hugo vérifient la liste des choses à faire.",
 "lignes": [
@@ -158,7 +161,7 @@
 "consigne": "Chaque phrase contient une erreur. Réécris-la correctement.",
 "items": [
 ["I've done yet my homework.", "I've already done my homework."],
-["She hasn't yet arrived.", "She hasn't arrived yet."],
+["She hasn't arrived already.", "She hasn't arrived yet."],
 ["We have just arrive.", "We have just arrived."],
 ["Have you already met him last week?", "Did you meet him last week?"]
 ]

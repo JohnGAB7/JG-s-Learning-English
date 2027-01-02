@@ -210,36 +210,14 @@
   "quote /kwəʊt/ ; schedule /ˈʃedjuːl/ (UK) ou /ˈskedʒuːl/ (US)."
  ],
  "erreurs": [
-  [
-   "This will permit you to save time.",
-   "This will enable you to save time. / This will allow you to save time.",
-   "Permit = autoriser officiellement."
-  ],
-  [
-   "We propose you a new system.",
-   "We propose a new system. / We are offering you a new system.",
-   "Propose ne prend pas deux compléments."
-  ],
-  [
-   "The delay is of six weeks. (durée)",
-   "The turnaround time is six weeks. / It will take six weeks.",
-   "Delay = retard."
-  ],
-  [
-   "a devis of €3,000",
-   "a quote for €3,000",
-   "Devis = quote."
-  ],
-  [
-   "We dispose of ten engineers.",
-   "We have ten engineers.",
-   "Dispose of = se débarrasser de !"
-  ],
-  [
-   "In waiting for your answer,…",
-   "We look forward to hearing from you.",
-   "Formule anglaise figée."
-  ]
+  ["We propose you a new system.", "We propose a new system. / We are offering you a new system.", "Propose ne prend pas deux compléments."],
+  ["The delay is of six weeks. (durée)", "The turnaround time is six weeks. / It will take six weeks.", "Delay = retard."],
+  ["a devis of €3,000", "a quote for €3,000", "Devis = quote."],
+  ["We dispose of ten engineers.", "We have ten engineers.", "Dispose of = se débarrasser de !"],
+  ["In waiting for your answer,…", "We look forward to hearing from you.", "Formule anglaise figée."]
+ ],
+ "nuances": [
+  ["This will permit you to save time.", "This will enable you to save time. / This will allow you to save time.", "Permit est correct mais très formel, souvent lié à une autorisation ; enable et allow sont plus naturels."]
  ],
  "dialogue": {
   "contexte": "À Lomé, Akouvi et Rupert préparent une proposition pour un hôpital.",
@@ -370,7 +348,7 @@
    "consigne": "Choisis.",
    "items": [
     [
-     "This tool will (enable / permit) your team to work offline.",
+     "This tool will (enable / able) your team to work offline.",
      "enable"
     ],
     [

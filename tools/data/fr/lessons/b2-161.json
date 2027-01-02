@@ -101,12 +101,15 @@
  ],
  "erreurs": [
   ["What I need, it's a holiday.", "What I need is a holiday.", "Pas de virgule ni de « it » : calque de « ce dont j'ai besoin, c'est »."],
-  ["It's in 2015 that I moved to Douala.", "It was in 2015 that I moved to Douala.", "Événement passé : « It was »."],
   ["It was my sister which told me.", "It was my sister who (that) told me.", "Pour une personne : who ou that."],
-  ["What I did was I called the police.", "What I did was (to) call the police.", "Après « What I did was » : base verbale."],
   ["The thing what annoys me is the noise.", "The thing that annoys me (What annoys me) is the noise.", "On ne combine pas « the thing » et « what »."],
   ["That I like is the food.", "What I like is the food.", "La clivée commence par « What », pas « That »."],
-  ["The reason is because I was tired.", "The reason (why I left) is that I was tired.", "À l'écrit soigné : the reason… is that."]
+  ["All what I want is to sleep.", "All I want is to sleep. / All that I want is to sleep.", "Après all : that ou rien, jamais what."]
+ ],
+ "nuances": [
+  ["It's in 2015 that I moved to Douala.", "It was in 2015 that I moved to Douala.", "Pour un événement passé, « It was » est l'usage normal ; « It's » s'entend parfois à l'oral."],
+  ["What I did was I called the police.", "What I did was (to) call the police.", "La première se dit à l'oral familier ; à l'écrit, on met la base verbale (avec ou sans to)."],
+  ["The reason is because I was tired.", "The reason (why I left) is that I was tired.", "La première est courante à l'oral, mais critiquée à l'écrit soigné : the reason… is that."]
  ],
  "dialogue": {
   "contexte": "À Ottawa, Jonathan et Sabrina se disputent gentiment après avoir trouvé le restaurant fermé pour leur anniversaire de mariage.",
@@ -172,8 +175,8 @@
    "consigne": "Chaque phrase contient une erreur. Réécris-la correctement.",
    "items": [
     ["What I need it's a coffee.", "What I need is a coffee."],
-    ["It's in 2010 that they got married.", "It was in 2010 that they got married."],
-    ["What I did was I called a taxi.", "What I did was (to) call a taxi."],
+    ["All what I need is a good night's sleep.", "All I need is a good night's sleep. / All that I need is a good night's sleep."],
+    ["What I did was called a taxi.", "What I did was (to) call a taxi."],
     ["It was the neighbours which complained.", "It was the neighbours who (that) complained."]
    ]
   },

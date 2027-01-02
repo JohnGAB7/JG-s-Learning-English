@@ -98,15 +98,17 @@
  "“queue” (a line of people waiting) is /kjuː/, like the letter Q."
 ],
 "erreurs": [
- ["I'd like to reserve a chamber.", "I'd like to book a room.", "A hotel room is “a room”; “book” is more common than “reserve”."],
- ["I have two luggages.", "I have two bags. / I have two pieces of luggage.", "“luggage” is uncountable."],
- ["Is the breakfast comprised?", "Is breakfast included?", "Use “included”."],
- ["The shower doesn't function.", "The shower doesn't work. / The shower isn't working.", "For machines, use “work”."],
- ["Our flight has a delay of two hours.", "Our flight is delayed by two hours. / Our flight is two hours late.", "The natural form is “be delayed”."],
- ["I'd like a return-trip for Oxford.", "A return to Oxford, please.", "a return (UK) / a round-trip ticket (US); destination with “to”."],
- ["Good travel!", "Have a good trip! / Have a safe journey!", "The natural phrase."],
- ["Can I change of room?", "Could I change rooms?", "No “of”; “rooms” is plural."]
-],
+  ["I'd like to reserve a chamber.", "I'd like to book a room.", "A hotel room is “a room”; “book” is more common than “reserve”."],
+  ["I have two luggages.", "I have two bags. / I have two pieces of luggage.", "“luggage” is uncountable."],
+  ["Is the breakfast comprised?", "Is breakfast included?", "Use “included”."],
+  ["I'd like a return-trip for Oxford.", "A return to Oxford, please.", "a return (UK) / a round-trip ticket (US); destination with “to”."],
+  ["Good travel!", "Have a good trip! / Have a safe journey!", "The natural phrase."],
+  ["Can I change of room?", "Could I change rooms?", "No “of”; “rooms” is plural."]
+ ],
+ "nuances": [
+  ["The shower doesn't function.", "The shower doesn't work. / The shower isn't working.", "“function” is correct but technical or formal; in conversation, people say work."],
+  ["Our flight has a delay of two hours.", "Our flight is delayed by two hours. / Our flight is two hours late.", "The first sentence is correct; the most natural form is be delayed."]
+ ],
 "dialogue": {
  "contexte": "Amina, from Yaoundé, arrives at a hotel in London in the evening after a delayed flight.",
  "lignes": [
@@ -173,7 +175,7 @@
   "items": [
    ["I’ve got two luggages.", "I’ve got two bags. / I’ve got two pieces of luggage."],
    ["A return for Cambridge, please.", "A return to Cambridge, please. (US: a round-trip ticket)"],
-   ["What time is the check-out of the room?", "What time is check-out?"],
+   ["What time we have to check out?", "What time do we have to check out? / What time is check-out?"],
    ["Our flight is annulled.", "Our flight is cancelled. (US: canceled)"],
    ["Good travel!", "Have a good trip!"],
    ["Have you got any rooms disponible tonight?", "Have you got any rooms available tonight?"]

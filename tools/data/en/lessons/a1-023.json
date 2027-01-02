@@ -100,15 +100,17 @@
  "“niece” /niːs/ rhymes with “piece”; “nephew” /ˈnefjuː/ has the stress on the first syllable."
 ],
 "erreurs": [
- ["I have three childs.", "I have three children.", "Irregular plural: child → children."],
- ["My parents are all at the wedding: my uncles, my cousins…", "My relatives are all at the wedding.", "“Parents” = mother and father only; the wider family = relatives."],
- ["She is my cousine.", "She's my cousin.", "“Cousin” is the same for male and female."],
- ["the brother of my mother", "my mother's brother / my uncle", "Use the possessive ’s for family links."],
- ["I am only child.", "I'm an only child.", "You need the article “an”."],
- ["He's my niece.", "He's my nephew.", "nephew = male; niece = female."],
- ["How many brothers do you have got?", "How many brothers have you got? / How many brothers do you have?", "Don't mix “do” and “have got”."],
- ["my grandparents's house", "my grandparents' house", "After a plural in -s, add only the apostrophe."]
-],
+  ["I have three childs.", "I have three children.", "Irregular plural: child → children."],
+  ["My parents are all at the wedding: my uncles, my cousins…", "My relatives are all at the wedding.", "“Parents” = mother and father only; the wider family = relatives."],
+  ["She is my cousine.", "She's my cousin.", "“Cousin” is the same for male and female."],
+  ["I am only child.", "I'm an only child.", "You need the article “an”."],
+  ["He's my niece.", "He's my nephew.", "nephew = male; niece = female."],
+  ["How many brothers do you have got?", "How many brothers have you got? / How many brothers do you have?", "Don't mix “do” and “have got”."],
+  ["my grandparents's house", "my grandparents' house", "After a plural in -s, add only the apostrophe."]
+ ],
+ "nuances": [
+  ["the brother of my mother", "my mother's brother / my uncle", "Grammatically possible, but not very natural: for family links, we nearly always use ’s."]
+ ],
 "dialogue": {
  "contexte": "In Brussels, Inès shows family photos to her colleague Kofi.",
  "lignes": [
@@ -173,7 +175,7 @@
   "consigne": "Each sentence has one mistake. Write it correctly.",
   "items": [
    ["I've got three childs.", "I've got three children."],
-   ["We have parents in Douala: two uncles and a cousin.", "We have relatives in Douala."],
+   ["We have parents in Douala: two uncles and a cousin.", "We have relatives in Douala. / We have family in Douala."],
    ["I'm only child.", "I'm an only child."],
    ["My mother-in-law is my father's new wife.", "My stepmother is my father's new wife."],
    ["Do you have got any brothers or sisters?", "Have you got any brothers or sisters? / Do you have any brothers or sisters?"]

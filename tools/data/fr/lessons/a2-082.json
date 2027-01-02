@@ -13,7 +13,7 @@
  {
   "titre": "Le sujet « it »",
   "texte": [
-   "Pour la météo, l’anglais utilise toujours le sujet « it », comme le « il » de « il pleut » : « It’s cold. » « It’s raining. » « It was windy yesterday. »",
+   "Pour la météo, l’anglais utilise le plus souvent le sujet « it », comme le « il » de « il pleut » : « It’s cold. » « It’s raining. » « It was windy yesterday. »",
    "Pour demander : « What’s the weather like? » (quel temps fait-il ?) ou « What’s the weather like in Douala today? » Attention : ici « like » ne veut pas dire « aimer » mais « comment ».",
    "« weather » (le temps qu’il fait) est indénombrable : on dit « nice weather », « bad weather », jamais « a nice weather ». Ne confonds pas avec « time » (le temps qui passe) ni avec « whether » (si), qui se prononce pareil."
   ],
@@ -98,15 +98,17 @@
  "« Lovely day, isn’t it? » : intonation descendante ↘ sur « isn’t it » : on ne pose pas une vraie question, on attend un accord."
 ],
 "erreurs": [
- ["It makes cold.", "It’s cold.", "Pour la météo : It’s + adjectif."],
- ["It’s a nice weather.", "It’s nice weather. / The weather is nice.", "« weather » est indénombrable : pas de « a »."],
- ["How is the weather like?", "What’s the weather like?", "Avec « like », la question commence par « What »."],
- ["It’s rainy now, take an umbrella.", "It’s raining now, take an umbrella.", "En ce moment : It’s raining (verbe)."],
- ["I have cold.", "I’m cold.", "Avoir froid = be cold."],
- ["It’s sunny today, it doesn’t it?", "It’s sunny today, isn’t it?", "Tag : is → isn’t it."],
- ["It’s raining a lot in London in general.", "It rains a lot in London.", "Habitude : présent simple."],
- ["The time is beautiful today.", "The weather is beautiful today.", "Le temps qu’il fait = the weather."]
-],
+  ["It makes cold.", "It’s cold.", "Pour la météo : It’s + adjectif."],
+  ["It’s a nice weather.", "It’s nice weather. / The weather is nice.", "« weather » est indénombrable : pas de « a »."],
+  ["How is the weather like?", "What’s the weather like?", "Avec « like », la question commence par « What »."],
+  ["I have cold.", "I’m cold.", "Avoir froid = be cold."],
+  ["It’s sunny today, it doesn’t it?", "It’s sunny today, isn’t it?", "Tag : is → isn’t it."],
+  ["It’s raining a lot in London in general.", "It rains a lot in London.", "Habitude : présent simple."],
+  ["The time is beautiful today.", "The weather is beautiful today.", "Le temps qu’il fait = the weather."]
+ ],
+ "nuances": [
+  ["It’s rainy today.", "It’s raining now, take an umbrella.", "« rainy » décrit un temps pluvieux (il peut y avoir des pauses) ; pour dire que l’eau tombe en ce moment : It’s raining."]
+ ],
 "dialogue": {
  "contexte": "À un arrêt de bus à Édimbourg, Mrs Reid parle avec Léa, une étudiante belge qui vient d’arriver.",
  "lignes": [
@@ -149,9 +151,9 @@
   "titre": "2. Adjectif ou verbe ?",
   "consigne": "Choisis la bonne forme.",
   "items": [
-   ["Take your umbrella. It’s (rainy / raining).", "raining"],
+   ["Listen to the water on the roof! It’s (rainy / raining) again.", "raining"],
    ["It’s very (snowing / snowy) in the mountains in winter. It snows a lot.", "snowy"],
-   ["Look outside! It’s (snowing / snowy)!", "snowing"],
+   ["Look at the white flakes falling! It’s (snowing / snowy)!", "snowing"],
    ["It’s (wind / windy) today. Hold your hat!", "windy"],
    ["It (rains / is raining) a lot in Ireland.", "rains"]
   ]
@@ -176,7 +178,7 @@
    ["Quel temps fait-il à Bruxelles ?", "What’s the weather like in Brussels?"],
    ["Il fait un temps magnifique.", "The weather is lovely. / It’s lovely weather."],
    ["Il pleut à verse.", "It’s pouring (down)."],
-   ["Il fera ensoleillé demain.", "It will be sunny tomorrow."]
+   ["Il y aura du soleil demain.", "It will be sunny tomorrow."]
   ]
  },
  {

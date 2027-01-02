@@ -224,36 +224,15 @@
   "paraphrase /ˈpærəfreɪz/: stress at the beginning."
  ],
  "erreurs": [
-  [
-   "The text speaks about pollution.",
-   "The text is about pollution. / The text deals with pollution.",
-   "In English a text does not “speak”."
-  ],
-  [
-   "According to me, the author is right. (in a summary)",
-   "The author argues that cities should act.",
-   "No personal opinion in a summary."
-  ],
-  [
-   "The author tells that…",
-   "The author says that… / The author states that…",
-   "Tell needs a person."
-  ],
-  [
-   "I made a resume of the article.",
-   "I wrote a summary of the article.",
-   "Resume = start again; a résumé is a CV (American)."
-  ],
-  [
-   "In the text it is written that…",
-   "The article states that…",
-   "A heavy phrase."
-  ],
-  [
-   "The author argues that taxes too high.",
-   "The author argues that taxes are too high.",
-   "A verb is needed after that."
-  ]
+  ["According to me, the author is right. (in a summary)", "The author argues that cities should act.", "No personal opinion in a summary."],
+  ["The author tells that…", "The author says that… / The author states that…", "Tell needs a person."],
+  ["I made a resume of the article.", "I wrote a summary of the article.", "Resume = start again; a résumé is a CV (American)."],
+  ["The author argues that taxes too high.", "The author argues that taxes are too high.", "A verb is needed after that."],
+  ["The text deals about pollution.", "The text deals with pollution.", "Deal WITH."]
+ ],
+ "nuances": [
+  ["The text speaks about pollution.", "The text is about pollution. / The text deals with pollution.", "The first is understood and sometimes used; be about and deal with are much more natural."],
+  ["In the text it is written that…", "The article states that…", "The first is correct but heavy."]
  ],
  "dialogue": {
   "contexte": "In the university library in Dschang, Edwige helps Peter summarise an article.",
@@ -446,7 +425,7 @@
    "consigne": "Each sentence has one mistake.",
    "items": [
     [
-     "The article speaks about the sea.",
+     "The article treats about the sea.",
      "The article is about the sea. / The article deals with the sea."
     ],
     [

@@ -103,15 +103,17 @@
  "“I'm just looking”: stress LOOKing; “just” is quick."
 ],
 "erreurs": [
- ["I pay the shoes.", "I pay for the shoes.", "Say “pay for” + the thing you buy."],
- ["Have you this in blue?", "Have you got this in blue? / Do you have this in blue?", "Question with “have got” or “do you have”."],
- ["I'm going to the magazine.", "I'm going to the shop.", "A magazine is something you read."],
- ["Can I pay with card?", "Can I pay by card?", "Say “by card” and “in cash”."],
- ["I'm only watching.", "I'm just looking.", "Fixed phrase: “I'm just looking”."],
- ["I make the shopping on Saturday.", "I do the shopping on Saturday.", "Use “do the shopping”."],
- ["It's too much expensive.", "It's too expensive.", "Too + adjective, no “much”."],
- ["Can I try it? (clothes)", "Can I try it on?", "For clothes: try on."]
-],
+  ["I pay the shoes.", "I pay for the shoes.", "Say “pay for” + the thing you buy."],
+  ["I'm going to the magazine.", "I'm going to the shop.", "A magazine is something you read."],
+  ["I'm only watching.", "I'm just looking.", "Fixed phrase: “I'm just looking”."],
+  ["I make the shopping on Saturday.", "I do the shopping on Saturday.", "Use “do the shopping”."],
+  ["It's too much expensive.", "It's too expensive.", "Too + adjective, no “much”."],
+  ["Can I try it? (clothes)", "Can I try it on?", "For clothes: try on."]
+ ],
+ "nuances": [
+  ["Have you this in blue?", "Have you got this in blue? / Do you have this in blue?", "An old British form, very rare today. Use “have got” or “do you have”."],
+  ["Can I pay with a card?", "Can I pay by card?", "Both are correct. “By card” (no article) is the most common phrase in Britain."]
+ ],
 "dialogue": {
  "contexte": "In Montreal, in November, Fatima is looking for a winter coat in a clothes shop.",
  "lignes": [
@@ -178,7 +180,7 @@
   "consigne": "Each sentence has one mistake. Write it correctly.",
   "items": [
    ["No, thanks. I'm only watching.", "No, thanks. I'm just looking."],
-   ["Have you it in blue?", "Have you got it in blue? / Do you have it in blue?"],
+   ["Do you have got it in blue?", "Have you got it in blue? / Do you have it in blue?"],
    ["Can I try it? (a jacket)", "Can I try it on?"],
    ["It's too much expensive.", "It's too expensive."],
    ["I'd like to return this jumper. Here's the ticket of the shop.", "I'd like to return this jumper. Here's the receipt."]

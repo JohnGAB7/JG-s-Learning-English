@@ -212,41 +212,15 @@
   "unemployment /ˌʌnɪmˈplɔɪmənt/ : accent sur ploy."
  ],
  "erreurs": [
-  [
-   "The life is beautiful.",
-   "Life is beautiful.",
-   "Idée générale : aucun article."
-  ],
-  [
-   "The unemployment is rising in Spain.",
-   "Unemployment is rising in Spain.",
-   "« In Spain » ne rend pas le nom défini : c'est le phénomène en général."
-  ],
-  [
-   "He gave me an advice.",
-   "He gave me some advice. / He gave me a piece of advice.",
-   "Advice est indénombrable."
-  ],
-  [
-   "We must respect environment.",
-   "We must respect the environment.",
-   "The environment : usage fixé."
-  ],
-  [
-   "The society expects too much of women.",
-   "Society expects too much of women.",
-   "La société en général : sans the."
-  ],
-  [
-   "The poors need help.",
-   "The poor need help. / Poor people need help.",
-   "Adjectif sans s, verbe au pluriel."
-  ],
-  [
-   "She has good knowledge of the law of Belgium.",
-   "She has a good knowledge of Belgian law.",
-   "A good knowledge of…"
-  ]
+  ["The life is beautiful.", "Life is beautiful.", "Idée générale : aucun article."],
+  ["The unemployment is rising in Spain.", "Unemployment is rising in Spain.", "« In Spain » ne rend pas le nom défini : c'est le phénomène en général."],
+  ["He gave me an advice.", "He gave me some advice. / He gave me a piece of advice.", "Advice est indénombrable."],
+  ["We must respect environment.", "We must respect the environment.", "The environment : usage fixé."],
+  ["The society expects too much of women.", "Society expects too much of women.", "La société en général : sans the."],
+  ["The poors need help.", "The poor need help. / Poor people need help.", "Adjectif sans s, verbe au pluriel."]
+ ],
+ "nuances": [
+  ["She has good knowledge of Belgian law.", "She has a good knowledge of Belgian law.", "Les deux existent ; avec a, c'est la tournure classique, sans article, on la lit souvent dans les CV et les offres d'emploi."]
  ],
  "dialogue": {
   "contexte": "Dans un café philosophique de Bordeaux, Hugues et Leila discutent en anglais.",
@@ -382,7 +356,7 @@
    "items": [
     [
      "She has ___ good knowledge of Italian.",
-     "a"
+     "a (sans article, c'est possible aussi)"
     ],
     [
      "We need ___ information.",

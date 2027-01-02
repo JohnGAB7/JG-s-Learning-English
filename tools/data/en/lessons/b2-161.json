@@ -101,12 +101,15 @@
  ],
  "erreurs": [
   ["What I need, it's a holiday.", "What I need is a holiday.", "No comma and no extra “it”."],
-  ["It's in 2015 that I moved to Douala.", "It was in 2015 that I moved to Douala.", "Past event: “It was”."],
   ["It was my sister which told me.", "It was my sister who (that) told me.", "For a person: who or that."],
-  ["What I did was I called the police.", "What I did was (to) call the police.", "After “What I did was”: base form."],
   ["The thing what annoys me is the noise.", "The thing that annoys me (What annoys me) is the noise.", "Don't combine “the thing” and “what”."],
   ["That I like is the food.", "What I like is the food.", "The cleft starts with “What”, not “That”."],
-  ["The reason is because I was tired.", "The reason (why I left) is that I was tired.", "Careful writing: the reason… is that."]
+  ["All what I want is to sleep.", "All I want is to sleep. / All that I want is to sleep.", "After all: that or nothing, not what."]
+ ],
+ "nuances": [
+  ["It's in 2015 that I moved to Douala.", "It was in 2015 that I moved to Douala.", "For a past event, “It was” is the normal choice; “It's” is sometimes heard in speech."],
+  ["What I did was I called the police.", "What I did was (to) call the police.", "The first is said in informal speech; in writing, use the base form (with or without to)."],
+  ["The reason is because I was tired.", "The reason (why I left) is that I was tired.", "The first is common in speech but criticised in careful writing: the reason… is that."]
  ],
  "dialogue": {
   "contexte": "In Ottawa, Jonathan and Sabrina have a friendly argument after finding their restaurant closed on their wedding anniversary.",
@@ -172,8 +175,8 @@
    "consigne": "Each sentence has one mistake. Write it correctly.",
    "items": [
     ["What I need it's a coffee.", "What I need is a coffee."],
-    ["It's in 2010 that they got married.", "It was in 2010 that they got married."],
-    ["What I did was I called a taxi.", "What I did was (to) call a taxi."],
+    ["All what I need is a good night's sleep.", "All I need is a good night's sleep. / All that I need is a good night's sleep."],
+    ["What I did was called a taxi.", "What I did was (to) call a taxi."],
     ["It was the neighbours which complained.", "It was the neighbours who (that) complained."]
    ]
   },

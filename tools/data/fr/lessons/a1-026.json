@@ -14,7 +14,7 @@
   "titre": "Les repas de la journée",
   "texte": [
    "Les trois repas sont « breakfast » (le petit déjeuner), « lunch » (le déjeuner) et « dinner » (le dîner). Un petit en-cas entre les repas, c’est « a snack ».",
-   "Pour dire « prendre un repas », on utilise « have », jamais « take » : « I have breakfast at seven. » On ne met pas d’article devant le nom du repas : « have lunch », pas « have the lunch ».",
+   "Pour dire « prendre un repas », on utilise « have », pas « take » (« take breakfast » est vieilli) : « I have breakfast at seven. » On ne met pas d’article devant le nom du repas : « have lunch », pas « have the lunch ».",
    "Pour dire ce qu’on mange à un repas, on utilise « for » : « What do you have for breakfast? — I have bread and tea. »"
   ],
   "exemples": [
@@ -22,7 +22,7 @@
    ["What do you have for lunch? — Usually rice and fish.", "Qu’est-ce que tu manges le midi ? — D’habitude du riz et du poisson."],
    ["We have dinner with the family on Sundays.", "Nous dînons en famille le dimanche."]
   ],
-  "note": "En Grande-Bretagne, le repas du soir s’appelle aussi « tea » (dans le nord) ou « supper » (repas léger et tardif). Aux États-Unis, « dinner » est toujours le repas du soir."
+  "note": "En Grande-Bretagne, le repas du soir s’appelle aussi « tea » (dans le nord) ou « supper » (repas léger et tardif). Aux États-Unis, « dinner » est presque toujours le repas du soir."
  },
  {
   "titre": "Les aliments et les boissons",
@@ -109,15 +109,17 @@
  "« bread » /bred/ et « fruit » /fruːt/ : une seule voyelle prononcée ; le i de « fruit » est muet."
 ],
 "erreurs": [
- ["I take my breakfast at 7.", "I have breakfast at 7.", "Pour un repas : « have », sans article."],
- ["Can I have a bread?", "Can I have some bread? / Can I have a piece of bread?", "« Bread » est indénombrable."],
- ["I eat a rice every day.", "I eat rice every day.", "Pas de « a » devant un indénombrable."],
- ["I love raisins, especially fresh ones.", "I love grapes.", "Faux ami : raisin frais = grapes ; raisins = raisins secs."],
- ["My mother is a good cooker.", "My mother is a good cook.", "« Cooker » = la cuisinière (l’appareil)."],
- ["We have the lunch at noon.", "We have lunch at noon.", "Pas d’article devant breakfast, lunch, dinner."],
- ["I eat many fruits.", "I eat a lot of fruit.", "En général, « fruit » s’emploie comme un indénombrable."],
- ["I'd like a cup of tea with a milk.", "I'd like a cup of tea with milk.", "« Milk » est indénombrable : pas de « a »."]
-],
+  ["Can I have a bread?", "Can I have some bread? / Can I have a piece of bread?", "« Bread » est indénombrable."],
+  ["I eat a rice every day.", "I eat rice every day.", "Pas de « a » devant un indénombrable."],
+  ["I love raisins, especially fresh ones.", "I love grapes.", "Faux ami : raisin frais = grapes ; raisins = raisins secs."],
+  ["My mother is a good cooker.", "My mother is a good cook.", "« Cooker » = la cuisinière (l’appareil)."],
+  ["We have the lunch at noon.", "We have lunch at noon.", "Pas d’article devant breakfast, lunch, dinner."],
+  ["I'd like a cup of tea with a milk.", "I'd like a cup of tea with milk.", "« Milk » est indénombrable : pas de « a »."]
+ ],
+ "nuances": [
+  ["I take my breakfast at 7.", "I have breakfast at 7.", "« Take breakfast » se comprend, mais c’est vieilli. Aujourd’hui, on dit « have breakfast »."],
+  ["I eat many fruits.", "I eat a lot of fruit.", "« Fruits » est possible pour parler de plusieurs sortes de fruits. En général, « fruit » est indénombrable."]
+ ],
 "dialogue": {
  "contexte": "À Douala, deux collègues, Brice et Hannah (une Canadienne), choisissent un restaurant pour le déjeuner.",
  "lignes": [

@@ -144,7 +144,7 @@
   {
    "titre": "Word order with a noun",
    "texte": [
-    "With a / an + adjective + noun, the position changes. Fairly, pretty and very go AFTER the article: a fairly long book. Quite goes BEFORE it: quite a long book. Rather can do both: a rather long book, rather a long book."
+    "With a / an + adjective + noun, the position changes. Fairly, pretty and very go AFTER the article: a fairly long book. Quite usually goes BEFORE it: quite a long book. Rather can do both: a rather long book, rather a long book."
    ],
    "exemples": [
     [
@@ -164,7 +164,7 @@
   {
    "titre": "Very or absolutely?",
    "texte": [
-    "Ordinary adjectives take very: very tired, very big. Extreme adjectives do not, because “very” is already inside the word: exhausted = very tired. With them, say absolutely or really."
+    "Ordinary adjectives take very: very tired, very big. Extreme adjectives rarely do, because “very” is already inside the word: exhausted = very tired. With them, say absolutely or really."
    ],
    "tableau": {
     "entetes": [
@@ -222,41 +222,16 @@
   "pretty /ˈprɪti/ has a short i, although it is written with an e."
  ],
  "erreurs": [
-  [
-   "It's a quite good film.",
-   "It's quite a good film.",
-   "Quite goes before a."
-  ],
-  [
-   "I'm very exhausted.",
-   "I'm absolutely exhausted. / I'm really exhausted.",
-   "Extreme adjective: no very."
-  ],
-  [
-   "It's enough big.",
-   "It's big enough.",
-   "Enough after the adjective."
-  ],
-  [
-   "I'm quiet tired.",
-   "I'm quite tired.",
-   "Quiet = not noisy; quite = fairly."
-  ],
-  [
-   "This film is too good! I loved it.",
-   "This film is so good! / This film is really good! I loved it.",
-   "Too means there is a problem."
-  ],
-  [
-   "I like very much this song.",
-   "I like this song very much.",
-   "Very much goes at the end."
-  ],
-  [
-   "It's a bit a problem.",
-   "It's a bit of a problem.",
-   "Before a noun: a bit of a."
-  ]
+  ["It's enough big.", "It's big enough.", "Enough after the adjective."],
+  ["I'm quiet tired.", "I'm quite tired.", "Quiet = not noisy; quite = fairly."],
+  ["I like very much this song.", "I like this song very much.", "Very much goes at the end."],
+  ["It's a bit a problem.", "It's a bit of a problem.", "Before a noun: a bit of a."],
+  ["My room is bit noisy.", "My room is a bit noisy.", "Say a bit, with a."]
+ ],
+ "nuances": [
+  ["It's a quite good film.", "It's quite a good film.", "Quite usually goes before a; a quite + adjective exists, mostly when quite means “completely” (a quite extraordinary film)."],
+  ["I'm very exhausted.", "I'm absolutely exhausted. / I'm really exhausted.", "Exhausted already means “very tired”: very is sometimes heard, but absolutely or really are much more natural."],
+  ["This film is too good! I loved it.", "This film is so good! / This film is really good! I loved it.", "Too normally means more than you want, so a problem; too good meaning “great” is informal."]
  ],
  "dialogue": {
   "contexte": "Back from a weekend in Bruges, Gaëlle answers questions from her friend Tchinda.",
@@ -436,12 +411,12 @@
    "consigne": "Each sentence has one mistake.",
    "items": [
     [
-     "We saw a quite interesting exhibition.",
+     "We saw quite interesting exhibition.",
      "We saw quite an interesting exhibition."
     ],
     [
-     "The weather was very terrible.",
-     "The weather was absolutely terrible. / The weather was really terrible."
+     "He speaks very well English.",
+     "He speaks English very well."
     ],
     [
      "He isn't enough old to drive.",
@@ -486,7 +461,7 @@
   "Scale: a bit < fairly / quite / pretty < very / really < extremely.",
   "Quite a long book, but a fairly long book.",
   "Quite + absolute adjective = completely; not quite = almost.",
-  "Extreme adjective (exhausted, freezing): absolutely, never very.",
+  "Extreme adjective (exhausted, freezing): absolutely or really, rather than very.",
   "Enough after the adjective; too = a problem."
  ],
  "liens": [

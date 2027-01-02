@@ -92,10 +92,12 @@
   ["The house was build in 1990.", "The house was built in 1990.", "Après be, il faut le participe passé (built), pas la base verbale."],
   ["English speaks in Canada.", "English is spoken in Canada.", "La langue ne parle pas : elle est parlée → passif."],
   ["It was happened last week.", "It happened last week.", "Happen n'a pas de complément d'objet : pas de passif."],
-  ["My bag was stolen by someone.", "My bag was stolen.", "By + someone / people n'apporte rien : on le supprime."],
   ["The letters was sent yesterday.", "The letters were sent yesterday.", "Sujet pluriel : were."],
   ["Where were you born in?", "Where were you born?", "Pas de préposition à la fin de « Where were you born? »."],
   ["I am born in 1995.", "I was born in 1995.", "Be born se met au prétérit pour une naissance."]
+ ],
+ "nuances": [
+  ["My bag was stolen by someone.", "My bag was stolen.", "La première phrase est correcte, mais by someone n'apporte rien : on le supprime d'habitude."]
  ],
  "dialogue": {
   "contexte": "Une visite guidée à Bruxelles. Le guide, Marc, présente l'Atomium à un groupe de touristes, dont Fatima, venue de Casablanca.",
@@ -159,7 +161,7 @@
    "consigne": "Chaque phrase contient une erreur. Corrige-la.",
    "items": [
     ["The book was wrote in 1958.", "The book was written in 1958."],
-    ["Coffee grows in Cameroon by farmers.", "Coffee is grown in Cameroon."],
+    ["Coffee grows in Cameroon by farmers.", "Coffee is grown in Cameroon. / Coffee is grown in Cameroon by farmers."],
     ["The accident was happened at night.", "The accident happened at night."],
     ["I am born in Lyon.", "I was born in Lyon."]
    ]

@@ -109,13 +109,15 @@
  ],
  "erreurs": [
   ["two childs", "two children", "Irregular plural."],
-  ["three persons", "three people", "In everyday English, the plural of person is people (persons is formal)."],
   ["citys", "cities", "Consonant + y → ies."],
   ["knifes", "knives", "-fe → -ves."],
   ["informations, advices", "information, advice", "Uncountable: no plural."],
   ["bigs houses", "big houses", "Adjectives don't take -s."],
   ["The news are good.", "The news is good.", "“News” is uncountable: singular verb."],
   ["a ten-euros note", "a ten-euro note", "A noun before another noun stays singular."]
+ ],
+ "nuances": [
+  ["three persons", "three people", "“Persons” is correct, but only in formal or official texts. In everyday English, say people."]
  ],
  "dialogue": {
   "contexte": "Before a picnic in the Parc de la Tête d'Or in Lyon, two flatmates write a shopping list.",
@@ -182,7 +184,7 @@
    "consigne": "Each sentence has one mistake. Correct it.",
    "items": [
     ["I need some informations.", "I need some information."],
-    ["There are ten persons on the bus.", "There are ten people on the bus."],
+    ["There are ten peoples on the bus.", "There are ten people on the bus."],
     ["My jean is blue.", "My jeans are blue."],
     ["They've got two smalls dogs.", "They've got two small dogs."],
     ["Thanks for your advices.", "Thanks for your advice."], ["There is a mistakes in this email.", "There is a mistake in this email."]

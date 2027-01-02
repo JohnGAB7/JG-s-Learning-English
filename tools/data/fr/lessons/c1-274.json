@@ -254,36 +254,15 @@
   "refugee /ˌrefjuˈdʒiː/ : accent à la fin ; asylum /əˈsaɪləm/."
  ],
  "erreurs": [
-  [
-   "I want to demand a visa.",
-   "I want to apply for a visa.",
-   "Demand = exiger."
-  ],
-  [
-   "My demand was accepted.",
-   "My application was accepted. / My application was approved.",
-   "Demande = application."
-  ],
-  [
-   "He immigrated from Italy to Canada. (accent sur le départ)",
-   "He emigrated from Italy. / He immigrated to Canada.",
-   "Emigrate from, immigrate to."
-  ],
-  [
-   "My visa is finished.",
-   "My visa has expired.",
-   "Expire."
-  ],
-  [
-   "I must renovate my passport.",
-   "I must renew my passport.",
-   "Renovate = rénover une maison."
-  ],
-  [
-   "She is Canadian since 2020.",
-   "She has been Canadian since 2020.",
-   "Present perfect avec since."
-  ]
+  ["I want to demand a visa.", "I want to apply for a visa.", "Demand = exiger."],
+  ["My demand was accepted.", "My application was accepted. / My application was approved.", "Demande = application."],
+  ["I must renovate my passport.", "I must renew my passport.", "Renovate = rénover une maison."],
+  ["She is Canadian since 2020.", "She has been Canadian since 2020.", "Present perfect avec since."],
+  ["I'm waiting my permit.", "I'm waiting for my permit.", "Wait FOR."]
+ ],
+ "nuances": [
+  ["He immigrated from Italy to Canada.", "He emigrated from Italy. / He immigrated to Canada.", "Se dit aussi quand on donne le pays d'arrivée ; la règle la plus sûre : emigrate from, immigrate to."],
+  ["My visa is finished.", "My visa has expired.", "Compréhensible à l'oral ; le terme exact, sur un formulaire, est expire."]
  ],
  "dialogue": {
   "contexte": "À l'accueil d'une association d'Halifax, Tidiane, arrivé de Conakry, parle avec Maureen, bénévole.",
@@ -392,7 +371,7 @@
      "apply for"
     ],
     [
-     "He (emigrated / immigrated) from Chile in 1999.",
+     "He (emigrated / exported) from Chile in 1999.",
      "emigrated"
     ],
     [
@@ -466,7 +445,7 @@
      "He has been a citizen since 2015."
     ],
     [
-     "They immigrated from Ireland in 1850.",
+     "They emigrated of Ireland in 1850.",
      "They emigrated from Ireland in 1850."
     ]
    ]
@@ -503,7 +482,7 @@
  "a_retenir": [
   "Apply for, jamais demand.",
   "Emigrate from, immigrate to.",
-  "Un passeport : renew ; un permis : extend.",
+  "Un passeport : renew ; un permis : extend, ou renew selon le formulaire.",
   "Les règles changent : vérifie le site officiel.",
   "Une question par ligne, avec le numéro du dossier."
  ],
