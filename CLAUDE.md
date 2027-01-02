@@ -211,3 +211,7 @@ John reports that the monthly GitHub Actions minutes quota is exhausted and has 
 - **App ID** `com.jgslearningenglish.app`: permanent after the first release. Listing texts, pictures and privacy answers: `mobile/store/`.
 - **Before going live**: JG sets the SMTP and both email templates; `tools/app/account_delete.sql` is applied to Supabase (Google requires account deletion in the app).
 - **Only JG** opens the developer account, pays, keeps the signing key and sends the app. Never commit a key.
+
+## Lessons sent to the phone app (2027-01-02, JG: "une application correcte, à jour")
+- `tools/build.py` also writes `docs/assets/app/v1/` (lessons and Speak units, by `tools/app_content.py`) and `docs/assets/videos.json`. The phone app (`mobile/src/lib/updates.ts`) fetches from there the lessons corrected since it was made. So a lesson corrected in `tools/data/`, built and merged also reaches the phones, without a new version of the app.
+- Nothing more to do when correcting a lesson. Never remove or rename `assets/app/v1/`: installed apps read it. A change of format goes to `v2/`, beside it.
