@@ -1,0 +1,1224 @@
+{
+ "id": "a1-030",
+ "niveau": "A1",
+ "numero": 30,
+ "titre": "How much / how many",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 614.0,
+ "personnages_secondaires": {
+  "Vanele": "infirmiere-pied",
+  "Mama Ngo": "voisine-ainee-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "At Mokolo market in Yaoundé, Vanele is shopping at Mama Ngo's stall.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "How much brothers have you got?",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: How much or how many.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "Almost! Today's lesson: How much / how many."
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: How many brothers have you got?",
+     "pose": "pouce",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "How much / how many",
+    "niveau": "A1",
+    "numero": 30
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "A countable noun can be counted: one egg, two eggs, three people. It has a singular and a plural.",
+     "pose": "presente",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. How many plus plural noun?, How much plus uncountable noun?, How much is it? Or How much does it cost?",
+     "pose": "explique",
+     "duree": 11.1,
+     "ecrit": "Look at the board. How many + plural noun…? · How much + uncountable noun…? · How much is it? / How much does it cost?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "How many + plural noun…? · How much + uncountable noun…? · How much is it? / How much does it cost?",
+    "titre": "Countable or uncountable?",
+    "aide_fr": "Dénombrable ou indénombrable ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rice, bread, sugar, milk, water. Money, time, work. Information, advice, news. Furniture, luggage, homework. Time (minutes, hours).",
+     "pose": "montre",
+     "duree": 7.3,
+     "ecrit": "rice, bread, sugar, milk, water. money, time, work. information, advice, news. furniture, luggage, homework. time (minutes, hours)."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Countable (how many)",
+     "Uncountable (how much)"
+    ],
+    "lignes": [
+     [
+      "eggs, apples, tomatoes",
+      "rice, bread, sugar, milk, water"
+     ],
+     [
+      "people, children, friends",
+      "money, time, work"
+     ],
+     [
+      "euros, dollars, coins",
+      "information, advice, news"
+     ],
+     [
+      "chairs, rooms, bags",
+      "furniture, luggage, homework"
+     ],
+     [
+      "times (occasions)",
+      "time (minutes, hours)"
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “how many” with a plural countable noun. Then use normal question order (lesson 29): how many plus noun plus auxiliary plus subject plus verb.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "Use “how many” with a plural countable noun. Then use normal question order (lesson 29): how many + noun + auxiliary + subject + verb."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Very common patterns: “How many … are there?”, “How many … have you got? Or do you have?”.",
+     "pose": "explique",
+     "duree": 7.7,
+     "ecrit": "Very common patterns: “How many … are there?”, “How many … have you got? / do you have?”."
+    }
+   ],
+   "ecran": {
+    "titre": "How many + plural noun",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Use “how much” with an uncountable noun, which stays singular. So the verb is singular: “How much water is there?”.",
+     "pose": "explique",
+     "duree": 8.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "When the noun is clear, you can leave it out: “I need some sugar. — How much (sugar) do you need?”.",
+     "pose": "explique",
+     "duree": 9.0
+    }
+   ],
+   "ecran": {
+    "titre": "How much + uncountable noun",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For prices, always use “how much”, because we think of money: “How much is it?”. For a plural: “How much are they?” or “How much are these shoes?”.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "For prices, always use “how much”, because we think of money: “How much is it?”. For a plural: “How much are they?” / “How much are these shoes?”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "With the verb “cost”: “How much does it cost?” or “How much do they cost?”. Careful with the order: don't say “How much costs it?”.",
+     "pose": "explique",
+     "duree": 10.7,
+     "ecrit": "With the verb “cost”: “How much does it cost?” / “How much do they cost?”. Careful with the order: don't say “How much costs it?”."
+    }
+   ],
+   "ecran": {
+    "titre": "Asking about prices",
+    "tableau": {
+     "entetes": [
+      "Question",
+      "Answer"
+     ],
+     "lignes": [
+      [
+       "How much is this bag?",
+       "It's 30 euros."
+      ],
+      [
+       "How much are the mangoes?",
+       "They're 500 francs each."
+      ],
+      [
+       "How much does the ticket cost?",
+       "It costs £12."
+      ],
+      [
+       "How much do these shoes cost?",
+       "They cost $80."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You can answer with a number or a quantity expression. “A lot” works with both kinds of noun. “Not many” goes with countable nouns, “not much” with uncountable nouns.",
+     "pose": "explique",
+     "duree": 12.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "Lesson 58 looks at “a few” and “a little” in more detail. “None” means “not one, nothing”.",
+     "pose": "explique",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Answering: a lot, not many, not much…",
+    "tableau": {
+     "entetes": [
+      "Quantity",
+      "With how many",
+      "With how much"
+     ],
+     "lignes": [
+      [
+       "big",
+       "a lot / lots",
+       "a lot / lots"
+      ],
+      [
+       "small",
+       "not many",
+       "not much"
+      ],
+      [
+       "small but some",
+       "a few",
+       "a little"
+      ],
+      [
+       "zero",
+       "none",
+       "none"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How many students are there in your class? — Twenty-two.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "How many plus are there.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "how many + are there."
+    }
+   ],
+   "ecran": {
+    "phrase": "How many students are there in your class? — Twenty-two.",
+    "note": "how many + are there."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How many brothers and sisters have you got?",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "How many plus have you got.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "how many + have you got."
+    }
+   ],
+   "ecran": {
+    "phrase": "How many brothers and sisters have you got?",
+    "note": "how many + have you got."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How many times a week do you go running? — Three times.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Times means occasions (countable).",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "times = occasions (countable)."
+    }
+   ],
+   "ecran": {
+    "phrase": "How many times a week do you go running? — Three times.",
+    "note": "times = occasions (countable)."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How much water do you drink a day? — About two litres.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Water means uncountable.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "water = uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "How much water do you drink a day? — About two litres.",
+    "note": "water = uncountable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How much time have we got? — Ten minutes.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "marvette",
+     "dit": "Time means uncountable.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "time = uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "How much time have we got? — Ten minutes.",
+    "note": "time = uncountable."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How much money do you need?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Money means uncountable.",
+     "pose": "presente",
+     "duree": 1.3,
+     "ecrit": "money = uncountable."
+    }
+   ],
+   "ecran": {
+    "phrase": "How much money do you need?",
+    "note": "money = uncountable."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In “How many”, stress “many”: ⟦haʊ ˈmeni⟧. “Many” sounds like “menny”.",
+     "pose": "ecoute",
+     "duree": 4.7,
+     "ecrit": "In “How many”, stress “many”: /haʊ ˈmeni/. “Many” sounds like “menny”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: How many. Many. Menny.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In “How many”, stress “many”: /haʊ ˈmeni/. “Many” sounds like “menny”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“How much is it?” is linked in one chain: ⟦haʊ ˈmʌtʃ ɪz ɪt⟧ sounds like “how-mu-chi-zit”.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“How much is it?” is linked in one chain: /haʊ ˈmʌtʃ ɪz ɪt/ ≈ “how-mu-chi-zit”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: How much is it? How-mu-chi-zit.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "Your turn. Repeat after me: How much is it?. How-mu-chi-zit.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“How much is it?” is linked in one chain: /haʊ ˈmʌtʃ ɪz ɪt/ ≈ “how-mu-chi-zit”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“A lot of” is ⟦ə ˈlɒt əv⟧ and often sounds like “a lotta” in informal speech.",
+     "pose": "ecoute",
+     "duree": 6.9,
+     "ecrit": "“a lot of” is /ə ˈlɒt əv/ and often sounds like “a lotta” in informal speech."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: A lot of. A lotta.",
+     "pose": "explique",
+     "duree": 4.3,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“a lot of” is /ə ˈlɒt əv/ and often sounds like “a lotta” in informal speech."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Cost” and “costs”: say the final -sts clearly.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“cost” /kɒst/ and “costs” /kɒsts/: say the final -sts clearly."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Cost. Costs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“cost” /kɒst/ and “costs” /kɒsts/: say the final -sts clearly."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Price. The price is on the label.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "price. The price is on the label."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Price means the money you pay for something.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "price means the money you pay for something."
+    }
+   ],
+   "ecran": {
+    "mot": "price",
+    "exemple": "The price is on the label.",
+    "sens": "the money you pay for something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cost. How much does it cost?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "cost. How much does it cost?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cost means have a price of.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "cost means have a price of."
+    }
+   ],
+   "ecran": {
+    "mot": "cost",
+    "exemple": "How much does it cost?",
+    "sens": "have a price of"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Money. I haven't got much money.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "money. I haven't got much money."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Money means coins and notes you use to buy things (uncountable).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "money means coins and notes you use to buy things (uncountable)."
+    }
+   ],
+   "ecran": {
+    "mot": "money",
+    "exemple": "I haven't got much money.",
+    "sens": "coins and notes you use to buy things (uncountable)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Cheap. Bananas are cheap here.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "cheap. Bananas are cheap here."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Cheap means not expensive; low in price.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "cheap means not expensive; low in price."
+    }
+   ],
+   "ecran": {
+    "mot": "cheap",
+    "exemple": "Bananas are cheap here.",
+    "sens": "not expensive; low in price"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Expensive. This hotel is very expensive.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "expensive. This hotel is very expensive."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Expensive means costing a lot of money.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "expensive means costing a lot of money."
+    }
+   ],
+   "ecran": {
+    "mot": "expensive",
+    "exemple": "This hotel is very expensive.",
+    "sens": "costing a lot of money"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Each. They're one euro each.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "each. They're one euro each."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Each means for every one.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "each means for every one."
+    }
+   ],
+   "ecran": {
+    "mot": "each",
+    "exemple": "They're one euro each.",
+    "sens": "for every one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Kilo. A kilo of rice, please.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "kilo. A kilo of rice, please."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Kilo means 1,000 grams.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "kilo means 1,000 grams."
+    }
+   ],
+   "ecran": {
+    "mot": "kilo",
+    "exemple": "A kilo of rice, please.",
+    "sens": "1,000 grams"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "People. How many people are there?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "people. How many people are there?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "People means more than one person.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "people means more than one person."
+    }
+   ],
+   "ecran": {
+    "mot": "people",
+    "exemple": "How many people are there?",
+    "sens": "more than one person"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Altogether. That's ten euros altogether.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "altogether. That's ten euros altogether."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Altogether means in total.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "altogether means in total."
+    }
+   ],
+   "ecran": {
+    "mot": "altogether",
+    "exemple": "That's ten euros altogether.",
+    "sens": "in total"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "A lot of. I drink a lot of water.",
+     "pose": "explique",
+     "duree": 3.9,
+     "ecrit": "a lot of. I drink a lot of water."
+    },
+    {
+     "qui": "marvette",
+     "dit": "A lot of means a large number or amount of.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "a lot of means a large number or amount of."
+    }
+   ],
+   "ecran": {
+    "mot": "a lot of",
+    "exemple": "I drink a lot of water.",
+    "sens": "a large number or amount of"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How much brothers have you got?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How many brothers have you got?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Brothers” is countable: how many.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "How much brothers have you got?",
+    "juste": "How many brothers have you got?",
+    "pourquoi": "“Brothers” is countable: how many.",
+    "aide_fr": "« Brothers » est dénombrable : how many."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How many money do you need?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How much money do you need?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Money” is uncountable: how much.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "How many money do you need?",
+    "juste": "How much money do you need?",
+    "pourquoi": "“Money” is uncountable: how much.",
+    "aide_fr": "« Money » est indénombrable : how much."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How much people are there?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How many people are there?",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“People” is a countable plural.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "How much people are there?",
+    "juste": "How many people are there?",
+    "pourquoi": "“People” is a countable plural.",
+    "aide_fr": "« People » est un pluriel dénombrable."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How much costs it?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How much is it? Or How much does it cost?",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: How much is it? / How much does it cost?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With “cost”, you need “does” in the question.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "How much costs it?",
+    "juste": "How much is it? / How much does it cost?",
+    "pourquoi": "With “cost”, you need “does” in the question.",
+    "aide_fr": "Avec « cost », il faut « does » dans la question."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How many informations do you need?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How much information do you need?",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Information” is uncountable, no s.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "How many informations do you need?",
+    "juste": "How much information do you need?",
+    "pourquoi": "“Information” is uncountable, no s.",
+    "aide_fr": "« Information » est indénombrable, sans s."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "At Mokolo market in Yaoundé, Vanele is shopping at Mama Ngo's stall.",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Mama Ngo": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Vanele",
+     "dit": "Good morning! How much are the mangoes?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "Price of a plural: are."
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "They're two hundred francs each.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "each = for one."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "OK. I'd like six, please. And how much is a kilo of tomatoes?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Price of one thing: is."
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "A kilo is one thousand francs. How many kilos do you want?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "kilos = countable."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Just one. And some rice, please.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "rice = uncountable."
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "How much rice do you need?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "how much + uncountable."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Two kilos. So, how much is that altogether?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "altogether = in total."
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "Four thousand two hundred francs.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "A big number."
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Here you are. Thank you!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "When you give money or a thing."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Vanele": "infirmiere-pied",
+    "Mama Ngo": "voisine-ainee-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Vanele",
+     "dit": "Good morning! How much are the mangoes?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "They're two hundred francs each.",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Vanele",
+     "dit": "OK. I'd like six, please. And how much is a kilo of tomatoes?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "pause": 6.6
+    },
+    {
+     "qui": "Mama Ngo",
+     "dit": "A kilo is one thousand francs. How many kilos do you want?",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with much or many.",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "How … eggs do you need?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “many”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How ___ eggs do you need?",
+    "reponse": "many",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How … milk is there in the fridge?",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “much”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How ___ milk is there in the fridge?",
+    "reponse": "much",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with much or many.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How … people work here?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “many”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How ___ people work here?",
+    "reponse": "many",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Write C (countable) or U (uncountable).",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Water",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "water",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “U”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "water",
+    "reponse": "U",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Egg",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "egg",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “C”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "egg",
+    "reponse": "C",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Write C (countable) or U (uncountable).",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Money",
+     "pose": "reflechi",
+     "duree": 0.4,
+     "ecrit": "money",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “U”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "money",
+    "reponse": "U",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "How many plus plural countable noun: How many children have you got?",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "how many + plural countable noun: How many children have you got?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "How much plus singular uncountable noun: How much water do you drink?",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "how much + singular uncountable noun: How much water do you drink?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Prices: How much is it? Or How much are they? Or How much does it cost? (never “How much costs it?”).",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "Prices: How much is it? / How much are they? / How much does it cost? (never “How much costs it?”)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tricky uncountable nouns: money, time, information, advice, news, furniture, luggage, homework, bread.",
+     "pose": "presente",
+     "duree": 5.1
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "how many + plural countable noun: How many children have you got?",
+     "how much + singular uncountable noun: How much water do you drink?",
+     "Prices: How much is it? / How much are they? / How much does it cost? (never “How much costs it?”).",
+     "Tricky uncountable nouns: money, time, information, advice, news, furniture, luggage, homework, bread."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  27,
+  32
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-030/"
+}

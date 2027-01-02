@@ -1,0 +1,1237 @@
+{
+ "id": "a1-024",
+ "niveau": "A1",
+ "numero": 24,
+ "titre": "Describing a person",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 641.0,
+ "personnages_secondaires": {
+  "Marc": "chauffeur-taxi-pied",
+  "Awa": "serveuse-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "Marc must meet his wife's cousin at Montreal airport. He has never seen her.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "He has blue eyes and blonds hairs.",
+     "pose": "inquiete",
+     "duree": 3.0,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Describing a person.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: He has blue eyes and blond hair.",
+     "pose": "pouce",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "titre": "Describing a person",
+    "niveau": "A1",
+    "numero": 24
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“What does he look like?” asks about appearance: “He's tall with short hair.” “What is he like?” asks about character (or a general opinion): “He's very kind.” “How is he?” asks about health and feelings: “He's fine, thanks.”",
+     "pose": "presente",
+     "duree": 16.3
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Be plus height or character (He's tall and kind), have got plus hair or eyes (He's got short black hair), wear glasses.",
+     "pose": "explique",
+     "duree": 12.0,
+     "ecrit": "Look at the board. be + height / character (He's tall and kind) · have got + hair / eyes (He's got short black hair) · wear glasses."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "be + height / character (He's tall and kind) · have got + hair / eyes (He's got short black hair) · wear glasses",
+    "titre": "Three questions: don't mix them up",
+    "aide_fr": "Trois questions à ne pas confondre"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "She's tall and slim. She's got long hair. She's friendly and funny. She's fine. Or She's a bit tired.",
+     "pose": "montre",
+     "duree": 8.1,
+     "ecrit": "She's tall and slim. She's got long hair. She's friendly and funny. She's fine. / She's a bit tired."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Question",
+     "It asks about…",
+     "Possible answer"
+    ],
+    "lignes": [
+     [
+      "What does she look like?",
+      "appearance",
+      "She's tall and slim. She's got long hair."
+     ],
+     [
+      "What is she like?",
+      "character",
+      "She's friendly and funny."
+     ],
+     [
+      "How is she?",
+      "health, feelings",
+      "She's fine. / She's a bit tired."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For height, body and age, use “be” plus adjective. Adjectives never take an s: “They're tall”, not “They're talls”.",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "For height, body and age, use “be” + adjective. Adjectives never take an s: “They're tall”, not “They're talls”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "For exact height, also use “be”: “He's one metre eighty” or “He's 1.80 m (tall)”. In the UK and the USA, people also use feet and inches: “He's six feet tall”.",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "john",
+     "dit": "“Short” is the opposite of “tall” for people, and of “long” for hair. Don't say “He is little” about an adult: say “He's short”.",
+     "pose": "reflechi",
+     "duree": 10.3
+    }
+   ],
+   "ecran": {
+    "titre": "Height, body and age: be + adjective",
+    "tableau": {
+     "entetes": [
+      "Topic",
+      "Adjectives",
+      "Note"
+     ],
+     "lignes": [
+      [
+       "Height",
+       "tall · short · medium height",
+       "“short” is the opposite of “tall”"
+      ],
+      [
+       "Body",
+       "slim · thin · well-built · a bit overweight",
+       "“slim” is positive; “thin” can be negative"
+      ],
+      [
+       "Age",
+       "young · middle-aged · old / elderly",
+       "“elderly” is polite"
+      ],
+      [
+       "Age (more or less)",
+       "in his twenties · in her forties",
+       "20–29 years old · 40–49 years old"
+      ],
+      [
+       "Looks",
+       "good-looking · pretty · handsome",
+       "pretty: usually women; handsome: usually men"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For hair, eyes and beards, use “have got” or “have”: “She's got brown eyes.” or “She has brown eyes.”",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "For hair, eyes and beards, use “have got” or “have”: “She's got brown eyes.” / “She has brown eyes.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Hair” (on your head) is uncountable: it stays singular, with no “a” and no s. “Her hair is long.” The plural “hairs” means a few single hairs.",
+     "pose": "explique",
+     "duree": 11.6
+    },
+    {
+     "qui": "john",
+     "dit": "No article before “hair” in a description: “She has black hair”, never “She has the black hair”.",
+     "pose": "reflechi",
+     "duree": 7.3
+    }
+   ],
+   "ecran": {
+    "titre": "Hair, eyes and details: have got / wear / with",
+    "tableau": {
+     "entetes": [
+      "Length",
+      "Shape",
+      "Colour"
+     ],
+     "lignes": [
+      [
+       "long · short · shoulder-length",
+       "straight · curly · wavy",
+       "black · brown · fair / blonde · red · grey · white"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For character, use “be” plus adjective: “She's kind.” You can add “very”, “quite” (fairly) and “a bit” (a little). We use “a bit” mostly for negative qualities: “He's a bit lazy.”",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "For character, use “be” + adjective: “She's kind.” You can add “very”, “quite” (fairly) and “a bit” (a little). We use “a bit” mostly for negative qualities: “He's a bit lazy.”"
+    },
+    {
+     "qui": "marvette",
+     "dit": "False friends: “sympathetic” means you understand someone's problems; it does not mean “nice”. “Sensible” means practical and reasonable; a person who cries easily is “sensitive”.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Character",
+    "tableau": {
+     "entetes": [
+      "Positive",
+      "Opposite",
+      "Example"
+     ],
+     "lignes": [
+      [
+       "friendly",
+       "unfriendly",
+       "The staff are very friendly."
+      ],
+      [
+       "kind",
+       "unkind",
+       "It's kind of you to help."
+      ],
+      [
+       "hard-working",
+       "lazy",
+       "Ama is very hard-working."
+      ],
+      [
+       "patient",
+       "impatient",
+       "Teachers need to be patient."
+      ],
+      [
+       "chatty / outgoing",
+       "shy / quiet",
+       "My son is shy with new people."
+      ],
+      [
+       "generous",
+       "mean (UK) / stingy",
+       "My uncle is very generous."
+      ],
+      [
+       "funny",
+       "serious",
+       "Her husband is really funny."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What does your new boss look like? — She's short with grey hair.",
+     "pose": "explique",
+     "duree": 5.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Appearance.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What does your new boss look like? — She's short with grey hair.",
+    "note": "Appearance."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What's your new boss like? — She's very patient.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Character.",
+     "pose": "presente",
+     "duree": 0.4
+    }
+   ],
+   "ecran": {
+    "phrase": "What's your new boss like? — She's very patient.",
+    "note": "Character."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My brother is tall and slim.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be plus two adjectives.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "be + two adjectives."
+    }
+   ],
+   "ecran": {
+    "phrase": "My brother is tall and slim.",
+    "note": "be + two adjectives."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "She's in her thirties.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "She is between 30 and 39.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "She's in her thirties.",
+    "note": "She is between 30 and 39."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "He's got short curly black hair.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Order: length, shape, colour.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "He's got short curly black hair.",
+    "note": "Order: length, shape, colour."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "My grandfather is bald and he has a white beard.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Bald means with no hair.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "bald = with no hair."
+    }
+   ],
+   "ecran": {
+    "phrase": "My grandfather is bald and he has a white beard.",
+    "note": "bald = with no hair."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Hair” and “her” are different: “hair” sounds like “air” with an h. Breathe out for the h.",
+     "pose": "ecoute",
+     "duree": 8.1,
+     "ecrit": "“hair” /heə/ and “her” /hɜː/ are different: “hair” sounds like “air” with an h. Breathe out for the h."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Hair. Her. Air.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“hair” /heə/ and “her” /hɜː/ are different: “hair” sounds like “air” with an h. Breathe out for the h."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Eyes” sounds like “I's”; the final s is a z sound.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“eyes” /aɪz/ sounds like “I's”; the final s is /z/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Eyes. I's.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“eyes” /aɪz/ sounds like “I's”; the final s is /z/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Beard” sounds like “here'd”; “bald” sounds like “bold”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "“beard” /bɪəd/ sounds like “here'd”; “bald” /bɔːld/ sounds like “bold”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Beard. Here'd. Bald. Bold.",
+     "pose": "explique",
+     "duree": 3.9,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“beard” /bɪəd/ sounds like “here'd”; “bald” /bɔːld/ sounds like “bold”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Moustache” is ⟦məˈstɑːʃ⟧ in British English, with the stress on the second syllable.",
+     "pose": "ecoute",
+     "duree": 5.6,
+     "ecrit": "“moustache” is /məˈstɑːʃ/ in British English, with the stress on the second syllable."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Moustache.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“moustache” is /məˈstɑːʃ/ in British English, with the stress on the second syllable."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tall. My son is very tall.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tall. My son is very tall."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tall means higher than most people.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "tall means higher than most people."
+    }
+   ],
+   "ecran": {
+    "mot": "tall",
+    "exemple": "My son is very tall.",
+    "sens": "higher than most people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Short. She's short and slim.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "short. She's short and slim."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Short means not tall (person); not long (hair).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "short means not tall (person); not long (hair)."
+    }
+   ],
+   "ecran": {
+    "mot": "short",
+    "exemple": "She's short and slim.",
+    "sens": "not tall (person); not long (hair)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Slim. He's tall and slim.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "slim. He's tall and slim."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Slim means thin in a nice way.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "slim means thin in a nice way."
+    }
+   ],
+   "ecran": {
+    "mot": "slim",
+    "exemple": "He's tall and slim.",
+    "sens": "thin in a nice way"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Curly. She has curly hair.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "curly. She has curly hair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Curly means with a lot of curls, not straight.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "curly means with a lot of curls, not straight."
+    }
+   ],
+   "ecran": {
+    "mot": "curly",
+    "exemple": "She has curly hair.",
+    "sens": "with a lot of curls, not straight"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Straight. I've got long straight hair.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "straight. I've got long straight hair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Straight means not curly (hair); not bent.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "straight means not curly (hair); not bent."
+    }
+   ],
+   "ecran": {
+    "mot": "straight",
+    "exemple": "I've got long straight hair.",
+    "sens": "not curly (hair); not bent"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Beard. My uncle has a grey beard.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "beard. My uncle has a grey beard."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Beard means hair on a man's chin and face.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "beard means hair on a man's chin and face."
+    }
+   ],
+   "ecran": {
+    "mot": "beard",
+    "exemple": "My uncle has a grey beard.",
+    "sens": "hair on a man's chin and face"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Glasses. I wear glasses for reading.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "glasses. I wear glasses for reading."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Glasses means two pieces of glass you wear to see better.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "glasses means two pieces of glass you wear to see better."
+    }
+   ],
+   "ecran": {
+    "mot": "glasses",
+    "exemple": "I wear glasses for reading.",
+    "sens": "two pieces of glass you wear to see better"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Friendly. The neighbours are very friendly.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "friendly. The neighbours are very friendly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Friendly means nice and kind to other people.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "friendly means nice and kind to other people."
+    }
+   ],
+   "ecran": {
+    "mot": "friendly",
+    "exemple": "The neighbours are very friendly.",
+    "sens": "nice and kind to other people"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Shy. Don't be shy!",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "shy. Don't be shy!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Shy means nervous with people you don't know.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "shy means nervous with people you don't know."
+    }
+   ],
+   "ecran": {
+    "mot": "shy",
+    "exemple": "Don't be shy!",
+    "sens": "nervous with people you don't know"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Funny. My cousin is really funny.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "funny. My cousin is really funny."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Funny means making people laugh.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "funny means making people laugh."
+    }
+   ],
+   "ecran": {
+    "mot": "funny",
+    "exemple": "My cousin is really funny.",
+    "sens": "making people laugh"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He has blue eyes and blonds hairs.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He has blue eyes and blond hair.",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Hair” is uncountable; adjectives never take an s.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "He has blue eyes and blonds hairs.",
+    "juste": "He has blue eyes and blond hair.",
+    "pourquoi": "“Hair” is uncountable; adjectives never take an s.",
+    "aide_fr": "« Hair » est indénombrable ; l’adjectif ne prend jamais de s."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She is very sympathetic. (meaning nice)",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She's very nice. Or She's very friendly.",
+     "pose": "montre",
+     "duree": 3.9,
+     "ecrit": "Oops! Say: She's very nice. / She's very friendly.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“Sympathetic” means understanding someone's problems.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "faux": "She is very sympathetic. (meaning nice)",
+    "juste": "She's very nice. / She's very friendly.",
+    "pourquoi": "“Sympathetic” means understanding someone's problems.",
+    "aide_fr": "« Sympathique » se dit nice ou friendly ; « sympathetic » veut dire compatissant."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How is your brother? — He's tall and slim.",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What does your brother look like? — He's tall and slim.",
+     "pose": "montre",
+     "duree": 5.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "“How is he?” asks about health; for appearance: “What does he look like?”.",
+     "pose": "presente",
+     "duree": 5.6
+    }
+   ],
+   "ecran": {
+    "faux": "How is your brother? — He's tall and slim.",
+    "juste": "What does your brother look like? — He's tall and slim.",
+    "pourquoi": "“How is he?” asks about health; for appearance: “What does he look like?”.",
+    "aide_fr": "« How is he? » demande la santé ; pour le physique : « What does he look like? »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "She has the long hair.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: She has long hair.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No article before “hair” in a description.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "She has the long hair.",
+    "juste": "She has long hair.",
+    "pourquoi": "No article before “hair” in a description.",
+    "aide_fr": "Pas d’article devant « hair » dans une description."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "He has long hair black.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: He has long black hair.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Adjectives go before the noun: length plus colour plus hair.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "Adjectives go before the noun: length + colour + hair."
+    }
+   ],
+   "ecran": {
+    "faux": "He has long hair black.",
+    "juste": "He has long black hair.",
+    "pourquoi": "Adjectives go before the noun: length + colour + hair.",
+    "aide_fr": "L’adjectif se place devant le nom : longueur + couleur + hair."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "Marc must meet his wife's cousin at Montreal airport. He has never seen her.",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Awa": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Marc",
+     "dit": "What does your cousin look like? I don't know her.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Question about appearance."
+    },
+    {
+     "qui": "Awa",
+     "dit": "She's quite tall and slim, and she's got long curly black hair.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "be + height; have got + hair."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Does she wear glasses?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "wear + glasses."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Yes, big red glasses. And she's in her twenties.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Between 20 and 29."
+    },
+    {
+     "qui": "Marc",
+     "dit": "OK. And what's she like? I'm a bit nervous.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Question about character."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Don't worry, she's really friendly and very funny. She's a bit chatty!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Character adjectives."
+    },
+    {
+     "qui": "Marc",
+     "dit": "Great. So: a tall woman with red glasses and curly hair.",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "“with” + details."
+    },
+    {
+     "qui": "Awa",
+     "dit": "Exactly. Her name is Fatou. Here's her number.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "“Here's” = here is."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Marc": "chauffeur-taxi-pied",
+    "Awa": "serveuse-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Marc",
+     "dit": "What does your cousin look like? I don't know her.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "pause": 5.3
+    },
+    {
+     "qui": "Awa",
+     "dit": "She's quite tall and slim, and she's got long curly black hair.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Marc",
+     "dit": "Does she wear glasses?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Awa",
+     "dit": "Yes, big red glasses. And she's in her twenties.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
+     "pose": "presente",
+     "duree": 7.7
+    },
+    {
+     "qui": "john",
+     "dit": "… — He's tall with short hair.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What does he look like?”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "… — He's tall with short hair.",
+    "reponse": "What does he look like?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… — He's very kind and funny.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What is he like?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "… — He's very kind and funny.",
+    "reponse": "What is he like?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Which question goes with the answer: “What does he/she look like?” or “What is he/she like?”?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… — She's got long curly hair.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What does she look like?”.",
+     "pose": "pouce",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "question": "… — She's got long curly hair.",
+    "reponse": "What does she look like?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Give the opposite.",
+     "pose": "presente",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Tall (person)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "tall (person)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “short”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "tall (person)",
+    "reponse": "short",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Long (hair)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "long (hair)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “short”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "long (hair)",
+    "reponse": "short",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Give the opposite.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Curly (hair)",
+     "pose": "reflechi",
+     "duree": 0.9,
+     "ecrit": "curly (hair)",
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “straight”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "curly (hair)",
+    "reponse": "straight",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What does she look like? Means appearance; What is she like? Means character; How is she? Means health.",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "What does she look like? = appearance; What is she like? = character; How is she? = health."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be plus height, age, character: She's tall, young and friendly.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "be + height, age, character: She's tall, young and friendly."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Have got plus hair or eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article.",
+     "pose": "presente",
+     "duree": 9.0,
+     "ecrit": "have got + hair / eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Wear glasses; the man with a beard.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "wear glasses; the man with a beard."
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "What does she look like? = appearance; What is she like? = character; How is she? = health.",
+     "be + height, age, character: She's tall, young and friendly.",
+     "have got + hair / eyes: He's got short curly black hair (length, shape, colour). “Hair” stays singular, with no article.",
+     "wear glasses; the man with a beard."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a1-024/"
+}
