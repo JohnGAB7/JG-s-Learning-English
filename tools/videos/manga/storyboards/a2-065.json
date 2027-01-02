@@ -1,0 +1,1142 @@
+{
+ "id": "a2-065",
+ "niveau": "A2",
+ "numero": 65,
+ "titre": "Both, either, neither",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 691.0,
+ "personnages_secondaires": {
+  "Agent": "responsable-pied",
+  "Sophie": "voisine-tresses-pied",
+  "Jérémy": "etudiant-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a travel agency in Liège, Sophie and her husband cannot choose between two trips.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "The both hotels are full.",
+     "pose": "inquiete",
+     "duree": 2.1,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Both, either, neither.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Both hotels are full. Or Both of the hotels are full.",
+     "pose": "pouce",
+     "duree": 9.4,
+     "ecrit": "By the end of this video, you can say it right: Both hotels are full. / Both of the hotels are full."
+    }
+   ],
+   "ecran": {
+    "titre": "Both, either, neither",
+    "niveau": "A2",
+    "numero": 65
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Both means the two (this one AND that one). Either means one or the other, it doesn't matter which. Neither means not this one and not that one.",
+     "pose": "presente",
+     "duree": 12.0,
+     "ecrit": "Both = the two (this one AND that one). Either = one or the other, it doesn't matter which. Neither = not this one and not that one."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Both plus plural noun, either or neither plus singular noun, both or either or neither of plus thethem, both A and B, either A or B, neither A nor B (positive verb).",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "Look at the board. both + plural noun · either / neither + singular noun · both / either / neither of + the/my/them · both A and B · either A or B · neither A nor B (positive verb)."
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "both + plural noun · either / neither + singular noun · both / either / neither of + the/my/them · both A and B · either A or B · neither A nor B (positive verb)",
+    "titre": "Three words for two things",
+    "aide_fr": "Trois mots pour parler de deux"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Both hotels are near the beach. You can sit at either table. Neither answer is correct.",
+     "pose": "montre",
+     "duree": 6.9
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Word",
+     "Meaning",
+     "+ noun",
+     "Example"
+    ],
+    "lignes": [
+     [
+      "both",
+      "the two",
+      "plural noun",
+      "Both hotels are near the beach."
+     ],
+     [
+      "either",
+      "one or the other",
+      "singular noun",
+      "You can sit at either table."
+     ],
+     [
+      "neither",
+      "not one and not the other",
+      "singular noun",
+      "Neither answer is correct."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Before a determiner (the, my, these…) or a pronoun (us, you, them), use of: both of the films, either of my sisters, neither of them. The noun after of is always plural.",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "With both, of is optional before a noun: both my brothers means both of my brothers. But it is necessary before a pronoun: both of them (never “both them”).",
+     "pose": "explique",
+     "duree": 12.4,
+     "ecrit": "With both, of is optional before a noun: both my brothers = both of my brothers. But it is necessary before a pronoun: both of them (never “both them”)."
+    }
+   ],
+   "ecran": {
+    "titre": "With of: both of, either of, neither of",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Both can also go after the subject, like an adverb: We both like jazz. It goes before the main verb, but after be and after an auxiliary: They are both students. We can both come.",
+     "pose": "explique",
+     "duree": 15.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "At the end of a sentence, after an object pronoun: I love them both ( means I love both of them).",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "At the end of a sentence, after an object pronoun: I love them both (= I love both of them)."
+    }
+   ],
+   "ecran": {
+    "titre": "Where to put both",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To join two things: both A and B (A and B together), either A or B (A or B, one of the two), neither A nor B (not A and not B).",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither … nor is already negative, so the verb stays positive: Neither Paul nor Ana eats meat (not “doesn't eat”). With a negative verb, use either … or: He doesn't eat either meat or fish ( means He eats neither meat nor fish).",
+     "pose": "explique",
+     "duree": 18.0,
+     "ecrit": "Neither … nor is already negative, so the verb stays positive: Neither Paul nor Ana eats meat (not “doesn't eat”). With a negative verb, use either … or: He doesn't eat either meat or fish (= He eats neither meat nor fish)."
+    }
+   ],
+   "ecran": {
+    "titre": "Both … and, either … or, neither … nor",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To say “not one of the two”, use neither: Neither of them came. “Both of them didn't come” sounds strange and is not clear. In the same way, after not, use either: I don't like either of them ( means I like neither of them).",
+     "pose": "explique",
+     "duree": 18.9,
+     "ecrit": "To say “not one of the two”, use neither: Neither of them came. “Both of them didn't come” sounds strange and is not clear. In the same way, after not, use either: I don't like either of them (= I like neither of them)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In short answers, neither or either can stand alone: Tea or coffee? — Either, thanks. (any one) or Neither, thanks. (not one of them).",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "In short answers, neither / either can stand alone: Tea or coffee? — Either, thanks. (any one) / Neither, thanks. (not one of them)."
+    }
+   ],
+   "ecran": {
+    "titre": "Negative sentences and short answers",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Both my parents are teachers.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "My father AND my mother.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "Both my parents are teachers.",
+    "note": "My father AND my mother."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "You can pay by card or in cash. Either way is fine.",
+     "pose": "explique",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "The two options are OK.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "You can pay by card or in cash. Either way is fine.",
+    "note": "The two options are OK."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither bus goes to the airport.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "Not one of the two buses; singular noun.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "phrase": "Neither bus goes to the airport.",
+    "note": "Not one of the two buses; singular noun."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Both of us were tired after the trip.",
+     "pose": "explique",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "Of is necessary before us.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "of is necessary before us."
+    }
+   ],
+   "ecran": {
+    "phrase": "Both of us were tired after the trip.",
+    "note": "of is necessary before us."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Do either of you speak Spanish?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "marvette",
+     "dit": "One of you two, any one.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "phrase": "Do either of you speak Spanish?",
+    "note": "One of you two, any one."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Neither of my brothers lives in Douala.",
+     "pose": "explique",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "Singular verb (careful English).",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Neither of my brothers lives in Douala.",
+    "note": "Singular verb (careful English)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Both: the final “th” is voiceless, as in “think”. Don't say “bot”.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "both /bəʊθ/: the final “th” is voiceless /θ/, as in “think”. Don't say “bot”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Th. Think. Bot.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "both /bəʊθ/: the final “th” is voiceless /θ/, as in “think”. Don't say “bot”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Either: ⟦ˈaɪðə⟧ (common in British English) or ⟦ˈiːðə⟧ (common in American English). Both are correct.",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "either: /ˈaɪðə/ (common in British English) or /ˈiːðə/ (common in American English). Both are correct."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "either: /ˈaɪðə/ (common in British English) or /ˈiːðə/ (common in American English). Both are correct."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Neither: ⟦ˈnaɪðə⟧ or ⟦ˈniːðə⟧, with the voiced of “the”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "neither: /ˈnaɪðə/ or /ˈniːðə/, with the voiced /ð/ of “the”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: The.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "neither: /ˈnaɪðə/ or /ˈniːðə/, with the voiced /ð/ of “the”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Nor sounds like “more” with an n; no final r in British English.",
+     "pose": "ecoute",
+     "duree": 6.0,
+     "ecrit": "nor /nɔː/ sounds like “more” with an n; no final r in British English."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: More.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "nor /nɔː/ sounds like “more” with an n; no final r in British English."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Both. Both my sisters live in Montréal.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "both. Both my sisters live in Montréal."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Both means the two, this one and that one.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "both means the two, this one and that one."
+    }
+   ],
+   "ecran": {
+    "mot": "both",
+    "exemple": "Both my sisters live in Montréal.",
+    "sens": "the two, this one and that one"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Either. You can take either road.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "either. You can take either road."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Either means one or the other.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "either means one or the other."
+    }
+   ],
+   "ecran": {
+    "mot": "either",
+    "exemple": "You can take either road.",
+    "sens": "one or the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither. Neither answer is right.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "neither. Neither answer is right."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither means not one and not the other.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "neither means not one and not the other."
+    }
+   ],
+   "ecran": {
+    "mot": "neither",
+    "exemple": "Neither answer is right.",
+    "sens": "not one and not the other"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Nor. He drinks neither tea nor coffee.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "nor. He drinks neither tea nor coffee."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Nor means and not (after neither).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "nor means and not (after neither)."
+    }
+   ],
+   "ecran": {
+    "mot": "nor",
+    "exemple": "He drinks neither tea nor coffee.",
+    "sens": "and not (after neither)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Choice. That's a difficult choice.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "choice. That's a difficult choice."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Choice means the act of choosing; something you choose.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "choice means the act of choosing; something you choose."
+    }
+   ],
+   "ecran": {
+    "mot": "choice",
+    "exemple": "That's a difficult choice.",
+    "sens": "the act of choosing; something you choose"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trip. We're planning a trip to Kribi.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "trip. We're planning a trip to Kribi."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trip means a journey to a place and back.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "trip means a journey to a place and back."
+    }
+   ],
+   "ecran": {
+    "mot": "trip",
+    "exemple": "We're planning a trip to Kribi.",
+    "sens": "a journey to a place and back"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Twins. The twins both have curly hair.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "twins. The twins both have curly hair."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Twins means two children born at the same time to the same mother.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "twins means two children born at the same time to the same mother."
+    }
+   ],
+   "ecran": {
+    "mot": "twins",
+    "exemple": "The twins both have curly hair.",
+    "sens": "two children born at the same time to the same mother"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I don't mind. Tea or coffee? — I don't mind.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "I don't mind means it's the same for me.",
+     "pose": "presente",
+     "duree": 3.9
+    }
+   ],
+   "ecran": {
+    "mot": "I don't mind",
+    "exemple": "Tea or coffee? — I don't mind.",
+    "sens": "it's the same for me"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Way. You can go either way.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "way. You can go either way."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Way means a road or route; a method.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "way means a road or route; a method."
+    }
+   ],
+   "ecran": {
+    "mot": "way",
+    "exemple": "You can go either way.",
+    "sens": "a road or route; a method"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The both hotels are full.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Both hotels are full. Or Both of the hotels are full.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: Both hotels are full. / Both of the hotels are full.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "No article before both.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The both hotels are full.",
+    "juste": "Both hotels are full. / Both of the hotels are full.",
+    "pourquoi": "No article before both.",
+    "aide_fr": "Pas d'article devant both."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Both them are from Yaoundé.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Both of them are from Yaoundé. Or They are both from Yaoundé.",
+     "pose": "montre",
+     "duree": 6.0,
+     "ecrit": "Oops! Say: Both of them are from Yaoundé. / They are both from Yaoundé.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Before a pronoun, of is necessary.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "Both them are from Yaoundé.",
+    "juste": "Both of them are from Yaoundé. / They are both from Yaoundé.",
+    "pourquoi": "Before a pronoun, of is necessary.",
+    "aide_fr": "Devant un pronom, of est obligatoire."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Neither of them didn't call.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither of them called.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither is already negative: no double negative.",
+     "pose": "presente",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "faux": "Neither of them didn't call.",
+    "juste": "Neither of them called.",
+    "pourquoi": "Neither is already negative: no double negative.",
+    "aide_fr": "Neither est déjà négatif : pas de double négation."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Neither Léa nor Tom don't drive.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither Léa nor Tom drives.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "With neither … nor, the verb stays positive.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Neither Léa nor Tom don't drive.",
+    "juste": "Neither Léa nor Tom drives.",
+    "pourquoi": "With neither … nor, the verb stays positive.",
+    "aide_fr": "Avec neither … nor, le verbe reste affirmatif."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Both of my brothers don't smoke.",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Neither of my brothers smokes.",
+     "pose": "montre",
+     "duree": 3.0,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "For “not one of the two”, use neither.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Both of my brothers don't smoke.",
+    "juste": "Neither of my brothers smokes.",
+    "pourquoi": "For “not one of the two”, use neither.",
+    "aide_fr": "Pour « aucun des deux », on utilise neither."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a travel agency in Liège, Sophie and her husband cannot choose between two trips.",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Sophie": "voisine-tresses-pied",
+    "Jérémy": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Agent",
+     "dit": "So, you can choose either Lisbon or Prague. Both trips are five days long.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "either … or; both + plural noun."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "We both love old cities. What's the difference?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "both before the main verb."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Lisbon is by the sea, and Prague has beautiful bridges. Both of them are lovely in May.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "note": "both of + pronoun."
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Are the hotels in the centre?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "A question."
+    },
+    {
+     "qui": "Agent",
+     "dit": "Yes, both hotels are in the old town, and neither hotel is expensive.",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "neither + singular noun, positive verb."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "I don't speak Portuguese or Czech.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "not … or."
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Me neither! But neither language is a problem. People speak English in both cities.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "note": "Me neither = I don't either."
+    },
+    {
+     "qui": "Agent",
+     "dit": "That's right. Either city is a good choice.",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "either = any one of the two."
+    },
+    {
+     "qui": "Sophie",
+     "dit": "OK… Let's go to Lisbon this year and Prague next year!",
+     "pose": "neutre",
+     "duree": 4.7,
+     "note": "A happy solution."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Agent": "responsable-pied",
+    "Sophie": "voisine-tresses-pied",
+    "Jérémy": "etudiant-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Agent",
+     "dit": "So, you can choose either Lisbon or Prague. Both trips are five days long.",
+     "pose": "neutre",
+     "duree": 6.0,
+     "pause": 7.0
+    },
+    {
+     "qui": "Sophie",
+     "dit": "We both love old cities. What's the difference?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Agent",
+     "dit": "Lisbon is by the sea, and Prague has beautiful bridges. Both of them are lovely in May.",
+     "pose": "neutre",
+     "duree": 7.3,
+     "pause": 8.3
+    },
+    {
+     "qui": "Jérémy",
+     "dit": "Are the hotels in the centre?",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with both, either or neither.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with both, either or neither.",
+     "pose": "presente",
+     "duree": 3.4
+    },
+    {
+     "qui": "john",
+     "dit": "… my parents are from Bafoussam. (my father and my mother)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Both”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ my parents are from Bafoussam. (my father and my mother)",
+    "reponse": "Both",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with both, either or neither.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "You can come on Friday or Saturday. … day is OK for me.",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Either”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "You can come on Friday or Saturday. ___ day is OK for me.",
+    "reponse": "Either",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with both, either or neither.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "… shop was open, so we went home. (not one of the two)",
+     "pose": "reflechi",
+     "duree": 5.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Neither”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "___ shop was open, so we went home. (not one of the two)",
+    "reponse": "Neither",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with of or Ø (nothing). Sometimes both are possible.",
+     "pose": "presente",
+     "duree": 5.1
+    },
+    {
+     "qui": "john",
+     "dit": "Both … them like football.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Both ___ them like football.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Neither … bike is new.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Ø”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Neither ___ bike is new.",
+    "reponse": "Ø",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with of or Ø (nothing). Sometimes both are possible.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Either … my friends can help you.",
+     "pose": "reflechi",
+     "duree": 3.0,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “of”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Either ___ my friends can help you.",
+    "reponse": "of",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Both, either, neither: only for two things (otherwise all, any, none).",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Both plus plural noun; either or neither plus singular noun; with of plus thethem, plural noun.",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Both + plural noun; either / neither + singular noun; with of + the/my/them, plural noun."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Never “the both”; both of plus pronoun (both of them); position: We both like… or They are both…",
+     "pose": "presente",
+     "duree": 7.7,
+     "ecrit": "Never “the both”; both of + pronoun (both of them); position: We both like… / They are both…"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Neither is negative: no not with it. After not, use either.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Both, either, neither: only for two things (otherwise all, any, none).",
+     "Both + plural noun; either / neither + singular noun; with of + the/my/them, plural noun.",
+     "Never “the both”; both of + pronoun (both of them); position: We both like… / They are both…",
+     "Neither is negative: no not with it. After not, use either."
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-065/"
+}

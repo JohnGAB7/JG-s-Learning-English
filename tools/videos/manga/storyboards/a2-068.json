@@ -1,0 +1,1150 @@
+{
+ "id": "a2-068",
+ "niveau": "A2",
+ "numero": 68,
+ "titre": "Subject questions (Who called?)",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 642.0,
+ "personnages_secondaires": {
+  "Yasmine": "cliente-pied",
+  "Lucas": "voisin-chemise-jaune-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a shared flat in Brussels, Yasmine comes home from work and finds the kitchen in a mess.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "Who did call you? (neutral question)",
+     "pose": "inquiete",
+     "duree": 2.6,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: Subject questions (Who called?).",
+     "pose": "presente",
+     "duree": 3.0
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: Who called you?",
+     "pose": "pouce",
+     "duree": 6.0
+    }
+   ],
+   "ecran": {
+    "titre": "Subject questions (Who called?)",
+    "niveau": "A2",
+    "numero": 68
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Compare: Anna called Marc. If you don't know the person who called (the subject), you ask: Who called Marc?, so Anna. If you don't know the person who received the call (the object), you ask: Who did Anna call?, so Marc.",
+     "pose": "presente",
+     "duree": 17.6,
+     "ecrit": "Compare: Anna called Marc. If you don't know the person who called (the subject), you ask: Who called Marc? → Anna. If you don't know the person who received the call (the object), you ask: Who did Anna call? → Marc."
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. Subject question: Who or What or Which plus noun or How many plus noun plus verb (no auxiliary), Who called?, Object question: Who plus did plus subject plus base form?, Who did you call?",
+     "pose": "explique",
+     "duree": 17.6,
+     "ecrit": "Look at the board. Subject question: Who / What / Which + noun / How many + noun + verb (no auxiliary) · Who called? · Object question: Who + did + subject + base form? · Who did you call?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "Subject question: Who / What / Which + noun / How many + noun + verb (no auxiliary) · Who called? · Object question: Who + did + subject + base form? · Who did you call?",
+    "titre": "Subject or object?",
+    "aide_fr": "Sujet ou complément ?"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Who did Anna call?, so Marc. Who does Tom love?, so Léa. What did the dog eat?, so My sandwich.",
+     "pose": "montre",
+     "duree": 8.6,
+     "ecrit": "Who did Anna call? → Marc. Who does Tom love? → Léa. What did the dog eat? → My sandwich."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Sentence",
+     "Subject question",
+     "Object question"
+    ],
+    "lignes": [
+     [
+      "Anna called Marc.",
+      "Who called Marc? → Anna.",
+      "Who did Anna call? → Marc."
+     ],
+     [
+      "Tom loves Léa.",
+      "Who loves Léa? → Tom.",
+      "Who does Tom love? → Léa."
+     ],
+     [
+      "The dog ate my sandwich.",
+      "What ate my sandwich? → The dog.",
+      "What did the dog eat? → My sandwich."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "In the present, the verb takes the -s of he or she or it, because who and what work like “he or she or it”: Who lives here? Who wants coffee? What makes you happy?",
+     "pose": "explique",
+     "duree": 15.0,
+     "ecrit": "In the present, the verb takes the -s of he / she / it, because who and what work like “he / she / it”: Who lives here? Who wants coffee? What makes you happy?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the past, use the past simple form directly: Who broke the window? What happened? Who won the match?",
+     "pose": "explique",
+     "duree": 8.1
+    }
+   ],
+   "ecran": {
+    "titre": "The form: Who / What + verb",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Question words followed by a noun can also be subjects: Which team won? Whose phone is ringing? How many people came?",
+     "pose": "explique",
+     "duree": 9.0
+    },
+    {
+     "qui": "marvette",
+     "dit": "Compare: How many people came? (subject: people came) or How many people did you invite? (object: you invited people).",
+     "pose": "explique",
+     "duree": 8.1,
+     "ecrit": "Compare: How many people came? (subject: people came) / How many people did you invite? (object: you invited people)."
+    }
+   ],
+   "ecran": {
+    "titre": "Which, whose, how many as subjects",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The short answer uses the subject plus the auxiliary for the tense: Who called? — Anna did. Who lives here? — My aunt does. Who is ready? — I am.",
+     "pose": "explique",
+     "duree": 12.9,
+     "ecrit": "The short answer uses the subject + the auxiliary for the tense: Who called? — Anna did. Who lives here? — My aunt does. Who is ready? — I am."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In speech, people often answer with just the name or an object pronoun: Who wants tea? — Me! (very common), or more carefully: I do.",
+     "pose": "explique",
+     "duree": 10.7
+    }
+   ],
+   "ecran": {
+    "titre": "Answering a subject question",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Trap 1: adding did from habit. “Who did call you?” is not the normal question (a stressed did is only possible for strong emphasis). The normal form is Who called you?",
+     "pose": "explique",
+     "duree": 13.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Trap 2: forgetting the -s in the present. Who knows the answer? (not “Who know”).",
+     "pose": "explique",
+     "duree": 6.4
+    }
+   ],
+   "ecran": {
+    "titre": "The most common traps",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Who called you last night?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "Someone called you: who means subject.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Someone called you: who = subject."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who called you last night?",
+    "note": "Someone called you: who = subject."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who did you call last night?",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "You called someone: who means object.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "You called someone: who = object."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who did you call last night?",
+    "note": "You called someone: who = object."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Who wants more rice?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Present: wants with -s.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Who wants more rice?",
+    "note": "Present: wants with -s."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What happened at the station?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Past: happened, not “did happen”.",
+     "pose": "presente",
+     "duree": 2.1
+    }
+   ],
+   "ecran": {
+    "phrase": "What happened at the station?",
+    "note": "Past: happened, not “did happen”."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Who broke my glasses?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Broke means past of break.",
+     "pose": "presente",
+     "duree": 2.1,
+     "ecrit": "broke = past of break."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who broke my glasses?",
+    "note": "broke = past of break."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who can drive?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Modal plus base form.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Modal + base form."
+    }
+   ],
+   "ecran": {
+    "phrase": "Who can drive?",
+    "note": "Modal + base form."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "In a subject question, the stress often falls on the verb and the main information: Who CALLED? What HAPPENED?",
+     "pose": "ecoute",
+     "duree": 8.1
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me.",
+     "pose": "explique",
+     "duree": 2.1,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "In a subject question, the stress often falls on the verb and the main information: Who CALLED? What HAPPENED?"
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who: breathe out the h clearly; don't say “oo”.",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "who /huː/: breathe out the h clearly; don't say “oo”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Oo.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "who /huː/: breathe out the h clearly; don't say “oo”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Happened: the -ed ending is d, not.",
+     "pose": "ecoute",
+     "duree": 3.9,
+     "ecrit": "happened /ˈhæpənd/: the -ed ending is /d/, not /ɪd/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Not.",
+     "pose": "explique",
+     "duree": 2.6,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "happened /ˈhæpənd/: the -ed ending is /d/, not /ɪd/."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Who's means Who is or Who has: Who's there?",
+     "pose": "ecoute",
+     "duree": 4.3,
+     "ecrit": "Who's = Who is or Who has: Who's there? /huːz/."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Who's there?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "Your turn. Repeat after me: Who's there?.",
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "Who's = Who is or Who has: Who's there? /huːz/."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Happen. What happened yesterday?",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "happen. What happened yesterday?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Happen means take place (an event).",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "happen means take place (an event)."
+    }
+   ],
+   "ecran": {
+    "mot": "happen",
+    "exemple": "What happened yesterday?",
+    "sens": "take place (an event)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Break. Who broke the window?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "break. Who broke the window?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Break means make something go into pieces or stop working.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "break means make something go into pieces or stop working."
+    }
+   ],
+   "ecran": {
+    "mot": "break",
+    "exemple": "Who broke the window?",
+    "sens": "make something go into pieces or stop working"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Win. Which team won?",
+     "pose": "explique",
+     "duree": 1.7,
+     "ecrit": "win. Which team won?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Win means be the best in a game or competition.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "win means be the best in a game or competition."
+    }
+   ],
+   "ecran": {
+    "mot": "win",
+    "exemple": "Which team won?",
+    "sens": "be the best in a game or competition"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Invite. Who did you invite?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "invite. Who did you invite?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Invite means ask someone to come to a party, a meal….",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "invite means ask someone to come to a party, a meal…."
+    }
+   ],
+   "ecran": {
+    "mot": "invite",
+    "exemple": "Who did you invite?",
+    "sens": "ask someone to come to a party, a meal…"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Ring. Whose phone is ringing?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "ring. Whose phone is ringing?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Ring means make a sound (a phone, a bell).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "ring means make a sound (a phone, a bell)."
+    }
+   ],
+   "ecran": {
+    "mot": "ring",
+    "exemple": "Whose phone is ringing?",
+    "sens": "make a sound (a phone, a bell)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Promise. He promised to help.",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "promise. He promised to help."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Promise means say that you will certainly do something.",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "promise means say that you will certainly do something."
+    }
+   ],
+   "ecran": {
+    "mot": "promise",
+    "exemple": "He promised to help.",
+    "sens": "say that you will certainly do something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Fridge. The milk is in the fridge.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "fridge. The milk is in the fridge."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Fridge means a cold box in the kitchen for food.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "fridge means a cold box in the kitchen for food."
+    }
+   ],
+   "ecran": {
+    "mot": "fridge",
+    "exemple": "The milk is in the fridge.",
+    "sens": "a cold box in the kitchen for food"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Plate. Put the plates on the table.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "plate. Put the plates on the table."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Plate means a flat dish for food.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "plate means a flat dish for food."
+    }
+   ],
+   "ecran": {
+    "mot": "plate",
+    "exemple": "Put the plates on the table.",
+    "sens": "a flat dish for food"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Absent. Who was absent today?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "absent. Who was absent today?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Absent means not present, not there.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "absent means not present, not there."
+    }
+   ],
+   "ecran": {
+    "mot": "absent",
+    "exemple": "Who was absent today?",
+    "sens": "not present, not there"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Who did call you? (neutral question)",
+     "pose": "explique",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Who called you?",
+     "pose": "montre",
+     "duree": 2.1,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a neutral question where who is the subject: no did. (A stressed DID is only for emphasis.)",
+     "pose": "presente",
+     "duree": 7.7
+    }
+   ],
+   "ecran": {
+    "faux": "Who did call you? (neutral question)",
+    "juste": "Who called you?",
+    "pourquoi": "In a neutral question where who is the subject: no did. (A stressed DID is only for emphasis.)",
+    "aide_fr": "Question neutre où who est sujet : pas de did. (Did accentué seulement pour insister.)"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "What did happen? (neutral question)",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: What happened?",
+     "pose": "montre",
+     "duree": 1.7,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "In a neutral question where what is the subject: no did.",
+     "pose": "presente",
+     "duree": 4.7
+    }
+   ],
+   "ecran": {
+    "faux": "What did happen? (neutral question)",
+    "juste": "What happened?",
+    "pourquoi": "In a neutral question where what is the subject: no did.",
+    "aide_fr": "Question neutre où what est sujet : pas de did."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Who know the answer?",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Who knows the answer?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Who plus he or she or it form of the verb.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "Who + he / she / it form of the verb."
+    }
+   ],
+   "ecran": {
+    "faux": "Who know the answer?",
+    "juste": "Who knows the answer?",
+    "pourquoi": "Who + he / she / it form of the verb.",
+    "aide_fr": "Who + verbe à la 3e personne du singulier."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "Who you called?",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: Who did you call?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "If who is the object, you need did.",
+     "pose": "presente",
+     "duree": 3.4
+    }
+   ],
+   "ecran": {
+    "faux": "Who you called?",
+    "juste": "Who did you call?",
+    "pourquoi": "If who is the object, you need did.",
+    "aide_fr": "Si who est complément, il faut did."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "How many people did come?",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: How many people came?",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "How many people is the subject.",
+     "pose": "presente",
+     "duree": 2.6
+    }
+   ],
+   "ecran": {
+    "faux": "How many people did come?",
+    "juste": "How many people came?",
+    "pourquoi": "How many people is the subject.",
+    "aide_fr": "How many people est sujet."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a shared flat in Brussels, Yasmine comes home from work and finds the kitchen in a mess.",
+   "personnages": {
+    "Yasmine": "cliente-pied",
+    "Lucas": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Yasmine",
+     "dit": "What happened here? Who used all the plates?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Two subject questions."
+    },
+    {
+     "qui": "Lucas",
+     "dit": "Not me! Théo did. He cooked for his friends.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "Short answer: Théo did."
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "How many people came?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "How many people = subject."
+    },
+    {
+     "qui": "Lucas",
+     "dit": "About ten. And who did he invite? Half of his football team!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "Object question: who did he invite."
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "Great… And who's going to wash all this?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Subject question with be going to."
+    },
+    {
+     "qui": "Lucas",
+     "dit": "Théo is. He promised.",
+     "pose": "neutre",
+     "duree": 1.7,
+     "note": "Short answer with be."
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "Hmm. Who ate my yoghurt? It was in the fridge.",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "Subject question in the past."
+    },
+    {
+     "qui": "Lucas",
+     "dit": "I don't know… Which yoghurt? The one with strawberries?",
+     "pose": "neutre",
+     "duree": 3.9,
+     "note": "which + noun."
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "Yes! Lucas… what did you eat for breakfast?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "note": "Object question: what did you eat."
+    },
+    {
+     "qui": "Lucas",
+     "dit": "Er… a strawberry yoghurt. Sorry!",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "The mystery is solved."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Yasmine": "cliente-pied",
+    "Lucas": "voisin-chemise-jaune-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "What happened here? Who used all the plates?",
+     "pose": "neutre",
+     "duree": 3.4,
+     "pause": 4.4
+    },
+    {
+     "qui": "Lucas",
+     "dit": "Not me! Théo did. He cooked for his friends.",
+     "pose": "neutre",
+     "duree": 3.9,
+     "pause": 4.9
+    },
+    {
+     "qui": "Yasmine",
+     "dit": "How many people came?",
+     "pose": "neutre",
+     "duree": 1.7,
+     "pause": 2.7
+    },
+    {
+     "qui": "Lucas",
+     "dit": "About ten. And who did he invite? Half of his football team!",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the sentence, then ask two questions with who: one about the subject and one about the object.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Read the sentence, then ask two questions with who: one about the subject and one about the object.",
+     "pose": "presente",
+     "duree": 8.6
+    },
+    {
+     "qui": "john",
+     "dit": "Paul helped Awa.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Who helped Awa? (Paul) or Who did Paul help? (Awa)”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “Who helped Awa? (Paul) / Who did Paul help? (Awa)”."
+    }
+   ],
+   "ecran": {
+    "question": "Paul helped Awa.",
+    "reponse": "Who helped Awa? (Paul) / Who did Paul help? (Awa)",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the sentence, then ask two questions with who: one about the subject and one about the object.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "My mother phoned the doctor.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Who phoned the doctor? Or Who did your mother phone?”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “Who phoned the doctor? / Who did your mother phone?”."
+    }
+   ],
+   "ecran": {
+    "question": "My mother phoned the doctor.",
+    "reponse": "Who phoned the doctor? / Who did your mother phone?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Read the sentence, then ask two questions with who: one about the subject and one about the object.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Sara loves Karim.",
+     "pose": "reflechi",
+     "duree": 1.3,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Who loves Karim? Or Who does Sara love?”.",
+     "pose": "pouce",
+     "duree": 4.7,
+     "ecrit": "The answer is “Who loves Karim? / Who does Sara love?”."
+    }
+   ],
+   "ecran": {
+    "question": "Sara loves Karim.",
+    "reponse": "Who loves Karim? / Who does Sara love?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Ask the subject question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Ask the subject question for the part in CAPITALS.",
+     "pose": "presente",
+     "duree": 4.7
+    },
+    {
+     "qui": "john",
+     "dit": "MY BROTHER lives in Toronto.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Who lives in Toronto?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "MY BROTHER lives in Toronto.",
+    "reponse": "Who lives in Toronto?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Ask the subject question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "SOMETHING STRANGE happened last night.",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “What happened last night?”.",
+     "pose": "pouce",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "question": "SOMETHING STRANGE happened last night.",
+    "reponse": "What happened last night?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Ask the subject question for the part in CAPITALS.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "CAMEROON won the match.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “Who won the match? Or Which team won the match?”.",
+     "pose": "pouce",
+     "duree": 5.6,
+     "ecrit": "The answer is “Who won the match? / Which team won the match?”."
+    }
+   ],
+   "ecran": {
+    "question": "CAMEROON won the match.",
+    "reponse": "Who won the match? / Which team won the match?",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Subject question: Who or What plus verb, no do or does or did (Who called? What happened?).",
+     "pose": "presente",
+     "duree": 7.3,
+     "ecrit": "Subject question: Who / What + verb, no do / does / did (Who called? What happened?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Object question: Who or What plus did plus subject plus base form (Who did you call?).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Object question: Who / What + did + subject + base form (Who did you call?)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "In the present: Who lives? (singular verb with -s).",
+     "pose": "presente",
+     "duree": 3.9,
+     "ecrit": "In the present: Who lives…? (singular verb with -s)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Which or Whose or How many plus noun can be subjects: How many people came?",
+     "pose": "presente",
+     "duree": 6.4,
+     "ecrit": "Which / Whose / How many + noun can be subjects: How many people came?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Subject question: Who / What + verb, no do / does / did (Who called? What happened?).",
+     "Object question: Who / What + did + subject + base form (Who did you call?).",
+     "In the present: Who lives…? (singular verb with -s).",
+     "Which / Whose / How many + noun can be subjects: How many people came?"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-068/"
+}
