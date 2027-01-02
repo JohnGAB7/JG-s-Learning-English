@@ -228,7 +228,7 @@ def page(title, body, depth, rel, current="", desc=""):
 <main id="content">{body}</main>
 <footer class="footer"><div class="footer-inner">
 <div><h3>{e(SITE)}</h3><p><strong>{t("Learn for life. Understand the world.", "Apprendre pour la vie. Comprendre le monde.")}</strong></p><p>{t("English from A1 to C1, one lesson at a time. Understand the rule, hear it, say it, then talk about your own life.", "L’anglais de A1 à C1, une leçon à la fois. Comprendre la règle, l’entendre, la dire, puis parler de sa propre vie.")}</p><p>{t("An independent learning project, companion to the “Grandir chaque jour” newsletter.", "Un projet d’apprentissage indépendant, compagnon de la newsletter « Grandir chaque jour ».")}</p><p><a class="text-link" lang="{t("fr", "en")}" href="{fr_url if LANG == "en" else en_url}">{t("Version française (explications en français) →", "English version (everything in English) →")}</a></p></div>
-<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumé (PDF)")}</a><a class="install-link" href="{up}app/">{t("Install the app", "Installer l’application")}</a><a href="{up}account/#privacy">{t("Privacy and account deletion", "Confidentialité et suppression du compte")}</a></div></div>
+<div><h3>{t("Explore", "Explorer")}</h3><div class="footer-links">{foot}<a href="{up}account/">{t("Sign in", "Connexion")}</a><a href="{up}fiches/">{t("Summary sheets (PDF)", "Fiches résumé (PDF)")}</a><a class="install-link" href="{up}app/">{t("Install the app", "Installer l’application")}</a><a href="{up}privacy/">{t("Privacy", "Confidentialité")}</a><a href="{up}account/#privacy">{t("Delete my account", "Supprimer mon compte")}</a></div></div>
 <div><h3>{t("Useful tools", "Outils utiles")}</h3><div class="footer-links"><a href="https://dictionary.cambridge.org/" target="_blank" rel="noopener">Cambridge Dictionary ↗</a><a href="https://www.efset.org/" target="_blank" rel="noopener">{t("Test your level (EF SET)", "Tester son niveau (EF SET)")} ↗</a><a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki ↗</a><a href="https://www.youtube.com/@JGsLearningEnglish" target="_blank" rel="noopener">{t("Our YouTube channel", "Notre chaîne YouTube")} ↗</a><a href="https://www.instagram.com/jgs.learning.english/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@jgs.learning.english" target="_blank" rel="noopener">TikTok ↗</a></div></div>
 </div><div class="footer-bottom"><span>© {e(SITE)} · {t("Independent learning project", "Projet d’apprentissage indépendant")}</span><span>{t("Written with the help of Claude (AI) and reviewed by the author.", "Rédigé avec l’aide de Claude (IA) et relu par l’auteur.")}</span></div></footer>
 <script src="{aup}assets/js/site.js" defer></script><script src="{aup}assets/js/account.js" defer></script></body></html>
@@ -1098,7 +1098,9 @@ def build_account():
             + f'<p><a class="button button-primary" href="../space/">{t("See my progress →", "Voir mes progrès →")}</a></p>'
             + f'<p><button class="button button-primary" type="button" data-account-sync>{t("Sync now", "Synchroniser maintenant")}</button> '
             + f'<button class="button" type="button" data-account-signout>{t("Sign out", "Se déconnecter")}</button></p>'
-            + f'<p><a class="text-link" href="#privacy">{t("Delete my account", "Supprimer mon compte")}</a></p></div>'
+            + f'<p><button class="button" type="button" data-account-delete>{t("Delete my account", "Supprimer mon compte")}</button></p>'
+            + f'<div class="account-warning" data-account-delete-sure hidden><p>{t("Delete your account and the progress saved on it? This cannot be undone.", "Supprimer ton compte et la progression qui y est enregistrée ? C’est définitif.")}</p>'
+            + f'<p><button class="button" type="button" data-account-delete-no>{t("Cancel", "Annuler")}</button> <button class="button button-primary" type="button" data-account-delete-yes>{t("Yes, delete", "Oui, supprimer")}</button></p></div></div>'
             + f'<details class="account-more"><summary>{t("What is synced, privacy", "Ce qui est synchronisé, confidentialité")}</summary><h3>{t("What is synced", "Ce qui est synchronisé")}</h3><ul>'
             + f'<li>{t("Lessons you marked as finished.", "Les leçons marquées comme terminées.")}</li>'
             + f'<li>{t("Completed Practice Studio activities.", "Les activités terminées des Ateliers.")}</li>'
@@ -1109,15 +1111,38 @@ def build_account():
             + f'<li>{t("Stored: your email address (to send the sign-in code) and, for each finished item, its identifier and the date. Nothing else: no name, no profile, no tracking.", "Stocké : ton adresse e-mail (pour envoyer le code de connexion) et, pour chaque élément terminé, son identifiant et la date. Rien d’autre : ni nom, ni profil, ni pistage.")}</li>'
             + f'<li>{t("Hosted by Supabase. Each learner can only read and change their own progress (row-level security).", "Hébergé par Supabase. Chaque apprenant ne peut lire et modifier que sa propre progression (sécurité par ligne).")}</li>'
             + f'<li>{t("Never shared, never sold, never used for advertising.", "Jamais partagé, jamais vendu, jamais utilisé pour de la publicité.")}</li>'
-            + f'<li>{t("How long: your data is kept as long as your account exists. When you ask for deletion, the account and all its progress are erased within 30 days.", "Durée de conservation : tes données sont gardées tant que ton compte existe. Quand tu demandes la suppression, le compte et toute sa progression sont effacés sous 30 jours.")}</li></ul>'
+            + f'<li>{t("How long: your data is kept as long as your account exists. You can delete it yourself at any time from this page: the account and its progress are erased at once. By email, it takes up to 30 days.", "Durée de conservation : tes données sont gardées tant que ton compte existe. Tu peux le supprimer toi-même à tout moment depuis cette page : le compte et sa progression sont effacés aussitôt. Par e-mail, il faut compter 30 jours au plus.")}</li></ul>'
             + f'<h3>{t("Counting in the installed app", "Comptage dans l’application installée")}</h3><p>{t("Only if you say yes at the first launch, the app adds 1 to a daily total when it is installed, then if you come back after 1, 7 and 30 days. The dates stay on your phone. The total contains no name, no identifier and no address, and serves only to know whether the app is useful. As with any request on the internet, our host Supabase sees your IP address in its technical logs; we do not use it to count.", "Seulement si tu dis oui au premier lancement, l’application ajoute 1 à un total par jour quand elle est installée, puis si tu reviens après 1, 7 et 30 jours. Les dates restent sur ton téléphone. Le total ne contient ni nom, ni identifiant, ni adresse, et sert seulement à savoir si l’application est utile. Comme pour toute requête sur internet, notre hébergeur Supabase voit ton adresse IP dans ses journaux techniques ; nous ne l’utilisons pas pour compter.")}</p>'
             + f'<div data-app-count hidden><p><strong data-app-count-state role="status"></strong></p><p><button class="button button-outline" type="button"></button></p></div>'
-            + f'<div class="account-delete"><p><strong>{t("Delete your account", "Supprimer ton compte")}</strong><br>{t("Send an email from the address you use to sign in. No justification needed; you will get a confirmation once it is done.", "Envoie un e-mail depuis l’adresse avec laquelle tu te connectes. Aucune justification n’est demandée ; tu reçois une confirmation une fois la suppression faite.")}</p>'
+            + f'<div class="account-delete"><p><strong>{t("Delete your account", "Supprimer ton compte")}</strong><br>{t("Sign in above, then press “Delete my account”. You can also send an email from the address you use to sign in. No justification needed; you will get a confirmation once it is done.", "Connecte-toi plus haut, puis touche « Supprimer mon compte ». Tu peux aussi envoyer un e-mail depuis l’adresse avec laquelle tu te connectes. Aucune justification n’est demandée ; tu reçois une confirmation une fois la suppression faite.")}</p>'
             + f'<p><a class="button button-outline" href="mailto:{CONTACT}?subject={quote(t("Delete my account", "Supprimer mon compte"))}">{t("Ask for deletion by email", "Demander la suppression par e-mail")}</a></p>'
             + f'<p class="muted">{t("Contact:", "Contact :")} <a href="mailto:{CONTACT}">{CONTACT}</a>. {t("To erase what is stored on this device only, clear this site’s data in your browser settings.", "Pour effacer ce qui est stocké sur cet appareil seulement, supprime les données de ce site dans les réglages de ton navigateur.")}</p></div>'
             + '</div></div></section>')
     write("account/index.html", page(f"{t('Sign in', 'Connexion')} — {SITE}", body, 1, "account/", "",
                                      t("Sign in, with no password, to keep your learning progress on every device.", "Connecte-toi, sans mot de passe, pour garder ta progression sur tous tes appareils.")))
+
+
+def build_privacy():
+    """privacy/: the privacy policy of the site and of the app; its address is given to Google Play and the App Store."""
+    L = lambda *items: "<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>"
+    body = (hero_page([t("Privacy", "Confidentialité")], t("Privacy policy", "Politique de confidentialité"), t("Your data stays yours.", "Tes données restent à toi."),
+                      t("For the website and the JG’s Learning English app. Last updated: 1 January 2027.", "Pour le site et l’application JG’s Learning English. Dernière mise à jour : 1er janvier 2027."), 1)
+            + '<section class="section section-tight"><div class="container"><div class="narrow lesson-content">'
+            + f'<h2>{t("In short", "En bref")}</h2><p>{t("You can use everything without an account. There is no advertising and no tracking, and nothing is sold or shared.", "Tu peux tout utiliser sans compte. Il n’y a ni publicité ni pistage, et rien n’est vendu ni partagé.")}</p>'
+            + f'<h2>{t("What stays on your device", "Ce qui reste sur ton appareil")}</h2>'
+            + L(t("Your progress, review cards, notes, writing drafts and settings.", "Ta progression, tes cartes de révision, tes notes, tes brouillons et tes réglages."),
+                t("In the app, your voice recordings: they stay on the phone, are sent nowhere and are erased when you leave the screen.", "Dans l’application, tes enregistrements de voix : ils restent sur le téléphone, ne sont envoyés nulle part et sont effacés quand tu quittes l’écran."),
+                t("In the app, the time of your daily reminder: your phone shows it by itself.", "Dans l’application, l’heure de ton rappel quotidien : ton téléphone l’affiche tout seul."))
+            + f'<h2>{t("If you create an account", "Si tu crées un compte")}</h2><p>{t("We keep your email address, to send you the sign-in code, and the list of lessons and activities you have finished, with their dates, so that you find them on your other devices. They are kept until you delete your account.", "Nous gardons ton adresse e-mail, pour t’envoyer le code de connexion, et la liste des leçons et activités terminées, avec leurs dates, pour que tu les retrouves sur tes autres appareils. Elles sont gardées jusqu’à la suppression de ton compte.")}</p>'
+            + f'<p>{t("To delete it, sign in, then press “Delete my account” on the", "Pour le supprimer, connecte-toi, puis touche « Supprimer mon compte » sur la")} <a href="../account/">{t("Sign in page", "page Connexion")}</a>{t(": the account and its progress are erased at once. You can also write to us.", " : le compte et sa progression sont effacés aussitôt. Tu peux aussi nous écrire.")}</p>'
+            + f'<h2>{t("If you agree to be counted", "Si tu acceptes d’être compté·e")}</h2><p>{t("Only in the version installed from the site, and after a yes at the first launch: it adds 1 to a daily total when it is installed, then if you come back after 1, 7 and 30 days. The Google Play app counts nothing. The total contains no name and no identifier. You can change your mind on the Sign in page.", "Seulement dans la version installée depuis le site, et après un oui au premier lancement : elle ajoute 1 à un total par jour quand elle est installée, puis si tu reviens après 1, 7 et 30 jours. L’application Google Play ne compte rien. Le total ne contient ni nom ni identifiant. Tu peux changer d’avis sur la page Connexion.")}</p>'
+            + f'<h2>{t("Who else is involved", "Qui d’autre intervient")}</h2>'
+            + L(t("Supabase hosts the accounts and the totals, in the European Union.", "Supabase héberge les comptes et les totaux, dans l’Union européenne."),
+                t("Cloudflare and GitHub deliver the pages and the sounds; YouTube plays the videos when you start one; the website loads its fonts from Google. Like any internet service, they see your IP address.", "Cloudflare et GitHub livrent les pages et les sons ; YouTube lit les vidéos quand tu en lances une ; le site charge ses polices chez Google. Comme tout service internet, ils voient ton adresse IP."))
+            + f'<h2>{t("Your rights", "Tes droits")}</h2><p>{t("You can ask to see, correct or erase your data, or object to its use, by writing to", "Tu peux demander à voir, corriger ou effacer tes données, ou t’opposer à leur usage, en écrivant à")} <a href="mailto:{CONTACT}">{CONTACT}</a>. {t("You can also complain to your country’s data protection authority.", "Tu peux aussi t’adresser à l’autorité de protection des données de ton pays.")}</p>'
+            + '</div></div></section>')
+    write("privacy/index.html", page(f"{t('Privacy policy', 'Politique de confidentialité')} — {SITE}", body, 1, "privacy/", "",
+                                     t("What the site and the app keep, where, for how long, and how to delete it.", "Ce que le site et l’application gardent, où, combien de temps, et comment le supprimer.")))
 
 
 def build_space():
@@ -1252,6 +1277,7 @@ def build_language(lang):
     build_account()
     build_space()
     build_app()
+    build_privacy()
     print(f"OK: {lang} version built, {len(NOTIONS)} lessons")
 
 
@@ -1278,7 +1304,7 @@ def build_legacy_redirects():
 
 
 def main():
-    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "app", "offline", "docs", "fiches") + OLD_DIRS + ("assets",):
+    for d in ("path", "speak", "lessons", "studios", "review", "news", "about", "account", "space", "app", "offline", "privacy", "docs", "fiches") + OLD_DIRS + ("assets",):
         shutil.rmtree(DOCS / d, ignore_errors=True)
     (DOCS / "index.html").unlink(missing_ok=True)
     load("fr")

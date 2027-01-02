@@ -449,3 +449,4 @@
 .app-question{margin-top:14px;padding:18px 20px;border:1px solid var(--line-2);border-radius:18px;background:var(--surface-2)}
 .app-question strong{color:var(--ink)}.app-question p{margin:6px 0 14px;font-size:.95rem}
 .app-question-row{display:flex;gap:10px;margin-bottom:12px}.app-question-row .button{flex:1;justify-content:center;text-align:center}
+.account .button[hidden],.account .account-warning[hidden],.account .account-form[hidden]{display:none!important}

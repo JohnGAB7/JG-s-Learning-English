@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "JG's English",
+    "slug": "jg-english",
+    "scheme": "jgenglish",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "com.jgslearningenglish.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#002E30",
+        "foregroundImage": "./assets/adaptive.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 180,
+          "backgroundColor": "#002E30"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Record your voice and listen to yourself.",
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification.png",
+          "color": "#173A36",
+          "enableRemoteNotifications": false
+        }
+      ],
+      "expo-localization",
+      "expo-font",
+      "expo-sqlite"
+    ]
+  }
+}

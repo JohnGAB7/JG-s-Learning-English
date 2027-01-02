@@ -159,6 +159,18 @@
         });
       });
       $("[data-account-again]").addEventListener("click", function () { remember(""); codeForm.hidden = true; codeForm.reset(); form.hidden = false; say(""); });
+      var del = $("[data-account-delete]"), sure = $("[data-account-delete-sure]");
+      del.addEventListener("click", function () { sure.hidden = false; del.hidden = true; });
+      $("[data-account-delete-no]").addEventListener("click", function () { sure.hidden = true; del.hidden = false; });
+      $("[data-account-delete-yes]").addEventListener("click", function (ev) {
+        var btn = ev.currentTarget; btn.disabled = true;
+        sb.rpc("delete_my_account").then(function (r) {
+          btn.disabled = false;
+          if (r.error) { say(tr("The account could not be deleted. Try again, or write to us.", "Le compte n'a pas pu être supprimé. Réessaie ou écris-nous."), "error"); return; }
+          sb.auth.signOut({ scope: "local" }).then(function () { sure.hidden = true; del.hidden = false; show(null);
+            say(tr("Your account and its progress have been deleted. What is saved on this device stays here.", "Ton compte et sa progression sont supprimés. Ce qui est enregistré sur cet appareil y reste."), "ok"); });
+        });
+      });
       $("[data-account-sync]").addEventListener("click", function () { sb.auth.getUser().then(function (r) { if (r.data && r.data.user) doSync(r.data.user); }); });
       $("[data-account-signout]").addEventListener("click", function () { sb.auth.signOut(); });
     }).catch(function () {
