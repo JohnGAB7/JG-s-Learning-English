@@ -93,11 +93,13 @@
  ],
  "erreurs": [
   ["When I arrived, the train left already.", "When I arrived, the train had already left.", "The earlier action (the train leaving) takes the past perfect."],
-  ["I had visited Paris in 2015.", "I visited Paris in 2015.", "A single dated fact is past simple; the past perfect needs another past reference point."],
+  ["I had visited Paris in 2015.", "I visited Paris in 2015.", "Alone, a dated fact is past simple. The past perfect needs another past moment (“I knew the hotel: I had stayed there in 2015”)."],
   ["She had went home.", "She had gone home.", "After had, use the participle (gone), not the past simple."],
   ["I didn't know him because I never met him before.", "I didn't know him because I had never met him before.", "Experience before a past moment: had never + participle."],
-  ["By the time we arrived, they finished dinner.", "By the time we arrived, they had finished dinner.", "By the time + the earlier action in the past perfect."],
-  ["He said he has lost his job.", "He said he had lost his job.", "After a reporting verb in the past, go one step back: has lost → had lost."]
+  ["By the time we arrived, they finished dinner.", "By the time we arrived, they had finished dinner.", "By the time + the earlier action in the past perfect."]
+ ],
+ "nuances": [
+  ["He said he has lost his job.", "He said he had lost his job.", "After said, we usually go one tense back; has lost is possible if it is still true now."]
  ],
  "dialogue": {
   "contexte": "Lyon, Monday morning. Chloé tells her colleague Malik about her disappointing weekend in Geneva.",
@@ -160,8 +162,8 @@
    "items": [
     ["When I arrived, the meeting already finished.", "When I arrived, the meeting had already finished."],
     ["She had wrote the letter before lunch.", "She had written the letter before lunch."],
-    ["I had bought this car in 2019.", "I bought this car in 2019."],
-    ["He told me he has seen the film.", "He told me he had seen the film."]
+    ["I had buyed this car in 2019, before I met you.", "I had bought this car in 2019, before I met you."],
+    ["He told me he had saw the film.", "He told me he had seen the film."]
    ]
   },
   {

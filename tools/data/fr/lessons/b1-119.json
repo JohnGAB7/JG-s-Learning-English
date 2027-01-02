@@ -26,7 +26,7 @@
 "titre": "La cause + nom : because of, due to, owing to, thanks to",
 "texte": [
 "Devant un nom ou un pronom, on n'utilise pas « because » seul mais « because of ». « Due to » et « owing to » ont le même sens, en registre plus formel (annonces, rapports).",
-"« Thanks to » (grâce à) introduit une cause positive. Pour une cause négative, on n'utilise pas « thanks to » sauf ironiquement.",
+"« Thanks to » (grâce à) introduit une cause positive. Pour une cause négative, on préfère « because of » : « thanks to » y sonne souvent ironique.",
 "En anglais soigné, « due to » s'utilise traditionnellement après le verbe be : « The delay was due to the storm ». Aujourd'hui, « Due to the storm, the flight was delayed » est très courant et accepté."
 ],
 "tableau": {
@@ -101,14 +101,16 @@
 "« owing » se prononce /ˈəʊɪŋ/, comme « go » + « ing »."
 ],
 "erreurs": [
-["The flight was cancelled because the storm.", "The flight was cancelled because of the storm.", "Devant un nom : because of."],
-["Because of it was late, we left.", "Because it was late, we left.", "Devant une proposition : because seul."],
-["Thanks to the traffic, I was late.", "Because of the traffic, I was late.", "thanks to = cause positive."],
-["I was tired, therefore I went to bed.", "I was tired, so I went to bed. / I was tired. Therefore, I went to bed.", "therefore commence une nouvelle phrase (ou après un point-virgule) ; à l'oral : so."],
-["It's why I called you.", "That's why I called you.", "« C'est pour ça que » = that's why."],
-["I didn't go so I was ill.", "I didn't go because I was ill.", "Lien logique inversé : la cause suit because."],
-["As a result the strike, the shops closed.", "As a result of the strike, the shops closed.", "Devant un nom : as a result of."]
-],
+  ["The flight was cancelled because the storm.", "The flight was cancelled because of the storm.", "Devant un nom : because of."],
+  ["Because of it was late, we left.", "Because it was late, we left.", "Devant une proposition : because seul."],
+  ["It's why I called you.", "That's why I called you.", "« C'est pour ça que » = that's why."],
+  ["I didn't go so I was ill.", "I didn't go because I was ill.", "Lien logique inversé : la cause suit because."],
+  ["As a result the strike, the shops closed.", "As a result of the strike, the shops closed.", "Devant un nom : as a result of."]
+ ],
+ "nuances": [
+  ["Thanks to the traffic, I was late.", "Because of the traffic, I was late.", "Thanks to introduit d'habitude une cause positive ; avec une cause négative, la phrase sonne ironique."],
+  ["I was tired, therefore I went to bed.", "I was tired, so I went to bed. / I was tired. Therefore, I went to bed.", "À l'écrit soigné, therefore commence une nouvelle phrase ou suit un point-virgule ; à l'oral, so est plus naturel."]
+ ],
 "dialogue": {
 "contexte": "Réunion téléphonique entre Paul, responsable logistique à Anvers, et sa cliente Mme Eyenga, à Douala.",
 "lignes": [
@@ -173,7 +175,7 @@
 "consigne": "Chaque phrase contient une erreur. Réécris-la correctement.",
 "items": [
 ["I stayed home because the rain.", "I stayed home because of the rain."],
-["Thanks to the bad weather, we cancelled the picnic.", "Because of the bad weather, we cancelled the picnic."],
+["Because the bad weather, we cancelled the picnic.", "Because of the bad weather, we cancelled the picnic."],
 ["It's why I'm learning English.", "That's why I'm learning English."],
 ["Because of he was ill, he didn't come.", "Because he was ill, he didn't come."]
 ]

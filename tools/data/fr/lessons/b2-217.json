@@ -223,36 +223,14 @@
   "Ralentis à 0,8 si nécessaire, puis reviens toujours à la vitesse normale."
  ],
  "erreurs": [
-  [
-   "I listened a podcast.",
-   "I listened to a podcast.",
-   "Listen TO."
-  ],
-  [
-   "I didn't hear well the last sentence.",
-   "I didn't hear the last sentence well.",
-   "Verbe + complément + adverbe."
-  ],
-  [
-   "It was speaking about bees.",
-   "It was about bees.",
-   "Un podcast est about."
-  ],
-  [
-   "The animator is very funny.",
-   "The host is very funny.",
-   "Animateur = host, presenter."
-  ],
-  [
-   "I look a podcast every morning.",
-   "I listen to a podcast every morning.",
-   "On écoute : listen to."
-  ],
-  [
-   "I'm abonned to this show.",
-   "I'm subscribed to this show.",
-   "S'abonner = subscribe to."
-  ]
+  ["I listened a podcast.", "I listened to a podcast.", "Listen TO."],
+  ["I didn't hear well the last sentence.", "I didn't hear the last sentence well.", "Verbe + complément + adverbe."],
+  ["The animator is very funny.", "The host is very funny.", "Animateur = host, presenter."],
+  ["I look a podcast every morning.", "I listen to a podcast every morning.", "On écoute : listen to."],
+  ["I'm abonned to this show.", "I'm subscribed to this show.", "S'abonner = subscribe to."]
+ ],
+ "nuances": [
+  ["The podcast talked about bees.", "The podcast was about bees.", "Les deux se disent ; pour donner le sujet, l'anglais dit surtout it's about."]
  ],
  "dialogue": {
   "contexte": "À Clermont-Ferrand, Violette et son collègue Rashid parlent de leurs écoutes.",
@@ -449,7 +427,7 @@
      "I listen to this show every day."
     ],
     [
-     "The podcast speaks about cooking.",
+     "This podcast treats about cooking.",
      "The podcast is about cooking."
     ],
     [

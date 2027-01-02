@@ -54,7 +54,7 @@
   {
    "titre": "Questions en Wh- : la voix descend",
    "texte": [
-    "What, where, when, who, why, how : la voix monte sur le mot important puis DESCEND ↘ jusqu'à la fin. C'est contraire à l'intuition de beaucoup d'apprenants, qui font monter toutes les questions."
+    "What, where, when, who, why, how : la voix monte sur le mot important puis DESCEND ↘ jusqu'à la fin. C'est le modèle neutre, et il surprend beaucoup d'apprenants, qui font monter toutes les questions."
    ],
    "exemples": [
     [
@@ -153,31 +153,16 @@
   "Enregistre-toi : dis cinq questions, réécoute, et compare avec un modèle."
  ],
  "erreurs": [
-  [
-   "What's your NAME? ↗",
-   "What's your NAME? ↘",
-   "Question en Wh- neutre : la voix descend."
-  ],
-  [
-   "Are you HUNgry? ↘ (ton d'interrogatoire)",
-   "Are you HUNgry? ↗",
-   "Question Yes / No : monter."
-  ],
-  [
-   "Tea ↘ or coffee ↗?",
-   "TEA ↗ or COFfee? ↘",
-   "Monter sur le premier choix, descendre sur le dernier."
-  ],
-  [
-   "You are coming? (au premier contact, par écrit)",
-   "Are you coming?",
-   "L'ordre d'affirmation ne marche que pour vérifier ou montrer sa surprise."
-  ],
-  [
-   "My name is Paul ↗, I'm from Lille ↗.",
-   "My name is Paul ↘. I'm from Lille ↘.",
-   "Des affirmations qui montent sonnent hésitantes."
-  ]
+  ["Tea ↘ or coffee ↗?", "TEA ↗ or COFfee? ↘", "Monter sur le premier choix, descendre sur le dernier."],
+  ["You are coming? (au premier contact, par écrit)", "Are you coming?", "L'ordre d'affirmation ne marche que pour vérifier ou montrer sa surprise."],
+  ["Where you live? ↗", "Where do you live? ↘", "Après where, what, when…, la voix ne remplace pas do / does."],
+  ["You like coffee, isn't it? ↘", "You like coffee, don't you? ↘", "Le tag reprend l'auxiliaire : like → don't you."],
+  ["Would you like TEA ↗ COFfee? ↘", "Would you like TEA ↗ or COFfee? ↘", "Il faut or entre les deux choix."]
+ ],
+ "nuances": [
+  ["What's your NAME? ↗", "What's your NAME? ↘", "La descente est le modèle neutre ; une montée légère peut marquer l'intérêt ou la douceur, ou faire répéter."],
+  ["Are you HUNgry? ↘", "Are you HUNgry? ↗", "Une question Yes / No qui descend est possible, mais peut sembler sèche ou sûre de la réponse ; la montée est le choix le plus ouvert."],
+  ["My name is Paul ↗, I'm from Lille ↗.", "My name is Paul ↘. I'm from Lille ↘.", "Certains natifs, surtout jeunes, font monter leurs affirmations ; en entretien, cela peut paraître hésitant."]
  ],
  "dialogue": {
   "contexte": "À la réception d'un hôtel d'Édimbourg, Fidèle arrive tard. Les flèches montrent la voix.",

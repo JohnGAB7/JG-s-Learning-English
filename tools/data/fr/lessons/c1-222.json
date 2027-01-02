@@ -112,11 +112,13 @@
  "erreurs": [
   ["We could eventually meet on Monday.", "We could possibly meet on Monday.", "« Eventually » = finalement, à la longue ; « éventuellement » = possibly / potentially."],
   ["According to me, the plan is too risky.", "In my view, the plan is too risky.", "« According to » renvoie à une source extérieure, pas à soi."],
-  ["The results may possibly indicate a trend.", "The results may indicate a trend.", "Double hedge : un seul suffit."],
   ["Prices are likely rise next year.", "Prices are likely to rise next year.", "« Be likely » se construit avec « to » + infinitif."],
   ["It seems that sales to have dropped.", "Sales seem to have dropped. / It seems that sales have dropped.", "Deux structures distinctes à ne pas mélanger."],
-  ["This study proves that the drug works for everyone.", "This study suggests that the drug is effective for most patients.", "Affirmation trop générale et trop certaine pour une seule étude."],
   ["It is not excluded that prices rise.", "Prices may well rise. / It cannot be ruled out that prices will rise.", "Calque de « il n'est pas exclu que » : l'anglais dit « cannot be ruled out » ou « may well »."]
+ ],
+ "nuances": [
+  ["The results may possibly indicate a trend.", "The results may indicate a trend.", "Correct, mais un seul mot de prudence suffit en général."],
+  ["This study proves that the drug works for everyone.", "This study suggests that the drug is effective for most patients.", "L'anglais est correct ; c'est l'affirmation qui est trop forte pour une seule étude."]
  ],
  "dialogue": {
   "contexte": "À Toronto, une analyste relit avec son responsable un rapport sur la baisse des ventes avant de l'envoyer à la direction.",
@@ -179,9 +181,9 @@
    "consigne": "Chaque phrase contient une erreur typique de francophone. Corrige-la.",
    "items": [
     ["According to me, we should wait.", "In my view, we should wait."],
-    ["We could eventually postpone the meeting if necessary.", "We could possibly postpone the meeting if necessary."],
+    ["We could eventually postpone the meeting if necessary. (sens : éventuellement)", "We could possibly postpone the meeting if necessary."],
     ["Sales are likely increase in May.", "Sales are likely to increase in May."],
-    ["The survey proves that all customers are satisfied.", "The survey suggests that most customers are satisfied."]
+    ["Small firms tend preferring short contracts.", "Small firms tend to prefer short contracts."]
    ]
   },
   {
@@ -204,7 +206,7 @@
  "a_retenir": [
   "Hedger, c'est être précis sur son degré de certitude : affirmer les faits, nuancer les interprétations et les prévisions.",
   "Six familles : modaux, verbes (suggest, appear to, tend to), adjectifs / adverbes (likely, arguably), quantificateurs (most, in some cases), approximateurs (roughly, to some extent), structures impersonnelles (There is some evidence that…).",
-  "Une ou deux marques par affirmation ; pas de doubles hedges (may possibly).",
+  "Une ou deux marques par affirmation ; évite les doubles hedges (may possibly).",
   "Pièges : eventually ≠ éventuellement, « In my view » et non « according to me », « be likely to + infinitif »."
  ],
  "liens": [170, 204, 169, 227, 235],

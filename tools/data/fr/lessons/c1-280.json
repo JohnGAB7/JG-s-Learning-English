@@ -198,36 +198,14 @@
   "Une pause après la phrase essentielle laisse le temps de comprendre."
  ],
  "erreurs": [
-  [
-   "In resume, we lost.",
-   "In short, we lost. / To sum up, we lost.",
-   "Résumé ≠ resume."
-  ],
-  [
-   "I will resume the film.",
-   "I'll summarise the film.",
-   "Resume = reprendre."
-  ],
-  [
-   "They are agree about the price.",
-   "They agree on the price. / They agreed on the price.",
-   "Agree on."
-  ],
-  [
-   "He told that he was against.",
-   "He said that he was against it.",
-   "Say sans personne ; against + it."
-  ],
-  [
-   "It treats of a family. (film)",
-   "It's about a family.",
-   "Be about."
-  ],
-  [
-   "For finish,…",
-   "Finally,… / To finish,…",
-   "To + verbe."
-  ]
+  ["In resume, we lost.", "In short, we lost. / To sum up, we lost.", "Résumé ≠ resume."],
+  ["I will resume the film.", "I'll summarise the film.", "Resume = reprendre après une interruption."],
+  ["They are agree about the price.", "They agree on the price. / They agreed on the price.", "Agree on."],
+  ["He told that he was against.", "He said that he was against it.", "Say sans personne ; against + it."],
+  ["For finish,…", "Finally,… / To finish,…", "To + verbe."]
+ ],
+ "nuances": [
+  ["The film treats of a family.", "The film is about a family.", "Treat of existe, mais il est très soutenu et vieilli."]
  ],
  "dialogue": {
   "contexte": "À Marseille, Clotilde a manqué la réunion ; Emeka l'appelle depuis son vélo.",
@@ -397,7 +375,7 @@
      "raised"
     ],
     [
-     "The film (is about / treats of) two sisters.",
+     "The film (is about / is around) two sisters.",
      "is about"
     ]
    ]

@@ -48,7 +48,7 @@
     "En tête de phrase, suivi d'une virgule : c'est la position la plus fréquente et la plus sûre. « Surprisingly, she didn't get the job. »",
     "En milieu de phrase : après « be » ou le premier auxiliaire, avant le verbe principal. « He's obviously tired. » « She has apparently resigned. » « They probably won't come. » (Avant « won't », « don't », « can't » pour probably / certainly / definitely.)",
     "En fin de phrase, surtout à l'oral, souvent après une virgule : « He's moving to Canada, apparently. »",
-    "Ne place pas l'adverbe entre le verbe et son complément : « He has apparently a new job » est incorrect."
+    "Ne place pas l'adverbe entre le verbe et son complément : « He has apparently a new job » n'est pas naturel (sauf entre virgules : « He has, apparently, a new job »)."
    ],
    "exemples": [
     ["Obviously, we need more time.", "En tête, virgule."],
@@ -104,8 +104,10 @@
   ["Actually I live in Lyon, but next year I'm moving.", "At the moment (Currently) I live in Lyon, but next year I'm moving.", "« actuellement » = currently ; actually = en fait."],
   ["He has apparently a new job.", "He apparently has a new job. / Apparently, he has a new job.", "Pas d'adverbe entre le verbe et son complément."],
   ["Eventually I'll come, I'm not sure yet.", "I might come (Possibly I'll come), I'm not sure yet.", "eventually = finalement, pas éventuellement."],
-  ["In my personal opinion, personally I think it's wrong.", "Personally, I think it's wrong.", "Redondance : un seul marqueur suffit."],
   ["Surprising, she won the race.", "Surprisingly, she won the race.", "Il faut l'adverbe en -ly."]
+ ],
+ "nuances": [
+  ["In my personal opinion, personally I think it's wrong.", "Personally, I think it's wrong.", "La phrase est grammaticale, mais elle dit trois fois la même chose : un seul marqueur suffit."]
  ],
  "dialogue": {
   "contexte": "À Douala, pause café au bureau. Brice et Mireille commentent les nouvelles de l'entreprise.",

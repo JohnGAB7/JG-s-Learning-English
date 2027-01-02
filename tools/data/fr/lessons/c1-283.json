@@ -206,36 +206,15 @@
   "Lovely to MEET you : accent sur meet ; Lovely to see you AGAIN : sur again."
  ],
  "erreurs": [
-  [
-   "Nice to meet you again.",
-   "Nice to see you again.",
-   "Meet = première fois."
-  ],
-  [
-   "I present you my colleague.",
-   "This is my colleague. / Let me introduce my colleague.",
-   "Introduce."
-  ],
-  [
-   "Here is my visit card.",
-   "Here's my business card.",
-   "Carte de visite = business card."
-  ],
-  [
-   "I'm working since ten years in this sector.",
-   "I've been working in this sector for ten years.",
-   "For + durée, present perfect."
-  ],
-  [
-   "Let's stay in contact. (possible, mais)",
-   "Let's keep in touch.",
-   "Plus naturel."
-  ],
-  [
-   "What do you make in life?",
-   "What do you do?",
-   "« Que faites-vous dans la vie ? »"
-  ]
+  ["I present you my colleague.", "This is my colleague. / Let me introduce my colleague.", "Introduce."],
+  ["Here is my visit card.", "Here's my business card.", "Carte de visite = business card."],
+  ["I'm working since ten years in this sector.", "I've been working in this sector for ten years.", "For + durée, present perfect."],
+  ["What do you make in life?", "What do you do?", "« Que faites-vous dans la vie ? »"],
+  ["I've heard a lot of you.", "I've heard a lot about you.", "Hear a lot ABOUT someone."]
+ ],
+ "nuances": [
+  ["Nice to meet you again.", "Nice to see you again.", "Possible, mais meet évoque surtout la première rencontre ; see again est la formule habituelle."],
+  ["Let's stay in contact.", "Let's keep in touch.", "Les deux se disent ; la seconde est plus courante et plus chaleureuse."]
  ],
  "dialogue": {
   "contexte": "Conférence à Gand : Mathurin, seul près du buffet, voit une femme lire son badge.",
@@ -344,7 +323,7 @@
      "Do you mind if I join you?"
     ],
     [
-     "Revoir quelqu'un (Nice to see you again. / Nice to meet you again.)",
+     "Revoir quelqu'un (Nice to see you again. / Nice to know you again.)",
      "Nice to see you again."
     ],
     [

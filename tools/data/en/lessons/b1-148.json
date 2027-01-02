@@ -205,36 +205,14 @@
   "read is /riːd/ in the present and /red/ in the past: I read /red/ it yesterday."
  ],
  "erreurs": [
-  [
-   "I read an interesting new.",
-   "I read an interesting piece of news. / I read some interesting news.",
-   "News is uncountable."
-  ],
-  [
-   "The news are bad.",
-   "The news is bad.",
-   "News takes a singular verb."
-  ],
-  [
-   "According to me, the article is false.",
-   "In my opinion, the article is false.",
-   "According to + another source."
-  ],
-  [
-   "The journal says that prices are rising.",
-   "The newspaper says that prices are rising.",
-   "A journal is a specialist magazine or a diary."
-  ],
-  [
-   "I read it on the newspaper.",
-   "I read it in the newspaper.",
-   "In the newspaper, on the website."
-  ],
-  [
-   "The article speaks about a strike.",
-   "The article is about a strike.",
-   "An article is about something; people speak."
-  ]
+  ["I read an interesting new.", "I read an interesting piece of news. / I read some interesting news.", "News is uncountable."],
+  ["The news are bad.", "The news is bad.", "News takes a singular verb."],
+  ["According to me, the article is false.", "In my opinion, the article is false.", "According to + another source."],
+  ["The journal says that prices are rising.", "The newspaper says that prices are rising.", "A journal is a specialist magazine or a diary."],
+  ["I read it on the newspaper.", "I read it in the newspaper.", "In the newspaper, on the website."]
+ ],
+ "nuances": [
+  ["The article speaks about a strike.", "The article is about a strike. / The article talks about a strike.", "Speak about / of with an article is possible but rare; is about is the usual form."]
  ],
  "dialogue": {
   "contexte": "In the library in Lille, Oumar and Jeanne read an online newspaper for their class.",
@@ -439,7 +417,7 @@
      "I saw it in the newspaper."
     ],
     [
-     "This article speaks of a new hospital.",
+     "This article is on about a new hospital.",
      "This article is about a new hospital."
     ]
    ]

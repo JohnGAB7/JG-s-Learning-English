@@ -114,9 +114,11 @@
   ["G said like “jay”", "G = /dʒiː/", "G sounds like “gee”."],
   ["J said like “gee”", "J = /dʒeɪ/", "J sounds like “jay”."],
   ["W said “double v”", "W = double u /ˈdʌbəljuː/", "In English, W is a “double u”."],
-  ["How do you write your name? (asking for letters)", "How do you spell your name?", "Saying the letters = spell."],
-  ["paul arobase mail point com", "paul at mail dot com", "@ = at; . = dot."],
-  ["Z = zed (to an American)", "Z = zee (US) / zed (UK, Canada)", "Different in different countries."]
+  ["paul arobase mail point com", "paul at mail dot com", "@ = at; . = dot."]
+ ],
+ "nuances": [
+  ["How do you write your name?", "How do you spell your name?", "People understand you, but “write” is about writing in general. To ask for the letters one by one, the usual word is spell."],
+  ["Z = zed", "Z = zee", "Both are correct: zed in the UK and Canada, zee in the US."]
  ],
  "dialogue": {
   "contexte": "A customer calls a car rental office in Toronto to make a booking.",
@@ -191,9 +193,9 @@
    "titre": "5. Correct the mistake",
    "consigne": "Each sentence has one vocabulary mistake. Correct it.",
    "items": [
-    ["How do you write your surname? (asking for the letters)", "How do you spell your surname?"],
+    ["Can you epel your surname?", "Can you spell your surname?"],
     ["My email is tom arobase mail point fr.", "My email is tom at mail dot fr."],
-    ["Write your name in big letters.", "Write your name in capital letters."]
+    ["My email is anna point b at mail dot com.", "My email is anna dot b at mail dot com."]
    ]
   },
   {

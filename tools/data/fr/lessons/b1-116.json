@@ -51,7 +51,7 @@
 "exemples": [
 ["All my friends live in Montreal.", "Tous mes amis vivent à Montréal."],
 ["All of us were surprised.", "Nous avons tous été surpris (= We were all surprised)."],
-["Everything is ready.", "Tout est prêt (et non « All is ready »)."],
+["Everything is ready.", "Tout est prêt (« All is ready » est littéraire)."],
 ["Everyone has a role in this project.", "Chacun a un rôle dans ce projet (verbe au singulier)."]
 ]
 },
@@ -93,14 +93,17 @@
 "« all » /ɔːl/ : une voyelle longue et un l sombre ; « all of us » se lie : /ˈɔːl əv ʌs/."
 ],
 "erreurs": [
-["Every students must bring an ID card.", "Every student must bring an ID card.", "every + nom singulier."],
-["Each of the rooms have a TV.", "Each of the rooms has a TV.", "each (of) : verbe au singulier."],
-["Every of my friends came.", "Every one of my friends came. / All my friends came.", "« every of » n'existe pas."],
-["I spent the whole money.", "I spent all the money.", "whole n'est pas utilisé avec un indénombrable."],
-["I watched TV every day yesterday.", "I watched TV all day yesterday.", "Durée (toute la journée) : all day."],
-["All is ready for the party.", "Everything is ready for the party.", "« tout » (les choses) = everything."],
-["All of people were happy.", "All (of) the people were happy. / Everyone was happy.", "all of + the / pronom, pas all of + nom seul."], ["I asked another people.", "I asked other people. / I asked another person.", "another (an + other) + singulier ; other + pluriel."]
-],
+  ["Every students must bring an ID card.", "Every student must bring an ID card.", "every + nom singulier."],
+  ["Each of the rooms have a TV.", "Each of the rooms has a TV.", "each (of) : verbe au singulier."],
+  ["Every of my friends came.", "Every one of my friends came. / All my friends came.", "« every of » n'existe pas."],
+  ["I spent the whole money.", "I spent all the money.", "Avec un indénombrable comme money : all the. (Exception courante : the whole time.)"],
+  ["I watched TV every day yesterday.", "I watched TV all day yesterday.", "Durée (toute la journée) : all day."],
+  ["All of people were happy.", "All (of) the people were happy. / Everyone was happy.", "all of + the / pronom, pas all of + nom seul."],
+  ["I asked another people.", "I asked other people. / I asked another person.", "another (an + other) + singulier ; other + pluriel."]
+ ],
+ "nuances": [
+  ["All is ready for the party.", "Everything is ready for the party.", "All seul au sens de « tout » est littéraire ou figé (All is well) ; au quotidien : everything."]
+ ],
 "dialogue": {
 "contexte": "Ibrahim organise un séminaire d'équipe dans un hôtel près de Dakar. Il appelle la réceptionniste, Mme Sow.",
 "lignes": [
@@ -167,7 +170,7 @@
 ["Every children need love.", "Every child needs love. / All children need love."],
 ["Each of the students have a laptop.", "Each of the students has a laptop."],
 ["She lost the whole money.", "She lost all the money."],
-["All was perfect.", "Everything was perfect."], ["We talked about another subjects.", "We talked about other subjects. / We talked about another subject."]
+["Everything were perfect.", "Everything was perfect."], ["We talked about another subjects.", "We talked about other subjects. / We talked about another subject."]
 ]
 },
 {

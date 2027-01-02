@@ -222,36 +222,16 @@
   "Compte jusqu'à cinq dans ta tête après une question."
  ],
  "erreurs": [
-  [
-   "I animate workshops.",
-   "I run workshops. / I facilitate workshops.",
-   "Animer un atelier = run."
-  ],
-  [
-   "Make groups of three persons.",
-   "Get into groups of three.",
-   "Formule naturelle ; persons est juridique."
-  ],
-  [
-   "Have you understood? Yes? OK.",
-   "So, what are you going to do first?",
-   "Vérifie par une question réelle."
-  ],
-  [
-   "It rests us ten minutes.",
-   "We have ten minutes left.",
-   "« Il nous reste » = we have… left."
-  ],
-  [
-   "Let's do a tour of table.",
-   "Let's go round the table.",
-   "« Faire un tour de table »."
-  ],
-  [
-   "I will precise the rules.",
-   "I will clarify the rules.",
-   "Precise est un adjectif."
-  ]
+  ["I animate workshops.", "I run workshops. / I facilitate workshops.", "Animer un atelier = run."],
+  ["It rests us ten minutes.", "We have ten minutes left.", "« Il nous reste » = we have… left."],
+  ["Let's do a tour of table.", "Let's go round the table.", "« Faire un tour de table »."],
+  ["I will precise the rules.", "I will clarify the rules.", "Precise est un adjectif."],
+  ["Discuss about the problem in pairs.", "Discuss the problem in pairs.", "Discuss sans about."],
+  ["Feel free of asking questions.", "Feel free to ask questions.", "Feel free TO + verbe."]
+ ],
+ "nuances": [
+  ["Make groups of three persons.", "Get into groups of three.", "Compréhensible ; persons est surtout juridique ou administratif, et get into groups est la formule habituelle."],
+  ["Have you understood? Yes? OK.", "So, what are you going to do first?", "Correct, mais une vraie question vérifie mieux que oui ou non."]
  ],
  "dialogue": {
   "contexte": "À Namur, Bérénice anime un atelier pour des bénévoles avec Joel.",

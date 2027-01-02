@@ -208,36 +208,16 @@
   "coherence /kəʊˈhɪərəns/, cohesion /kəʊˈhiːʒn/."
  ],
  "erreurs": [
-  [
-   "Nowadays, in our modern society, since the dawn of time…",
-   "City centres are choked with traffic.",
-   "Stock phrases waste time."
-  ],
-  [
-   "I am agree with this opinion.",
-   "I agree with this opinion.",
-   "Agree is a verb."
-  ],
-  [
-   "The graphic shows the evolution of prices.",
-   "The graph shows changes in prices. / The graph shows how prices changed.",
-   "Graph or chart."
-  ],
-  [
-   "62% of persons use the bus.",
-   "62% of people use the bus.",
-   "Persons is legal language."
-  ],
-  [
-   "In conclusion, we can say it is a problem.",
-   "In conclusion, although closing streets has a cost, it is worth paying.",
-   "Answer the question."
-  ],
-  [
-   "The number of car increased.",
-   "The number of cars increased.",
-   "Number of + plural."
-  ]
+  ["I am agree with this opinion.", "I agree with this opinion.", "Agree is a verb."],
+  ["The graphic shows the evolution of prices.", "The graph shows changes in prices. / The graph shows how prices changed.", "Graph or chart."],
+  ["The number of car increased.", "The number of cars increased.", "Number of + plural."],
+  ["It exists many solutions.", "There are many solutions.", "Use there is or there are."],
+  ["Cars pollute more that buses.", "Cars pollute more than buses.", "Comparative + than."]
+ ],
+ "nuances": [
+  ["Nowadays, in our modern society, since the dawn of time…", "City centres are choked with traffic.", "These ready-made phrases are correct, but they take time and add nothing."],
+  ["In conclusion, we can say it is a problem.", "In conclusion, although closing streets has a cost, it is worth paying.", "Correct, but too vague: answer the question."],
+  ["62% of persons use the bus.", "62% of people use the bus.", "Persons belongs to legal and official texts; elsewhere, use people."]
  ],
  "dialogue": {
   "contexte": "In a library in Nairobi, Séraphine shows an essay to Wanjiru, a teacher.",
@@ -439,8 +419,8 @@
      "The graph shows two trends. / The chart shows two trends."
     ],
     [
-     "Many persons work at night.",
-     "Many people work at night."
+     "Much people work at night.",
+     "Many people work at night. / A lot of people work at night."
     ],
     [
      "In the other hand, buses are cheap.",

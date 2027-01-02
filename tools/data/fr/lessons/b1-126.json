@@ -167,7 +167,7 @@
   {
    "titre": "Demander l'avis des autres",
    "texte": [
-    "Une vraie discussion passe par des questions. Attention à la forme : What do you think of / about…? et jamais « How do you think about…? »."
+    "Une vraie discussion passe par des questions. Attention à la forme : What do you think of / about…? et non « How do you think about…? » pour demander un avis."
    ],
    "tableau": {
     "entetes": [
@@ -209,41 +209,15 @@
   "Dans « I see what you mean, but… », la voix monte légèrement sur mean : elle annonce la suite."
  ],
  "erreurs": [
-  [
-   "I'm agree with you.",
-   "I agree with you.",
-   "Agree est un verbe, pas un adjectif."
-  ],
-  [
-   "According to me, it's a mistake.",
-   "In my opinion, it's a mistake.",
-   "According to s'emploie pour les autres (according to the report), pas pour soi."
-  ],
-  [
-   "You have reason.",
-   "You're right.",
-   "Avoir raison = be right."
-  ],
-  [
-   "How do you think about this film?",
-   "What do you think of this film?",
-   "La question est What do you think of / about…?"
-  ],
-  [
-   "I'm thinking that it's a good idea.",
-   "I think that it's a good idea.",
-   "Pour un avis, think est un verbe d'état : présent simple."
-  ],
-  [
-   "I like big cities, as Lagos.",
-   "I like big cities, such as Lagos.",
-   "Pour donner des exemples : such as ou like."
-  ],
-  [
-   "It's depend.",
-   "It depends.",
-   "Depend est un verbe : it depends (on + nom)."
-  ]
+  ["I'm agree with you.", "I agree with you.", "Agree est un verbe, pas un adjectif."],
+  ["According to me, it's a mistake.", "In my opinion, it's a mistake.", "According to s'emploie pour les autres (according to the report), pas pour soi."],
+  ["You have reason.", "You're right.", "Avoir raison = be right."],
+  ["How do you think about this film?", "What do you think of this film?", "La question est What do you think of / about…?"],
+  ["I like big cities, as Lagos.", "I like big cities, such as Lagos.", "Pour donner des exemples : such as ou like."],
+  ["It's depend.", "It depends.", "Depend est un verbe : it depends (on + nom)."]
+ ],
+ "nuances": [
+  ["I'm thinking that it's a good idea.", "I think that it's a good idea.", "Pour un avis, think se met d'habitude au présent simple ; I'm thinking… s'entend à l'oral quand l'idée est en train de se former."]
  ],
  "dialogue": {
   "contexte": "Dans un café de Lyon, trois amis parlent du télétravail.",
@@ -430,7 +404,7 @@
      "You're right, it's late."
     ],
     [
-     "I'm thinking she's a good manager.",
+     "I think she's good manager.",
      "I think she's a good manager."
     ]
    ]
@@ -466,7 +440,7 @@
  ],
  "a_retenir": [
   "Méthode PRE : Point, Reason, Example.",
-  "In my opinion, jamais « according to me ».",
+  "In my opinion, pas « according to me ».",
   "I agree (verbe), you're right (be), it depends (on).",
   "Avis négatif : I don't think it's…",
   "Désaccord poli : reconnaître d'abord (I see what you mean), puis but."

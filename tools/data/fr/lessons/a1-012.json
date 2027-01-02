@@ -109,13 +109,15 @@
  ],
  "erreurs": [
   ["two childs", "two children", "Pluriel irrégulier."],
-  ["three persons", "three people", "Dans l’anglais courant, le pluriel de person est people (persons est formel)."],
   ["citys", "cities", "Consonne + y → ies."],
   ["knifes", "knives", "-fe → -ves."],
   ["informations, advices", "information, advice", "Indénombrables : pas de pluriel."],
   ["bigs houses", "big houses", "Les adjectifs ne prennent pas de -s."],
   ["The news are good.", "The news is good.", "« News » est indénombrable : verbe au singulier."],
   ["a ten-euros note", "a ten-euro note", "Un nom devant un autre nom reste au singulier."]
+ ],
+ "nuances": [
+  ["three persons", "three people", "« Persons » est correct, mais réservé aux textes formels ou officiels. Dans la vie courante, on dit people."]
  ],
  "dialogue": {
   "contexte": "Avant un pique-nique au parc de la Tête d'Or, à Lyon, deux colocataires préparent la liste de courses.",
@@ -182,7 +184,7 @@
    "consigne": "Chaque phrase contient une erreur. Corrige-la.",
    "items": [
     ["I need some informations.", "I need some information."],
-    ["There are ten persons on the bus.", "There are ten people on the bus."],
+    ["There are ten peoples on the bus.", "There are ten people on the bus."],
     ["My jean is blue.", "My jeans are blue."],
     ["They've got two smalls dogs.", "They've got two small dogs."],
     ["Thanks for your advices.", "Thanks for your advice."], ["There is a mistakes in this email.", "There is a mistake in this email."]

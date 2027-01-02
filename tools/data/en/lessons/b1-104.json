@@ -109,11 +109,13 @@
  "erreurs": [
   ["She said me that she was tired.", "She told me that she was tired. / She said that she was tired.", "Say is never followed directly by a person: tell me or say (to me)."],
   ["He told that he was busy.", "He told me that he was busy. / He said that he was busy.", "Tell must be followed by a person."],
-  ["She said she will call me.", "She said she would call me.", "After said: will → would."],
-  ["He said he has finished.", "He said he had finished.", "After said: present perfect → past perfect."],
   ["She said that she can't come tomorrow (reported the following week).", "She said that she couldn't come the next day.", "Can → could and tomorrow → the next day."],
   ["He said: he was hungry.", "He said (that) he was hungry.", "No colon or quotation marks in reported speech."],
   ["My teacher told to us that the test was easy.", "My teacher told us that the test was easy.", "Tell + person, without to."]
+ ],
+ "nuances": [
+  ["She said she will call me.", "She said she would call me.", "After said: will → would in general. She said she will call me is possible if the call is still in the future."],
+  ["He said he has finished.", "He said he had finished.", "After said: has → had in general. He said he has finished is possible if it is very recent and still true."]
  ],
  "dialogue": {
   "contexte": "An office in Lausanne, Monday morning. Nadia tells her colleague Claire about a call she received from a Canadian client on Friday.",
@@ -178,7 +180,7 @@
    "items": [
     ["He said me that he was tired.", "He told me that he was tired. / He said that he was tired."],
     ["She told that she would come.", "She told me that she would come. / She said that she would come."],
-    ["They said they will help us.", "They said they would help us."],
+    ["They told they would help us.", "They told us they would help us. / They said they would help us."],
     ["He told to me that he had finished.", "He told me that he had finished."]
    ]
   },
@@ -202,7 +204,7 @@
  ],
  "a_retenir": [
   "tell + person (told me); say with no person (said that) or say to + person.",
-  "After a past reporting verb, tenses move back (is → was, will → would, has done → had done, can → could).",
+  "After a past reporting verb, tenses usually move back (is → was, will → would, has done → had done, can → could).",
   "Pronouns, possessives and time words change depending on who reports (tomorrow → the next day, here → there).",
   "Present reporting verb (says): no backshift.",
   "Information still true: backshift is optional."

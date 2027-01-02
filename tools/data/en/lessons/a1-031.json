@@ -95,15 +95,17 @@
  "In an offer, the voice goes up at the end: “Would you like some TEA? ↗”."
 ],
 "erreurs": [
- ["There is some milk?", "Is there any milk?", "Question: change the order and use “any”."],
- ["I haven't got some money.", "I haven't got any money.", "Negative: “any”."],
- ["I'd like a water.", "I'd like some water. / I'd like a glass of water.", "“Water” is uncountable."],
- ["I don't have no time.", "I don't have any time. / I have no time.", "Only one negative in English."],
- ["I want some of bread.", "I want some bread.", "No “of” directly before the noun."],
- ["There are any apples.", "There are some apples. / There aren't any apples.", "Don't use “any” like this in a positive sentence."],
- ["Can I have any water, please?", "Can I have some water, please?", "For a polite request: “some”."],
- ["I've got a friends in Brussels.", "I've got some friends in Brussels.", "“A” only before a singular noun."]
-],
+  ["There is some milk?", "Is there any milk?", "Question: change the order and use “any”."],
+  ["I haven't got some money.", "I haven't got any money.", "Negative: “any”."],
+  ["I don't have no time.", "I don't have any time. / I have no time.", "Only one negative in English."],
+  ["I want some of bread.", "I want some bread.", "No “of” directly before the noun."],
+  ["There are any apples.", "There are some apples. / There aren't any apples.", "Don't use “any” like this in a positive sentence."],
+  ["I've got a friends in Brussels.", "I've got some friends in Brussels.", "“A” only before a singular noun."]
+ ],
+ "nuances": [
+  ["I'd like a water, please.", "I'd like some water, please. / I'd like a glass of water, please.", "In a café, “a water” = a glass or a bottle of water: it is common in speech. Elsewhere, “water” is uncountable."],
+  ["Would you like any coffee?", "Would you like some coffee?", "“Any” is possible, but “some” is more welcoming: you expect a yes."]
+ ],
 "dialogue": {
  "contexte": "In Liège, Thomas and his flatmate Aminata want to make pancakes for some friends.",
  "lignes": [
@@ -169,7 +171,7 @@
   "consigne": "Each sentence has one mistake. Write it correctly.",
   "items": [
    ["There isn't some butter.", "There isn't any butter. / There's no butter."],
-   ["Would you like any coffee? (an offer)", "Would you like some coffee?"],
+   ["I'd like any coffee, please.", "I'd like some coffee, please."],
    ["There are any eggs?", "Are there any eggs?"],
    ["I need some of flour.", "I need some flour. / I need flour."],
    ["I haven't got none.", "I haven't got any. / I've got none."]

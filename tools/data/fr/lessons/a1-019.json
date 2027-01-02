@@ -114,9 +114,11 @@
   ["G épelé « jé »", "G = /dʒiː/", "G se dit « dji »."],
   ["J épelé « ji »", "J = /dʒeɪ/", "J se dit « djeï »."],
   ["W épelé « double v »", "W = double u /ˈdʌbəljuː/", "En anglais, W est un « double u »."],
-  ["How do you write your name? (pour faire épeler)", "How do you spell your name?", "« Épeler » = spell."],
-  ["paul arobase mail point com", "paul at mail dot com", "@ = at ; . = dot."],
-  ["Z = zed (pour un Américain)", "Z = zee (US) / zed (GB, Canada)", "Prononciation différente selon le pays."]
+  ["paul arobase mail point com", "paul at mail dot com", "@ = at ; . = dot."]
+ ],
+ "nuances": [
+  ["How do you write your name?", "How do you spell your name?", "On te comprend, mais « write » parle de l'écriture en général. Pour demander les lettres une par une, le mot habituel est spell."],
+  ["Z = zed", "Z = zee", "Les deux sont corrects : zed au Royaume-Uni et au Canada, zee aux États-Unis."]
  ],
  "dialogue": {
   "contexte": "Une cliente appelle une agence de location de voitures à Toronto pour réserver.",
@@ -191,9 +193,9 @@
    "titre": "5. Corriger l'erreur",
    "consigne": "Chaque phrase contient une erreur de vocabulaire. Corrige-la.",
    "items": [
-    ["How do you write your surname? (pour faire épeler)", "How do you spell your surname?"],
+    ["Can you epel your surname?", "Can you spell your surname?"],
     ["My email is tom arobase mail point fr.", "My email is tom at mail dot fr."],
-    ["Write your name in big letters.", "Write your name in capital letters."]
+    ["My email is anna point b at mail dot com.", "My email is anna dot b at mail dot com."]
    ]
   },
   {

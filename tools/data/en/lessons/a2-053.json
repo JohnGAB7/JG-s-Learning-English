@@ -87,14 +87,17 @@
 "“Not yet” has a falling tone, often with the stress on yet: not YET."
 ],
 "erreurs": [
-["I come from finishing my work.", "I've just finished my work.", "For a very recent action: have just + past participle."],
-["I've finished already my homework.", "I've already finished my homework.", "already goes between have and the participle (or at the end)."],
-["I haven't yet finished.", "I haven't finished yet.", "yet usually goes at the end (the middle position is very formal)."],
-["I've finished yet.", "I've already finished.", "Positive sentence: already, not yet."],
-["Have you already seen him yesterday?", "Did you see him yesterday?", "With yesterday: past simple."],
-["She has just leave.", "She has just left.", "After have / has: past participle."],
-["I still didn't receive it.", "I still haven't received it.", "British English: still + haven't + participle."], ["I already live in Lyon. (= I lived there before, not now)", "I no longer live in Lyon.", "already = sooner than expected; for a finished situation: no longer or not … any more (lesson 44)."]
-],
+  ["I come from finishing my work.", "I've just finished my work.", "For a very recent action: have just + past participle."],
+  ["I've finished already my homework.", "I've already finished my homework.", "already goes between have and the participle (or at the end)."],
+  ["I've finished yet.", "I've already finished.", "Positive sentence: already, not yet."],
+  ["Have you already seen him yesterday?", "Did you see him yesterday?", "With yesterday: past simple."],
+  ["She has just leave.", "She has just left.", "After have / has: past participle."],
+  ["I already live in Lyon. (= I lived there before, not now)", "I no longer live in Lyon.", "already = sooner than expected; for a finished situation: no longer or not … any more (lesson 44)."]
+ ],
+ "nuances": [
+  ["I haven't yet finished.", "I haven't finished yet.", "Both are correct; “yet” in the middle is more formal."],
+  ["I still didn't receive it.", "I still haven't received it.", "You hear the first in American English; British English uses the present perfect."]
+ ],
 "dialogue": {
 "contexte": "The day before moving house in Lyon, Awa and her partner Hugo check their to-do list.",
 "lignes": [
@@ -158,7 +161,7 @@
 "consigne": "Each sentence has one mistake. Write it correctly.",
 "items": [
 ["I've done yet my homework.", "I've already done my homework."],
-["She hasn't yet arrived.", "She hasn't arrived yet."],
+["She hasn't arrived already.", "She hasn't arrived yet."],
 ["We have just arrive.", "We have just arrived."],
 ["Have you already met him last week?", "Did you meet him last week?"]
 ]

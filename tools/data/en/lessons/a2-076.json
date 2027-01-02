@@ -115,15 +115,17 @@
  "“weekend”: stress on the first syllable in British English (WEEKend), often on the second in American English (weekEND)."
 ],
 "erreurs": [
- ["What did you do the weekend?", "What did you do at the weekend? / What did you do last weekend?", "You need a preposition (at, US on) or “last”."],
- ["I goed to the beach.", "I went to the beach.", "“Go” is irregular: went."],
- ["Did you went out?", "Did you go out?", "After “did”, use the base verb."],
- ["I have seen a film on Saturday.", "I saw a film on Saturday.", "A finished time in the past: past simple, not present perfect."],
- ["I stayed at home all the weekend.", "I stayed at home all weekend.", "“All weekend”, with no “the”."],
- ["We made a party.", "We had a party.", "Say “have a party”."],
- ["I rested myself.", "I rested. / I relaxed.", "“Rest” and “relax” don't take “myself”."],
- ["Nothing of special.", "Nothing special.", "No “of” after nothing / something."]
-],
+  ["What did you do the weekend?", "What did you do at the weekend? / What did you do last weekend?", "You need a preposition (at, US on) or “last”."],
+  ["I goed to the beach.", "I went to the beach.", "“Go” is irregular: went."],
+  ["Did you went out?", "Did you go out?", "After “did”, use the base verb."],
+  ["I have seen a film on Saturday.", "I saw a film on Saturday.", "A finished time in the past: past simple, not present perfect."],
+  ["We made a party.", "We had a party.", "Say “have a party”."],
+  ["I rested myself.", "I rested. / I relaxed.", "“Rest” and “relax” don't take “myself”."],
+  ["Nothing of special.", "Nothing special.", "No “of” after nothing / something."]
+ ],
+ "nuances": [
+  ["I stayed at home all the weekend.", "I stayed at home all weekend.", "“all the weekend” exists but is rare; the usual form is all weekend (like all day, all week)."]
+ ],
 "dialogue": {
  "contexte": "Monday morning at the coffee machine in a company in Lyon. Inès and Kwame talk about their weekend.",
  "lignes": [
@@ -192,7 +194,7 @@
    ["What did you do the last weekend?", "What did you do last weekend?"],
    ["We made a party on Saturday night.", "We had a party on Saturday night."],
    ["I passed Sunday with my family.", "I spent Sunday with my family."],
-   ["I stayed in all the weekend.", "I stayed in all weekend."],
+   ["I stayed in during all weekend.", "I stayed in all weekend."],
    ["Nothing of special. I rested myself.", "Nothing special. I relaxed. / I just rested."]
   ]
  },

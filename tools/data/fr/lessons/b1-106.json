@@ -76,7 +76,7 @@
    "titre": "Can't : presque sûr que non",
    "texte": [
     "Le contraire de must (déduction) n'est pas mustn't mais can't. « He can't be hungry, he's just eaten » (il ne peut pas avoir faim, il vient de manger). Couldn't est possible avec le même sens.",
-    "Mustn't signifie seulement l'interdiction (You mustn't park here). C'est l'erreur la plus fréquente : « He mustn't be at home » ne veut pas dire « il ne doit pas être chez lui » au sens de déduction."
+    "En anglais standard, mustn't signifie l'interdiction (You mustn't park here). C'est l'erreur la plus fréquente : « He mustn't be at home » ne convient pas pour la déduction « il ne doit pas être chez lui ». L'anglais américain emploie parfois must not, sans contraction : « He must not be home. »"
    ],
    "exemples": [
     [
@@ -146,41 +146,15 @@
   "couldn't /ˈkʊdnt/ : le l est muet."
  ],
  "erreurs": [
-  [
-   "He mustn't be at home: his car isn't here.",
-   "He can't be at home: his car isn't here.",
-   "Déduction négative : can't, pas mustn't (= interdiction)."
-  ],
-  [
-   "She must to be tired.",
-   "She must be tired.",
-   "Pas de to après un modal."
-  ],
-  [
-   "He musts be rich.",
-   "He must be rich.",
-   "Pas de -s sur un modal."
-  ],
-  [
-   "Maybe she might be ill.",
-   "She might be ill. / Maybe she's ill.",
-   "Maybe et might font double emploi."
-  ],
-  [
-   "He couldn't be at home, I'm not sure.",
-   "He might not be at home, I'm not sure.",
-   "Doute négatif : might not ; couldn't = impossible."
-  ],
-  [
-   "They must be work now.",
-   "They must be working now.",
-   "Action en cours : must be + -ing."
-  ],
-  [
-   "May she be lost?",
-   "Could she be lost? / Do you think she's lost?",
-   "Dans une question de déduction : could ou might, pas may."
-  ]
+  ["He mustn't be at home: his car isn't here.", "He can't be at home: his car isn't here.", "Déduction négative : can't, pas mustn't (= interdiction)."],
+  ["She must to be tired.", "She must be tired.", "Pas de to après un modal."],
+  ["He musts be rich.", "He must be rich.", "Pas de -s sur un modal."],
+  ["He couldn't be at home, I'm not sure.", "He might not be at home, I'm not sure.", "Doute négatif : might not ; couldn't = impossible."],
+  ["They must be work now.", "They must be working now.", "Action en cours : must be + -ing."],
+  ["May she be lost?", "Could she be lost? / Do you think she's lost?", "Dans une question de déduction : could ou might, pas may."]
+ ],
+ "nuances": [
+  ["Maybe she might be ill.", "She might be ill. / Maybe she's ill.", "Maybe et might disent deux fois la même chose : ça s'entend, mais un seul suffit."]
  ],
  "dialogue": {
   "contexte": "Un samedi soir à Montréal. Marie et son mari Tchami attendent leur fille Inès, qui devait rentrer à 20 heures.",
@@ -366,8 +340,8 @@
      "They must be watching TV: I can hear it."
     ],
     [
-     "Maybe he might come later.",
-     "He might come later. / Maybe he'll come later."
+     "He might comes later.",
+     "He might come later."
     ]
    ]
   },
@@ -405,7 +379,7 @@
   }
  ],
  "a_retenir": [
-  "must = presque sûr que oui ; can't = presque sûr que non (jamais mustn't pour une déduction).",
+  "must = presque sûr que oui ; can't = presque sûr que non (pas mustn't pour une déduction).",
   "might / may / could = possible ; might not / may not = peut-être pas.",
   "Modal + base verbale, sans to ni -s.",
   "Action en cours : must / might / can't + be + -ing.",
