@@ -214,36 +214,14 @@
   "Smile: people can hear it, even without a camera."
  ],
  "erreurs": [
-  [
-   "Do you hear me?",
-   "Can you hear me?",
-   "Can + verbs of perception."
-  ],
-  [
-   "Your micro is cut.",
-   "You're on mute.",
-   "Say mic, or on mute."
-  ],
-  [
-   "I call you for to talk about…",
-   "I'm calling about… / I'm calling to talk about…",
-   "Present continuous; to alone."
-  ],
-  [
-   "We were cut.",
-   "We got cut off.",
-   "Get cut off."
-  ],
-  [
-   "Don't quit! (asking a caller to wait)",
-   "Hold on, please. / Hold the line, please.",
-   "Hold on."
-  ],
-  [
-   "I share you my screen.",
-   "I'll share my screen with you.",
-   "Share something with someone."
-  ]
+  ["Your micro is cut.", "You're on mute.", "Say mic, or on mute."],
+  ["I call you for to talk about…", "I'm calling about… / I'm calling to talk about…", "Present continuous; to alone."],
+  ["We were cut.", "We got cut off.", "Get cut off or be cut off."],
+  ["Don't quit! (asking a caller to wait)", "Hold on, please. / Hold the line, please.", "Hold on."],
+  ["I share you my screen.", "I'll share my screen with you.", "Share something with someone."]
+ ],
+ "nuances": [
+  ["Do you hear me?", "Can you hear me?", "Correct, but less usual for a sound check; said sharply, it means “Have you understood me?”"]
  ],
  "dialogue": {
   "contexte": "Online meeting between Tours, Lagos and Dublin, chaired by Ségolène.",
@@ -428,7 +406,7 @@
    "consigne": "Each sentence has one mistake.",
    "items": [
     [
-     "Do you hear me now? (sound problem)",
+     "Can you to hear me now?",
      "Can you hear me now?"
     ],
     [

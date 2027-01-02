@@ -206,36 +206,15 @@
   "Lovely to MEET you: stress meet; Lovely to see you AGAIN: stress again."
  ],
  "erreurs": [
-  [
-   "Nice to meet you again.",
-   "Nice to see you again.",
-   "Meet = the first time."
-  ],
-  [
-   "I present you my colleague.",
-   "This is my colleague. / Let me introduce my colleague.",
-   "Introduce."
-  ],
-  [
-   "Here is my visit card.",
-   "Here's my business card.",
-   "The usual term is business card."
-  ],
-  [
-   "I'm working since ten years in this sector.",
-   "I've been working in this sector for ten years.",
-   "For + duration, present perfect."
-  ],
-  [
-   "Let's stay in contact. (possible, but)",
-   "Let's keep in touch.",
-   "More natural."
-  ],
-  [
-   "What do you make in life?",
-   "What do you do?",
-   "The standard question."
-  ]
+  ["I present you my colleague.", "This is my colleague. / Let me introduce my colleague.", "Introduce."],
+  ["Here is my visit card.", "Here's my business card.", "The usual term is business card."],
+  ["I'm working since ten years in this sector.", "I've been working in this sector for ten years.", "For + duration, present perfect."],
+  ["What do you make in life?", "What do you do?", "The standard question."],
+  ["I've heard a lot of you.", "I've heard a lot about you.", "Hear a lot ABOUT someone."]
+ ],
+ "nuances": [
+  ["Nice to meet you again.", "Nice to see you again.", "Possible, but meet mostly suggests a first meeting; see again is the usual phrase."],
+  ["Let's stay in contact.", "Let's keep in touch.", "Both are used; the second is more common and warmer."]
  ],
  "dialogue": {
   "contexte": "Conference in Ghent: Mathurin, alone by the buffet, sees a woman reading his badge.",
@@ -344,7 +323,7 @@
      "Do you mind if I join you?"
     ],
     [
-     "Seeing someone for the second time (Nice to see you again. / Nice to meet you again.)",
+     "Seeing someone for the second time (Nice to see you again. / Nice to know you again.)",
      "Nice to see you again."
     ],
     [

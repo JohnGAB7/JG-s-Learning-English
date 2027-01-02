@@ -224,36 +224,15 @@
   "-ed : folded /ˈfəʊldɪd/, slammed /slæmd/, locked /lɒkt/."
  ],
  "erreurs": [
-  [
-   "It was a time a king…",
-   "Once upon a time, there was a king…",
-   "« Il était une fois »."
-  ],
-  [
-   "When I arrived, he already left.",
-   "When I arrived, he had already left.",
-   "Antériorité : past perfect."
-  ],
-  [
-   "Little I knew that…",
-   "Little did I know that…",
-   "Inversion avec did."
-  ],
-  [
-   "I was knowing the man.",
-   "I knew the man.",
-   "Verbe d'état."
-  ],
-  [
-   "Suddenly, he was falling and breaks his arm.",
-   "Suddenly, he fell and broke his arm.",
-   "Actions brèves au même temps."
-  ],
-  [
-   "the moral of the history",
-   "the moral of the story",
-   "Récit = story."
-  ]
+  ["It was a time a king…", "Once upon a time, there was a king…", "« Il était une fois »."],
+  ["Little I knew that…", "Little did I know that…", "Inversion avec did."],
+  ["I was knowing the man.", "I knew the man.", "Verbe d'état."],
+  ["Suddenly, he was falling and breaks his arm.", "Suddenly, he fell and broke his arm.", "Actions brèves au même temps."],
+  ["the moral of the history", "the moral of the story", "Récit = story."],
+  ["When I arrived, he has already left.", "When I arrived, he had already left.", "Récit au passé : had, pas has."]
+ ],
+ "nuances": [
+  ["When I arrived, he already left.", "When I arrived, he had already left.", "Le past perfect est l'usage standard pour ce qui précède ; le past simple s'entend en américain familier."]
  ],
  "dialogue": {
   "contexte": "Un soir au bord du lac d'Annecy, Lambert raconte une histoire à des amis, dont Yewande.",
@@ -455,7 +434,7 @@
    "consigne": "Chaque phrase contient une erreur.",
    "items": [
     [
-     "When we got there, the film already started.",
+     "When we got there, the film has already started.",
      "When we got there, the film had already started."
     ],
     [
@@ -467,8 +446,8 @@
      "He told us a funny story about a parrot."
     ],
     [
-     "I was hearing a noise, so I turned round.",
-     "I heard a noise, so I turned round."
+     "I was knowing the answer, so I raised my hand.",
+     "I knew the answer, so I raised my hand."
     ]
    ]
   },

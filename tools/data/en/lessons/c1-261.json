@@ -224,36 +224,15 @@
   "-ed: folded /ˈfəʊldɪd/, slammed /slæmd/, locked /lɒkt/."
  ],
  "erreurs": [
-  [
-   "It was a time a king…",
-   "Once upon a time, there was a king…",
-   "The fixed opening of fairy tales."
-  ],
-  [
-   "When I arrived, he already left.",
-   "When I arrived, he had already left.",
-   "Earlier action: past perfect."
-  ],
-  [
-   "Little I knew that…",
-   "Little did I know that…",
-   "Inversion with did."
-  ],
-  [
-   "I was knowing the man.",
-   "I knew the man.",
-   "State verb."
-  ],
-  [
-   "Suddenly, he was falling and breaks his arm.",
-   "Suddenly, he fell and broke his arm.",
-   "Short actions in the same tense."
-  ],
-  [
-   "the moral of the history",
-   "the moral of the story",
-   "A tale = story."
-  ]
+  ["It was a time a king…", "Once upon a time, there was a king…", "The fixed opening of fairy tales."],
+  ["Little I knew that…", "Little did I know that…", "Inversion with did."],
+  ["I was knowing the man.", "I knew the man.", "State verb."],
+  ["Suddenly, he was falling and breaks his arm.", "Suddenly, he fell and broke his arm.", "Short actions in the same tense."],
+  ["the moral of the history", "the moral of the story", "A tale = story."],
+  ["When I arrived, he has already left.", "When I arrived, he had already left.", "Story in the past: had, not has."]
+ ],
+ "nuances": [
+  ["When I arrived, he already left.", "When I arrived, he had already left.", "The past perfect is standard for what came before; the past simple is heard in informal American English."]
  ],
  "dialogue": {
   "contexte": "One evening by Lake Annecy, Lambert is telling a story to friends, including Yewande.",
@@ -455,7 +434,7 @@
    "consigne": "Each sentence has one mistake.",
    "items": [
     [
-     "When we got there, the film already started.",
+     "When we got there, the film has already started.",
      "When we got there, the film had already started."
     ],
     [
@@ -467,8 +446,8 @@
      "He told us a funny story about a parrot."
     ],
     [
-     "I was hearing a noise, so I turned round.",
-     "I heard a noise, so I turned round."
+     "I was knowing the answer, so I raised my hand.",
+     "I knew the answer, so I raised my hand."
     ]
    ]
   },
