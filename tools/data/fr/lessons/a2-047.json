@@ -62,7 +62,7 @@
 {
 "titre": "In ou of après un superlatif ?",
 "texte": [
-"Le français dit « le plus grand DE la ville ». L'anglais ne dit pas « of the city » mais « in the city » : on utilise « in » devant un lieu ou un groupe vu comme un ensemble (in the world, in my family, in the class, in the team).",
+"Le français dit « le plus grand DE la ville ». L'anglais dit normalement « in the city », pas « of the city » : on utilise « in » devant un lieu ou un groupe vu comme un ensemble (in the world, in my family, in the class, in the team).",
 "On utilise « of » devant une période ou une liste d'éléments : of the year, of my life, of all, of the three."
 ],
 "exemples": [
@@ -95,14 +95,16 @@
 "On accentue l'adjectif : the MOST imPORtant, the BIGgest."
 ],
 "erreurs": [
-["She is the most tall in the family.", "She is the tallest in the family.", "Adjectif court : -est, pas most."],
-["It's the most biggest city.", "It's the biggest city.", "Jamais most + -est."],
-["He's the better player of the team.", "He's the best player in the team.", "good → the best ; et in + groupe."],
-["It's the oldest building of the city.", "It's the oldest building in the city.", "Lieu → in, pas of."],
-["One of the best restaurant.", "One of the best restaurants.", "One of the … + nom pluriel."],
-["She's my the best friend.", "She's my best friend.", "Pas de the après un possessif."],
-["It was the baddest moment.", "It was the worst moment.", "bad → the worst."]
-],
+  ["She is the most tall in the family.", "She is the tallest in the family.", "Adjectif court : -est, pas most."],
+  ["It's the most biggest city.", "It's the biggest city.", "Jamais most + -est."],
+  ["He's the better player of the team. (onze joueurs)", "He's the best player in the team.", "good → the best ; et in + groupe."],
+  ["One of the best restaurant.", "One of the best restaurants.", "One of the … + nom pluriel."],
+  ["She's my the best friend.", "She's my best friend.", "Pas de the après un possessif."],
+  ["It was the baddest moment.", "It was the worst moment.", "bad → the worst."]
+ ],
+ "nuances": [
+  ["It's the oldest building of the city.", "It's the oldest building in the city.", "Après un superlatif, on met normalement « in » devant un lieu. « Of » se rencontre, mais il est bien moins courant."]
+ ],
 "dialogue": {
 "contexte": "Deux collègues, Sami et Julie, préparent un week-end à Bruges et lisent des avis en ligne.",
 "lignes": [
@@ -171,7 +173,7 @@
 ["It's the most cheap phone.", "It's the cheapest phone."],
 ["She's the better singer in the group.", "She's the best singer in the group."],
 ["Paris is one of the most beautiful city.", "Paris is one of the most beautiful cities."],
-["He's the richest man of the country.", "He's the richest man in the country."]
+["He's the most rich man in the country.", "He's the richest man in the country."]
 ]
 },
 {
