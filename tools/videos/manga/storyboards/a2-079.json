@@ -1,0 +1,1200 @@
+{
+ "id": "a2-079",
+ "niveau": "A2",
+ "numero": 79,
+ "titre": "At the restaurant",
+ "etat": "brouillon-genere",
+ "duree_estimee_s": 670.0,
+ "personnages_secondaires": {
+  "Waiter": "serveur-cafe-pied",
+  "Grace": "infirmiere-pied",
+  "Sagnol": "chauffeur-taxi-pied"
+ },
+ "pages": [
+  {
+   "type": "accroche",
+   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Sagnol have a business lunch.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Hello! Let's make English clearer, more natural, and easier to use in everyday life.",
+     "pose": "salue",
+     "duree": 6.0
+    },
+    {
+     "qui": "apprenante",
+     "dit": "I take the chicken.",
+     "pose": "inquiete",
+     "duree": 1.7,
+     "bulle": "erreur"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Almost! Today's lesson: At the restaurant.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "By the end of this video, you can say it right: I'll have the chicken. Or Could I have the chicken?",
+     "pose": "pouce",
+     "duree": 9.0,
+     "ecrit": "By the end of this video, you can say it right: I'll have the chicken. / Could I have the chicken?"
+    }
+   ],
+   "ecran": {
+    "titre": "At the restaurant",
+    "niveau": "A2",
+    "numero": 79
+   }
+  },
+  {
+   "type": "regle",
+   "decor": "salle de classe, tableau à la craie",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "To book: “I'd like to book a table for four for Saturday at eight, please.” The restaurant asks: “What name is it, please?” or “Can I have a name for the booking?” Answer: “It's under the name Diallo.”",
+     "pose": "presente",
+     "duree": 16.3,
+     "ecrit": "To book: “I'd like to book a table for four for Saturday at eight, please.” The restaurant asks: “What name is it, please?” / “Can I have a name for the booking?” Answer: “It's under the name Diallo.”"
+    },
+    {
+     "qui": "john",
+     "dit": "Look at the board. I'd like to book a table for…, A table for two, please., I'll have… or Could I have?, Could we have the bill, please?",
+     "pose": "explique",
+     "duree": 13.3,
+     "ecrit": "Look at the board. I'd like to book a table for… · A table for two, please. · I'll have… / Could I have…? · Could we have the bill, please?"
+    }
+   ],
+   "ecran": {
+    "bandeau": "RULE",
+    "craie": "I'd like to book a table for… · A table for two, please. · I'll have… / Could I have…? · Could we have the bill, please?",
+    "titre": "Booking and arriving",
+    "aide_fr": "Réserver et arriver"
+   }
+  },
+  {
+   "type": "intuition",
+   "animation": "tableau-construit",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Yes. For my starter, I'll have the soup. Could I have the grilled chicken, please? Medium, please. (rare means red inside, medium means pink inside, well done means cooked all through). Yes, some chips and a salad. A bottle of still water, please. (still means without bubbles, sparkling means with bubbles).",
+     "pose": "montre",
+     "duree": 21.9,
+     "ecrit": "Yes. For my starter, I'll have the soup. Could I have the grilled chicken, please? Medium, please. (rare = red inside, medium = pink inside, well done = cooked all through). Yes, some chips and a salad. A bottle of still water, please. (still = without bubbles, sparkling = with bubbles)."
+    }
+   ],
+   "ecran": {
+    "entetes": [
+     "Waiter",
+     "Customer"
+    ],
+    "lignes": [
+     [
+      "Are you ready to order?",
+      "Yes. For my starter, I'll have the soup."
+     ],
+     [
+      "And for your main course?",
+      "Could I have the grilled chicken, please?"
+     ],
+     [
+      "How would you like your steak?",
+      "Medium, please. (rare = red inside, medium = pink inside, well done = cooked all through)"
+     ],
+     [
+      "Would you like any side dishes?",
+      "Yes, some chips and a salad."
+     ],
+     [
+      "Anything to drink?",
+      "A bottle of still water, please. (still = without bubbles, sparkling = with bubbles)"
+     ],
+     [
+      "Would you like a dessert?",
+      "No, thank you. Just a coffee."
+     ]
+    ],
+    "or": "colonne-forme"
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "The waiter asks: “Are you ready to order?”, “What would you like to drink?”, “What can I get you?”. If you are not ready: “Could we have a few more minutes, please?”",
+     "pose": "explique",
+     "duree": 13.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "To order, the natural phrases are “I'll have…”, “Could I have?” and “I'd like…”. Avoid “I take…” and “I want…”.",
+     "pose": "explique",
+     "duree": 8.6,
+     "ecrit": "To order, the natural phrases are “I'll have…”, “Could I have…?” and “I'd like…”. Avoid “I take…” and “I want…”."
+    }
+   ],
+   "ecran": {
+    "titre": "Ordering",
+    "tableau": {
+     "entetes": [
+      "Waiter",
+      "Customer"
+     ],
+     "lignes": [
+      [
+       "Are you ready to order?",
+       "Yes. For my starter, I'll have the soup."
+      ],
+      [
+       "And for your main course?",
+       "Could I have the grilled chicken, please?"
+      ],
+      [
+       "How would you like your steak?",
+       "Medium, please. (rare = red inside, medium = pink inside, well done = cooked all through)"
+      ],
+      [
+       "Would you like any side dishes?",
+       "Yes, some chips and a salad."
+      ],
+      [
+       "Anything to drink?",
+       "A bottle of still water, please. (still = without bubbles, sparkling = with bubbles)"
+      ],
+      [
+       "Would you like a dessert?",
+       "No, thank you. Just a coffee."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "To call the waiter politely: “Excuse me!” with a small hand sign (never click your fingers). To ask for things: “Could we have some more bread, please?”, “Could I have another glass of water?”, “Could you bring me a spoon?”",
+     "pose": "explique",
+     "duree": 17.1
+    },
+    {
+     "qui": "marvette",
+     "dit": "The waiter may say: “Enjoy your meal!” and come back to ask: “Is everything OK?” or “How is everything?” Answer: “It's delicious, thank you.”",
+     "pose": "explique",
+     "duree": 10.3,
+     "ecrit": "The waiter may say: “Enjoy your meal!” and come back to ask: “Is everything OK?” / “How is everything?” Answer: “It's delicious, thank you.”"
+    },
+    {
+     "qui": "john",
+     "dit": "On the table: a knife, a fork, a spoon, a teaspoon, a napkin (UK also serviette), a plate, a glass.",
+     "pose": "reflechi",
+     "duree": 8.6
+    }
+   ],
+   "ecran": {
+    "titre": "During the meal",
+    "tableau": null
+   }
+  },
+  {
+   "type": "partie",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For the bill: “Could we have the bill, please?” (UK) or “Could we have the check, please?” (US). Useful questions: “Can we pay separately?”, “Can I pay by card?”, “Is service included?”.",
+     "pose": "explique",
+     "duree": 13.7,
+     "ecrit": "For the bill: “Could we have the bill, please?” (UK) / “Could we have the check, please?” (US). Useful questions: “Can we pay separately?”, “Can I pay by card?”, “Is service included?”."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tipping (“a tip”) is different in each country: in the UK, about 10 to 12.5% if service is not included; in the USA and Canada, people leave 15 to 20% (it is almost expected); in France, Belgium and Cameroon, it is optional.",
+     "pose": "explique",
+     "duree": 18.0
+    }
+   ],
+   "ecran": {
+    "titre": "Paying and tipping",
+    "tableau": null
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'd like to book a table for six on Friday evening.",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "Booking by phone.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "I'd like to book a table for six on Friday evening.",
+    "note": "Booking by phone."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Good evening. Have you got a table for three? — Inside or on the terrace?",
+     "pose": "explique",
+     "duree": 6.4
+    },
+    {
+     "qui": "john",
+     "dit": "Arriving with no booking.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "phrase": "Good evening. Have you got a table for three? — Inside or on the terrace?",
+    "note": "Arriving with no booking."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "There are five of us. Can we sit by the window?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "There are plus number plus of us.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "There are + number + of us."
+    }
+   ],
+   "ecran": {
+    "phrase": "There are five of us. Can we sit by the window?",
+    "note": "There are + number + of us."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "What do you recommend? — The fish is excellent today.",
+     "pose": "explique",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Asking for advice.",
+     "pose": "presente",
+     "duree": 1.3
+    }
+   ],
+   "ecran": {
+    "phrase": "What do you recommend? — The fish is excellent today.",
+    "note": "Asking for advice."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm allergic to nuts. Is there any peanut in this sauce?",
+     "pose": "explique",
+     "duree": 4.7
+    },
+    {
+     "qui": "marvette",
+     "dit": "An allergy.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm allergic to nuts. Is there any peanut in this sauce?",
+    "note": "An allergy."
+   }
+  },
+  {
+   "type": "exemple",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "I'm vegetarian. Have you got any dishes without meat?",
+     "pose": "explique",
+     "duree": 3.9
+    },
+    {
+     "qui": "john",
+     "dit": "A diet.",
+     "pose": "presente",
+     "duree": 0.9
+    }
+   ],
+   "ecran": {
+    "phrase": "I'm vegetarian. Have you got any dishes without meat?",
+    "note": "A diet."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“I'll have” is ⟦aɪl hæv⟧; in fast speech the h is often weak: “I'll 'ave the fish”.",
+     "pose": "ecoute",
+     "duree": 7.3,
+     "ecrit": "“I'll have” is /aɪl hæv/; in fast speech the h is often weak: “I'll 'ave the fish”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: I'll have. I'll 'ave the fish.",
+     "pose": "explique",
+     "duree": 4.7,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“I'll have” is /aɪl hæv/; in fast speech the h is often weak: “I'll 'ave the fish”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Menu”: stress on the first syllable, “MEN-yoo”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“menu” /ˈmenjuː/: stress on the first syllable, “MEN-yoo”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Menu. MEN-yoo.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“menu” /ˈmenjuː/: stress on the first syllable, “MEN-yoo”."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Dessert” (stress at the end, with) ≠ “desert” (a dry, sandy place).",
+     "pose": "ecoute",
+     "duree": 6.4,
+     "ecrit": "“dessert” /dɪˈzɜːt/ (stress at the end, with /z/) ≠ “desert” /ˈdezət/ (a dry, sandy place)."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Dessert. Desert.",
+     "pose": "explique",
+     "duree": 3.0,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“dessert” /dɪˈzɜːt/ (stress at the end, with /z/) ≠ “desert” /ˈdezət/ (a dry, sandy place)."
+   }
+  },
+  {
+   "type": "prononciation",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "“Steak” rhymes with “make”, not with “week”.",
+     "pose": "ecoute",
+     "duree": 3.4,
+     "ecrit": "“steak” /steɪk/ rhymes with “make”, not with “week”."
+    },
+    {
+     "qui": "john",
+     "dit": "Your turn. Repeat after me: Steak. Make. Week.",
+     "pose": "explique",
+     "duree": 3.4,
+     "pause": 4
+    }
+   ],
+   "ecran": {
+    "conseil": "“steak” /steɪk/ rhymes with “make”, not with “week”."
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Book. I'd like to book a table.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "book. I'd like to book a table."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Book means ask for a table or room for a later time.",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "book means ask for a table or room for a later time."
+    }
+   ],
+   "ecran": {
+    "mot": "book",
+    "exemple": "I'd like to book a table.",
+    "sens": "ask for a table or room for a later time"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Reservation. We have a reservation for eight.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "reservation. We have a reservation for eight."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Reservation means a table or room that is kept for you.",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "reservation means a table or room that is kept for you."
+    }
+   ],
+   "ecran": {
+    "mot": "reservation",
+    "exemple": "We have a reservation for eight.",
+    "sens": "a table or room that is kept for you"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Starter. Would you like a starter?",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "starter. Would you like a starter?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Starter means a small first dish (US: appetizer).",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "starter means a small first dish (US: appetizer)."
+    }
+   ],
+   "ecran": {
+    "mot": "starter",
+    "exemple": "Would you like a starter?",
+    "sens": "a small first dish (US: appetizer)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Main course. For my main course, I'll have the fish.",
+     "pose": "explique",
+     "duree": 4.3,
+     "ecrit": "main course. For my main course, I'll have the fish."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Main course means the biggest dish of a meal (US: entrée).",
+     "pose": "presente",
+     "duree": 4.7,
+     "ecrit": "main course means the biggest dish of a meal (US: entrée)."
+    }
+   ],
+   "ecran": {
+    "mot": "main course",
+    "exemple": "For my main course, I'll have the fish.",
+    "sens": "the biggest dish of a meal (US: entrée)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Side dish. Rice comes as a side dish.",
+     "pose": "explique",
+     "duree": 3.4,
+     "ecrit": "side dish. Rice comes as a side dish."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Side dish means extra food served with the main dish.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "side dish means extra food served with the main dish."
+    }
+   ],
+   "ecran": {
+    "mot": "side dish",
+    "exemple": "Rice comes as a side dish.",
+    "sens": "extra food served with the main dish"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Rare. I'd like my steak rare.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "rare. I'd like my steak rare."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Rare means cooked only a little, red inside.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "rare means cooked only a little, red inside."
+    }
+   ],
+   "ecran": {
+    "mot": "rare",
+    "exemple": "I'd like my steak rare.",
+    "sens": "cooked only a little, red inside"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Recommend. What do you recommend?",
+     "pose": "explique",
+     "duree": 2.1,
+     "ecrit": "recommend. What do you recommend?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Recommend means say that something is good.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "recommend means say that something is good."
+    }
+   ],
+   "ecran": {
+    "mot": "recommend",
+    "exemple": "What do you recommend?",
+    "sens": "say that something is good"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Allergic. My son is allergic to eggs.",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "allergic. My son is allergic to eggs."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allergic means becoming ill when you eat or touch something.",
+     "pose": "presente",
+     "duree": 4.3,
+     "ecrit": "allergic means becoming ill when you eat or touch something."
+    }
+   ],
+   "ecran": {
+    "mot": "allergic",
+    "exemple": "My son is allergic to eggs.",
+    "sens": "becoming ill when you eat or touch something"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Bill. Could we have the bill, please?",
+     "pose": "explique",
+     "duree": 3.0,
+     "ecrit": "bill. Could we have the bill, please?"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Bill means a paper that shows how much to pay (US: check).",
+     "pose": "presente",
+     "duree": 5.1,
+     "ecrit": "bill means a paper that shows how much to pay (US: check)."
+    }
+   ],
+   "ecran": {
+    "mot": "bill",
+    "exemple": "Could we have the bill, please?",
+    "sens": "a paper that shows how much to pay (US: check)"
+   }
+  },
+  {
+   "type": "mot",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Tip. We left a 15% tip.",
+     "pose": "explique",
+     "duree": 2.6,
+     "ecrit": "tip. We left a 15% tip."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Tip means extra money for the waiter.",
+     "pose": "presente",
+     "duree": 3.0,
+     "ecrit": "tip means extra money for the waiter."
+    }
+   ],
+   "ecran": {
+    "mot": "tip",
+    "exemple": "We left a 15% tip.",
+    "sens": "extra money for the waiter"
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I take the chicken.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'll have the chicken. Or Could I have the chicken?",
+     "pose": "montre",
+     "duree": 5.1,
+     "ecrit": "Oops! Say: I'll have the chicken. / Could I have the chicken?",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "To order: I'll have or Could I have.",
+     "pose": "presente",
+     "duree": 3.4,
+     "ecrit": "To order: I'll have / Could I have."
+    }
+   ],
+   "ecran": {
+    "faux": "I take the chicken.",
+    "juste": "I'll have the chicken. / Could I have the chicken?",
+    "pourquoi": "To order: I'll have / Could I have.",
+    "aide_fr": "Pour commander : I'll have / Could I have."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "The addition, please.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: The bill, please. (US: The check, please.).",
+     "pose": "montre",
+     "duree": 3.9,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Use “bill” or “check”.",
+     "pose": "presente",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "faux": "The addition, please.",
+    "juste": "The bill, please. (US: The check, please.)",
+    "pourquoi": "Use “bill” or “check”.",
+    "aide_fr": "« Addition » ne s’emploie pas pour l’addition."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "We are four.",
+     "pose": "explique",
+     "duree": 1.3
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: There are four of us. Or A table for four, please.",
+     "pose": "montre",
+     "duree": 5.6,
+     "ecrit": "Oops! Say: There are four of us. / A table for four, please.",
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Don't say “We are plus number”.",
+     "pose": "presente",
+     "duree": 2.6,
+     "ecrit": "Don't say “We are + number”."
+    }
+   ],
+   "ecran": {
+    "faux": "We are four.",
+    "juste": "There are four of us. / A table for four, please.",
+    "pourquoi": "Don't say “We are + number”.",
+    "aide_fr": "On ne dit pas « We are + nombre »."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I'm allergic of nuts.",
+     "pose": "explique",
+     "duree": 1.7
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'm allergic to nuts.",
+     "pose": "montre",
+     "duree": 2.6,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Allergic to.",
+     "pose": "presente",
+     "duree": 0.9,
+     "ecrit": "allergic to."
+    }
+   ],
+   "ecran": {
+    "faux": "I'm allergic of nuts.",
+    "juste": "I'm allergic to nuts.",
+    "pourquoi": "allergic to.",
+    "aide_fr": "allergic to."
+   }
+  },
+  {
+   "type": "erreur",
+   "lignes": [
+    {
+     "qui": "apprenante",
+     "dit": "I want my steak bloody.",
+     "pose": "explique",
+     "duree": 2.1
+    },
+    {
+     "qui": "john",
+     "dit": "Oops! Say: I'd like my steak rare, please.",
+     "pose": "montre",
+     "duree": 3.4,
+     "tampon": "OOPS!"
+    },
+    {
+     "qui": "marvette",
+     "dit": "Red inside means rare.",
+     "pose": "presente",
+     "duree": 1.7,
+     "ecrit": "Red inside = rare."
+    }
+   ],
+   "ecran": {
+    "faux": "I want my steak bloody.",
+    "juste": "I'd like my steak rare, please.",
+    "pourquoi": "Red inside = rare.",
+    "aide_fr": "Saignant = rare."
+   }
+  },
+  {
+   "type": "dialogue",
+   "decor": "In a restaurant in Brussels, Grace (from Nairobi) and her colleague Sagnol have a business lunch.",
+   "personnages": {
+    "Waiter": "serveur-cafe-pied",
+    "Grace": "infirmiere-pied",
+    "Sagnol": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "Waiter",
+     "dit": "Good afternoon. Are you ready to order?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "note": "The usual question."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Almost. What do you recommend?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Asking for advice."
+    },
+    {
+     "qui": "Waiter",
+     "dit": "The dish of the day is mussels with chips. It's very popular.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "note": "The special dish today."
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "Perfect, I'll have the mussels, please.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Ordering with I'll have."
+    },
+    {
+     "qui": "Grace",
+     "dit": "I'm allergic to shellfish. Could I have the vegetable lasagne?",
+     "pose": "neutre",
+     "duree": 4.3,
+     "note": "An allergy + a polite order."
+    },
+    {
+     "qui": "Waiter",
+     "dit": "Of course. And to drink?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "note": "Asking about drinks."
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "A bottle of sparkling water, please.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "sparkling = with bubbles."
+    },
+    {
+     "qui": "Waiter",
+     "dit": "Here you are. Enjoy your meal!",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "Serving the food."
+    },
+    {
+     "qui": "Grace",
+     "dit": "Excuse me, could we have the bill, please? Can I pay by card?",
+     "pose": "neutre",
+     "duree": 5.6,
+     "note": "Asking for the bill."
+    },
+    {
+     "qui": "Waiter",
+     "dit": "Yes, of course. Service is included.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "note": "No need for a big tip."
+    }
+   ]
+  },
+  {
+   "type": "shadowing",
+   "personnages": {
+    "Waiter": "serveur-cafe-pied",
+    "Grace": "infirmiere-pied",
+    "Sagnol": "chauffeur-taxi-pied"
+   },
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Now listen again and say each line with them.",
+     "pose": "ecoute",
+     "duree": 3.9
+    },
+    {
+     "qui": "Waiter",
+     "dit": "Good afternoon. Are you ready to order?",
+     "pose": "neutre",
+     "duree": 3.0,
+     "pause": 4.0
+    },
+    {
+     "qui": "Grace",
+     "dit": "Almost. What do you recommend?",
+     "pose": "neutre",
+     "duree": 2.1,
+     "pause": 3.1
+    },
+    {
+     "qui": "Waiter",
+     "dit": "The dish of the day is mussels with chips. It's very popular.",
+     "pose": "neutre",
+     "duree": 5.1,
+     "pause": 6.1
+    },
+    {
+     "qui": "Sagnol",
+     "dit": "Perfect, I'll have the mussels, please.",
+     "pose": "neutre",
+     "duree": 2.6,
+     "pause": 3.6
+    }
+   ]
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Who says this: the waiter or the customer?",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Who says this: the waiter or the customer?",
+     "pose": "presente",
+     "duree": 4.3
+    },
+    {
+     "qui": "john",
+     "dit": "Are you ready to order?",
+     "pose": "reflechi",
+     "duree": 2.1,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “waiter”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "Are you ready to order?",
+    "reponse": "waiter",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Who says this: the waiter or the customer?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "What do you recommend?",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “customer”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "What do you recommend?",
+    "reponse": "customer",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Who says this: the waiter or the customer?",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "How would you like your steak?",
+     "pose": "reflechi",
+     "duree": 2.6,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “waiter”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "How would you like your steak?",
+    "reponse": "waiter",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Your turn. Complete with one word.",
+     "pose": "presente",
+     "duree": 2.6
+    },
+    {
+     "qui": "john",
+     "dit": "I'd like to … a table for two.",
+     "pose": "reflechi",
+     "duree": 3.4,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “book”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'd like to ___ a table for two.",
+    "reponse": "book",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "For my …, I'll have the soup. (the first dish, UK)",
+     "pose": "reflechi",
+     "duree": 4.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “starter”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "For my ___, I'll have the soup. (the first dish, UK)",
+    "reponse": "starter",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-toi",
+   "consigne": "Complete with one word.",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "I'm allergic … peanuts.",
+     "pose": "reflechi",
+     "duree": 1.7,
+     "pause": 5
+    },
+    {
+     "qui": "marvette",
+     "dit": "The answer is “to”.",
+     "pose": "pouce",
+     "duree": 1.7
+    }
+   ],
+   "ecran": {
+    "question": "I'm allergic ___ peanuts.",
+    "reponse": "to",
+    "compte_a_rebours": 5
+   }
+  },
+  {
+   "type": "a-retenir",
+   "lignes": [
+    {
+     "qui": "marvette",
+     "dit": "Book: I'd like to book a table for four at eight. Arrive: A table for two, please. Or We have a reservation.",
+     "pose": "presente",
+     "duree": 9.4,
+     "ecrit": "Book: I'd like to book a table for four at eight. Arrive: A table for two, please. / We have a reservation."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Order: I'll have… or Could I have?; starter (UK) means first dish, main course (US entrée!).",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "Order: I'll have… / Could I have…?; starter (UK) = first dish, main course (US entrée!)."
+    },
+    {
+     "qui": "marvette",
+     "dit": "Be exact: rare or medium or well done; I'm allergic to…; I'm vegetarian.",
+     "pose": "presente",
+     "duree": 5.6,
+     "ecrit": "Be exact: rare / medium / well done; I'm allergic to…; I'm vegetarian."
+    },
+    {
+     "qui": "marvette",
+     "dit": "During the meal: Excuse me, could we have?; Enjoy your meal!; complain politely: I'm sorry, but…",
+     "pose": "presente",
+     "duree": 6.9,
+     "ecrit": "During the meal: Excuse me, could we have…?; Enjoy your meal!; complain politely: I'm sorry, but…"
+    }
+   ],
+   "ecran": {
+    "bandeau": "REMEMBER",
+    "points": [
+     "Book: I'd like to book a table for four at eight. Arrive: A table for two, please. / We have a reservation.",
+     "Order: I'll have… / Could I have…?; starter (UK) = first dish, main course (US entrée!).",
+     "Be exact: rare / medium / well done; I'm allergic to…; I'm vegetarian.",
+     "During the meal: Excuse me, could we have…?; Enjoy your meal!; complain politely: I'm sorry, but…"
+    ]
+   }
+  },
+  {
+   "type": "fin",
+   "lignes": [
+    {
+     "qui": "john",
+     "dit": "Now it's your turn: write one sentence with today's rule in the comments. We read every comment.",
+     "pose": "explique",
+     "duree": 7.3
+    },
+    {
+     "qui": "marvette",
+     "dit": "Want more practice? On our website, you'll find the full lesson with audio, more exercises and review cards. The link is in the description.",
+     "pose": "presente",
+     "duree": 10.3
+    },
+    {
+     "qui": "john",
+     "dit": "If this lesson helped you, like the video, share it with a friend, and subscribe so you don't miss the next lesson.",
+     "pose": "pouce",
+     "duree": 9.4
+    },
+    {
+     "qui": "marvette",
+     "dit": "JG's Learning English. Clear English. For everyone.",
+     "pose": "salue",
+     "duree": 3.0
+    }
+   ],
+   "ecran": {
+    "logo": true
+   }
+  }
+ ],
+ "short": [
+  0,
+  1,
+  26,
+  31
+ ],
+ "lien": "https://johngab7.github.io/JG-s-Learning-English/en/lessons/a2-079/"
+}
