@@ -235,46 +235,21 @@
  "prononciation": [
   "Hesitant “Well” is often lengthened with a fall-rise: “We-ell…”; it signals a reservation.",
   "“So” to restart is light and short; “So?” alone with a rise means “And what of it?”, which can sound rude.",
-  "“Actually” often reduces to /ˈæktʃli/ (three syllables instead of four) in fast speech.",
+  "“Actually” often reduces to /ˈæktʃəli/ (three syllables instead of four) in fast speech.",
   "Opening “Right” falls firmly; “…, right?” rising at the end asks for confirmation.",
   "“Fair enough”: stress on “nough” /feər ɪˈnʌf/, falling tone."
  ],
  "erreurs": [
-  [
-   "After, it depends on the price.",
-   "Then again / That said, it depends on the price.",
-   "“After” is not a discourse marker for “that said”."
-  ],
-  [
-   "In fact, I went to the shop. In fact, it was closed.",
-   "I went to the shop, but it was actually closed.",
-   "“Actually” highlights unexpected information; don't repeat “in fact”."
-  ],
-  [
-   "Finally, I mean, it wasn't bad.",
-   "Well, I mean, it wasn't bad.",
-   "“Finally” means “at the end”, not “what I mean is”."
-  ],
-  [
-   "Good, let's start.",
-   "Right, let's start. / OK, let's start.",
-   "To organise, use right / OK."
-  ],
-  [
-   "It was expensive, voilà.",
-   "It was expensive, you know. / So there you go.",
-   "“Voilà” at the end is not natural in English."
-  ],
-  [
-   "Eventually, by the way, we need to finish the report.",
-   "Anyway, we need to finish the report.",
-   "To return to the main topic: anyway."
-  ],
-  [
-   "Like, I was, like, so tired, like.",
-   "I was so tired.",
-   "Repeated “like” is very informal and irritating outside casual chat."
-  ]
+  ["After, it depends on the price.", "Then again / That said, it depends on the price.", "“After” is not a discourse marker for “that said”."],
+  ["Finally, I mean, it wasn't bad.", "Well, I mean, it wasn't bad.", "“Finally” means “at the end”, not “what I mean is”."],
+  ["It was expensive, voilà.", "It was expensive, you know. / So there you go.", "“Voilà” at the end is not natural in English."],
+  ["Eventually, by the way, we need to finish the report.", "Anyway, we need to finish the report.", "To return to the main topic: anyway."],
+  ["It was cheap, what.", "It was cheap, you know.", "To end a sentence this way, say you know."]
+ ],
+ "nuances": [
+  ["In fact, I went to the shop. In fact, it was closed.", "I went to the shop, but it was actually closed.", "In fact is correct, but not in every sentence."],
+  ["Good, let's start.", "Right, let's start. / OK, let's start.", "Good shows you are satisfied; right or OK simply opens the next step."],
+  ["Like, I was, like, so tired, like.", "I was so tired.", "Like is common in casual speech; repeated, it can annoy people."]
  ],
  "dialogue": {
   "contexte": "Two colleagues chat during a coffee break at a company in Quebec City.",
@@ -454,12 +429,12 @@
    "consigne": "Replace the unnatural marker.",
    "items": [
     [
-     "After, it's your choice.",
+     "After, it's your choice. (meaning: that said)",
      "Then again, it's your choice. / That said, it's your choice."
     ],
     [
-     "Good, let's begin the meeting.",
-     "Right, let's begin the meeting. / OK, let's begin the meeting."
+     "Of the blow, I stayed at home.",
+     "So I stayed at home."
     ],
     [
      "The train was late, so of the blow I missed my interview.",

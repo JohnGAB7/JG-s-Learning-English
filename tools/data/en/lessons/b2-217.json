@@ -223,36 +223,14 @@
   "Slow down to 0.8 if necessary, but always return to normal speed."
  ],
  "erreurs": [
-  [
-   "I listened a podcast.",
-   "I listened to a podcast.",
-   "Listen TO."
-  ],
-  [
-   "I didn't hear well the last sentence.",
-   "I didn't hear the last sentence well.",
-   "Verb + object + adverb."
-  ],
-  [
-   "It was speaking about bees.",
-   "It was about bees.",
-   "A podcast is about something."
-  ],
-  [
-   "The animator is very funny.",
-   "The host is very funny.",
-   "The person who presents = host."
-  ],
-  [
-   "I look a podcast every morning.",
-   "I listen to a podcast every morning.",
-   "We listen to it."
-  ],
-  [
-   "I'm abonned to this show.",
-   "I'm subscribed to this show.",
-   "To receive it regularly = subscribe to."
-  ]
+  ["I listened a podcast.", "I listened to a podcast.", "Listen TO."],
+  ["I didn't hear well the last sentence.", "I didn't hear the last sentence well.", "Verb + object + adverb."],
+  ["The animator is very funny.", "The host is very funny.", "The person who presents = host."],
+  ["I look a podcast every morning.", "I listen to a podcast every morning.", "We listen to it."],
+  ["I'm abonned to this show.", "I'm subscribed to this show.", "To receive it regularly = subscribe to."]
+ ],
+ "nuances": [
+  ["The podcast talked about bees.", "The podcast was about bees.", "Both are used; to give the topic, English usually says it's about."]
  ],
  "dialogue": {
   "contexte": "In Clermont-Ferrand, Violette and her colleague Rashid talk about what they listen to.",
@@ -449,7 +427,7 @@
      "I listen to this show every day."
     ],
     [
-     "The podcast speaks about cooking.",
+     "This podcast treats about cooking.",
      "The podcast is about cooking."
     ],
     [

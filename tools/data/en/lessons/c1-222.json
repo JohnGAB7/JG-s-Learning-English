@@ -112,11 +112,13 @@
  "erreurs": [
   ["We could eventually meet on Monday.", "We could possibly meet on Monday.", "“Eventually” = in the end; for “possibly, if needed” use possibly / potentially."],
   ["According to me, the plan is too risky.", "In my view, the plan is too risky.", "“According to” refers to an outside source, not to yourself."],
-  ["The results may possibly indicate a trend.", "The results may indicate a trend.", "A double hedge: one is enough."],
   ["Prices are likely rise next year.", "Prices are likely to rise next year.", "“Be likely” is followed by “to” + infinitive."],
   ["It seems that sales to have dropped.", "Sales seem to have dropped. / It seems that sales have dropped.", "Two different structures that must not be mixed."],
-  ["This study proves that the drug works for everyone.", "This study suggests that the drug is effective for most patients.", "Too general and too certain for a single study."],
   ["It is not excluded that prices rise.", "Prices may well rise. / It cannot be ruled out that prices will rise.", "A translation from French; English says “cannot be ruled out” or “may well”."]
+ ],
+ "nuances": [
+  ["The results may possibly indicate a trend.", "The results may indicate a trend.", "Correct, but one hedge is usually enough."],
+  ["This study proves that the drug works for everyone.", "This study suggests that the drug is effective for most patients.", "The English is correct; the claim is too strong for a single study."]
  ],
  "dialogue": {
   "contexte": "In Toronto, an analyst and her manager review a report on falling sales before sending it to the board.",
@@ -179,9 +181,9 @@
    "consigne": "Each sentence has one typical mistake. Correct it.",
    "items": [
     ["According to me, we should wait.", "In my view, we should wait."],
-    ["We could eventually postpone the meeting if necessary.", "We could possibly postpone the meeting if necessary."],
+    ["We could eventually postpone the meeting if necessary. (meaning: possibly)", "We could possibly postpone the meeting if necessary."],
     ["Sales are likely increase in May.", "Sales are likely to increase in May."],
-    ["The survey proves that all customers are satisfied.", "The survey suggests that most customers are satisfied."]
+    ["Small firms tend preferring short contracts.", "Small firms tend to prefer short contracts."]
    ]
   },
   {
@@ -204,7 +206,7 @@
  "a_retenir": [
   "Hedging means being precise about certainty: state facts, hedge interpretations and forecasts.",
   "Six families: modals, verbs (suggest, appear to, tend to), adjectives / adverbs (likely, arguably), quantifiers (most, in some cases), approximators (roughly, to some extent), impersonal structures (There is some evidence that…).",
-  "One or two markers per claim; no double hedges (may possibly).",
+  "One or two markers per claim; avoid double hedges (may possibly).",
   "Traps: eventually = in the end; “In my view”, not “according to me”; “be likely to + infinitive”."
  ],
  "liens": [170, 204, 169, 227, 235],

@@ -235,46 +235,21 @@
  "prononciation": [
   "« Well » d'hésitation est souvent allongé et descendant-montant : « We-ell… » ; il annonce une réserve.",
   "« So » de relance est léger et court ; « So? » montant seul signifie « Et alors ? », parfois impoli.",
-  "« Actually » se réduit souvent à /ˈæktʃli/ (trois syllabes au lieu de quatre) dans le discours rapide.",
+  "« Actually » se réduit souvent à /ˈæktʃəli/ (trois syllabes au lieu de quatre) dans le discours rapide.",
   "« Right » d'ouverture est descendant et ferme ; « Right? » montant en fin de phrase demande confirmation (= n'est-ce pas ?).",
   "« Fair enough » : accent sur « nough » /fɛər ɪˈnʌf/, intonation descendante."
  ],
  "erreurs": [
-  [
-   "After, it depends on the price.",
-   "Then again / That said, it depends on the price.",
-   "« Après » (cela dit) n'est pas « after »."
-  ],
-  [
-   "In fact, I went to the shop. In fact, it was closed.",
-   "I went to the shop, but it was actually closed.",
-   "« Actually » souligne une information inattendue ; ne pas répéter « in fact »."
-  ],
-  [
-   "Finally, I mean, it wasn't bad.",
-   "Well, I mean, it wasn't bad.",
-   "« Enfin » (atténuation) ≠ finally (à la fin)."
-  ],
-  [
-   "Good, let's start.",
-   "Right, let's start. / OK, let's start.",
-   "« Bon » d'organisation = right / OK."
-  ],
-  [
-   "It was expensive, voilà.",
-   "It was expensive, you know. / So there you go.",
-   "« Voilà » final n'est pas naturel en anglais."
-  ],
-  [
-   "Eventually, by the way, we need to finish the report.",
-   "Anyway, we need to finish the report.",
-   "Pour revenir au sujet principal : anyway."
-  ],
-  [
-   "Like, I was, like, so tired, like.",
-   "I was so tired.",
-   "Le « like » répété est très familier et agaçant hors conversation entre jeunes."
-  ]
+  ["After, it depends on the price.", "Then again / That said, it depends on the price.", "« Après » (cela dit) n'est pas « after »."],
+  ["Finally, I mean, it wasn't bad.", "Well, I mean, it wasn't bad.", "« Enfin » (atténuation) ≠ finally (à la fin)."],
+  ["It was expensive, voilà.", "It was expensive, you know. / So there you go.", "« Voilà » final n'est pas naturel en anglais."],
+  ["Eventually, by the way, we need to finish the report.", "Anyway, we need to finish the report.", "Pour revenir au sujet principal : anyway."],
+  ["It was cheap, quoi.", "It was cheap, you know.", "« Quoi » en fin de phrase = you know."]
+ ],
+ "nuances": [
+  ["In fact, I went to the shop. In fact, it was closed.", "I went to the shop, but it was actually closed.", "In fact est correct, mais le répéter à chaque phrase est un tic."],
+  ["Good, let's start.", "Right, let's start. / OK, let's start.", "Good montre qu'on est satisfait (« très bien ») ; right ou OK ouvre simplement l'étape suivante."],
+  ["Like, I was, like, so tired, like.", "I was so tired.", "Like est courant à l'oral familier ; répété, il peut agacer."]
  ],
  "dialogue": {
   "contexte": "Deux collègues discutent à la pause café dans une entreprise de Québec.",
@@ -454,12 +429,12 @@
    "consigne": "Remplace le marqueur calqué du français.",
    "items": [
     [
-     "After, it's your choice.",
+     "After, it's your choice. (sens : cela dit)",
      "Then again, it's your choice. / That said, it's your choice."
     ],
     [
-     "Good, let's begin the meeting.",
-     "Right, let's begin the meeting. / OK, let's begin the meeting."
+     "Of the blow, I stayed at home.",
+     "So I stayed at home."
     ],
     [
      "The train was late, so of the blow I missed my interview.",
